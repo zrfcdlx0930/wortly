@@ -1,0 +1,272 @@
+[
+  {
+    "page": "home",
+    "width": 1366,
+    "height": 768,
+    "documentHeight": 1058,
+    "documentWidth": 1366,
+    "contentBottom": 918,
+    "navigationTop": 676
+  },
+  {
+    "page": "library",
+    "width": 1366,
+    "height": 768,
+    "documentHeight": 1086,
+    "documentWidth": 1366,
+    "contentBottom": 946,
+    "navigationTop": 676
+  },
+  {
+    "page": "records",
+    "width": 1366,
+    "height": 768,
+    "documentHeight": 1095,
+    "documentWidth": 1366,
+    "contentBottom": 955,
+    "navigationTop": 676
+  },
+  {
+    "page": "settings",
+    "width": 1366,
+    "height": 768,
+    "documentHeight": 1124,
+    "documentWidth": 1366,
+    "contentBottom": 984,
+    "navigationTop": 676
+  },
+  {
+    "page": "demo",
+    "width": 1366,
+    "height": 768,
+    "documentHeight": 889,
+    "documentWidth": 1366,
+    "contentBottom": 839,
+    "navigationTop": null
+  },
+  {
+    "page": "demo-back",
+    "width": 1366,
+    "height": 768,
+    "documentHeight": 1116,
+    "documentWidth": 1366,
+    "contentBottom": 1066,
+    "navigationTop": null
+  },
+  {
+    "page": "home",
+    "width": 1440,
+    "height": 900,
+    "documentHeight": 1058,
+    "documentWidth": 1440,
+    "contentBottom": 918,
+    "navigationTop": 808
+  },
+  {
+    "page": "library",
+    "width": 1440,
+    "height": 900,
+    "documentHeight": 1086,
+    "documentWidth": 1440,
+    "contentBottom": 946,
+    "navigationTop": 808
+  },
+  {
+    "page": "records",
+    "width": 1440,
+    "height": 900,
+    "documentHeight": 1095,
+    "documentWidth": 1440,
+    "contentBottom": 955,
+    "navigationTop": 808
+  },
+  {
+    "page": "settings",
+    "width": 1440,
+    "height": 900,
+    "documentHeight": 1124,
+    "documentWidth": 1440,
+    "contentBottom": 984,
+    "navigationTop": 808
+  },
+  {
+    "page": "demo",
+    "width": 1440,
+    "height": 900,
+    "documentHeight": 900,
+    "documentWidth": 1440,
+    "contentBottom": 839,
+    "navigationTop": null
+  },
+  {
+    "page": "demo-back",
+    "width": 1440,
+    "height": 900,
+    "documentHeight": 1116,
+    "documentWidth": 1440,
+    "contentBottom": 1066,
+    "navigationTop": null
+  },
+  {
+    "page": "home",
+    "width": 1920,
+    "height": 1080,
+    "documentHeight": 1080,
+    "documentWidth": 1920,
+    "contentBottom": 918,
+    "navigationTop": 988
+  },
+  {
+    "page": "library",
+    "width": 1920,
+    "height": 1080,
+    "documentHeight": 1086,
+    "documentWidth": 1920,
+    "contentBottom": 946,
+    "navigationTop": 988
+  },
+  {
+    "page": "records",
+    "width": 1920,
+    "height": 1080,
+    "documentHeight": 1095,
+    "documentWidth": 1920,
+    "contentBottom": 955,
+    "navigationTop": 988
+  },
+  {
+    "page": "settings",
+    "width": 1920,
+    "height": 1080,
+    "documentHeight": 1124,
+    "documentWidth": 1920,
+    "contentBottom": 984,
+    "navigationTop": 988
+  },
+  {
+    "page": "demo",
+    "width": 1920,
+    "height": 1080,
+    "documentHeight": 1080,
+    "documentWidth": 1920,
+    "contentBottom": 839,
+    "navigationTop": null
+  },
+  {
+    "page": "demo-back",
+    "width": 1920,
+    "height": 1080,
+    "documentHeight": 1116,
+    "documentWidth": 1920,
+    "contentBottom": 1066,
+    "navigationTop": null
+  },
+  {
+    "page": "home",
+    "width": 320,
+    "height": 844,
+    "documentHeight": 1536,
+    "documentWidth": 320,
+    "contentBottom": 1404,
+    "navigationTop": 760
+  },
+  {
+    "page": "library",
+    "width": 320,
+    "height": 844,
+    "documentHeight": 2486,
+    "documentWidth": 320,
+    "contentBottom": 2354,
+    "navigationTop": 760
+  },
+  {
+    "page": "records",
+    "width": 320,
+    "height": 844,
+    "documentHeight": 1049,
+    "documentWidth": 320,
+    "contentBottom": 917,
+    "navigationTop": 760
+  },
+  {
+    "page": "settings",
+    "width": 320,
+    "height": 844,
+    "documentHeight": 1319,
+    "documentWidth": 320,
+    "contentBottom": 1187,
+    "navigationTop": 760
+  },
+  {
+    "page": "demo",
+    "width": 320,
+    "height": 844,
+    "documentHeight": 844,
+    "documentWidth": 320,
+    "contentBottom": 797,
+    "navigationTop": null
+  },
+  {
+    "page": "demo-back",
+    "width": 320,
+    "height": 844,
+    "documentHeight": 1113,
+    "documentWidth": 320,
+    "contentBottom": 1073,
+    "navigationTop": null
+  },
+  {
+    "page": "home",
+    "width": 390,
+    "height": 844,
+    "documentHeight": 1521,
+    "documentWidth": 390,
+    "contentBottom": 1389,
+    "navigationTop": 760
+  },
+  {
+    "page": "library",
+    "width": 390,
+    "height": 844,
+    "documentHeight": 1704,
+    "documentWidth": 390,
+    "contentBottom": 1572,
+    "navigationTop": 760
+  },
+  {
+    "page": "records",
+    "width": 390,
+    "height": 844,
+    "documentHeight": 1049,
+    "documentWidth": 390,
+    "contentBottom": 917,
+    "navigationTop": 760
+  },
+  {
+    "page": "settings",
+    "width": 390,
+    "height": 844,
+    "documentHeight": 1319,
+    "documentWidth": 390,
+    "contentBottom": 1187,
+    "navigationTop": 760
+  },
+  {
+    "page": "demo",
+    "width": 390,
+    "height": 844,
+    "documentHeight": 844,
+    "documentWidth": 390,
+    "contentBottom": 797,
+    "navigationTop": null
+  },
+  {
+    "page": "demo-back",
+    "width": 390,
+    "height": 844,
+    "documentHeight": 1089,
+    "documentWidth": 390,
+    "contentBottom": 1049,
+    "navigationTop": null
+  }
+]

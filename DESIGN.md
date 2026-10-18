@@ -25,29 +25,29 @@ colors:
 typography:
   headline:
     fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
-    fontSize: 'clamp(25px, 4vw, 34px)'
+    fontSize: 'clamp(1.5625rem, 4vw, 2.125rem)'
     fontWeight: 800
     lineHeight: 1.35
     letterSpacing: '-0.025em'
   title:
     fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
-    fontSize: '18px'
+    fontSize: '1.125rem'
     fontWeight: 800
     lineHeight: 1.5
   body:
     fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
-    fontSize: '15px'
+    fontSize: '0.9375rem'
     fontWeight: 400
     lineHeight: 1.65
   word:
     fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
-    fontSize: 'clamp(42px, 8vw, 58px)'
+    fontSize: 'clamp(2.625rem, 8vw, 3.625rem)'
     fontWeight: 850
     lineHeight: 1.35
     letterSpacing: '-0.025em'
   button:
     fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
-    fontSize: '15px'
+    fontSize: '0.9375rem'
     fontWeight: 800
     lineHeight: 1.4
 rounded:
@@ -177,15 +177,15 @@ Wortly 用暖白画布、薄荷绿主操作和大圆角卡片，为中文母语�
 - **德语词形（word）**：词卡中心的大字号标题，冠词单列在上，德语内容标记 `lang="de"`。长词允许换行，避免横向溢出。
 - **按钮（button）**：较粗字重，强调操作名称。移动端极窄答题按钮缩为 14px。
 
-今日任务数量使用 62px / 850，手机为 52px；记录统计使用 46px / 850，手机为 38px。进度数值使用等宽数字；这些数字强调仅用于对应统计区域，不替代正文层级。
+字号使用 rem 跟随根字号。以默认 16px 根字号计算，桌面页面标题为 30px，今日任务数量为 48px，记录统计为 40px；手机今日数量为 52px，记录统计为 38px。这些数字强调仅用于对应统计区域。空状态所有计数为 0，未采集的正确率用“暂无数据”，不显示百分比或填充进度条。
 
 ## Layout
 
-页面最小宽度为 320px。页头和主体最大宽度均为 1048px，桌面水平内边距为 32px；640px 及以下改为 22px，360px 及以下改为 16px。桌面页头高 96px，手机高 80px。主体底部预留导航空间，词卡演示采用独立的 640px 最大宽度并隐藏主导航。
+页面最小宽度为 320px。1024px 起页头和主体最大宽度为 1184px，页头高 64px，主体内边距为 16px 32px。桌面应用为页头、可滚动主体、导航三行，主体和导航分别占位。较小窗口或字号增大时保留主体滚动，不裁切内容。桌面词卡最大宽度为 720px，隐藏主导航。
 
-首页桌面为 1.15:1 双列：左侧今日任务，右侧复习与连续学习上下排列，列间距为 24px。640px 及以下变为单列，卡片间距为 16px。首页主题入口由三列变单列。词库默认四列，900px 及以下两列，360px 及以下一列。记录页的两项统计仍保持两列。
+首页桌面为 1.15:1 双列，间距为 16px：左侧今日任务，右侧复习与连续学习。记录页为 0.8:1.2 双列，左侧汇总和空状态入口，右侧三个维度；设置为三列卡片。词库桌面四列，900px 及以下两列，640px 及以下一列。
 
-底部主导航在桌面与手机均保留，宽度为 `min(440px, calc(100% - 32px))`；桌面距底部 20px，手机为 12px，底内边距考虑安全区域。设置行在手机上将状态标签移到说明列下方。答题按钮保持双列，极窄屏缩减间距与内边距。
+桌面导航宽 440px，外边距为 8px auto 16px，不覆盖主体。手机仍为正常文档滚动与固定底部导航，底部留白 132px。640px 及以下首页、记录、词库、设置均为单栏，保持原按钮最小高度 48px，不缩小字体来强求首屏。手机页面水平内边距为 22px，360px 及以下为 16px；导航考虑安全区域。答题按钮保持双列，极窄屏缩减间距与内边距。
 
 ## Elevation & Depth
 
@@ -217,6 +217,8 @@ Wortly 用暖白画布、薄荷绿主操作和大圆角卡片，为中文母语�
 
 演示标签为浅暖黄底深棕字，不可省略其演示含义。进度条高 8px，以深绿填充浅绿轨道，宽度过渡为 300ms；使用带名称和当前值的 `progressbar` 语义，数值限制在有效范围内。
 
+正常页面使用灰绿底的“未开始”标签，明确说明正式记录尚未接入。词卡页独立标记“演示模式”，示例词交互不能改变正常页面计数。未知正确率采用纯文字“暂无数据”，不以 0% 或空进度条代替缺失数据。
+
 ### Inputs / Fields
 
 现有设置只包含禁用的每日目标选择框、禁用复选框及备份按钮。选择框为浅灰绿底、细边框和较小圆角，并有可关联的可见标签与说明。未实现状态明确标为“尚未实现”，不要由外观推断其能够保存。
@@ -239,6 +241,7 @@ Wortly 用暖白画布、薄荷绿主操作和大圆角卡片，为中文母语�
 - **Do** 让德语词形、中文解释、主要操作和状态反馈各有明确层级。
 - **Do** 保留可见键盘焦点、原生按钮与展开语义，并尊重减少动效偏好。
 - **Do** 在演示数据、词卡样板和未实现设置旁明确显示当前状态。
+- **Do** 默认保持统一未开始状态，未知正确率显示“暂无数据”，不伪装为已持久化记录。
 - **Do** 按现有断点适配到 320px，避免长德语词和固定导航遮挡内容。
 
 ### Don't:

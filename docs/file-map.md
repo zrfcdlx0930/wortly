@@ -2,6 +2,8 @@
 
 本次在仅有 `.git` 的目录中新增以下文件，没有覆盖既有应用代码。依赖目录、生产产物、临时测试报告不提交 Git。
 
+后续阶段 01 UI 优化另新增根目录 `tailwind.css`、`src/domain/initial-learning-state.ts`、`src/pages/initial-state.test.tsx`、`e2e/ui-layout.spec.ts`、`scripts/capture-ui.mjs` 和 `docs/ui-optimization/`，具体修改及当前测试结果见 [本次 UI 优化报告](ui-optimization/report.md)。下文保留初次交付文件清单。
+
 ## 工程配置
 
 | 文件                                                       | 职责                              |
