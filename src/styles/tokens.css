@@ -1,5 +1,3 @@
-@import 'tailwindcss' source('../');
-
 @theme {
   --color-brand: #31b985;
   --color-canvas: #f7f9f5;

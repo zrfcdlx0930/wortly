@@ -1,18 +1,13 @@
-import {
-  ArrowUpRight,
-  Fire,
-  ArrowClockwise,
-  Check,
-  Sparkle,
-} from '@phosphor-icons/react'
+import { ArrowUpRight, Fire, ArrowClockwise } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { DemoNotice, LearnLink, PageHeading, Progress } from '../components/ui'
-import { demoStats as stats, themes } from '../domain/demo-content'
+import { InitialStateNotice, LearnLink, PageHeading } from '../components/ui'
+import { themes } from '../domain/demo-content'
+import { initialLearningState as stats } from '../domain/initial-learning-state'
 import { ThemeIcon } from '../components/ThemeIcon'
 
 export function HomePage() {
   return (
-    <>
+    <div className="home-page">
       <PageHeading
         title="Hallo，今天也见面了。"
         description="每天一点德语，让新的世界近一点。"
@@ -21,7 +16,7 @@ export function HomePage() {
           Schön, dass du da bist.
         </span>
       </PageHeading>
-      <DemoNotice />
+      <InitialStateNotice />
       <div className="home-grid">
         <section className="daily-card" aria-labelledby="daily-title">
           <div className="flex items-center justify-between gap-4">
@@ -29,22 +24,17 @@ export function HomePage() {
             <span className="small-tag">每日新词</span>
           </div>
           <p className="daily-description">
-            不必一口气学很多。
-            <br />
-            记住一个，也是向前一步。
+            从一个词开始，按自己的节奏认识德语。
           </p>
           <div className="daily-count">
             <strong>{stats.newWords}</strong>
-            <span>/ {stats.dailyGoal} 个词</span>
+            <span>个词 · 今日新词</span>
           </div>
-          <Progress
-            value={stats.newWords}
-            max={stats.dailyGoal}
-            label="今日新词演示进度"
-          />
-          <p className="progress-caption">再认识 2 个词，就完成今天的目标</p>
+          <p className="daily-empty-status">今日尚未开始 · 每日计划待开放</p>
           <LearnLink />
-          <span className="demo-caption">进入词卡交互演示，不记录学习结果</span>
+          <span className="demo-caption">
+            3 个示例词 · 不保存、不计入学习记录
+          </span>
         </section>
         <div className="home-side">
           <section className="review-card">
@@ -59,7 +49,7 @@ export function HomePage() {
               <span className="muted text-sm">复习计划将在后续版本开放</span>
             </div>
           </section>
-          <section className="streak-card" aria-label="连续学习演示">
+          <section className="streak-card" aria-label="连续学习未开始">
             <div className="streak-title">
               <Fire size={24} weight="duotone" aria-hidden="true" />
               <h2>
@@ -67,24 +57,20 @@ export function HomePage() {
               </h2>
             </div>
             <div className="week-row">
-              {['一', '二', '三', '四', '五', '六', '日'].map((day, i) => (
+              {['一', '二', '三', '四', '五', '六', '日'].map((day) => (
                 <div key={day}>
                   <span>{day}</span>
                   <span
-                    className={`day-dot ${i < 4 ? 'done' : ''}`}
+                    className="day-dot"
                     role="img"
-                    aria-label={`周${day}${i < 4 ? '已完成（演示）' : '未完成（演示）'}`}
+                    aria-label={`周${day}暂无学习记录`}
                   >
-                    {i < 4 ? (
-                      <Check size={16} weight="bold" aria-hidden="true" />
-                    ) : (
-                      <span className="day-empty" />
-                    )}
+                    <span className="day-empty" />
                   </span>
                 </div>
               ))}
             </div>
-            <p>每一次小小的坚持，都算数。</p>
+            <p>还没有连续学习记录，从未来的第一天开始。</p>
           </section>
         </div>
       </div>
@@ -115,10 +101,6 @@ export function HomePage() {
           ))}
         </div>
       </section>
-      <p className="home-note">
-        <Sparkle size={18} aria-hidden="true" />
-        一个词，一小步。<span lang="de">Wort für Wort.</span>
-      </p>
-    </>
+    </div>
   )
 }

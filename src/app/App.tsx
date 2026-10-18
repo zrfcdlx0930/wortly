@@ -30,6 +30,7 @@ export function App() {
     }
     document.title = `${names[location.pathname] ?? '页面未找到'} · Wortly`
     mainRef.current?.focus({ preventScroll: true })
+    mainRef.current?.scrollTo(0, 0)
     window.scrollTo(0, 0)
   }, [location.pathname])
 

@@ -72,6 +72,15 @@ export function BackLink() {
   )
 }
 
+export function InitialStateNotice() {
+  return (
+    <p className="initial-state-notice">
+      <span className="initial-state-label">未开始</span>
+      当前为初始空状态，正式学习记录尚未接入；词卡演示不计入统计。
+    </p>
+  )
+}
+
 export function DemoNotice({
   children = '当前为交互样板，所有数字均为演示数据，不代表真实学习记录。',
 }: {
@@ -79,14 +88,14 @@ export function DemoNotice({
 }) {
   return (
     <p className="demo-notice">
-      <span className="demo-label">演示</span>
+      <span className="demo-label">演示模式</span>
       {children}
     </p>
   )
 }
 
 export function LearnLink({
-  children = '继续学习',
+  children = '体验词卡演示',
   className = '',
 }: {
   children?: ReactNode

@@ -22,7 +22,7 @@ test('三个主导航、设置与返回', async ({ page }) => {
   await expect(page.getByRole('combobox', { name: '每日新词' })).toBeDisabled()
   await expect(page.getByRole('button', { name: '导出备份' })).toBeDisabled()
   await page.getByRole('link', { name: '返回学习首页' }).click()
-  await expect(page.getByRole('link', { name: '继续学习' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '体验词卡演示' })).toBeVisible()
   expect(errors).toEqual([])
 })
 
@@ -75,11 +75,17 @@ test('词卡完整流程、键盘交互与减少动效', async ({ page }) => {
   )
 })
 
-for (const width of [320, 390, 1280]) {
-  test(`${width}px 页面布局、可访问性与真实截图`, async ({ page }) => {
-    await page.setViewportSize({ width, height: width === 1280 ? 900 : 844 })
+for (const [width, height] of [
+  [320, 844],
+  [390, 844],
+  [1366, 768],
+  [1440, 900],
+  [1920, 1080],
+] as const) {
+  test(`${width}x${height} 页面布局、可访问性与真实截图`, async ({ page }) => {
+    await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
-    await mkdir('docs/screenshots', { recursive: true })
+    await mkdir('test-results/ui-checks', { recursive: true })
     for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
       await page.goto(`/#${route}`)
       await page.evaluate(() => document.fonts.ready)
@@ -103,7 +109,7 @@ for (const width of [320, 390, 1280]) {
         )
         .toEqual([])
       await page.screenshot({
-        path: `docs/screenshots/${width}-${route === '/' ? 'home' : route.slice(1)}.png`,
+        path: `test-results/ui-checks/${width}-${route === '/' ? 'home' : route.slice(1)}.png`,
         fullPage: true,
       })
     }
@@ -120,7 +126,7 @@ for (const width of [320, 390, 1280]) {
       .analyze()
     expect(result.violations).toEqual([])
     await page.screenshot({
-      path: `docs/screenshots/${width}-demo-back.png`,
+      path: `test-results/ui-checks/${width}-demo-back.png`,
       fullPage: true,
     })
   })
@@ -166,7 +172,7 @@ test('生产 PWA：缓存完成后断网，重载所有页面并操作词卡', a
   await page.getByText('看看基础语法').click()
   await expect(page.locator('details')).toHaveAttribute('open', '')
   await page.screenshot({
-    path: 'docs/screenshots/offline-demo.png',
+    path: 'test-results/ui-checks/offline-demo.png',
     fullPage: true,
   })
 })

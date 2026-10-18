@@ -1,7 +1,8 @@
 import { BookOpen } from '@phosphor-icons/react'
-import { DemoNotice, LearnLink, PageHeading } from '../components/ui'
+import { InitialStateNotice, LearnLink, PageHeading } from '../components/ui'
 import { ThemeIcon } from '../components/ThemeIcon'
 import { themes } from '../domain/demo-content'
+import { initialLearningState } from '../domain/initial-learning-state'
 
 export function LibraryPage() {
   return (
@@ -10,7 +11,7 @@ export function LibraryPage() {
         title="把德语，放进生活。"
         description="8 个日常主题，从你熟悉的世界开始。"
       />
-      <DemoNotice>主题结构为预览，正式词条与学习进度尚未接入。</DemoNotice>
+      <InitialStateNotice />
       <div className="library-grid">
         {themes.map((theme, i) => (
           <article className="theme-card" key={theme.id}>
@@ -27,7 +28,7 @@ export function LibraryPage() {
             <p className="theme-description">{theme.description}</p>
             <div className="theme-placeholder">
               <span>学习进度</span>
-              <span>尚未开始 · 占位</span>
+              <span>{initialLearningState.themeProgress} · 词库待开放</span>
             </div>
           </article>
         ))}

@@ -1,13 +1,4 @@
 // 此处仅存放界面示例，不是正式审核的 A1 词库，也不参与持久化。
-export const demoStats = {
-  newWords: 3,
-  dailyGoal: 5,
-  due: 12,
-  streak: 4,
-  learned: 24,
-  reviews: 36,
-} as const
-
 export const themes = [
   {
     id: 'greetings',

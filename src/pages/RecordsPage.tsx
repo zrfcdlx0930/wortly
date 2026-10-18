@@ -1,64 +1,68 @@
 import { CheckCircle, Plant } from '@phosphor-icons/react'
-import { DemoNotice, PageHeading, Progress } from '../components/ui'
-import { demoStats } from '../domain/demo-content'
+import { InitialStateNotice, LearnLink, PageHeading } from '../components/ui'
+import { initialLearningState } from '../domain/initial-learning-state'
 
 export function RecordsPage() {
   return (
-    <>
+    <div className="records-page">
       <PageHeading
         title="每一步，都留下印记。"
-        description="看见自己的积累，也找到下一次练习的方向。"
+        description="从第一词开始积累，按照自己的节奏慢慢来。"
       />
-      <DemoNotice />
-      <div className="record-stats">
-        <section>
-          <Plant size={28} aria-hidden="true" />
-          <h2>累计学习词汇</h2>
-          <p>
-            <strong>{demoStats.learned}</strong>
-            <span>个</span>
-          </p>
-        </section>
-        <section>
-          <CheckCircle size={28} aria-hidden="true" />
-          <h2>完成复习数量</h2>
-          <p>
-            <strong>{demoStats.reviews}</strong>
-            <span>次</span>
+      <InitialStateNotice />
+      <div className="records-layout">
+        <div className="record-overview">
+          <div className="record-stats">
+            <section aria-labelledby="learned-title">
+              <Plant size={28} aria-hidden="true" />
+              <h2 id="learned-title">累计学习词汇</h2>
+              <p>
+                <strong>{initialLearningState.learned}</strong>
+                <span>词</span>
+              </p>
+            </section>
+            <section aria-labelledby="reviews-title">
+              <CheckCircle size={28} aria-hidden="true" />
+              <h2 id="reviews-title">完成复习数量</h2>
+              <p>
+                <strong>{initialLearningState.reviews}</strong>
+                <span>次</span>
+              </p>
+            </section>
+          </div>
+          <section className="record-empty">
+            <h2>第一步，还没开始。</h2>
+            <p>
+              正式学习功能尚未开放，现在可以先体验词卡。演示结束后，这里仍保持未开始状态。
+            </p>
+            <LearnLink />
+          </section>
+        </div>
+        <section className="weakness-panel" aria-labelledby="dimensions-title">
+          <h2 id="dimensions-title">薄弱维度概览</h2>
+          <p className="muted">有练习记录后，再显示各维度的正确率。</p>
+          <div className="dimension-list">
+            {initialLearningState.dimensions.map((item) => (
+              <section
+                className="dimension-empty"
+                key={item.name}
+                aria-label={item.name}
+              >
+                <div className="dimension-title">
+                  <h3>{item.name}</h3>
+                  <span className="no-data">
+                    {item.accuracy === null ? '暂无数据' : `${item.accuracy}%`}
+                  </span>
+                </div>
+                <p>{item.hint}</p>
+              </section>
+            ))}
+          </div>
+          <p className="panel-footnote">
+            没有练习记录，不计算正确率；当前也未保存正式学习数据。
           </p>
         </section>
       </div>
-      <section className="weakness-panel">
-        <h2>再多练一点，就更稳了</h2>
-        <p className="muted">薄弱维度概览 · 以下为演示正确率</p>
-        <div className="dimension-list">
-          {[
-            {
-              name: '名词词性',
-              hint: '把 der、die、das 和单词一起记',
-              value: 58,
-            },
-            { name: '名词复数', hint: '留意词尾，也留意变音', value: 67 },
-            { name: '中文释义', hint: '先认出意思，再放进例句', value: 88 },
-          ].map((item) => (
-            <div key={item.name}>
-              <div className="dimension-title">
-                <h3>{item.name}</h3>
-                <strong>{item.value}%</strong>
-              </div>
-              <Progress
-                value={item.value}
-                max={100}
-                label={`${item.name}演示正确率`}
-              />
-              <p>{item.hint}</p>
-            </div>
-          ))}
-        </div>
-        <div className="panel-footnote">
-          正式版本将根据你的练习结果生成记录。本页不会随词卡演示改变。
-        </div>
-      </section>
-    </>
+    </div>
   )
 }

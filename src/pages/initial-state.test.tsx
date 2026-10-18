@@ -1,0 +1,53 @@
+import { render, screen, within } from '@testing-library/react'
+import { MemoryRouter } from 'react-router-dom'
+import { describe, expect, it } from 'vitest'
+import { HomePage } from './HomePage'
+import { RecordsPage } from './RecordsPage'
+import { LibraryPage } from './LibraryPage'
+
+describe('阶段 01 默认未开始状态', () => {
+  it('记录汇总为零，未采集的正确率保持缺失而不是百分比', () => {
+    render(
+      <MemoryRouter>
+        <RecordsPage />
+      </MemoryRouter>,
+    )
+    for (const label of ['累计学习词汇', '完成复习数量']) {
+      expect(
+        within(screen.getByRole('region', { name: label })).getByText('0'),
+      ).toBeVisible()
+    }
+    expect(screen.getAllByText('暂无数据')).toHaveLength(3)
+    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
+    expect(screen.queryByText(/\d+%/)).not.toBeInTheDocument()
+    expect(screen.getByText(/正式学习记录尚未接入/)).toBeVisible()
+  })
+  it('首页没有已完成日期或虚构待复习词数', () => {
+    const { container } = render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    )
+    expect(screen.getByText(/今日尚未开始/)).toBeVisible()
+    expect(
+      screen.getByRole('region', { name: '连续学习未开始' }),
+    ).toHaveTextContent('连续 0 天')
+    expect(container.querySelectorAll('.day-dot.done')).toHaveLength(0)
+    expect(screen.getByRole('link', { name: '体验词卡演示' })).toHaveAttribute(
+      'href',
+      '/demo',
+    )
+    expect(container.querySelector('.review-card strong')).toHaveTextContent(
+      '0',
+    )
+  })
+  it('八个主题全部与正常页面一致，尚未开始且词库待开放', () => {
+    render(
+      <MemoryRouter>
+        <LibraryPage />
+      </MemoryRouter>,
+    )
+    expect(screen.getAllByRole('article')).toHaveLength(8)
+    expect(screen.getAllByText('尚未开始 · 词库待开放')).toHaveLength(8)
+  })
+})
