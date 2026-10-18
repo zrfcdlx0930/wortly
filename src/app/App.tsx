@@ -1,0 +1,111 @@
+import { useEffect, useRef } from 'react'
+import { BookOpen, ChartBar, House, GearSix } from '@phosphor-icons/react'
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { HomePage } from '../pages/HomePage'
+import { LibraryPage } from '../pages/LibraryPage'
+import { RecordsPage } from '../pages/RecordsPage'
+import { SettingsPage } from '../pages/SettingsPage'
+import { DemoPage } from '../features/card-demo/DemoPage'
+import { PwaNotice } from '../components/PwaNotice'
+import { BackLink } from '../components/ui'
+
+const navigation = [
+  { to: '/', label: '学习', icon: House },
+  { to: '/library', label: '主题词库', icon: BookOpen },
+  { to: '/records', label: '学习记录', icon: ChartBar },
+]
+
+export function App() {
+  const location = useLocation()
+  const mainRef = useRef<HTMLElement>(null)
+  const isDemo = location.pathname === '/demo'
+
+  useEffect(() => {
+    const names: Record<string, string> = {
+      '/': '学习',
+      '/library': '主题词库',
+      '/records': '学习记录',
+      '/settings': '设置',
+      '/demo': '词卡交互演示',
+    }
+    document.title = `${names[location.pathname] ?? '页面未找到'} · Wortly`
+    mainRef.current?.focus({ preventScroll: true })
+    window.scrollTo(0, 0)
+  }, [location.pathname])
+
+  return (
+    <>
+      <a
+        href="#main-content"
+        className="skip-link"
+        onClick={(event) => {
+          event.preventDefault()
+          mainRef.current?.focus()
+        }}
+      >
+        跳到主要内容
+      </a>
+      <header className="app-header">
+        <Link className="brand" to="/" aria-label="Wortly 学习首页">
+          <img
+            src={`${import.meta.env.BASE_URL}icons/wortly.svg`}
+            width="36"
+            height="36"
+            alt=""
+          />
+          <span>
+            Wortly<span className="brand-dot">.</span>
+          </span>
+        </Link>
+        <div className="header-right">
+          <span className="level-tag">德语 A1</span>
+          <Link className="icon-button" to="/settings" aria-label="设置">
+            <GearSix size={23} aria-hidden="true" />
+          </Link>
+        </div>
+      </header>
+      <main
+        id="main-content"
+        className={`main-content ${isDemo ? 'demo-main' : ''}`}
+        tabIndex={-1}
+        ref={mainRef}
+      >
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/library" element={<LibraryPage />} />
+          <Route path="/records" element={<RecordsPage />} />
+          <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/demo" element={<DemoPage />} />
+          <Route
+            path="*"
+            element={
+              <section className="empty-page">
+                <h1>这页还没有单词</h1>
+                <p>你访问的页面不存在，回到首页继续探索吧。</p>
+                <BackLink />
+              </section>
+            }
+          />
+        </Routes>
+      </main>
+      {!isDemo && (
+        <nav className="bottom-nav" aria-label="主导航">
+          {navigation.map(({ to, label, icon: Icon }) => (
+            <NavLink
+              key={to}
+              to={to}
+              end
+              className={({ isActive }) =>
+                `nav-item ${isActive ? 'active' : ''}`
+              }
+            >
+              <Icon size={23} aria-hidden="true" />
+              <span>{label}</span>
+            </NavLink>
+          ))}
+        </nav>
+      )}
+      <PwaNotice />
+    </>
+  )
+}
