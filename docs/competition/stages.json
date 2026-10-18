@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "currentPhase": "01（比赛证据归档配置）",
+  "currentStage": "evidence-workflow",
+  "stages": [
+    {
+      "id": "foundation",
+      "phase": "01",
+      "title": "工程、设计系统、PWA 与词卡样板",
+      "module": "前端工程 / 页面 / PWA / 词卡样板",
+      "coreIteration": true,
+      "prompts": [
+        "docs/competition/prompt-history/foundation/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/test-results.md"
+      ],
+      "commits": [
+        "22cf57f",
+        "7853bd8",
+        "4189f70"
+      ],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "install-fix",
+      "phase": "01",
+      "title": "npm ci 锁文件缺失修复",
+      "module": "依赖锁定 / 干净安装",
+      "coreIteration": false,
+      "prompts": [
+        "docs/competition/prompt-history/install-fix/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/test-results.md"
+      ],
+      "commits": [
+        "b3f9a52"
+      ],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "ui-optimization",
+      "phase": "01",
+      "title": "未开始状态与桌面布局优化",
+      "module": "学习 / 词库 / 记录 / 响应式布局",
+      "coreIteration": true,
+      "prompts": [
+        "docs/competition/prompt-history/ui-optimization/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/ui-optimization/report.md"
+      ],
+      "commits": [
+        "371eed7",
+        "4538b25"
+      ],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "evidence-workflow",
+      "allowedPaths": [
+        "AGENTS.md",
+        "README.md",
+        "package.json",
+        "package-lock.json",
+        ".gitignore",
+        ".prettierignore",
+        ".githooks/",
+        "scripts/competition-evidence.mjs",
+        "scripts/competition-evidence.test.mjs",
+        "docs/competition/"
+      ],
+      "phase": "01",
+      "title": "比赛证据长期自动归档机制",
+      "module": "项目规范 / 证据脚本 / Git 钩子",
+      "coreIteration": false,
+      "prompts": [
+        "docs/competition/prompt-history/evidence-workflow/original-prompt.txt",
+        "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-18T09-29-31-216Z-archive.json",
+        "docs/competition/test-results/2026-10-18T13-20-37-348Z-archive.json",
+        "docs/competition/test-results/2026-10-18T13-23-31-097Z-lint.json",
+        "docs/competition/test-results/2026-10-18T13-35-16-502Z-archive.json",
+        "docs/competition/test-results/2026-10-18T13-36-05-812Z-lint.json",
+        "docs/competition/test-results/2026-10-18T13-36-15-111Z-typecheck.json",
+        "docs/competition/test-results/2026-10-18T13-36-23-489Z-format.json",
+        "docs/competition/test-results/2026-10-18T13-39-03-797Z-archive.json",
+        "docs/competition/test-results/2026-10-18T13-39-40-347Z-lint.json",
+        "docs/competition/test-results/2026-10-18T13-39-48-897Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    }
+  ]
+}

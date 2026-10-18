@@ -3,6 +3,9 @@ dist/
 *.tsbuildinfo
 playwright-report/
 test-results/
+!docs/competition/test-results/
+!docs/competition/test-results/**
+.competition-local/
 .env
 .env.*
 !.env.example

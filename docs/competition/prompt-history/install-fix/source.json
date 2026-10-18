@@ -1,0 +1,10 @@
+{
+  "capturedAt": "2026-10-18T09:22:46.045Z",
+  "sourceKind": "codex_read_thread",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceMessageId": "01a14e19-e21f-7411-b6b2-26f12b7ab35d",
+  "sourceTurnStartedAt": "2026-10-18T08:21:21.000Z",
+  "promptExtractedFromEnvelope": true,
+  "promptRedacted": false,
+  "completeRawConversation": false
+}

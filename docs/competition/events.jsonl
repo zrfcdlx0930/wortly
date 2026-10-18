@@ -1,0 +1,13 @@
+{"recordedAt":"2026-10-18T09:29:36.640Z","type":"test_recorded","stageId":"evidence-workflow","profile":"archive","exitCode":1}
+{"recordedAt":"2026-10-18T09:29:52.778Z","type":"workflow_installed","stageId":"evidence-workflow"}
+{"recordedAt":"2026-10-18T13:20:36.071Z","type":"followup_captured","stageId":"evidence-workflow"}
+{"recordedAt":"2026-10-18T13:20:51.950Z","type":"test_recorded","stageId":"evidence-workflow","profile":"archive","exitCode":0}
+{"recordedAt":"2026-10-18T13:23:39.501Z","type":"test_recorded","stageId":"evidence-workflow","profile":"lint","exitCode":1}
+{"recordedAt":"2026-10-18T13:35:31.548Z","type":"test_recorded","stageId":"evidence-workflow","profile":"archive","exitCode":0}
+{"recordedAt":"2026-10-18T13:36:13.353Z","type":"test_recorded","stageId":"evidence-workflow","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-18T13:36:21.680Z","type":"test_recorded","stageId":"evidence-workflow","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-18T13:36:25.921Z","type":"test_recorded","stageId":"evidence-workflow","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-18T13:36:31.340Z","type":"visible_messages_captured","stageId":"evidence-workflow"}
+{"recordedAt":"2026-10-18T13:39:18.961Z","type":"test_recorded","stageId":"evidence-workflow","profile":"archive","exitCode":0}
+{"recordedAt":"2026-10-18T13:39:46.670Z","type":"test_recorded","stageId":"evidence-workflow","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-18T13:39:51.291Z","type":"test_recorded","stageId":"evidence-workflow","profile":"format","exitCode":0}

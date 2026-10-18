@@ -1,0 +1,3 @@
+#!/bin/sh
+# 提交成功后更新索引，不再自动提交，防止递归。
+exec node scripts/competition-evidence.mjs hook post-commit

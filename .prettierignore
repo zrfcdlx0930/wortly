@@ -5,3 +5,13 @@ playwright-report
 test-results
 docs/screenshots
 .impeccable
+docs/competition/prompt-history/**/original-prompt.txt
+docs/competition/prompt-history/**/visible-messages*
+docs/competition/prompt-history/**/integrity.json
+docs/competition/test-results
+docs/competition/events.jsonl
+docs/competition/stages.json
+docs/competition/prompt-history/**/*.integrity.json
+docs/competition/development-log.md
+docs/competition/git-milestones.md
+docs/competition/evidence-index.md

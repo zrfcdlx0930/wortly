@@ -87,6 +87,23 @@ npm run test:e2e
 
 线上需要 HTTPS；localhost / 127.0.0.1 可用于开发测试。当前未发布到远程站点。操作系统真实安装流程与 Safari / Firefox 的离线表现未验证，详见测试记录。
 
+## 十分钟复现路径
+
+前提：已经取得本仓库源码、安装 Node.js 24 和 Git，网络或 npm 缓存可用。在仓库根目录按顺序执行：
+
+1. 约 0–3 分钟：`npm ci`，按锁文件安装依赖；prepare 启用当前仓库的比赛证据钩子，已有自定义钩子时会停止而不覆盖。
+2. 约 3–5 分钟：`npm run dev`，打开终端 Local 地址，浏览三个主页面并从首页进入词卡演示。保持终端运行；检查完成后 Ctrl+C 停止。
+3. 约 5–8 分钟：`npm run typecheck`、`npm test`，核对实际结果。
+4. 约 8–10 分钟：`npm run build`、`npm run preview`，查看生产版本。`npm run evidence:doctor` 检查比赛材料引用和 Prompt 完整性。
+
+这是带前提的十分钟复现目标步骤，不是所有网络/新机器的耗时保证。首次安装操作系统工具或下载 Playwright 浏览器不计入；真实新电脑完整计时验收待执行。生产浏览器测试按前述 test:e2e 步骤另外执行。
+
+## 比赛证据默认流程
+
+后续开发默认遵守 [AGENTS.md](AGENTS.md)。[证据索引](docs/competition/evidence-index.md)关联原始 Prompt、可见消息、功能提交和实际测试输出；[操作说明](docs/competition/README.md)列出可执行命令及人工材料边界。
+
+每次提交后的钩子会更新归档索引，并产生待提交的派生文档；下一笔正常提交一并保存，不会为索引包含自身而无限提交。完整原始对话、至少两分钟真实 AI 协作录像及技术 PDF 的交付状态均明确列在索引中。GitHub/Gitee 发布须用户另行授权。
+
 ## 工程与协作记录
 
 - [架构决策](docs/architecture.md)

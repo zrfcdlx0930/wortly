@@ -1,0 +1,44 @@
+# 传智杯开发证据索引（自动生成）
+
+**完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
+
+当前阶段：01（比赛证据归档配置）；当前归档任务：evidence-workflow。
+
+## 比赛材料状态
+
+- 核心功能迭代候选：2/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 已确认完整原始 Prompt 链：0/至少 3 次。
+- Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
+- README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
+- 真实 AI 协作视频：待手动录制至少 2 分钟；文字日志不能代替录像。
+- 技术 PDF：待交付时编写，提纲见 delivery-checklist.md。
+
+## 阶段材料
+
+- **工程、设计系统、PWA 与词卡样板**： [Prompt](prompt-history/foundation/original-prompt.txt) · [工作摘要](prompt-history/foundation/work-summary.md) · [可见消息](prompt-history/foundation/visible-messages.md) · 待手动导出
+- **npm ci 锁文件缺失修复**： [Prompt](prompt-history/install-fix/original-prompt.txt) · [工作摘要](prompt-history/install-fix/work-summary.md) · [可见消息](prompt-history/install-fix/visible-messages.md) · 待手动导出
+- **未开始状态与桌面布局优化**： [Prompt](prompt-history/ui-optimization/original-prompt.txt) · [工作摘要](prompt-history/ui-optimization/work-summary.md) · [可见消息](prompt-history/ui-optimization/visible-messages.md) · 待手动导出
+- **比赛证据长期自动归档机制**： [Prompt](prompt-history/evidence-workflow/original-prompt.txt) · [工作摘要](prompt-history/evidence-workflow/work-summary.md) · [可见消息](prompt-history/evidence-workflow/visible-messages.md) · 待手动导出
+
+## 本机制实际捕获的测试
+
+- [archive](test-results/2026-10-18T09-29-31-216Z-archive.json)：退出码 1，2026-10-18T09:29:31.216Z，5413ms；[原始输出](test-results/2026-10-18T09-29-31-216Z-archive.log)
+- [archive](test-results/2026-10-18T13-20-37-348Z-archive.json)：退出码 0，2026-10-18T13:20:37.348Z，14596ms；[原始输出](test-results/2026-10-18T13-20-37-348Z-archive.log)
+- [lint](test-results/2026-10-18T13-23-31-097Z-lint.json)：退出码 1，2026-10-18T13:23:31.097Z，8390ms；[原始输出](test-results/2026-10-18T13-23-31-097Z-lint.log)
+- [archive](test-results/2026-10-18T13-35-16-502Z-archive.json)：退出码 0，2026-10-18T13:35:16.502Z，15041ms；[原始输出](test-results/2026-10-18T13-35-16-502Z-archive.log)
+- [lint](test-results/2026-10-18T13-36-05-812Z-lint.json)：退出码 0，2026-10-18T13:36:05.812Z，7529ms；[原始输出](test-results/2026-10-18T13-36-05-812Z-lint.log)
+- [typecheck](test-results/2026-10-18T13-36-15-111Z-typecheck.json)：退出码 0，2026-10-18T13:36:15.111Z，6556ms；[原始输出](test-results/2026-10-18T13-36-15-111Z-typecheck.log)
+- [format](test-results/2026-10-18T13-36-23-489Z-format.json)：退出码 0，2026-10-18T13:36:23.489Z，2424ms；[原始输出](test-results/2026-10-18T13-36-23-489Z-format.log)
+- [archive](test-results/2026-10-18T13-39-03-797Z-archive.json)：退出码 0，2026-10-18T13:39:03.797Z，15157ms；[原始输出](test-results/2026-10-18T13-39-03-797Z-archive.log)
+- [lint](test-results/2026-10-18T13-39-40-347Z-lint.json)：退出码 0，2026-10-18T13:39:40.347Z，6317ms；[原始输出](test-results/2026-10-18T13-39-40-347Z-lint.log)
+- [format](test-results/2026-10-18T13-39-48-897Z-format.json)：退出码 0，2026-10-18T13:39:48.897Z，2387ms；[原始输出](test-results/2026-10-18T13-39-48-897Z-format.log)
+
+## 快速入口
+
+- [Git 里程碑](git-milestones.md)
+- [开发日志](development-log.md)
+- [自动化操作与边界](README.md)
+- [对话来源核查](conversation-export-status.md)
+- [视频与技术 PDF 清单](delivery-checklist.md)
+
+提交后钩子会更新这些派生文件，形成待提交文档；下一次正常提交纳入。工具不会自动提交、回写历史或推送，避免自引用的无限归档提交。

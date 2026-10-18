@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "profile": "lint",
+  "stageId": "evidence-workflow",
+  "command": [
+    "npm",
+    "run",
+    "lint"
+  ],
+  "startedAt": "2026-10-18T13:23:31.097Z",
+  "endedAt": "2026-10-18T13:23:39.490Z",
+  "durationMs": 8390,
+  "head": "4538b25ff2ec8d83340fa10320b0c780d96af745",
+  "exitCode": 1,
+  "outputRedacted": true,
+  "log": "docs/competition/test-results/2026-10-18T13-23-31-097Z-lint.log"
+}

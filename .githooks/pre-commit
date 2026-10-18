@@ -1,0 +1,3 @@
+#!/bin/sh
+# 只检查当前仓库证据，不上传、不自动修改提交。
+exec node scripts/competition-evidence.mjs hook pre-commit

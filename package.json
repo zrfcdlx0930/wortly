@@ -18,7 +18,17 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test",
-    "icons": "node scripts/generate-icons.mjs"
+    "icons": "node scripts/generate-icons.mjs",
+    "prepare": "node scripts/competition-evidence.mjs install",
+    "evidence:status": "node scripts/competition-evidence.mjs status",
+    "evidence:begin": "node scripts/competition-evidence.mjs begin",
+    "evidence:followup": "node scripts/competition-evidence.mjs followup",
+    "evidence:messages": "node scripts/competition-evidence.mjs messages",
+    "evidence:sync": "node scripts/competition-evidence.mjs sync",
+    "evidence:doctor": "node scripts/competition-evidence.mjs doctor",
+    "evidence:install": "node scripts/competition-evidence.mjs install",
+    "evidence:run": "node scripts/competition-evidence.mjs run",
+    "evidence:test": "node --test scripts/competition-evidence.test.mjs"
   },
   "dependencies": {
     "@fontsource-variable/nunito-sans": "5.3.0",

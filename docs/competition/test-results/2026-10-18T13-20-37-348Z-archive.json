@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "profile": "archive",
+  "stageId": "evidence-workflow",
+  "command": [
+    "npm",
+    "run",
+    "evidence:test"
+  ],
+  "startedAt": "2026-10-18T13:20:37.348Z",
+  "endedAt": "2026-10-18T13:20:51.946Z",
+  "durationMs": 14596,
+  "head": "4538b25ff2ec8d83340fa10320b0c780d96af745",
+  "exitCode": 0,
+  "outputRedacted": false,
+  "log": "docs/competition/test-results/2026-10-18T13-20-37-348Z-archive.log"
+}
