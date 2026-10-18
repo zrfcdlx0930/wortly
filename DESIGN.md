@@ -1,0 +1,250 @@
+---
+name: Wortly
+description: 面向中文德语初学者的轻量学习应用，以温和的视觉支持每日一小步。
+colors:
+  brand: '#31b985'
+  canvas: '#f7f9f5'
+  surface: '#ffffff'
+  ink: '#25362f'
+  muted: '#64736b'
+  reward: '#f3b94f'
+  brand-deep: '#176a4c'
+  brand-soft: '#e5f5ec'
+  error: '#9c4032'
+  error-soft: '#fff0eb'
+  border: '#dfe6df'
+  primary-hover: '#43c491'
+  secondary: '#edf1eb'
+  secondary-hover: '#dfe8df'
+  disabled-bg: '#e9ede7'
+  disabled-text: '#66716a'
+  reward-soft: '#fbf1d9'
+  progress-track: '#d3e4d9'
+  demo-label-bg: '#f9edcf'
+  demo-label-text: '#69501d'
+typography:
+  headline:
+    fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
+    fontSize: 'clamp(25px, 4vw, 34px)'
+    fontWeight: 800
+    lineHeight: 1.35
+    letterSpacing: '-0.025em'
+  title:
+    fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
+    fontSize: '18px'
+    fontWeight: 800
+    lineHeight: 1.5
+  body:
+    fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
+    fontSize: '15px'
+    fontWeight: 400
+    lineHeight: 1.65
+  word:
+    fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
+    fontSize: 'clamp(42px, 8vw, 58px)'
+    fontWeight: 850
+    lineHeight: 1.35
+    letterSpacing: '-0.025em'
+  button:
+    fontFamily: "'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif"
+    fontSize: '15px'
+    fontWeight: 800
+    lineHeight: 1.4
+rounded:
+  card: '28px'
+  control: '14px'
+  nav: '22px'
+  nav-item: '15px'
+  compact-card: '18px'
+  grammar: '12px'
+  field: '10px'
+  demo-label: '5px'
+spacing:
+  inline: '10px'
+  compact-grid: '14px'
+  mobile-grid: '16px'
+  page-mobile: '22px'
+  grid: '24px'
+  page-desktop: '32px'
+components:
+  button-primary:
+    backgroundColor: '{colors.brand}'
+    textColor: '{colors.ink}'
+    typography: '{typography.button}'
+    rounded: '{rounded.control}'
+    padding: '12px 22px'
+  button-primary-hover:
+    backgroundColor: '{colors.primary-hover}'
+  button-secondary:
+    backgroundColor: '{colors.secondary}'
+    textColor: '{colors.ink}'
+    typography: '{typography.button}'
+    rounded: '{rounded.control}'
+    padding: '12px 22px'
+  button-secondary-hover:
+    backgroundColor: '{colors.secondary-hover}'
+  button-quiet:
+    backgroundColor: 'transparent'
+    textColor: '{colors.brand-deep}'
+    typography: '{typography.button}'
+    rounded: '{rounded.control}'
+    padding: '12px 22px'
+  button-quiet-hover:
+    backgroundColor: '{colors.brand-soft}'
+  button-disabled:
+    backgroundColor: '{colors.disabled-bg}'
+    textColor: '{colors.disabled-text}'
+  word-card:
+    backgroundColor: '{colors.surface}'
+    textColor: '{colors.ink}'
+    rounded: '{rounded.card}'
+    padding: '26px 30px 16px'
+  demo-label:
+    backgroundColor: '{colors.demo-label-bg}'
+    textColor: '{colors.demo-label-text}'
+    rounded: '{rounded.demo-label}'
+    padding: '2px 7px'
+  progress:
+    backgroundColor: '{colors.progress-track}'
+    rounded: '{rounded.grammar}'
+    height: '8px'
+  nav-item-active:
+    backgroundColor: '{colors.brand-soft}'
+    textColor: '{colors.brand-deep}'
+    rounded: '{rounded.nav-item}'
+  goal-select:
+    backgroundColor: '#f3f5ef'
+    textColor: '{colors.muted}'
+    rounded: '{rounded.field}'
+    padding: '12px 15px'
+  grammar-details:
+    backgroundColor: '#f3f6f0'
+    textColor: '{colors.ink}'
+    rounded: '{rounded.grammar}'
+    padding: '0 16px'
+---
+
+# Design System: Wortly
+
+## Overview
+
+**Creative North Star: "一个词，一小步。"**
+
+Wortly 用暖白画布、薄荷绿主操作和大圆角卡片，为中文母语的德语初学者提供轻松、清楚的学习界面。视觉围绕回想单词、查看释义、确认记忆与继续学习展开，保留适当留白，减少阅读和操作负担。
+
+轻游戏化来自连续学习的暖黄标记、明确的进度与鼓励式反馈。柔和阴影帮助区分可阅读的内容块与浮动导航；不使用吉祥物。中文解释与德语词形各有层级，操作和学习内容始终清晰可见。
+
+**Key Characteristics:**
+
+- 暖白与薄荷绿构成日常学习的主体，深绿承担辅助强调。
+- 大圆角、适当留白与柔和阴影形成温和的卡片界面。
+- 移动优先，兼顾中文解释和德语词形的可读性。
+- 演示标记、禁用状态和文字反馈让当前能力边界可见。
+
+本文件记录阶段 01 已有实现。来源为 `src/styles/tokens.css`、`src/styles/app.css`、`src/styles/fonts.css` 及现有组件；frontmatter 是可读取的设计值，扩展信息放在 `.impeccable/design.json`。未建立独立的色阶体系，不将展示用推导色当作已实现规范。
+
+## Colors
+
+整体以低对比的浅色表面承托清晰的深色文字，薄荷绿指向下一步，暖黄色表达积累。
+
+### Primary
+
+- **薄荷绿（brand）**：主要学习按钮与完成标记的品牌色。
+- **深绿（brand-deep）**：辅助链接、图标、词卡冠词、进度填充及键盘焦点。
+- **浅薄荷（brand-soft）**：今日任务、已选导航、安静按钮悬停和完成提示底色。
+
+### Secondary
+
+- **暖黄（reward）与浅暖黄（reward-soft）**：连续学习的已完成日期与承载区域，用于轻量鼓励。
+- **温和错误色（error / error-soft）**：未记住词汇时的反馈文字和背景，必须同时显示解释文字。
+
+### Neutral
+
+- **暖白（canvas）与纯白（surface）**：页面画布与卡片表面。
+- **深墨绿（ink）与灰绿（muted）**：正文、主按钮文字与次要说明。
+- **淡灰绿（border）**：设置分组、词库底部信息和记录说明的细分隔线。
+- 按钮悬停、禁用、演示标签和进度轨道使用 frontmatter 中的对应状态值。
+
+主按钮保持薄荷绿底配深墨绿字；当前组合的既有验证对比度约为 5.10:1，不替换为白字。
+
+## Typography
+
+拉丁字符使用自托管的 **Nunito Sans Variable**，只加载 Latin 与 Latin Ext 两个字符集，字重文件支持 200–1000，采用 `font-display: swap`。中文依次回退到 PingFang SC、Microsoft YaHei、系统无衬线字体，不依赖在线字体服务。
+
+- **页面标题（headline）**：流式字号与紧凑字距，控制中文标题在窄屏上的换行。
+- **区域标题（title）**：用于任务、复习、记录与设置区域，保持明显但不过大的层级。
+- **正文（body）**：中文解释采用舒展行高；常见辅助说明使用 12–13px。
+- **德语词形（word）**：词卡中心的大字号标题，冠词单列在上，德语内容标记 `lang="de"`。长词允许换行，避免横向溢出。
+- **按钮（button）**：较粗字重，强调操作名称。移动端极窄答题按钮缩为 14px。
+
+今日任务数量使用 62px / 850，手机为 52px；记录统计使用 46px / 850，手机为 38px。进度数值使用等宽数字；这些数字强调仅用于对应统计区域，不替代正文层级。
+
+## Layout
+
+页面最小宽度为 320px。页头和主体最大宽度均为 1048px，桌面水平内边距为 32px；640px 及以下改为 22px，360px 及以下改为 16px。桌面页头高 96px，手机高 80px。主体底部预留导航空间，词卡演示采用独立的 640px 最大宽度并隐藏主导航。
+
+首页桌面为 1.15:1 双列：左侧今日任务，右侧复习与连续学习上下排列，列间距为 24px。640px 及以下变为单列，卡片间距为 16px。首页主题入口由三列变单列。词库默认四列，900px 及以下两列，360px 及以下一列。记录页的两项统计仍保持两列。
+
+底部主导航在桌面与手机均保留，宽度为 `min(440px, calc(100% - 32px))`；桌面距底部 20px，手机为 12px，底内边距考虑安全区域。设置行在手机上将状态标签移到说明列下方。答题按钮保持双列，极窄屏缩减间距与内边距。
+
+## Elevation & Depth
+
+色面划分与柔和阴影共同构成层级。今日任务和连续学习主要依靠浅色块分区，白色复习卡、主题卡、词卡和设置面板使用低强度阴影；悬浮导航和离线提示使用更明显的阴影与堆叠层级。
+
+- **内容卡片**：`0 8px 28px rgb(37 54 47 / 5%)`。
+- **底部导航**：`0 5px 35px rgb(37 54 47 / 12%)`，层级为 10。
+- **离线提示**：`0 6px 38px rgb(37 54 47 / 18%)`，层级为 20。
+
+## Shapes
+
+主体卡片使用圆润的大角；控制项比内容容器更紧凑。基础卡片圆角为 `card`，按钮为 `control`；主题卡与导航容器使用 22px，紧凑主题入口与反馈框使用 18px。手机主题卡使用 20px。进度轨道、语法说明、字段与小标签分别采用对应的较小圆角。
+
+每日完成点和完成页标记为圆形；图标采用现有 Phosphor 图形，与文字共同表达操作或状态。边框只在字段和需要分组的信息处出现，不给所有卡片统一添加边框。
+
+## Components
+
+### Buttons
+
+按钮默认最小高度为 48px，水平图标与文字间距为 10px。主按钮使用薄荷绿与深墨绿，次按钮使用灰绿底，安静按钮使用透明底与深绿字。悬停分别切换对应背景色；禁用状态使用专门的灰绿配色与不可操作光标。
+
+按下时下移 2px 并缩放至 0.98。标准过渡为 180ms，位移采用 `cubic-bezier(0.16, 1, 0.3, 1)`。键盘焦点统一为深绿 3px 外轮廓，偏移 4px。动作使用原生 `button`，页面跳转使用链接；图标不能替代可读名称。
+
+### Cards / Containers
+
+白色卡片承载复习、词库、记录说明、设置与词卡；任务和连续天数以对应浅色背景区分。具体容器内边距依用途变化，维持现有响应式值。词卡桌面为 `26px 30px 16px`，手机为 `22px 22px 12px`。
+
+### Labels / Progress
+
+演示标签为浅暖黄底深棕字，不可省略其演示含义。进度条高 8px，以深绿填充浅绿轨道，宽度过渡为 300ms；使用带名称和当前值的 `progressbar` 语义，数值限制在有效范围内。
+
+### Inputs / Fields
+
+现有设置只包含禁用的每日目标选择框、禁用复选框及备份按钮。选择框为浅灰绿底、细边框和较小圆角，并有可关联的可见标签与说明。未实现状态明确标为“尚未实现”，不要由外观推断其能够保存。
+
+### Navigation
+
+主导航包含学习、主题词库、学习记录三项，图标上、文字下。未选项为灰绿文字，悬停显示浅底；当前项使用浅薄荷底、深绿字与粗体。设置入口在页头。路由切换将焦点交给主内容，键盘可通过跳转链接直接进入主体。
+
+### Word Card / Feedback / Details
+
+词卡以冠词和德语词形为中心，翻卡按钮显示或收起中文释义、复数、双语例句与基础语法。语法使用原生 `details` / `summary`，支持键盘展开。翻卡前答题按钮禁用，翻卡后可选择记住与未记住；反馈同时包含颜色、图标和文字，并使用状态播报。演示结束提供重新体验与返回入口。
+
+翻卡与完成提示采用 200ms 的轻微渐入上移；语法正文为 180ms。支持尺寸插值的浏览器对展开高度使用渐变，不支持时保留原生展开行为。系统启用减少动效时，所有元素、伪元素与 details 内容禁用动画及过渡，按钮按压变形也关闭。
+
+## Do's and Don'ts
+
+### Do:
+
+- **Do** 保留暖白、薄荷绿、大圆角、适当留白和柔和阴影的既有组合。
+- **Do** 让德语词形、中文解释、主要操作和状态反馈各有明确层级。
+- **Do** 保留可见键盘焦点、原生按钮与展开语义，并尊重减少动效偏好。
+- **Do** 在演示数据、词卡样板和未实现设置旁明确显示当前状态。
+- **Do** 按现有断点适配到 320px，避免长德语词和固定导航遮挡内容。
+
+### Don't:
+
+- **Don't** 添加吉祥物或借用他人受保护品牌资产。
+- **Don't** 将薄荷绿主按钮的深色文字替换为白色。
+- **Don't** 仅靠颜色表达答题反馈、选中状态或操作意义。
+- **Don't** 将演示统计、待开放词库和禁用设置包装成已接入的正式功能。
+- **Don't** 增加当前实现中不存在的色阶、排版比例或组件约束并称其为既有规范。

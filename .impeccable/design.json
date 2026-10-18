@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-18T08:10:49Z",
+  "title": "Design System: Wortly",
+  "extensions": {
+    "shadows": [
+      { "name": "card", "value": "0 8px 28px rgb(37 54 47 / 5%)", "purpose": "内容卡片的柔和层级" },
+      { "name": "navigation", "value": "0 5px 35px rgb(37 54 47 / 12%)", "purpose": "固定底部导航" },
+      { "name": "notice", "value": "0 6px 38px rgb(37 54 47 / 18%)", "purpose": "离线与版本更新提示" }
+    ],
+    "motion": [
+      { "name": "duration", "value": "180ms", "purpose": "按钮和展开反馈" },
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "标准状态过渡" },
+      { "name": "progress", "value": "300ms", "purpose": "进度条宽度变化；减少动效时关闭" }
+    ],
+    "breakpoints": [
+      { "name": "narrow", "value": "360px" },
+      { "name": "mobile", "value": "640px" },
+      { "name": "compact", "value": "900px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "主要按钮",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "薄荷绿底与深色文字，用于继续学习等主要操作。",
+      "html": "<button class=\"ds-primary\">继续学习</button>",
+      "css": ".ds-primary { background: var(--color-brand, #31b985); color: var(--color-ink, #25362f); border: 0; border-radius: var(--radius-control, 14px); padding: 12px 22px; min-height: 48px; font: 800 15px/1.4 var(--font-sans, sans-serif); cursor: pointer; transition: transform 180ms cubic-bezier(0.16,1,0.3,1), background-color 180ms; } .ds-primary:hover:not(:disabled) { background: #43c491; } .ds-primary:active:not(:disabled) { transform: translateY(2px) scale(.98); } .ds-primary:focus-visible { outline: 3px solid var(--focus, #176a4c); outline-offset: 4px; } .ds-primary:disabled { background: #e9ede7; color: #66716a; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-primary { transition: none; } .ds-primary:active:not(:disabled) { transform: none; } }"
+    },
+    {
+      "name": "次要按钮",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "灰绿底，用于辅助操作。",
+      "html": "<button class=\"ds-secondary\">知道了</button>",
+      "css": ".ds-secondary { background: #edf1eb; color: var(--color-ink, #25362f); border: 0; border-radius: var(--radius-control, 14px); padding: 12px 22px; min-height: 48px; font: 800 15px/1.4 var(--font-sans, sans-serif); cursor: pointer; transition: transform 180ms, background-color 180ms; } .ds-secondary:hover:not(:disabled) { background: #dfe8df; } .ds-secondary:focus-visible { outline: 3px solid var(--focus, #176a4c); outline-offset: 4px; } .ds-secondary:active:not(:disabled) { transform: translateY(2px) scale(.98); } .ds-secondary:disabled { background: #e9ede7; color: #66716a; cursor: not-allowed; } @media (prefers-reduced-motion: reduce) { .ds-secondary { transition: none; } .ds-secondary:active:not(:disabled) { transform: none; } }"
+    },
+    {
+      "name": "安静按钮",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "透明底与深绿字，用于词卡翻面。",
+      "html": "<button class=\"ds-quiet\">翻卡查看释义</button>",
+      "css": ".ds-quiet { background: transparent; color: var(--color-brand-deep, #176a4c); border: 0; border-radius: var(--radius-control, 14px); padding: 12px 22px; min-height: 48px; font: 800 15px/1.4 var(--font-sans, sans-serif); cursor: pointer; transition: transform 180ms, background-color 180ms; } .ds-quiet:hover { background: var(--color-brand-soft, #e5f5ec); } .ds-quiet:focus-visible { outline: 3px solid var(--focus, #176a4c); outline-offset: 4px; } .ds-quiet:active { transform: translateY(2px) scale(.98); } @media (prefers-reduced-motion: reduce) { .ds-quiet { transition: none; } .ds-quiet:active { transform: none; } }"
+    },
+    {
+      "name": "演示标签",
+      "kind": "chip",
+      "refersTo": "demo-label",
+      "description": "显示当前内容属于演示。",
+      "html": "<span class=\"ds-demo\">演示</span>",
+      "css": ".ds-demo { display: inline-block; background: #f9edcf; color: #69501d; border-radius: 5px; padding: 2px 7px; font: 800 12px/1.65 var(--font-sans, sans-serif); }"
+    },
+    {
+      "name": "词卡容器",
+      "kind": "card",
+      "refersTo": "word-card",
+      "description": "示例词形与释义的白色容器。",
+      "html": "<article class=\"ds-card\"><span class=\"ds-article\" lang=\"de\">der</span><h2 class=\"ds-word\" lang=\"de\">Apfel</h2><p class=\"ds-meaning\">苹果 · 示例内容</p></article>",
+      "css": ".ds-card { background: var(--color-surface, #fff); color: var(--color-ink, #25362f); border-radius: var(--radius-card, 28px); padding: 26px 30px 16px; box-shadow: var(--shadow-card, 0 8px 28px rgb(37 54 47 / 5%)); text-align: center; font-family: var(--font-sans, sans-serif); } .ds-article { color: var(--color-brand-deep, #176a4c); font-size: 23px; font-weight: 700; } .ds-word { margin: 0; font-size: clamp(42px,8vw,58px); font-weight: 850; line-height: 1.35; letter-spacing: -.025em; overflow-wrap: anywhere; } .ds-meaning { margin: 9px 0; font-size: 15px; }"
+    },
+    {
+      "name": "每日目标占位",
+      "kind": "input",
+      "refersTo": "goal-select",
+      "description": "阶段 01 的禁用设置，不保存数据。",
+      "html": "<label class=\"ds-label\" for=\"ds-goal\">每日新词</label><select class=\"ds-select\" id=\"ds-goal\" disabled><option>5 个词 / 天（示例）</option></select>",
+      "css": ".ds-label { display: block; margin-bottom: 8px; color: var(--color-ink, #25362f); font: 13px var(--font-sans, sans-serif); } .ds-select { background: #f3f5ef; color: var(--color-muted, #64736b); padding: 12px 15px; border: 1px solid #d7dfd4; border-radius: 10px; max-width: 100%; font: 15px var(--font-sans, sans-serif); } .ds-select:disabled { cursor: not-allowed; } .ds-select:focus-visible { outline: 3px solid var(--focus, #176a4c); outline-offset: 4px; }"
+    },
+    {
+      "name": "底部导航",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "学习、主题词库、学习记录三个入口；此文档预览只示范文字状态。",
+      "html": "<nav class=\"ds-nav\" aria-label=\"主导航样式预览\"><a class=\"ds-item ds-active\" aria-current=\"page\" href=\"#/\">学习</a><a class=\"ds-item\" href=\"#/library\">主题词库</a><a class=\"ds-item\" href=\"#/records\">学习记录</a></nav>",
+      "css": ".ds-nav { display: grid; grid-template-columns: repeat(3,1fr); gap: 6px; max-width: 440px; padding: 8px; border-radius: 22px; background: #fff; box-shadow: 0 5px 35px rgb(37 54 47 / 12%); font-family: var(--font-sans, sans-serif); } .ds-item { display: grid; place-items: center; min-height: 56px; border-radius: 15px; color: var(--color-muted, #64736b); font-size: 12px; text-decoration: none; } .ds-item:hover { background: #f3f6f0; } .ds-item.ds-active { background: var(--color-brand-soft, #e5f5ec); color: var(--color-brand-deep, #176a4c); font-weight: 800; } .ds-item:focus-visible { outline: 3px solid var(--focus, #176a4c); outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "一个词，一小步。",
+    "overview": "Wortly 用暖白画布、薄荷绿主操作和大圆角卡片，为中文母语的德语初学者提供轻松、清楚的学习界面。视觉围绕回想单词、查看释义、确认记忆与继续学习展开，保留适当留白，减少阅读和操作负担。\n\n轻游戏化来自连续学习的暖黄标记、明确的进度与鼓励式反馈。柔和阴影帮助区分可阅读的内容块与浮动导航；不使用吉祥物。中文解释与德语词形各有层级，操作和学习内容始终清晰可见。",
+    "keyCharacteristics": [
+      "暖白与薄荷绿构成日常学习的主体，深绿承担辅助强调。",
+      "大圆角、适当留白与柔和阴影形成温和的卡片界面。",
+      "移动优先，兼顾中文解释和德语词形的可读性。",
+      "演示标记、禁用状态和文字反馈让当前能力边界可见。"
+    ],
+    "rules": [],
+    "dos": [
+      "Do 保留暖白、薄荷绿、大圆角、适当留白和柔和阴影的既有组合。",
+      "Do 让德语词形、中文解释、主要操作和状态反馈各有明确层级。",
+      "Do 保留可见键盘焦点、原生按钮与展开语义，并尊重减少动效偏好。",
+      "Do 在演示数据、词卡样板和未实现设置旁明确显示当前状态。",
+      "Do 按现有断点适配到 320px，避免长德语词和固定导航遮挡内容。"
+    ],
+    "donts": [
+      "Don't 添加吉祥物或借用他人受保护品牌资产。",
+      "Don't 将薄荷绿主按钮的深色文字替换为白色。",
+      "Don't 仅靠颜色表达答题反馈、选中状态或操作意义。",
+      "Don't 将演示统计、待开放词库和禁用设置包装成已接入的正式功能。",
+      "Don't 增加当前实现中不存在的色阶、排版比例或组件约束并称其为既有规范。"
+    ]
+  }
+}

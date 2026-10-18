@@ -1,0 +1,95 @@
+# Wortly
+
+面向中文母语德语初学者的词汇学习 PWA。移动端优先，免费、无需注册、本地优先。
+
+当前版本是 **V1.0 阶段 01 工程与交互样板**，不是已完成的正式学习产品。所有统计、词卡与进度均为明确标记的演示内容。
+
+## 环境与启动
+
+建议使用 Node.js 24 LTS，最低 22.12，配套 npm。当前在 Windows 原生环境开发与验证，不需要 WSL。
+
+在 PowerShell 中进入项目目录：
+
+```powershell
+cd "C:\Users\lzr13\Documents\ChatGPT\传智杯比赛"
+npm ci
+npm run dev
+```
+
+打开终端输出的本地地址，默认是 `http://127.0.0.1:5173`。如果默认端口被占用，Vite 会提示实际端口。停止服务用 `Ctrl+C`。
+
+`npm ci` 按锁文件安装，不会自行升级版本。网络连接官方 npm 源不稳定时，可以仅对本次命令使用镜像：
+
+```powershell
+npm ci --registry=https://registry.npmmirror.com
+```
+
+## 常用命令
+
+| 命令                   | 用途                                 |
+| ---------------------- | ------------------------------------ |
+| `npm run dev`          | 开发服务器，修改后自动更新           |
+| `npm run typecheck`    | TypeScript 严格类型检查              |
+| `npm run lint`         | ESLint，警告也算失败                 |
+| `npm run format`       | 用 Prettier 格式化                   |
+| `npm run format:check` | 只检查格式                           |
+| `npm test`             | 运行单元与组件交互测试               |
+| `npm run test:watch`   | 开发时持续运行单元测试               |
+| `npm run check`        | 类型、代码、格式、单元测试           |
+| `npm run build`        | 类型检查并生成 `dist/` 生产文件      |
+| `npm run preview`      | 预览生产构建，默认端口 4173          |
+| `npm run test:e2e`     | 针对生产构建运行 Chromium 浏览器测试 |
+| `npm run icons`        | 从原创 SVG 重新生成 PWA 图标         |
+
+第一次运行浏览器测试，先安装浏览器并构建：
+
+```powershell
+npx playwright install chromium
+npm run build
+npm run test:e2e
+```
+
+测试会自动启动 4173 端口的预览服务；如果该端口已有其他项目，请先停止它。真实页面截图写入 `docs/screenshots/`，失败跟踪写入被 Git 忽略的 `test-results/`。
+
+## 当前可以体验什么
+
+- 学习首页：今日新词、待复习、连续天数、主题入口和词卡演示入口。
+- 主题词库：8 个主题、德语名称、说明与进度占位。
+- 学习记录：演示学习总数、复习总数和薄弱维度。
+- 设置：每日目标、备份、发音的禁用占位与功能边界。
+- 三词样板：`der Apfel`、`das Buch`、`die Straße`，翻卡、释义、复数、例句、语法、正误反馈、进度和完成样板。
+- 统一视觉令牌、原创应用图标、底部导航、减少动效、键盘焦点与可访问名称。
+- 生产构建的 Manifest、Service Worker 与静态预缓存。
+
+主导航路由为 `/#/`、`/#/library`、`/#/records`；设置为 `/#/settings`，独立词卡样板为 `/#/demo`。
+
+词卡数据仅为交互示例，不是正式核对词库。演示结果只在内存中，离开或刷新即重置，不计入任何统计。主题页不伪装成可学习的正式词库。
+
+## 尚未实现
+
+正式 80 词词库、真实每日学习计划、FSRS、薄弱维度训练、IndexedDB 学习记录、JSON 导入导出、发音、AI 错因解释。没有聊天、登录、云数据库、排行榜、社交或支付功能。
+
+## PWA 离线边界
+
+1. `npm run build` 后运行 `npm run preview`。
+2. 联网访问页面，等待“页面已缓存”提示出现。开发服务器不启用 Service Worker。
+3. 缓存完成后关闭网络，再刷新应用，可以打开页面和操作词卡样板。
+4. 在支持安装的浏览器菜单中选择安装应用；iOS Safari 使用“添加到主屏幕”。安装体验因浏览器而异。
+
+缓存的是当前版本 HTML、JS、CSS、自托管字体与图标。首次从未联网访问、浏览器清理或回收缓存后，无法保证离线打开。发音和 AI 不承诺离线可用。应用更新时会提示，点击更新会重载页面并重置正在进行的演示。
+
+线上需要 HTTPS；localhost / 127.0.0.1 可用于开发测试。当前未发布到远程站点。操作系统真实安装流程与 Safari / Firefox 的离线表现未验证，详见测试记录。
+
+## 工程与协作记录
+
+- [架构决策](docs/architecture.md)
+- [本阶段完整文件清单](docs/file-map.md)
+- [产品约束](PRODUCT.md)
+- [设计系统](DESIGN.md)
+- [真实开发过程](docs/development-log.md)
+- [视觉资产来源与许可](docs/assets.md)
+- [实际测试结果](docs/test-results.md)
+
+直接依赖使用精确版本，间接依赖由 `package-lock.json` 锁定。修改依赖后应重新运行检查、构建和浏览器测试。不要将密钥、`.env`、账号配置或 `node_modules` 提交到 Git。
+
+本阶段代码与文档由 Codex 按用户任务书协作完成。Git 仅保留本地真实提交，没有伪造历史，也没有推送远程。
