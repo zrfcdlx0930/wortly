@@ -18,6 +18,13 @@ npm run dev
 
 打开终端输出的本地地址，默认是 `http://127.0.0.1:5173`。如果默认端口被占用，Vite 会提示实际端口。停止服务用 `Ctrl+C`。
 
+本机已经安装好依赖时，平时打开项目只需运行 `npm run dev`，不需要每次执行 `npm ci`。`npm ci` 用于第一次安装或需要按锁文件重新安装依赖时；重新安装前先停止开发服务。
+
+- `VITE ... ready`：启动成功，打开下面 `Local` 显示的地址。
+- `Port 5173 is in use, trying another one...`：5173 已被其他服务占用，Vite 自动使用下一个端口，例如 5174，按实际地址访问即可。
+- `Re-optimizing dependencies` / `bundling dependencies`：正常整理依赖的提示。
+- `npm error`：命令失败，应查看输出上部的第一条具体原因，而不只看末尾的命令帮助。
+
 `npm ci` 按锁文件安装，不会自行升级版本。网络连接官方 npm 源不稳定时，可以仅对本次命令使用镜像：
 
 ```powershell
