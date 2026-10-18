@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "01（比赛证据归档配置）",
-  "currentStage": "evidence-workflow",
+  "currentPhase": "02",
+  "currentStage": "phase02-lexicon",
   "stages": [
     {
       "id": "foundation",
@@ -95,6 +95,42 @@
         "docs/competition/test-results/2026-10-18T13-48-39-457Z-archive.json",
         "docs/competition/test-results/2026-10-18T13-52-08-104Z-lint.json",
         "docs/competition/test-results/2026-10-18T13-52-16-267Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase02-lexicon",
+      "phase": "02",
+      "title": "真实德语词库架构与分层词卡系统",
+      "module": "词库Schema/候选内容/词卡/主题浏览",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/",
+        "e2e/",
+        "scripts/",
+        "docs/",
+        "package.json",
+        "package-lock.json",
+        "AGENTS.md",
+        "README.md",
+        "PRODUCT.md",
+        "DESIGN.md",
+        ".impeccable/design.json",
+        ".prettierignore",
+        ".gitattributes"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase02-lexicon/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-18T14-19-41-148Z-unit.json",
+        "docs/competition/test-results/2026-10-18T14-19-54-812Z-archive.json",
+        "docs/competition/test-results/2026-10-18T14-21-54-675Z-typecheck.json",
+        "docs/competition/test-results/2026-10-18T14-22-05-750Z-lint.json",
+        "docs/competition/test-results/2026-10-18T14-23-18-983Z-archive.json",
+        "docs/competition/test-results/2026-10-18T14-24-35-850Z-typecheck.json",
+        "docs/competition/test-results/2026-10-18T14-24-47-202Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

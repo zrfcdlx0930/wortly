@@ -32,7 +32,15 @@
 - [实际工作摘要](prompt-history/evidence-workflow/work-summary.md)
 - [原始 Prompt](prompt-history/evidence-workflow/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：abb93ea。
+- 已关联提交：abb93ea、642facc。
+
+## phase02-lexicon · 真实德语词库架构与分层词卡系统
+
+- 阶段：02；模块：词库Schema/候选内容/词卡/主题浏览。
+- [实际工作摘要](prompt-history/phase02-lexicon/work-summary.md)
+- [原始 Prompt](prompt-history/phase02-lexicon/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -53,3 +61,12 @@
 - 2026-10-18T13:48:54.577Z · test_recorded · evidence-workflow
 - 2026-10-18T13:52:14.538Z · test_recorded · evidence-workflow
 - 2026-10-18T13:52:18.682Z · test_recorded · evidence-workflow
+- 2026-10-18T13:53:50.550Z · git_commit · evidence-workflow · 642facc22c3ccae412677e30c6b12ac2973a19a5
+- 2026-10-18T14:14:09.264Z · stage_started · phase02-lexicon
+- 2026-10-18T14:19:52.393Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:20:20.229Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:22:02.276Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:22:14.741Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:23:48.229Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:24:43.002Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:24:56.193Z · test_recorded · phase02-lexicon

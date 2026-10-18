@@ -24,6 +24,7 @@ export const profiles = {
   build: ['run', 'build'],
   e2e: ['run', 'test:e2e'],
   format: ['run', 'format:check'],
+  lexicon: ['run', 'lexicon:validate'],
 }
 const read = (file) => readFileSync(file, 'utf8')
 const json = (file) => JSON.parse(read(file))
@@ -341,6 +342,9 @@ function commitRows(root) {
         hash,
         committedAt,
         subject: redact(subject.join('\t'), root),
+        checkpointStageId: git(root, ['show', '-s', '--format=%B', hash]).match(
+          /^Evidence-Checkpoint: ([a-z0-9][a-z0-9-]{0,79})$/m,
+        )?.[1],
         files: git(root, [
           'diff-tree',
           '--root',
@@ -383,11 +387,14 @@ export function sourceSnapshot(root) {
     })
 }
 
-export function sync(root) {
+export function sync(root, { force = false } = {}) {
   const cfg = config(root)
+  const frozen = checkpointInfo(root, git(root, ['rev-parse', 'HEAD']))
+  if (!force && frozen?.stageId === cfg.currentStage) return
   const journal = events(root)
   const rows = commitRows(root)
   const stageFor = (row) =>
+    cfg.stages.find((stage) => stage.id === row.checkpointStageId) ??
     cfg.stages.find((stage) =>
       stage.commits.some((prefix) => row.hash.startsWith(prefix)),
     ) ??
@@ -439,7 +446,7 @@ export function sync(root) {
   const core = cfg.stages.filter((stage) => stage.coreIteration).length
   const index =
     '# 传智杯开发证据索引（自动生成）\n\n**完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。\n\n' +
-    `当前阶段：${cfg.currentPhase}；当前归档任务：${cfg.currentStage}。\n\n最新已识别提交：${rows.at(-1)?.hash ?? '尚无提交'}。\n\n` +
+    `当前阶段：${cfg.currentPhase}；当前归档任务：${cfg.currentStage}。\n\n索引覆盖的内容提交：${rows.at(-1)?.hash ?? '尚无提交'}。阶段文档检查点自身由Git历史识别，不自引用。\n\n` +
     '## 比赛材料状态\n\n' +
     `- 核心功能迭代候选：${core}/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。\n- 已确认完整原始 Prompt 链：${cfg.stages.filter((stage) => stage.coreIteration && stage.fullTranscript === '已人工核对完整').length}/至少 3 次。\n` +
     '- Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。\n- README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。\n- 真实 AI 协作视频：待手动录制至少 2 分钟；文字日志不能代替录像。\n- 技术 PDF：待交付时编写，提纲见 delivery-checklist.md。\n\n## 阶段材料\n\n' +
@@ -543,6 +550,7 @@ export function preCommit(root) {
 
 export function postCommit(root) {
   const hash = git(root, ['rev-parse', 'HEAD'])
+  if (checkpointInfo(root, hash)) return { hash, checkpoint: true }
   if (
     !events(root).some(
       (item) => item.type === 'git_commit' && item.hash === hash,
@@ -555,6 +563,94 @@ export function postCommit(root) {
     })
   sync(root)
   return { hash }
+}
+
+const documentationPath = (file) =>
+  file.startsWith('docs/') ||
+  ['README.md', 'PRODUCT.md', 'DESIGN.md', '.impeccable/design.json'].includes(
+    file,
+  )
+
+function checkpointInfo(root, hash) {
+  const stageId = git(root, ['show', '-s', '--format=%B', hash]).match(
+    /^Evidence-Checkpoint: ([a-z0-9][a-z0-9-]{0,79})$/m,
+  )?.[1]
+  if (!stageId) return null
+  const file = `${archivePath}/checkpoints/${stageId}.json`
+  const manifest = JSON.parse(git(root, ['show', `${hash}:${file}`]))
+  const changed = git(root, [
+    'diff-tree',
+    '--no-commit-id',
+    '--name-only',
+    '-r',
+    hash,
+  ])
+    .split('\n')
+    .filter(Boolean)
+  if (
+    manifest.stageId !== stageId ||
+    manifest.contentHead !== git(root, ['rev-parse', `${hash}^`]) ||
+    !changed.every(documentationPath)
+  )
+    throw new Error('证据检查点必须只提交文档，且对应上一笔真实内容提交')
+  for (const item of manifest.evidenceFiles) {
+    if (
+      !documentationPath(item.file) ||
+      git(root, ['rev-parse', `${hash}:${item.file}`]) !== item.gitBlobOid
+    )
+      throw new Error(
+        '检查点证据遗漏或已变更，请重新同步并以新提交修复，不重写历史',
+      )
+  }
+  return manifest
+}
+
+export function checkpoint(root) {
+  const cfg = doctor(root)
+  const pending = [
+    ...new Set(
+      [
+        ...git(root, ['diff', '--name-only']).split('\n'),
+        ...git(root, ['diff', '--cached', '--name-only']).split('\n'),
+        ...git(root, ['ls-files', '--others', '--exclude-standard']).split(
+          '\n',
+        ),
+      ].filter(Boolean),
+    ),
+  ]
+  if (!pending.every(documentationPath))
+    throw new Error('仍有代码或配置未提交，不能生成阶段证据检查点')
+  sync(root, { force: true })
+  const evidenceFiles = filesUnder(path.join(root, archivePath))
+    .filter((file) => !file.includes(`${path.sep}checkpoints${path.sep}`))
+    .map((file) => ({
+      file: path.relative(root, file).replaceAll('\\', '/'),
+      sha256: digest(readFileSync(file)),
+      gitBlobOid: git(root, [
+        'hash-object',
+        `--path=${path.relative(root, file).replaceAll('\\', '/')}`,
+        file,
+      ]),
+    }))
+  write(
+    root,
+    `${archivePath}/checkpoints/${cfg.currentStage}.json`,
+    JSON.stringify(
+      {
+        schemaVersion: 1,
+        stageId: cfg.currentStage,
+        capturedAt: now(),
+        contentHead: git(root, ['rev-parse', 'HEAD']),
+        evidenceFiles,
+        note: '索引覆盖至真实内容提交；检查点自身哈希由Git保存，不递归生成自引用索引。',
+      },
+      null,
+      2,
+    ) + '\n',
+  )
+  console.log(
+    `检查点已生成。仅提交归档/文档，并在提交消息末段附加 Evidence-Checkpoint: ${cfg.currentStage}；工具不自动提交。`,
+  )
 }
 
 export async function run(root, profile) {
@@ -647,6 +743,7 @@ async function main() {
   else if (command === 'followup') followup(root, options(args).promptFile)
   else if (command === 'messages') importVisible(root, options(args).input)
   else if (command === 'sync') sync(root)
+  else if (command === 'checkpoint') checkpoint(root)
   else if (command === 'doctor') {
     doctor(root)
     console.log('比赛归档检查通过；完整原始对话和录像状态请查看证据索引。')
@@ -668,9 +765,11 @@ async function main() {
     process.exitCode = await run(root, options(args).profile)
   else if (command === 'hook' && args[0] === 'pre-commit') preCommit(root)
   else if (command === 'hook' && args[0] === 'post-commit') {
-    postCommit(root)
+    const result = postCommit(root)
     console.log(
-      '比赛索引已自动更新；派生文档请在下一次正常提交纳入，不要递归提交。',
+      result.checkpoint
+        ? '阶段证据检查点已验证，保留完整冻结快照，无需递归提交。'
+        : '比赛索引已自动更新；阶段结束用证据检查点闭环，不递归提交。',
     )
   } else
     throw new Error(

@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：01（比赛证据归档配置）；当前归档任务：evidence-workflow。
+当前阶段：02；当前归档任务：phase02-lexicon。
 
-最新已识别提交：abb93ea56cc2d70bddd8edc665b90150672c0bea。
+索引覆盖的内容提交：642facc22c3ccae412677e30c6b12ac2973a19a5。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -21,6 +21,7 @@
 - **npm ci 锁文件缺失修复**： [Prompt](prompt-history/install-fix/original-prompt.txt) · [工作摘要](prompt-history/install-fix/work-summary.md) · [可见消息](prompt-history/install-fix/visible-messages.md) · 待手动导出
 - **未开始状态与桌面布局优化**： [Prompt](prompt-history/ui-optimization/original-prompt.txt) · [工作摘要](prompt-history/ui-optimization/work-summary.md) · [可见消息](prompt-history/ui-optimization/visible-messages.md) · 待手动导出
 - **比赛证据长期自动归档机制**： [Prompt](prompt-history/evidence-workflow/original-prompt.txt) · [工作摘要](prompt-history/evidence-workflow/work-summary.md) · [可见消息](prompt-history/evidence-workflow/visible-messages.md) · 待手动导出
+- **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -37,6 +38,13 @@
 - [archive](test-results/2026-10-18T13-48-39-457Z-archive.json)：退出码 0，2026-10-18T13:48:39.457Z，15115ms；[原始输出](test-results/2026-10-18T13-48-39-457Z-archive.log)
 - [lint](test-results/2026-10-18T13-52-08-104Z-lint.json)：退出码 0，2026-10-18T13:52:08.104Z，6424ms；[原始输出](test-results/2026-10-18T13-52-08-104Z-lint.log)
 - [format](test-results/2026-10-18T13-52-16-267Z-format.json)：退出码 0，2026-10-18T13:52:16.267Z，2410ms；[原始输出](test-results/2026-10-18T13-52-16-267Z-format.log)
+- [unit](test-results/2026-10-18T14-19-41-148Z-unit.json)：退出码 0，2026-10-18T14:19:41.148Z，11237ms；[原始输出](test-results/2026-10-18T14-19-41-148Z-unit.log)
+- [archive](test-results/2026-10-18T14-19-54-812Z-archive.json)：退出码 0，2026-10-18T14:19:54.812Z，25412ms；[原始输出](test-results/2026-10-18T14-19-54-812Z-archive.log)
+- [typecheck](test-results/2026-10-18T14-21-54-675Z-typecheck.json)：退出码 0，2026-10-18T14:21:54.675Z，7589ms；[原始输出](test-results/2026-10-18T14-21-54-675Z-typecheck.log)
+- [lint](test-results/2026-10-18T14-22-05-750Z-lint.json)：退出码 0，2026-10-18T14:22:05.750Z，8982ms；[原始输出](test-results/2026-10-18T14-22-05-750Z-lint.log)
+- [archive](test-results/2026-10-18T14-23-18-983Z-archive.json)：退出码 0，2026-10-18T14:23:18.983Z，29239ms；[原始输出](test-results/2026-10-18T14-23-18-983Z-archive.log)
+- [typecheck](test-results/2026-10-18T14-24-35-850Z-typecheck.json)：退出码 0，2026-10-18T14:24:35.850Z，7141ms；[原始输出](test-results/2026-10-18T14-24-35-850Z-typecheck.log)
+- [lint](test-results/2026-10-18T14-24-47-202Z-lint.json)：退出码 0，2026-10-18T14:24:47.202Z，8979ms；[原始输出](test-results/2026-10-18T14-24-47-202Z-lint.log)
 
 ## 快速入口
 

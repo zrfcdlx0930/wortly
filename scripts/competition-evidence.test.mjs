@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url'
 import {
   archivePath,
   begin,
+  checkpoint,
   doctor,
   followup,
   importVisible,
@@ -368,4 +369,41 @@ test('真实 Git 钩子在隔离仓库内生效：提交前拦截、提交后归
     command(root, ['status', '--short', '-uall']).includes('evidence-index.md'),
   )
   assert.equal(preCommit(root).checked >= 0, true)
+})
+
+test('阶段文档检查点纳入证据后保持干净，不生成递归提交', (t) => {
+  const root = fixture(t)
+  install(root)
+  writeFileSync(path.join(root, 'actual-change.txt'), '本测试真实修改\n')
+  command(root, ['add', '.'])
+  command(root, ['commit', '-qm', 'test: 内容节点'])
+  const contentHead = command(root, ['rev-parse', 'HEAD'])
+  checkpoint(root)
+  command(root, ['add', 'docs/competition'])
+  command(root, [
+    'commit',
+    '-qm',
+    'docs: 阶段检查点',
+    '-m',
+    'Evidence-Checkpoint: example',
+  ])
+  assert.equal(command(root, ['status', '--short']), '')
+  assert.equal(
+    JSON.parse(text(path.join(root, archivePath, 'checkpoints/example.json')))
+      .contentHead,
+    contentHead,
+  )
+  sync(root)
+  assert.equal(command(root, ['status', '--short']), '')
+  assert.equal(command(root, ['rev-list', '--count', 'HEAD']), '3')
+})
+
+test('代码未提交时拒绝生成文档检查点', (t) => {
+  const root = fixture(t)
+  mkdirSync(path.join(root, 'src'))
+  writeFileSync(
+    path.join(root, 'src/pending.ts'),
+    'export const pending = true\n',
+  )
+  assert.throws(() => checkpoint(root), /代码或配置未提交/)
 })
