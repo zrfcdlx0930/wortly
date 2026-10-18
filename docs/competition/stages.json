@@ -130,7 +130,11 @@
         "docs/competition/test-results/2026-10-18T14-22-05-750Z-lint.json",
         "docs/competition/test-results/2026-10-18T14-23-18-983Z-archive.json",
         "docs/competition/test-results/2026-10-18T14-24-35-850Z-typecheck.json",
-        "docs/competition/test-results/2026-10-18T14-24-47-202Z-lint.json"
+        "docs/competition/test-results/2026-10-18T14-24-47-202Z-lint.json",
+        "docs/competition/test-results/2026-10-18T14-27-22-323Z-lexicon.json",
+        "docs/competition/test-results/2026-10-18T14-27-27-388Z-typecheck.json",
+        "docs/competition/test-results/2026-10-18T14-27-38-723Z-unit.json",
+        "docs/competition/test-results/2026-10-18T14-28-54-757Z-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
