@@ -1,3 +1,8 @@
 * text=auto eol=lf
 *.png binary
 *.woff2 binary
+# 原始任务、可见消息和运行输出保留真实空白，不按代码空白规则改写。
+docs/competition/prompt-history/**/original-prompt.txt -whitespace
+docs/competition/prompt-history/**/follow-up-*.txt -whitespace
+docs/competition/prompt-history/**/visible-messages* -whitespace
+docs/competition/test-results/*.log -whitespace

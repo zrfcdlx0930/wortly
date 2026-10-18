@@ -439,7 +439,7 @@ export function sync(root) {
   const core = cfg.stages.filter((stage) => stage.coreIteration).length
   const index =
     '# 传智杯开发证据索引（自动生成）\n\n**完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。\n\n' +
-    `当前阶段：${cfg.currentPhase}；当前归档任务：${cfg.currentStage}。\n\n` +
+    `当前阶段：${cfg.currentPhase}；当前归档任务：${cfg.currentStage}。\n\n最新已识别提交：${rows.at(-1)?.hash ?? '尚无提交'}。\n\n` +
     '## 比赛材料状态\n\n' +
     `- 核心功能迭代候选：${core}/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。\n- 已确认完整原始 Prompt 链：${cfg.stages.filter((stage) => stage.coreIteration && stage.fullTranscript === '已人工核对完整').length}/至少 3 次。\n` +
     '- Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。\n- README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。\n- 真实 AI 协作视频：待手动录制至少 2 分钟；文字日志不能代替录像。\n- 技术 PDF：待交付时编写，提纲见 delivery-checklist.md。\n\n## 阶段材料\n\n' +

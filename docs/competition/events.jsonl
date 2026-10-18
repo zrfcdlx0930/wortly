@@ -11,3 +11,7 @@
 {"recordedAt":"2026-10-18T13:39:18.961Z","type":"test_recorded","stageId":"evidence-workflow","profile":"archive","exitCode":0}
 {"recordedAt":"2026-10-18T13:39:46.670Z","type":"test_recorded","stageId":"evidence-workflow","profile":"lint","exitCode":0}
 {"recordedAt":"2026-10-18T13:39:51.291Z","type":"test_recorded","stageId":"evidence-workflow","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-18T13:46:46.077Z","type":"git_commit","hash":"abb93ea56cc2d70bddd8edc665b90150672c0bea","stageId":"evidence-workflow"}
+{"recordedAt":"2026-10-18T13:48:54.577Z","type":"test_recorded","stageId":"evidence-workflow","profile":"archive","exitCode":0}
+{"recordedAt":"2026-10-18T13:52:14.538Z","type":"test_recorded","stageId":"evidence-workflow","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-18T13:52:18.682Z","type":"test_recorded","stageId":"evidence-workflow","profile":"format","exitCode":0}

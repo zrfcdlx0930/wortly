@@ -355,6 +355,11 @@ test('真实 Git 钩子在隔离仓库内生效：提交前拦截、提交后归
     ),
   )
   assert.ok(
+    text(path.join(root, archivePath, 'evidence-index.md')).includes(
+      command(root, ['rev-parse', 'HEAD']),
+    ),
+  )
+  assert.ok(
     text(path.join(root, archivePath, 'git-milestones.md')).includes(
       command(root, ['rev-parse', 'HEAD']),
     ),

@@ -4,6 +4,8 @@
 
 当前阶段：01（比赛证据归档配置）；当前归档任务：evidence-workflow。
 
+最新已识别提交：abb93ea56cc2d70bddd8edc665b90150672c0bea。
+
 ## 比赛材料状态
 
 - 核心功能迭代候选：2/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
@@ -32,6 +34,9 @@
 - [archive](test-results/2026-10-18T13-39-03-797Z-archive.json)：退出码 0，2026-10-18T13:39:03.797Z，15157ms；[原始输出](test-results/2026-10-18T13-39-03-797Z-archive.log)
 - [lint](test-results/2026-10-18T13-39-40-347Z-lint.json)：退出码 0，2026-10-18T13:39:40.347Z，6317ms；[原始输出](test-results/2026-10-18T13-39-40-347Z-lint.log)
 - [format](test-results/2026-10-18T13-39-48-897Z-format.json)：退出码 0，2026-10-18T13:39:48.897Z，2387ms；[原始输出](test-results/2026-10-18T13-39-48-897Z-format.log)
+- [archive](test-results/2026-10-18T13-48-39-457Z-archive.json)：退出码 0，2026-10-18T13:48:39.457Z，15115ms；[原始输出](test-results/2026-10-18T13-48-39-457Z-archive.log)
+- [lint](test-results/2026-10-18T13-52-08-104Z-lint.json)：退出码 0，2026-10-18T13:52:08.104Z，6424ms；[原始输出](test-results/2026-10-18T13-52-08-104Z-lint.log)
+- [format](test-results/2026-10-18T13-52-16-267Z-format.json)：退出码 0，2026-10-18T13:52:16.267Z，2410ms；[原始输出](test-results/2026-10-18T13-52-16-267Z-format.log)
 
 ## 快速入口
 

@@ -32,7 +32,7 @@
 - [实际工作摘要](prompt-history/evidence-workflow/work-summary.md)
 - [原始 Prompt](prompt-history/evidence-workflow/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：abb93ea。
 
 ## 本地归档事件
 
@@ -49,3 +49,7 @@
 - 2026-10-18T13:39:18.961Z · test_recorded · evidence-workflow
 - 2026-10-18T13:39:46.670Z · test_recorded · evidence-workflow
 - 2026-10-18T13:39:51.291Z · test_recorded · evidence-workflow
+- 2026-10-18T13:46:46.077Z · git_commit · evidence-workflow · abb93ea56cc2d70bddd8edc665b90150672c0bea
+- 2026-10-18T13:48:54.577Z · test_recorded · evidence-workflow
+- 2026-10-18T13:52:14.538Z · test_recorded · evidence-workflow
+- 2026-10-18T13:52:18.682Z · test_recorded · evidence-workflow

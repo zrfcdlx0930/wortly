@@ -70,7 +70,8 @@
         ".githooks/",
         "scripts/competition-evidence.mjs",
         "scripts/competition-evidence.test.mjs",
-        "docs/competition/"
+        "docs/competition/",
+        ".gitattributes"
       ],
       "phase": "01",
       "title": "比赛证据长期自动归档机制",
@@ -90,7 +91,10 @@
         "docs/competition/test-results/2026-10-18T13-36-23-489Z-format.json",
         "docs/competition/test-results/2026-10-18T13-39-03-797Z-archive.json",
         "docs/competition/test-results/2026-10-18T13-39-40-347Z-lint.json",
-        "docs/competition/test-results/2026-10-18T13-39-48-897Z-format.json"
+        "docs/competition/test-results/2026-10-18T13-39-48-897Z-format.json",
+        "docs/competition/test-results/2026-10-18T13-48-39-457Z-archive.json",
+        "docs/competition/test-results/2026-10-18T13-52-08-104Z-lint.json",
+        "docs/competition/test-results/2026-10-18T13-52-16-267Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
