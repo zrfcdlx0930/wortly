@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "02",
-  "currentStage": "phase02-closeout",
+  "currentPhase": "03",
+  "currentStage": "phase03-learning",
   "stages": [
     {
       "id": "foundation",
@@ -239,6 +239,34 @@
         "docs/phase02/content-review.md",
         "docs/phase02/closeout-report.md",
         "docs/phase02/closeout-data-verification.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase03-learning",
+      "phase": "03",
+      "title": "新词学习闭环与IndexedDB持久化",
+      "module": "学习引擎/分维度测验/本地进度/隔离演示",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/",
+        "e2e/",
+        "tests/",
+        "docs/",
+        "README.md",
+        "PRODUCT.md",
+        "DESIGN.md",
+        "package.json",
+        "package-lock.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase03-learning/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-19T07-06-08-748Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T07-07-07-434Z-unit.json",
+        "docs/competition/test-results/2026-10-19T07-08-27-488Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

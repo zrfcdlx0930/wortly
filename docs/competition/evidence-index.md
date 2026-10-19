@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：02；当前归档任务：phase02-closeout。
+当前阶段：03；当前归档任务：phase03-learning。
 
-索引覆盖的内容提交：ca4607e0edf3cf060885b83c6142c18ca9ace4ef。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：375f1125faf116bc5b9482895b0926575460d946。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -24,6 +24,7 @@
 - **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-58-00-703Z.md) · 待手动导出
 - **10词人工语言审核表（待审核）**： [Prompt](prompt-history/phase02-human-review/original-prompt.txt) · [工作摘要](prompt-history/phase02-human-review/work-summary.md) · [可见消息](prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.md) · 待手动导出
 - **阶段02语言初审收尾修订**： [Prompt](prompt-history/phase02-closeout/original-prompt.txt) · [工作摘要](prompt-history/phase02-closeout/work-summary.md) · [可见消息](prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.md) · 待手动导出
+- **新词学习闭环与IndexedDB持久化**： [Prompt](prompt-history/phase03-learning/original-prompt.txt) · [工作摘要](prompt-history/phase03-learning/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -97,6 +98,9 @@
 - [e2e](test-results/2026-10-19T05-49-34-511Z-e2e.json)：退出码 0，2026-10-19T05:49:34.511Z，39063ms；[原始输出](test-results/2026-10-19T05-49-34-511Z-e2e.log)
 - [format](test-results/2026-10-19T05-56-21-903Z-format.json)：退出码 0，2026-10-19T05:56:21.903Z，5311ms；[原始输出](test-results/2026-10-19T05-56-21-903Z-format.log)
 - [format](test-results/2026-10-19T05-59-49-025Z-format.json)：退出码 0，2026-10-19T05:59:49.025Z，5025ms；[原始输出](test-results/2026-10-19T05-59-49-025Z-format.log)
+- [typecheck](test-results/2026-10-19T07-06-08-748Z-typecheck.json)：退出码 0，2026-10-19T07:06:08.748Z，11999ms；[原始输出](test-results/2026-10-19T07-06-08-748Z-typecheck.log)
+- [unit](test-results/2026-10-19T07-07-07-434Z-unit.json)：退出码 0，2026-10-19T07:07:07.434Z，33146ms；[原始输出](test-results/2026-10-19T07-07-07-434Z-unit.log)
+- [lint](test-results/2026-10-19T07-08-27-488Z-lint.json)：退出码 0，2026-10-19T07:08:27.488Z，14257ms；[原始输出](test-results/2026-10-19T07-08-27-488Z-lint.log)
 
 ## 快速入口
 

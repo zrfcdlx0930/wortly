@@ -91,3 +91,7 @@
 {"recordedAt":"2026-10-19T05:58:39.406Z","type":"git_commit","hash":"ebcd0e4e8d54f4fcae3e29ad25eb9a65a61ec90f","stageId":"phase02-closeout"}
 {"recordedAt":"2026-10-19T05:59:54.064Z","type":"test_recorded","stageId":"phase02-closeout","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-19T06:03:50.284Z","type":"git_commit","hash":"ca4607e0edf3cf060885b83c6142c18ca9ace4ef","stageId":"phase02-closeout"}
+{"recordedAt":"2026-10-19T06:44:39.276Z","type":"stage_started","stageId":"phase03-learning","startHead":"375f1125faf116bc5b9482895b0926575460d946"}
+{"recordedAt":"2026-10-19T07:06:20.760Z","type":"test_recorded","stageId":"phase03-learning","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-19T07:07:40.593Z","type":"test_recorded","stageId":"phase03-learning","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-19T07:08:41.760Z","type":"test_recorded","stageId":"phase03-learning","profile":"lint","exitCode":0}

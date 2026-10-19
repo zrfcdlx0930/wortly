@@ -56,7 +56,15 @@
 - [实际工作摘要](prompt-history/phase02-closeout/work-summary.md)
 - [原始 Prompt](prompt-history/phase02-closeout/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：ebcd0e4、ca4607e。
+- 已关联提交：ebcd0e4、ca4607e、375f112。
+
+## phase03-learning · 新词学习闭环与IndexedDB持久化
+
+- 阶段：03；模块：学习引擎/分维度测验/本地进度/隔离演示。
+- [实际工作摘要](prompt-history/phase03-learning/work-summary.md)
+- [原始 Prompt](prompt-history/phase03-learning/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -153,3 +161,7 @@
 - 2026-10-19T05:58:39.406Z · git_commit · phase02-closeout · ebcd0e4e8d54f4fcae3e29ad25eb9a65a61ec90f
 - 2026-10-19T05:59:54.064Z · test_recorded · phase02-closeout
 - 2026-10-19T06:03:50.284Z · git_commit · phase02-closeout · ca4607e0edf3cf060885b83c6142c18ca9ace4ef
+- 2026-10-19T06:44:39.276Z · stage_started · phase03-learning
+- 2026-10-19T07:06:20.760Z · test_recorded · phase03-learning
+- 2026-10-19T07:07:40.593Z · test_recorded · phase03-learning
+- 2026-10-19T07:08:41.760Z · test_recorded · phase03-learning
