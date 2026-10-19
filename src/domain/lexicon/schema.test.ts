@@ -50,6 +50,25 @@ describe('词条Schema和内容完整性', () => {
     delete grammar.article
     expect(entrySchema.safeParse(entry).success).toBe(false)
   })
+  it('名词复数展示提示可选且非空，不替代原始复数记录', () => {
+    const entry = fresh()
+    const grammar = {
+      ...entry.grammar,
+      pluralDisplayNote: '测试展示说明',
+    }
+    expect(entrySchema.safeParse({ ...entry, grammar }).success).toBe(true)
+    expect(
+      entrySchema.safeParse({
+        ...entry,
+        grammar: { ...grammar, pluralDisplayNote: ' ' },
+      }).success,
+    ).toBe(false)
+    const { plural: omitted, ...withoutPlural } = grammar
+    expect(omitted.state).toBe('provided')
+    expect(
+      entrySchema.safeParse({ ...entry, grammar: withoutPlural }).success,
+    ).toBe(false)
+  })
   it('重复ID被拒绝，不静默覆盖', () => {
     const result = validateLexicon(pack([fresh(), fresh()]))
     expect(result.ok).toBe(false)

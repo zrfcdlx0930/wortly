@@ -67,7 +67,7 @@ export function ThemePage() {
                 <div className="entry-row-meta">
                   <span className="draft-badge">
                     {entry.review.status === 'draft'
-                      ? 'draft · 未审核'
+                      ? 'draft · 待正式确认'
                       : entry.review.status === 'reviewed'
                         ? 'reviewed · 未发布'
                         : 'published'}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.0",
+  "contentVersion": "0.1.1",
   "entries": [
     {
       "id": "wl-0001",
@@ -9,7 +9,7 @@
       "meaningsZh": ["苹果"],
       "cefr": "A1",
       "themeId": "food",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
@@ -48,7 +48,7 @@
       "examples": [
         {
           "de": "Der Apfel liegt auf dem Tisch.",
-          "zh": "苹果放在桌上。"
+          "zh": "苹果在桌子上。"
         }
       ],
       "grammar": {
@@ -213,7 +213,7 @@
       "meaningsZh": ["水"],
       "cefr": "A1",
       "themeId": "food",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
@@ -269,6 +269,7 @@
           "candidate": "Wässer（特定义项/专业语境）",
           "reason": "日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。"
         },
+        "pluralDisplayNote": "日常表示『水』时通常不用复数",
         "formNote": {
           "state": "provided",
           "value": "本候选只讨论日常饮用水。词形信息保留待核实标记。"

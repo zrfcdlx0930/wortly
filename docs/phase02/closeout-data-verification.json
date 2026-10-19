@@ -1,0 +1,29 @@
+{
+  "kind": "change-scope-verification-not-language-review",
+  "capturedAt": "2026-10-19T05:29:51.524Z",
+  "baselineHead": "d233d72f5b8616e4b1d98ac1fe9eea2c7a0f1065",
+  "sourceFile": "src/content/lexicon/candidates.json",
+  "sha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+  "exactAuthorizedDeltaMatched": true,
+  "unchangedEntryIds": [
+    "wl-0002",
+    "wl-0003",
+    "wl-0005",
+    "wl-0006",
+    "wl-0007",
+    "wl-0008",
+    "wl-0009",
+    "wl-0010"
+  ],
+  "waterOriginalPluralPreserved": true,
+  "waterOriginalPlural": {
+    "state": "pending-verification",
+    "candidate": "Wässer（特定义项/专业语境）",
+    "reason": "日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。"
+  },
+  "humanReviewRegistryUnchanged": true,
+  "draftCount": 10,
+  "reviewedCount": 0,
+  "publishedCount": 0,
+  "result": "passed"
+}

@@ -125,7 +125,7 @@ export function WordCard({ entry }: { entry: LexiconEntry }) {
         </span>
         <span className="draft-badge">
           {entry.review.status === 'draft'
-            ? 'draft · 未人工审核'
+            ? 'draft · 待正式确认'
             : entry.review.status === 'reviewed'
               ? 'reviewed · 未发布'
               : 'published'}
@@ -155,7 +155,23 @@ export function WordCard({ entry }: { entry: LexiconEntry }) {
                 <div>
                   <dt>复数</dt>
                   <dd>
-                    <FieldValue field={entry.grammar.plural} render={german} />
+                    {entry.grammar.pluralDisplayNote ? (
+                      <>
+                        <p>{entry.grammar.pluralDisplayNote}</p>
+                        <details className="entry-sources">
+                          <summary>复数候选与待核说明</summary>
+                          <FieldValue
+                            field={entry.grammar.plural}
+                            render={german}
+                          />
+                        </details>
+                      </>
+                    ) : (
+                      <FieldValue
+                        field={entry.grammar.plural}
+                        render={german}
+                      />
+                    )}
                   </dd>
                 </div>
               </dl>

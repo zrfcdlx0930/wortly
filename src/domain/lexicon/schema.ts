@@ -133,6 +133,8 @@ const noun = z
           pending(gender),
         ]),
         plural: fieldSchema(text),
+        // 学习者提示不替代复数原始记录，也不改变待核实状态。
+        pluralDisplayNote: text.optional(),
         formNote: fieldSchema(text).optional(),
       })
       .strict(),

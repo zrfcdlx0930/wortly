@@ -46,7 +46,7 @@ export function LibraryPage() {
                     <ThemeIcon name={theme.icon} />
                   </span>
                   <span className="muted text-sm">
-                    {counts.candidates ? '待人工审核' : '暂无候选'}
+                    {counts.candidates ? '待正式确认' : '暂无候选'}
                   </span>
                 </div>
                 <h2>{theme.name}</h2>

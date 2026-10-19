@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：02；当前归档任务：phase02-human-review。
+当前阶段：02；当前归档任务：phase02-closeout。
 
-索引覆盖的内容提交：1b81b6bd37b49a180f4e2e55907e711100c8f61e。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：d233d72f5b8616e4b1d98ac1fe9eea2c7a0f1065。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -23,6 +23,7 @@
 - **比赛证据长期自动归档机制**： [Prompt](prompt-history/evidence-workflow/original-prompt.txt) · [工作摘要](prompt-history/evidence-workflow/work-summary.md) · [可见消息](prompt-history/evidence-workflow/visible-messages-2026-10-18T13-36-31-334Z.md) · [可见消息](prompt-history/evidence-workflow/visible-messages.md) · 待手动导出
 - **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-58-00-703Z.md) · 待手动导出
 - **10词人工语言审核表（待审核）**： [Prompt](prompt-history/phase02-human-review/original-prompt.txt) · [工作摘要](prompt-history/phase02-human-review/work-summary.md) · [可见消息](prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.md) · 待手动导出
+- **阶段02语言初审收尾修订**： [Prompt](prompt-history/phase02-closeout/original-prompt.txt) · [工作摘要](prompt-history/phase02-closeout/work-summary.md) · [可见消息](prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -85,6 +86,16 @@
 - [format](test-results/2026-10-19T01-02-49-722Z-format.json)：退出码 0，2026-10-19T01:02:49.722Z，3392ms；[原始输出](test-results/2026-10-19T01-02-49-722Z-format.log)
 - [lexicon](test-results/2026-10-19T04-35-45-448Z-lexicon.json)：退出码 0，2026-10-19T04:35:45.448Z，1271ms；[原始输出](test-results/2026-10-19T04-35-45-448Z-lexicon.log)
 - [format](test-results/2026-10-19T04-37-13-603Z-format.json)：退出码 0，2026-10-19T04:37:13.603Z，3265ms；[原始输出](test-results/2026-10-19T04-37-13-603Z-format.log)
+- [lexicon](test-results/2026-10-19T04-52-35-164Z-lexicon.json)：退出码 0，2026-10-19T04:52:35.164Z，1298ms；[原始输出](test-results/2026-10-19T04-52-35-164Z-lexicon.log)
+- [typecheck](test-results/2026-10-19T04-53-01-988Z-typecheck.json)：退出码 0，2026-10-19T04:53:01.988Z，6605ms；[原始输出](test-results/2026-10-19T04-53-01-988Z-typecheck.log)
+- [unit](test-results/2026-10-19T04-53-32-643Z-unit.json)：退出码 0，2026-10-19T04:53:32.643Z，17993ms；[原始输出](test-results/2026-10-19T04-53-32-643Z-unit.log)
+- [lint](test-results/2026-10-19T04-54-16-077Z-lint.json)：退出码 0，2026-10-19T04:54:16.077Z，10128ms；[原始输出](test-results/2026-10-19T04-54-16-077Z-lint.log)
+- [typecheck](test-results/2026-10-19T05-28-19-507Z-typecheck.json)：退出码 0，2026-10-19T05:28:19.507Z，4510ms；[原始输出](test-results/2026-10-19T05-28-19-507Z-typecheck.log)
+- [unit](test-results/2026-10-19T05-28-42-210Z-unit.json)：退出码 0，2026-10-19T05:28:42.210Z，13728ms；[原始输出](test-results/2026-10-19T05-28-42-210Z-unit.log)
+- [lint](test-results/2026-10-19T05-29-14-190Z-lint.json)：退出码 0，2026-10-19T05:29:14.190Z，5565ms；[原始输出](test-results/2026-10-19T05-29-14-190Z-lint.log)
+- [build](test-results/2026-10-19T05-29-38-234Z-build.json)：退出码 0，2026-10-19T05:29:38.234Z，11747ms；[原始输出](test-results/2026-10-19T05-29-38-234Z-build.log)
+- [e2e](test-results/2026-10-19T05-49-34-511Z-e2e.json)：退出码 0，2026-10-19T05:49:34.511Z，39063ms；[原始输出](test-results/2026-10-19T05-49-34-511Z-e2e.log)
+- [format](test-results/2026-10-19T05-56-21-903Z-format.json)：退出码 0，2026-10-19T05:56:21.903Z，5311ms；[原始输出](test-results/2026-10-19T05-56-21-903Z-format.log)
 
 ## 快速入口
 

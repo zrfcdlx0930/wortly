@@ -14,7 +14,7 @@ export function ContentPreviewNotice() {
   return (
     <p className="content-preview-notice">
       <span className="demo-label">内容预览模式</span>
-      AI草稿未经人工审核，仅供核对；浏览不会增加学习进度。
+      AI草稿尚未正式审核，仅供核对；浏览不会增加学习进度。
     </p>
   )
 }

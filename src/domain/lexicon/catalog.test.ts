@@ -39,4 +39,23 @@ describe('阶段02真实候选集合', () => {
     expect(findEntry('wl-0005')?.lemma).toBe('lernen')
     expect(findEntry('unknown')).toBeUndefined()
   })
+  it('初审修订只改变指定译文和展示，Wasser原始待核复数保留', () => {
+    expect(findEntry('wl-0001')?.examples[0]?.zh).toBe('苹果在桌子上。')
+    const water = findEntry('wl-0004')!
+    expect(water.partOfSpeech).toBe('noun')
+    if (water.partOfSpeech !== 'noun') throw new Error('Wasser应为名词')
+    expect(water.grammar.pluralDisplayNote).toBe('日常表示『水』时通常不用复数')
+    expect(water.grammar.plural).toEqual({
+      state: 'pending-verification',
+      candidate: 'Wässer（特定义项/专业语境）',
+      reason:
+        '日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。',
+    })
+    expect(findEntry('wl-0001')?.contentVersion).toBe('0.1.1')
+    expect(water.contentVersion).toBe('0.1.1')
+    expect(
+      previewEntries.every((entry) => entry.review.status === 'draft'),
+    ).toBe(true)
+    expect(publishedLexicon).toEqual([])
+  })
 })

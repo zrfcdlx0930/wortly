@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "02",
-  "currentStage": "phase02-human-review",
+  "currentStage": "phase02-closeout",
   "stages": [
     {
       "id": "foundation",
@@ -196,6 +196,45 @@
         "docs/competition/test-results/2026-10-19T04-37-13-603Z-format.json",
         "docs/phase02/human-review-table.md",
         "docs/phase02/human-review-table.validation.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase02-closeout",
+      "phase": "02",
+      "title": "阶段02语言初审收尾修订",
+      "module": "Apfel译文/Wasser展示/初审反馈",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/content/lexicon/candidates.json",
+        "src/domain/lexicon/schema.ts",
+        "src/domain/lexicon/schema.test.ts",
+        "src/domain/lexicon/catalog.test.ts",
+        "src/features/lexicon/WordCard.tsx",
+        "src/features/lexicon/WordCard.test.tsx",
+        "e2e/lexicon.spec.ts",
+        "docs/phase02/",
+        "docs/competition/",
+        "src/features/lexicon/PreviewPage.tsx",
+        "src/features/lexicon/ThemePage.tsx",
+        "src/pages/LibraryPage.tsx"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase02-closeout/original-prompt.txt",
+        "docs/competition/prompt-history/phase02-closeout/follow-up-2026-10-19T05-28-05-348Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-19T04-52-35-164Z-lexicon.json",
+        "docs/competition/test-results/2026-10-19T04-53-01-988Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T04-53-32-643Z-unit.json",
+        "docs/competition/test-results/2026-10-19T04-54-16-077Z-lint.json",
+        "docs/competition/test-results/2026-10-19T05-28-19-507Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T05-28-42-210Z-unit.json",
+        "docs/competition/test-results/2026-10-19T05-29-14-190Z-lint.json",
+        "docs/competition/test-results/2026-10-19T05-29-38-234Z-build.json",
+        "docs/competition/test-results/2026-10-19T05-49-34-511Z-e2e.json",
+        "docs/competition/test-results/2026-10-19T05-56-21-903Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

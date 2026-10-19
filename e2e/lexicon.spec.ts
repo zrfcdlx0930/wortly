@@ -12,10 +12,14 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(page.locator('.entry-list li')).toHaveCount(2)
   await page.getByRole('link', { name: /der Apfel/ }).click()
   await expect(page.getByText('内容预览模式', { exact: true })).toBeVisible()
+  await expect(
+    page.getByText('draft · 待正式确认', { exact: true }),
+  ).toBeVisible()
   const flip = page.getByRole('button', { name: '翻卡查看释义' })
   await flip.focus()
   await page.keyboard.press('Enter')
   await expect(page.getByText('die Äpfel')).toBeVisible()
+  await expect(page.getByText('苹果在桌子上。', { exact: true })).toBeVisible()
   const grammar = page.getByText('看看基础语法')
   await grammar.focus()
   await page.keyboard.press('Space')
@@ -28,7 +32,17 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
     page.getByRole('button', { name: '下一个词', exact: true }),
   ).toBeDisabled()
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  await expect(page.getByText('日常表示『水』时通常不用复数')).toBeVisible()
+  await expect(page.locator('.field-candidate')).not.toBeVisible()
+  const pluralDetails = page.getByText('复数候选与待核说明')
+  await pluralDetails.focus()
+  await page.keyboard.press('Space')
   await expect(page.getByText('待核实', { exact: true })).toBeVisible()
+  await expect(page.locator('.field-candidate')).toContainText(
+    'Wässer（特定义项/专业语境）',
+  )
+  await page.keyboard.press('Space')
+  await expect(page.locator('.field-candidate')).not.toBeVisible()
   await page.getByRole('link', { name: '上一个词', exact: true }).click()
   await expect(page.getByRole('button', { name: '翻卡查看释义' })).toBeVisible()
 
@@ -95,6 +109,12 @@ for (const [width, height] of [
         grammar: true,
       },
       { route: '/words/wl-0004', name: 'pending-field', back: true },
+      {
+        route: '/words/wl-0004',
+        name: 'pending-details',
+        back: true,
+        pluralDetails: true,
+      },
     ]
     for (const state of states) {
       await page.goto(`/#${state.route}`)
@@ -111,6 +131,8 @@ for (const [width, height] of [
       if (state.back)
         await page.getByRole('button', { name: '翻卡查看释义' }).click()
       if (state.grammar) await page.getByText('看看基础语法').click()
+      if (state.pluralDetails)
+        await page.getByText('复数候选与待核说明').click()
       const bounds = await page.evaluate(() => ({
         documentWidth: document.documentElement.scrollWidth,
         available: document.documentElement.clientWidth,

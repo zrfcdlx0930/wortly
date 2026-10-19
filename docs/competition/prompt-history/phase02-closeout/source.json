@@ -1,0 +1,11 @@
+{
+  "sourceKind": "codex_read_thread",
+  "threadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "messageId": "01a1527c-e253-72a3-ae9e-d27bd9fc9824",
+  "sourceTurnStartedAt": "2026-10-19T04:47:58.000Z",
+  "capturedAt": "2026-10-19 04:54:23 UTC",
+  "promptCharacters": 545,
+  "reviewer": null,
+  "reviewPerformedAt": null,
+  "completeRawConversation": false
+}
