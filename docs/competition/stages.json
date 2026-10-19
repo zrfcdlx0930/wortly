@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "03",
-  "currentStage": "phase03-release-register",
+  "currentStage": "phase03-acceptance-review-checklist",
   "stages": [
     {
       "id": "foundation",
@@ -316,6 +316,28 @@
         "docs/competition/test-results/2026-10-19T11-21-50-488Z-archive.json",
         "docs/content-review/test-results.md",
         "docs/content-review/register-validation.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase03-acceptance-review-checklist",
+      "phase": "03",
+      "title": "阶段03人工验收反馈与10词最终审核清单",
+      "module": "用户验收反馈/语言来源审核准备文档",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase03-acceptance-review-checklist/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/phase03/human-acceptance.md",
+        "docs/content-review/final-checklist.md",
+        "docs/content-review/reference-access-2026-10-19.json",
+        "docs/competition/prompt-history/phase03-acceptance-review-checklist/consistency-check.json",
+        "docs/competition/test-results/2026-10-19T12-44-09-900Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

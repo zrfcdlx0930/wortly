@@ -127,3 +127,6 @@
 {"recordedAt":"2026-10-19T11:20:35.428Z","type":"test_recorded","stageId":"phase03-release-register","profile":"archive","exitCode":1}
 {"recordedAt":"2026-10-19T11:22:19.146Z","type":"test_recorded","stageId":"phase03-release-register","profile":"archive","exitCode":0}
 {"recordedAt":"2026-10-19T11:48:37.943Z","type":"git_commit","hash":"b53c4714e824a9f780189587988269548a1b2f95","stageId":"phase03-release-register"}
+{"recordedAt":"2026-10-19T12:37:13.471Z","type":"stage_started","stageId":"phase03-acceptance-review-checklist","startHead":"86e70f6242ce59b4600971a3b0386ca2745ee9ba"}
+{"recordedAt":"2026-10-19T12:38:38.800Z","type":"visible_messages_captured","stageId":"phase03-acceptance-review-checklist"}
+{"recordedAt":"2026-10-19T12:44:13.484Z","type":"test_recorded","stageId":"phase03-acceptance-review-checklist","profile":"format","exitCode":0}

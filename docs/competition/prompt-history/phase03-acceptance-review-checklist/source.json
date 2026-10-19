@@ -1,0 +1,10 @@
+{
+  "sourceKind": "official-current-thread-read_thread",
+  "threadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "messageId": "01a15429-2873-7c43-904c-65f091f20c18",
+  "sourceTurnStartedAt": "2026-10-19T12:35:45.000Z",
+  "capturedAt": "2026-10-19 12:38:54 UTC",
+  "promptCharacters": 464,
+  "sourceTimestampMeaning": "用户消息所属轮次开始时间，不代表用户实际人工验收操作日期；操作人姓名、设备和实际验收日期未提供。",
+  "completeRawConversation": false
+}

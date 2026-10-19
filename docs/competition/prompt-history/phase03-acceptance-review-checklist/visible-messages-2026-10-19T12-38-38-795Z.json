@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "phase03-acceptance-review-checklist",
+  "capturedAt": "2026-10-19T12:38:38.795Z",
+  "completeRawConversation": false,
+  "sourceKind": "官方read_thread当前Wortly会话最近1轮可见文本；有界摘录，不是完整原始会话",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "5bf091e451e385a762689f913460444b6e0b21a2ec7559e3cc3b7b30c80bc3e6",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a15429-2873-7c43-904c-65f091f20c18",
+      "sourceTurnStartedAt": "2026-10-19T12:35:45.000Z",
+      "text": "Wortly阶段03人工验收结果：以下4项全部通过。\n\n1. 完成一组5个单词的学习和测验。\n2. 故意答错名词性别，错误反馈和重练正常。\n3. 学习中刷新页面，可以恢复进度。\n4. 学习完成后记录正常，演示数据未混入正式模式。\n\n请按现有比赛证据机制记录这份真实人工验收反馈，不得虚构额外测试。\n\n现在准备10个draft词条的正式语言及来源审核。\n\n请读取现有审核登记表、候选词数据和审核规范，整理一份便于人工操作的最终审核清单，优先展示：\n\n- 10个词条及各自需要核验的语言字段。\n- 每个词条可用于核对的可靠词典页面链接。\n- 哪些例句、释义、语法说明为项目原创或AI辅助起草。\n- 哪些来源许可或使用权仍需确认。\n- 当前是否存在阻碍发布的事项。\n\n请区分「待查阅的参考链接」和「已经实际核实的来源」，不要伪造外部核验。\n\n不要重复搭建审核系统，不修改词条，不自动标记reviewed或published，不开始阶段04。\n\n最后在回复中给我一份完整、简洁的10词审核清单，方便我复制给ChatGPT协助逐项核验。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_05a96e086720917d016ad60ea4b5648191bc2d43aa29052519",
+      "sourceTurnStartedAt": "2026-10-19T12:35:45.000Z",
+      "text": "我会沿用项目的Windows环境和现有归档机制，先记录你明确通过的4项人工验收，再核对10词数据与审核规范，整理可直接复制的清单；不修改词条或审核状态。\n",
+      "textRedacted": false
+    }
+  ]
+}

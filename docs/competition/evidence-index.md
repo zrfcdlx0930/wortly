@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：03；当前归档任务：phase03-release-register。
+当前阶段：03；当前归档任务：phase03-acceptance-review-checklist。
 
-索引覆盖的内容提交：b53c4714e824a9f780189587988269548a1b2f95。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：86e70f6242ce59b4600971a3b0386ca2745ee9ba。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -26,6 +26,7 @@
 - **阶段02语言初审收尾修订**： [Prompt](prompt-history/phase02-closeout/original-prompt.txt) · [工作摘要](prompt-history/phase02-closeout/work-summary.md) · [可见消息](prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.md) · 待手动导出
 - **新词学习闭环与IndexedDB持久化**： [Prompt](prompt-history/phase03-learning/original-prompt.txt) · [工作摘要](prompt-history/phase03-learning/work-summary.md) · [可见消息](prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.md) · 待手动导出
 - **词条语言核验与发布授权登记**： [Prompt](prompt-history/phase03-release-register/original-prompt.txt) · [工作摘要](prompt-history/phase03-release-register/work-summary.md) · 可见消息待保存 · 待手动导出
+- **阶段03人工验收反馈与10词最终审核清单**： [Prompt](prompt-history/phase03-acceptance-review-checklist/original-prompt.txt) · [工作摘要](prompt-history/phase03-acceptance-review-checklist/work-summary.md) · [可见消息](prompt-history/phase03-acceptance-review-checklist/visible-messages-2026-10-19T12-38-38-795Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -127,6 +128,7 @@
 - [format](test-results/2026-10-19T11-19-45-054Z-format.json)：退出码 0，2026-10-19T11:19:45.054Z，4192ms；[原始输出](test-results/2026-10-19T11-19-45-054Z-format.log)
 - [archive](test-results/2026-10-19T11-20-29-053Z-archive.json)：退出码 1，2026-10-19T11:20:29.053Z，6365ms；[原始输出](test-results/2026-10-19T11-20-29-053Z-archive.log)
 - [archive](test-results/2026-10-19T11-21-50-488Z-archive.json)：退出码 0，2026-10-19T11:21:50.488Z，28652ms；[原始输出](test-results/2026-10-19T11-21-50-488Z-archive.log)
+- [format](test-results/2026-10-19T12-44-09-900Z-format.json)：退出码 0，2026-10-19T12:44:09.900Z，3577ms；[原始输出](test-results/2026-10-19T12-44-09-900Z-format.log)
 
 ## 快速入口
 

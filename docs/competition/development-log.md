@@ -72,7 +72,15 @@
 - [实际工作摘要](prompt-history/phase03-release-register/work-summary.md)
 - [原始 Prompt](prompt-history/phase03-release-register/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b53c471。
+- 已关联提交：b53c471、86e70f6。
+
+## phase03-acceptance-review-checklist · 阶段03人工验收反馈与10词最终审核清单
+
+- 阶段：03；模块：用户验收反馈/语言来源审核准备文档。
+- [实际工作摘要](prompt-history/phase03-acceptance-review-checklist/work-summary.md)
+- [原始 Prompt](prompt-history/phase03-acceptance-review-checklist/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -205,3 +213,6 @@
 - 2026-10-19T11:20:35.428Z · test_recorded · phase03-release-register
 - 2026-10-19T11:22:19.146Z · test_recorded · phase03-release-register
 - 2026-10-19T11:48:37.943Z · git_commit · phase03-release-register · b53c4714e824a9f780189587988269548a1b2f95
+- 2026-10-19T12:37:13.471Z · stage_started · phase03-acceptance-review-checklist
+- 2026-10-19T12:38:38.800Z · visible_messages_captured · phase03-acceptance-review-checklist
+- 2026-10-19T12:44:13.484Z · test_recorded · phase03-acceptance-review-checklist

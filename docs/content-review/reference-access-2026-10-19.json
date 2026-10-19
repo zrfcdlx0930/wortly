@@ -1,0 +1,95 @@
+{
+  "kind": "reference-page-readability-only",
+  "capturedAt": "2026-10-19 12:38:54 UTC",
+  "captureMeaning": "浏览工具调用后记录时间；不是人工语言审核日期，不记录猜测的HTTP状态码。",
+  "tool": "web.run open",
+  "entries": [
+    {
+      "id": "wl-0001",
+      "url": "https://www.duden.de/rechtschreibung/Apfel",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0002",
+      "url": "https://www.duden.de/rechtschreibung/Buch",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0003",
+      "url": "https://www.duden.de/rechtschreibung/Haus",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0004",
+      "url": "https://www.duden.de/rechtschreibung/Wasser",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0005",
+      "url": "https://www.duden.de/rechtschreibung/lernen",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0006",
+      "url": "https://www.duden.de/rechtschreibung/gehen",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0007",
+      "url": "https://www.duden.de/rechtschreibung/gut",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0008",
+      "url": "https://www.duden.de/rechtschreibung/klein",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0009",
+      "url": "https://www.duden.de/rechtschreibung/mit_inklusive_auch_mitsamt",
+      "result": "工具返回对应词条标题及页面内容，可用于后续人工查阅",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    },
+    {
+      "id": "wl-0010",
+      "url": "https://www.duden.de/rechtschreibung/in_innen",
+      "result": "工具返回Internal Error；本轮未能读取",
+      "fieldByFieldLanguageVerification": "not-performed",
+      "licenseVerification": "not-performed",
+      "humanApproval": "not-performed"
+    }
+  ],
+  "secondSources": {
+    "provider": "de.wiktionary.org",
+    "scope": "沿用既有登记表的10个待查入口",
+    "accessThisTask": "未访问",
+    "independence": "未核实，两个域名不自动构成独立证据"
+  },
+  "note": "仅记录本轮实际入口检查。既有阶段02AI访问记录保留为历史；没有据此修改来源记录或审核状态。"
+}
