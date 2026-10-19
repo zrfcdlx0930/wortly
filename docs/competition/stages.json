@@ -172,7 +172,8 @@
         "docs/competition/test-results/2026-10-19T00-58-07-217Z-format.json",
         "docs/competition/test-results/2026-10-19T01-00-10-655Z-archive.json",
         "docs/competition/test-results/2026-10-19T01-00-50-135Z-lint.json",
-        "docs/competition/test-results/2026-10-19T00-49-48-411Z-typecheck.json"
+        "docs/competition/test-results/2026-10-19T00-49-48-411Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T01-02-49-722Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

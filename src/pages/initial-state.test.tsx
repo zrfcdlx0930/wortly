@@ -41,13 +41,17 @@ describe('阶段 01 默认未开始状态', () => {
       '0',
     )
   })
-  it('八个主题全部与正常页面一致，尚未开始且词库待开放', () => {
+  it('八个主题展示实际候选与发布数量，不虚构学习进度', () => {
     render(
       <MemoryRouter>
         <LibraryPage />
       </MemoryRouter>,
     )
     expect(screen.getAllByRole('article')).toHaveLength(8)
-    expect(screen.getAllByText('尚未开始 · 词库待开放')).toHaveLength(8)
+    const food = screen.getByRole('link', { name: '浏览吃点什么主题' })
+    expect(food).toHaveAttribute('href', '/library/food')
+    expect(food).toHaveTextContent('2 个候选')
+    expect(food).toHaveTextContent('0 个已发布')
+    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
   })
 })

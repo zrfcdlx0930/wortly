@@ -4,7 +4,7 @@
 
 当前阶段：02；当前归档任务：phase02-lexicon。
 
-索引覆盖的内容提交：4c4f6d1253135b64f39f663eb3094ab60e3cd4ac。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：572b68718523e38b41a29b83d9d6a961d7b778b1。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -81,6 +81,7 @@
 - [format](test-results/2026-10-19T00-58-07-217Z-format.json)：退出码 0，2026-10-19T00:58:07.217Z，3394ms；[原始输出](test-results/2026-10-19T00-58-07-217Z-format.log)
 - [archive](test-results/2026-10-19T01-00-10-655Z-archive.json)：退出码 0，2026-10-19T01:00:10.655Z，35833ms；[原始输出](test-results/2026-10-19T01-00-10-655Z-archive.log)
 - [lint](test-results/2026-10-19T01-00-50-135Z-lint.json)：退出码 0，2026-10-19T01:00:50.135Z，3728ms；[原始输出](test-results/2026-10-19T01-00-50-135Z-lint.log)
+- [format](test-results/2026-10-19T01-02-49-722Z-format.json)：退出码 0，2026-10-19T01:02:49.722Z，3392ms；[原始输出](test-results/2026-10-19T01-02-49-722Z-format.log)
 
 ## 快速入口
 

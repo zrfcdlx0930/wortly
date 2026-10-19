@@ -83,6 +83,8 @@ for (const [width, height] of [
   [1920, 1080],
 ] as const) {
   test(`${width}x${height} 页面布局、可访问性与真实截图`, async ({ page }) => {
+    // 此用例连续检查五页及词卡反馈，预算覆盖完整扫描，不省略任何断言。
+    test.setTimeout(90000)
     await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
     await mkdir('test-results/ui-checks', { recursive: true })

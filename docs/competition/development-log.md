@@ -40,7 +40,7 @@
 - [实际工作摘要](prompt-history/phase02-lexicon/work-summary.md)
 - [原始 Prompt](prompt-history/phase02-lexicon/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：75529ac、ed9f4c9、6ca4ee7、4c4f6d1。
+- 已关联提交：75529ac、ed9f4c9、6ca4ee7、4c4f6d1、572b687。
 
 ## 本地归档事件
 
@@ -113,3 +113,5 @@
 - 2026-10-19T00:58:10.623Z · test_recorded · phase02-lexicon
 - 2026-10-19T01:00:46.508Z · test_recorded · phase02-lexicon
 - 2026-10-19T01:00:53.869Z · test_recorded · phase02-lexicon
+- 2026-10-19T01:02:29.520Z · git_commit · phase02-lexicon · 572b68718523e38b41a29b83d9d6a961d7b778b1
+- 2026-10-19T01:02:53.123Z · test_recorded · phase02-lexicon

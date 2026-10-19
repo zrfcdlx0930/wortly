@@ -1,7 +1,7 @@
 import { ArrowUpRight, Fire, ArrowClockwise } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { InitialStateNotice, LearnLink, PageHeading } from '../components/ui'
-import { themes } from '../domain/demo-content'
+import { themes } from '../domain/themes'
 import { initialLearningState as stats } from '../domain/initial-learning-state'
 import { ThemeIcon } from '../components/ThemeIcon'
 

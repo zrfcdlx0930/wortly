@@ -8,7 +8,7 @@ import {
   Sun,
   Users,
 } from '@phosphor-icons/react'
-import type { themes } from '../domain/demo-content'
+import type { themes } from '../domain/themes'
 
 const icons = {
   chat: ChatCircle,
