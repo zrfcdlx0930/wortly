@@ -113,7 +113,10 @@ function scheduleNext(
   )
   const extra =
     session.extraUsed < 2
-      ? (eligible.find((task) => task.kind === 'retry') ?? eligible[0])
+      ? (eligible.find((task) => task.kind === 'retry') ??
+        (session.nextIndex >= session.wordIds.length
+          ? eligible.find((task) => task.kind === 'plural-check')
+          : undefined))
       : undefined
   session.feedback = null
   session.question = null

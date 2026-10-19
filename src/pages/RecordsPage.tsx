@@ -1,15 +1,29 @@
 import { CheckCircle, Plant } from '@phosphor-icons/react'
-import { InitialStateNotice, LearnLink, PageHeading } from '../components/ui'
-import { initialLearningState } from '../domain/initial-learning-state'
+import { InitialStateNotice, PageHeading } from '../components/ui'
+import { Link } from 'react-router-dom'
+import { learningStats, dimensionTotals } from '../domain/learning/engine'
+import type { Dimension } from '../domain/learning/model'
+import { useLearning } from '../features/learning/context'
+import { LearningStorageStatus } from '../features/learning/LearningStatus'
+import { DimensionStats } from '../features/learning/DimensionStats'
 
 export function RecordsPage() {
+  const { data, day, ready, error } = useLearning()
+  if (!ready || error) return <LearningStorageStatus />
+  const stats = learningStats(data, day)
+  const scores = dimensionTotals(data)
+  const visible: Dimension[] = ['gender', 'plural', 'meaning']
+  if (scores.present.attempts) visible.push('present')
+  if (scores.case.attempts) visible.push('case')
   return (
     <div className="records-page">
       <PageHeading
         title="每一步，都留下印记。"
         description="从第一词开始积累，按照自己的节奏慢慢来。"
       />
-      <InitialStateNotice />
+      {!Object.keys(data.progress).length && !data.session && (
+        <InitialStateNotice />
+      )}
       <div className="records-layout">
         <div className="record-overview">
           <div className="record-stats">
@@ -17,7 +31,7 @@ export function RecordsPage() {
               <Plant size={28} aria-hidden="true" />
               <h2 id="learned-title">累计学习词汇</h2>
               <p>
-                <strong>{initialLearningState.learned}</strong>
+                <strong>{stats.learned}</strong>
                 <span>词</span>
               </p>
             </section>
@@ -25,41 +39,31 @@ export function RecordsPage() {
               <CheckCircle size={28} aria-hidden="true" />
               <h2 id="reviews-title">完成复习数量</h2>
               <p>
-                <strong>{initialLearningState.reviews}</strong>
+                <strong>{stats.reviews}</strong>
                 <span>次</span>
               </p>
             </section>
           </div>
           <section className="record-empty">
-            <h2>第一步，还没开始。</h2>
+            <h2>
+              {Object.keys(data.progress).length
+                ? '每次核对，都有记录。'
+                : '第一步，还没开始。'}
+            </h2>
             <p>
-              正式学习功能尚未开放，现在可以先体验词卡。演示结束后，这里仍保持未开始状态。
+              累计词数表示首次学习完成，不代表长期掌握。正式复习尚未实现；隔离演示和候选预览不写入这里。
             </p>
-            <LearnLink />
+            <Link className="button button-primary" to="/learn">
+              进入正式学习
+            </Link>
           </section>
         </div>
         <section className="weakness-panel" aria-labelledby="dimensions-title">
           <h2 id="dimensions-title">薄弱维度概览</h2>
           <p className="muted">有练习记录后，再显示各维度的正确率。</p>
-          <div className="dimension-list">
-            {initialLearningState.dimensions.map((item) => (
-              <section
-                className="dimension-empty"
-                key={item.name}
-                aria-label={item.name}
-              >
-                <div className="dimension-title">
-                  <h3>{item.name}</h3>
-                  <span className="no-data">
-                    {item.accuracy === null ? '暂无数据' : `${item.accuracy}%`}
-                  </span>
-                </div>
-                <p>{item.hint}</p>
-              </section>
-            ))}
-          </div>
+          <DimensionStats scores={scores} dimensions={visible} />
           <p className="panel-footnote">
-            没有练习记录，不计算正确率；当前也未保存正式学习数据。
+            统计首次测验及短期重练的累计答题表现。没有记录时不计算正确率，不以首次答对代替长期记忆成功。
           </p>
         </section>
       </div>

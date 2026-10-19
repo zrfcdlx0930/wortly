@@ -76,7 +76,7 @@ export function InitialStateNotice() {
   return (
     <p className="initial-state-notice">
       <span className="initial-state-label">未开始</span>
-      当前为初始空状态，正式学习记录尚未接入；词卡演示不计入统计。
+      当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。
     </p>
   )
 }

@@ -178,6 +178,37 @@ describe('阶段03学习计划和纯领域状态机', () => {
     expect(dimensionTotals(state).meaning.wrong).toBeGreaterThan(0)
     expect(state.session!.extraUsed).toBeLessThanOrEqual(2)
   })
+  it('同一名词两个维度错误优先重练，不被可选复数抽查抢占额度', () => {
+    const state = finishTestGroup(
+      move(emptyLearningState('real'), {
+        type: 'start',
+        sessionId: 'two-errors',
+      }),
+      publishedTestPool,
+      (current) =>
+        current.session!.task.kind === 'initial' &&
+        current.session!.task.wordId === 'wl-9001',
+    )
+    expect(state.progress['wl-9001']!.dimensions.meaning!.retryAttempts).toBe(1)
+    expect(state.progress['wl-9001']!.dimensions.gender!.retryAttempts).toBe(1)
+    expect(state.session!.extraUsed).toBe(2)
+  })
+  it('靠后错误保留重练额度，利用后续词卡间隔后再重练', () => {
+    const state = finishTestGroup(
+      move(emptyLearningState('real'), {
+        type: 'start',
+        sessionId: 'late-retry',
+      }),
+      publishedTestPool,
+      (current) =>
+        current.session!.task.kind === 'initial' &&
+        current.session!.task.wordId === 'wl-9004' &&
+        current.session!.question?.dimension === 'meaning',
+    )
+    expect(state.progress['wl-9004']!.dimensions.meaning!.retryAttempts).toBe(1)
+    expect(state.session!.extraUsed).toBeLessThanOrEqual(2)
+    expect(state.session!.deferredMistakes).toBe(0)
+  })
   it('复数后续抽查不测试Wasser待核形式，其他词性按实际字段测验', () => {
     expect(mandatoryDimensions(publishedTestPool[4]!)).toEqual([
       'meaning',

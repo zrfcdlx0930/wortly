@@ -1,0 +1,46 @@
+
+> wortly@0.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@0.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：10 条；draft 10，reviewed 0，published 0。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+- wl-0001 Apfel：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0002 Buch：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0003 Haus：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0004 Wasser：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0005 lernen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0006 gehen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0007 gut：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0008 klein：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0009 mit：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0010 in：draft，仅限内容预览；自动校验不等于语言审核
+
+> wortly@0.1.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 4693 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                       0.48 kB
+dist/index.html                                                 0.82 kB │ gzip:   0.50 kB
+dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2   27.90 kB
+dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2       31.07 kB
+dist/assets/index-DfsuzQmP.css                                 34.21 kB │ gzip:   8.05 kB
+dist/assets/workbox-window.prod.es5-Bd17z0YL.js                 5.65 kB │ gzip:   2.20 kB
+dist/assets/LearningPage-BWFKZgTM.js                            9.46 kB │ gzip:   3.86 kB
+dist/assets/index-DPb2WUvq.js                                 494.06 kB │ gzip: 150.17 kB
+
+✓ built in 2.13s
+
+PWA v2.0.0
+mode      generateSW
+precache  18 entries (628.14 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-2fbc6a65.js

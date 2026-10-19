@@ -19,7 +19,12 @@ test('三个主导航、设置与返回', async ({ page }) => {
     page.getByRole('heading', { name: '累计学习词汇' }),
   ).toBeVisible()
   await page.getByRole('link', { name: '设置', exact: true }).click()
-  await expect(page.getByRole('combobox', { name: '每日新词' })).toBeDisabled()
+  await expect(
+    page.getByRole('combobox', { name: '每日新词', exact: true }),
+  ).toBeEnabled()
+  await expect(
+    page.getByRole('combobox', { name: '每日新词', exact: true }),
+  ).toHaveValue('10')
   await expect(page.getByRole('button', { name: '导出备份' })).toBeDisabled()
   await page.getByRole('link', { name: '返回学习首页' }).click()
   await expect(page.getByRole('link', { name: '体验词卡演示' })).toBeVisible()
@@ -90,6 +95,7 @@ for (const [width, height] of [
     await mkdir('test-results/ui-checks', { recursive: true })
     for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
       await page.goto(`/#${route}`)
+      await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await page.evaluate(() => document.fonts.ready)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       if (await page.getByRole('button', { name: '知道了' }).isVisible())

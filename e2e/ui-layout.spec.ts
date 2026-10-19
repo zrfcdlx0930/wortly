@@ -36,6 +36,7 @@ for (const [width, height] of [
     await page.setViewportSize({ width, height })
     for (const route of ['/', '/records']) {
       await page.goto(`/#${route}`)
+      await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await page.evaluate(() => document.fonts.ready)
       if (route === '/')
         await expect(page.locator('.daily-card > div').first()).toHaveCSS(
@@ -71,6 +72,7 @@ test('低窗口、200% 等效视口与放大字体下保留完整可滚动内容
     await page.setViewportSize(scenario)
     for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
       await page.goto(`/#${route}`)
+      await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await page.evaluate((font) => {
         document.documentElement.style.fontSize = `${font}%`
       }, scenario.font)

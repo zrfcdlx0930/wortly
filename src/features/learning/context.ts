@@ -1,0 +1,26 @@
+import { createContext, useContext } from 'react'
+import type { LexiconEntry } from '../../domain/lexicon/schema'
+import type {
+  LearningIntent,
+  LearningScope,
+  LearningState,
+} from '../../domain/learning/model'
+
+export interface LearningContextValue {
+  scope: LearningScope
+  data: LearningState
+  pool: readonly LexiconEntry[]
+  day: string
+  ready: boolean
+  busy: boolean
+  error: string | null
+  message: string | null
+  send(intent: LearningIntent): Promise<void>
+  reload(): Promise<void>
+}
+export const LearningContext = createContext<LearningContextValue | null>(null)
+export function useLearning(): LearningContextValue {
+  const value = useContext(LearningContext)
+  if (!value) throw new Error('学习页面需要LearningProvider提供本地进度。')
+  return value
+}

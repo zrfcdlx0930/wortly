@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { lazy, Suspense, useEffect, useRef } from 'react'
 import { BookOpen, ChartBar, House, GearSix } from '@phosphor-icons/react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { HomePage } from '../pages/HomePage'
@@ -10,6 +10,11 @@ import { PwaNotice } from '../components/PwaNotice'
 import { BackLink } from '../components/ui'
 import { PreviewPage } from '../features/lexicon/PreviewPage'
 import { ThemePage } from '../features/lexicon/ThemePage'
+import { LearningProvider } from '../features/learning/LearningProvider'
+import { PageHeading } from '../components/ui'
+import { useLearning } from '../features/learning/context'
+
+const LearningPage = lazy(() => import('../features/learning/LearningPage'))
 
 const navigation = [
   { to: '/', label: '学习', icon: House },
@@ -19,9 +24,21 @@ const navigation = [
 
 export function App() {
   const location = useLocation()
+  const scope = location.pathname.startsWith('/learn/demo') ? 'demo' : 'real'
+  return (
+    <LearningProvider key={scope} scope={scope}>
+      <AppShell />
+    </LearningProvider>
+  )
+}
+
+function AppShell() {
+  const location = useLocation()
+  const { ready } = useLearning()
   const mainRef = useRef<HTMLElement>(null)
   const isDemo =
     location.pathname === '/demo' || location.pathname.startsWith('/words/')
+  const isLearning = location.pathname.startsWith('/learn')
 
   useEffect(() => {
     const names: Record<string, string> = {
@@ -30,6 +47,8 @@ export function App() {
       '/records': '学习记录',
       '/settings': '设置',
       '/demo': '词卡交互演示',
+      '/learn': '新词学习',
+      '/learn/demo': '隔离学习演示',
     }
     const name = location.pathname.startsWith('/words/')
       ? '候选词卡'
@@ -75,7 +94,8 @@ export function App() {
       </header>
       <main
         id="main-content"
-        className={`main-content ${isDemo ? 'demo-main' : ''}`}
+        aria-busy={!ready}
+        className={`main-content ${isDemo ? 'demo-main' : ''} ${isLearning ? 'learning-main' : ''}`}
         tabIndex={-1}
         ref={mainRef}
       >
@@ -87,6 +107,24 @@ export function App() {
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="/demo" element={<DemoPage />} />
           <Route path="/words/:wordId" element={<PreviewPage />} />
+          {['/learn', '/learn/demo'].map((path) => (
+            <Route
+              key={path}
+              path={path}
+              element={
+                <Suspense
+                  fallback={
+                    <PageHeading
+                      title="正在打开学习页面"
+                      description="请稍候。"
+                    />
+                  }
+                >
+                  <LearningPage />
+                </Suspense>
+              }
+            />
+          ))}
           <Route
             path="*"
             element={
@@ -99,7 +137,7 @@ export function App() {
           />
         </Routes>
       </main>
-      {!isDemo && (
+      {!isDemo && !isLearning && (
         <nav className="bottom-nav" aria-label="主导航">
           {navigation.map(({ to, label, icon: Icon }) => (
             <NavLink

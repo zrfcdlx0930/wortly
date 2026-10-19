@@ -111,24 +111,44 @@ function Grammar({ entry }: { entry: LexiconEntry }) {
   }
 }
 
-export function WordCard({ entry }: { entry: LexiconEntry }) {
-  const [back, setBack] = useState(false)
+export function WordCard({
+  entry,
+  usage = 'preview',
+  flipped,
+  onFlip,
+  disabled = false,
+}: {
+  entry: LexiconEntry
+  usage?: 'preview' | 'learning' | 'learning-demo'
+  flipped?: boolean
+  onFlip?: () => void
+  disabled?: boolean
+}) {
+  const [localBack, setBack] = useState(false)
+  const back = flipped ?? localBack
   const contentId = useId()
   return (
     <article
-      className="word-card lexicon-word-card"
-      aria-label={`候选词卡：${entry.lemma}`}
+      className={`word-card lexicon-word-card ${usage !== 'preview' ? 'learning-word-card' : ''}`}
+      aria-label={`${usage === 'preview' ? '候选' : '学习'}词卡：${entry.lemma}`}
     >
       <div className="word-card-meta">
         <span>
-          {partOfSpeechNames[entry.partOfSpeech]} · {entry.cefr}候选
+          {partOfSpeechNames[entry.partOfSpeech]} · {entry.cefr}
+          {usage === 'learning'
+            ? ''
+            : usage === 'learning-demo'
+              ? '夹具'
+              : '候选'}
         </span>
         <span className="draft-badge">
-          {entry.review.status === 'draft'
-            ? 'draft · 待正式确认'
-            : entry.review.status === 'reviewed'
-              ? 'reviewed · 未发布'
-              : 'published'}
+          {usage === 'learning-demo'
+            ? '隔离夹具 · 未审核'
+            : entry.review.status === 'draft'
+              ? 'draft · 待正式确认'
+              : entry.review.status === 'reviewed'
+                ? 'reviewed · 未发布'
+                : 'published'}
         </span>
       </div>
       <div className="word-identity">
@@ -144,8 +164,18 @@ export function WordCard({ entry }: { entry: LexiconEntry }) {
       <div id={contentId}>
         {!back ? (
           <div className="card-front">
-            <p>先认识词形，再展开候选内容。</p>
-            <span>这是内容预览，不计入学习记录。</span>
+            <p>
+              {usage === 'preview'
+                ? '先认识词形，再展开候选内容。'
+                : '先在心里回想中文，再翻卡核对。'}
+            </p>
+            <span>
+              {usage === 'preview'
+                ? '这是内容预览，不计入学习记录。'
+                : usage === 'learning-demo'
+                  ? '进度只保存在独立演示库。'
+                  : '核对后进入客观测验，进度保存在本机。'}
+            </span>
           </div>
         ) : (
           <div className="card-back word-meaning">
@@ -221,7 +251,8 @@ export function WordCard({ entry }: { entry: LexiconEntry }) {
         variant="quiet"
         aria-expanded={back}
         aria-controls={contentId}
-        onClick={() => setBack((value) => !value)}
+        disabled={disabled}
+        onClick={onFlip ?? (() => setBack((value) => !value))}
       >
         <ArrowClockwise size={18} aria-hidden="true" />
         {back ? '回到正面' : '翻卡查看释义'}

@@ -1240,6 +1240,21 @@ select {
   .daily-card .button {
     margin-top: 16px;
   }
+  .home-page .daily-card .button {
+    margin-top: 8px;
+  }
+  .home-page .daily-empty-status {
+    padding-block: 6px;
+  }
+  .home-page .daily-count {
+    margin-bottom: 8px;
+  }
+  .home-page .home-explore {
+    margin-top: 16px;
+  }
+  .home-page .home-learning-links {
+    margin-top: 8px;
+  }
   .demo-caption {
     margin-top: 8px;
   }
@@ -1409,6 +1424,243 @@ select {
   font-size: 0.8125rem;
   color: var(--color-muted);
   margin-bottom: 20px;
+}
+
+/* 阶段03扩展既有词卡和按钮，不建立另一套设计令牌。 */
+.home-learning-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  color: var(--color-brand-deep);
+}
+.home-learning-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.learning-main {
+  max-width: 1120px;
+}
+.learning-page > .back-link {
+  margin-bottom: 12px;
+}
+.learning-page .page-heading {
+  margin-bottom: 14px;
+}
+.learning-page .demo-notice {
+  margin-bottom: 16px;
+}
+.learning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(250px, 0.8fr);
+  gap: 24px;
+  align-items: start;
+}
+.learning-workspace,
+.learning-rail {
+  min-width: 0;
+}
+.learning-progress {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+}
+.learning-start-panel,
+.learning-question-panel,
+.learning-feedback-panel,
+.learning-completion-panel {
+  padding: 26px 28px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  overflow-wrap: anywhere;
+}
+.learning-start-panel h2,
+.learning-feedback-panel h2,
+.learning-completion-panel h2 {
+  font-size: 1.375rem;
+  line-height: 1.5;
+}
+.learning-start-panel p,
+.learning-completion-panel p {
+  margin-top: 14px;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+.learning-start-panel ol {
+  padding-left: 22px;
+  margin: 20px 0;
+}
+.learning-start-panel li + li {
+  margin-top: 12px;
+}
+.learning-word-card .word-identity {
+  margin: 14px 0 18px;
+}
+.learning-word-card .word-identity h2 {
+  font-size: 2.75rem;
+}
+.learning-word-card .card-front {
+  min-height: 80px;
+}
+.learning-word-card .word-meaning h3 {
+  font-size: 1.375rem;
+}
+.learning-word-card .preview-examples {
+  margin: 14px 0;
+}
+.learning-word-card .grammar {
+  margin-top: 16px;
+}
+.learning-rail {
+  padding: 8px 0;
+}
+.learning-rail h2 {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+.learning-rail > p {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  margin-top: 12px;
+}
+.learning-rail > .button {
+  margin-top: 16px;
+  width: 100%;
+}
+.learning-save-status {
+  min-height: 24px;
+  margin-top: 8px;
+  font-size: 0.8125rem;
+  color: var(--color-brand-deep);
+}
+.learning-save-status [role='alert'] {
+  color: var(--color-error);
+  overflow-wrap: anywhere;
+}
+.learning-rail .learning-retention-note {
+  font-size: 0.8125rem;
+  color: var(--color-brand-deep);
+}
+.goal-control {
+  margin-top: 18px;
+}
+.goal-control select {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font: inherit;
+}
+.goal-control > p {
+  color: var(--color-muted);
+  margin-top: 8px;
+  font-size: 0.75rem;
+}
+.learning-rail .learning-storage-note {
+  font-size: 0.75rem;
+}
+.learning-task-label {
+  color: var(--color-brand-deep);
+  font-size: 0.8125rem;
+}
+.learning-question-panel h2 {
+  font-size: 2.25rem;
+  margin: 16px 0;
+}
+.learning-question-panel fieldset {
+  border: 0;
+  min-width: 0;
+}
+.learning-question-panel legend {
+  font-weight: 800;
+  font-size: 1.0625rem;
+  margin-bottom: 18px;
+}
+.learning-choices {
+  display: grid;
+  gap: 12px;
+}
+.learning-choices .button {
+  white-space: normal;
+  text-align: left;
+  justify-content: flex-start;
+  overflow-wrap: anywhere;
+}
+.learning-feedback-panel > svg,
+.learning-completion-panel > svg {
+  color: var(--color-brand-deep);
+  margin-bottom: 12px;
+}
+.learning-feedback-panel.incorrect {
+  background: var(--color-error-soft);
+}
+.learning-feedback-panel.incorrect > svg,
+.learning-feedback-panel.incorrect h2 {
+  color: var(--color-error);
+}
+.learning-feedback-panel p {
+  margin-top: 18px;
+  font-size: 0.9375rem;
+}
+.learning-feedback-panel .correct-answer {
+  color: var(--color-ink);
+}
+.learning-completion-panel > h3 {
+  margin-top: 22px;
+}
+.learning-completion-panel .dimension-list {
+  gap: 8px;
+  margin-top: 12px;
+}
+.learning-completion-panel .dimension-empty {
+  padding: 8px 0;
+}
+.learning-completion-panel .dimension-empty p {
+  margin-top: 4px;
+  font-size: 0.75rem;
+}
+.learning-empty {
+  max-width: 760px;
+  padding: 24px 0;
+}
+.learning-empty > p {
+  color: var(--color-muted);
+}
+.learning-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.storage-status {
+  padding: 24px 0;
+}
+.storage-status .button {
+  margin: 18px 0;
+}
+@media (max-width: 800px) {
+  .learning-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .learning-start-panel,
+  .learning-question-panel,
+  .learning-feedback-panel,
+  .learning-completion-panel {
+    padding: 22px;
+  }
+  .learning-rail {
+    padding: 6px 0 20px;
+  }
 }
 .content-preview-notice .demo-label {
   white-space: nowrap;

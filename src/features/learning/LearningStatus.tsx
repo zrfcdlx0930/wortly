@@ -1,0 +1,77 @@
+import { Link } from 'react-router-dom'
+import { Button, PageHeading } from '../../components/ui'
+import { goals } from '../../domain/learning/model'
+import type { DailyGoal } from '../../domain/learning/model'
+import { useLearning } from './context'
+
+export function LearningStorageStatus() {
+  const { ready, error, reload } = useLearning()
+  return (
+    <section className="storage-status" aria-busy={!ready}>
+      <PageHeading
+        title={error ? '本地进度暂时无法读取' : '正在读取本地进度'}
+        description={error ?? '请稍候，正在恢复这台浏览器保存的学习记录。'}
+      />
+      {error ? (
+        <>
+          <p role="alert">
+            原记录不会被自动清空，也不会把保存失败当作学习完成。
+          </p>
+          <Button
+            onClick={() => {
+              void reload()
+            }}
+          >
+            重试读取
+          </Button>
+          <Link className="back-link" to="/">
+            返回学习首页
+          </Link>
+        </>
+      ) : (
+        <p role="status">读取中…</p>
+      )}
+    </section>
+  )
+}
+export function LearningSaveStatus() {
+  const { busy, message } = useLearning()
+  return (
+    <div className="learning-save-status" aria-live="polite">
+      {message ? (
+        <p role="alert">{message}</p>
+      ) : busy ? (
+        <p>正在保存到本机…</p>
+      ) : null}
+    </div>
+  )
+}
+export function GoalSelector({ id = 'daily-goal' }: { id?: string }) {
+  const { data, busy, send, scope } = useLearning()
+  return (
+    <div className="goal-control">
+      <label className="field-label" htmlFor={id}>
+        {scope === 'demo' ? '演示每日新词目标' : '每日新词'}
+      </label>
+      <select
+        id={id}
+        value={data.goal}
+        disabled={busy}
+        aria-describedby={`${id}-help`}
+        onChange={(event) => {
+          void send({
+            type: 'set-goal',
+            goal: Number(event.target.value) as DailyGoal,
+          })
+        }}
+      >
+        {goals.map((goal) => (
+          <option key={goal} value={goal}>
+            {goal} 个词 / 天
+          </option>
+        ))}
+      </select>
+      <p id={`${id}-help`}>未开始的小组随目标调整；已开始的小组会保留。</p>
+    </div>
+  )
+}

@@ -64,7 +64,7 @@
 - [实际工作摘要](prompt-history/phase03-learning/work-summary.md)
 - [原始 Prompt](prompt-history/phase03-learning/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：047d718。
+- 已关联提交：047d718、e255a7a。
 
 ## 本地归档事件
 
@@ -172,3 +172,21 @@
 - 2026-10-19T07:34:13.259Z · test_recorded · phase03-learning
 - 2026-10-19T07:34:49.916Z · test_recorded · phase03-learning
 - 2026-10-19T07:35:13.454Z · test_recorded · phase03-learning
+- 2026-10-19T07:35:34.806Z · git_commit · phase03-learning · e255a7a4cea2cfcd2b68d0b4771f50204b533463
+- 2026-10-19T07:39:28.653Z · test_recorded · phase03-learning
+- 2026-10-19T07:41:51.984Z · test_recorded · phase03-learning
+- 2026-10-19T07:42:29.178Z · test_recorded · phase03-learning
+- 2026-10-19T07:42:52.243Z · test_recorded · phase03-learning
+- 2026-10-19T07:43:16.213Z · test_recorded · phase03-learning
+- 2026-10-19T07:44:36.048Z · test_recorded · phase03-learning
+- 2026-10-19T07:45:11.534Z · test_recorded · phase03-learning
+- 2026-10-19T10:47:49.290Z · followup_captured · phase03-learning
+- 2026-10-19T10:49:35.891Z · test_recorded · phase03-learning
+- 2026-10-19T10:57:50.176Z · test_recorded · phase03-learning
+- 2026-10-19T11:05:35.282Z · test_recorded · phase03-learning
+- 2026-10-19T11:06:09.836Z · test_recorded · phase03-learning
+- 2026-10-19T11:06:22.736Z · test_recorded · phase03-learning
+- 2026-10-19T11:06:42.919Z · test_recorded · phase03-learning
+- 2026-10-19T11:07:53.284Z · test_recorded · phase03-learning
+- 2026-10-19T11:09:12.003Z · visible_messages_captured · phase03-learning
+- 2026-10-19T11:10:27.273Z · test_recorded · phase03-learning

@@ -4,7 +4,7 @@
 
 当前阶段：03；当前归档任务：phase03-learning。
 
-索引覆盖的内容提交：047d718ca8c6371c911c985d57983212f1d663e9。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：e255a7a4cea2cfcd2b68d0b4771f50204b533463。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -24,7 +24,7 @@
 - **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-58-00-703Z.md) · 待手动导出
 - **10词人工语言审核表（待审核）**： [Prompt](prompt-history/phase02-human-review/original-prompt.txt) · [工作摘要](prompt-history/phase02-human-review/work-summary.md) · [可见消息](prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.md) · 待手动导出
 - **阶段02语言初审收尾修订**： [Prompt](prompt-history/phase02-closeout/original-prompt.txt) · [工作摘要](prompt-history/phase02-closeout/work-summary.md) · [可见消息](prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.md) · 待手动导出
-- **新词学习闭环与IndexedDB持久化**： [Prompt](prompt-history/phase03-learning/original-prompt.txt) · [工作摘要](prompt-history/phase03-learning/work-summary.md) · 可见消息待保存 · 待手动导出
+- **新词学习闭环与IndexedDB持久化**： [Prompt](prompt-history/phase03-learning/original-prompt.txt) · [工作摘要](prompt-history/phase03-learning/work-summary.md) · [可见消息](prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -107,6 +107,21 @@
 - [typecheck](test-results/2026-10-19T07-34-02-407Z-typecheck.json)：退出码 0，2026-10-19T07:34:02.407Z，10839ms；[原始输出](test-results/2026-10-19T07-34-02-407Z-typecheck.log)
 - [unit](test-results/2026-10-19T07-34-23-472Z-unit.json)：退出码 0，2026-10-19T07:34:23.472Z，26433ms；[原始输出](test-results/2026-10-19T07-34-23-472Z-unit.log)
 - [lint](test-results/2026-10-19T07-35-00-011Z-lint.json)：退出码 1，2026-10-19T07:35:00.011Z，13429ms；[原始输出](test-results/2026-10-19T07-35-00-011Z-lint.log)
+- [lint](test-results/2026-10-19T07-39-13-570Z-lint.json)：退出码 0，2026-10-19T07:39:13.570Z，15069ms；[原始输出](test-results/2026-10-19T07-39-13-570Z-lint.log)
+- [typecheck](test-results/2026-10-19T07-41-41-273Z-typecheck.json)：退出码 2，2026-10-19T07:41:41.273Z，10701ms；[原始输出](test-results/2026-10-19T07-41-41-273Z-typecheck.log)
+- [unit](test-results/2026-10-19T07-42-02-182Z-unit.json)：退出码 0，2026-10-19T07:42:02.182Z，26985ms；[原始输出](test-results/2026-10-19T07-42-02-182Z-unit.log)
+- [lint](test-results/2026-10-19T07-42-39-341Z-lint.json)：退出码 0，2026-10-19T07:42:39.341Z，12890ms；[原始输出](test-results/2026-10-19T07-42-39-341Z-lint.log)
+- [build](test-results/2026-10-19T07-43-02-413Z-build.json)：退出码 2，2026-10-19T07:43:02.413Z，13787ms；[原始输出](test-results/2026-10-19T07-43-02-413Z-build.log)
+- [typecheck](test-results/2026-10-19T07-44-25-403Z-typecheck.json)：退出码 0，2026-10-19T07:44:25.403Z，10634ms；[原始输出](test-results/2026-10-19T07-44-25-403Z-typecheck.log)
+- [build](test-results/2026-10-19T07-44-46-111Z-build.json)：退出码 0，2026-10-19T07:44:46.111Z，25410ms；[原始输出](test-results/2026-10-19T07-44-46-111Z-build.log)
+- [e2e](test-results/2026-10-19T10-48-56-848Z-e2e.json)：退出码 1，2026-10-19T10:48:56.848Z，39036ms；[原始输出](test-results/2026-10-19T10-48-56-848Z-e2e.log)
+- [unit](test-results/2026-10-19T10-57-25-738Z-unit.json)：退出码 1，2026-10-19T10:57:25.738Z，24427ms；[原始输出](test-results/2026-10-19T10-57-25-738Z-unit.log)
+- [unit](test-results/2026-10-19T11-05-08-183Z-unit.json)：退出码 0，2026-10-19T11:05:08.183Z，27088ms；[原始输出](test-results/2026-10-19T11-05-08-183Z-unit.log)
+- [typecheck](test-results/2026-10-19T11-05-58-054Z-typecheck.json)：退出码 0，2026-10-19T11:05:58.054Z，11772ms；[原始输出](test-results/2026-10-19T11-05-58-054Z-typecheck.log)
+- [lint](test-results/2026-10-19T11-06-08-721Z-lint.json)：退出码 0，2026-10-19T11:06:08.721Z，14001ms；[原始输出](test-results/2026-10-19T11-06-08-721Z-lint.log)
+- [build](test-results/2026-10-19T11-06-19-107Z-build.json)：退出码 0，2026-10-19T11:06:19.107Z，23801ms；[原始输出](test-results/2026-10-19T11-06-19-107Z-build.log)
+- [e2e](test-results/2026-10-19T11-07-10-937Z-e2e.json)：退出码 0，2026-10-19T11:07:10.937Z，42341ms；[原始输出](test-results/2026-10-19T11-07-10-937Z-e2e.log)
+- [format](test-results/2026-10-19T11-10-21-778Z-format.json)：退出码 0，2026-10-19T11:10:21.778Z，5483ms；[原始输出](test-results/2026-10-19T11-10-21-778Z-format.log)
 
 ## 快速入口
 

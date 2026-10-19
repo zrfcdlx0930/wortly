@@ -1,11 +1,31 @@
-import { ArrowUpRight, Fire, ArrowClockwise } from '@phosphor-icons/react'
+import {
+  ArrowUpRight,
+  Fire,
+  ArrowClockwise,
+  Check,
+} from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { InitialStateNotice, LearnLink, PageHeading } from '../components/ui'
+import { InitialStateNotice, PageHeading } from '../components/ui'
 import { themes } from '../domain/themes'
-import { initialLearningState as stats } from '../domain/initial-learning-state'
+import { learningStats, dailyPlan } from '../domain/learning/engine'
+import { localDay } from '../domain/learning/model'
+import { useLearning } from '../features/learning/context'
+import { LearningStorageStatus } from '../features/learning/LearningStatus'
 import { ThemeIcon } from '../components/ThemeIcon'
 
 export function HomePage() {
+  const { data, pool, day, ready, error } = useLearning()
+  if (!ready || error) return <LearningStorageStatus />
+  const stats = learningStats(data, day)
+  const active = data.session && data.session.phase !== 'complete'
+  const plan = dailyPlan(data, pool, day)
+  const monday = new Date(`${day}T12:00:00`)
+  monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7))
+  const week = Array.from({ length: 7 }, (_, index) => {
+    const date = new Date(monday)
+    date.setDate(date.getDate() + index)
+    return localDay(date)
+  })
   return (
     <div className="home-page">
       <PageHeading
@@ -16,7 +36,7 @@ export function HomePage() {
           Schön, dass du da bist.
         </span>
       </PageHeading>
-      <InitialStateNotice />
+      {!Object.keys(data.progress).length && !active && <InitialStateNotice />}
       <div className="home-grid">
         <section className="daily-card" aria-labelledby="daily-title">
           <div className="flex items-center justify-between gap-4">
@@ -28,13 +48,27 @@ export function HomePage() {
           </p>
           <div className="daily-count">
             <strong>{stats.newWords}</strong>
-            <span>个词 · 今日新词</span>
+            <span>/ {data.goal} 词 · 今日首次学习</span>
           </div>
-          <p className="daily-empty-status">今日尚未开始 · 每日计划待开放</p>
-          <LearnLink />
+          <p className="daily-empty-status">
+            {active
+              ? '未完成小组已保存，随时继续。'
+              : stats.newWords
+                ? `今日已完成${stats.newWords}词首次学习`
+                : '今日尚未开始 · 计划仅使用已发布词条'}
+          </p>
+          <Link className="button button-primary" to="/learn">
+            {active ? '继续学习' : '开始学习'}
+          </Link>
           <span className="demo-caption">
-            3 个示例词 · 不保存、不计入学习记录
+            {pool.length
+              ? `当前计划${plan.wordIds.length}词 · 完成不代表长期掌握`
+              : '暂无已发布词条，正式入口显示空状态。'}
           </span>
+          <div className="home-learning-links">
+            <Link to="/learn/demo">隔离学习演示</Link>
+            <Link to="/demo">体验词卡演示</Link>
+          </div>
         </section>
         <div className="home-side">
           <section className="review-card">
@@ -49,7 +83,10 @@ export function HomePage() {
               <span className="muted text-sm">复习计划将在后续版本开放</span>
             </div>
           </section>
-          <section className="streak-card" aria-label="连续学习未开始">
+          <section
+            className="streak-card"
+            aria-label={stats.streak ? '连续学习天数' : '连续学习未开始'}
+          >
             <div className="streak-title">
               <Fire size={24} weight="duotone" aria-hidden="true" />
               <h2>
@@ -57,20 +94,30 @@ export function HomePage() {
               </h2>
             </div>
             <div className="week-row">
-              {['一', '二', '三', '四', '五', '六', '日'].map((day) => (
-                <div key={day}>
-                  <span>{day}</span>
-                  <span
-                    className="day-dot"
-                    role="img"
-                    aria-label={`周${day}暂无学习记录`}
-                  >
-                    <span className="day-empty" />
-                  </span>
-                </div>
-              ))}
+              {['一', '二', '三', '四', '五', '六', '日'].map(
+                (label, index) => (
+                  <div key={label}>
+                    <span>{label}</span>
+                    <span
+                      className={`day-dot ${data.activityDays.includes(week[index]!) ? 'done' : ''}`}
+                      role="img"
+                      aria-label={`周${label}${data.activityDays.includes(week[index]!) ? '已有答题记录' : '暂无学习记录'}`}
+                    >
+                      {data.activityDays.includes(week[index]!) ? (
+                        <Check size={13} aria-hidden="true" />
+                      ) : (
+                        <span className="day-empty" />
+                      )}
+                    </span>
+                  </div>
+                ),
+              )}
             </div>
-            <p>还没有连续学习记录，从未来的第一天开始。</p>
+            <p>
+              {stats.streak
+                ? '按实际答题日期累计，继续按自己的节奏。'
+                : '还没有连续学习记录，从第一天开始。'}
+            </p>
           </section>
         </div>
       </div>

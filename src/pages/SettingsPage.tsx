@@ -1,39 +1,38 @@
 import { Archive, Flag, SpeakerHigh } from '@phosphor-icons/react'
 import { BackLink, Button, PageHeading } from '../components/ui'
+import { useLearning } from '../features/learning/context'
+import {
+  GoalSelector,
+  LearningSaveStatus,
+  LearningStorageStatus,
+} from '../features/learning/LearningStatus'
 
 export function SettingsPage() {
+  const { ready, error } = useLearning()
+  if (!ready || error) return <LearningStorageStatus />
   return (
     <>
       <BackLink />
       <PageHeading
         title="按照自己的节奏。"
-        description="这里是设置框架，以下选项暂不可修改或保存。"
+        description="每日目标保存在当前浏览器；备份和发音尚未实现。"
       />
       <div className="settings-list">
         <section className="setting-section">
           <Flag size={26} aria-hidden="true" />
           <div>
             <h2>每日学习目标</h2>
-            <p id="goal-help">后续可调整每天认识的新词数量。</p>
-            <label className="field-label" htmlFor="daily-goal">
-              每日新词
-            </label>
-            <select
-              id="daily-goal"
-              disabled
-              defaultValue="5"
-              aria-describedby="goal-help"
-            >
-              <option value="5">5 个词 / 天（示例）</option>
-            </select>
+            <p>默认10词，可按自己的节奏调整。</p>
+            <GoalSelector />
+            <LearningSaveStatus />
           </div>
-          <span className="small-tag">尚未实现</span>
+          <span className="small-tag">本机保存</span>
         </section>
         <section className="setting-section">
           <Archive size={26} aria-hidden="true" />
           <div>
             <h2>数据与备份</h2>
-            <p>后续支持导出、导入 JSON 备份。当前没有正式学习数据。</p>
+            <p>学习进度使用本机IndexedDB；JSON导入导出备份尚未实现。</p>
             <div className="flex flex-wrap gap-3">
               <Button variant="secondary" disabled>
                 导出备份
@@ -61,8 +60,7 @@ export function SettingsPage() {
       <section className="offline-info">
         <h2>关于离线使用</h2>
         <p>
-          生产版本首次联网打开并完成缓存后，可以离线打开这些页面和词卡样板。发音、AI
-          与正式学习数据不在当前离线范围内。
+          生产版本首次联网打开并完成缓存后，可离线学习已打包内容并保存或恢复本机进度。外部来源链接需联网；本阶段没有发音或在线AI功能。
         </p>
         <p>
           可通过支持 PWA 的浏览器菜单安装 Wortly；iOS 可在 Safari

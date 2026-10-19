@@ -1,9 +1,28 @@
 import { render, screen, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { HomePage } from './HomePage'
 import { RecordsPage } from './RecordsPage'
 import { LibraryPage } from './LibraryPage'
+
+// 这里只检查初始界面；真实IndexedDB/恢复由存储测试与Chromium单独验证。
+vi.mock('../features/learning/context', async () => {
+  const { emptyLearningState } = await import('../domain/learning/model')
+  return {
+    useLearning: () => ({
+      data: emptyLearningState('real'),
+      pool: [],
+      scope: 'real',
+      day: '2026-10-20',
+      ready: true,
+      busy: false,
+      error: null,
+      message: null,
+      send: vi.fn(),
+      reload: vi.fn(),
+    }),
+  }
+})
 
 describe('阶段 01 默认未开始状态', () => {
   it('记录汇总为零，未采集的正确率保持缺失而不是百分比', () => {
@@ -20,7 +39,7 @@ describe('阶段 01 默认未开始状态', () => {
     expect(screen.getAllByText('暂无数据')).toHaveLength(3)
     expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
     expect(screen.queryByText(/\d+%/)).not.toBeInTheDocument()
-    expect(screen.getByText(/正式学习记录尚未接入/)).toBeVisible()
+    expect(screen.getByText(/当前尚无正式学习记录/)).toBeVisible()
   })
   it('首页没有已完成日期或虚构待复习词数', () => {
     const { container } = render(

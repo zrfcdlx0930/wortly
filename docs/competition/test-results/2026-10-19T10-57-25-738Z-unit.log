@@ -1,0 +1,58 @@
+
+> wortly@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/domain/learning/engine.test.ts (11 tests | 2 failed) 69ms
+   ❯ 阶段03学习计划和纯领域状态机 (11)
+     × 同一名词两个维度错误优先重练，不被可选复数抽查抢占额度 15ms
+     × 靠后错误保留重练额度，利用后续词卡间隔后再重练 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/domain/learning/engine.test.ts > 阶段03学习计划和纯领域状态机 > 同一名词两个维度错误优先重练，不被可选复数抽查抢占额度
+AssertionError: expected +0 to be 1 // Object.is equality
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ src/domain/learning/engine.test.ts:193:73
+    191|     )
+    192|     expect(state.progress['wl-9001']!.dimensions.meaning!.retryAttempt…
+    193|     expect(state.progress['wl-9001']!.dimensions.gender!.retryAttempts…
+       |                                                                         ^
+    194|     expect(state.session!.extraUsed).toBe(2)
+    195|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/domain/learning/engine.test.ts > 阶段03学习计划和纯领域状态机 > 靠后错误保留重练额度，利用后续词卡间隔后再重练
+AssertionError: expected +0 to be 1 // Object.is equality
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ src/domain/learning/engine.test.ts:208:74
+    206|         current.session!.question?.dimension === 'meaning',
+    207|     )
+    208|     expect(state.progress['wl-9004']!.dimensions.meaning!.retryAttempt…
+       |                                                                          ^
+    209|     expect(state.session!.extraUsed).toBeLessThanOrEqual(2)
+    210|     expect(state.session!.deferredMistakes).toBe(0)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 10 passed (11)
+      Tests  2 failed | 65 passed (67)
+   Start at  18:57:27
+   Duration  22.65s (import 62%, environment 26%, setup 7%, tests 4%, transform 1%)
+

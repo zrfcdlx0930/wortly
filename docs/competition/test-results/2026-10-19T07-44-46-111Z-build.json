@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "profile": "build",
+  "stageId": "phase03-learning",
+  "command": [
+    "npm",
+    "run",
+    "build"
+  ],
+  "startedAt": "2026-10-19T07:44:46.111Z",
+  "endedAt": "2026-10-19T07:45:11.524Z",
+  "durationMs": 25410,
+  "head": "e255a7a4cea2cfcd2b68d0b4771f50204b533463",
+  "workingTree": "M docs/competition/development-log.md\n M docs/competition/events.jsonl\n M docs/competition/evidence-index.md\n M docs/competition/git-milestones.md\n M docs/competition/stages.json\n M e2e/app.spec.ts\n M e2e/ui-layout.spec.ts\n M src/app/App.tsx\n M src/components/ui.tsx\n D src/domain/initial-learning-state.ts\n M src/features/lexicon/WordCard.tsx\n M src/pages/HomePage.tsx\n M src/pages/RecordsPage.tsx\n M src/pages/SettingsPage.tsx\n M src/pages/initial-state.test.tsx\n M src/styles/app.css\n?? docs/competition/test-results/2026-10-19T07-39-13-570Z-lint.json\n?? docs/competition/test-results/2026-10-19T07-39-13-570Z-lint.log\n?? docs/competition/test-results/2026-10-19T07-41-41-273Z-typecheck.json\n?? docs/competition/test-results/2026-10-19T07-41-41-273Z-typecheck.log\n?? docs/competition/test-results/2026-10-19T07-42-02-182Z-unit.json\n?? docs/competition/test-results/2026-10-19T07-42-02-182Z-unit.log\n?? docs/competition/test-results/2026-10-19T07-42-39-341Z-lint.json\n?? docs/competition/test-results/2026-10-19T07-42-39-341Z-lint.log\n?? docs/competition/test-results/2026-10-19T07-43-02-413Z-build.json\n?? docs/competition/test-results/2026-10-19T07-43-02-413Z-build.log\n?? docs/competition/test-results/2026-10-19T07-44-25-403Z-typecheck.json\n?? docs/competition/test-results/2026-10-19T07-44-25-403Z-typecheck.log\n?? e2e/learning.spec.ts\n?? src/features/learning/DimensionStats.tsx\n?? src/features/learning/LearningPage.test.tsx\n?? src/features/learning/LearningPage.tsx\n?? src/features/learning/LearningProvider.tsx\n?? src/features/learning/LearningStatus.tsx\n?? src/features/learning/context.ts",
+  "sourceFiles": [
+    {
+      "file": "e2e/learning.spec.ts",
+      "sha256": "409e7f918fe5a0c80736041a15862cb53dbf5f81ef868c7f8dfc888a9ac06d2f"
+    },
+    {
+      "file": "src/features/learning/DimensionStats.tsx",
+      "sha256": "72b6ffc8b436ff3c7c6d50283d5e7c06bf2ab83df083814f6a5f8de8a0820c0e"
+    },
+    {
+      "file": "src/features/learning/LearningPage.test.tsx",
+      "sha256": "cb2c8f5a0e062762621a3b187ad181b4d0b039f23e78201b1949429deef5aa52"
+    },
+    {
+      "file": "src/features/learning/LearningPage.tsx",
+      "sha256": "6ca3236d9716cd374761abcd6c8654a6278977df190608fca168e888a44cfa5c"
+    },
+    {
+      "file": "src/features/learning/LearningProvider.tsx",
+      "sha256": "c861a215cb87ad506f281e439968da7070fec39269d1d936322eb370807ffb7a"
+    },
+    {
+      "file": "src/features/learning/LearningStatus.tsx",
+      "sha256": "cdfd89885f8817aeef3e70443ee1c235dc6184326cbac60eaec74e5754b186da"
+    },
+    {
+      "file": "src/features/learning/context.ts",
+      "sha256": "d2d1522956fdd5cb8819b2e0a14fd91741fc5ecc670019dc52832b77f543313e"
+    },
+    {
+      "file": ".githooks/post-commit",
+      "sha256": "95e0e3ffa568790e84babc12e2bacdcb8c019786065e386c695d7e001174071e"
+    },
+    {
+      "file": ".githooks/pre-commit",
+      "sha256": "29b8cc8b0c0e69a7ca1cf4cd0dcd53a864dfccf12f72ed0ce5d6ace6e2f2a1e5"
+    },
+    {
+      "file": ".npmrc",
+      "sha256": "cde76ca04e048c3eba070a2c0dfcf5b723cf6014eab177157096b924f24ec4ca"
+    },
+    {
+      "file": "e2e/app.spec.ts",
+      "sha256": "c288b558ade4f287d8c4ef3df0ca36d56a8e9365ca33938dd2e0f495b60c7dcc"
+    },
+    {
+      "file": "e2e/lexicon.spec.ts",
+      "sha256": "9a49d1ee7194e736ee5c655e2ade7ab546c88d15b4c69e53376870bff7e7473b"
+    },
+    {
+      "file": "e2e/ui-layout.spec.ts",
+      "sha256": "d4971d91d92b07d09dc18e0436d409c324d76798518cdd57e7fd437b5c55293a"
+    },
+    {
+      "file": "eslint.config.js",
+      "sha256": "ee95b8bced0120b743f76042aa233ea0632fae50611eb26f9769f52848e3fc95"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "3aef6e06764b916dc59053f6cb17ff2102a57cbf40fd3db2494dd607811c5b15"
+    },
+    {
+      "file": "package.json",
+      "sha256": "0d6bed96008a407eb6adefecd84fb17c665ef30127786fdd741f6ca2892b354f"
+    },
+    {
+      "file": "playwright.config.ts",
+      "sha256": "d3bfc66524788724915af2b28a7481f53feb117065ceddf43d51750c5b50e781"
+    },
+    {
+      "file": "public/icons/apple-touch-icon.png",
+      "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611"
+    },
+    {
+      "file": "public/icons/icon-192.png",
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+    },
+    {
+      "file": "public/icons/maskable-512.png",
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+    },
+    {
+      "file": "public/icons/wortly.svg",
+      "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7"
+    },
+    {
+      "file": "public/licenses/Nunito-Sans-OFL.txt",
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "public/licenses/Phosphor-MIT.txt",
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "scripts/capture-ui.mjs",
+      "sha256": "90f87e1012184616f1ca5ad7270e393c9623af6155cc2def861c58274b8b14c4"
+    },
+    {
+      "file": "scripts/competition-evidence.mjs",
+      "sha256": "a4c1d3dd8810c09944c12efb9e3ddac36eac48da78e71890ae22265ad6ea0e30"
+    },
+    {
+      "file": "scripts/competition-evidence.test.mjs",
+      "sha256": "e44e2d51c33ec50119d074751dbc38df25a318d4fc69cfed3a245c2c9c933932"
+    },
+    {
+      "file": "scripts/generate-icons.mjs",
+      "sha256": "851b4d00ff726ee74cd7096203e06774e7a559a6246959c299d345cfe27e80f7"
+    },
+    {
+      "file": "scripts/validate-lexicon.mjs",
+      "sha256": "4a8104ad78d8dfa05bcbf4fc080154d97ba6b0ddc74d13f3f2321d9a0213a2e5"
+    },
+    {
+      "file": "src/app/App.tsx",
+      "sha256": "5fc6547e17be0bf63263aa7d3775e42470afeba5260769a66ed3276f36611b15"
+    },
+    {
+      "file": "src/components/PwaNotice.tsx",
+      "sha256": "63fcce472c536538a1b0227ecac5e588e2b378c9c391629fe15b55238fa3507d"
+    },
+    {
+      "file": "src/components/ThemeIcon.tsx",
+      "sha256": "3ce6fdc4274a63eaa94d9d344f96fb2334c5cb60e0e9c50e7dfe8b901a72cc1f"
+    },
+    {
+      "file": "src/components/ui.test.tsx",
+      "sha256": "fe58f0b6e2873e891656d1a334bfb78b88a59fc93a20e1ffd9e0ded23c39cf31"
+    },
+    {
+      "file": "src/components/ui.tsx",
+      "sha256": "834577a8f95d5f0fc6c4e4925abff3d3249a10f3eadabe69528f4eb9831a5e7f"
+    },
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "sha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef"
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "sha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3"
+    },
+    {
+      "file": "src/domain/demo-content.ts",
+      "sha256": "0bf5a01ae0905394e8d0de333c89ec3052dc44b31c10dd4342b87e0eecda4961"
+    },
+    {
+      "file": "src/domain/initial-learning-state.ts",
+      "sha256": null
+    },
+    {
+      "file": "src/domain/learning/engine.test.ts",
+      "sha256": "fca93f68c68b71a86cb2fde7b8c9544028812d5ac93f76f899e3cc10e087db8d"
+    },
+    {
+      "file": "src/domain/learning/engine.ts",
+      "sha256": "7449b0933add7215ef6747c0d86dccbe1762eb82cc6841f90263ae189897ca18"
+    },
+    {
+      "file": "src/domain/learning/model.ts",
+      "sha256": "f2446cadb5c5d674e2887b89c2f3734fbd3da961a5601e0f5777d57baaf080d5"
+    },
+    {
+      "file": "src/domain/learning/questions.ts",
+      "sha256": "d7372923cf82972622d4cf14d7267c1d1e4234242e5763591cdfc86f58052dd7"
+    },
+    {
+      "file": "src/domain/lexicon/catalog.test.ts",
+      "sha256": "0a9ad8c774c0517058e9e482a362aca9c4ed05c4bb3bbf9c9a3c32868215bf67"
+    },
+    {
+      "file": "src/domain/lexicon/catalog.ts",
+      "sha256": "a6d8d4172b062b6c2b528f2325fa37adcc3aa801ae99e04138987b609024b88b"
+    },
+    {
+      "file": "src/domain/lexicon/schema.test.ts",
+      "sha256": "01c3f976557b3cd6db304fce80f7b430fdb4972e6ec278dec51234474b29f141"
+    },
+    {
+      "file": "src/domain/lexicon/schema.ts",
+      "sha256": "bf8597ffef6cc17d8c656a8b737920cf0ac577b595cfe03ede57523367460a35"
+    },
+    {
+      "file": "src/domain/themes.ts",
+      "sha256": "64a341819bc179e508382863d60e8eae317c0d6a4bc562e23554d7c69487508f"
+    },
+    {
+      "file": "src/features/card-demo/DemoPage.test.tsx",
+      "sha256": "6ad1f7443f4b5a2bf7f5f157f0285b8bfb5c62c019d28444ea5962abeac87789"
+    },
+    {
+      "file": "src/features/card-demo/DemoPage.tsx",
+      "sha256": "9655034ba4cf39222eb48d6049d57dacf753dd7b530caeb1f10e1e18ecc31b63"
+    },
+    {
+      "file": "src/features/card-demo/demo-machine.test.ts",
+      "sha256": "5ee82b9c250a744a12ec06afbf61a2703014fd5c116d11f3fe2fecf07a1426d3"
+    },
+    {
+      "file": "src/features/card-demo/demo-machine.ts",
+      "sha256": "03ac306ccb09eac62ec890505bef8008870ba9b9443087e93a0002917efa4a80"
+    },
+    {
+      "file": "src/features/learning/catalog.ts",
+      "sha256": "cf8e80cf3a47c9bcdcff202d47b1c9102cfea9f1c7ae54b5214d2b49222806b1"
+    },
+    {
+      "file": "src/features/lexicon/PreviewPage.tsx",
+      "sha256": "191980afb2be64980318365f92a3c5b3418bddd008d7a464c7e2dce23f296d41"
+    },
+    {
+      "file": "src/features/lexicon/ThemePage.tsx",
+      "sha256": "8ba5eb78d9182983521b6383415ef4d0d305ec9fa29f86850903da5e37b3465b"
+    },
+    {
+      "file": "src/features/lexicon/WordCard.test.tsx",
+      "sha256": "f7e24d29143dbb19e59ef9ee060de2fd14f12d3ca1e1831fdd6e29b84400d677"
+    },
+    {
+      "file": "src/features/lexicon/WordCard.tsx",
+      "sha256": "0d939912e882085b6fa093d87dd2c545f69e2258e73c8d1c1f1cb7006c3f636f"
+    },
+    {
+      "file": "src/features/lexicon/labels.ts",
+      "sha256": "9444568d52c19d949d138483bfe2f6106a7702ac03ca5de35778e78c9be69238"
+    },
+    {
+      "file": "src/main.tsx",
+      "sha256": "111d5968b3f07fac857a575da531353ed445555ce0fe2a02d9a52afa9a8fb0f0"
+    },
+    {
+      "file": "src/pages/HomePage.tsx",
+      "sha256": "acbe0a43cfd9df24c4a26661d4840971b085f62ab901d1f45bc7d2c794f7634a"
+    },
+    {
+      "file": "src/pages/LibraryPage.tsx",
+      "sha256": "e14006dd31f144c035a878c04072269c41d999c55a5c85644c6a7360e7401085"
+    },
+    {
+      "file": "src/pages/RecordsPage.tsx",
+      "sha256": "6ebc6d06205e6509da547797b6c189ddb1a1ff5e9d766d650801759a6fb300f4"
+    },
+    {
+      "file": "src/pages/SettingsPage.tsx",
+      "sha256": "058b3d759f8c4e1a1c369d1f82fcba3e07af726d1ea8995dbd12eb428d17e472"
+    },
+    {
+      "file": "src/pages/initial-state.test.tsx",
+      "sha256": "4af46012cf39f753fe754352202819e6008f20cc49bf79ce66f35fb9507b7175"
+    },
+    {
+      "file": "src/storage/learning-repository.test.ts",
+      "sha256": "3cad25d8aa703d7ea5cd43604802bb0131f5b09170403b8e8ad17b05ea149bca"
+    },
+    {
+      "file": "src/storage/learning-repository.ts",
+      "sha256": "963f6de34c27572e428c41ef6448a4a74aa91d4a46bf04e1648ab48d36159aae"
+    },
+    {
+      "file": "src/styles/app.css",
+      "sha256": "988b6c415dbbcc63b614c5ca91517d3921fae1ca0839fbe6b87bb89accb14f9f"
+    },
+    {
+      "file": "src/styles/fonts.css",
+      "sha256": "c8d8a757e61926ee74e723a4ff8646f120d93130e94a0a5a9699d3f9184952f8"
+    },
+    {
+      "file": "src/styles/tokens.css",
+      "sha256": "89414a2084abc1824f931c6c94d0261084ce624da09bfee480be0ec53f40f014"
+    },
+    {
+      "file": "src/test/setup.ts",
+      "sha256": "e20f6c79ce7842f29f0dd93957e8230a5cbb3b5f6ee691fef96d4f393b964cb3"
+    },
+    {
+      "file": "tailwind.css",
+      "sha256": "fa575a64e0bfa086ebf8d49d65cf4ef7091d89cca8b79f72b9d522bd609ec083"
+    },
+    {
+      "file": "tests/content-cli.test.ts",
+      "sha256": "ec3f5ba5b4023dfde14d91e48431581a57cc9b60d0782a6acdfca130d4858cad"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "file": "vite.config.ts",
+      "sha256": "2e726dd1596d60b1cf89fe67dc776490cc59af9e6aa49ba2ab5dafee5562219e"
+    }
+  ],
+  "exitCode": 0,
+  "outputRedacted": false,
+  "log": "docs/competition/test-results/2026-10-19T07-44-46-111Z-build.log"
+}
