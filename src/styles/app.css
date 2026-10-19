@@ -1402,6 +1402,216 @@ select {
     bottom: 96px;
   }
 }
+.content-preview-notice {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+  margin-bottom: 20px;
+}
+.content-preview-notice .demo-label {
+  white-space: nowrap;
+}
+.draft-badge {
+  color: #69501d;
+  background: #f9edcf;
+  border-radius: 5px;
+  padding: 2px 7px;
+  font-size: 0.6875rem;
+}
+.theme-content-link {
+  display: block;
+}
+.theme-counts {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.theme-counts strong {
+  color: var(--color-ink);
+  font-size: 1.125rem;
+}
+.theme-browse {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  min-height: 32px;
+  font-size: 0.8125rem;
+  color: var(--color-brand-deep);
+}
+.legacy-demo-link {
+  font-size: 0.75rem;
+  color: var(--color-muted);
+  margin-top: 16px;
+}
+.legacy-demo-link a {
+  color: var(--color-brand-deep);
+  text-decoration: underline;
+}
+.lexicon-word-card .word-card-meta {
+  flex-wrap: wrap;
+}
+.word-meaning h3 {
+  margin-bottom: 14px;
+}
+.word-facts {
+  margin: 16px 0;
+  text-align: left;
+}
+.word-facts > div {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 12px;
+}
+.word-facts dt {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+.word-facts dd {
+  min-width: 0;
+}
+.field-status {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: #69501d;
+}
+.field-candidate {
+  color: var(--color-ink);
+}
+.preview-examples {
+  margin: 18px 0;
+  text-align: left;
+}
+.preview-examples > div + div {
+  margin-top: 14px;
+}
+.preview-examples p:first-child {
+  font-size: 1.0625rem;
+}
+.preview-examples p + p {
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+  margin-top: 4px;
+}
+.conjugation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+  margin: 12px 0;
+}
+.conjugation-grid > div {
+  min-width: 0;
+}
+.conjugation-grid dt {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+.conjugation-grid dd {
+  font-size: 1rem;
+  font-weight: 800;
+}
+.entry-sources {
+  margin-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.75rem;
+  text-align: left;
+}
+.entry-sources summary {
+  padding: 12px 0;
+  min-height: 44px;
+  color: var(--color-brand-deep);
+}
+.entry-sources ul {
+  padding-left: 18px;
+  margin: 12px 0;
+}
+.source-record {
+  margin-top: 14px;
+  overflow-wrap: anywhere;
+}
+.source-record a {
+  color: var(--color-brand-deep);
+  text-decoration: underline;
+}
+.source-record p {
+  color: var(--color-muted);
+  margin: 6px 0 12px;
+}
+.preview-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+.preview-controls .button {
+  padding-inline: 16px;
+}
+.entry-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.entry-link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 20px 24px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+}
+.entry-link:hover {
+  background: #eef6ed;
+}
+.entry-link p {
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+  margin-top: 4px;
+}
+.entry-row-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.empty-theme {
+  padding: 30px 0;
+}
+.empty-theme p {
+  color: var(--color-muted);
+  margin: 12px 0 24px;
+  max-width: 65ch;
+}
+.lexicon-word-card,
+.entry-link {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .entry-link {
+    padding: 18px;
+    grid-template-columns: 1fr;
+  }
+  .entry-row-meta {
+    justify-content: space-between;
+  }
+  .content-preview-notice {
+    align-items: flex-start;
+  }
+  .preview-controls .button {
+    font-size: 0.875rem;
+    padding-inline: 12px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -8,6 +8,8 @@ import { SettingsPage } from '../pages/SettingsPage'
 import { DemoPage } from '../features/card-demo/DemoPage'
 import { PwaNotice } from '../components/PwaNotice'
 import { BackLink } from '../components/ui'
+import { PreviewPage } from '../features/lexicon/PreviewPage'
+import { ThemePage } from '../features/lexicon/ThemePage'
 
 const navigation = [
   { to: '/', label: '学习', icon: House },
@@ -18,7 +20,8 @@ const navigation = [
 export function App() {
   const location = useLocation()
   const mainRef = useRef<HTMLElement>(null)
-  const isDemo = location.pathname === '/demo'
+  const isDemo =
+    location.pathname === '/demo' || location.pathname.startsWith('/words/')
 
   useEffect(() => {
     const names: Record<string, string> = {
@@ -28,7 +31,12 @@ export function App() {
       '/settings': '设置',
       '/demo': '词卡交互演示',
     }
-    document.title = `${names[location.pathname] ?? '页面未找到'} · Wortly`
+    const name = location.pathname.startsWith('/words/')
+      ? '候选词卡'
+      : location.pathname.startsWith('/library/')
+        ? '主题内容预览'
+        : (names[location.pathname] ?? '页面未找到')
+    document.title = `${name} · Wortly`
     mainRef.current?.focus({ preventScroll: true })
     mainRef.current?.scrollTo(0, 0)
     window.scrollTo(0, 0)
@@ -74,9 +82,11 @@ export function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/library" element={<LibraryPage />} />
+          <Route path="/library/:themeId" element={<ThemePage />} />
           <Route path="/records" element={<RecordsPage />} />
           <Route path="/settings" element={<SettingsPage />} />
           <Route path="/demo" element={<DemoPage />} />
+          <Route path="/words/:wordId" element={<PreviewPage />} />
           <Route
             path="*"
             element={
@@ -95,7 +105,7 @@ export function App() {
             <NavLink
               key={to}
               to={to}
-              end
+              end={to === '/'}
               className={({ isActive }) =>
                 `nav-item ${isActive ? 'active' : ''}`
               }

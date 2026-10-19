@@ -4,7 +4,7 @@
 
 当前阶段：02；当前归档任务：phase02-lexicon。
 
-索引覆盖的内容提交：ed9f4c95abdd387b3623204978370d51f7a8603f。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：6ca4ee76fbb631b00f0d16d07120f09c610cac7f。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -72,6 +72,10 @@
 - [archive](test-results/2026-10-19T00-48-46-066Z-archive.json)：退出码 0，2026-10-19T00:48:46.066Z，67621ms；[原始输出](test-results/2026-10-19T00-48-46-066Z-archive.log)
 - [typecheck](test-results/2026-10-19T00-49-48-411Z-typecheck.json)：退出码 0，2026-10-19T00:49:48.411Z，27629ms；[原始输出](test-results/2026-10-19T00-49-48-411Z-typecheck.log)
 - [lint](test-results/2026-10-19T00-50-01-620Z-lint.json)：退出码 0，2026-10-19T00:50:01.620Z，30947ms；[原始输出](test-results/2026-10-19T00-50-01-620Z-lint.log)
+- [e2e](test-results/2026-10-19T00-52-28-014Z-e2e.json)：退出码 0，2026-10-19T00:52:28.014Z，65779ms；[原始输出](test-results/2026-10-19T00-52-28-014Z-e2e.log)
+- [typecheck](test-results/2026-10-19T00-54-33-708Z-typecheck.json)：退出码 0，2026-10-19T00:54:33.708Z，9821ms；[原始输出](test-results/2026-10-19T00-54-33-708Z-typecheck.log)
+- [lint](test-results/2026-10-19T00-54-48-868Z-lint.json)：退出码 0，2026-10-19T00:54:48.868Z，5846ms；[原始输出](test-results/2026-10-19T00-54-48-868Z-lint.log)
+- [build](test-results/2026-10-19T00-55-02-521Z-build.json)：退出码 0，2026-10-19T00:55:02.521Z，14190ms；[原始输出](test-results/2026-10-19T00-55-02-521Z-build.log)
 
 ## 快速入口
 

@@ -1,0 +1,87 @@
+import { ArrowLeft, ArrowRight } from '@phosphor-icons/react'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { Button, PageHeading } from '../../components/ui'
+import {
+  catalog,
+  entriesForTheme,
+  findEntry,
+  previewEntries,
+} from '../../domain/lexicon/catalog'
+import { themes } from '../../domain/themes'
+import { WordCard } from './WordCard'
+
+export function ContentPreviewNotice() {
+  return (
+    <p className="content-preview-notice">
+      <span className="demo-label">内容预览模式</span>
+      AI草稿未经人工审核，仅供核对；浏览不会增加学习进度。
+    </p>
+  )
+}
+
+export function PreviewPage() {
+  const { wordId } = useParams()
+  const [query] = useSearchParams()
+  const entry = wordId ? findEntry(wordId) : undefined
+  if (!catalog.ok || !entry)
+    return (
+      <section className="empty-page">
+        <PageHeading
+          title={catalog.ok ? '没有找到这个词条' : '词库暂时无法加载'}
+          description={
+            catalog.ok
+              ? '请从主题词库选择一个已有候选词条。'
+              : '内容未通过完整性检查，请稍后重试。'
+          }
+        />
+        <Link className="button button-secondary" to="/library">
+          返回主题词库
+        </Link>
+      </section>
+    )
+  const activeTheme = themes.find(
+    (theme) => theme.id === query.get('theme') && theme.id === entry.themeId,
+  )
+  const words = activeTheme ? entriesForTheme(activeTheme.id) : previewEntries
+  const index = words.findIndex((word) => word.id === entry.id)
+  const previous = words[index - 1]
+  const next = words[index + 1]
+  const href = (id: string) =>
+    `/words/${id}${activeTheme ? `?theme=${activeTheme.id}` : ''}`
+  return (
+    <div className="content-preview-page">
+      <Link className="back-link" to={`/library/${activeTheme?.id ?? 'all'}`}>
+        <ArrowLeft size={20} aria-hidden="true" />
+        返回{activeTheme?.name ?? '候选词列表'}
+      </Link>
+      <PageHeading
+        title="候选词卡"
+        description={`${activeTheme?.name ?? '全部候选'} · 浏览位置 ${index + 1} / ${words.length}`}
+      />
+      <ContentPreviewNotice />
+      <WordCard key={entry.id} entry={entry} />
+      <nav className="preview-controls" aria-label="候选词浏览">
+        {previous ? (
+          <Link className="button button-secondary" to={href(previous.id)}>
+            <ArrowLeft size={18} aria-hidden="true" />
+            上一个词
+          </Link>
+        ) : (
+          <Button variant="secondary" disabled>
+            上一个词
+          </Button>
+        )}
+        {next ? (
+          <Link className="button button-secondary" to={href(next.id)}>
+            下一个词
+            <ArrowRight size={18} aria-hidden="true" />
+          </Link>
+        ) : (
+          <Button variant="secondary" disabled>
+            下一个词
+          </Button>
+        )}
+      </nav>
+    </div>
+  )
+}

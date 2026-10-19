@@ -160,7 +160,11 @@
         "docs/competition/test-results/2026-10-19T00-46-03-748Z-build.json",
         "docs/competition/test-results/2026-10-19T00-46-56-532Z-e2e.json",
         "docs/competition/test-results/2026-10-19T00-48-46-066Z-archive.json",
-        "docs/competition/test-results/2026-10-19T00-50-01-620Z-lint.json"
+        "docs/competition/test-results/2026-10-19T00-50-01-620Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-52-28-014Z-e2e.json",
+        "docs/competition/test-results/2026-10-19T00-54-33-708Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T00-54-48-868Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-55-02-521Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
