@@ -373,7 +373,12 @@
         "docs/competition/test-results/2026-10-19T16-00-06-906Z-lint.json",
         "docs/competition/test-results/2026-10-19T16-00-33-947Z-build.json",
         "docs/competition/test-results/2026-10-19T23-38-23-608Z-e2e.json",
-        "docs/competition/test-results/2026-10-19T23-40-11-341Z-lint.json"
+        "docs/competition/test-results/2026-10-19T23-40-11-341Z-lint.json",
+        "docs/competition/test-results/2026-10-19T23-44-43-260Z-format.json",
+        "docs/phase035/report.md",
+        "docs/phase035/decisions.md",
+        "docs/phase035/scope-verification.json",
+        "docs/phase035/before/measurements.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

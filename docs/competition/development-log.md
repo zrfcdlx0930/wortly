@@ -88,7 +88,7 @@
 - [实际工作摘要](prompt-history/phase035-experience/work-summary.md)
 - [原始 Prompt](prompt-history/phase035-experience/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：6c347cd。
 
 ## 本地归档事件
 
@@ -236,3 +236,5 @@
 - 2026-10-19T23:39:05.231Z · test_recorded · phase035-experience
 - 2026-10-19T23:40:17.824Z · test_recorded · phase035-experience
 - 2026-10-19T23:40:48.345Z · followup_captured · phase035-experience
+- 2026-10-19T23:43:23.680Z · git_commit · phase035-experience · 6c347cd2a1d118e09f4394297f7451e58f9a0ecd
+- 2026-10-19T23:44:46.556Z · test_recorded · phase035-experience

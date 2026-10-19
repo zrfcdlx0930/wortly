@@ -1,0 +1,1452 @@
+{
+  "phase": "before",
+  "capturedAt": "2026-10-19T15:52:00.535Z",
+  "head": "d0ece87555230972a303db7918e3b625a8b134fd",
+  "measurements": [
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "home",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 618,
+      "mainClient": 572,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "开始学习",
+          "top": 407.875,
+          "bottom": 455.875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "library",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 822,
+      "mainClient": 572,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "查看全部候选",
+          "top": 783.75,
+          "bottom": 831.75
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "records",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 572,
+      "mainClient": 572,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "进入正式学习",
+          "top": 472.171875,
+          "bottom": 520.171875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "settings",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 593,
+      "mainClient": 572,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "导出备份",
+          "top": 341.125,
+          "bottom": 389.125
+        },
+        {
+          "label": "导入备份",
+          "top": 341.125,
+          "bottom": 389.125
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "legacy-demo",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 656,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 491.515625,
+          "bottom": 539.515625
+        },
+        {
+          "label": "还没记住",
+          "top": 604.953125,
+          "bottom": 652.953125
+        },
+        {
+          "label": "记住了",
+          "top": 604.953125,
+          "bottom": 652.953125
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "word-front",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 670,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 529.0625,
+          "bottom": 577.0625
+        },
+        {
+          "label": "上一个词",
+          "top": 670.0625,
+          "bottom": 718.0625
+        },
+        {
+          "label": "下一个词",
+          "top": 670.0625,
+          "bottom": 718.0625
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "word-back",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 798,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 656.984375,
+          "bottom": 704.984375
+        },
+        {
+          "label": "上一个词",
+          "top": 797.984375,
+          "bottom": 845.984375
+        },
+        {
+          "label": "下一个词",
+          "top": 797.984375,
+          "bottom": 845.984375
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "learning-front",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 753,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 567.953125,
+          "bottom": 615.953125
+        },
+        {
+          "label": "开始基础测验",
+          "top": 388.375,
+          "bottom": 436.375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 692.640625,
+          "bottom": 740.640625
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "learning-back",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 783,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 709.921875,
+          "bottom": 757.921875
+        },
+        {
+          "label": "开始基础测验",
+          "top": 388.375,
+          "bottom": 436.375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 692.640625,
+          "bottom": 740.640625
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "question",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 689,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "书",
+          "top": 479.96875,
+          "bottom": 527.96875
+        },
+        {
+          "label": "苹果",
+          "top": 539.96875,
+          "bottom": 587.96875
+        },
+        {
+          "label": "房子；住宅",
+          "top": 599.96875,
+          "bottom": 647.96875
+        },
+        {
+          "label": "水",
+          "top": 659.96875,
+          "bottom": 707.96875
+        },
+        {
+          "label": "重置演示进度",
+          "top": 628.640625,
+          "bottom": 676.640625
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "wrong-feedback",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 718,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "继续",
+          "top": 353.28125,
+          "bottom": 401.28125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 657.546875,
+          "bottom": 705.546875
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "complete",
+      "documentScroll": 720,
+      "viewport": 720,
+      "mainScroll": 889,
+      "mainClient": 656,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "学习下一组",
+          "top": 353.28125,
+          "bottom": 401.28125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 657.546875,
+          "bottom": 705.546875
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "home",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 620,
+      "mainClient": 620,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "开始学习",
+          "top": 407.875,
+          "bottom": 455.875
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "library",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 822,
+      "mainClient": 620,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "查看全部候选",
+          "top": 783.75,
+          "bottom": 831.75
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "records",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 620,
+      "mainClient": 620,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "进入正式学习",
+          "top": 472.171875,
+          "bottom": 520.171875
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "settings",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 620,
+      "mainClient": 620,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "导出备份",
+          "top": 341.125,
+          "bottom": 389.125
+        },
+        {
+          "label": "导入备份",
+          "top": 341.125,
+          "bottom": 389.125
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "legacy-demo",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 704,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 491.515625,
+          "bottom": 539.515625
+        },
+        {
+          "label": "还没记住",
+          "top": 604.953125,
+          "bottom": 652.953125
+        },
+        {
+          "label": "记住了",
+          "top": 604.953125,
+          "bottom": 652.953125
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "word-front",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 704,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 529.0625,
+          "bottom": 577.0625
+        },
+        {
+          "label": "上一个词",
+          "top": 670.0625,
+          "bottom": 718.0625
+        },
+        {
+          "label": "下一个词",
+          "top": 670.0625,
+          "bottom": 718.0625
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "word-back",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 798,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 656.984375,
+          "bottom": 704.984375
+        },
+        {
+          "label": "上一个词",
+          "top": 797.984375,
+          "bottom": 845.984375
+        },
+        {
+          "label": "下一个词",
+          "top": 797.984375,
+          "bottom": 845.984375
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "learning-front",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 753,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 567.953125,
+          "bottom": 615.953125
+        },
+        {
+          "label": "开始基础测验",
+          "top": 388.375,
+          "bottom": 436.375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 692.640625,
+          "bottom": 740.640625
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "learning-back",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 783,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 709.921875,
+          "bottom": 757.921875
+        },
+        {
+          "label": "开始基础测验",
+          "top": 388.375,
+          "bottom": 436.375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 692.640625,
+          "bottom": 740.640625
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "question",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 704,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "书",
+          "top": 479.96875,
+          "bottom": 527.96875
+        },
+        {
+          "label": "苹果",
+          "top": 539.96875,
+          "bottom": 587.96875
+        },
+        {
+          "label": "房子；住宅",
+          "top": 599.96875,
+          "bottom": 647.96875
+        },
+        {
+          "label": "水",
+          "top": 659.96875,
+          "bottom": 707.96875
+        },
+        {
+          "label": "重置演示进度",
+          "top": 628.640625,
+          "bottom": 676.640625
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "wrong-feedback",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 718,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "继续",
+          "top": 353.28125,
+          "bottom": 401.28125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 657.546875,
+          "bottom": 705.546875
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "name": "complete",
+      "documentScroll": 768,
+      "viewport": 768,
+      "mainScroll": 889,
+      "mainClient": 704,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "学习下一组",
+          "top": 353.28125,
+          "bottom": 401.28125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 657.546875,
+          "bottom": 705.546875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "home",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 932,
+      "mainClient": 932,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "开始学习",
+          "top": 407.875,
+          "bottom": 455.875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "library",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 932,
+      "mainClient": 932,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "查看全部候选",
+          "top": 783.75,
+          "bottom": 831.75
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "records",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 932,
+      "mainClient": 932,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "进入正式学习",
+          "top": 472.171875,
+          "bottom": 520.171875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "settings",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 932,
+      "mainClient": 932,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "导出备份",
+          "top": 341.125,
+          "bottom": 389.125
+        },
+        {
+          "label": "导入备份",
+          "top": 341.125,
+          "bottom": 389.125
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "legacy-demo",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 491.515625,
+          "bottom": 539.515625
+        },
+        {
+          "label": "还没记住",
+          "top": 604.953125,
+          "bottom": 652.953125
+        },
+        {
+          "label": "记住了",
+          "top": 604.953125,
+          "bottom": 652.953125
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "word-front",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 529.0625,
+          "bottom": 577.0625
+        },
+        {
+          "label": "上一个词",
+          "top": 670.0625,
+          "bottom": 718.0625
+        },
+        {
+          "label": "下一个词",
+          "top": 670.0625,
+          "bottom": 718.0625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "word-back",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 656.984375,
+          "bottom": 704.984375
+        },
+        {
+          "label": "上一个词",
+          "top": 797.984375,
+          "bottom": 845.984375
+        },
+        {
+          "label": "下一个词",
+          "top": 797.984375,
+          "bottom": 845.984375
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "learning-front",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 567.953125,
+          "bottom": 615.953125
+        },
+        {
+          "label": "开始基础测验",
+          "top": 388.375,
+          "bottom": 436.375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 692.640625,
+          "bottom": 740.640625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "learning-back",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 709.921875,
+          "bottom": 757.921875
+        },
+        {
+          "label": "开始基础测验",
+          "top": 388.375,
+          "bottom": 436.375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 692.640625,
+          "bottom": 740.640625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "question",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "书",
+          "top": 479.96875,
+          "bottom": 527.96875
+        },
+        {
+          "label": "苹果",
+          "top": 539.96875,
+          "bottom": 587.96875
+        },
+        {
+          "label": "房子；住宅",
+          "top": 599.96875,
+          "bottom": 647.96875
+        },
+        {
+          "label": "水",
+          "top": 659.96875,
+          "bottom": 707.96875
+        },
+        {
+          "label": "重置演示进度",
+          "top": 628.640625,
+          "bottom": 676.640625
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "wrong-feedback",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "继续",
+          "top": 353.28125,
+          "bottom": 401.28125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 657.546875,
+          "bottom": 705.546875
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "name": "complete",
+      "documentScroll": 1080,
+      "viewport": 1080,
+      "mainScroll": 1016,
+      "mainClient": 1016,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "学习下一组",
+          "top": 353.28125,
+          "bottom": 401.28125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 657.546875,
+          "bottom": 705.546875
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "home",
+      "documentScroll": 1474,
+      "viewport": 844,
+      "mainScroll": 1394,
+      "mainClient": 1394,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "开始学习",
+          "top": 490.40625,
+          "bottom": 538.40625
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "library",
+      "documentScroll": 2958,
+      "viewport": 844,
+      "mainScroll": 2878,
+      "mainClient": 2878,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "查看全部候选",
+          "top": 2716.875,
+          "bottom": 2764.875
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "records",
+      "documentScroll": 1397,
+      "viewport": 844,
+      "mainScroll": 1317,
+      "mainClient": 1317,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "进入正式学习",
+          "top": 718.59375,
+          "bottom": 766.59375
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "settings",
+      "documentScroll": 1442,
+      "viewport": 844,
+      "mainScroll": 1362,
+      "mainClient": 1362,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "导出备份",
+          "top": 737.765625,
+          "bottom": 785.765625
+        },
+        {
+          "label": "导入备份",
+          "top": 797.765625,
+          "bottom": 845.765625
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "legacy-demo",
+      "documentScroll": 844,
+      "viewport": 844,
+      "mainScroll": 764,
+      "mainClient": 764,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 591.703125,
+          "bottom": 639.703125
+        },
+        {
+          "label": "还没记住",
+          "top": 707.140625,
+          "bottom": 755.140625
+        },
+        {
+          "label": "记住了",
+          "top": 707.140625,
+          "bottom": 755.140625
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "word-front",
+      "documentScroll": 844,
+      "viewport": 844,
+      "mainScroll": 764,
+      "mainClient": 764,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 612.828125,
+          "bottom": 660.828125
+        },
+        {
+          "label": "上一个词",
+          "top": 749.828125,
+          "bottom": 797.828125
+        },
+        {
+          "label": "下一个词",
+          "top": 749.828125,
+          "bottom": 797.828125
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "word-back",
+      "documentScroll": 922,
+      "viewport": 844,
+      "mainScroll": 842,
+      "mainClient": 842,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 696.75,
+          "bottom": 744.75
+        },
+        {
+          "label": "上一个词",
+          "top": 833.75,
+          "bottom": 881.75
+        },
+        {
+          "label": "下一个词",
+          "top": 833.75,
+          "bottom": 881.75
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "learning-front",
+      "documentScroll": 1426,
+      "viewport": 844,
+      "mainScroll": 1346,
+      "mainClient": 1346,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 617.578125,
+          "bottom": 665.578125
+        },
+        {
+          "label": "开始基础测验",
+          "top": 861.5625,
+          "bottom": 909.5625
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1165.828125,
+          "bottom": 1213.828125
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "learning-back",
+      "documentScroll": 1562,
+      "viewport": 844,
+      "mainScroll": 1482,
+      "mainClient": 1482,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 753.65625,
+          "bottom": 801.65625
+        },
+        {
+          "label": "开始基础测验",
+          "top": 997.640625,
+          "bottom": 1045.640625
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1301.90625,
+          "bottom": 1349.90625
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "question",
+      "documentScroll": 1387,
+      "viewport": 844,
+      "mainScroll": 1307,
+      "mainClient": 1307,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "书",
+          "top": 509.703125,
+          "bottom": 557.703125
+        },
+        {
+          "label": "苹果",
+          "top": 569.703125,
+          "bottom": 617.703125
+        },
+        {
+          "label": "房子；住宅",
+          "top": 629.703125,
+          "bottom": 677.703125
+        },
+        {
+          "label": "水",
+          "top": 689.703125,
+          "bottom": 737.703125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1126.953125,
+          "bottom": 1174.953125
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "wrong-feedback",
+      "documentScroll": 1340,
+      "viewport": 844,
+      "mainScroll": 1260,
+      "mainClient": 1260,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "继续",
+          "top": 775.265625,
+          "bottom": 823.265625
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1079.53125,
+          "bottom": 1127.53125
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "name": "complete",
+      "documentScroll": 1695,
+      "viewport": 844,
+      "mainScroll": 1615,
+      "mainClient": 1615,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "学习下一组",
+          "top": 1130.234375,
+          "bottom": 1178.234375
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1434.5,
+          "bottom": 1482.5
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "home",
+      "documentScroll": 1483,
+      "viewport": 844,
+      "mainScroll": 1403,
+      "mainClient": 1403,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "开始学习",
+          "top": 496.703125,
+          "bottom": 544.703125
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "library",
+      "documentScroll": 3128,
+      "viewport": 844,
+      "mainScroll": 3048,
+      "mainClient": 3048,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "查看全部候选",
+          "top": 2887.375,
+          "bottom": 2935.375
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "records",
+      "documentScroll": 1376,
+      "viewport": 844,
+      "mainScroll": 1296,
+      "mainClient": 1296,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "进入正式学习",
+          "top": 697.15625,
+          "bottom": 745.15625
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "settings",
+      "documentScroll": 1401,
+      "viewport": 844,
+      "mainScroll": 1321,
+      "mainClient": 1321,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "导出备份",
+          "top": 696.53125,
+          "bottom": 744.53125
+        },
+        {
+          "label": "导入备份",
+          "top": 756.53125,
+          "bottom": 804.53125
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "legacy-demo",
+      "documentScroll": 844,
+      "viewport": 844,
+      "mainScroll": 764,
+      "mainClient": 764,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 591.703125,
+          "bottom": 639.703125
+        },
+        {
+          "label": "还没记住",
+          "top": 707.140625,
+          "bottom": 755.140625
+        },
+        {
+          "label": "记住了",
+          "top": 707.140625,
+          "bottom": 755.140625
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "word-front",
+      "documentScroll": 844,
+      "viewport": 844,
+      "mainScroll": 764,
+      "mainClient": 764,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 612.828125,
+          "bottom": 660.828125
+        },
+        {
+          "label": "上一个词",
+          "top": 749.828125,
+          "bottom": 797.828125
+        },
+        {
+          "label": "下一个词",
+          "top": 749.828125,
+          "bottom": 797.828125
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "word-back",
+      "documentScroll": 922,
+      "viewport": 844,
+      "mainScroll": 842,
+      "mainClient": 842,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 696.75,
+          "bottom": 744.75
+        },
+        {
+          "label": "上一个词",
+          "top": 833.75,
+          "bottom": 881.75
+        },
+        {
+          "label": "下一个词",
+          "top": 833.75,
+          "bottom": 881.75
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "learning-front",
+      "documentScroll": 1420,
+      "viewport": 844,
+      "mainScroll": 1340,
+      "mainClient": 1340,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "翻卡查看释义",
+          "top": 611.6875,
+          "bottom": 659.6875
+        },
+        {
+          "label": "开始基础测验",
+          "top": 855.671875,
+          "bottom": 903.671875
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1159.9375,
+          "bottom": 1207.9375
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "learning-back",
+      "documentScroll": 1562,
+      "viewport": 844,
+      "mainScroll": 1482,
+      "mainClient": 1482,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "回到正面",
+          "top": 753.65625,
+          "bottom": 801.65625
+        },
+        {
+          "label": "开始基础测验",
+          "top": 997.640625,
+          "bottom": 1045.640625
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1301.90625,
+          "bottom": 1349.90625
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "question",
+      "documentScroll": 1387,
+      "viewport": 844,
+      "mainScroll": 1307,
+      "mainClient": 1307,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "书",
+          "top": 509.703125,
+          "bottom": 557.703125
+        },
+        {
+          "label": "苹果",
+          "top": 569.703125,
+          "bottom": 617.703125
+        },
+        {
+          "label": "房子；住宅",
+          "top": 629.703125,
+          "bottom": 677.703125
+        },
+        {
+          "label": "水",
+          "top": 689.703125,
+          "bottom": 737.703125
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1126.953125,
+          "bottom": 1174.953125
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "wrong-feedback",
+      "documentScroll": 1315,
+      "viewport": 844,
+      "mainScroll": 1235,
+      "mainClient": 1235,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "继续",
+          "top": 750.515625,
+          "bottom": 798.515625
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1054.78125,
+          "bottom": 1102.78125
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "name": "complete",
+      "documentScroll": 1638,
+      "viewport": 844,
+      "mainScroll": 1558,
+      "mainClient": 1558,
+      "horizontal": false,
+      "buttons": [
+        {
+          "label": "学习下一组",
+          "top": 1074.140625,
+          "bottom": 1122.140625
+        },
+        {
+          "label": "重置演示进度",
+          "top": 1378.40625,
+          "bottom": 1426.40625
+        }
+      ]
+    }
+  ]
+}
