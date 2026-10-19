@@ -4,7 +4,7 @@
 
 当前阶段：03；当前归档任务：phase03-learning。
 
-索引覆盖的内容提交：375f1125faf116bc5b9482895b0926575460d946。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：047d718ca8c6371c911c985d57983212f1d663e9。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -101,6 +101,12 @@
 - [typecheck](test-results/2026-10-19T07-06-08-748Z-typecheck.json)：退出码 0，2026-10-19T07:06:08.748Z，11999ms；[原始输出](test-results/2026-10-19T07-06-08-748Z-typecheck.log)
 - [unit](test-results/2026-10-19T07-07-07-434Z-unit.json)：退出码 0，2026-10-19T07:07:07.434Z，33146ms；[原始输出](test-results/2026-10-19T07-07-07-434Z-unit.log)
 - [lint](test-results/2026-10-19T07-08-27-488Z-lint.json)：退出码 0，2026-10-19T07:08:27.488Z，14257ms；[原始输出](test-results/2026-10-19T07-08-27-488Z-lint.log)
+- [typecheck](test-results/2026-10-19T07-14-50-846Z-typecheck.json)：退出码 0，2026-10-19T07:14:50.846Z，11865ms；[原始输出](test-results/2026-10-19T07-14-50-846Z-typecheck.log)
+- [unit](test-results/2026-10-19T07-15-13-475Z-unit.json)：退出码 0，2026-10-19T07:15:13.475Z，31061ms；[原始输出](test-results/2026-10-19T07-15-13-475Z-unit.log)
+- [lint](test-results/2026-10-19T07-15-54-825Z-lint.json)：退出码 0，2026-10-19T07:15:54.825Z，13079ms；[原始输出](test-results/2026-10-19T07-15-54-825Z-lint.log)
+- [typecheck](test-results/2026-10-19T07-34-02-407Z-typecheck.json)：退出码 0，2026-10-19T07:34:02.407Z，10839ms；[原始输出](test-results/2026-10-19T07-34-02-407Z-typecheck.log)
+- [unit](test-results/2026-10-19T07-34-23-472Z-unit.json)：退出码 0，2026-10-19T07:34:23.472Z，26433ms；[原始输出](test-results/2026-10-19T07-34-23-472Z-unit.log)
+- [lint](test-results/2026-10-19T07-35-00-011Z-lint.json)：退出码 1，2026-10-19T07:35:00.011Z，13429ms；[原始输出](test-results/2026-10-19T07-35-00-011Z-lint.log)
 
 ## 快速入口
 

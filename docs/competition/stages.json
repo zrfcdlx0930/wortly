@@ -266,7 +266,13 @@
       "reportRefs": [
         "docs/competition/test-results/2026-10-19T07-06-08-748Z-typecheck.json",
         "docs/competition/test-results/2026-10-19T07-07-07-434Z-unit.json",
-        "docs/competition/test-results/2026-10-19T07-08-27-488Z-lint.json"
+        "docs/competition/test-results/2026-10-19T07-08-27-488Z-lint.json",
+        "docs/competition/test-results/2026-10-19T07-14-50-846Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T07-15-13-475Z-unit.json",
+        "docs/competition/test-results/2026-10-19T07-15-54-825Z-lint.json",
+        "docs/competition/test-results/2026-10-19T07-34-02-407Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T07-34-23-472Z-unit.json",
+        "docs/competition/test-results/2026-10-19T07-35-00-011Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
