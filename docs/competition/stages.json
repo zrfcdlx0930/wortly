@@ -248,7 +248,7 @@
       "phase": "03",
       "title": "新词学习闭环与IndexedDB持久化",
       "module": "学习引擎/分维度测验/本地进度/隔离演示",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "src/",
         "e2e/",
@@ -288,7 +288,10 @@
         "docs/competition/test-results/2026-10-19T11-06-08-721Z-lint.json",
         "docs/competition/test-results/2026-10-19T11-06-19-107Z-build.json",
         "docs/competition/test-results/2026-10-19T11-07-10-937Z-e2e.json",
-        "docs/competition/test-results/2026-10-19T11-10-21-778Z-format.json"
+        "docs/competition/test-results/2026-10-19T11-10-21-778Z-format.json",
+        "docs/phase03/test-results.md",
+        "docs/phase03/data-verification.json",
+        "docs/phase03/ui-review.md"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

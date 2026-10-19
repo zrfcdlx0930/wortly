@@ -120,3 +120,4 @@
 {"recordedAt":"2026-10-19T11:07:53.284Z","type":"test_recorded","stageId":"phase03-learning","profile":"e2e","exitCode":0}
 {"recordedAt":"2026-10-19T11:09:12.003Z","type":"visible_messages_captured","stageId":"phase03-learning"}
 {"recordedAt":"2026-10-19T11:10:27.273Z","type":"test_recorded","stageId":"phase03-learning","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-19T11:11:32.067Z","type":"git_commit","hash":"a81a216220c21056524be9050fc97e693c532011","stageId":"phase03-learning"}

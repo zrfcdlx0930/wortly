@@ -1,0 +1,117 @@
+{
+  "capturedAt": "2026-10-19T11:12:11.054Z",
+  "baseline": "375f112",
+  "contentFiles": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "baseline": "375f112",
+      "baselineSha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+      "currentNormalizedSha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+      "unchanged": true
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "baseline": "375f112",
+      "baselineSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "currentNormalizedSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "unchanged": true
+    }
+  ],
+  "entries": [
+    {
+      "id": "wl-0001",
+      "lemma": "Apfel",
+      "contentVersion": "0.1.1",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0002",
+      "lemma": "Buch",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0003",
+      "lemma": "Haus",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0004",
+      "lemma": "Wasser",
+      "contentVersion": "0.1.1",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0005",
+      "lemma": "lernen",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0006",
+      "lemma": "gehen",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0007",
+      "lemma": "gut",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0008",
+      "lemma": "klein",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0009",
+      "lemma": "mit",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    },
+    {
+      "id": "wl-0010",
+      "lemma": "in",
+      "contentVersion": "0.1.0",
+      "status": "draft"
+    }
+  ],
+  "humanApprovalRecords": 0,
+  "published": 0,
+  "latestReports": {
+    "typecheck": {
+      "report": "docs/competition/test-results/2026-10-19T11-05-58-054Z-typecheck.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-19T11:05:58.054Z"
+    },
+    "unit": {
+      "report": "docs/competition/test-results/2026-10-19T11-05-08-183Z-unit.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-19T11:05:08.183Z"
+    },
+    "lint": {
+      "report": "docs/competition/test-results/2026-10-19T11-06-08-721Z-lint.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-19T11:06:08.721Z"
+    },
+    "build": {
+      "report": "docs/competition/test-results/2026-10-19T11-06-19-107Z-build.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-19T11:06:19.107Z"
+    },
+    "e2e": {
+      "report": "docs/competition/test-results/2026-10-19T11-07-10-937Z-e2e.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-19T11:07:10.937Z"
+    },
+    "format": {
+      "report": "docs/competition/test-results/2026-10-19T11-10-21-778Z-format.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-19T11:10:21.778Z"
+    }
+  },
+  "note": "文件哈希仅统一Git换行；不代表语言或许可已审核。测试报告保留实际执行的当时HEAD与源码指纹，不冒充事后提交运行。"
+}

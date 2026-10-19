@@ -64,7 +64,7 @@
 - [实际工作摘要](prompt-history/phase03-learning/work-summary.md)
 - [原始 Prompt](prompt-history/phase03-learning/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：047d718、e255a7a。
+- 已关联提交：047d718、e255a7a、a81a216。
 
 ## 本地归档事件
 
@@ -190,3 +190,4 @@
 - 2026-10-19T11:07:53.284Z · test_recorded · phase03-learning
 - 2026-10-19T11:09:12.003Z · visible_messages_captured · phase03-learning
 - 2026-10-19T11:10:27.273Z · test_recorded · phase03-learning
+- 2026-10-19T11:11:32.067Z · git_commit · phase03-learning · a81a216220c21056524be9050fc97e693c532011
