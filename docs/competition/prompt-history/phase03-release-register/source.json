@@ -1,0 +1,10 @@
+{
+  "sourceKind": "same-user-message-sequential-subtask",
+  "threadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "messageId": "01a152e3-c8b3-74b3-9506-e8d9f61bd877",
+  "originalSourceRef": "../phase03-learning/source.json",
+  "scope": "完整原文复用同一条用户消息，执行其后半段审核机制任务；非新用户消息。阶段03学习检查点41e2d7f且工作区干净后串行开始。",
+  "externalPagesVisitedInThisSubtask": false,
+  "humanReviewsCreated": false,
+  "completeRawConversation": false
+}

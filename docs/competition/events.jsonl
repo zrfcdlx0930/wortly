@@ -121,3 +121,8 @@
 {"recordedAt":"2026-10-19T11:09:12.003Z","type":"visible_messages_captured","stageId":"phase03-learning"}
 {"recordedAt":"2026-10-19T11:10:27.273Z","type":"test_recorded","stageId":"phase03-learning","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-19T11:11:32.067Z","type":"git_commit","hash":"a81a216220c21056524be9050fc97e693c532011","stageId":"phase03-learning"}
+{"recordedAt":"2026-10-19T11:14:34.857Z","type":"stage_started","stageId":"phase03-release-register","startHead":"41e2d7f7f4af7564e7acd44206254433112a7758"}
+{"recordedAt":"2026-10-19T11:19:04.144Z","type":"test_recorded","stageId":"phase03-release-register","profile":"lexicon","exitCode":0}
+{"recordedAt":"2026-10-19T11:19:49.256Z","type":"test_recorded","stageId":"phase03-release-register","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-19T11:20:35.428Z","type":"test_recorded","stageId":"phase03-release-register","profile":"archive","exitCode":1}
+{"recordedAt":"2026-10-19T11:22:19.146Z","type":"test_recorded","stageId":"phase03-release-register","profile":"archive","exitCode":0}

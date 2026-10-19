@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "03",
-  "currentStage": "phase03-learning",
+  "currentStage": "phase03-release-register",
   "stages": [
     {
       "id": "foundation",
@@ -292,6 +292,30 @@
         "docs/phase03/test-results.md",
         "docs/phase03/data-verification.json",
         "docs/phase03/ui-review.md"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase03-release-register",
+      "phase": "03",
+      "title": "词条语言核验与发布授权登记",
+      "module": "10词审核机制与来源登记文档",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/",
+        "README.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase03-release-register/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-19T11-19-02-882Z-lexicon.json",
+        "docs/competition/test-results/2026-10-19T11-19-45-054Z-format.json",
+        "docs/competition/test-results/2026-10-19T11-20-29-053Z-archive.json",
+        "docs/competition/test-results/2026-10-19T11-21-50-488Z-archive.json",
+        "docs/content-review/test-results.md",
+        "docs/content-review/register-validation.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

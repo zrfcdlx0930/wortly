@@ -64,7 +64,15 @@
 - [实际工作摘要](prompt-history/phase03-learning/work-summary.md)
 - [原始 Prompt](prompt-history/phase03-learning/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：047d718、e255a7a、a81a216。
+- 已关联提交：047d718、e255a7a、a81a216、41e2d7f。
+
+## phase03-release-register · 词条语言核验与发布授权登记
+
+- 阶段：03；模块：10词审核机制与来源登记文档。
+- [实际工作摘要](prompt-history/phase03-release-register/work-summary.md)
+- [原始 Prompt](prompt-history/phase03-release-register/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -191,3 +199,8 @@
 - 2026-10-19T11:09:12.003Z · visible_messages_captured · phase03-learning
 - 2026-10-19T11:10:27.273Z · test_recorded · phase03-learning
 - 2026-10-19T11:11:32.067Z · git_commit · phase03-learning · a81a216220c21056524be9050fc97e693c532011
+- 2026-10-19T11:14:34.857Z · stage_started · phase03-release-register
+- 2026-10-19T11:19:04.144Z · test_recorded · phase03-release-register
+- 2026-10-19T11:19:49.256Z · test_recorded · phase03-release-register
+- 2026-10-19T11:20:35.428Z · test_recorded · phase03-release-register
+- 2026-10-19T11:22:19.146Z · test_recorded · phase03-release-register

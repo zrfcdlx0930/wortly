@@ -128,6 +128,7 @@ npm run test:e2e
 - [阶段 02 文件清单与验证结果](docs/phase02/test-results.md)
 - [阶段03学习架构与数据边界](docs/phase03/architecture.md)
 - [阶段03实际验证、截图与文件说明](docs/phase03/test-results.md)
+- [词条语言核验与发布授权流程](docs/content-review/README.md)及[10词审核登记表](docs/content-review/entry-register.md)
 
 直接依赖使用精确版本，间接依赖由 `package-lock.json` 锁定。修改依赖后应重新运行检查、构建和浏览器测试。不要将密钥、`.env`、账号配置或 `node_modules` 提交到 Git。
 

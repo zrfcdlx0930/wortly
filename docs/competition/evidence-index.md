@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：03；当前归档任务：phase03-learning。
+当前阶段：03；当前归档任务：phase03-release-register。
 
-索引覆盖的内容提交：a81a216220c21056524be9050fc97e693c532011。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：41e2d7f7f4af7564e7acd44206254433112a7758。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -25,6 +25,7 @@
 - **10词人工语言审核表（待审核）**： [Prompt](prompt-history/phase02-human-review/original-prompt.txt) · [工作摘要](prompt-history/phase02-human-review/work-summary.md) · [可见消息](prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.md) · 待手动导出
 - **阶段02语言初审收尾修订**： [Prompt](prompt-history/phase02-closeout/original-prompt.txt) · [工作摘要](prompt-history/phase02-closeout/work-summary.md) · [可见消息](prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.md) · 待手动导出
 - **新词学习闭环与IndexedDB持久化**： [Prompt](prompt-history/phase03-learning/original-prompt.txt) · [工作摘要](prompt-history/phase03-learning/work-summary.md) · [可见消息](prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.md) · 待手动导出
+- **词条语言核验与发布授权登记**： [Prompt](prompt-history/phase03-release-register/original-prompt.txt) · [工作摘要](prompt-history/phase03-release-register/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -122,6 +123,10 @@
 - [build](test-results/2026-10-19T11-06-19-107Z-build.json)：退出码 0，2026-10-19T11:06:19.107Z，23801ms；[原始输出](test-results/2026-10-19T11-06-19-107Z-build.log)
 - [e2e](test-results/2026-10-19T11-07-10-937Z-e2e.json)：退出码 0，2026-10-19T11:07:10.937Z，42341ms；[原始输出](test-results/2026-10-19T11-07-10-937Z-e2e.log)
 - [format](test-results/2026-10-19T11-10-21-778Z-format.json)：退出码 0，2026-10-19T11:10:21.778Z，5483ms；[原始输出](test-results/2026-10-19T11-10-21-778Z-format.log)
+- [lexicon](test-results/2026-10-19T11-19-02-882Z-lexicon.json)：退出码 0，2026-10-19T11:19:02.882Z，1252ms；[原始输出](test-results/2026-10-19T11-19-02-882Z-lexicon.log)
+- [format](test-results/2026-10-19T11-19-45-054Z-format.json)：退出码 0，2026-10-19T11:19:45.054Z，4192ms；[原始输出](test-results/2026-10-19T11-19-45-054Z-format.log)
+- [archive](test-results/2026-10-19T11-20-29-053Z-archive.json)：退出码 1，2026-10-19T11:20:29.053Z，6365ms；[原始输出](test-results/2026-10-19T11-20-29-053Z-archive.log)
+- [archive](test-results/2026-10-19T11-21-50-488Z-archive.json)：退出码 0，2026-10-19T11:21:50.488Z，28652ms；[原始输出](test-results/2026-10-19T11-21-50-488Z-archive.log)
 
 ## 快速入口
 

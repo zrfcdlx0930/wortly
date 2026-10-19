@@ -1,0 +1,137 @@
+{
+  "kind": "audit-register-consistency-not-language-or-license-verification",
+  "capturedAt": "2026-10-19T11:18:48.983Z",
+  "baseline": "41e2d7f",
+  "entryCount": 10,
+  "rows": [
+    {
+      "id": "wl-0001",
+      "version": "0.1.1",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0002",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0003",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0004",
+      "version": "0.1.1",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0005",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0006",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0007",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0008",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0009",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    },
+    {
+      "id": "wl-0010",
+      "version": "0.1.0",
+      "fieldsPresent": true,
+      "firstUrlMatches": true,
+      "secondUrlMarkedUnvisited": true,
+      "versionMatches": true,
+      "draftPreserved": true,
+      "examplesMatch": true,
+      "reviewerAndDateUnprovided": true
+    }
+  ],
+  "unchanged": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "baselineSha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+      "currentNormalizedSha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+      "unchanged": true
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "baselineSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "currentNormalizedSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "unchanged": true
+    }
+  ],
+  "sameUserMessagePrompt": true,
+  "applicationCodeUnchanged": true,
+  "externalUrlsVisitedThisTask": false,
+  "humanReviewsCreated": 0,
+  "allChecksPassed": true
+}
