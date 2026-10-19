@@ -4,7 +4,7 @@
 
 当前阶段：02；当前归档任务：phase02-closeout。
 
-索引覆盖的内容提交：d233d72f5b8616e4b1d98ac1fe9eea2c7a0f1065。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ebcd0e4e8d54f4fcae3e29ad25eb9a65a61ec90f。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -96,6 +96,7 @@
 - [build](test-results/2026-10-19T05-29-38-234Z-build.json)：退出码 0，2026-10-19T05:29:38.234Z，11747ms；[原始输出](test-results/2026-10-19T05-29-38-234Z-build.log)
 - [e2e](test-results/2026-10-19T05-49-34-511Z-e2e.json)：退出码 0，2026-10-19T05:49:34.511Z，39063ms；[原始输出](test-results/2026-10-19T05-49-34-511Z-e2e.log)
 - [format](test-results/2026-10-19T05-56-21-903Z-format.json)：退出码 0，2026-10-19T05:56:21.903Z，5311ms；[原始输出](test-results/2026-10-19T05-56-21-903Z-format.log)
+- [format](test-results/2026-10-19T05-59-49-025Z-format.json)：退出码 0，2026-10-19T05:59:49.025Z，5025ms；[原始输出](test-results/2026-10-19T05-59-49-025Z-format.log)
 
 ## 快速入口
 
