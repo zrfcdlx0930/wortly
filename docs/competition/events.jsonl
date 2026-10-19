@@ -126,3 +126,4 @@
 {"recordedAt":"2026-10-19T11:19:49.256Z","type":"test_recorded","stageId":"phase03-release-register","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-19T11:20:35.428Z","type":"test_recorded","stageId":"phase03-release-register","profile":"archive","exitCode":1}
 {"recordedAt":"2026-10-19T11:22:19.146Z","type":"test_recorded","stageId":"phase03-release-register","profile":"archive","exitCode":0}
+{"recordedAt":"2026-10-19T11:48:37.943Z","type":"git_commit","hash":"b53c4714e824a9f780189587988269548a1b2f95","stageId":"phase03-release-register"}

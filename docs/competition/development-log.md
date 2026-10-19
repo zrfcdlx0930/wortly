@@ -72,7 +72,7 @@
 - [实际工作摘要](prompt-history/phase03-release-register/work-summary.md)
 - [原始 Prompt](prompt-history/phase03-release-register/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：b53c471。
 
 ## 本地归档事件
 
@@ -204,3 +204,4 @@
 - 2026-10-19T11:19:49.256Z · test_recorded · phase03-release-register
 - 2026-10-19T11:20:35.428Z · test_recorded · phase03-release-register
 - 2026-10-19T11:22:19.146Z · test_recorded · phase03-release-register
+- 2026-10-19T11:48:37.943Z · git_commit · phase03-release-register · b53c4714e824a9f780189587988269548a1b2f95
