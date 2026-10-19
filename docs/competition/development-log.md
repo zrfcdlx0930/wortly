@@ -48,7 +48,7 @@
 - [实际工作摘要](prompt-history/phase02-human-review/work-summary.md)
 - [原始 Prompt](prompt-history/phase02-human-review/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：1b81b6b。
 
 ## 本地归档事件
 
@@ -128,3 +128,4 @@
 - 2026-10-19T04:35:46.727Z · test_recorded · phase02-human-review
 - 2026-10-19T04:37:16.878Z · test_recorded · phase02-human-review
 - 2026-10-19T04:38:33.196Z · visible_messages_captured · phase02-human-review
+- 2026-10-19T04:40:32.597Z · git_commit · phase02-human-review · 1b81b6bd37b49a180f4e2e55907e711100c8f61e
