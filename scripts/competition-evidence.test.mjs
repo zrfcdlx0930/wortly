@@ -325,6 +325,32 @@ test('测试执行器拒绝任意未允许的命令配置', async (t) => {
   await assert.rejects(run(root, 'arbitrary-command'), /不在允许列表/)
 })
 
+test('测试结束追加报告时保留运行期间新增的阶段范围', async (t) => {
+  const root = fixture(t)
+  writeFileSync(
+    path.join(root, 'update-stage.cjs'),
+    `const fs = require('node:fs')
+const file = 'docs/competition/stages.json'
+const cfg = JSON.parse(fs.readFileSync(file, 'utf8'))
+const stage = cfg.stages.find(item => item.id === cfg.currentStage)
+stage.allowedPaths.push('playwright.config.ts')
+stage.coreIteration = true
+fs.writeFileSync(file, JSON.stringify(cfg))
+`,
+  )
+  writeFileSync(
+    path.join(root, 'package.json'),
+    JSON.stringify({ scripts: { 'format:check': 'node update-stage.cjs' } }),
+  )
+  assert.equal(await run(root, 'format'), 0)
+  const cfg = JSON.parse(text(path.join(root, archivePath, 'stages.json')))
+  const stage = cfg.stages.find((item) => item.id === cfg.currentStage)
+  assert.ok(stage.allowedPaths.includes('playwright.config.ts'))
+  assert.equal(stage.coreIteration, true)
+  assert.equal(stage.reportRefs.length, 1)
+  assert.ok(existsSync(path.join(root, stage.reportRefs[0])))
+})
+
 test('当前阶段不允许的应用文件不能借旧任务提交', (t) => {
   const root = fixture(t)
   mkdirSync(path.join(root, 'src'))

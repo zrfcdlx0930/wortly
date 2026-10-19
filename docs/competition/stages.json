@@ -104,7 +104,7 @@
       "phase": "02",
       "title": "真实德语词库架构与分层词卡系统",
       "module": "词库Schema/候选内容/词卡/主题浏览",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "src/",
         "e2e/",
@@ -121,7 +121,8 @@
         ".gitattributes",
         "tests/",
         "vite.config.ts",
-        "tsconfig.node.json"
+        "tsconfig.node.json",
+        "playwright.config.ts"
       ],
       "prompts": [
         "docs/competition/prompt-history/phase02-lexicon/original-prompt.txt",
@@ -164,7 +165,14 @@
         "docs/competition/test-results/2026-10-19T00-52-28-014Z-e2e.json",
         "docs/competition/test-results/2026-10-19T00-54-33-708Z-typecheck.json",
         "docs/competition/test-results/2026-10-19T00-54-48-868Z-lint.json",
-        "docs/competition/test-results/2026-10-19T00-55-02-521Z-build.json"
+        "docs/competition/test-results/2026-10-19T00-55-02-521Z-build.json",
+        "docs/competition/test-results/2026-10-19T00-55-20-447Z-e2e.json",
+        "docs/competition/test-results/2026-10-19T00-55-56-856Z-format.json",
+        "docs/phase02/test-results.md",
+        "docs/competition/test-results/2026-10-19T00-58-07-217Z-format.json",
+        "docs/competition/test-results/2026-10-19T01-00-10-655Z-archive.json",
+        "docs/competition/test-results/2026-10-19T01-00-50-135Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-49-48-411Z-typecheck.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

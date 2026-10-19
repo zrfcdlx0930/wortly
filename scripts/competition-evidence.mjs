@@ -721,9 +721,17 @@ export async function run(root, profile) {
     log,
   }
   write(root, `${base}.json`, JSON.stringify(report, null, 2) + '\n')
-  const stage = cfg.stages.find((item) => item.id === cfg.currentStage)
+  // 测试期间可能补充阶段范围；结束时重读最新配置，不能写回启动时旧快照。
+  const updated = config(root)
+  const stage = updated.stages.find((item) => item.id === cfg.currentStage)
+  if (!stage)
+    throw new Error('测试原属阶段已不存在；原始报告已保留，请检查阶段登记')
   stage.reportRefs.push(`${base}.json`)
-  write(root, `${archivePath}/stages.json`, JSON.stringify(cfg, null, 2) + '\n')
+  write(
+    root,
+    `${archivePath}/stages.json`,
+    JSON.stringify(updated, null, 2) + '\n',
+  )
   event(root, {
     type: 'test_recorded',
     stageId: cfg.currentStage,
