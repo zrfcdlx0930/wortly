@@ -56,7 +56,7 @@
 - [实际工作摘要](prompt-history/phase02-closeout/work-summary.md)
 - [原始 Prompt](prompt-history/phase02-closeout/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：ebcd0e4。
+- 已关联提交：ebcd0e4、ca4607e。
 
 ## 本地归档事件
 
@@ -152,3 +152,4 @@
 - 2026-10-19T05:56:27.228Z · test_recorded · phase02-closeout
 - 2026-10-19T05:58:39.406Z · git_commit · phase02-closeout · ebcd0e4e8d54f4fcae3e29ad25eb9a65a61ec90f
 - 2026-10-19T05:59:54.064Z · test_recorded · phase02-closeout
+- 2026-10-19T06:03:50.284Z · git_commit · phase02-closeout · ca4607e0edf3cf060885b83c6142c18ca9ace4ef
