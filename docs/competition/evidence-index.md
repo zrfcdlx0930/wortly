@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：02；当前归档任务：phase02-lexicon。
+当前阶段：02；当前归档任务：phase02-human-review。
 
-索引覆盖的内容提交：977ff6ca2a92bc218f76e02c5e6b23388793571c。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：2faad4e8f50835e3134ec89f2a537205cc0cccb8。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -22,6 +22,7 @@
 - **未开始状态与桌面布局优化**： [Prompt](prompt-history/ui-optimization/original-prompt.txt) · [工作摘要](prompt-history/ui-optimization/work-summary.md) · [可见消息](prompt-history/ui-optimization/visible-messages.md) · 待手动导出
 - **比赛证据长期自动归档机制**： [Prompt](prompt-history/evidence-workflow/original-prompt.txt) · [工作摘要](prompt-history/evidence-workflow/work-summary.md) · [可见消息](prompt-history/evidence-workflow/visible-messages-2026-10-18T13-36-31-334Z.md) · [可见消息](prompt-history/evidence-workflow/visible-messages.md) · 待手动导出
 - **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-58-00-703Z.md) · 待手动导出
+- **10词人工语言审核表（待审核）**： [Prompt](prompt-history/phase02-human-review/original-prompt.txt) · [工作摘要](prompt-history/phase02-human-review/work-summary.md) · [可见消息](prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -82,6 +83,8 @@
 - [archive](test-results/2026-10-19T01-00-10-655Z-archive.json)：退出码 0，2026-10-19T01:00:10.655Z，35833ms；[原始输出](test-results/2026-10-19T01-00-10-655Z-archive.log)
 - [lint](test-results/2026-10-19T01-00-50-135Z-lint.json)：退出码 0，2026-10-19T01:00:50.135Z，3728ms；[原始输出](test-results/2026-10-19T01-00-50-135Z-lint.log)
 - [format](test-results/2026-10-19T01-02-49-722Z-format.json)：退出码 0，2026-10-19T01:02:49.722Z，3392ms；[原始输出](test-results/2026-10-19T01-02-49-722Z-format.log)
+- [lexicon](test-results/2026-10-19T04-35-45-448Z-lexicon.json)：退出码 0，2026-10-19T04:35:45.448Z，1271ms；[原始输出](test-results/2026-10-19T04-35-45-448Z-lexicon.log)
+- [format](test-results/2026-10-19T04-37-13-603Z-format.json)：退出码 0，2026-10-19T04:37:13.603Z，3265ms；[原始输出](test-results/2026-10-19T04-37-13-603Z-format.log)
 
 ## 快速入口
 

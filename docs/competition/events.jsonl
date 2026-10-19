@@ -70,3 +70,7 @@
 {"recordedAt":"2026-10-19T01:02:29.520Z","type":"git_commit","hash":"572b68718523e38b41a29b83d9d6a961d7b778b1","stageId":"phase02-lexicon"}
 {"recordedAt":"2026-10-19T01:02:53.123Z","type":"test_recorded","stageId":"phase02-lexicon","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-19T01:03:14.875Z","type":"git_commit","hash":"977ff6ca2a92bc218f76e02c5e6b23388793571c","stageId":"phase02-lexicon"}
+{"recordedAt":"2026-10-19T04:33:39.869Z","type":"stage_started","stageId":"phase02-human-review","startHead":"2faad4e8f50835e3134ec89f2a537205cc0cccb8"}
+{"recordedAt":"2026-10-19T04:35:46.727Z","type":"test_recorded","stageId":"phase02-human-review","profile":"lexicon","exitCode":0}
+{"recordedAt":"2026-10-19T04:37:16.878Z","type":"test_recorded","stageId":"phase02-human-review","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-19T04:38:33.196Z","type":"visible_messages_captured","stageId":"phase02-human-review"}

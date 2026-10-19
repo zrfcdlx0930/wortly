@@ -1,0 +1,89 @@
+{
+  "kind": "document-extraction-verification-not-language-review",
+  "capturedAt": "2026-10-19T04:36:46.243Z",
+  "baselineHead": "2faad4e8f50835e3134ec89f2a537205cc0cccb8",
+  "sourceFiles": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "sha256": "de696c23c96b32fc762fc05d1ac88a675aea5b7033c4810a01f5a0f8d36d75cb",
+      "unchangedFromHead": true
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "sha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "unchangedFromHead": true
+    }
+  ],
+  "document": {
+    "file": "docs/phase02/human-review-table.md",
+    "sha256": "6ccebc22451bf9bfcb145852bd7fa0edc204c61b28db9cbd8b68a35dc9acfb23"
+  },
+  "entryCount": 10,
+  "draftCount": 10,
+  "publishedCount": 0,
+  "humanReviewRecordCount": 0,
+  "checks": [
+    {
+      "entryId": "wl-0001",
+      "status": "draft",
+      "exactValueChecks": 23,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0002",
+      "status": "draft",
+      "exactValueChecks": 23,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0003",
+      "status": "draft",
+      "exactValueChecks": 23,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0004",
+      "status": "draft",
+      "exactValueChecks": 25,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0005",
+      "status": "draft",
+      "exactValueChecks": 27,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0006",
+      "status": "draft",
+      "exactValueChecks": 27,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0007",
+      "status": "draft",
+      "exactValueChecks": 20,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0008",
+      "status": "draft",
+      "exactValueChecks": 20,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0009",
+      "status": "draft",
+      "exactValueChecks": 21,
+      "passed": true
+    },
+    {
+      "entryId": "wl-0010",
+      "status": "draft",
+      "exactValueChecks": 24,
+      "passed": true
+    }
+  ],
+  "result": "passed",
+  "note": "仅校验文档提取完整性与源文件未改动，不是语言审核，也不变更词条状态。"
+}

@@ -1,0 +1,16 @@
+
+> wortly@0.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：10 条；draft 10，reviewed 0，published 0。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+- wl-0001 Apfel：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0002 Buch：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0003 Haus：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0004 Wasser：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0005 lernen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0006 gehen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0007 gut：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0008 klein：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0009 mit：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0010 in：draft，仅限内容预览；自动校验不等于语言审核

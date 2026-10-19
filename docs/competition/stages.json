@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "02",
-  "currentStage": "phase02-lexicon",
+  "currentStage": "phase02-human-review",
   "stages": [
     {
       "id": "foundation",
@@ -174,6 +174,28 @@
         "docs/competition/test-results/2026-10-19T01-00-50-135Z-lint.json",
         "docs/competition/test-results/2026-10-19T00-49-48-411Z-typecheck.json",
         "docs/competition/test-results/2026-10-19T01-02-49-722Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase02-human-review",
+      "phase": "02",
+      "title": "10词人工语言审核表（待审核）",
+      "module": "审核文档/已有数据提取",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/phase02/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase02-human-review/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-19T04-35-45-448Z-lexicon.json",
+        "docs/competition/test-results/2026-10-19T04-37-13-603Z-format.json",
+        "docs/phase02/human-review-table.md",
+        "docs/phase02/human-review-table.validation.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
