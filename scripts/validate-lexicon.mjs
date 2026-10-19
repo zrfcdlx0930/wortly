@@ -1,4 +1,4 @@
-import { readFileSync, realpathSync } from 'node:fs'
+import { readFileSync, realpathSync, statSync } from 'node:fs'
 import path from 'node:path'
 import { validateLexicon } from '../src/domain/lexicon/schema.ts'
 
@@ -28,6 +28,20 @@ try {
     )
     process.exitCode = 1
   } else {
+    // 审核与许可必须引用项目内实际文件，目录和空链接不能冒充证据。
+    const evidenceRefs = [
+      ...registry.records.map((record) => record.evidenceRef),
+      ...result.entries.flatMap((entry) =>
+        entry.sources
+          .filter((source) => source.license.status === 'permission-recorded')
+          .map((source) => source.license.evidenceRef),
+      ),
+    ]
+    for (const reference of evidenceRefs) {
+      const evidence = realpathSync(path.resolve(root, reference))
+      if (!evidence.startsWith(root + path.sep) || !statSync(evidence).isFile())
+        throw new Error('人工审核及许可证据必须是项目内的实际文件')
+    }
     const count = (status) =>
       result.entries.filter((entry) => entry.review.status === status).length
     console.log(

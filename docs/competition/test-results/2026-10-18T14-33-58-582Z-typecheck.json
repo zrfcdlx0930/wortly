@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "profile": "typecheck",
+  "stageId": "phase02-lexicon",
+  "command": [
+    "npm",
+    "run",
+    "typecheck"
+  ],
+  "startedAt": "2026-10-18T14:33:58.582Z",
+  "endedAt": "2026-10-18T14:34:05.797Z",
+  "durationMs": 7213,
+  "head": "ed9f4c95abdd387b3623204978370d51f7a8603f",
+  "workingTree": "M docs/competition/development-log.md\n M docs/competition/events.jsonl\n M docs/competition/evidence-index.md\n M docs/competition/git-milestones.md\n M docs/competition/stages.json\n M src/app/App.tsx\n M src/styles/app.css\n?? docs/competition/test-results/2026-10-18T14-29-22-498Z-lint.json\n?? docs/competition/test-results/2026-10-18T14-29-22-498Z-lint.log\n?? src/features/lexicon/",
+  "sourceFiles": [
+    {
+      "file": "src/features/lexicon/PreviewPage.tsx",
+      "sha256": "ff154e1b8efd8c23c911d30b3b8535f00d79e44e359592543f849961978cab00"
+    },
+    {
+      "file": "src/features/lexicon/ThemePage.tsx",
+      "sha256": "5d9a84216ff039451f490ed500de69a0a702182dbf058246a12faf73fcedd6bd"
+    },
+    {
+      "file": "src/features/lexicon/WordCard.test.tsx",
+      "sha256": "178253f81fb41f093b9a5d168e8568c239ee1dc09d73bcc2f82484025d04e867"
+    },
+    {
+      "file": "src/features/lexicon/WordCard.tsx",
+      "sha256": "8fa17c51e2125df9fa4600910c6cfdbebe57523afb1d1c139d08461b32bef583"
+    },
+    {
+      "file": "src/features/lexicon/labels.ts",
+      "sha256": "9444568d52c19d949d138483bfe2f6106a7702ac03ca5de35778e78c9be69238"
+    },
+    {
+      "file": ".githooks/post-commit",
+      "sha256": "95e0e3ffa568790e84babc12e2bacdcb8c019786065e386c695d7e001174071e"
+    },
+    {
+      "file": ".githooks/pre-commit",
+      "sha256": "29b8cc8b0c0e69a7ca1cf4cd0dcd53a864dfccf12f72ed0ce5d6ace6e2f2a1e5"
+    },
+    {
+      "file": ".npmrc",
+      "sha256": "cde76ca04e048c3eba070a2c0dfcf5b723cf6014eab177157096b924f24ec4ca"
+    },
+    {
+      "file": "e2e/app.spec.ts",
+      "sha256": "beb5f7225087d0a9963178e241b8261de4bf36d5e1b4ce463dbfd6bfb5e67172"
+    },
+    {
+      "file": "e2e/ui-layout.spec.ts",
+      "sha256": "4bf887e56becc54037a81595baa5fe95d21a0ffbe5f9a840497c88264081938d"
+    },
+    {
+      "file": "eslint.config.js",
+      "sha256": "ee95b8bced0120b743f76042aa233ea0632fae50611eb26f9769f52848e3fc95"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "2b038f0aab67e83cf9d37f7ec424aa3085c4ba717a9dc27f2bec1576424d9f8a"
+    },
+    {
+      "file": "package.json",
+      "sha256": "34c6ca04c99ee82a4cc3e308b801fb3608e1ecefd8f7640d4fc3ba0515835d71"
+    },
+    {
+      "file": "playwright.config.ts",
+      "sha256": "13daa045550d575532074fd172e0b71311e783e2c1c77a2b4595a30e199ef2a3"
+    },
+    {
+      "file": "public/icons/apple-touch-icon.png",
+      "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611"
+    },
+    {
+      "file": "public/icons/icon-192.png",
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+    },
+    {
+      "file": "public/icons/maskable-512.png",
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+    },
+    {
+      "file": "public/icons/wortly.svg",
+      "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7"
+    },
+    {
+      "file": "public/licenses/Nunito-Sans-OFL.txt",
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "public/licenses/Phosphor-MIT.txt",
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "scripts/capture-ui.mjs",
+      "sha256": "90f87e1012184616f1ca5ad7270e393c9623af6155cc2def861c58274b8b14c4"
+    },
+    {
+      "file": "scripts/competition-evidence.mjs",
+      "sha256": "9620470d3ef6656425c9deefe01f0afbf2298d2a1e18b16fe1d04e019abfc451"
+    },
+    {
+      "file": "scripts/competition-evidence.test.mjs",
+      "sha256": "d39ccbd0fcc65f5b7eb07068ba9239990588a962efc77a2c8b7e1ba1b07a2d7f"
+    },
+    {
+      "file": "scripts/generate-icons.mjs",
+      "sha256": "851b4d00ff726ee74cd7096203e06774e7a559a6246959c299d345cfe27e80f7"
+    },
+    {
+      "file": "scripts/validate-lexicon.mjs",
+      "sha256": "903d562b598d177d3b473d799c4e26e221b4a4f35839096da806df8ce76fae51"
+    },
+    {
+      "file": "src/app/App.tsx",
+      "sha256": "5080f9dbfcd1bdceb6a1f495ae5048c5585fcc30b479617bfc0bbc1852668e73"
+    },
+    {
+      "file": "src/components/PwaNotice.tsx",
+      "sha256": "63fcce472c536538a1b0227ecac5e588e2b378c9c391629fe15b55238fa3507d"
+    },
+    {
+      "file": "src/components/ThemeIcon.tsx",
+      "sha256": "573700bd1b40bef8ec51989d35cc85c67003a710444a2b71cd59a426449b0469"
+    },
+    {
+      "file": "src/components/ui.test.tsx",
+      "sha256": "fe58f0b6e2873e891656d1a334bfb78b88a59fc93a20e1ffd9e0ded23c39cf31"
+    },
+    {
+      "file": "src/components/ui.tsx",
+      "sha256": "0f50b60528cbc0ff77697e477d2cf51b60ddca89036504e2a198b8b4eb4e647b"
+    },
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "sha256": "de696c23c96b32fc762fc05d1ac88a675aea5b7033c4810a01f5a0f8d36d75cb"
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "sha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3"
+    },
+    {
+      "file": "src/domain/demo-content.ts",
+      "sha256": "e079b996e585f53ce45562416870e2059aeade8a7782fb673eb48d848aba5fce"
+    },
+    {
+      "file": "src/domain/initial-learning-state.ts",
+      "sha256": "1c67f7b57a4f4cad62f15ce44b2069c8d260b0c917c7aa85625633e47ddf4642"
+    },
+    {
+      "file": "src/domain/lexicon/catalog.test.ts",
+      "sha256": "7322bcc7d9788d528fc5462eb0b2b4266fbb3d16ab7efd493f2b5bb66e587c4e"
+    },
+    {
+      "file": "src/domain/lexicon/catalog.ts",
+      "sha256": "a6d8d4172b062b6c2b528f2325fa37adcc3aa801ae99e04138987b609024b88b"
+    },
+    {
+      "file": "src/domain/lexicon/cli.test.ts",
+      "sha256": "7c806c39e678e9a000ad8781cdc8e37ee5061e524636d69fb95fde219650702c"
+    },
+    {
+      "file": "src/domain/lexicon/schema.test.ts",
+      "sha256": "32d344e10d35a134125d7a326eef53def414867a0a92eadd57547ec7c1328543"
+    },
+    {
+      "file": "src/domain/lexicon/schema.ts",
+      "sha256": "692c60c19f1932769f554798dfa19edb4acbf9687b22af335c464adc5253bb82"
+    },
+    {
+      "file": "src/domain/themes.ts",
+      "sha256": "64a341819bc179e508382863d60e8eae317c0d6a4bc562e23554d7c69487508f"
+    },
+    {
+      "file": "src/features/card-demo/DemoPage.test.tsx",
+      "sha256": "6ad1f7443f4b5a2bf7f5f157f0285b8bfb5c62c019d28444ea5962abeac87789"
+    },
+    {
+      "file": "src/features/card-demo/DemoPage.tsx",
+      "sha256": "9655034ba4cf39222eb48d6049d57dacf753dd7b530caeb1f10e1e18ecc31b63"
+    },
+    {
+      "file": "src/features/card-demo/demo-machine.test.ts",
+      "sha256": "5ee82b9c250a744a12ec06afbf61a2703014fd5c116d11f3fe2fecf07a1426d3"
+    },
+    {
+      "file": "src/features/card-demo/demo-machine.ts",
+      "sha256": "03ac306ccb09eac62ec890505bef8008870ba9b9443087e93a0002917efa4a80"
+    },
+    {
+      "file": "src/main.tsx",
+      "sha256": "111d5968b3f07fac857a575da531353ed445555ce0fe2a02d9a52afa9a8fb0f0"
+    },
+    {
+      "file": "src/pages/HomePage.tsx",
+      "sha256": "452912deac12831e3facfe1a43c5595d3c70c0120ed1de69b7ab5eb01dfa2524"
+    },
+    {
+      "file": "src/pages/LibraryPage.tsx",
+      "sha256": "410018490055fe10ae6832b5ce7ad5c5d12ddbf9025f612acec5d6d7a0d31bc6"
+    },
+    {
+      "file": "src/pages/RecordsPage.tsx",
+      "sha256": "18506ab99c901a62ca36a51125f79ad8981a5678c872ca0f4cac6563492ec0f5"
+    },
+    {
+      "file": "src/pages/SettingsPage.tsx",
+      "sha256": "dc01f4c704e0e2e668047ef9e784fb48eb1cd437bdfbf7d2ee2ad488b17929d1"
+    },
+    {
+      "file": "src/pages/initial-state.test.tsx",
+      "sha256": "9d76be29bfb8658bc8faf9562991a03c54a78c3fead1eabf9337566f32a9beca"
+    },
+    {
+      "file": "src/styles/app.css",
+      "sha256": "758da134a02180e1ef5f85f6fed3ab0e0f8a081986ce6303faa64f59fb92c427"
+    },
+    {
+      "file": "src/styles/fonts.css",
+      "sha256": "c8d8a757e61926ee74e723a4ff8646f120d93130e94a0a5a9699d3f9184952f8"
+    },
+    {
+      "file": "src/styles/tokens.css",
+      "sha256": "89414a2084abc1824f931c6c94d0261084ce624da09bfee480be0ec53f40f014"
+    },
+    {
+      "file": "src/test/setup.ts",
+      "sha256": "e20f6c79ce7842f29f0dd93957e8230a5cbb3b5f6ee691fef96d4f393b964cb3"
+    },
+    {
+      "file": "tailwind.css",
+      "sha256": "fa575a64e0bfa086ebf8d49d65cf4ef7091d89cca8b79f72b9d522bd609ec083"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "file": "vite.config.ts",
+      "sha256": "3a02212457114c1c9f8dcefb26f382ccd84f3bae96dda2f4a21ff9b1413a65bf"
+    }
+  ],
+  "exitCode": 2,
+  "outputRedacted": false,
+  "log": "docs/competition/test-results/2026-10-18T14-33-58-582Z-typecheck.log"
+}

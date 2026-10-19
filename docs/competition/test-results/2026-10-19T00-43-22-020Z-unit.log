@@ -1,0 +1,13 @@
+
+> wortly@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  8 passed (8)
+      Tests  43 passed (43)
+   Start at  08:43:24
+   Duration  40.92s (import 65%, environment 23%, setup 6%, tests 5%, transform 1%)
+

@@ -187,4 +187,58 @@ describe('人工审核与发布隔离', () => {
       ).toEqual([])
     }
   })
+  it('有匹配记录也不能发布尚缺许可或待核实语法的内容（仅结构夹具）', () => {
+    const entry = {
+      ...fresh(),
+      review: {
+        status: 'published',
+        pendingChecks: [],
+        humanReviewId: 'fixture-review',
+        publicationApprovalId: 'fixture-publish',
+      },
+    }
+    const registry = {
+      schemaVersion: 1,
+      records: (['language-review', 'publication-approval'] as const).map(
+        (kind, index) => ({
+          id: index === 0 ? 'fixture-review' : 'fixture-publish',
+          kind,
+          entryId: entry.id,
+          contentVersion: entry.contentVersion,
+          reviewerId: 'test-fixture-not-a-human',
+          performedAt: '2026-10-18T00:00:00Z',
+          evidenceRef: 'tests/fixture-only-not-a-real-review.md',
+        }),
+      ),
+    }
+    expect(validateLexicon(pack([entry]), registry).ok).toBe(false)
+    const licensed = {
+      ...entry,
+      sources: [
+        {
+          ...entry.sources[0],
+          license: {
+            status: 'permission-recorded',
+            note: '仅测试夹具，不代表真实授权',
+            evidenceRef: 'tests/fixture-only-not-a-real-license.md',
+          },
+        },
+      ],
+    }
+    expect(validateLexicon(pack([licensed]), registry).ok).toBe(true)
+    expect(
+      validateLexicon(
+        pack([
+          {
+            ...licensed,
+            grammar: {
+              ...licensed.grammar,
+              plural: { state: 'pending-verification', reason: '夹具未核实' },
+            },
+          },
+        ]),
+        registry,
+      ).ok,
+    ).toBe(false)
+  })
 })

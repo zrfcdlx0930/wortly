@@ -1,0 +1,45 @@
+
+> wortly@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:39428) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 18 tests using 8 workers
+
+(node:36660) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31600) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:41372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:47052) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49920) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31564) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12900) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  5 [chromium] › e2e\app.spec.ts:29:1 › 词卡完整流程、键盘交互与减少动效 (4.5s)
+  ok  2 [chromium] › e2e\app.spec.ts:135:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (5.4s)
+  ok  9 [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 (2.9s)
+  ok  7 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (7.8s)
+  ok  4 [chromium] › e2e\app.spec.ts:85:3 › 390x844 页面布局、可访问性与真实截图 (13.7s)
+  ok  1 [chromium] › e2e\app.spec.ts:85:3 › 320x844 页面布局、可访问性与真实截图 (16.0s)
+  ok 13 [chromium] › e2e\lexicon.spec.ts:149:1 › 缓存后离线加载未访问词条与主题，浏览不持久化统计 (2.5s)
+  ok  3 [chromium] › e2e\app.spec.ts:85:3 › 1440x900 页面布局、可访问性与真实截图 (15.7s)
+  ok  6 [chromium] › e2e\app.spec.ts:85:3 › 1920x1080 页面布局、可访问性与真实截图 (16.1s)
+  ok  8 [chromium] › e2e\app.spec.ts:85:3 › 1366x768 页面布局、可访问性与真实截图 (15.8s)
+  ok 16 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (1.6s)
+  ok 14 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (2.3s)
+  ok 17 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (1.3s)
+  ok 15 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (2.3s)
+  ok 18 [chromium] › e2e\ui-layout.spec.ts:62:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (5.3s)
+  ok 11 [chromium] › e2e\lexicon.spec.ts:72:3 › 320x844 候选预览截图、键盘名称与可访问性 (15.0s)
+  ok 10 [chromium] › e2e\lexicon.spec.ts:72:3 › 1366x768 候选预览截图、键盘名称与可访问性 (20.1s)
+  ok 12 [chromium] › e2e\lexicon.spec.ts:72:3 › 390x844 候选预览截图、键盘名称与可访问性 (18.1s)
+
+  18 passed (35.4s)

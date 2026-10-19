@@ -1,0 +1,148 @@
+
+> wortly@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:46732) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 18 tests using 8 workers
+
+(node:20104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:35004) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51132) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50488) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:41372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:47572) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (13.7s)
+  ok  1 [chromium] › e2e\app.spec.ts:29:1 › 词卡完整流程、键盘交互与减少动效 (15.6s)
+  ok  6 [chromium] › e2e\app.spec.ts:135:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (22.3s)
+  ok  9 [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 (12.5s)
+  ok 10 [chromium] › e2e\lexicon.spec.ts:72:3 › 1366x768 候选预览截图、键盘名称与可访问性 (35.1s)
+  ok 13 [chromium] › e2e\lexicon.spec.ts:152:1 › 缓存后离线加载未访问词条与主题，浏览不持久化统计 (4.4s)
+  ok 12 [chromium] › e2e\lexicon.spec.ts:72:3 › 390x844 候选预览截图、键盘名称与可访问性 (32.7s)
+  x   4 [chromium] › e2e\app.spec.ts:85:3 › 1366x768 页面布局、可访问性与真实截图 (40.2s)
+  ok 11 [chromium] › e2e\lexicon.spec.ts:72:3 › 320x844 候选预览截图、键盘名称与可访问性 (38.9s)
+  ok 15 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (2.3s)
+(node:26728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 14 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (8.1s)
+  ok 16 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (2.5s)
+  x   5 [chromium] › e2e\app.spec.ts:85:3 › 1440x900 页面布局、可访问性与真实截图 (39.6s)
+  ok 18 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (2.6s)
+  ok 17 [chromium] › e2e\ui-layout.spec.ts:62:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (14.6s)
+  x   8 [chromium] › e2e\app.spec.ts:85:3 › 1920x1080 页面布局、可访问性与真实截图 (40.3s)
+  x   7 [chromium] › e2e\app.spec.ts:85:3 › 390x844 页面布局、可访问性与真实截图 (40.3s)
+  x   3 [chromium] › e2e\app.spec.ts:85:3 › 320x844 页面布局、可访问性与真实截图 (39.9s)
+
+
+  1) [chromium] › e2e\app.spec.ts:85:3 › 320x844 页面布局、可访问性与真实截图 ────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-320x844-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-320x844-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-320x844-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-320x844-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\app.spec.ts:85:3 › 390x844 页面布局、可访问性与真实截图 ────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-390x844-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-390x844-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-390x844-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-390x844-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\app.spec.ts:85:3 › 1366x768 页面布局、可访问性与真实截图 ───────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › e2e\app.spec.ts:85:3 › 1440x900 页面布局、可访问性与真实截图 ───────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › e2e\app.spec.ts:85:3 › 1920x1080 页面布局、可访问性与真实截图 ──────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5 failed
+    [chromium] › e2e\app.spec.ts:85:3 › 320x844 页面布局、可访问性与真实截图 ─────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:85:3 › 390x844 页面布局、可访问性与真实截图 ─────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:85:3 › 1366x768 页面布局、可访问性与真实截图 ────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:85:3 › 1440x900 页面布局、可访问性与真实截图 ────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:85:3 › 1920x1080 页面布局、可访问性与真实截图 ───────────────────────────────────
+  13 passed (1.5m)

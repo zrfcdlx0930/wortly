@@ -118,10 +118,14 @@
         "DESIGN.md",
         ".impeccable/design.json",
         ".prettierignore",
-        ".gitattributes"
+        ".gitattributes",
+        "tests/",
+        "vite.config.ts",
+        "tsconfig.node.json"
       ],
       "prompts": [
-        "docs/competition/prompt-history/phase02-lexicon/original-prompt.txt"
+        "docs/competition/prompt-history/phase02-lexicon/original-prompt.txt",
+        "docs/competition/prompt-history/phase02-lexicon/follow-up-2026-10-19T00-25-26-506Z.txt"
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-10-18T14-19-41-148Z-unit.json",
@@ -134,7 +138,29 @@
         "docs/competition/test-results/2026-10-18T14-27-22-323Z-lexicon.json",
         "docs/competition/test-results/2026-10-18T14-27-27-388Z-typecheck.json",
         "docs/competition/test-results/2026-10-18T14-27-38-723Z-unit.json",
-        "docs/competition/test-results/2026-10-18T14-28-54-757Z-unit.json"
+        "docs/competition/test-results/2026-10-18T14-28-54-757Z-unit.json",
+        "docs/competition/test-results/2026-10-18T14-29-22-498Z-lint.json",
+        "docs/competition/test-results/2026-10-18T14-33-58-582Z-typecheck.json",
+        "docs/competition/test-results/2026-10-18T14-34-09-730Z-unit.json",
+        "docs/competition/test-results/2026-10-18T14-34-36-971Z-lint.json",
+        "docs/competition/test-results/2026-10-18T14-36-06-168Z-typecheck.json",
+        "docs/competition/test-results/2026-10-18T14-36-15-760Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-25-54-733Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T00-26-04-347Z-unit.json",
+        "docs/competition/test-results/2026-10-19T00-26-24-320Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-28-57-144Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T00-29-06-262Z-unit.json",
+        "docs/competition/test-results/2026-10-19T00-29-25-194Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-29-35-904Z-build.json",
+        "docs/competition/test-results/2026-10-19T00-29-59-037Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T00-40-56-648Z-e2e.json",
+        "docs/competition/test-results/2026-10-19T00-43-07-471Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T00-43-22-020Z-unit.json",
+        "docs/competition/test-results/2026-10-19T00-44-12-966Z-lint.json",
+        "docs/competition/test-results/2026-10-19T00-46-03-748Z-build.json",
+        "docs/competition/test-results/2026-10-19T00-46-56-532Z-e2e.json",
+        "docs/competition/test-results/2026-10-19T00-48-46-066Z-archive.json",
+        "docs/competition/test-results/2026-10-19T00-50-01-620Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

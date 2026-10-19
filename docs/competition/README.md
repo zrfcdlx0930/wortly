@@ -29,7 +29,7 @@ npm run evidence:doctor
 
 1. 先读 Git 状态、PRODUCT 和当前证据索引。
 2. Codex 将本轮实际任务原文保存到 `.competition-local/inbox/task.txt`，检查敏感信息。这个目录已被 Git 忽略。
-3. 为真正开始的新任务登记新编号，例如以下命令只是用法，**本次没有执行阶段 02**：
+3. 为真正开始的新任务登记新编号，例如以下命令只是用法，实际编号必须对应用户授权的任务：
 
 ```powershell
 npm run evidence:begin -- --id phase02-feature-name --phase 02 --title "用户实际授权的任务" --module "对应模块" --prompt-file .competition-local/inbox/task.txt --allowed-paths "src/,e2e/,docs/competition/"
@@ -58,7 +58,10 @@ npm run evidence:run -- --profile e2e
 
 archive 是归档机制自身测试。e2e 需要先有生产构建与 Playwright 浏览器；不要把跳过或失败说成通过。程序只从固定配置执行，不接受任意 shell 命令或打印环境变量。
 
-8. 提交真实功能节点。每次提交后，钩子刷新三个 Markdown 索引和事件日志；运行 `npm run evidence:status` 查看。它们会变为待提交文档，下一次正常提交纳入。**这是明确的一笔提交滞后，不是丢失记录**；最终索引可运行 sync 从完整 Git 历史重建，不用递归创建“索引包含自身”的提交，也不能伪称工作区干净。
+8. 提交真实功能节点。正常提交后，钩子刷新三个 Markdown 索引和事件日志；运行 `npm run evidence:status` 查看。派生文档在下一笔正常提交纳入。
+9. 阶段结束先提交全部代码/配置，更新报告、工作摘要与阶段登记，再运行 `npm run evidence:checkpoint`。它拒绝未提交代码，强制同步索引，并记录内容 HEAD、证据文件 SHA-256 与 Git 规范化 blob OID。
+10. 仅提交文档，提交消息末段写 `Evidence-Checkpoint: 当前阶段ID`。钩子核对父提交、文档范围和证据均已入库后，不再追加该检查点的自引用事件。检查点自身哈希直接取自 Git；索引标明覆盖的内容提交。此时同阶段 sync 保持冻结，下一次 begin 恢复更新并关联旧检查点，不重写历史。
+11. 最后实际检查 `git status --short --branch`。不得删除真实证据来换取干净状态，也不得递归自动提交。若检查点核验失败，应修复并新增真实提交，禁止 amend/rebase；已有17项归档测试包含真实临时Git仓库的闭环验证。
 
 ## 文件职责
 
@@ -66,6 +69,7 @@ archive 是归档机制自身测试。e2e 需要先有生产构建与 Playwright
 - `prompt-history/`：原始 Prompt、不可覆盖哈希、有限范围可见消息、真实工作摘要。保存时间与原消息时间分开。
 - `test-results/`：归档运行器实际生成的 `.json` 元数据与 `.log` 输出，允许提交；不混同根目录被忽略的 Playwright 临时报告。
 - `events.jsonl`：追加归档事件，时间取自实际运行；不是过去聊天的伪造时间线。
+- `checkpoints/`：阶段收尾的证据哈希清单，内容提交与检查点自身分开，由真实Git历史构成闭环。
 - `development-log.md`、`git-milestones.md`、`evidence-index.md`：脚本生成，手写补充放各阶段 work-summary.md，避免被覆盖。
 - 原有 docs/development-log.md、docs/test-results.md 和 UI 截图保留，历史材料使用链接引用。
 

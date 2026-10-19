@@ -40,7 +40,7 @@
 - [实际工作摘要](prompt-history/phase02-lexicon/work-summary.md)
 - [原始 Prompt](prompt-history/phase02-lexicon/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：75529ac。
+- 已关联提交：75529ac、ed9f4c9。
 
 ## 本地归档事件
 
@@ -75,3 +75,29 @@
 - 2026-10-18T14:27:34.899Z · test_recorded · phase02-lexicon
 - 2026-10-18T14:28:00.874Z · test_recorded · phase02-lexicon
 - 2026-10-18T14:29:18.538Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:29:32.488Z · git_commit · phase02-lexicon · ed9f4c95abdd387b3623204978370d51f7a8603f
+- 2026-10-18T14:29:33.588Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:34:05.805Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:34:33.122Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:34:46.479Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:36:12.337Z · test_recorded · phase02-lexicon
+- 2026-10-18T14:36:22.992Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:25:26.515Z · followup_captured · phase02-lexicon
+- 2026-10-19T00:26:00.943Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:26:20.849Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:26:31.454Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:29:02.843Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:29:21.719Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:29:32.439Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:29:50.363Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:30:04.809Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:41:34.954Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:43:14.864Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:44:07.283Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:44:08.119Z · visible_messages_captured · phase02-lexicon
+- 2026-10-19T00:44:33.353Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:46:52.047Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:48:31.475Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:49:53.704Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:50:16.066Z · test_recorded · phase02-lexicon
+- 2026-10-19T00:50:32.585Z · test_recorded · phase02-lexicon

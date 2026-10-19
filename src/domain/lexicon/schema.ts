@@ -287,6 +287,29 @@ export function validateLexicon(
   for (const entry of parsed.data.entries) {
     if (ids.has(entry.id)) errors.push(`${entry.id}：ID重复，拒绝静默覆盖`)
     ids.add(entry.id)
+    if (!entry.sources.some((source) => source.type === 'ai-draft'))
+      errors.push(`${entry.id}：AI生成内容必须保留草稿来源记录`)
+    if (entry.review.status === 'published') {
+      const unresolved = (value: unknown): boolean => {
+        if (!value || typeof value !== 'object') return false
+        if (
+          'state' in value &&
+          (value.state === 'missing' || value.state === 'pending-verification')
+        )
+          return true
+        return Object.values(value).some(unresolved)
+      }
+      if (unresolved(entry.grammar))
+        errors.push(`${entry.id}：存在缺失/待核实语法，不能进入正式发布集合`)
+      if (
+        entry.sources.some(
+          (source) =>
+            source.use === 'original-draft' &&
+            source.license.status !== 'permission-recorded',
+        )
+      )
+        errors.push(`${entry.id}：原创草稿的发布授权尚未确认`)
+    }
     for (const [id, kind] of [
       [entry.review.humanReviewId, 'language-review'],
       [entry.review.publicationApprovalId, 'publication-approval'],

@@ -58,4 +58,17 @@ describe('项目JSON命令行校验', () => {
     expect(result.stderr).toContain('ID重复')
     expect(readFileSync(file, 'utf8')).toBe(before)
   })
+  it('目录不能伪装成已取得许可的证据文件', () => {
+    const data = JSON.parse(
+      readFileSync('src/content/lexicon/candidates.json', 'utf8'),
+    )
+    data.entries[0].sources[0].license = {
+      status: 'permission-recorded',
+      note: '负向测试夹具，不是真实许可',
+      evidenceRef: 'docs',
+    }
+    const result = run(['--file', inputFile(JSON.stringify(data))])
+    expect(result.status).toBe(1)
+    expect(result.stderr).toContain('必须是项目内的实际文件')
+  })
 })

@@ -4,7 +4,7 @@
 
 当前阶段：02；当前归档任务：phase02-lexicon。
 
-索引覆盖的内容提交：75529ac251e62cba33e839d9c057f50823d2dfab。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ed9f4c95abdd387b3623204978370d51f7a8603f。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -20,8 +20,8 @@
 - **工程、设计系统、PWA 与词卡样板**： [Prompt](prompt-history/foundation/original-prompt.txt) · [工作摘要](prompt-history/foundation/work-summary.md) · [可见消息](prompt-history/foundation/visible-messages.md) · 待手动导出
 - **npm ci 锁文件缺失修复**： [Prompt](prompt-history/install-fix/original-prompt.txt) · [工作摘要](prompt-history/install-fix/work-summary.md) · [可见消息](prompt-history/install-fix/visible-messages.md) · 待手动导出
 - **未开始状态与桌面布局优化**： [Prompt](prompt-history/ui-optimization/original-prompt.txt) · [工作摘要](prompt-history/ui-optimization/work-summary.md) · [可见消息](prompt-history/ui-optimization/visible-messages.md) · 待手动导出
-- **比赛证据长期自动归档机制**： [Prompt](prompt-history/evidence-workflow/original-prompt.txt) · [工作摘要](prompt-history/evidence-workflow/work-summary.md) · [可见消息](prompt-history/evidence-workflow/visible-messages.md) · 待手动导出
-- **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · 可见消息待保存 · 待手动导出
+- **比赛证据长期自动归档机制**： [Prompt](prompt-history/evidence-workflow/original-prompt.txt) · [工作摘要](prompt-history/evidence-workflow/work-summary.md) · [可见消息](prompt-history/evidence-workflow/visible-messages-2026-10-18T13-36-31-334Z.md) · [可见消息](prompt-history/evidence-workflow/visible-messages.md) · 待手动导出
+- **真实德语词库架构与分层词卡系统**： [Prompt](prompt-history/phase02-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase02-lexicon/work-summary.md) · [可见消息](prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -49,6 +49,29 @@
 - [typecheck](test-results/2026-10-18T14-27-27-388Z-typecheck.json)：退出码 0，2026-10-18T14:27:27.388Z，7504ms；[原始输出](test-results/2026-10-18T14-27-27-388Z-typecheck.log)
 - [unit](test-results/2026-10-18T14-27-38-723Z-unit.json)：退出码 0，2026-10-18T14:27:38.723Z，22142ms；[原始输出](test-results/2026-10-18T14-27-38-723Z-unit.log)
 - [unit](test-results/2026-10-18T14-28-54-757Z-unit.json)：退出码 0，2026-10-18T14:28:54.757Z，23770ms；[原始输出](test-results/2026-10-18T14-28-54-757Z-unit.log)
+- [lint](test-results/2026-10-18T14-29-22-498Z-lint.json)：退出码 0，2026-10-18T14:29:22.498Z，11077ms；[原始输出](test-results/2026-10-18T14-29-22-498Z-lint.log)
+- [typecheck](test-results/2026-10-18T14-33-58-582Z-typecheck.json)：退出码 2，2026-10-18T14:33:58.582Z，7213ms；[原始输出](test-results/2026-10-18T14-33-58-582Z-typecheck.log)
+- [unit](test-results/2026-10-18T14-34-09-730Z-unit.json)：退出码 0，2026-10-18T14:34:09.730Z，23384ms；[原始输出](test-results/2026-10-18T14-34-09-730Z-unit.log)
+- [lint](test-results/2026-10-18T14-34-36-971Z-lint.json)：退出码 0，2026-10-18T14:34:36.971Z，9498ms；[原始输出](test-results/2026-10-18T14-34-36-971Z-lint.log)
+- [typecheck](test-results/2026-10-18T14-36-06-168Z-typecheck.json)：退出码 0，2026-10-18T14:36:06.168Z，6160ms；[原始输出](test-results/2026-10-18T14-36-06-168Z-typecheck.log)
+- [lint](test-results/2026-10-18T14-36-15-760Z-lint.json)：退出码 0，2026-10-18T14:36:15.760Z，7227ms；[原始输出](test-results/2026-10-18T14-36-15-760Z-lint.log)
+- [typecheck](test-results/2026-10-19T00-25-54-733Z-typecheck.json)：退出码 0，2026-10-19T00:25:54.733Z，6199ms；[原始输出](test-results/2026-10-19T00-25-54-733Z-typecheck.log)
+- [unit](test-results/2026-10-19T00-26-04-347Z-unit.json)：退出码 0，2026-10-19T00:26:04.347Z，16492ms；[原始输出](test-results/2026-10-19T00-26-04-347Z-unit.log)
+- [lint](test-results/2026-10-19T00-26-24-320Z-lint.json)：退出码 0，2026-10-19T00:26:24.320Z，7129ms；[原始输出](test-results/2026-10-19T00-26-24-320Z-lint.log)
+- [typecheck](test-results/2026-10-19T00-28-57-144Z-typecheck.json)：退出码 0，2026-10-19T00:28:57.144Z，5692ms；[原始输出](test-results/2026-10-19T00-28-57-144Z-typecheck.log)
+- [unit](test-results/2026-10-19T00-29-06-262Z-unit.json)：退出码 0，2026-10-19T00:29:06.262Z，15448ms；[原始输出](test-results/2026-10-19T00-29-06-262Z-unit.log)
+- [lint](test-results/2026-10-19T00-29-25-194Z-lint.json)：退出码 0，2026-10-19T00:29:25.194Z，7239ms；[原始输出](test-results/2026-10-19T00-29-25-194Z-lint.log)
+- [build](test-results/2026-10-19T00-29-35-904Z-build.json)：退出码 0，2026-10-19T00:29:35.904Z，14452ms；[原始输出](test-results/2026-10-19T00-29-35-904Z-build.log)
+- [typecheck](test-results/2026-10-19T00-29-59-037Z-typecheck.json)：退出码 0，2026-10-19T00:29:59.037Z，5764ms；[原始输出](test-results/2026-10-19T00-29-59-037Z-typecheck.log)
+- [e2e](test-results/2026-10-19T00-40-56-648Z-e2e.json)：退出码 0，2026-10-19T00:40:56.648Z，38299ms；[原始输出](test-results/2026-10-19T00-40-56-648Z-e2e.log)
+- [typecheck](test-results/2026-10-19T00-43-07-471Z-typecheck.json)：退出码 0，2026-10-19T00:43:07.471Z，7385ms；[原始输出](test-results/2026-10-19T00-43-07-471Z-typecheck.log)
+- [unit](test-results/2026-10-19T00-43-22-020Z-unit.json)：退出码 0，2026-10-19T00:43:22.020Z，45240ms；[原始输出](test-results/2026-10-19T00-43-22-020Z-unit.log)
+- [lint](test-results/2026-10-19T00-44-12-966Z-lint.json)：退出码 0，2026-10-19T00:44:12.966Z，20373ms；[原始输出](test-results/2026-10-19T00-44-12-966Z-lint.log)
+- [build](test-results/2026-10-19T00-46-03-748Z-build.json)：退出码 0，2026-10-19T00:46:03.748Z，48286ms；[原始输出](test-results/2026-10-19T00-46-03-748Z-build.log)
+- [e2e](test-results/2026-10-19T00-46-56-532Z-e2e.json)：退出码 1，2026-10-19T00:46:56.532Z，94919ms；[原始输出](test-results/2026-10-19T00-46-56-532Z-e2e.log)
+- [archive](test-results/2026-10-19T00-48-46-066Z-archive.json)：退出码 0，2026-10-19T00:48:46.066Z，67621ms；[原始输出](test-results/2026-10-19T00-48-46-066Z-archive.log)
+- [typecheck](test-results/2026-10-19T00-49-48-411Z-typecheck.json)：退出码 0，2026-10-19T00:49:48.411Z，27629ms；[原始输出](test-results/2026-10-19T00-49-48-411Z-typecheck.log)
+- [lint](test-results/2026-10-19T00-50-01-620Z-lint.json)：退出码 0，2026-10-19T00:50:01.620Z，30947ms；[原始输出](test-results/2026-10-19T00-50-01-620Z-lint.log)
 
 ## 快速入口
 
@@ -58,4 +81,4 @@
 - [对话来源核查](conversation-export-status.md)
 - [视频与技术 PDF 清单](delivery-checklist.md)
 
-提交后钩子会更新这些派生文件，形成待提交文档；下一次正常提交纳入。工具不会自动提交、回写历史或推送，避免自引用的无限归档提交。
+正常提交后钩子更新派生文件，下一笔提交纳入；阶段结束使用纯文档证据检查点归档并冻结，同阶段不再追逐自身哈希，下一任务登记时恢复。工具不自动提交、回写历史或推送。

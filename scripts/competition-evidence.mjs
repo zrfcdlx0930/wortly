@@ -371,7 +371,7 @@ export function sourceSnapshot(root) {
     .filter(Boolean)
   return [...new Set(files)]
     .filter((file) =>
-      /^(?:src\/|public\/|scripts\/|e2e\/|\.githooks\/|package(?:-lock)?\.json$|\.npmrc$|.*config\.(?:js|ts|json)$|tailwind\.css$)/.test(
+      /^(?:src\/|public\/|scripts\/|tests\/|e2e\/|\.githooks\/|package(?:-lock)?\.json$|\.npmrc$|.*config\.(?:js|ts|json)$|tailwind\.css$)/.test(
         file,
       ),
     )
@@ -444,6 +444,22 @@ export function sync(root, { force = false } = {}) {
       .join('\n') +
     '\n'
   const core = cfg.stages.filter((stage) => stage.coreIteration).length
+  const visibleLinks = (stage) => {
+    const directory = path.join(root, archivePath, 'prompt-history', stage.id)
+    const snapshots = filesUnder(directory)
+      .filter((file) =>
+        /^visible-messages(?:-.+)?\.md$/.test(path.basename(file)),
+      )
+      .sort()
+    return snapshots.length
+      ? snapshots
+          .map(
+            (file) =>
+              ` · [可见消息](${path.relative(path.join(root, archivePath), file).replaceAll('\\', '/')})`,
+          )
+          .join('')
+      : ' · 可见消息待保存'
+  }
   const index =
     '# 传智杯开发证据索引（自动生成）\n\n**完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。\n\n' +
     `当前阶段：${cfg.currentPhase}；当前归档任务：${cfg.currentStage}。\n\n索引覆盖的内容提交：${rows.at(-1)?.hash ?? '尚无提交'}。阶段文档检查点自身由Git历史识别，不自引用。\n\n` +
@@ -453,7 +469,7 @@ export function sync(root, { force = false } = {}) {
     cfg.stages
       .map(
         (stage) =>
-          `- **${stage.title}**： [Prompt](${stage.prompts[0].replace('docs/competition/', '')}) · [工作摘要](prompt-history/${stage.id}/work-summary.md)${existsSync(path.join(root, archivePath, 'prompt-history', stage.id, 'visible-messages.md')) ? ` · [可见消息](prompt-history/${stage.id}/visible-messages.md)` : ' · 可见消息待保存'} · ${stage.fullTranscript}`,
+          `- **${stage.title}**： [Prompt](${stage.prompts[0].replace('docs/competition/', '')}) · [工作摘要](prompt-history/${stage.id}/work-summary.md)${visibleLinks(stage)} · ${stage.fullTranscript}`,
       )
       .join('\n') +
     '\n\n## 本机制实际捕获的测试\n\n' +
@@ -465,7 +481,7 @@ export function sync(root, { force = false } = {}) {
           )
           .join('\n')
       : '尚未使用归档运行器执行测试；历史报告只引用既有文档，不伪装成新运行。') +
-    '\n\n## 快速入口\n\n- [Git 里程碑](git-milestones.md)\n- [开发日志](development-log.md)\n- [自动化操作与边界](README.md)\n- [对话来源核查](conversation-export-status.md)\n- [视频与技术 PDF 清单](delivery-checklist.md)\n\n提交后钩子会更新这些派生文件，形成待提交文档；下一次正常提交纳入。工具不会自动提交、回写历史或推送，避免自引用的无限归档提交。\n'
+    '\n\n## 快速入口\n\n- [Git 里程碑](git-milestones.md)\n- [开发日志](development-log.md)\n- [自动化操作与边界](README.md)\n- [对话来源核查](conversation-export-status.md)\n- [视频与技术 PDF 清单](delivery-checklist.md)\n\n正常提交后钩子更新派生文件，下一笔提交纳入；阶段结束使用纯文档证据检查点归档并冻结，同阶段不再追逐自身哈希，下一任务登记时恢复。工具不自动提交、回写历史或推送。\n'
   for (const [name, text] of [
     ['git-milestones.md', milestones],
     ['development-log.md', log],

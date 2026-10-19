@@ -236,6 +236,12 @@ test('可见消息导入只接受当前项目和用户/助手角色', (t) => {
   writeFileSync(input, JSON.stringify(payload))
   importVisible(root, input)
   doctor(root)
+  const index = text(path.join(root, archivePath, 'evidence-index.md'))
+  assert.match(
+    index,
+    /\[可见消息\]\(prompt-history\/example\/visible-messages-.+\.md\)/,
+  )
+  assert.ok(!index.includes('可见消息待保存'))
   assert.ok(
     text(path.join(root, archivePath, 'events.jsonl')).includes(
       'visible_messages_captured',
