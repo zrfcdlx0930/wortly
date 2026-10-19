@@ -1,0 +1,51 @@
+
+> wortly@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:13032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 32 tests using 4 workers
+
+(node:39088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:43988) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  4 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (879ms)
+  ok  1 [chromium] › e2e\app.spec.ts:34:1 › 词卡完整流程、键盘交互与减少动效 (1.4s)
+  ok  2 [chromium] › e2e\app.spec.ts:90:3 › 320x844 页面布局、可访问性与真实截图 (4.6s)
+  ok  3 [chromium] › e2e\app.spec.ts:90:3 › 390x844 页面布局、可访问性与真实截图 (4.6s)
+  ok  5 [chromium] › e2e\app.spec.ts:90:3 › 1366x768 页面布局、可访问性与真实截图 (4.2s)
+  ok  6 [chromium] › e2e\app.spec.ts:90:3 › 1440x900 页面布局、可访问性与真实截图 (4.4s)
+  ok  8 [chromium] › e2e\app.spec.ts:143:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (1.9s)
+  ok  7 [chromium] › e2e\app.spec.ts:90:3 › 1920x1080 页面布局、可访问性与真实截图 (4.4s)
+  ok  9 [chromium] › e2e\experience.spec.ts:79:3 › 1280x720 全站核心操作、折叠统计与改版后截图 (10.9s)
+  ok 10 [chromium] › e2e\experience.spec.ts:79:3 › 1366x768 全站核心操作、折叠统计与改版后截图 (10.8s)
+  ok 11 [chromium] › e2e\experience.spec.ts:79:3 › 1920x1080 全站核心操作、折叠统计与改版后截图 (10.6s)
+  ok 14 [chromium] › e2e\experience.spec.ts:205:1 › 短时反馈、按下状态、键盘焦点及减少动效 (736ms)
+  ok 16 [chromium] › e2e\learning.spec.ts:79:1 › 正式入口为空，目标切换真实持久化，演示目标不影响正式设置 (1.1s)
+  ok 12 [chromium] › e2e\experience.spec.ts:79:3 › 320x844 全站核心操作、折叠统计与改版后截图 (10.2s)
+  ok 18 [chromium] › e2e\learning.spec.ts:160:1 › 原生双击和另一页面同时作答，唯一事件和分数均只有一份 (983ms)
+  ok 19 [chromium] › e2e\learning.spec.ts:205:3 › 1366x768 学习状态截图、核心操作与可访问性 (5.1s)
+  ok 13 [chromium] › e2e\experience.spec.ts:79:3 › 390x844 全站核心操作、折叠统计与改版后截图 (10.3s)
+  ok 15 [chromium] › e2e\experience.spec.ts:245:1 › 小高度、放大字体与等效缩放下展开内容仍可到达 (9.9s)
+  ok 17 [chromium] › e2e\learning.spec.ts:108:1 › 词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环 (9.0s)
+  ok 23 [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 (1.6s)
+  ok 22 [chromium] › e2e\learning.spec.ts:274:1 › 持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独立数据库 (3.0s)
+  ok 20 [chromium] › e2e\learning.spec.ts:205:3 › 320x844 学习状态截图、核心操作与可访问性 (5.4s)
+  ok 21 [chromium] › e2e\learning.spec.ts:205:3 › 390x844 学习状态截图、核心操作与可访问性 (5.5s)
+  ok 27 [chromium] › e2e\lexicon.spec.ts:179:1 › 缓存后离线加载未访问词条与主题，浏览不持久化统计 (1.3s)
+  ok 28 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (1.1s)
+  ok 29 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (438ms)
+  ok 30 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (443ms)
+  ok 31 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (440ms)
+  ok 24 [chromium] › e2e\lexicon.spec.ts:91:3 › 1366x768 候选预览截图、键盘名称与可访问性 (6.9s)
+  ok 25 [chromium] › e2e\lexicon.spec.ts:91:3 › 320x844 候选预览截图、键盘名称与可访问性 (6.7s)
+  ok 26 [chromium] › e2e\lexicon.spec.ts:91:3 › 390x844 候选预览截图、键盘名称与可访问性 (6.6s)
+  ok 32 [chromium] › e2e\ui-layout.spec.ts:63:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (2.2s)
+
+  32 passed (40.5s)

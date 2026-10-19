@@ -22,5 +22,6 @@
   --border: #dfe6df;
   --focus: #176a4c;
   --duration: 180ms;
+  --duration-feedback: 220ms;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }

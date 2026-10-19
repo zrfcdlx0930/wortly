@@ -10,6 +10,10 @@ import { demoLearningFixtures } from './catalog'
 import { IndexedLearningRepository } from '../../storage/learning-repository'
 import type { LearningRepository } from '../../storage/learning-repository'
 import { emptyLearningState } from '../../domain/learning/model'
+import type {
+  LearningCommand,
+  LearningIntent,
+} from '../../domain/learning/model'
 import { dimensionTotals } from '../../domain/learning/engine'
 
 // 固定时钟仅用于组件测试，不是实际学习或人工审核时间。
@@ -41,6 +45,67 @@ async function firstQuestion() {
   return user
 }
 describe('学习页面与存储解耦', () => {
+  it('完成页默认折叠明细，展开收起不写学习事件，下一组仍保留已完成记录', async () => {
+    const repository = new IndexedLearningRepository('demo', new IDBFactory())
+    let sequence = 0
+    const advance = async (intent: LearningIntent) => {
+      const current = await repository.load()
+      await repository.execute(
+        {
+          ...intent,
+          id: `component-completion-${sequence++}`,
+          scope: 'demo',
+          expectedRevision: current.revision,
+          day: '2026-10-20',
+          at: testClock().toISOString(),
+          ...(intent.type === 'start'
+            ? { sessionId: 'component-completion' }
+            : {}),
+        } as LearningCommand,
+        demoLearningFixtures,
+      )
+    }
+    await advance({ type: 'start' })
+    for (let guard = 0; guard < 150; guard++) {
+      const state = await repository.load()
+      if (state.session!.phase === 'complete') break
+      if (state.session!.phase === 'introduce') {
+        await advance({ type: 'flip' })
+        await advance({ type: 'quiz' })
+      } else if (state.session!.phase === 'question') {
+        await advance({
+          type: 'answer',
+          choiceKey: state.session!.question!.correctKey,
+        })
+      } else await advance({ type: 'next' })
+    }
+    const saved = await repository.load()
+    expect(saved.session!.phase).toBe('complete')
+    const execute = vi.spyOn(repository, 'execute')
+    const view = openPage(repository)
+    const user = userEvent.setup()
+    await screen.findByRole('heading', { name: '本组首次学习完成' })
+    expect(screen.getByRole('button', { name: '学习下一组' })).toBeEnabled()
+    expect(
+      screen.getByRole('heading', { name: '演示答题记录', hidden: true }),
+    ).not.toBeVisible()
+    const disclosure = view.container.querySelector(
+      '.completion-details > summary',
+    )!
+    await user.click(disclosure)
+    expect(screen.getByRole('heading', { name: '演示答题记录' })).toBeVisible()
+    await user.click(disclosure)
+    expect(execute).not.toHaveBeenCalled()
+    expect(await repository.load()).toEqual(saved)
+    await user.click(screen.getByRole('button', { name: '学习下一组' }))
+    await screen.findByRole('button', { name: '翻卡查看释义' })
+    const next = await repository.load()
+    expect(
+      Object.values(next.progress).filter((word) => word.firstCompletedAt),
+    ).toHaveLength(5)
+    expect(next.session!.id).not.toBe(saved.session!.id)
+    repository.close()
+  })
   it('双击只提交一次；词义对而性别错，重新挂载仍恢复原反馈', async () => {
     const factory = new IDBFactory()
     const repository = new IndexedLearningRepository('demo', factory)

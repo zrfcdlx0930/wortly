@@ -131,3 +131,14 @@
 {"recordedAt":"2026-10-19T12:38:38.800Z","type":"visible_messages_captured","stageId":"phase03-acceptance-review-checklist"}
 {"recordedAt":"2026-10-19T12:44:13.484Z","type":"test_recorded","stageId":"phase03-acceptance-review-checklist","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-19T12:45:30.775Z","type":"git_commit","hash":"1df90569ab6aab10425617c1209a2d92747a0e3a","stageId":"phase03-acceptance-review-checklist"}
+{"recordedAt":"2026-10-19T13:01:27.277Z","type":"stage_started","stageId":"phase035-experience","startHead":"d0ece87555230972a303db7918e3b625a8b134fd"}
+{"recordedAt":"2026-10-19T15:49:06.007Z","type":"test_recorded","stageId":"phase035-experience","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-19T15:51:00.711Z","type":"visible_messages_captured","stageId":"phase035-experience"}
+{"recordedAt":"2026-10-19T15:56:00.690Z","type":"test_recorded","stageId":"phase035-experience","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-19T15:57:42.032Z","type":"test_recorded","stageId":"phase035-experience","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-19T15:59:07.351Z","type":"test_recorded","stageId":"phase035-experience","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-19T16:00:13.371Z","type":"test_recorded","stageId":"phase035-experience","profile":"lint","exitCode":1}
+{"recordedAt":"2026-10-19T16:00:46.299Z","type":"test_recorded","stageId":"phase035-experience","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-19T23:39:05.231Z","type":"test_recorded","stageId":"phase035-experience","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-19T23:40:17.824Z","type":"test_recorded","stageId":"phase035-experience","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-19T23:40:48.345Z","type":"followup_captured","stageId":"phase035-experience"}

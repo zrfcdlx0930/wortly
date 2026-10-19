@@ -80,7 +80,15 @@
 - [实际工作摘要](prompt-history/phase03-acceptance-review-checklist/work-summary.md)
 - [原始 Prompt](prompt-history/phase03-acceptance-review-checklist/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：1df9056。
+- 已关联提交：1df9056、d0ece87。
+
+## phase035-experience · 全站学习体验与视觉精修
+
+- 阶段：03.5；模块：完成页层级/学习布局/状态微动效。
+- [实际工作摘要](prompt-history/phase035-experience/work-summary.md)
+- [原始 Prompt](prompt-history/phase035-experience/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -217,3 +225,14 @@
 - 2026-10-19T12:38:38.800Z · visible_messages_captured · phase03-acceptance-review-checklist
 - 2026-10-19T12:44:13.484Z · test_recorded · phase03-acceptance-review-checklist
 - 2026-10-19T12:45:30.775Z · git_commit · phase03-acceptance-review-checklist · 1df90569ab6aab10425617c1209a2d92747a0e3a
+- 2026-10-19T13:01:27.277Z · stage_started · phase035-experience
+- 2026-10-19T15:49:06.007Z · test_recorded · phase035-experience
+- 2026-10-19T15:51:00.711Z · visible_messages_captured · phase035-experience
+- 2026-10-19T15:56:00.690Z · test_recorded · phase035-experience
+- 2026-10-19T15:57:42.032Z · test_recorded · phase035-experience
+- 2026-10-19T15:59:07.351Z · test_recorded · phase035-experience
+- 2026-10-19T16:00:13.371Z · test_recorded · phase035-experience
+- 2026-10-19T16:00:46.299Z · test_recorded · phase035-experience
+- 2026-10-19T23:39:05.231Z · test_recorded · phase035-experience
+- 2026-10-19T23:40:17.824Z · test_recorded · phase035-experience
+- 2026-10-19T23:40:48.345Z · followup_captured · phase035-experience

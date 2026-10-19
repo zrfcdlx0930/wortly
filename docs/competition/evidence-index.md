@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：03；当前归档任务：phase03-acceptance-review-checklist。
+当前阶段：03.5；当前归档任务：phase035-experience。
 
-索引覆盖的内容提交：1df90569ab6aab10425617c1209a2d92747a0e3a。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：d0ece87555230972a303db7918e3b625a8b134fd。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -27,6 +27,7 @@
 - **新词学习闭环与IndexedDB持久化**： [Prompt](prompt-history/phase03-learning/original-prompt.txt) · [工作摘要](prompt-history/phase03-learning/work-summary.md) · [可见消息](prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.md) · 待手动导出
 - **词条语言核验与发布授权登记**： [Prompt](prompt-history/phase03-release-register/original-prompt.txt) · [工作摘要](prompt-history/phase03-release-register/work-summary.md) · 可见消息待保存 · 待手动导出
 - **阶段03人工验收反馈与10词最终审核清单**： [Prompt](prompt-history/phase03-acceptance-review-checklist/original-prompt.txt) · [工作摘要](prompt-history/phase03-acceptance-review-checklist/work-summary.md) · [可见消息](prompt-history/phase03-acceptance-review-checklist/visible-messages-2026-10-19T12-38-38-795Z.md) · 待手动导出
+- **全站学习体验与视觉精修**： [Prompt](prompt-history/phase035-experience/original-prompt.txt) · [工作摘要](prompt-history/phase035-experience/work-summary.md) · [可见消息](prompt-history/phase035-experience/visible-messages-2026-10-19T15-51-00-704Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -129,6 +130,14 @@
 - [archive](test-results/2026-10-19T11-20-29-053Z-archive.json)：退出码 1，2026-10-19T11:20:29.053Z，6365ms；[原始输出](test-results/2026-10-19T11-20-29-053Z-archive.log)
 - [archive](test-results/2026-10-19T11-21-50-488Z-archive.json)：退出码 0，2026-10-19T11:21:50.488Z，28652ms；[原始输出](test-results/2026-10-19T11-21-50-488Z-archive.log)
 - [format](test-results/2026-10-19T12-44-09-900Z-format.json)：退出码 0，2026-10-19T12:44:09.900Z，3577ms；[原始输出](test-results/2026-10-19T12-44-09-900Z-format.log)
+- [build](test-results/2026-10-19T15-48-47-725Z-build.json)：退出码 0，2026-10-19T15:48:47.725Z，18273ms；[原始输出](test-results/2026-10-19T15-48-47-725Z-build.log)
+- [typecheck](test-results/2026-10-19T15-55-55-962Z-typecheck.json)：退出码 0，2026-10-19T15:55:55.962Z，4719ms；[原始输出](test-results/2026-10-19T15-55-55-962Z-typecheck.log)
+- [typecheck](test-results/2026-10-19T15-57-37-325Z-typecheck.json)：退出码 0，2026-10-19T15:57:37.325Z，4700ms；[原始输出](test-results/2026-10-19T15-57-37-325Z-typecheck.log)
+- [unit](test-results/2026-10-19T15-58-47-685Z-unit.json)：退出码 0，2026-10-19T15:58:47.685Z，19658ms；[原始输出](test-results/2026-10-19T15-58-47-685Z-unit.log)
+- [lint](test-results/2026-10-19T16-00-06-906Z-lint.json)：退出码 1，2026-10-19T16:00:06.906Z，6455ms；[原始输出](test-results/2026-10-19T16-00-06-906Z-lint.log)
+- [build](test-results/2026-10-19T16-00-33-947Z-build.json)：退出码 0，2026-10-19T16:00:33.947Z，12339ms；[原始输出](test-results/2026-10-19T16-00-33-947Z-build.log)
+- [e2e](test-results/2026-10-19T23-38-23-608Z-e2e.json)：退出码 0，2026-10-19T23:38:23.608Z，41614ms；[原始输出](test-results/2026-10-19T23-38-23-608Z-e2e.log)
+- [lint](test-results/2026-10-19T23-40-11-341Z-lint.json)：退出码 0，2026-10-19T23:40:11.341Z，6470ms；[原始输出](test-results/2026-10-19T23-40-11-341Z-lint.log)
 
 ## 快速入口
 

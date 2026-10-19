@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "03",
-  "currentStage": "phase03-acceptance-review-checklist",
+  "currentPhase": "03.5",
+  "currentStage": "phase035-experience",
   "stages": [
     {
       "id": "foundation",
@@ -338,6 +338,42 @@
         "docs/content-review/reference-access-2026-10-19.json",
         "docs/competition/prompt-history/phase03-acceptance-review-checklist/consistency-check.json",
         "docs/competition/test-results/2026-10-19T12-44-09-900Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase035-experience",
+      "phase": "03.5",
+      "title": "全站学习体验与视觉精修",
+      "module": "完成页层级/学习布局/状态微动效",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/features/",
+        "src/pages/",
+        "src/components/",
+        "src/app/",
+        "src/styles/",
+        "e2e/",
+        "docs/",
+        "README.md",
+        "PRODUCT.md",
+        "DESIGN.md",
+        ".impeccable/design.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase035-experience/original-prompt.txt",
+        "docs/competition/prompt-history/phase035-experience/follow-up-2026-10-19T23-40-48-337Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-19T15-48-47-725Z-build.json",
+        "docs/competition/test-results/2026-10-19T15-55-55-962Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T15-57-37-325Z-typecheck.json",
+        "docs/competition/test-results/2026-10-19T15-58-47-685Z-unit.json",
+        "docs/competition/test-results/2026-10-19T16-00-06-906Z-lint.json",
+        "docs/competition/test-results/2026-10-19T16-00-33-947Z-build.json",
+        "docs/competition/test-results/2026-10-19T23-38-23-608Z-e2e.json",
+        "docs/competition/test-results/2026-10-19T23-40-11-341Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

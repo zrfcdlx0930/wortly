@@ -59,29 +59,31 @@ export function PreviewPage() {
         description={`${activeTheme?.name ?? '全部候选'} · 浏览位置 ${index + 1} / ${words.length}`}
       />
       <ContentPreviewNotice />
-      <WordCard key={entry.id} entry={entry} />
-      <nav className="preview-controls" aria-label="候选词浏览">
-        {previous ? (
-          <Link className="button button-secondary" to={href(previous.id)}>
-            <ArrowLeft size={18} aria-hidden="true" />
-            上一个词
-          </Link>
-        ) : (
-          <Button variant="secondary" disabled>
-            上一个词
-          </Button>
-        )}
-        {next ? (
-          <Link className="button button-secondary" to={href(next.id)}>
-            下一个词
-            <ArrowRight size={18} aria-hidden="true" />
-          </Link>
-        ) : (
-          <Button variant="secondary" disabled>
-            下一个词
-          </Button>
-        )}
-      </nav>
+      <div className="preview-layout">
+        <WordCard key={entry.id} entry={entry} />
+        <nav className="preview-controls" aria-label="候选词浏览">
+          {previous ? (
+            <Link className="button button-secondary" to={href(previous.id)}>
+              <ArrowLeft size={18} aria-hidden="true" />
+              上一个词
+            </Link>
+          ) : (
+            <Button variant="secondary" disabled>
+              上一个词
+            </Button>
+          )}
+          {next ? (
+            <Link className="button button-primary" to={href(next.id)}>
+              下一个词
+              <ArrowRight size={18} aria-hidden="true" />
+            </Link>
+          ) : (
+            <Button variant="secondary" disabled>
+              下一个词
+            </Button>
+          )}
+        </nav>
+      </div>
     </div>
   )
 }

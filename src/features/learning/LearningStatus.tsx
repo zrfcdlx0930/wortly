@@ -75,3 +75,32 @@ export function GoalSelector({ id = 'daily-goal' }: { id?: string }) {
     </div>
   )
 }
+
+export function LearningOptions() {
+  const { scope, busy, send } = useLearning()
+  return (
+    <details className="learning-options">
+      <summary>学习设置与存储说明</summary>
+      <div className="learning-options-body">
+        <GoalSelector id={`${scope}-learning-goal`} />
+        <p>
+          每次操作提交后自动保存，可关闭或刷新后继续。
+          {scope === 'demo'
+            ? '这里的目标和进度仅属于独立演示库。'
+            : '只保存在当前浏览器，无云同步。'}
+        </p>
+        {scope === 'demo' && (
+          <Button
+            variant="quiet"
+            disabled={busy}
+            onClick={() => {
+              void send({ type: 'reset-demo' })
+            }}
+          >
+            重置演示进度
+          </Button>
+        )}
+      </div>
+    </details>
+  )
+}

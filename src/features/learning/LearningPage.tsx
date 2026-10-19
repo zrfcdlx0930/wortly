@@ -2,20 +2,16 @@ import { useEffect, useRef } from 'react'
 import { CheckCircle, XCircle, ArrowLeft } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { Button, PageHeading, Progress } from '../../components/ui'
-import {
-  dailyPlan,
-  dimensionTotals,
-  learningStats,
-} from '../../domain/learning/engine'
+import { dailyPlan, learningStats } from '../../domain/learning/engine'
 import { dimensionNames } from '../../domain/learning/model'
 import { WordCard } from '../lexicon/WordCard'
 import { useLearning } from './context'
 import {
-  GoalSelector,
+  LearningOptions,
   LearningSaveStatus,
   LearningStorageStatus,
 } from './LearningStatus'
-import { DimensionStats } from './DimensionStats'
+import { LearningCompletion } from './LearningCompletion'
 
 export default function LearningPage() {
   const { data, scope, pool, day, ready, error, busy, send } = useLearning()
@@ -42,12 +38,7 @@ export default function LearningPage() {
     ? pool.find((entry) => entry.id === session.task.wordId)
     : undefined
   const active = session && session.phase !== 'complete'
-  const title =
-    session?.phase === 'complete'
-      ? '本组首次学习完成'
-      : demo
-        ? '隔离学习演示'
-        : '今天，认识几个新词。'
+  const title = demo ? '隔离学习演示' : '今天，认识几个新词。'
   if (!pool.length)
     return (
       <section className="learning-empty">
@@ -70,6 +61,16 @@ export default function LearningPage() {
           返回学习首页
         </Link>
       </section>
+    )
+  if (session?.phase === 'complete')
+    return (
+      <LearningCompletion
+        session={session}
+        completed={doneInGroup}
+        today={stats.newWords}
+        remaining={remaining.length}
+        headingRef={stepHeading}
+      />
     )
   return (
     <div className={`learning-page ${demo ? 'learning-demo-page' : ''}`}>
@@ -134,7 +135,10 @@ export default function LearningPage() {
             word &&
             session.phase === 'question' &&
             session.question && (
-              <section className="learning-question-panel">
+              <section
+                className="learning-question-panel"
+                key={`${session.id}:${session.sequence}`}
+              >
                 <p className="learning-task-label">
                   {session.task.kind === 'retry'
                     ? '短期重练'
@@ -158,7 +162,7 @@ export default function LearningPage() {
                           void send({ type: 'answer', choiceKey: choice.key })
                         }}
                       >
-                        {choice.label}
+                        <span>{choice.label}</span>
                       </Button>
                     ))}
                   </div>
@@ -167,6 +171,7 @@ export default function LearningPage() {
             )}
           {active && session.phase === 'feedback' && session.feedback && (
             <section
+              key={`${session.id}:${session.sequence}`}
               className={`learning-feedback-panel ${session.feedback.correct ? 'correct' : 'incorrect'}`}
             >
               {session.feedback.correct ? (
@@ -179,7 +184,7 @@ export default function LearningPage() {
                   ? '回答正确，继续核对。'
                   : '再核对一遍。'}
               </h2>
-              <div role="status">
+              <div role="status" className="learning-answer-feedback">
                 <p>你的答案：{session.feedback.selectedLabel}</p>
                 <p className="correct-answer">
                   正确答案：<strong>{session.feedback.correctLabel}</strong>
@@ -192,27 +197,6 @@ export default function LearningPage() {
                   </p>
                 )}
               </div>
-            </section>
-          )}
-          {session?.phase === 'complete' && (
-            <section className="learning-completion-panel">
-              <CheckCircle size={44} aria-hidden="true" />
-              <h2 ref={stepHeading} tabIndex={-1}>
-                这组{session.wordIds.length}个新词，走完第一遍了。
-              </h2>
-              <p>
-                额外练习{session.extraUsed}张；已保存今日{stats.newWords}
-                词首次完成记录。
-              </p>
-              {session.deferredMistakes > 0 && (
-                <p>
-                  还有{session.deferredMistakes}
-                  个错误维度未在本组重练，已保留记录。本组不再增加重复。
-                </p>
-              )}
-              <p>首次完成不代表长期掌握，正式间隔复习将在后续阶段加入。</p>
-              <h3>{demo ? '演示答题记录' : '本机答题记录'}</h3>
-              <DimensionStats scores={dimensionTotals(data)} />
             </section>
           )}
         </div>
@@ -273,24 +257,7 @@ export default function LearningPage() {
           )}
           <LearningSaveStatus />
           <p className="learning-retention-note">首次学习完成 ≠ 长期记忆成功</p>
-          <GoalSelector id={`${scope}-learning-goal`} />
-          <p className="learning-storage-note">
-            每次操作提交后自动保存，可关闭或刷新后继续。
-            {demo
-              ? '这里的目标和进度也仅属于演示。'
-              : '只保存在当前浏览器，无云同步。'}
-          </p>
-          {demo && (
-            <Button
-              variant="quiet"
-              disabled={busy}
-              onClick={() => {
-                void send({ type: 'reset-demo' })
-              }}
-            >
-              重置演示进度
-            </Button>
-          )}
+          <LearningOptions />
           <Link className="back-link" to="/">
             返回学习首页
           </Link>

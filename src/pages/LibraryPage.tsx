@@ -25,11 +25,16 @@ export function LibraryPage() {
       </section>
     )
   return (
-    <>
+    <div className="library-page">
       <PageHeading
         title="把德语，放进生活。"
         description={`8 个日常主题 · ${previewEntries.filter((entry) => entry.review.status !== 'published').length} 个候选 / ${publishedLexicon.length} 个已发布`}
-      />
+      >
+        <Link className="button button-primary" to="/library/all">
+          查看全部候选
+          <ArrowRight size={18} aria-hidden="true" />
+        </Link>
+      </PageHeading>
       <ContentPreviewNotice />
       <div className="library-grid">
         {themes.map((theme, i) => {
@@ -77,14 +82,11 @@ export function LibraryPage() {
           <h2>逐个核对候选词</h2>
           <p>浏览全部 {previewEntries.length} 个候选内容，不改变学习记录。</p>
         </div>
-        <Link className="button button-primary" to="/library/all">
-          查看全部候选
-        </Link>
       </section>
       <p className="legacy-demo-link">
         <Link to="/demo">阶段01独立交互演示</Link> ·
         三个样板词不计入本页词库数量
       </p>
-    </>
+    </div>
   )
 }

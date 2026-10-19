@@ -93,11 +93,13 @@ test('正式入口为空，目标切换真实持久化，演示目标不影响�
     0,
   )
   await page.getByRole('link', { name: '进入隔离学习演示' }).click()
+  await page.getByText('学习设置与存储说明', { exact: true }).click()
   const demoGoal = page.getByRole('combobox', { name: '演示每日新词目标' })
   await expect(demoGoal).toHaveValue('10')
   await demoGoal.selectOption('5')
   await expect(demoGoal).toBeEnabled()
   await page.reload()
+  await page.getByText('学习设置与存储说明', { exact: true }).click()
   await expect(demoGoal).toHaveValue('5')
   await page.goto('/#/settings')
   await expect(goal).toHaveValue('15')

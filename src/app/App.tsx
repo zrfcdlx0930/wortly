@@ -95,7 +95,7 @@ function AppShell() {
       <main
         id="main-content"
         aria-busy={!ready}
-        className={`main-content ${isDemo ? 'demo-main' : ''} ${isLearning ? 'learning-main' : ''}`}
+        className={`main-content ${isDemo ? 'demo-main' : ''} ${isLearning ? 'learning-main' : ''} ${location.pathname.startsWith('/words/') ? 'preview-main' : ''}`}
         tabIndex={-1}
         ref={mainRef}
       >

@@ -131,6 +131,7 @@ export function WordCard({
     <article
       className={`word-card lexicon-word-card ${usage !== 'preview' ? 'learning-word-card' : ''}`}
       aria-label={`${usage === 'preview' ? '候选' : '学习'}词卡：${entry.lemma}`}
+      data-face={back ? 'back' : 'front'}
     >
       <div className="word-card-meta">
         <span>
@@ -161,9 +162,9 @@ export function WordCard({
         )}
         <h2 lang="de">{entry.lemma}</h2>
       </div>
-      <div id={contentId}>
+      <div id={contentId} className="word-content">
         {!back ? (
-          <div className="card-front">
+          <div className="card-front" key="front">
             <p>
               {usage === 'preview'
                 ? '先认识词形，再展开候选内容。'
@@ -178,7 +179,7 @@ export function WordCard({
             </span>
           </div>
         ) : (
-          <div className="card-back word-meaning">
+          <div className="card-back word-meaning" key="back">
             <h3>{entry.meaningsZh.join('；')}</h3>
             {entry.partOfSpeech === 'noun' && (
               <dl className="word-facts">
