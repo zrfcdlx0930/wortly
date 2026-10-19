@@ -130,3 +130,4 @@
 {"recordedAt":"2026-10-19T12:37:13.471Z","type":"stage_started","stageId":"phase03-acceptance-review-checklist","startHead":"86e70f6242ce59b4600971a3b0386ca2745ee9ba"}
 {"recordedAt":"2026-10-19T12:38:38.800Z","type":"visible_messages_captured","stageId":"phase03-acceptance-review-checklist"}
 {"recordedAt":"2026-10-19T12:44:13.484Z","type":"test_recorded","stageId":"phase03-acceptance-review-checklist","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-19T12:45:30.775Z","type":"git_commit","hash":"1df90569ab6aab10425617c1209a2d92747a0e3a","stageId":"phase03-acceptance-review-checklist"}
