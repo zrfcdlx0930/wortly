@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import { themeIds } from '../themes.ts'
+import { approvalRecordSchema, approvalProblems } from './approval-policy.ts'
 
 const text = z.string().trim().min(1, '不能为空')
 const version = z
@@ -241,19 +242,7 @@ export const lexiconSchema = z
 export const approvalRegistrySchema = z
   .object({
     schemaVersion: z.literal(1),
-    records: z.array(
-      z
-        .object({
-          id: text,
-          entryId,
-          contentVersion: version,
-          kind: z.enum(['language-review', 'publication-approval']),
-          reviewerId: text,
-          performedAt: z.iso.datetime(),
-          evidenceRef: text,
-        })
-        .strict(),
-    ),
+    records: z.array(approvalRecordSchema),
   })
   .strict()
 export type ApprovalRegistry = z.infer<typeof approvalRegistrySchema>
@@ -281,6 +270,7 @@ export function validateLexicon(
   ]
   if (!parsed.success || !registry.success) return { ok: false, errors }
   const ids = new Set<string>()
+  const lemmas = new Set<string>()
   const approvals = new Map(
     registry.data.records.map((record) => [record.id, record]),
   )
@@ -289,6 +279,10 @@ export function validateLexicon(
   for (const entry of parsed.data.entries) {
     if (ids.has(entry.id)) errors.push(`${entry.id}：ID重复，拒绝静默覆盖`)
     ids.add(entry.id)
+    const normalized = entry.lemma.normalize('NFC').toLocaleLowerCase('de-DE')
+    if (lemmas.has(normalized))
+      errors.push(`${entry.id}：德语原形重复（忽略大小写与Unicode组合形式）`)
+    lemmas.add(normalized)
     if (!entry.sources.some((source) => source.type === 'ai-draft'))
       errors.push(`${entry.id}：AI生成内容必须保留草稿来源记录`)
     if (entry.review.status === 'published') {
@@ -326,6 +320,12 @@ export function validateLexicon(
       )
         errors.push(
           `${entry.id}：审核/发布记录 ${id} 不存在、版本不符或用途不符`,
+        )
+      else
+        errors.push(
+          ...approvalProblems(entry, record, kind).map(
+            (problem) => `${entry.id}：${problem}`,
+          ),
         )
     }
   }

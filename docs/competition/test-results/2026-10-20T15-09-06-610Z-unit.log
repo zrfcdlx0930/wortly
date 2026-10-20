@@ -1,0 +1,38 @@
+
+> wortly@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/domain/lexicon/schema.test.ts (21 tests | 1 failed) 143ms
+   ❯ 人工审核与发布隔离 (3)
+     × 有匹配记录也不能发布尚缺许可或待核实语法的内容（仅结构夹具） 66ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/domain/lexicon/schema.test.ts > 人工审核与发布隔离 > 有匹配记录也不能发布尚缺许可或待核实语法的内容（仅结构夹具）
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/domain/lexicon/schema.test.ts:257:60
+    255|       ],
+    256|     }
+    257|     expect(validateLexicon(pack([licensed]), registry).ok).toBe(true)
+       |                                                            ^
+    258|     expect(
+    259|       validateLexicon(
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 14 passed (15)
+      Tests  1 failed | 107 passed (108)
+   Start at  23:09:09
+   Duration  31.99s (import 50%, environment 33%, tests 9%, setup 7%, transform 1%)
+

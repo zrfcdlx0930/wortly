@@ -1,38 +1,47 @@
 # 词条语言核验与发布授权流程
 
-人工操作入口：[当前10词最终审核清单](final-checklist.md)，含词性字段、例句译文、参考入口检查及发布阻碍；[阶段03用户人工验收反馈](../phase03/human-acceptance.md)仅覆盖用户明确报告的4项学习功能，不等于语言/授权审核。沿用下列机制及既有登记表，不另建审批系统。
+阶段05沿用human-reviews.json唯一审批登记与candidates.json词库，没有第二套审批系统。当前80词均draft，正式审批0条。[80词集中表](entry-register.md)由实际JSON生成，不直接手改；实际结论进入审批批次后重新生成。旧10词表与清单保留在Git历史0953aab，阶段02初审及修订仍见[原记录](../phase02/content-review.md)。
 
-当前[10词登记表](entry-register.md)依据仓库候选JSON、[阶段02初审反馈](../phase02/content-review.md)和现有Schema建立，不新增语言结论。所有词条仍为draft，人工审批登记仍为空。语言初审“未发现明显错误”是用户反馈，不等于外部词典独立核验或许可证确认；未提供审核人、实际日期，不代填。
+释义、例句、译文和语法由Codex候选撰写，Apfel译文/Wasser提示含用户初审修订。AI辅助独立起草不等于语言核验、原创性保证或无版权风险。[本轮访问日志](reference-access-phase05.json)仅为AI实际读取/有限事实比对，未访问的入口待查；两个域名不自动证明独立。软件许可见[归属表](../third-party-licenses.md)，不替代词条使用权检查。
 
-## 低成本核对步骤
+## 操作顺序
 
-1. 从登记表选一个词，固定ID及contentVersion。先检查已有内容，而非重写一套词义。没有变化的核验不递增内容版本；语言内容修改应另有明确任务和真实差异。
-2. 人工打开第一参考来源和第二来源的对应义项，确认页面、词性和引用关系。第二个域名不自动等于第二独立证据：若页面只是转述第一来源，另找独立来源或标记未满足。登记实际URL、访问日期、核对项目、结论及证据位置；没有访问就保留“待查阅”。网页不可读时记失败，不能填通过。
-3. 核对中文释义、目标A1义项、冠词/复数、现在时、支配格、例句自然度/译文和语法说明。仅涉及对应词性。Wasser特殊复数仍待核实；不能因为A1展示不用复数而删除、确认或忽略原始待核字段。
-4. 分别检查中文释义、德语例句、中文翻译、语法说明的制作方式和素材来源。现有内容以Codex候选撰写为主，Apfel译文/Wasser提示含用户初审修订；AI生成不等于已核验，也不自动保证原创性或无版权问题。来源链接不等于许可。核对是否有复制/改写、适用许可/条款及必要署名，无法确定就待确认。不得复制词典完整释义、例句、图片或批量官方词表。
-5. 在本表逐词补真实结论、审核人可公开别名、实际审核日期和证据引用。公开表不填写联系方式或其他个人敏感信息。若只知道日期，不伪造具体时分秒；应用Schema要求ISO时间时先补充真实审批时刻或保留draft，不随意填午夜。
-6. 内容通过语言检查后，才由授权人员另行登记`language-review`，填写真实reviewerId、performedAt、entryId、contentVersion和evidenceRef。状态变更是另一次明确操作，不由此文档或校验工具自动执行。检查未通过或证据不足维持draft。
-7. 允许发布还须完成授权检查，解决所有pendingChecks与待核语法，登记独立的`publication-approval`以及实际许可证据。这里“独立”指语言审核之外的单独发布决定；没有规定两条登记必须伪造不同审核人。只在实际授权和新任务明确后变更published。
-8. 运行`npm run lexicon:validate`、相关测试并保存真实结果；按既有比赛规则关联Prompt、差异与Git提交。自动结构校验只验证字段和引用，不能证明语言事实、人实际审核过或法律授权充分。
+在项目根目录PowerShell运行；按逗号分隔ID批量处理，默认只预检，只有--apply写入。先小批审核，失败整批拒绝写入，不先发布部分词。
 
-## 与现有Schema一致的门槛
+```powershell
+npm run lexicon:review -- inspect --ids wl-0001,wl-0011
+npm run lexicon:review -- template --ids wl-0001,wl-0011 > .competition-local/inbox/review-batch.json
+```
 
-| 状态      | 必要证据                                                                  | 本轮结果     |
-| --------- | ------------------------------------------------------------------------- | ------------ |
-| draft     | 候选来源、待核项，不能声明已完成正式审核                                  | 10词全部保留 |
-| reviewed  | 真实语言审核登记，词条ID/版本匹配，证据文件可追溯                         | 无新增登记   |
-| published | reviewed条件、独立发布审批、无未处理核实项/缺失语法、原创草稿发布授权证据 | 0词          |
+模板含当前正文快照，但审核人、时间、实际来源和通过结论留空/false，不可直接登记。不要批量把false改成true冒充核验。人工完成后将实际批次与非空证据文件放在docs/content-review/approvals/等项目内明确位置；未实际审核时不生成80份空证据。
 
-现有Schema允许reviewed时仍有未解决授权事项，但本流程禁止将这种词条发布。无论机器是否能放行，语言或授权实质检查未完成都不得发布。内容版本变更后，旧审批不能直接复用。人工记录文件为`src/content/lexicon/human-reviews.json`，本轮保持空；不把Markdown空白字段写成假审批。
+每条实际记录需填写：
 
-## 每次实际审核的最少记录
+- 唯一id、entryId、准确contentVersion、实际reviewerId（经本人确认可公开的别名）、performedAt（实际ISO时间）和evidenceRef。不知道时刻就维持draft，不编造午夜，不用工具归档时间代替。
+- language-review的verification：humanConfirmed/passed须实际人工通过；至少两个实际查阅URL及checkedAt/checkedFields，independentSourcesConfirmed及独立性说明。meaning、grammar、examples、a1-scope全部核对；productionNote说明释义/例句/译文/语法的真实制作方式、相似性及引用边界。A1仅为目标义项适用范围，不冒充认证。
+- publication-approval的verification：实际负责人确认humanConfirmed/rightsPassed；rightsBasis写明使用权依据和署名义务，resolvedChecks逐字列出真正解决的全部pendingChecks。发布决定与语言结论分开登记，可由同一实际人作出，不伪造不同身份。
+- contentSnapshot是机器生成的正文/来源身份快照，不是审核结论。语言、来源或版本改变后须重新核验，不复制旧快照绕过。
+- Wasser、Milch、Musik、Sport的pending语法必须先经人工义项核实，并通过明确内容修订解决；不能只清空pendingChecks。本阶段没有自动解决或确认它们。
 
-在对应词条“人工结果”格补：核对项目与通过/待修/未核；第一及第二来源的实际页面和访问日期；独立性说明；释义/例句/语法制作方式与对比结论；授权依据及证据文件；实际审核人和日期。证据可以是简短手写结论与链接，不要求频繁截图或重录流程。若许可条款需要留存，保存实际取得的相关证据且不扩散受保护材料。
+```powershell
+npm run lexicon:review -- register --file docs/content-review/approvals/实际批次.json
+npm run lexicon:review -- register --file docs/content-review/approvals/实际批次.json --apply
+npm run lexicon:review -- check --ids wl-0001,wl-0011 --to reviewed
+npm run lexicon:review -- transition --ids wl-0001,wl-0011 --to reviewed --apply
+npm run lexicon:review -- check --ids wl-0001,wl-0011 --to published
+npm run lexicon:review -- transition --ids wl-0001,wl-0011 --to published --apply
+npm run lexicon:validate
+npm run lexicon:register-table
+npm run licenses:check
+npm run build
+```
 
-建议把实际证据存为本目录下按词条ID和版本命名的Markdown文件，仅在真实审核发生时创建；没有审核就不生成一批空白伪记录。Duden、Wiktionary和歌德学院官方A1资料可作为待查阅参考；链接存在、已访问、语言已核对、许可已确认必须分开记录。
+“实际批次.json”仅为说明占位，仓库没有伪造的实际通过示例。缺发布使用权时只登记语言记录，不能发布。只允许draft→reviewed→published，禁止跳级。reviewed也需完整语言核验及无待核语法，但可保留未完成的发布使用权事项。
 
-## 归档边界
+登记不升级状态；发布时才绑定审批ID，按真实授权声明设置原创草稿permission-recorded及证据引用，清除已逐条确认的待办。reference-only链接不自动变成取得转载许可。原子替换前检查文件未变化，重复审批ID拒绝覆盖，同版本同正文多条匹配记录阻断而不静默选择。
 
-本任务在阶段03学习功能检查点`41e2d7f`及干净工作区之后串行执行，仅新增审核文档和链接。原始Prompt来自同一条用户消息后半段，完整原文复用归档，来源说明单独保留；不声称存在另一条用户消息。比赛索引关联实际测试/提交，完整原始对话仍待导出。没有联网核验本表链接，没有新增许可证或人工结论。
+## 可追溯性与边界
 
-表格一致性检查见[register-validation.json](register-validation.json)：10词版本、第一来源、例句、所需登记项、未提供的实际审核人/日期均匹配；候选及人工审批JSON相对41e2d7f哈希相同。可用`git diff 41e2d7f -- src/ e2e/ package.json package-lock.json`复查本子任务没有应用改动。`npm run lexicon:validate`检查现有Schema；单元与Chromium结果引用[阶段03报告](../phase03/test-results.md)，没有在纯文档任务重复执行并冒充新测试。
+实际证据文件→human-reviews.json记录→词条审批ID、版本和正文快照→真实Git差异构成证据链。实际操作后按AGENTS.md归档并提交，不改写历史。工具能检查结构、版本、正文、文件、声明和时间顺序，不能鉴定人员诚信、来源独立性或法律充分性，仍需真实人工核对。
+
+正式学习和FSRS只加载同一校验通过的published词。发布后重新构建才加载新内容；沿用ID、内容版本及原IndexedDB，不清空学习记录。draft只限预览或原10词隔离演示。[阶段04人工反馈](../phase04/human-acceptance.md)仅覆盖用户确认的三项功能，不是语言/授权审批。

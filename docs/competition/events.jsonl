@@ -170,3 +170,8 @@
 {"recordedAt":"2026-10-20T05:22:58.382Z","type":"visible_messages_captured","stageId":"phase05-lexicon"}
 {"recordedAt":"2026-10-20T05:25:31.535Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":1}
 {"recordedAt":"2026-10-20T05:26:53.888Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"lexicon","exitCode":0}
+{"recordedAt":"2026-10-20T15:02:22.243Z","type":"git_commit","hash":"209c0f232a63fefa285dab712f8b3076ce4f9a7e","stageId":"phase05-lexicon"}
+{"recordedAt":"2026-10-20T15:05:21.977Z","type":"followup_captured","stageId":"phase05-lexicon"}
+{"recordedAt":"2026-10-20T15:09:41.637Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":1}
+{"recordedAt":"2026-10-20T15:12:15.153Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-20T15:13:55.013Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"typecheck","exitCode":0}

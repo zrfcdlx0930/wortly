@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { entrySchema, publishedEntries, validateLexicon } from './schema'
+import { fixtureApproval } from '../../../tests/approval-fixture'
 
 // 固定日期和审核标识仅供结构测试，不是生产词库的真实审核记录。
 const base = {
@@ -73,6 +74,13 @@ describe('词条Schema和内容完整性', () => {
     const result = validateLexicon(pack([fresh(), fresh()]))
     expect(result.ok).toBe(false)
     if (!result.ok) expect(result.errors.join(' ')).toContain('ID重复')
+  })
+  it('不同ID但德语原形重复也被拒绝', () => {
+    const result = validateLexicon(
+      pack([fresh(), { ...fresh(), id: 'wl-9002', lemma: 'apfel' }]),
+    )
+    expect(result.ok).toBe(false)
+    if (!result.ok) expect(result.errors.join(' ')).toContain('原形重复')
   })
   it('无效主题ID被拒绝', () =>
     expect(
@@ -225,8 +233,10 @@ describe('人工审核与发布隔离', () => {
           entryId: entry.id,
           contentVersion: entry.contentVersion,
           reviewerId: 'test-fixture-not-a-human',
-          performedAt: '2026-10-18T00:00:00Z',
+          performedAt: '2026-10-20T00:00:00Z',
           evidenceRef: 'tests/fixture-only-not-a-real-review.md',
+          verification: fixtureApproval(entrySchema.parse(fresh()), kind)
+            .verification,
         }),
       ),
     }

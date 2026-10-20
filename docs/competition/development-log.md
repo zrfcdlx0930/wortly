@@ -104,7 +104,7 @@
 - [实际工作摘要](prompt-history/phase05-lexicon/work-summary.md)
 - [原始 Prompt](prompt-history/phase05-lexicon/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：209c0f2。
 
 ## 本地归档事件
 
@@ -280,3 +280,8 @@
 - 2026-10-20T05:22:58.382Z · visible_messages_captured · phase05-lexicon
 - 2026-10-20T05:25:31.535Z · test_recorded · phase05-lexicon
 - 2026-10-20T05:26:53.888Z · test_recorded · phase05-lexicon
+- 2026-10-20T15:02:22.243Z · git_commit · phase05-lexicon · 209c0f232a63fefa285dab712f8b3076ce4f9a7e
+- 2026-10-20T15:05:21.977Z · followup_captured · phase05-lexicon
+- 2026-10-20T15:09:41.637Z · test_recorded · phase05-lexicon
+- 2026-10-20T15:12:15.153Z · test_recorded · phase05-lexicon
+- 2026-10-20T15:13:55.013Z · test_recorded · phase05-lexicon

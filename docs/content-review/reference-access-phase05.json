@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-10-20T15:06:34.394Z",
+  "source": "本轮官方web工具实际读取结果；时间为归档时间，非逐请求精确时间",
+  "humanLanguageReview": false,
+  "licensePermission": false,
+  "notes": "未保存词典完整释义、例句、图片或词表。其余链接是待查入口。两个站点不自动证明独立性。",
+  "records": [
+    {
+      "lemma": "Brot",
+      "url": "https://www.duden.de/rechtschreibung/Brot",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "中性；复数Brote用于整条等可数义；食物物质义通常不用复数。"
+    },
+    {
+      "lemma": "essen",
+      "url": "https://www.duden.de/rechtschreibung/essen",
+      "status": "页面已读取，未完整核对变位",
+      "note": "页面可读；六个人称及A1例句仍需人工核验。"
+    },
+    {
+      "lemma": "sprechen",
+      "url": "https://www.duden.de/rechtschreibung/sprechen",
+      "status": "页面已读取，后续定位请求失败",
+      "note": "不据此宣称全部现在时变位已核对。"
+    },
+    {
+      "lemma": "sein",
+      "url": "https://www.duden.de/rechtschreibung/sein",
+      "status": "访问失败",
+      "note": "官方浏览工具Internal Error；不能记为来源已核验。"
+    },
+    {
+      "lemma": "aus",
+      "url": "https://www.duden.de/rechtschreibung/aus",
+      "status": "访问失败",
+      "note": "官方浏览工具Internal Error。"
+    },
+    {
+      "lemma": "sein",
+      "url": "https://de.wiktionary.org/wiki/sein",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "核对动词义与单数现在时；不是独立人工审核。"
+    },
+    {
+      "lemma": "sein",
+      "url": "https://de.wiktionary.org/wiki/Flexion:sein",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "核对现在时bin/bist/ist/sind/seid/sind。与同站主词条不算第二独立来源。"
+    },
+    {
+      "lemma": "aus",
+      "url": "https://de.wiktionary.org/wiki/aus",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "来源/出自义对应第三格；不复制词典例句。"
+    },
+    {
+      "lemma": "Name",
+      "url": "https://de.wiktionary.org/wiki/Name",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "阳性；Namen复数及其他格形式；仍需人工确认。"
+    },
+    {
+      "lemma": "Milch",
+      "url": "https://de.wiktionary.org/wiki/Milch",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "两种专业语境复数候选；保持pending，不当作常用复数。"
+    },
+    {
+      "lemma": "Kaffee",
+      "url": "https://de.wiktionary.org/wiki/Kaffee",
+      "status": "页面已读取，后续定位请求失败",
+      "note": "页面可访问不代表全部义项已经核对。"
+    },
+    {
+      "lemma": "Kaffee",
+      "url": "https://www.duden.de/rechtschreibung/Kaffee",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "阳性；存在Kaffees复数。可数杯/种类的语境仍需人工确认。"
+    },
+    {
+      "lemma": "Tee",
+      "url": "https://de.wiktionary.org/wiki/Tee",
+      "status": "页面已读取，后续定位请求失败",
+      "note": "页面可读；复数义项未可靠定位，不记为事实核验通过。"
+    },
+    {
+      "lemma": "Tee",
+      "url": "https://www.duden.de/rechtschreibung/Tee",
+      "status": "访问失败",
+      "note": "官方浏览工具Internal Error。"
+    },
+    {
+      "lemma": "lesen",
+      "url": "https://de.wiktionary.org/wiki/lesen",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "单数lese/liest/liest；其余人称仍需人工核对。"
+    },
+    {
+      "lemma": "sehen",
+      "url": "https://de.wiktionary.org/wiki/sehen",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "单数sehe/siehst/sieht；不宣称全部变位已核验。"
+    },
+    {
+      "lemma": "heißen",
+      "url": "https://de.wiktionary.org/wiki/hei%C3%9Fen",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "单数heiße/heißt/heißt；页面多义，姓名义与其他义必须区分。"
+    },
+    {
+      "lemma": "Musik",
+      "url": "https://www.duden.de/rechtschreibung/Musik",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "一般音乐义通常无复数；存在特殊Musiken。保留待核字段。"
+    },
+    {
+      "lemma": "Sport",
+      "url": "https://www.duden.de/rechtschreibung/Sport",
+      "status": "本机AI已读取并比对有限事实",
+      "note": "一般活动义通常无复数；少见种类义有Sporte。人工义项确认待完成。"
+    }
+  ]
+}
