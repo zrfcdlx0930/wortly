@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：03.5；当前归档任务：phase035-experience。
+当前阶段：04；当前归档任务：phase04-fsrs。
 
-索引覆盖的内容提交：97f9c57f1ba630e7134f67acc95cb0ef81843885。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：97fe7c7b5e88b114b4a99245c9286a663fc9b2e8。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -28,6 +28,7 @@
 - **词条语言核验与发布授权登记**： [Prompt](prompt-history/phase03-release-register/original-prompt.txt) · [工作摘要](prompt-history/phase03-release-register/work-summary.md) · 可见消息待保存 · 待手动导出
 - **阶段03人工验收反馈与10词最终审核清单**： [Prompt](prompt-history/phase03-acceptance-review-checklist/original-prompt.txt) · [工作摘要](prompt-history/phase03-acceptance-review-checklist/work-summary.md) · [可见消息](prompt-history/phase03-acceptance-review-checklist/visible-messages-2026-10-19T12-38-38-795Z.md) · 待手动导出
 - **全站学习体验与视觉精修**： [Prompt](prompt-history/phase035-experience/original-prompt.txt) · [工作摘要](prompt-history/phase035-experience/work-summary.md) · [可见消息](prompt-history/phase035-experience/visible-messages-2026-10-19T15-51-00-704Z.md) · 待手动导出
+- **FSRS间隔复习与分维度强化**： [Prompt](prompt-history/phase04-fsrs/original-prompt.txt) · [工作摘要](prompt-history/phase04-fsrs/work-summary.md) · [可见消息](prompt-history/phase04-fsrs/visible-messages-2026-10-20T00-23-57-831Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -139,6 +140,17 @@
 - [e2e](test-results/2026-10-19T23-38-23-608Z-e2e.json)：退出码 0，2026-10-19T23:38:23.608Z，41614ms；[原始输出](test-results/2026-10-19T23-38-23-608Z-e2e.log)
 - [lint](test-results/2026-10-19T23-40-11-341Z-lint.json)：退出码 0，2026-10-19T23:40:11.341Z，6470ms；[原始输出](test-results/2026-10-19T23-40-11-341Z-lint.log)
 - [format](test-results/2026-10-19T23-44-43-260Z-format.json)：退出码 0，2026-10-19T23:44:43.260Z，3287ms；[原始输出](test-results/2026-10-19T23-44-43-260Z-format.log)
+- [typecheck](test-results/2026-10-20T00-30-05-894Z-typecheck.json)：退出码 0，2026-10-20T00:30:05.894Z，12028ms；[原始输出](test-results/2026-10-20T00-30-05-894Z-typecheck.log)
+- [unit](test-results/2026-10-20T00-31-09-935Z-unit.json)：退出码 0，2026-10-20T00:31:09.935Z，33847ms；[原始输出](test-results/2026-10-20T00-31-09-935Z-unit.log)
+- [typecheck](test-results/2026-10-20T00-36-40-649Z-typecheck.json)：退出码 0，2026-10-20T00:36:40.649Z，10765ms；[原始输出](test-results/2026-10-20T00-36-40-649Z-typecheck.log)
+- [unit](test-results/2026-10-20T00-37-47-678Z-unit.json)：退出码 0，2026-10-20T00:37:47.678Z，25007ms；[原始输出](test-results/2026-10-20T00-37-47-678Z-unit.log)
+- [typecheck](test-results/2026-10-20T00-39-47-910Z-typecheck.json)：退出码 0，2026-10-20T00:39:47.910Z，10643ms；[原始输出](test-results/2026-10-20T00-39-47-910Z-typecheck.log)
+- [unit](test-results/2026-10-20T00-40-35-707Z-unit.json)：退出码 0，2026-10-20T00:40:35.707Z，30187ms；[原始输出](test-results/2026-10-20T00-40-35-707Z-unit.log)
+- [typecheck](test-results/2026-10-20T04-45-28-307Z-typecheck.json)：退出码 0，2026-10-20T04:45:28.307Z，13483ms；[原始输出](test-results/2026-10-20T04-45-28-307Z-typecheck.log)
+- [lint](test-results/2026-10-20T04-47-17-038Z-lint.json)：退出码 0，2026-10-20T04:47:17.038Z，15112ms；[原始输出](test-results/2026-10-20T04-47-17-038Z-lint.log)
+- [unit](test-results/2026-10-20T04-51-12-075Z-unit.json)：退出码 0，2026-10-20T04:51:12.075Z，33929ms；[原始输出](test-results/2026-10-20T04-51-12-075Z-unit.log)
+- [build](test-results/2026-10-20T04-53-23-204Z-build.json)：退出码 0，2026-10-20T04:53:23.204Z，29519ms；[原始输出](test-results/2026-10-20T04-53-23-204Z-build.log)
+- [e2e](test-results/2026-10-20T04-56-29-970Z-e2e.json)：退出码 1，2026-10-20T04:56:29.970Z，5095ms；[原始输出](test-results/2026-10-20T04-56-29-970Z-e2e.log)
 
 ## 快速入口
 

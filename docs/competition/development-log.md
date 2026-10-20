@@ -88,7 +88,15 @@
 - [实际工作摘要](prompt-history/phase035-experience/work-summary.md)
 - [原始 Prompt](prompt-history/phase035-experience/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6c347cd、97f9c57。
+- 已关联提交：6c347cd、97f9c57、97fe7c7。
+
+## phase04-fsrs · FSRS间隔复习与分维度强化
+
+- 阶段：04；模块：FSRS调度/弱项强化/IndexedDB迁移/复习界面。
+- [实际工作摘要](prompt-history/phase04-fsrs/work-summary.md)
+- [原始 Prompt](prompt-history/phase04-fsrs/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -239,3 +247,16 @@
 - 2026-10-19T23:43:23.680Z · git_commit · phase035-experience · 6c347cd2a1d118e09f4394297f7451e58f9a0ecd
 - 2026-10-19T23:44:46.556Z · test_recorded · phase035-experience
 - 2026-10-19T23:45:49.435Z · git_commit · phase035-experience · 97f9c57f1ba630e7134f67acc95cb0ef81843885
+- 2026-10-20T00:22:00.532Z · stage_started · phase04-fsrs
+- 2026-10-20T00:23:57.839Z · visible_messages_captured · phase04-fsrs
+- 2026-10-20T00:30:17.936Z · test_recorded · phase04-fsrs
+- 2026-10-20T00:31:43.795Z · test_recorded · phase04-fsrs
+- 2026-10-20T00:36:51.422Z · test_recorded · phase04-fsrs
+- 2026-10-20T00:38:12.693Z · test_recorded · phase04-fsrs
+- 2026-10-20T00:39:58.565Z · test_recorded · phase04-fsrs
+- 2026-10-20T00:41:05.906Z · test_recorded · phase04-fsrs
+- 2026-10-20T04:45:41.804Z · test_recorded · phase04-fsrs
+- 2026-10-20T04:47:32.168Z · test_recorded · phase04-fsrs
+- 2026-10-20T04:51:46.013Z · test_recorded · phase04-fsrs
+- 2026-10-20T04:53:52.738Z · test_recorded · phase04-fsrs
+- 2026-10-20T04:56:35.075Z · test_recorded · phase04-fsrs

@@ -1,4 +1,9 @@
 import type { LexiconEntry } from '../lexicon/schema'
+import { eligiblePool } from './catalog-policy'
+export { eligiblePool } from './catalog-policy'
+import { applyReviewCommand, assertReviewCatalog } from '../review/engine'
+import { ensureMemoryCards, noteDimensionResult } from '../review/state'
+import { dayAtOffset } from '../review/queries'
 import {
   buildQuestion,
   localExplanation,
@@ -9,21 +14,10 @@ import type {
   Dimension,
   DimensionScore,
   LearningCommand,
-  LearningScope,
   LearningSession,
   LearningState,
 } from './model'
 
-export function eligiblePool(
-  pool: readonly LexiconEntry[],
-  scope: LearningScope,
-): LexiconEntry[] {
-  return pool.filter((word) =>
-    scope === 'real'
-      ? word.review.status === 'published' && /^wl-\d{4}$/.test(word.id)
-      : word.id.startsWith('fixture-') && word.review.status === 'draft',
-  )
-}
 export function completedToday(state: LearningState, day: string): string[] {
   return Object.values(state.progress)
     .filter((word) => word.firstCompletedDay === day)
@@ -64,6 +58,7 @@ export function assertSessionCatalog(
   state: LearningState,
   pool: readonly LexiconEntry[],
 ) {
+  assertReviewCatalog(state, pool)
   const session = state.session
   if (!session || session.phase === 'complete') return
   const available = eligiblePool(pool, state.scope)
@@ -175,7 +170,20 @@ export function applyLearningCommand(
     throw new Error('该步骤已在其他页面处理，请读取最新进度后继续。')
   const pool = eligiblePool(inputPool, previous.scope)
   assertSessionCatalog(previous, pool)
-  const state = structuredClone(previous)
+  if (
+    command.offsetMinutes !== undefined &&
+    dayAtOffset(command.at, command.offsetMinutes) !== command.day
+  )
+    throw Error('本地日期与精确时间不一致，未保存操作。')
+  if (!Number.isFinite(Date.parse(command.at))) throw Error('学习时间无效。')
+  if (
+    command.type !== 'reset-demo' &&
+    command.type !== 'demo-advance-time' &&
+    previous.clockCheckpoint &&
+    Date.parse(command.at) < Date.parse(previous.clockCheckpoint)
+  )
+    throw Error('系统时间早于已保存记录，请校准时间后继续；原数据未改动。')
+  const state = structuredClone(ensureMemoryCards(previous, pool))
   if (command.type === 'reset-demo') {
     if (state.scope !== 'demo')
       throw new Error('正式学习记录不能通过演示重置。')
@@ -183,10 +191,42 @@ export function applyLearningCommand(
     reset.revision = state.revision + 1
     return reset
   }
+  if (
+    [
+      'start-review',
+      'review-flip',
+      'review-rate',
+      'review-next',
+      'review-pause',
+      'start-reinforcement',
+      'reinforcement-answer',
+      'reinforcement-next',
+      'reinforcement-pause',
+      'demo-advance-time',
+    ].includes(command.type)
+  ) {
+    if (!applyReviewCommand(state, command, pool)) return previous
+    state.revision++
+    if (
+      !state.clockCheckpoint ||
+      Date.parse(command.at) > Date.parse(state.clockCheckpoint)
+    )
+      state.clockCheckpoint = command.at
+    return state
+  }
   if (command.type === 'set-goal') {
     state.goal = command.goal
     state.plans[command.day] = dailyPlan(state, pool, command.day)
   } else if (command.type === 'start') {
+    if (
+      (state.reviewSession &&
+        state.reviewSession.phase !== 'complete' &&
+        !state.reviewSession.paused) ||
+      (state.reinforcementSession &&
+        state.reinforcementSession.phase !== 'complete' &&
+        !state.reinforcementSession.paused)
+    )
+      throw Error('请先继续未完成的复习或强化会话。')
     if (state.session && state.session.phase !== 'complete') return previous
     const plan = dailyPlan(state, pool, command.day)
     const ids = plan.wordIds
@@ -269,6 +309,14 @@ export function applyLearningCommand(
         enqueue(session, question.dimension, 'retry')
       }
       if (session.task.kind === 'retry') score.retryAttempts++
+      noteDimensionResult(
+        state,
+        word.id,
+        question.dimension,
+        correct,
+        session.id,
+        command.at,
+      )
       session.feedback = {
         wordId: word.id,
         dimension: question.dimension,
@@ -323,7 +371,8 @@ export function applyLearningCommand(
     session.sequence++
   }
   state.revision++
-  return state
+  state.clockCheckpoint = command.at
+  return ensureMemoryCards(state, pool)
 }
 export function dimensionTotals(
   state: LearningState,
@@ -345,7 +394,11 @@ export function dimensionTotals(
     }
   return totals
 }
-export function learningStats(state: LearningState, day: string) {
+export function learningStats(
+  state: LearningState,
+  day: string,
+  now = new Date(),
+) {
   const days = new Set(state.activityDays)
   const cursor = new Date(`${day}T12:00:00`)
   if (!days.has(day)) cursor.setDate(cursor.getDate() - 1)
@@ -364,7 +417,9 @@ export function learningStats(state: LearningState, day: string) {
     ).length,
     newWords: completedToday(state, day).length,
     streak,
-    reviews: 0,
-    due: 0,
+    reviews: state.reviewLogs.length,
+    due: Object.values(state.memoryCards).filter(
+      (memory) => Date.parse(memory.card.due) <= now.getTime(),
+    ).length,
   }
 }

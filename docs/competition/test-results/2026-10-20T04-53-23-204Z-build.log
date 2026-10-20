@@ -1,0 +1,54 @@
+
+> wortly@0.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@0.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：10 条；draft 10，reviewed 0，published 0。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+- wl-0001 Apfel：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0002 Buch：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0003 Haus：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0004 Wasser：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0005 lernen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0006 gehen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0007 gut：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0008 klein：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0009 mit：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0010 in：draft，仅限内容预览；自动校验不等于语言审核
+
+> wortly@0.1.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 4706 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                       0.48 kB
+dist/index.html                                                 0.82 kB │ gzip:   0.51 kB
+dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2   27.90 kB
+dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2       31.07 kB
+dist/assets/index-DMzgZBZG.css                                 41.66 kB │ gzip:   9.32 kB
+dist/assets/XCircle.es-DgVirZC0.js                              2.45 kB │ gzip:   0.79 kB
+dist/assets/StudyPage-DRSZ3uyp.js                               3.44 kB │ gzip:   1.55 kB
+dist/assets/workbox-window.prod.es5-Bd17z0YL.js                 5.65 kB │ gzip:   2.20 kB
+dist/assets/ReviewPage-cMMRMVGd.js                              8.80 kB │ gzip:   3.60 kB
+dist/assets/LearningPage-jgFMpAab.js                           10.18 kB │ gzip:   3.77 kB
+dist/assets/index-B-WMiD9a.js                                 536.70 kB │ gzip: 163.09 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.24s
+
+PWA v2.0.0
+mode      generateSW
+precache  21 entries (692.12 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-2fbc6a65.js

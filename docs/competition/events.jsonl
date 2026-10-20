@@ -145,3 +145,16 @@
 {"recordedAt":"2026-10-19T23:43:23.680Z","type":"git_commit","hash":"6c347cd2a1d118e09f4394297f7451e58f9a0ecd","stageId":"phase035-experience"}
 {"recordedAt":"2026-10-19T23:44:46.556Z","type":"test_recorded","stageId":"phase035-experience","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-19T23:45:49.435Z","type":"git_commit","hash":"97f9c57f1ba630e7134f67acc95cb0ef81843885","stageId":"phase035-experience"}
+{"recordedAt":"2026-10-20T00:22:00.532Z","type":"stage_started","stageId":"phase04-fsrs","startHead":"97fe7c7b5e88b114b4a99245c9286a663fc9b2e8"}
+{"recordedAt":"2026-10-20T00:23:57.839Z","type":"visible_messages_captured","stageId":"phase04-fsrs"}
+{"recordedAt":"2026-10-20T00:30:17.936Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T00:31:43.795Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-20T00:36:51.422Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T00:38:12.693Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-20T00:39:58.565Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T00:41:05.906Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-20T04:45:41.804Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T04:47:32.168Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-20T04:51:46.013Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-20T04:53:52.738Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-20T04:56:35.075Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"e2e","exitCode":1}

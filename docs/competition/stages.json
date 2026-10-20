@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "03.5",
-  "currentStage": "phase035-experience",
+  "currentPhase": "04",
+  "currentStage": "phase04-fsrs",
   "stages": [
     {
       "id": "foundation",
@@ -379,6 +379,41 @@
         "docs/phase035/decisions.md",
         "docs/phase035/scope-verification.json",
         "docs/phase035/before/measurements.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase04-fsrs",
+      "phase": "04",
+      "title": "FSRS间隔复习与分维度强化",
+      "module": "FSRS调度/弱项强化/IndexedDB迁移/复习界面",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/",
+        "e2e/",
+        "tests/",
+        "docs/",
+        "README.md",
+        "PRODUCT.md",
+        "package.json",
+        "package-lock.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase04-fsrs/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-20T00-30-05-894Z-typecheck.json",
+        "docs/competition/test-results/2026-10-20T00-31-09-935Z-unit.json",
+        "docs/competition/test-results/2026-10-20T00-36-40-649Z-typecheck.json",
+        "docs/competition/test-results/2026-10-20T00-37-47-678Z-unit.json",
+        "docs/competition/test-results/2026-10-20T00-39-47-910Z-typecheck.json",
+        "docs/competition/test-results/2026-10-20T00-40-35-707Z-unit.json",
+        "docs/competition/test-results/2026-10-20T04-45-28-307Z-typecheck.json",
+        "docs/competition/test-results/2026-10-20T04-47-17-038Z-lint.json",
+        "docs/competition/test-results/2026-10-20T04-51-12-075Z-unit.json",
+        "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+        "docs/competition/test-results/2026-10-20T04-56-29-970Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

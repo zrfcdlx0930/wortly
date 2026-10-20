@@ -1,23 +1,17 @@
 import { z } from 'zod'
+import { commandMeta, dimensions } from './shared'
+import {
+  emptyReviewExtension,
+  reviewExtensionSchema,
+  reviewCommands,
+} from '../review/model'
+import type { ReviewIntent } from '../review/model'
+export { dimensions, dimensionNames } from './shared'
+export type { Dimension } from './shared'
 
-export const dimensions = [
-  'meaning',
-  'gender',
-  'plural',
-  'present',
-  'case',
-] as const
-export type Dimension = (typeof dimensions)[number]
 export type LearningScope = 'real' | 'demo'
 export const goals = [5, 10, 15, 20] as const
 export type DailyGoal = (typeof goals)[number]
-export const dimensionNames: Record<Dimension, string> = {
-  meaning: '中文释义',
-  gender: '名词词性',
-  plural: '名词复数',
-  present: '现在时变位',
-  case: '介词支配格',
-}
 const goalSchema = z.union([
   z.literal(5),
   z.literal(10),
@@ -101,7 +95,7 @@ const sessionSchema = z
   })
   .strict()
 export type LearningSession = z.infer<typeof sessionSchema>
-export const learningStateSchema = z
+export const legacyLearningStateSchema = z
   .object({
     schemaVersion: z.literal(1),
     scope: z.enum(['real', 'demo']),
@@ -144,10 +138,82 @@ export const learningStateSchema = z
     ),
   })
   .strict()
+export type LegacyLearningState = z.infer<typeof legacyLearningStateSchema>
+export const learningStateSchema = legacyLearningStateSchema
+  .extend({ schemaVersion: z.literal(2), ...reviewExtensionSchema.shape })
+  .strict()
+  .superRefine((state, ctx) => {
+    for (const [id, progress] of Object.entries(state.progress)) {
+      const allowed =
+        state.scope === 'real'
+          ? /^wl-\d{4}$/.test(id)
+          : id.startsWith('fixture-')
+      if (!allowed || progress.wordId !== id)
+        ctx.addIssue({
+          code: 'custom',
+          path: ['progress', id],
+          message: '学习记录的ID或正式/演示命名空间不一致',
+        })
+    }
+    for (const [id, memory] of Object.entries(state.memoryCards)) {
+      if (
+        memory.wordId !== id ||
+        !state.progress[id]?.firstCompletedAt ||
+        state.progress[id]?.contentVersion !== memory.contentVersion
+      )
+        ctx.addIssue({
+          code: 'custom',
+          path: ['memoryCards', id],
+          message: '长期卡与首次完成记录的ID/版本不一致',
+        })
+    }
+    if (
+      new Set(state.reviewLogs.map((log) => log.id)).size !==
+      state.reviewLogs.length
+    )
+      ctx.addIssue({
+        code: 'custom',
+        path: ['reviewLogs'],
+        message: '复习事件ID重复',
+      })
+    for (const [id, byDimension] of Object.entries(state.weakness))
+      for (const [dimension, weak] of Object.entries(byDimension)) {
+        if (!state.progress[id])
+          ctx.addIssue({
+            code: 'custom',
+            path: ['weakness', id],
+            message: '弱项没有对应学习记录',
+          })
+        if (
+          weak &&
+          new Set(weak.successSessionIds).size !== weak.successSessionIds.length
+        )
+          ctx.addIssue({
+            code: 'custom',
+            path: ['weakness', id, dimension],
+            message: '独立成功会话重复',
+          })
+      }
+    if (state.reviewSession) {
+      const session = state.reviewSession
+      if (
+        !session.wordIds.length ||
+        new Set(session.wordIds).size !== session.wordIds.length ||
+        session.index > session.wordIds.length ||
+        (session.phase !== 'complete' &&
+          session.index >= session.wordIds.length)
+      )
+        ctx.addIssue({
+          code: 'custom',
+          path: ['reviewSession'],
+          message: '复习队列或位置无效',
+        })
+    }
+  })
 export type LearningState = z.infer<typeof learningStateSchema>
 export function emptyLearningState(scope: LearningScope): LearningState {
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     scope,
     revision: 0,
     goal: 10,
@@ -156,15 +222,10 @@ export function emptyLearningState(scope: LearningScope): LearningState {
     activityDays: [],
     session: null,
     groups: [],
+    ...emptyReviewExtension(),
   }
 }
-const meta = {
-  id: z.string().min(1).max(250),
-  scope: z.enum(['real', 'demo']),
-  expectedRevision: count,
-  day: daySchema,
-  at: z.iso.datetime(),
-}
+const meta = commandMeta
 export const learningCommandSchema = z.discriminatedUnion('type', [
   z
     .object({ ...meta, type: z.literal('start'), sessionId: z.string().min(1) })
@@ -181,6 +242,7 @@ export const learningCommandSchema = z.discriminatedUnion('type', [
   z.object({ ...meta, type: z.literal('next') }).strict(),
   z.object({ ...meta, type: z.literal('set-goal'), goal: goalSchema }).strict(),
   z.object({ ...meta, type: z.literal('reset-demo') }).strict(),
+  ...reviewCommands,
 ])
 export type LearningCommand = z.infer<typeof learningCommandSchema>
 export type LearningIntent =
@@ -191,6 +253,7 @@ export type LearningIntent =
   | { type: 'next' }
   | { type: 'set-goal'; goal: DailyGoal }
   | { type: 'reset-demo' }
+  | ReviewIntent
 export function localDay(date = new Date()): string {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
 }

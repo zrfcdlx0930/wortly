@@ -1,4 +1,6 @@
 import type { LexiconEntry } from '../domain/lexicon/schema'
+import { migrateLearningState } from './learning-migration'
+import { ensureMemoryCards } from '../domain/review/state'
 import { applyLearningCommand } from '../domain/learning/engine'
 import {
   emptyLearningState,
@@ -20,7 +22,7 @@ export type LearningWriteResult = {
   state: LearningState
 }
 export interface LearningRepository {
-  load(): Promise<LearningState>
+  load(pool?: readonly LexiconEntry[]): Promise<LearningState>
   execute(
     command: LearningCommand,
     pool: readonly LexiconEntry[],
@@ -41,20 +43,62 @@ export class IndexedLearningRepository implements LearningRepository {
       )
     if (!this.database) {
       this.database = new Promise((resolve, reject) => {
-        const request = this.factory!.open(learningDatabaseNames[this.scope], 1)
+        const request = this.factory!.open(learningDatabaseNames[this.scope], 2)
         let rejected = false
-        request.onupgradeneeded = () => {
+        let migrationFailure: unknown
+        request.onupgradeneeded = (event) => {
           const db = request.result
           if (!db.objectStoreNames.contains('state'))
             db.createObjectStore('state')
           if (!db.objectStoreNames.contains('events'))
             db.createObjectStore('events', { keyPath: 'id' })
+          if (!db.objectStoreNames.contains('migration-backups'))
+            db.createObjectStore('migration-backups')
+          if (event.oldVersion === 0) return
+          const tx = request.transaction!
+          const states = tx.objectStore('state')
+          const root = states.get('root')
+          const oldEvents = tx.objectStore('events').getAll()
+          let rootReady = false,
+            eventsReady = false
+          const convert = () => {
+            if (!rootReady || !eventsReady || root.result === undefined) return
+            try {
+              const migrated = migrateLearningState(
+                root.result,
+                this.scope,
+                oldEvents.result,
+              )
+              tx.objectStore('migration-backups').put(
+                {
+                  fromDatabaseVersion: event.oldVersion,
+                  savedAt: new Date().toISOString(),
+                  rawState: root.result,
+                },
+                `before-v${event.oldVersion}-to-v2`,
+              )
+              states.put(migrated, 'root')
+            } catch (error) {
+              migrationFailure = error
+              tx.abort()
+            }
+          }
+          root.onsuccess = () => {
+            rootReady = true
+            convert()
+          }
+          oldEvents.onsuccess = () => {
+            eventsReady = true
+            convert()
+          }
         }
         request.onerror = () => {
           rejected = true
           reject(
             new Error(
-              '无法打开本地学习存储，请检查浏览器是否允许本站保存数据，然后重试。',
+              migrationFailure
+                ? '旧学习记录迁移失败，原数据已保留；未删除数据库。请保留当前浏览器数据后联系开发者。'
+                : '无法打开本地学习存储，请检查浏览器是否允许本站保存数据，然后重试。',
             ),
           )
         }
@@ -98,20 +142,36 @@ export class IndexedLearningRepository implements LearningRepository {
     return parsed.data
   }
 
-  async load(): Promise<LearningState> {
+  async load(pool: readonly LexiconEntry[] = []): Promise<LearningState> {
     const db = await this.open()
     return new Promise((resolve, reject) => {
-      const transaction = db.transaction('state', 'readonly')
-      const request = transaction.objectStore('state').get('root')
-      transaction.oncomplete = () => {
+      const transaction = db.transaction(
+        'state',
+        pool.length ? 'readwrite' : 'readonly',
+      )
+      const states = transaction.objectStore('state')
+      const request = states.get('root')
+      let result: LearningState | undefined
+      let failure: unknown
+      request.onsuccess = () => {
         try {
-          resolve(this.parseStored(request.result))
+          const previous = this.parseStored(request.result)
+          result = ensureMemoryCards(previous, pool)
+          if (result !== previous) {
+            result.revision++
+            states.put(result, 'root')
+          }
         } catch (error) {
-          reject(error)
+          failure = error
+          transaction.abort()
         }
       }
+      transaction.oncomplete = () =>
+        result
+          ? resolve(result)
+          : reject(new Error('读取没有返回结果，原数据未改动。'))
       transaction.onabort = () =>
-        reject(new Error('读取本地学习进度失败，原数据未改动。'))
+        reject(failure ?? new Error('读取本地学习进度失败，原数据未改动。'))
     })
   }
 
@@ -160,9 +220,26 @@ export class IndexedLearningRepository implements LearningRepository {
               day: command.day,
               type: command.type,
               command,
-              wordId: previous.session?.task.wordId ?? null,
+              clockMode: this.scope === 'demo' ? 'demo-simulated' : 'system',
+              observedAt: command.observedAt ?? null,
+              wordId:
+                command.type === 'review-rate'
+                  ? command.wordId
+                  : command.type.startsWith('reinforcement-')
+                    ? (previous.reinforcementSession?.tasks[
+                        previous.reinforcementSession.index
+                      ]?.wordId ?? null)
+                    : (previous.session?.task.wordId ?? null),
+              fsrs:
+                command.type === 'review-rate'
+                  ? (next.reviewLogs.at(-1) ?? null)
+                  : null,
               feedback:
-                command.type === 'answer' ? next.session?.feedback : null,
+                command.type === 'answer'
+                  ? next.session?.feedback
+                  : command.type === 'reinforcement-answer'
+                    ? next.reinforcementSession?.feedback
+                    : null,
             })
             result = { status: 'applied', state: next }
           } catch (error) {
