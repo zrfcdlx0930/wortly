@@ -26,3 +26,9 @@ due和评分时间保存精确ISO时间戳，按毫秒比较，不截断为日�
 - [官方Card与ReviewLog类型](https://github.com/open-spaced-repetition/ts-fsrs/blob/main/packages/fsrs/src/models.ts)：最终以安装的锁定版本声明为准，不能仅依赖main分支。
 
 本文先记录方案；具体版本、实现差异与真实验证在后续报告追加，不把计划冒充已完成。
+
+## 实际落地
+
+锁定ts-fsrs5.4.2、defaults-fuzz-off-v1配置。落地为learning Schema2的独立memoryCards、weakness、reviewSession、reinforcementSession及reviewLogs；原progress.dimensions与旧会话字段保留。新词、复习和强化命令统一由既有原子事务执行。复习/强化可显式暂停，之后恢复同一会话；暂停不评分或重置卡片。24小时推进仅改变demoOffsetMs，演示事件标明模拟时间并另存observedAt。
+
+已实际执行的97项单元/组件、41项Chromium及迁移验证见[test-results.md](test-results.md)。官方文档用于确认API，完整DTO最终依据安装包5.4.2声明及直接对照库输出的测试，不用main分支字段替换已锁定版本。

@@ -1,0 +1,303 @@
+{
+  "kind": "source-and-test-evidence-consistency-not-human-acceptance",
+  "capturedAt": "2026-10-20T05:11:44.124Z",
+  "baseline": "97fe7c7",
+  "exactOriginalPrompt": true,
+  "testedSource": [
+    {
+      "file": "e2e/review.spec.ts",
+      "report": "docs/competition/test-results/2026-10-20T05-00-02-035Z-e2e.json",
+      "currentSha256": "62bb9b59c88944fcf1458f63ae88262393973c8f8f49d9022829dad92d0bb579",
+      "testedSha256": "62bb9b59c88944fcf1458f63ae88262393973c8f8f49d9022829dad92d0bb579",
+      "matches": true
+    },
+    {
+      "file": "package-lock.json",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f",
+      "testedSha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f",
+      "matches": true
+    },
+    {
+      "file": "package.json",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "e3f380390dc4c15493cd0a51b57ab6e29629c5917bcc84df9f883f19eaca4a27",
+      "testedSha256": "e3f380390dc4c15493cd0a51b57ab6e29629c5917bcc84df9f883f19eaca4a27",
+      "matches": true
+    },
+    {
+      "file": "src/app/App.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "72edae96f188e081fb846a62b16dfe9975dbbf3a034a00a9c84e61c3d3583a41",
+      "testedSha256": "72edae96f188e081fb846a62b16dfe9975dbbf3a034a00a9c84e61c3d3583a41",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/catalog-policy.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "5bc312495d074d2b68ac4461388612894c77e123d7c0f2c10be06ca2a5dbb64a",
+      "testedSha256": "5bc312495d074d2b68ac4461388612894c77e123d7c0f2c10be06ca2a5dbb64a",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/engine.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22",
+      "testedSha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/model.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "6b5d517caf277997c63ab5af1b05a5911209f0ffb46b268dfc3b4797284a45d7",
+      "testedSha256": "6b5d517caf277997c63ab5af1b05a5911209f0ffb46b268dfc3b4797284a45d7",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/shared.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "2c22683ffc163ce27e36d58f8b44698e443eb841c87e490811fb0a4ef00b1591",
+      "testedSha256": "2c22683ffc163ce27e36d58f8b44698e443eb841c87e490811fb0a4ef00b1591",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/engine.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "66075166e4d18263b3758fc54dfa16f8b517a9ec3b5b5c6f0479b1536a200e44",
+      "testedSha256": "66075166e4d18263b3758fc54dfa16f8b517a9ec3b5b5c6f0479b1536a200e44",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/fsrs.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d",
+      "testedSha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/model.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "bc17c8a5cb1e716c87293a17a0343d0e4fda9eddaa4b074083fce573332ec3fa",
+      "testedSha256": "bc17c8a5cb1e716c87293a17a0343d0e4fda9eddaa4b074083fce573332ec3fa",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/queries.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "6090e3d7a40c9fde3c31336c998bea91e53bccc99e48c237312cf8b837ce38a5",
+      "testedSha256": "6090e3d7a40c9fde3c31336c998bea91e53bccc99e48c237312cf8b837ce38a5",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/review.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "ad1f409a727d16fc9b1272f691f64094c65166cf95c1848b543c9d0c09465f0d",
+      "testedSha256": "ad1f409a727d16fc9b1272f691f64094c65166cf95c1848b543c9d0c09465f0d",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/state.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "1a9918093444f9790feae5c8879de77e06da50a7169616fb49a4c7c1119d6f35",
+      "testedSha256": "1a9918093444f9790feae5c8879de77e06da50a7169616fb49a4c7c1119d6f35",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/DimensionStats.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "065069484075966a2e87a9309717587d05bd9124adb1bbc5ecd1cfeda3645f3b",
+      "testedSha256": "065069484075966a2e87a9309717587d05bd9124adb1bbc5ecd1cfeda3645f3b",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/LearningCompletion.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "f6d9bf41385a8dd564d9bd773973681bfa0ae7073daf4154ac9544187d1276e1",
+      "testedSha256": "f6d9bf41385a8dd564d9bd773973681bfa0ae7073daf4154ac9544187d1276e1",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/LearningPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "cd88a91305a04d73f612a3d65913d33edb78b7b2d93d2487eb608a34dc663d5d",
+      "testedSha256": "cd88a91305a04d73f612a3d65913d33edb78b7b2d93d2487eb608a34dc663d5d",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/LearningProvider.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "5dcefbab9717f883ba2d88e0d2a775457e6b38a41aa9cca0f674b4b186db0ceb",
+      "testedSha256": "5dcefbab9717f883ba2d88e0d2a775457e6b38a41aa9cca0f674b4b186db0ceb",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/LearningStatus.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "7382b4aa14f0a226e30e2d4bb355c97852708996bf745e04400f274f1927608b",
+      "testedSha256": "7382b4aa14f0a226e30e2d4bb355c97852708996bf745e04400f274f1927608b",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/context.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "35949e0671967443bd389fca944555a5d88c492d0ed153e0f22cc2ecc1582dd5",
+      "testedSha256": "35949e0671967443bd389fca944555a5d88c492d0ed153e0f22cc2ecc1582dd5",
+      "matches": true
+    },
+    {
+      "file": "src/features/review/ReviewPage.test.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "e314ffbd758f023d3168aa0e409c0d2ffd6b6161e37179ab59b11d5462dab550",
+      "testedSha256": "e314ffbd758f023d3168aa0e409c0d2ffd6b6161e37179ab59b11d5462dab550",
+      "matches": true
+    },
+    {
+      "file": "src/features/review/ReviewPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "70425a6702365f3f89102b93e8302f4f0becba686c804e5a4f3d5d7ffeb3ecee",
+      "testedSha256": "70425a6702365f3f89102b93e8302f4f0becba686c804e5a4f3d5d7ffeb3ecee",
+      "matches": true
+    },
+    {
+      "file": "src/features/review/StudyPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "f929592c713af32d443aabb2204d9f4fd20b514ae889d60c6c28682624bf8404",
+      "testedSha256": "f929592c713af32d443aabb2204d9f4fd20b514ae889d60c6c28682624bf8404",
+      "matches": true
+    },
+    {
+      "file": "src/features/review/format.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "75771ea511857310d286d253dd09c2a00b1057d12c5f3224a120d00a02af1d3a",
+      "testedSha256": "75771ea511857310d286d253dd09c2a00b1057d12c5f3224a120d00a02af1d3a",
+      "matches": true
+    },
+    {
+      "file": "src/pages/HomePage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "de05ebd932875b5057c7fa067e65e4085616da37cbf8fa0f82e6d8ce5c1dbe14",
+      "testedSha256": "de05ebd932875b5057c7fa067e65e4085616da37cbf8fa0f82e6d8ce5c1dbe14",
+      "matches": true
+    },
+    {
+      "file": "src/pages/RecordsPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "cd0f7683bbe2619dc79cf7b21533e82ae7543c46839d98ea5cc875b79e111135",
+      "testedSha256": "cd0f7683bbe2619dc79cf7b21533e82ae7543c46839d98ea5cc875b79e111135",
+      "matches": true
+    },
+    {
+      "file": "src/pages/initial-state.test.tsx",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "929dea0f6e41142a4b039f76a189da066cad45a74946f5ba269bd8f812c70658",
+      "testedSha256": "929dea0f6e41142a4b039f76a189da066cad45a74946f5ba269bd8f812c70658",
+      "matches": true
+    },
+    {
+      "file": "src/storage/learning-migration.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "e339e694a375a0dc4f529f0667b7c5c59eaa75af0a60db3d9e62f997f0557431",
+      "testedSha256": "e339e694a375a0dc4f529f0667b7c5c59eaa75af0a60db3d9e62f997f0557431",
+      "matches": true
+    },
+    {
+      "file": "src/storage/learning-repository.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "819ae9c90328759f5df71006c4e409bb125a6f1ed2dc577e23baac297b2ee19f",
+      "testedSha256": "819ae9c90328759f5df71006c4e409bb125a6f1ed2dc577e23baac297b2ee19f",
+      "matches": true
+    },
+    {
+      "file": "src/storage/review-migration.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "bd4cd4f7070cf5a18d3bffc6f54bb806d49c2cae5e30adfca1b07a0a02ea4244",
+      "testedSha256": "bd4cd4f7070cf5a18d3bffc6f54bb806d49c2cae5e30adfca1b07a0a02ea4244",
+      "matches": true
+    },
+    {
+      "file": "src/styles/app.css",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "e20c0865d4e5bbf0002c9f0ea085f034b14670c1cadc2517a6179cbf18c3e2f7",
+      "testedSha256": "e20c0865d4e5bbf0002c9f0ea085f034b14670c1cadc2517a6179cbf18c3e2f7",
+      "matches": true
+    },
+    {
+      "file": "tests/review-fixture.ts",
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "currentSha256": "1fe974f11662ce342677b13d454ad6c284dfc76d30573110df754596e7a12151",
+      "testedSha256": "1fe974f11662ce342677b13d454ad6c284dfc76d30573110df754596e7a12151",
+      "matches": true
+    }
+  ],
+  "unchangedContent": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "baselineSha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+      "currentNormalizedSha256": "6bd1a7a822c1789d72603221674b2f14e3b2ed2d14643afc4f4e14c1a9f66bef",
+      "unchanged": true
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "baselineSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "currentNormalizedSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "unchanged": true
+    }
+  ],
+  "lexicon": {
+    "total": 10,
+    "draft": 10,
+    "published": 0,
+    "humanApprovalRecords": 0
+  },
+  "dependency": {
+    "declared": "5.4.2",
+    "locked": "5.4.2",
+    "installed": "5.4.2",
+    "license": "MIT"
+  },
+  "reports": {
+    "typecheck": {
+      "report": "docs/competition/test-results/2026-10-20T05-03-00-938Z-typecheck.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-20T05:03:00.938Z",
+      "durationMs": 14213
+    },
+    "unit": {
+      "report": "docs/competition/test-results/2026-10-20T04-51-12-075Z-unit.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-20T04:51:12.075Z",
+      "durationMs": 33929
+    },
+    "lint": {
+      "report": "docs/competition/test-results/2026-10-20T05-06-31-762Z-lint.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-20T05:06:31.762Z",
+      "durationMs": 15103
+    },
+    "build": {
+      "report": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-20T04:53:23.204Z",
+      "durationMs": 29519
+    },
+    "e2e": {
+      "report": "docs/competition/test-results/2026-10-20T05-00-02-035Z-e2e.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-20T05:00:02.035Z",
+      "durationMs": 99551
+    },
+    "format": {
+      "report": "docs/competition/test-results/2026-10-20T05-11-18-943Z-format.json",
+      "exitCode": 0,
+      "startedAt": "2026-10-20T05:11:18.943Z",
+      "durationMs": 7996
+    }
+  },
+  "screenshots": 41,
+  "historicalRegressionsPreserved": 37,
+  "notes": [
+    "生产客户端源码对应build指纹，新浏览器测试源码对应成功e2e指纹。",
+    "v1迁移、幂等及模式隔离证明来自真实测试断言，不代表已替用户验收个人浏览器数据。",
+    "原始对话完整导出与本轮人工验收均未宣称完成。"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "capturedAt": "2026-10-20T05:02:58.236Z",
+  "baseline": "97fe7c7",
+  "method": "copy current regression outputs, restore historical snapshot bytes from Git",
+  "entries": [
+    {
+      "original": "docs/phase02/screenshots/offline-verb.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase02/screenshots/offline-verb.png",
+      "baselineSha256": "ec776098dc6707218fe047c2b4af3938447a61c69477b323f5b2131d6867a1c2",
+      "currentPhaseSha256": "ab9fa0eaadc991a0c68c48c274a1c5393c5f6025fb62ce1aae744d3fbc0a4fd0"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase03/screenshots/1366x768-complete.png",
+      "baselineSha256": "a9847578563886d7cba4cd5399e1fec50776bc46321fa8fdffa58737e0ca5b63",
+      "currentPhaseSha256": "a1aec2219fbe459749b2fcd061938c52db5672bef9e306d0b3566fb1fc796629"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase03/screenshots/320x844-complete.png",
+      "baselineSha256": "8c50ea82d85603756e98958d3fdca5b61e747fe9121820e2bb4e473a81bb78a2",
+      "currentPhaseSha256": "ba0fa248154dd25dbd5d66623e921801112e0a72a18798b5cd130631bc99b57e"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase03/screenshots/390x844-complete.png",
+      "baselineSha256": "4d44293fbb5c04a00f4f16364a19179204c328810d2fce8d4019b56da10f1db9",
+      "currentPhaseSha256": "b3b246227bfb66837df959cb5ce5821e8a434f2afa2cc35c60cf0d9dd1e04ef1"
+    },
+    {
+      "original": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase03/screenshots/offline-browser-reopened.png",
+      "baselineSha256": "1e82ed1b241c212c3bca681e3c7bde56be7d36336e0d4c271b21ea373077e8d6",
+      "currentPhaseSha256": "eae6d4e446390cec85a7f687abbe5925b492a5f89a8ff08336174603244e2e83"
+    },
+    {
+      "original": "docs/phase035/after/1280x500-font100-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x500-font100-expanded.png",
+      "baselineSha256": "4fab18ebbdbe77dced0c8868a54178812f6846f8a427c66ea245be68c4371848",
+      "currentPhaseSha256": "eba968464cfd7707de052614ed72b682616fefe2a087c3fb89c76e4e88db3cbc"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x720-complete-expanded.png",
+      "baselineSha256": "bc0553ad7b0dd9dc2e4d096aa6db4244f8111801d017492261745b357e6674f5",
+      "currentPhaseSha256": "46a74c72cf3f9fc56fdde277e9896a0e6e9f2297d368f1235d4b6be9bfd9725c"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x720-complete.png",
+      "baselineSha256": "77176a5e3cee586825707def819e17ae5432f90962725af0b171a7903f05d9e7",
+      "currentPhaseSha256": "c62a468ef74242fd4b8b6f939569895cc716b895e5d2a00feb96fae9a988d715"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-font150-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x720-font150-expanded.png",
+      "baselineSha256": "a874a9789bfdc477c81b524496305c6ee90ad3ea751da6c9791760907aa6adb6",
+      "currentPhaseSha256": "65b07591fcf5a04945df611861d23af40f93aa1e79ae895e8fd4b030e96d8b5e"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x720-home.png",
+      "baselineSha256": "9fab8da4825066e5f835598e1417c63f7dda437228c2dbfa97f0f346e4cfb638",
+      "currentPhaseSha256": "d1c78e182d908c66c76c44ccbee99f5776e332e30fa5bd210ff92c6a22970fdd"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-measurements.json",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x720-measurements.json",
+      "baselineSha256": "ee4ea49088c024f0346537ae180e194f6055c19744301040fe29bac54a30b86b",
+      "currentPhaseSha256": "ed90ab9c1e655772552731320fcd0bace0e54df87b86bb0d0a3e84efa72f0e86"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1280x720-records.png",
+      "baselineSha256": "a6749eb4192ce6858fc71ce24f765bf6b634913d5a9b102e557643dcdf6571a3",
+      "currentPhaseSha256": "74081a10150442bf0d7ef2eba7671063b04896c0c54bac5d9080ac5a4978f00d"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1366x768-complete-expanded.png",
+      "baselineSha256": "7a1fe47e520e179af623c5de15e771bbbb70703d1c5e0b1babd20458b8cfd8d9",
+      "currentPhaseSha256": "43b575dff2c2d713c9bfba0b47119d51a898d484ec721f56c40afe4162c7bbc8"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1366x768-complete.png",
+      "baselineSha256": "a9847578563886d7cba4cd5399e1fec50776bc46321fa8fdffa58737e0ca5b63",
+      "currentPhaseSha256": "a1aec2219fbe459749b2fcd061938c52db5672bef9e306d0b3566fb1fc796629"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1366x768-home.png",
+      "baselineSha256": "b45c9585ec5a88cef74f169ed4f2b48fddea60969aa6473222697cff212e0cc5",
+      "currentPhaseSha256": "1eeb0a1d52fcf53cdd4796bfbc9e0924cc68b49deae134e651d157646e39e1bf"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-measurements.json",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1366x768-measurements.json",
+      "baselineSha256": "510b5fdd3216d36505d9fa86dd97037f04ca9b0af401e88bedf79f416297f65a",
+      "currentPhaseSha256": "8f2061c1cecf2c9f0e40d4eba78fe05b40595b2930552cfc7243dd7e2c6a0205"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1366x768-records.png",
+      "baselineSha256": "1f27d91fc77663f03b369fc0fa43eb14ccbdef83f2995aeda102de522ab4e355",
+      "currentPhaseSha256": "c066411438bb058044d80ed39b89628107eebf77dbc17a56e1a18de685cf6f4b"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1920x1080-complete-expanded.png",
+      "baselineSha256": "4d347a23c1b96b74e92d3cbeaedf700b1df10d76fed13f99a1d3275c2a761430",
+      "currentPhaseSha256": "4ecf491d1720faa67adb6cc5123bd57138eba904fe85643b03a339c495f480cc"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1920x1080-complete.png",
+      "baselineSha256": "6598c89414ab938c835194b3293a5e8e5985d74cbc6547d9b44d2f3d0d636074",
+      "currentPhaseSha256": "eed6493e7662e280e8c0eccb76cb16cbeae046b9eaef79f11b01ae22db140eb7"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1920x1080-home.png",
+      "baselineSha256": "9426c79c984c765322314d1e4dd02149712a34a3fcb04655cd80df6f443f1211",
+      "currentPhaseSha256": "11a0a2d40e6165d6b0aa4c794302bbec2032188a541ff8db6005afc5cb743366"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-measurements.json",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1920x1080-measurements.json",
+      "baselineSha256": "30e4880e9611ff9fcfd3d852b410430fa70318b6529f6fdc1c9fd9fcde5d3cd5",
+      "currentPhaseSha256": "ee2fcf7a5a146101bda7083b38ccef65ec926c61e0cbb949dd0bd0babea8c7dd"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/1920x1080-records.png",
+      "baselineSha256": "46a8597911c0e56d94ac38e72c32d410e7a3a27e04d33178fad1bdcaf41ab2a7",
+      "currentPhaseSha256": "74dce4e01d369cc79c758a88464a1edbd5bacd40eff17d81048e187f4a8a0961"
+    },
+    {
+      "original": "docs/phase035/after/320x844-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/320x844-complete-expanded.png",
+      "baselineSha256": "5e1997858a08deaa9f8bc7808e62bc9c80000bb38e9cb64b7ad8d72185e1ebe6",
+      "currentPhaseSha256": "8b4164a742d3cba3d284e4f1eed2ec732ec253737bc65beca53c5fc4996eb6bd"
+    },
+    {
+      "original": "docs/phase035/after/320x844-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/320x844-complete.png",
+      "baselineSha256": "8c50ea82d85603756e98958d3fdca5b61e747fe9121820e2bb4e473a81bb78a2",
+      "currentPhaseSha256": "ba0fa248154dd25dbd5d66623e921801112e0a72a18798b5cd130631bc99b57e"
+    },
+    {
+      "original": "docs/phase035/after/320x844-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/320x844-home.png",
+      "baselineSha256": "58fb37a7e3c0f8ac639cb7e9aa9da75e2ca7d7cf3d9d0e71a32458afd8410d84",
+      "currentPhaseSha256": "12af03e9585294b773ff15920b2de6061ba66030de17b0e3d2eb0800b10443f3"
+    },
+    {
+      "original": "docs/phase035/after/320x844-measurements.json",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/320x844-measurements.json",
+      "baselineSha256": "68496dcc5bf8fb18f78bc3cb5c4f9a99434dfda75f412d39c87426349babbad5",
+      "currentPhaseSha256": "b33d33854853a07f6bce764c2e5196698790e22b1dfd4260510c7a5686baa747"
+    },
+    {
+      "original": "docs/phase035/after/320x844-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/320x844-records.png",
+      "baselineSha256": "b7f4e329d76d0db517cdc0126ac1b32ead28bd4fe1daac5698013bebb1936e09",
+      "currentPhaseSha256": "71ea749da9e9ef0b5503e4eeba26aaa1f406252189c42c62510e031ad6634f52"
+    },
+    {
+      "original": "docs/phase035/after/390x844-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/390x844-complete-expanded.png",
+      "baselineSha256": "320b89f15cb0f5bd223fd3f2338c39f9bba739cf0660d23b521aa9895c2da885",
+      "currentPhaseSha256": "b872115c021a83a3079c9aba198083ba4c7bcb510f39217bcf41b3de12289f2b"
+    },
+    {
+      "original": "docs/phase035/after/390x844-complete.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/390x844-complete.png",
+      "baselineSha256": "4d44293fbb5c04a00f4f16364a19179204c328810d2fce8d4019b56da10f1db9",
+      "currentPhaseSha256": "b3b246227bfb66837df959cb5ce5821e8a434f2afa2cc35c60cf0d9dd1e04ef1"
+    },
+    {
+      "original": "docs/phase035/after/390x844-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/390x844-home.png",
+      "baselineSha256": "a038a2d5945925f8290047401045d1e416f53c1dcbc350cf10b30295580cff19",
+      "currentPhaseSha256": "4df6306a526cdbe56cf07bb77e38f724c7f231adb42b007b3177b38ad3ec5ab8"
+    },
+    {
+      "original": "docs/phase035/after/390x844-measurements.json",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/390x844-measurements.json",
+      "baselineSha256": "3a3be50ab66910cd77205ce80ba13819226b48bfd64e32cd0480ab70cbbff461",
+      "currentPhaseSha256": "d19db2fd2ed28520a825fb356a07a049fc791ff152c000e489cab79b7f77cf6a"
+    },
+    {
+      "original": "docs/phase035/after/390x844-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/390x844-records.png",
+      "baselineSha256": "5e534b9c937f48ed787ba6dfec039280137cc4cec329e9511fb540fd82bb07eb",
+      "currentPhaseSha256": "4ad52567c204d84f5769151f886fbbd098ab3fa4f8ba04f3878141f528b3223d"
+    },
+    {
+      "original": "docs/phase035/after/640x360-font100-expanded.png",
+      "currentPhaseCopy": "docs/phase04/regression/phase035/after/640x360-font100-expanded.png",
+      "baselineSha256": "9c78833b1853388765d381ff2c823be67d6e06a4e1859654979bb21d47cfc663",
+      "currentPhaseSha256": "776dbb139fb6a9147f309e60c80a5da7c2121512c92461d8f7038c4643c6a63c"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/ui-optimization/after/1366x500-font100-home.png",
+      "baselineSha256": "42ec2b9d7c9746df8fcf3456dc47e55f4f4276eeba3e94f204f439f713dcd544",
+      "currentPhaseSha256": "f9c76d3b84ff0f1e448ab7c266f5a508b66fa1c83c789bd4615b9bf73aa357a3"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/ui-optimization/after/1366x500-font100-records.png",
+      "baselineSha256": "a8e5d37a3657770d2f0b9ac45721b66e230e112df3b8f619d407c4e01b25a179",
+      "currentPhaseSha256": "8ae74d19dd2e61c71eb178000aa10153eeb8477f519562df817d4466446fd7ec"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "currentPhaseCopy": "docs/phase04/regression/ui-optimization/after/1366x768-font150-home.png",
+      "baselineSha256": "70c9ca8c8667fd10ac622847371934c8d63b5d1a4c6052f14d3a8a49aaec94eb",
+      "currentPhaseSha256": "98b829b60c862f404f2e64e79d4dfd324424702c2190670bb52a372273d13003"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "currentPhaseCopy": "docs/phase04/regression/ui-optimization/after/1366x768-font150-records.png",
+      "baselineSha256": "66b76ba57e92d74475bec07f71bb931274ba59129500ac00a6efbea33e2ff792",
+      "currentPhaseSha256": "3dd15e079950e14ab91a41f9e6d3bfb12624f2f509cc9c46b569e684a6967239"
+    }
+  ]
+}

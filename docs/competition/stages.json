@@ -424,7 +424,8 @@
         "docs/phase04/manual-acceptance.md",
         "docs/phase04/scope-verification.json",
         "docs/phase04/regression-preservation.json",
-        "docs/phase035/human-feedback.md"
+        "docs/phase035/human-feedback.md",
+        "docs/competition/test-results/2026-10-20T05-11-18-943Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

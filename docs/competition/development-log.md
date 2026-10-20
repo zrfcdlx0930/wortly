@@ -96,7 +96,7 @@
 - [实际工作摘要](prompt-history/phase04-fsrs/work-summary.md)
 - [原始 Prompt](prompt-history/phase04-fsrs/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：62bf0b9。
+- 已关联提交：62bf0b9、be5e4d4。
 
 ## 本地归档事件
 
@@ -266,3 +266,5 @@
 - 2026-10-20T05:06:46.883Z · test_recorded · phase04-fsrs
 - 2026-10-20T05:09:26.345Z · followup_captured · phase04-fsrs
 - 2026-10-20T05:09:51.464Z · test_recorded · phase04-fsrs
+- 2026-10-20T05:10:45.183Z · git_commit · phase04-fsrs · be5e4d44ef7a8523aaee92c516d4d6cc233c6584
+- 2026-10-20T05:11:26.951Z · test_recorded · phase04-fsrs

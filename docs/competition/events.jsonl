@@ -164,3 +164,5 @@
 {"recordedAt":"2026-10-20T05:06:46.883Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"lint","exitCode":0}
 {"recordedAt":"2026-10-20T05:09:26.345Z","type":"followup_captured","stageId":"phase04-fsrs"}
 {"recordedAt":"2026-10-20T05:09:51.464Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-20T05:10:45.183Z","type":"git_commit","hash":"be5e4d44ef7a8523aaee92c516d4d6cc233c6584","stageId":"phase04-fsrs"}
+{"recordedAt":"2026-10-20T05:11:26.951Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"format","exitCode":0}
