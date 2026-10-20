@@ -17,13 +17,13 @@ import {
 import type { LexiconEntry } from '../lexicon/schema'
 
 // 仅内存中的发布态结构夹具；没有真实审核、没有写回词库或人工记录。
-export const publishedTestPool: LexiconEntry[] = previewEntries.map(
-  (entry, index) => ({
+export const publishedTestPool: LexiconEntry[] = previewEntries
+  .slice(0, 10)
+  .map((entry, index) => ({
     ...structuredClone(entry),
     id: `wl-${9001 + index}`,
     review: { status: 'published', pendingChecks: [] },
-  }),
-)
+  }))
 let eventSerial = 0
 function command(
   state: LearningState,

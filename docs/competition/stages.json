@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "04",
-  "currentStage": "phase04-fsrs",
+  "currentPhase": "05",
+  "currentStage": "phase05-lexicon",
   "stages": [
     {
       "id": "foundation",
@@ -426,6 +426,39 @@
         "docs/phase04/regression-preservation.json",
         "docs/phase035/human-feedback.md",
         "docs/competition/test-results/2026-10-20T05-11-18-943Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase05-lexicon",
+      "phase": "05",
+      "title": "80词扩充与审核发布",
+      "module": "词库内容/批量审核/许可核对/正式加载",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/domain/lexicon/",
+        "src/content/lexicon/",
+        "src/features/learning/catalog.ts",
+        "src/features/lexicon/",
+        "src/features/review/",
+        "src/pages/",
+        "scripts/",
+        "tests/",
+        "e2e/",
+        "docs/",
+        "public/",
+        "README.md",
+        "PRODUCT.md",
+        "package.json",
+        "src/domain/learning/engine.test.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase05-lexicon/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-20T05-24-58-266Z-unit.json",
+        "docs/competition/test-results/2026-10-20T05-26-51-707Z-lexicon.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

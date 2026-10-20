@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.1.1",
+  "contentVersion": "0.2.0",
   "entries": [
     {
       "id": "wl-0001",
       "lemma": "Apfel",
       "partOfSpeech": "noun",
-      "meaningsZh": ["苹果"],
+      "meaningsZh": [
+        "苹果"
+      ],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.1",
@@ -74,7 +76,9 @@
       "id": "wl-0002",
       "lemma": "Buch",
       "partOfSpeech": "noun",
-      "meaningsZh": ["书"],
+      "meaningsZh": [
+        "书"
+      ],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -142,7 +146,9 @@
       "id": "wl-0003",
       "lemma": "Haus",
       "partOfSpeech": "noun",
-      "meaningsZh": ["房子；住宅"],
+      "meaningsZh": [
+        "房子；住宅"
+      ],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -210,7 +216,9 @@
       "id": "wl-0004",
       "lemma": "Wasser",
       "partOfSpeech": "noun",
-      "meaningsZh": ["水"],
+      "meaningsZh": [
+        "水"
+      ],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.1",
@@ -280,7 +288,9 @@
       "id": "wl-0005",
       "lemma": "lernen",
       "partOfSpeech": "verb",
-      "meaningsZh": ["学习"],
+      "meaningsZh": [
+        "学习"
+      ],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -348,7 +358,9 @@
       "id": "wl-0006",
       "lemma": "gehen",
       "partOfSpeech": "verb",
-      "meaningsZh": ["去；走"],
+      "meaningsZh": [
+        "去；走"
+      ],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -416,7 +428,9 @@
       "id": "wl-0007",
       "lemma": "gut",
       "partOfSpeech": "adjective",
-      "meaningsZh": ["好的；不错的"],
+      "meaningsZh": [
+        "好的；不错的"
+      ],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -472,7 +486,9 @@
       "id": "wl-0008",
       "lemma": "klein",
       "partOfSpeech": "adjective",
-      "meaningsZh": ["小的"],
+      "meaningsZh": [
+        "小的"
+      ],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -528,7 +544,9 @@
       "id": "wl-0009",
       "lemma": "mit",
       "partOfSpeech": "preposition",
-      "meaningsZh": ["和……一起；用；乘坐"],
+      "meaningsZh": [
+        "和……一起；用；乘坐"
+      ],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -576,7 +594,9 @@
       "grammar": {
         "governs": {
           "state": "provided",
-          "value": ["dative"]
+          "value": [
+            "dative"
+          ]
         },
         "usage": {
           "state": "provided",
@@ -588,7 +608,9 @@
       "id": "wl-0010",
       "lemma": "in",
       "partOfSpeech": "preposition",
-      "meaningsZh": ["在……里面；到……里面"],
+      "meaningsZh": [
+        "在……里面；到……里面"
+      ],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -640,11 +662,4020 @@
       "grammar": {
         "governs": {
           "state": "provided",
-          "value": ["dative", "accusative"]
+          "value": [
+            "dative",
+            "accusative"
+          ]
         },
         "usage": {
           "state": "provided",
           "value": "空间位置（在哪里）常配第三格；进入某个空间的目标方向（到哪里）常配第四格。不能简单把所有移动动作都等同第四格，其他用法需结合语境。"
+        }
+      }
+    },
+    {
+      "id": "wl-0011",
+      "lemma": "Name",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "名字"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Name ist Lin.",
+          "zh": "我的名字是林。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Namen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "聚焦姓名；复数Namen。单数其他格的词尾另行核对，不套用所有阳性名词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0012",
+      "lemma": "heißen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "名叫"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich heiße Mei.",
+          "zh": "我叫梅。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "heißen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "heiße",
+            "du": "heißt",
+            "erSieEs": "heißt",
+            "wir": "heißen",
+            "ihr": "heißt",
+            "sieSie": "heißen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "介绍姓名；du heißt没有额外的s。"
+        }
+      }
+    },
+    {
+      "id": "wl-0013",
+      "lemma": "kommen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "来"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich komme aus China.",
+          "zh": "我来自中国。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "kommen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "komme",
+            "du": "kommst",
+            "erSieEs": "kommt",
+            "wir": "kommen",
+            "ihr": "kommt",
+            "sieSie": "kommen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "来自某地可用kommen aus；此处aus说明来源。"
+        }
+      }
+    },
+    {
+      "id": "wl-0014",
+      "lemma": "wohnen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "居住"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir wohnen in Berlin.",
+          "zh": "我们住在柏林。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "wohnen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "wohne",
+            "du": "wohnst",
+            "erSieEs": "wohnt",
+            "wir": "wohnen",
+            "ihr": "wohnt",
+            "sieSie": "wohnen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "说明居住地；城市名可接在in后。"
+        }
+      }
+    },
+    {
+      "id": "wl-0015",
+      "lemma": "sprechen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "说（某种语言）"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich spreche Deutsch.",
+          "zh": "我说德语。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "sprechen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "spreche",
+            "du": "sprichst",
+            "erSieEs": "spricht",
+            "wir": "sprechen",
+            "ihr": "sprecht",
+            "sieSie": "sprechen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本词du/er的现在时词干e变i，不推广到所有动词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0016",
+      "lemma": "sein",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "是；处于"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich bin heute hier.",
+          "zh": "我今天在这里。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "sein",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "bin",
+            "du": "bist",
+            "erSieEs": "ist",
+            "wir": "sind",
+            "ihr": "seid",
+            "sieSie": "sind"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本词现在时不规则；本例表示所在位置，不讲复合时态。"
+        }
+      }
+    },
+    {
+      "id": "wl-0017",
+      "lemma": "haben",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "有"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich habe eine Frage.",
+          "zh": "我有一个问题。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "haben",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "habe",
+            "du": "hast",
+            "erSieEs": "hat",
+            "wir": "haben",
+            "ihr": "habt",
+            "sieSie": "haben"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "表示拥有时宾语用第四格；注意du hast和er hat。"
+        }
+      }
+    },
+    {
+      "id": "wl-0018",
+      "lemma": "freundlich",
+      "partOfSpeech": "adjective",
+      "meaningsZh": [
+        "友好的"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Frau ist freundlich.",
+          "zh": "这位女士很友好。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例在ist后作表语，不需要定语词尾。"
+        }
+      }
+    },
+    {
+      "id": "wl-0019",
+      "lemma": "neu",
+      "partOfSpeech": "adjective",
+      "meaningsZh": [
+        "新的"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Handy ist neu.",
+          "zh": "我的手机是新的。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例为表语；修饰名词时的词尾需另学。"
+        }
+      }
+    },
+    {
+      "id": "wl-0020",
+      "lemma": "aus",
+      "partOfSpeech": "preposition",
+      "meaningsZh": [
+        "从……来（来源）"
+      ],
+      "cefr": "A1",
+      "themeId": "greetings",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Sie kommt aus der Schweiz.",
+          "zh": "她来自瑞士。"
+        }
+      ],
+      "grammar": {
+        "governs": {
+          "state": "provided",
+          "value": [
+            "dative"
+          ]
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本例说明来源，支配第三格；die Schweiz在aus后为der Schweiz。并非所有国家名都带冠词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0021",
+      "lemma": "Brot",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "面包"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich kaufe ein Brot.",
+          "zh": "我买一条面包。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Brote"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "这里指一整条面包，可数时复数Brote；表示面包这种食物时通常不用复数。"
+        }
+      }
+    },
+    {
+      "id": "wl-0022",
+      "lemma": "Milch",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "奶；牛奶"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Milch ist kalt.",
+          "zh": "牛奶是凉的。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "candidate": "Milche / Milchen（专业语境）",
+          "reason": "日常饮用奶通常不用复数，专业义项与两种候选词形需人工核实。"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "仅讨论日常饮用奶；特殊复数不作为A1客观题答案。"
+        }
+      }
+    },
+    {
+      "id": "wl-0023",
+      "lemma": "Kaffee",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "咖啡"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich trinke einen Kaffee.",
+          "zh": "我喝一杯咖啡。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Kaffees"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本例为一杯咖啡；Kaffees可用于多杯或种类，饮料物质义通常不用复数。"
+        }
+      }
+    },
+    {
+      "id": "wl-0024",
+      "lemma": "Tee",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "茶"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich möchte einen Tee.",
+          "zh": "我想要一杯茶。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Tees"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本例指一杯茶；Tees可指多种茶，物质义不机械计数。"
+        }
+      }
+    },
+    {
+      "id": "wl-0025",
+      "lemma": "essen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "吃"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir essen heute Reis.",
+          "zh": "我们今天吃米饭。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "essen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "esse",
+            "du": "isst",
+            "erSieEs": "isst",
+            "wir": "essen",
+            "ihr": "esst",
+            "sieSie": "essen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "du/er形式为isst，ihr为esst；宾语可用第四格。"
+        }
+      }
+    },
+    {
+      "id": "wl-0026",
+      "lemma": "trinken",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "喝"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich trinke gern Wasser.",
+          "zh": "我喜欢喝水。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "trinken",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "trinke",
+            "du": "trinkst",
+            "erSieEs": "trinkt",
+            "wir": "trinken",
+            "ihr": "trinkt",
+            "sieSie": "trinken"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "饮品作宾语；gern表示喜欢做这个动作。"
+        }
+      }
+    },
+    {
+      "id": "wl-0027",
+      "lemma": "Banane",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "香蕉"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Banane ist gelb.",
+          "zh": "香蕉是黄色的。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Bananen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "记住die Banane和复数Bananen。"
+        }
+      }
+    },
+    {
+      "id": "wl-0028",
+      "lemma": "Ei",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "蛋；鸡蛋"
+      ],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich esse ein Ei.",
+          "zh": "我吃一个鸡蛋。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Eier"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Eier；本词不能按单数直接加s。"
+        }
+      }
+    },
+    {
+      "id": "wl-0029",
+      "lemma": "Mutter",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "母亲；妈妈"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Meine Mutter heißt Li.",
+          "zh": "我的妈妈姓李。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Mütter"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Mütter有变音；本例Li为姓名标记，中文按语境译作姓李。"
+        }
+      }
+    },
+    {
+      "id": "wl-0030",
+      "lemma": "Vater",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "父亲；爸爸"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Vater kocht heute.",
+          "zh": "我的爸爸今天做饭。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Väter"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Väter有变音；不据此推导其他名词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0031",
+      "lemma": "Kind",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "孩子"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das Kind spielt hier.",
+          "zh": "孩子在这里玩。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Kinder"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "语法性别为中性，不表示孩子的自然性别。"
+        }
+      }
+    },
+    {
+      "id": "wl-0032",
+      "lemma": "Bruder",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "兄弟；哥哥或弟弟"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Bruder wohnt in Bonn.",
+          "zh": "我的兄弟住在波恩。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Brüder"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "德语本词不区分哥哥和弟弟；复数Brüder。"
+        }
+      }
+    },
+    {
+      "id": "wl-0033",
+      "lemma": "Schwester",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "姐妹；姐姐或妹妹"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Meine Schwester lernt Deutsch.",
+          "zh": "我的姐妹在学德语。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Schwestern"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本词不区分姐姐和妹妹；复数Schwestern。"
+        }
+      }
+    },
+    {
+      "id": "wl-0034",
+      "lemma": "Freund",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "朋友（男性）"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Freund kommt morgen.",
+          "zh": "我的男性朋友明天来。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Freunde"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "也可能指男朋友，需看语境；本候选采用普通朋友义。"
+        }
+      }
+    },
+    {
+      "id": "wl-0035",
+      "lemma": "Freundin",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "朋友（女性）"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Meine Freundin heißt Anna.",
+          "zh": "我的女性朋友叫安娜。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Freundinnen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "也可能指女朋友；复数Freundinnen有双n。"
+        }
+      }
+    },
+    {
+      "id": "wl-0036",
+      "lemma": "Familie",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "家庭；家人"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Meine Familie wohnt hier.",
+          "zh": "我的家人住在这里。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Familien"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "Familie语法上为单数，本例动词用wohnt。"
+        }
+      }
+    },
+    {
+      "id": "wl-0037",
+      "lemma": "Mann",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "男人；成年男性"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Mann liest ein Buch.",
+          "zh": "那个男人在读书。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Männer"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "也可表示丈夫；本例采用成年男性义，复数Männer。"
+        }
+      }
+    },
+    {
+      "id": "wl-0038",
+      "lemma": "Frau",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "女人；女士"
+      ],
+      "cefr": "A1",
+      "themeId": "family",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Frau trinkt Tee.",
+          "zh": "那位女士在喝茶。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Frauen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "也可表示妻子或称呼；本例采用女士义。"
+        }
+      }
+    },
+    {
+      "id": "wl-0039",
+      "lemma": "Tisch",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "桌子"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Tisch ist klein.",
+          "zh": "桌子很小。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Tische"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Tische；本例只描述大小。"
+        }
+      }
+    },
+    {
+      "id": "wl-0040",
+      "lemma": "Stuhl",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "椅子"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Stuhl steht hier.",
+          "zh": "椅子在这里。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Stühle"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Stühle有变音；steht在这里描述放置位置。"
+        }
+      }
+    },
+    {
+      "id": "wl-0041",
+      "lemma": "Zimmer",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "房间"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Zimmer ist hell.",
+          "zh": "我的房间很明亮。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Zimmer"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数与单数词形相同，冠词可帮助区分。"
+        }
+      }
+    },
+    {
+      "id": "wl-0042",
+      "lemma": "Tür",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "门"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Tür ist offen.",
+          "zh": "门开着。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Türen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Türen；本例offen表示敞开状态。"
+        }
+      }
+    },
+    {
+      "id": "wl-0043",
+      "lemma": "Fenster",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "窗户"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das Fenster ist groß.",
+          "zh": "窗户很大。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Fenster"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数与单数词形相同，复数冠词为die。"
+        }
+      }
+    },
+    {
+      "id": "wl-0044",
+      "lemma": "Bett",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "床"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Bett ist neu.",
+          "zh": "我的床是新的。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Betten"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Betten；不要省略双t。"
+        }
+      }
+    },
+    {
+      "id": "wl-0045",
+      "lemma": "Lampe",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "灯"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Lampe ist weiß.",
+          "zh": "灯是白色的。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Lampen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "记住die Lampe和复数Lampen。"
+        }
+      }
+    },
+    {
+      "id": "wl-0046",
+      "lemma": "Küche",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "厨房"
+      ],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Küche ist klein.",
+          "zh": "厨房很小。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Küchen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本例只取房间义，不扩展菜系等其他含义。"
+        }
+      }
+    },
+    {
+      "id": "wl-0047",
+      "lemma": "Bahnhof",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "火车站"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Bahnhof ist hier.",
+          "zh": "火车站在这里。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Bahnhöfe"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Bahnhöfe有变音；本例不讲介词搭配。"
+        }
+      }
+    },
+    {
+      "id": "wl-0048",
+      "lemma": "Bus",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "公共汽车"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Bus kommt jetzt.",
+          "zh": "公交车现在来了。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Busse"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Busse有双s；不是英语buses。"
+        }
+      }
+    },
+    {
+      "id": "wl-0049",
+      "lemma": "Zug",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "火车"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Zug kommt morgen.",
+          "zh": "火车明天来。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Züge"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本候选只取铁路交通工具义；复数Züge。"
+        }
+      }
+    },
+    {
+      "id": "wl-0050",
+      "lemma": "Straße",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "街道"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Straße ist lang.",
+          "zh": "这条街很长。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Straßen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本候选使用德国标准拼写ß，复数Straßen。"
+        }
+      }
+    },
+    {
+      "id": "wl-0051",
+      "lemma": "Auto",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "汽车"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Auto ist blau.",
+          "zh": "我的汽车是蓝色的。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Autos"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本词复数Autos加s，不推广到所有中性名词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0052",
+      "lemma": "links",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "在左边；向左"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Bahnhof ist links.",
+          "zh": "火车站在左边。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例为方位副词，不与表示政治立场的形容词义混淆。"
+        }
+      }
+    },
+    {
+      "id": "wl-0053",
+      "lemma": "rechts",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "在右边；向右"
+      ],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Schule ist rechts.",
+          "zh": "学校在右边。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例为方位副词；不把方向自动当作介词格规则。"
+        }
+      }
+    },
+    {
+      "id": "wl-0054",
+      "lemma": "Tag",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "天；日"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Heute ist ein guter Tag.",
+          "zh": "今天是个好日子。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Tage"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Tage；本例guter是名词前的形容词形式。"
+        }
+      }
+    },
+    {
+      "id": "wl-0055",
+      "lemma": "Woche",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "星期；周"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Eine Woche hat sieben Tage.",
+          "zh": "一个星期有七天。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Wochen"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本例一周为单数，动词为hat。"
+        }
+      }
+    },
+    {
+      "id": "wl-0056",
+      "lemma": "Monat",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "月（时间单位）"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ein Jahr hat zwölf Monate.",
+          "zh": "一年有十二个月。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Monate"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本词是月份时间单位，区别于月亮Mond。"
+        }
+      }
+    },
+    {
+      "id": "wl-0057",
+      "lemma": "Jahr",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "年"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das Jahr hat zwölf Monate.",
+          "zh": "一年有十二个月。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Jahre"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数Jahre；本例表示时间单位。"
+        }
+      }
+    },
+    {
+      "id": "wl-0058",
+      "lemma": "Uhr",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "钟；表"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Meine Uhr ist neu.",
+          "zh": "我的表是新的。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Uhren"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "物件义复数Uhren；报时如acht Uhr时Uhr不按数词改为Uhren。"
+        }
+      }
+    },
+    {
+      "id": "wl-0059",
+      "lemma": "heute",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "今天"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Heute lerne ich Deutsch.",
+          "zh": "我今天学德语。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "时间词放句首时，陈述句动词仍在第二位。"
+        }
+      }
+    },
+    {
+      "id": "wl-0060",
+      "lemma": "morgen",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "明天"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Morgen kommt mein Bruder.",
+          "zh": "我的兄弟明天来。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "小写morgen表示明天，区别于名词der Morgen（早晨）。"
+        }
+      }
+    },
+    {
+      "id": "wl-0061",
+      "lemma": "jetzt",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "现在"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich lerne jetzt.",
+          "zh": "我现在学习。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例为时间副词，不带名词冠词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0062",
+      "lemma": "früh",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "早；较早地"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich komme früh.",
+          "zh": "我很早来。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例为副词用法；不与名词Frühstück混淆。"
+        }
+      }
+    },
+    {
+      "id": "wl-0063",
+      "lemma": "spät",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "晚；较晚地"
+      ],
+      "cefr": "A1",
+      "themeId": "time",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Bus kommt spät.",
+          "zh": "公交车来得晚。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例修饰动作，不展示形容词定语词尾。"
+        }
+      }
+    },
+    {
+      "id": "wl-0064",
+      "lemma": "arbeiten",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "工作"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich arbeite heute.",
+          "zh": "我今天工作。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "arbeiten",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "arbeite",
+            "du": "arbeitest",
+            "erSieEs": "arbeitet",
+            "wir": "arbeiten",
+            "ihr": "arbeitet",
+            "sieSie": "arbeiten"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本词du/ihr等形式保留e：arbeitest、arbeitet。"
+        }
+      }
+    },
+    {
+      "id": "wl-0065",
+      "lemma": "machen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "做"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich mache meine Hausaufgaben.",
+          "zh": "我做家庭作业。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "machen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "mache",
+            "du": "machst",
+            "erSieEs": "macht",
+            "wir": "machen",
+            "ihr": "macht",
+            "sieSie": "machen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本候选聚焦做某事的基本用法；Hausaufgaben为复数。"
+        }
+      }
+    },
+    {
+      "id": "wl-0066",
+      "lemma": "kaufen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "买"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir kaufen ein Buch.",
+          "zh": "我们买一本书。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "kaufen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "kaufe",
+            "du": "kaufst",
+            "erSieEs": "kauft",
+            "wir": "kaufen",
+            "ihr": "kauft",
+            "sieSie": "kaufen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "购买的东西作第四格宾语。"
+        }
+      }
+    },
+    {
+      "id": "wl-0067",
+      "lemma": "brauchen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "需要"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich brauche einen Stift.",
+          "zh": "我需要一支笔。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "brauchen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "brauche",
+            "du": "brauchst",
+            "erSieEs": "braucht",
+            "wir": "brauchen",
+            "ihr": "braucht",
+            "sieSie": "brauchen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本例是brauchen加名词第四格，不扩展否定不定式结构。"
+        }
+      }
+    },
+    {
+      "id": "wl-0068",
+      "lemma": "schreiben",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "写"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Sie schreibt eine E-Mail.",
+          "zh": "她写一封电子邮件。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "schreiben",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "schreibe",
+            "du": "schreibst",
+            "erSieEs": "schreibt",
+            "wir": "schreiben",
+            "ihr": "schreibt",
+            "sieSie": "schreiben"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本词现在时保持schreib-；其他时态不在基础卡内。"
+        }
+      }
+    },
+    {
+      "id": "wl-0069",
+      "lemma": "lesen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "读；阅读"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich lese ein Buch.",
+          "zh": "我读一本书。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "lesen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "lese",
+            "du": "liest",
+            "erSieEs": "liest",
+            "wir": "lesen",
+            "ihr": "lest",
+            "sieSie": "lesen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本词du/er为liest，ihr为lest；不机械套用词尾。"
+        }
+      }
+    },
+    {
+      "id": "wl-0070",
+      "lemma": "fragen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "问；询问"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich frage den Lehrer.",
+          "zh": "我问那位男老师。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "fragen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "frage",
+            "du": "fragst",
+            "erSieEs": "fragt",
+            "wir": "fragen",
+            "ihr": "fragt",
+            "sieSie": "fragen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "问某人可用fragen加第四格；den Lehrer为第四格。"
+        }
+      }
+    },
+    {
+      "id": "wl-0071",
+      "lemma": "antworten",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "回答"
+      ],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich antworte dem Lehrer.",
+          "zh": "我回答那位男老师。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "antworten",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "antworte",
+            "du": "antwortest",
+            "erSieEs": "antwortet",
+            "wir": "antworten",
+            "ihr": "antwortet",
+            "sieSie": "antworten"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "回答某人可用antworten加第三格；区别于fragen的格。"
+        }
+      }
+    },
+    {
+      "id": "wl-0072",
+      "lemma": "spielen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "玩；进行（游戏或运动）"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir spielen Fußball.",
+          "zh": "我们踢足球。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "spielen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "spiele",
+            "du": "spielst",
+            "erSieEs": "spielt",
+            "wir": "spielen",
+            "ihr": "spielt",
+            "sieSie": "spielen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本例球类运动名不带冠词，不能套用到所有spielen搭配。"
+        }
+      }
+    },
+    {
+      "id": "wl-0073",
+      "lemma": "hören",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "听"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich höre Musik.",
+          "zh": "我听音乐。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "hören",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "höre",
+            "du": "hörst",
+            "erSieEs": "hört",
+            "wir": "hören",
+            "ihr": "hört",
+            "sieSie": "hören"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "听的内容作第四格宾语；本例Musik为物质/活动义。"
+        }
+      }
+    },
+    {
+      "id": "wl-0074",
+      "lemma": "sehen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "看见；看"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir sehen einen Film.",
+          "zh": "我们看一部电影。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "sehen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "sehe",
+            "du": "siehst",
+            "erSieEs": "sieht",
+            "wir": "sehen",
+            "ihr": "seht",
+            "sieSie": "sehen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本词du为siehst、er为sieht、ihr为seht。"
+        }
+      }
+    },
+    {
+      "id": "wl-0075",
+      "lemma": "schwimmen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "游泳"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich schwimme gern.",
+          "zh": "我喜欢游泳。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "schwimmen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "schwimme",
+            "du": "schwimmst",
+            "erSieEs": "schwimmt",
+            "wir": "schwimmen",
+            "ihr": "schwimmt",
+            "sieSie": "schwimmen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "此处不及物，gern说明喜欢做此事；不涉及完成时助动词选择。"
+        }
+      }
+    },
+    {
+      "id": "wl-0076",
+      "lemma": "kochen",
+      "partOfSpeech": "verb",
+      "meaningsZh": [
+        "做饭；烹饪"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Vater kocht gern.",
+          "zh": "我的爸爸喜欢做饭。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "kochen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "koche",
+            "du": "kochst",
+            "erSieEs": "kocht",
+            "wir": "kochen",
+            "ihr": "kocht",
+            "sieSie": "kochen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本例可不带宾语；不扩展沸腾义。"
+        }
+      }
+    },
+    {
+      "id": "wl-0077",
+      "lemma": "Musik",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "音乐"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Die Musik ist schön.",
+          "zh": "音乐很好听。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "candidate": "Musiken（特定义项）",
+          "reason": "日常音乐义通常不用复数；少见复数的义项与初学者展示范围待核实。"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本候选只讨论一般音乐，不将特殊复数当作常用形式。"
+        }
+      }
+    },
+    {
+      "id": "wl-0078",
+      "lemma": "Sport",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "体育运动"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich mache gern Sport.",
+          "zh": "我喜欢运动。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "reason": "一般体育活动义通常不用复数；特殊用法需人工确认，不自行造复数。"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "做运动用Sport machen；本例不用冠词。"
+        }
+      }
+    },
+    {
+      "id": "wl-0079",
+      "lemma": "Film",
+      "partOfSpeech": "noun",
+      "meaningsZh": [
+        "电影"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Film ist gut.",
+          "zh": "这部电影很好。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Filme"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本候选只取电影义，复数Filme。"
+        }
+      }
+    },
+    {
+      "id": "wl-0080",
+      "lemma": "gern",
+      "partOfSpeech": "adverb",
+      "meaningsZh": [
+        "乐意地；喜欢（做某事）"
+      ],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-20T05:24:14.230Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1目标义项、中文释义及例句译文需人工语言核验",
+          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich spiele gern Fußball.",
+          "zh": "我喜欢踢足球。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例gern修饰动词，表达喜欢做某事；gerne为常见变体，待人工核对展示范围。"
         }
       }
     }

@@ -96,7 +96,15 @@
 - [实际工作摘要](prompt-history/phase04-fsrs/work-summary.md)
 - [原始 Prompt](prompt-history/phase04-fsrs/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：62bf0b9、be5e4d4。
+- 已关联提交：62bf0b9、be5e4d4、0953aab。
+
+## phase05-lexicon · 80词扩充与审核发布
+
+- 阶段：05；模块：词库内容/批量审核/许可核对/正式加载。
+- [实际工作摘要](prompt-history/phase05-lexicon/work-summary.md)
+- [原始 Prompt](prompt-history/phase05-lexicon/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -268,3 +276,7 @@
 - 2026-10-20T05:09:51.464Z · test_recorded · phase04-fsrs
 - 2026-10-20T05:10:45.183Z · git_commit · phase04-fsrs · be5e4d44ef7a8523aaee92c516d4d6cc233c6584
 - 2026-10-20T05:11:26.951Z · test_recorded · phase04-fsrs
+- 2026-10-20T05:21:37.487Z · stage_started · phase05-lexicon
+- 2026-10-20T05:22:58.382Z · visible_messages_captured · phase05-lexicon
+- 2026-10-20T05:25:31.535Z · test_recorded · phase05-lexicon
+- 2026-10-20T05:26:53.888Z · test_recorded · phase05-lexicon

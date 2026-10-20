@@ -166,3 +166,7 @@
 {"recordedAt":"2026-10-20T05:09:51.464Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-20T05:10:45.183Z","type":"git_commit","hash":"be5e4d44ef7a8523aaee92c516d4d6cc233c6584","stageId":"phase04-fsrs"}
 {"recordedAt":"2026-10-20T05:11:26.951Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-20T05:21:37.487Z","type":"stage_started","stageId":"phase05-lexicon","startHead":"0953aab76b41f971c9568ce13df1229a6e6c62b6"}
+{"recordedAt":"2026-10-20T05:22:58.382Z","type":"visible_messages_captured","stageId":"phase05-lexicon"}
+{"recordedAt":"2026-10-20T05:25:31.535Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":1}
+{"recordedAt":"2026-10-20T05:26:53.888Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"lexicon","exitCode":0}

@@ -1,6 +1,7 @@
 import { readFileSync, realpathSync, statSync } from 'node:fs'
 import path from 'node:path'
 import { validateLexicon } from '../src/domain/lexicon/schema.ts'
+import { collectionProblems } from '../src/domain/lexicon/quality.ts'
 
 // 只读项目内显式 JSON，不导入外部脚本，也不写回候选内容或审核状态。
 try {
@@ -28,6 +29,10 @@ try {
     )
     process.exitCode = 1
   } else {
+    const collectionErrors = args.length
+      ? []
+      : collectionProblems(result.entries)
+    if (collectionErrors.length) throw new Error(collectionErrors.join('；'))
     // 审核与许可必须引用项目内实际文件，目录和空链接不能冒充证据。
     const evidenceRefs = [
       ...registry.records.map((record) => record.evidenceRef),

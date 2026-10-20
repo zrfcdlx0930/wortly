@@ -10,11 +10,13 @@ import type {
 import { ensureMemoryCards } from '../src/domain/review/state'
 
 // 仅供自动测试的独立内存数据；发布态副本没有写入正式词库或审批登记。
-export const publishedReviewFixtures = previewEntries.map((entry, index) => ({
-  ...structuredClone(entry),
-  id: `wl-${9101 + index}`,
-  review: { status: 'published' as const, pendingChecks: [] },
-}))
+export const publishedReviewFixtures = previewEntries
+  .slice(0, 10)
+  .map((entry, index) => ({
+    ...structuredClone(entry),
+    id: `wl-${9101 + index}`,
+    review: { status: 'published' as const, pendingChecks: [] },
+  }))
 export const testNow = new Date('2026-10-20T10:00:00Z')
 let serial = 0
 export function reviewFixture(scope: LearningScope = 'demo', count = 3) {

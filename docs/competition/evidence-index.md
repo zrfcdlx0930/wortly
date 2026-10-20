@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：04；当前归档任务：phase04-fsrs。
+当前阶段：05；当前归档任务：phase05-lexicon。
 
-索引覆盖的内容提交：be5e4d44ef7a8523aaee92c516d4d6cc233c6584。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：0953aab76b41f971c9568ce13df1229a6e6c62b6。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -29,6 +29,7 @@
 - **阶段03人工验收反馈与10词最终审核清单**： [Prompt](prompt-history/phase03-acceptance-review-checklist/original-prompt.txt) · [工作摘要](prompt-history/phase03-acceptance-review-checklist/work-summary.md) · [可见消息](prompt-history/phase03-acceptance-review-checklist/visible-messages-2026-10-19T12-38-38-795Z.md) · 待手动导出
 - **全站学习体验与视觉精修**： [Prompt](prompt-history/phase035-experience/original-prompt.txt) · [工作摘要](prompt-history/phase035-experience/work-summary.md) · [可见消息](prompt-history/phase035-experience/visible-messages-2026-10-19T15-51-00-704Z.md) · 待手动导出
 - **FSRS间隔复习与分维度强化**： [Prompt](prompt-history/phase04-fsrs/original-prompt.txt) · [工作摘要](prompt-history/phase04-fsrs/work-summary.md) · [可见消息](prompt-history/phase04-fsrs/visible-messages-2026-10-20T00-23-57-831Z.md) · 待手动导出
+- **80词扩充与审核发布**： [Prompt](prompt-history/phase05-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase05-lexicon/work-summary.md) · [可见消息](prompt-history/phase05-lexicon/visible-messages-2026-10-20T05-22-58-372Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -156,6 +157,8 @@
 - [lint](test-results/2026-10-20T05-06-31-762Z-lint.json)：退出码 0，2026-10-20T05:06:31.762Z，15103ms；[原始输出](test-results/2026-10-20T05-06-31-762Z-lint.log)
 - [format](test-results/2026-10-20T05-09-42-847Z-format.json)：退出码 0，2026-10-20T05:09:42.847Z，8602ms；[原始输出](test-results/2026-10-20T05-09-42-847Z-format.log)
 - [format](test-results/2026-10-20T05-11-18-943Z-format.json)：退出码 0，2026-10-20T05:11:18.943Z，7996ms；[原始输出](test-results/2026-10-20T05-11-18-943Z-format.log)
+- [unit](test-results/2026-10-20T05-24-58-266Z-unit.json)：退出码 1，2026-10-20T05:24:58.266Z，33260ms；[原始输出](test-results/2026-10-20T05-24-58-266Z-unit.log)
+- [lexicon](test-results/2026-10-20T05-26-51-707Z-lexicon.json)：退出码 0，2026-10-20T05:26:51.707Z，2170ms；[原始输出](test-results/2026-10-20T05-26-51-707Z-lexicon.log)
 
 ## 快速入口
 

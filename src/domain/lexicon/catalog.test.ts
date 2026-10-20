@@ -8,11 +8,13 @@ import {
   publishedLexicon,
 } from './catalog'
 import { themeIds, themes } from '../themes'
+import { collectionProblems } from './quality'
 
-describe('阶段02真实候选集合', () => {
-  it('恰好10条A1候选且全为AI草稿，正式集合为空', () => {
+describe('阶段05真实候选集合', () => {
+  it('恰好80条A1候选且全为AI草稿，正式集合为空', () => {
     expect(catalog.ok).toBe(true)
-    expect(previewEntries).toHaveLength(10)
+    expect(previewEntries).toHaveLength(80)
+    expect(collectionProblems(previewEntries)).toEqual([])
     expect(
       previewEntries.every(
         (entry) => entry.cefr === 'A1' && entry.review.status === 'draft',
@@ -20,24 +22,37 @@ describe('阶段02真实候选集合', () => {
     ).toBe(true)
     expect(publishedLexicon).toEqual([])
     expect(new Set(previewEntries.map((entry) => entry.partOfSpeech))).toEqual(
-      new Set(['noun', 'verb', 'adjective', 'preposition']),
+      new Set(['noun', 'verb', 'adjective', 'preposition', 'adverb']),
     )
   })
-  it('稳定8主题，真实筛选和数量一致，空主题保持空', () => {
+  it('稳定8主题，每主题10词，真实筛选和数量一致', () => {
     expect(themes.map((theme) => theme.id)).toEqual([...themeIds])
-    expect(entriesForTheme('food').map((entry) => entry.lemma)).toEqual([
-      'Apfel',
-      'Wasser',
-    ])
-    expect(countsForTheme('food')).toEqual({ candidates: 2, published: 0 })
-    expect(countsForTheme('family')).toEqual({ candidates: 0, published: 0 })
+    expect(
+      entriesForTheme('food')
+        .slice(0, 2)
+        .map((entry) => entry.lemma),
+    ).toEqual(['Apfel', 'Wasser'])
+    for (const id of themeIds)
+      expect(countsForTheme(id)).toEqual({ candidates: 10, published: 0 })
     expect(
       themeIds.reduce((sum, id) => sum + countsForTheme(id).candidates, 0),
-    ).toBe(10)
+    ).toBe(80)
   })
   it('按ID读取，未知ID返回未找到而非猜测替代', () => {
     expect(findEntry('wl-0005')?.lemma).toBe('lernen')
     expect(findEntry('unknown')).toBeUndefined()
+  })
+  it('数量、主题缺口和非A1标签分别报告', () => {
+    expect(collectionProblems(previewEntries.slice(1)).join(' ')).toContain(
+      '总量',
+    )
+    expect(
+      collectionProblems(
+        previewEntries.map((entry, index) =>
+          index ? entry : { ...entry, themeId: 'family', cefr: 'A2' },
+        ),
+      ).join(' '),
+    ).toContain('A1')
   })
   it('初审修订只改变指定译文和展示，Wasser原始待核复数保留', () => {
     expect(findEntry('wl-0001')?.examples[0]?.zh).toBe('苹果在桌子上。')
