@@ -37,6 +37,7 @@ export function LearningProvider({
     [injectedPool, scope],
   )
   const [data, setData] = useState(() => emptyLearningState(scope))
+  const [wallNow, setWallNow] = useState(() => clock())
   const [ready, setReady] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -52,11 +53,12 @@ export function LearningProvider({
   const reload = useCallback(
     () =>
       repository
-        .load()
+        .load(pool)
         .then((loaded) => {
           assertSessionCatalog(loaded, pool)
           if (mounted.current) {
             accept(loaded)
+            setWallNow(clock())
             setError(null)
           }
         })
@@ -69,7 +71,7 @@ export function LearningProvider({
         .finally(() => {
           if (mounted.current) setReady(true)
         }),
-    [repository, pool, accept],
+    [repository, pool, accept, clock],
   )
   useEffect(() => {
     mounted.current = true
@@ -77,6 +79,7 @@ export function LearningProvider({
     const onFocus = () => {
       void reload()
     }
+    const timer = window.setInterval(() => setWallNow(clock()), 15000)
     window.addEventListener('focus', onFocus)
     // 通道只通知重新读取本机数据库，不发送学习内容；不支持时仍可刷新或聚焦恢复。
     try {
@@ -89,11 +92,12 @@ export function LearningProvider({
     }
     return () => {
       mounted.current = false
+      window.clearInterval(timer)
       window.removeEventListener('focus', onFocus)
       channel.current?.close()
       channel.current = null
     }
-  }, [reload, scope])
+  }, [reload, scope, clock])
   const send = useCallback(
     async (intent: LearningIntent) => {
       // 同一事件循环内即刻锁定；数据库的唯一事件/版本校验仍是最终防线。
@@ -102,11 +106,19 @@ export function LearningProvider({
       setBusy(true)
       setMessage(null)
       try {
-        const time = clock()
-        const session = data.session
-        const stepBound = ['flip', 'quiz', 'answer', 'next'].includes(
-          intent.type,
-        )
+        const observed = clock()
+        const time = new Date(observed.getTime() + data.demoOffsetMs)
+        const reviewAction = intent.type.startsWith('review-')
+        const reinforceAction = intent.type.startsWith('reinforcement-')
+        const session = reviewAction
+          ? data.reviewSession
+          : reinforceAction
+            ? data.reinforcementSession
+            : data.session
+        const stepBound =
+          reviewAction ||
+          reinforceAction ||
+          ['flip', 'quiz', 'answer', 'next'].includes(intent.type)
         const id =
           stepBound && session
             ? `${scope}:${session.id}:${session.sequence}:${intent.type}`
@@ -117,14 +129,25 @@ export function LearningProvider({
           scope,
           expectedRevision: data.revision,
           at: time.toISOString(),
+          observedAt: observed.toISOString(),
+          offsetMinutes: time.getTimezoneOffset(),
           day: localDay(time),
-          ...(intent.type === 'start'
+          ...(['start', 'start-review', 'start-reinforcement'].includes(
+            intent.type,
+          )
             ? { sessionId: `${scope}-session-${crypto.randomUUID()}` }
+            : {}),
+          ...((reviewAction || reinforceAction) && session
+            ? { sessionId: session.id, sequence: session.sequence }
+            : {}),
+          ...(intent.type === 'review-rate' && data.reviewSession
+            ? { wordId: data.reviewSession.wordIds[data.reviewSession.index] }
             : {}),
         } as LearningCommand
         const result = await repository.execute(command, pool)
         if (mounted.current) {
           accept(result.state)
+          setWallNow(clock())
           if (result.status === 'conflict')
             setMessage('其他页面已更新此步骤，已载入最新进度，请继续当前步骤。')
           if (result.status === 'applied') {
@@ -150,12 +173,22 @@ export function LearningProvider({
     },
     [ready, error, data, scope, clock, repository, pool, accept],
   )
+  const now = useMemo(
+    () => new Date(wallNow.getTime() + data.demoOffsetMs),
+    [wallNow, data.demoOffsetMs],
+  )
+  const clockWarning =
+    data.clockCheckpoint && now.getTime() < Date.parse(data.clockCheckpoint)
+      ? '本机时间早于已保存记录。请校准系统时间后继续，原进度未改动。'
+      : null
   const value = useMemo(
     () => ({
       scope,
       data,
       pool,
-      day: localDay(clock()),
+      day: localDay(now),
+      now,
+      clockWarning,
       ready,
       busy,
       error,
@@ -163,7 +196,19 @@ export function LearningProvider({
       send,
       reload,
     }),
-    [scope, data, pool, clock, ready, busy, error, message, send, reload],
+    [
+      scope,
+      data,
+      pool,
+      now,
+      clockWarning,
+      ready,
+      busy,
+      error,
+      message,
+      send,
+      reload,
+    ],
   )
   return (
     <LearningContext.Provider value={value}>

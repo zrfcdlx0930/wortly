@@ -158,3 +158,9 @@
 {"recordedAt":"2026-10-20T04:51:46.013Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"unit","exitCode":0}
 {"recordedAt":"2026-10-20T04:53:52.738Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"build","exitCode":0}
 {"recordedAt":"2026-10-20T04:56:35.075Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-20T04:58:59.066Z","type":"git_commit","hash":"62bf0b9385d9a004138c540c23022b2c71cb7d33","stageId":"phase04-fsrs"}
+{"recordedAt":"2026-10-20T05:01:41.592Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-20T05:03:15.163Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T05:06:46.883Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-20T05:09:26.345Z","type":"followup_captured","stageId":"phase04-fsrs"}
+{"recordedAt":"2026-10-20T05:09:51.464Z","type":"test_recorded","stageId":"phase04-fsrs","profile":"format","exitCode":0}

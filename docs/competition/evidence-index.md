@@ -4,7 +4,7 @@
 
 当前阶段：04；当前归档任务：phase04-fsrs。
 
-索引覆盖的内容提交：97fe7c7b5e88b114b4a99245c9286a663fc9b2e8。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：62bf0b9385d9a004138c540c23022b2c71cb7d33。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -151,6 +151,10 @@
 - [unit](test-results/2026-10-20T04-51-12-075Z-unit.json)：退出码 0，2026-10-20T04:51:12.075Z，33929ms；[原始输出](test-results/2026-10-20T04-51-12-075Z-unit.log)
 - [build](test-results/2026-10-20T04-53-23-204Z-build.json)：退出码 0，2026-10-20T04:53:23.204Z，29519ms；[原始输出](test-results/2026-10-20T04-53-23-204Z-build.log)
 - [e2e](test-results/2026-10-20T04-56-29-970Z-e2e.json)：退出码 1，2026-10-20T04:56:29.970Z，5095ms；[原始输出](test-results/2026-10-20T04-56-29-970Z-e2e.log)
+- [e2e](test-results/2026-10-20T05-00-02-035Z-e2e.json)：退出码 0，2026-10-20T05:00:02.035Z，99551ms；[原始输出](test-results/2026-10-20T05-00-02-035Z-e2e.log)
+- [typecheck](test-results/2026-10-20T05-03-00-938Z-typecheck.json)：退出码 0，2026-10-20T05:03:00.938Z，14213ms；[原始输出](test-results/2026-10-20T05-03-00-938Z-typecheck.log)
+- [lint](test-results/2026-10-20T05-06-31-762Z-lint.json)：退出码 0，2026-10-20T05:06:31.762Z，15103ms；[原始输出](test-results/2026-10-20T05-06-31-762Z-lint.log)
+- [format](test-results/2026-10-20T05-09-42-847Z-format.json)：退出码 0，2026-10-20T05:09:42.847Z，8602ms；[原始输出](test-results/2026-10-20T05-09-42-847Z-format.log)
 
 ## 快速入口
 

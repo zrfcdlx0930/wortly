@@ -11,6 +11,8 @@ export interface LearningContextValue {
   data: LearningState
   pool: readonly LexiconEntry[]
   day: string
+  now: Date
+  clockWarning: string | null
   ready: boolean
   busy: boolean
   error: string | null

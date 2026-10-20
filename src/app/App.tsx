@@ -15,6 +15,8 @@ import { PageHeading } from '../components/ui'
 import { useLearning } from '../features/learning/context'
 
 const LearningPage = lazy(() => import('../features/learning/LearningPage'))
+const ReviewPage = lazy(() => import('../features/review/ReviewPage'))
+const StudyPage = lazy(() => import('../features/review/StudyPage'))
 
 const navigation = [
   { to: '/', label: '学习', icon: House },
@@ -24,7 +26,11 @@ const navigation = [
 
 export function App() {
   const location = useLocation()
-  const scope = location.pathname.startsWith('/learn/demo') ? 'demo' : 'real'
+  const scope = /^\/(learn|review|reinforce|study)\/demo(?:\/|$)/.test(
+    location.pathname,
+  )
+    ? 'demo'
+    : 'real'
   return (
     <LearningProvider key={scope} scope={scope}>
       <AppShell />
@@ -38,7 +44,9 @@ function AppShell() {
   const mainRef = useRef<HTMLElement>(null)
   const isDemo =
     location.pathname === '/demo' || location.pathname.startsWith('/words/')
-  const isLearning = location.pathname.startsWith('/learn')
+  const isLearning = /^\/(learn|review|reinforce|study)(?:\/|$)/.test(
+    location.pathname,
+  )
 
   useEffect(() => {
     const names: Record<string, string> = {
@@ -49,6 +57,12 @@ function AppShell() {
       '/demo': '词卡交互演示',
       '/learn': '新词学习',
       '/learn/demo': '隔离学习演示',
+      '/review': '到期复习',
+      '/review/demo': '隔离复习演示',
+      '/reinforce': '薄弱点强化',
+      '/reinforce/demo': '隔离强化演示',
+      '/study': '今日安排',
+      '/study/demo': '隔离复习与强化演示',
     }
     const name = location.pathname.startsWith('/words/')
       ? '候选词卡'
@@ -121,6 +135,39 @@ function AppShell() {
                   }
                 >
                   <LearningPage />
+                </Suspense>
+              }
+            />
+          ))}
+          {[
+            '/review',
+            '/review/demo',
+            '/reinforce',
+            '/reinforce/demo',
+            '/study',
+            '/study/demo',
+          ].map((path) => (
+            <Route
+              key={path}
+              path={path}
+              element={
+                <Suspense
+                  fallback={
+                    <PageHeading
+                      title="正在打开学习页面"
+                      description="请稍候。"
+                    />
+                  }
+                >
+                  {path.startsWith('/study') ? (
+                    <StudyPage />
+                  ) : (
+                    <ReviewPage
+                      mode={
+                        path.startsWith('/reinforce') ? 'reinforce' : 'review'
+                      }
+                    />
+                  )}
                 </Suspense>
               }
             />

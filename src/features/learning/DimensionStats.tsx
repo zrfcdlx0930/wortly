@@ -14,9 +14,11 @@ const hints: Record<Dimension, string> = {
 export function DimensionStats({
   scores,
   dimensions = allDimensions,
+  weaknessCounts,
 }: {
   scores: Record<Dimension, DimensionScore>
   dimensions?: readonly Dimension[]
+  weaknessCounts?: Partial<Record<Dimension, number>>
 }) {
   return (
     <div className="dimension-list">
@@ -41,6 +43,11 @@ export function DimensionStats({
                 ? `答题${score.attempts}次 · 错误${score.wrong}次 · 短期重练${score.retryAttempts}次`
                 : hints[dimension]}
             </p>
+            {!!weaknessCounts?.[dimension] && (
+              <p className="dimension-weak-note">
+                {weaknessCounts[dimension]}个词待强化 · 需两个独立后续会话成功
+              </p>
+            )}
           </section>
         )
       })}

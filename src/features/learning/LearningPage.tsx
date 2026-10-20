@@ -12,9 +12,11 @@ import {
   LearningStorageStatus,
 } from './LearningStatus'
 import { LearningCompletion } from './LearningCompletion'
+import { reviewSummary, activeFlow } from '../../domain/review/queries'
 
 export default function LearningPage() {
-  const { data, scope, pool, day, ready, error, busy, send } = useLearning()
+  const { data, scope, pool, day, now, ready, error, busy, send } =
+    useLearning()
   const stepHeading = useRef<HTMLHeadingElement>(null)
   const session = data.session
   const phase = session?.phase
@@ -26,7 +28,24 @@ export default function LearningPage() {
   }, [phase, wordId, dimension])
   if (!ready || error) return <LearningStorageStatus />
   const demo = scope === 'demo'
-  const stats = learningStats(data, day)
+  const stats = learningStats(data, day, now)
+  const due = reviewSummary(data, pool, now, day).due
+  const otherFlow = activeFlow(data)
+  if (otherFlow && otherFlow !== 'learn')
+    return (
+      <section className="learning-empty">
+        <PageHeading
+          title="先继续未完成的会话"
+          description="可在复习或强化页暂停本组并保留进度，再继续新词。"
+        />
+        <Link
+          className="button button-primary"
+          to={`/${otherFlow === 'review' ? 'review' : 'reinforce'}${scope === 'demo' ? '/demo' : ''}`}
+        >
+          继续已保存会话
+        </Link>
+      </section>
+    )
   const plan = dailyPlan(data, pool, day)
   const remaining = plan.wordIds.filter(
     (id) => !data.progress[id]?.firstCompletedAt,
@@ -201,6 +220,14 @@ export default function LearningPage() {
           )}
         </div>
         <aside className="learning-rail" aria-label="学习操作">
+          {!active && due > 0 && (
+            <Link
+              className="button button-primary"
+              to={`/review${demo ? '/demo' : ''}`}
+            >
+              先复习到期词（{due}）
+            </Link>
+          )}
           <h2>
             {active
               ? session.phase === 'introduce'
@@ -240,6 +267,7 @@ export default function LearningPage() {
           )}
           {!active && remaining.length > 0 && (
             <Button
+              variant={due ? 'secondary' : 'primary'}
               disabled={busy}
               onClick={() => {
                 void send({ type: 'start' })

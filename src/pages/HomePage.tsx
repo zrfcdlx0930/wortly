@@ -12,12 +12,26 @@ import { localDay } from '../domain/learning/model'
 import { useLearning } from '../features/learning/context'
 import { LearningStorageStatus } from '../features/learning/LearningStatus'
 import { ThemeIcon } from '../components/ThemeIcon'
+import {
+  activeFlow,
+  recommendedFlow,
+  reviewSummary,
+} from '../domain/review/queries'
+import { formatReviewTime } from '../features/review/format'
 
 export function HomePage() {
-  const { data, pool, day, ready, error } = useLearning()
+  const { data, pool, day, now, ready, error } = useLearning()
   if (!ready || error) return <LearningStorageStatus />
-  const stats = learningStats(data, day)
-  const active = data.session && data.session.phase !== 'complete'
+  const stats = learningStats(data, day, now)
+  const active = activeFlow(data)
+  const reviews = reviewSummary(data, pool, now, day)
+  const next = recommendedFlow(data, pool, now)
+  const nextPath =
+    next === 'review'
+      ? '/review'
+      : next === 'reinforce'
+        ? '/reinforce'
+        : '/learn'
   const plan = dailyPlan(data, pool, day)
   const monday = new Date(`${day}T12:00:00`)
   monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7))
@@ -52,13 +66,23 @@ export function HomePage() {
           </div>
           <p className="daily-empty-status">
             {active
-              ? '未完成小组已保存，随时继续。'
+              ? '未完成会话已保存，随时继续。'
               : stats.newWords
                 ? `今日已完成${stats.newWords}词首次学习`
                 : '今日尚未开始 · 计划仅使用已发布词条'}
           </p>
-          <Link className="button button-primary" to="/learn">
-            {active ? '继续学习' : '开始学习'}
+          <Link className="button button-primary" to={nextPath}>
+            {active === 'review'
+              ? '继续复习'
+              : active === 'reinforce'
+                ? '继续强化'
+                : active
+                  ? '继续学习'
+                  : next === 'review'
+                    ? '先复习到期词'
+                    : next === 'reinforce'
+                      ? '强化薄弱维度'
+                      : '开始学习'}
           </Link>
           <span className="demo-caption">
             {pool.length
@@ -67,22 +91,28 @@ export function HomePage() {
           </span>
           <div className="home-learning-links">
             <Link to="/learn/demo">隔离学习演示</Link>
+            <Link to="/study/demo">复习与强化演示</Link>
             <Link to="/demo">体验词卡演示</Link>
+            {reviews.due > 0 && <Link to="/learn">跳过积压，继续新词</Link>}
           </div>
         </section>
         <div className="home-side">
-          <section className="review-card">
+          <Link className="review-card" to="/review" aria-label="查看到期复习">
             <div className="section-icon">
               <ArrowClockwise size={24} aria-hidden="true" />
             </div>
             <div>
               <h2>温故，才能知新</h2>
               <p>
-                待复习 <strong>{stats.due}</strong> 个词
+                待复习 <strong>{reviews.due}</strong> 个词
               </p>
-              <span className="muted text-sm">复习计划将在后续版本开放</span>
+              <span className="muted text-sm">
+                {reviews.nextDue
+                  ? `下一次：${formatReviewTime(reviews.nextDue)}`
+                  : '暂无到期词 · 点击查看复习计划'}
+              </span>
             </div>
-          </section>
+          </Link>
           <section
             className="streak-card"
             aria-label={stats.streak ? '连续学习天数' : '连续学习未开始'}

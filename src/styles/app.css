@@ -2241,6 +2241,62 @@ select {
     gap: 14px;
   }
 }
+/* 阶段04只复用既有布局与控件，评分和模拟时钟保持清晰可达。 */
+.rating-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+}
+.rating-buttons .button {
+  padding-inline: 10px;
+  min-width: 0;
+}
+.rating-buttons .button > span {
+  display: grid;
+  gap: 3px;
+}
+.rating-buttons small {
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+.study-next-title {
+  margin: 22px 0 12px;
+}
+.study-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+.review-time-note {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  margin-top: 18px;
+}
+.completion-next > .button + h3 {
+  margin-top: 14px;
+}
+.completion-next > .button {
+  margin-bottom: 8px;
+}
+.dimension-list .dimension-weak-note {
+  color: var(--color-brand-deep);
+}
+.review-page .learning-completion-panel > h2 {
+  margin-top: 14px;
+}
+.learning-options-body > .button {
+  margin: 4px 8px 4px 0;
+}
+@media (max-width: 640px) {
+  .study-links {
+    flex-direction: column;
+  }
+  .study-links .button {
+    width: 100%;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

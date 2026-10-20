@@ -7,6 +7,7 @@ import type { LearningState } from '../../domain/learning/model'
 import { useLearning } from './context'
 import { DimensionStats } from './DimensionStats'
 import { LearningOptions, LearningSaveStatus } from './LearningStatus'
+import { reviewSummary } from '../../domain/review/queries'
 
 export function LearningCompletion({
   session,
@@ -21,7 +22,8 @@ export function LearningCompletion({
   remaining: number
   headingRef: RefObject<HTMLHeadingElement | null>
 }) {
-  const { data, scope, busy, send } = useLearning()
+  const { data, pool, day, now, scope, busy, send } = useLearning()
+  const due = reviewSummary(data, pool, now, day).due
   const demo = scope === 'demo'
   const scores = dimensionTotals(data)
   const attempts = Object.values(scores).reduce(
@@ -52,7 +54,7 @@ export function LearningCompletion({
             <h2 ref={headingRef} tabIndex={-1}>
               这组{session.wordIds.length}个新词，走完第一遍了。
             </h2>
-            <p>首次完成不代表长期掌握，正式间隔复习将在后续阶段加入。</p>
+            <p>首次完成不代表长期掌握，接下来通过FSRS间隔复习继续巩固。</p>
           </div>
         </div>
         <div className="learning-progress">
@@ -90,6 +92,14 @@ export function LearningCompletion({
             </div>
           </dl>
           <div className="completion-next">
+            {due > 0 && (
+              <Link
+                className="button button-primary"
+                to={`/review${demo ? '/demo' : ''}`}
+              >
+                先复习到期词（{due}）
+              </Link>
+            )}
             <h3>
               {remaining
                 ? '按自己的节奏，再来一组。'
@@ -99,6 +109,7 @@ export function LearningCompletion({
             </h3>
             {remaining ? (
               <Button
+                variant={due ? 'secondary' : 'primary'}
                 disabled={busy}
                 onClick={() => {
                   void send({ type: 'start' })
@@ -108,7 +119,10 @@ export function LearningCompletion({
                 <ArrowRight size={18} aria-hidden="true" />
               </Button>
             ) : (
-              <Link className="button button-primary" to="/">
+              <Link
+                className={`button button-${due ? 'secondary' : 'primary'}`}
+                to="/"
+              >
                 返回学习首页
               </Link>
             )}

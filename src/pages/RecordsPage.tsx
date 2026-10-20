@@ -6,11 +6,21 @@ import type { Dimension } from '../domain/learning/model'
 import { useLearning } from '../features/learning/context'
 import { LearningStorageStatus } from '../features/learning/LearningStatus'
 import { DimensionStats } from '../features/learning/DimensionStats'
+import { weaknessTargets } from '../domain/review/state'
 
 export function RecordsPage() {
-  const { data, day, ready, error } = useLearning()
+  const { data, pool, day, now, ready, error } = useLearning()
   if (!ready || error) return <LearningStorageStatus />
-  const stats = learningStats(data, day)
+  const stats = learningStats(data, day, now)
+  const targets = weaknessTargets(data, pool)
+  const weakCounts = Object.fromEntries(
+    (['gender', 'plural', 'meaning', 'present', 'case'] as Dimension[]).map(
+      (dimension) => [
+        dimension,
+        targets.filter((t) => t.dimension === dimension).length,
+      ],
+    ),
+  )
   const scores = dimensionTotals(data)
   const visible: Dimension[] = ['gender', 'plural', 'meaning']
   if (scores.present.attempts) visible.push('present')
@@ -51,19 +61,32 @@ export function RecordsPage() {
                 : '第一步，还没开始。'}
             </h2>
             <p>
-              累计词数表示首次学习完成，不代表长期掌握。正式复习尚未实现；隔离演示和候选预览不写入这里。
+              累计词数表示首次学习完成，不代表长期掌握。复习次数仅统计有效FSRS评分；隔离演示和候选预览不写入这里。
             </p>
             <Link className="button button-primary" to="/learn">
               进入正式学习
+            </Link>
+            <Link className="back-link" to="/review">
+              查看到期复习
+            </Link>
+            <Link className="back-link" to="/reinforce">
+              薄弱点强化
             </Link>
           </section>
         </div>
         <section className="weakness-panel" aria-labelledby="dimensions-title">
           <h2 id="dimensions-title">薄弱维度概览</h2>
           <p className="muted">有练习记录后，再显示各维度的正确率。</p>
-          <DimensionStats scores={scores} dimensions={visible} />
+          <p className="muted">
+            当前{targets.length}项可强化弱项，标记与历史错误次数分别保存。
+          </p>
+          <DimensionStats
+            scores={scores}
+            dimensions={visible}
+            weaknessCounts={weakCounts}
+          />
           <p className="panel-footnote">
-            统计首次测验及短期重练的累计答题表现。没有记录时不计算正确率，不以首次答对代替长期记忆成功。
+            统计客观题累计表现；整体FSRS评分独立保存。弱项需两个不同后续会话成功才解除，同一会话最多计一次。没有记录时不计算正确率。
           </p>
         </section>
       </div>

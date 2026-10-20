@@ -35,11 +35,11 @@ export function LearningStorageStatus() {
   )
 }
 export function LearningSaveStatus() {
-  const { busy, message } = useLearning()
+  const { busy, message, clockWarning } = useLearning()
   return (
     <div className="learning-save-status" aria-live="polite">
-      {message ? (
-        <p role="alert">{message}</p>
+      {message || clockWarning ? (
+        <p role="alert">{message ?? clockWarning}</p>
       ) : busy ? (
         <p>正在保存到本机…</p>
       ) : null}
@@ -77,7 +77,7 @@ export function GoalSelector({ id = 'daily-goal' }: { id?: string }) {
 }
 
 export function LearningOptions() {
-  const { scope, busy, send } = useLearning()
+  const { scope, busy, send, now } = useLearning()
   return (
     <details className="learning-options">
       <summary>学习设置与存储说明</summary>
@@ -90,15 +90,30 @@ export function LearningOptions() {
             : '只保存在当前浏览器，无云同步。'}
         </p>
         {scope === 'demo' && (
-          <Button
-            variant="quiet"
-            disabled={busy}
-            onClick={() => {
-              void send({ type: 'reset-demo' })
-            }}
-          >
-            重置演示进度
-          </Button>
+          <>
+            <p>
+              演示时间：{now.toLocaleString('zh-CN', { hour12: false })}
+              。推进仅影响演示调度，不修改系统时间或正式记录。
+            </p>
+            <Button
+              variant="secondary"
+              disabled={busy}
+              onClick={() => {
+                void send({ type: 'demo-advance-time' })
+              }}
+            >
+              演示时间推进24小时
+            </Button>
+            <Button
+              variant="quiet"
+              disabled={busy}
+              onClick={() => {
+                void send({ type: 'reset-demo' })
+              }}
+            >
+              重置演示进度
+            </Button>
+          </>
         )}
       </div>
     </details>

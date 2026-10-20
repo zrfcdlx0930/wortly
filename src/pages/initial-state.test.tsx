@@ -14,6 +14,8 @@ vi.mock('../features/learning/context', async () => {
       pool: [],
       scope: 'real',
       day: '2026-10-20',
+      now: new Date('2026-10-20T10:00:00Z'),
+      clockWarning: null,
       ready: true,
       busy: false,
       error: null,
