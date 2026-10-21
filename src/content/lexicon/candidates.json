@@ -6,9 +6,7 @@
       "id": "wl-0001",
       "lemma": "Apfel",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "苹果"
-      ],
+      "meaningsZh": ["苹果"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.1",
@@ -76,9 +74,7 @@
       "id": "wl-0002",
       "lemma": "Buch",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "书"
-      ],
+      "meaningsZh": ["书"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -146,9 +142,7 @@
       "id": "wl-0003",
       "lemma": "Haus",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "房子；住宅"
-      ],
+      "meaningsZh": ["房子；住宅"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -216,9 +210,7 @@
       "id": "wl-0004",
       "lemma": "Wasser",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "水"
-      ],
+      "meaningsZh": ["水"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.1",
@@ -288,9 +280,7 @@
       "id": "wl-0005",
       "lemma": "lernen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "学习"
-      ],
+      "meaningsZh": ["学习"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -358,9 +348,7 @@
       "id": "wl-0006",
       "lemma": "gehen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "去；走"
-      ],
+      "meaningsZh": ["去；走"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -428,9 +416,7 @@
       "id": "wl-0007",
       "lemma": "gut",
       "partOfSpeech": "adjective",
-      "meaningsZh": [
-        "好的；不错的"
-      ],
+      "meaningsZh": ["好的；不错的"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -486,9 +472,7 @@
       "id": "wl-0008",
       "lemma": "klein",
       "partOfSpeech": "adjective",
-      "meaningsZh": [
-        "小的"
-      ],
+      "meaningsZh": ["小的"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -544,9 +528,7 @@
       "id": "wl-0009",
       "lemma": "mit",
       "partOfSpeech": "preposition",
-      "meaningsZh": [
-        "和……一起；用；乘坐"
-      ],
+      "meaningsZh": ["和……一起；用；乘坐"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -594,9 +576,7 @@
       "grammar": {
         "governs": {
           "state": "provided",
-          "value": [
-            "dative"
-          ]
+          "value": ["dative"]
         },
         "usage": {
           "state": "provided",
@@ -608,9 +588,7 @@
       "id": "wl-0010",
       "lemma": "in",
       "partOfSpeech": "preposition",
-      "meaningsZh": [
-        "在……里面；到……里面"
-      ],
+      "meaningsZh": ["在……里面；到……里面"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -662,10 +640,7 @@
       "grammar": {
         "governs": {
           "state": "provided",
-          "value": [
-            "dative",
-            "accusative"
-          ]
+          "value": ["dative", "accusative"]
         },
         "usage": {
           "state": "provided",
@@ -677,9 +652,7 @@
       "id": "wl-0011",
       "lemma": "Name",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "名字"
-      ],
+      "meaningsZh": ["名字"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -736,9 +709,7 @@
       "id": "wl-0012",
       "lemma": "heißen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "名叫"
-      ],
+      "meaningsZh": ["名叫"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -795,9 +766,7 @@
       "id": "wl-0013",
       "lemma": "kommen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "来"
-      ],
+      "meaningsZh": ["来"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -854,9 +823,7 @@
       "id": "wl-0014",
       "lemma": "wohnen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "居住"
-      ],
+      "meaningsZh": ["居住"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -913,9 +880,7 @@
       "id": "wl-0015",
       "lemma": "sprechen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "说（某种语言）"
-      ],
+      "meaningsZh": ["说（某种语言）"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -972,9 +937,7 @@
       "id": "wl-0016",
       "lemma": "sein",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "是；处于"
-      ],
+      "meaningsZh": ["是；处于"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -1031,9 +994,7 @@
       "id": "wl-0017",
       "lemma": "haben",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "有"
-      ],
+      "meaningsZh": ["有"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -1090,9 +1051,7 @@
       "id": "wl-0018",
       "lemma": "freundlich",
       "partOfSpeech": "adjective",
-      "meaningsZh": [
-        "友好的"
-      ],
+      "meaningsZh": ["友好的"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -1137,9 +1096,7 @@
       "id": "wl-0019",
       "lemma": "neu",
       "partOfSpeech": "adjective",
-      "meaningsZh": [
-        "新的"
-      ],
+      "meaningsZh": ["新的"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -1184,9 +1141,7 @@
       "id": "wl-0020",
       "lemma": "aus",
       "partOfSpeech": "preposition",
-      "meaningsZh": [
-        "从……来（来源）"
-      ],
+      "meaningsZh": ["从……来（来源）"],
       "cefr": "A1",
       "themeId": "greetings",
       "contentVersion": "0.1.0",
@@ -1223,9 +1178,7 @@
       "grammar": {
         "governs": {
           "state": "provided",
-          "value": [
-            "dative"
-          ]
+          "value": ["dative"]
         },
         "usage": {
           "state": "provided",
@@ -1237,9 +1190,7 @@
       "id": "wl-0021",
       "lemma": "Brot",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "面包"
-      ],
+      "meaningsZh": ["面包"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1296,9 +1247,7 @@
       "id": "wl-0022",
       "lemma": "Milch",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "奶；牛奶"
-      ],
+      "meaningsZh": ["奶；牛奶"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1356,9 +1305,7 @@
       "id": "wl-0023",
       "lemma": "Kaffee",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "咖啡"
-      ],
+      "meaningsZh": ["咖啡"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1415,9 +1362,7 @@
       "id": "wl-0024",
       "lemma": "Tee",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "茶"
-      ],
+      "meaningsZh": ["茶"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1474,9 +1419,7 @@
       "id": "wl-0025",
       "lemma": "essen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "吃"
-      ],
+      "meaningsZh": ["吃"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1533,9 +1476,7 @@
       "id": "wl-0026",
       "lemma": "trinken",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "喝"
-      ],
+      "meaningsZh": ["喝"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1592,9 +1533,7 @@
       "id": "wl-0027",
       "lemma": "Banane",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "香蕉"
-      ],
+      "meaningsZh": ["香蕉"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1651,9 +1590,7 @@
       "id": "wl-0028",
       "lemma": "Ei",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "蛋；鸡蛋"
-      ],
+      "meaningsZh": ["蛋；鸡蛋"],
       "cefr": "A1",
       "themeId": "food",
       "contentVersion": "0.1.0",
@@ -1710,9 +1647,7 @@
       "id": "wl-0029",
       "lemma": "Mutter",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "母亲；妈妈"
-      ],
+      "meaningsZh": ["母亲；妈妈"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -1742,8 +1677,8 @@
       ],
       "examples": [
         {
-          "de": "Meine Mutter heißt Li.",
-          "zh": "我的妈妈姓李。"
+          "de": "Meine Mutter trinkt Tee.",
+          "zh": "我的妈妈喝茶。"
         }
       ],
       "grammar": {
@@ -1761,7 +1696,7 @@
         },
         "formNote": {
           "state": "provided",
-          "value": "复数Mütter有变音；本例Li为姓名标记，中文按语境译作姓李。"
+          "value": "复数Mütter有变音；本例只说明家庭成员的日常活动。"
         }
       }
     },
@@ -1769,9 +1704,7 @@
       "id": "wl-0030",
       "lemma": "Vater",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "父亲；爸爸"
-      ],
+      "meaningsZh": ["父亲；爸爸"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -1828,9 +1761,7 @@
       "id": "wl-0031",
       "lemma": "Kind",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "孩子"
-      ],
+      "meaningsZh": ["孩子"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -1887,9 +1818,7 @@
       "id": "wl-0032",
       "lemma": "Bruder",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "兄弟；哥哥或弟弟"
-      ],
+      "meaningsZh": ["兄弟；哥哥或弟弟"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -1946,9 +1875,7 @@
       "id": "wl-0033",
       "lemma": "Schwester",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "姐妹；姐姐或妹妹"
-      ],
+      "meaningsZh": ["姐妹；姐姐或妹妹"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -2005,9 +1932,7 @@
       "id": "wl-0034",
       "lemma": "Freund",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "朋友（男性）"
-      ],
+      "meaningsZh": ["朋友（男性）"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -2064,9 +1989,7 @@
       "id": "wl-0035",
       "lemma": "Freundin",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "朋友（女性）"
-      ],
+      "meaningsZh": ["朋友（女性）"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -2123,9 +2046,7 @@
       "id": "wl-0036",
       "lemma": "Familie",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "家庭；家人"
-      ],
+      "meaningsZh": ["家庭；家人"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -2182,9 +2103,7 @@
       "id": "wl-0037",
       "lemma": "Mann",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "男人；成年男性"
-      ],
+      "meaningsZh": ["男人；成年男性"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -2241,9 +2160,7 @@
       "id": "wl-0038",
       "lemma": "Frau",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "女人；女士"
-      ],
+      "meaningsZh": ["女人；女士"],
       "cefr": "A1",
       "themeId": "family",
       "contentVersion": "0.1.0",
@@ -2300,9 +2217,7 @@
       "id": "wl-0039",
       "lemma": "Tisch",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "桌子"
-      ],
+      "meaningsZh": ["桌子"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2359,9 +2274,7 @@
       "id": "wl-0040",
       "lemma": "Stuhl",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "椅子"
-      ],
+      "meaningsZh": ["椅子"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2418,9 +2331,7 @@
       "id": "wl-0041",
       "lemma": "Zimmer",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "房间"
-      ],
+      "meaningsZh": ["房间"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2477,9 +2388,7 @@
       "id": "wl-0042",
       "lemma": "Tür",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "门"
-      ],
+      "meaningsZh": ["门"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2536,9 +2445,7 @@
       "id": "wl-0043",
       "lemma": "Fenster",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "窗户"
-      ],
+      "meaningsZh": ["窗户"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2595,9 +2502,7 @@
       "id": "wl-0044",
       "lemma": "Bett",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "床"
-      ],
+      "meaningsZh": ["床"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2654,9 +2559,7 @@
       "id": "wl-0045",
       "lemma": "Lampe",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "灯"
-      ],
+      "meaningsZh": ["灯"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2713,9 +2616,7 @@
       "id": "wl-0046",
       "lemma": "Küche",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "厨房"
-      ],
+      "meaningsZh": ["厨房"],
       "cefr": "A1",
       "themeId": "home",
       "contentVersion": "0.1.0",
@@ -2772,9 +2673,7 @@
       "id": "wl-0047",
       "lemma": "Bahnhof",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "火车站"
-      ],
+      "meaningsZh": ["火车站"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -2831,9 +2730,7 @@
       "id": "wl-0048",
       "lemma": "Bus",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "公共汽车"
-      ],
+      "meaningsZh": ["公共汽车"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -2890,9 +2787,7 @@
       "id": "wl-0049",
       "lemma": "Zug",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "火车"
-      ],
+      "meaningsZh": ["火车"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -2949,9 +2844,7 @@
       "id": "wl-0050",
       "lemma": "Straße",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "街道"
-      ],
+      "meaningsZh": ["街道"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -3008,9 +2901,7 @@
       "id": "wl-0051",
       "lemma": "Auto",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "汽车"
-      ],
+      "meaningsZh": ["汽车"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -3067,9 +2958,7 @@
       "id": "wl-0052",
       "lemma": "links",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "在左边；向左"
-      ],
+      "meaningsZh": ["在左边；向左"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -3114,9 +3003,7 @@
       "id": "wl-0053",
       "lemma": "rechts",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "在右边；向右"
-      ],
+      "meaningsZh": ["在右边；向右"],
       "cefr": "A1",
       "themeId": "city",
       "contentVersion": "0.1.0",
@@ -3161,9 +3048,7 @@
       "id": "wl-0054",
       "lemma": "Tag",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "天；日"
-      ],
+      "meaningsZh": ["天；日"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3220,9 +3105,7 @@
       "id": "wl-0055",
       "lemma": "Woche",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "星期；周"
-      ],
+      "meaningsZh": ["星期；周"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3279,9 +3162,7 @@
       "id": "wl-0056",
       "lemma": "Monat",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "月（时间单位）"
-      ],
+      "meaningsZh": ["月（时间单位）"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3338,9 +3219,7 @@
       "id": "wl-0057",
       "lemma": "Jahr",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "年"
-      ],
+      "meaningsZh": ["年"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3397,9 +3276,7 @@
       "id": "wl-0058",
       "lemma": "Uhr",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "钟；表"
-      ],
+      "meaningsZh": ["钟；表"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3456,9 +3333,7 @@
       "id": "wl-0059",
       "lemma": "heute",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "今天"
-      ],
+      "meaningsZh": ["今天"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3503,9 +3378,7 @@
       "id": "wl-0060",
       "lemma": "morgen",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "明天"
-      ],
+      "meaningsZh": ["明天"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3550,9 +3423,7 @@
       "id": "wl-0061",
       "lemma": "jetzt",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "现在"
-      ],
+      "meaningsZh": ["现在"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3597,9 +3468,7 @@
       "id": "wl-0062",
       "lemma": "früh",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "早；较早地"
-      ],
+      "meaningsZh": ["早；较早地"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3644,9 +3513,7 @@
       "id": "wl-0063",
       "lemma": "spät",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "晚；较晚地"
-      ],
+      "meaningsZh": ["晚；较晚地"],
       "cefr": "A1",
       "themeId": "time",
       "contentVersion": "0.1.0",
@@ -3691,9 +3558,7 @@
       "id": "wl-0064",
       "lemma": "arbeiten",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "工作"
-      ],
+      "meaningsZh": ["工作"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -3750,9 +3615,7 @@
       "id": "wl-0065",
       "lemma": "machen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "做"
-      ],
+      "meaningsZh": ["做"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -3809,9 +3672,7 @@
       "id": "wl-0066",
       "lemma": "kaufen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "买"
-      ],
+      "meaningsZh": ["买"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -3868,9 +3729,7 @@
       "id": "wl-0067",
       "lemma": "brauchen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "需要"
-      ],
+      "meaningsZh": ["需要"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -3927,9 +3786,7 @@
       "id": "wl-0068",
       "lemma": "schreiben",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "写"
-      ],
+      "meaningsZh": ["写"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -3986,9 +3843,7 @@
       "id": "wl-0069",
       "lemma": "lesen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "读；阅读"
-      ],
+      "meaningsZh": ["读；阅读"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -4045,9 +3900,7 @@
       "id": "wl-0070",
       "lemma": "fragen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "问；询问"
-      ],
+      "meaningsZh": ["问；询问"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -4104,9 +3957,7 @@
       "id": "wl-0071",
       "lemma": "antworten",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "回答"
-      ],
+      "meaningsZh": ["回答"],
       "cefr": "A1",
       "themeId": "life",
       "contentVersion": "0.1.0",
@@ -4163,9 +4014,7 @@
       "id": "wl-0072",
       "lemma": "spielen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "玩；进行（游戏或运动）"
-      ],
+      "meaningsZh": ["玩；进行（游戏或运动）"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4222,9 +4071,7 @@
       "id": "wl-0073",
       "lemma": "hören",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "听"
-      ],
+      "meaningsZh": ["听"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4281,9 +4128,7 @@
       "id": "wl-0074",
       "lemma": "sehen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "看见；看"
-      ],
+      "meaningsZh": ["看见；看"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4340,9 +4185,7 @@
       "id": "wl-0075",
       "lemma": "schwimmen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "游泳"
-      ],
+      "meaningsZh": ["游泳"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4399,9 +4242,7 @@
       "id": "wl-0076",
       "lemma": "kochen",
       "partOfSpeech": "verb",
-      "meaningsZh": [
-        "做饭；烹饪"
-      ],
+      "meaningsZh": ["做饭；烹饪"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4458,9 +4299,7 @@
       "id": "wl-0077",
       "lemma": "Musik",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "音乐"
-      ],
+      "meaningsZh": ["音乐"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4518,9 +4357,7 @@
       "id": "wl-0078",
       "lemma": "Sport",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "体育运动"
-      ],
+      "meaningsZh": ["体育运动"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4577,9 +4414,7 @@
       "id": "wl-0079",
       "lemma": "Film",
       "partOfSpeech": "noun",
-      "meaningsZh": [
-        "电影"
-      ],
+      "meaningsZh": ["电影"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",
@@ -4636,9 +4471,7 @@
       "id": "wl-0080",
       "lemma": "gern",
       "partOfSpeech": "adverb",
-      "meaningsZh": [
-        "乐意地；喜欢（做某事）"
-      ],
+      "meaningsZh": ["乐意地；喜欢（做某事）"],
       "cefr": "A1",
       "themeId": "hobbies",
       "contentVersion": "0.1.0",

@@ -30,7 +30,11 @@
     "evidence:doctor": "node scripts/competition-evidence.mjs doctor",
     "evidence:install": "node scripts/competition-evidence.mjs install",
     "evidence:run": "node scripts/competition-evidence.mjs run",
-    "evidence:test": "node --test scripts/competition-evidence.test.mjs"
+    "evidence:test": "node --test scripts/competition-evidence.test.mjs",
+    "lexicon:review": "node scripts/lexicon-review.mjs",
+    "lexicon:register-table": "node scripts/generate-review-register.mjs",
+    "licenses:generate": "node scripts/license-inventory.mjs --write",
+    "licenses:check": "node scripts/license-inventory.mjs"
   },
   "dependencies": {
     "@fontsource-variable/nunito-sans": "5.3.0",

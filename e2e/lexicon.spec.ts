@@ -9,7 +9,7 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
       .getByRole('navigation', { name: '主导航' })
       .getByRole('link', { name: '主题词库' }),
   ).toHaveAttribute('aria-current', 'page')
-  await expect(page.locator('.entry-list li')).toHaveCount(2)
+  await expect(page.locator('.entry-list li')).toHaveCount(10)
   await page.getByRole('link', { name: /der Apfel/ }).click()
   await expect(page.getByText('内容预览模式', { exact: true })).toBeVisible()
   await expect(
@@ -29,8 +29,8 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await page.getByRole('link', { name: '下一个词', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Wasser' })).toBeVisible()
   await expect(
-    page.getByRole('button', { name: '下一个词', exact: true }),
-  ).toBeDisabled()
+    page.getByRole('link', { name: '下一个词', exact: true }),
+  ).toBeVisible()
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await expect(page.getByText('日常表示『水』时通常不用复数')).toBeVisible()
   await expect(page.locator('.field-candidate')).not.toBeVisible()
@@ -97,7 +97,7 @@ for (const [width, height] of [
     const states = [
       { route: '/library', name: 'library' },
       { route: '/library/food', name: 'food' },
-      { route: '/library/family', name: 'empty-theme' },
+      { route: '/library/family', name: 'family' },
       { route: '/words/wl-0001', name: 'noun-front' },
       { route: '/words/wl-0001', name: 'noun-back', back: true, grammar: true },
       { route: '/words/wl-0005', name: 'verb', back: true, grammar: true },
@@ -189,7 +189,7 @@ test('缓存后离线加载未访问词条与主题，浏览不持久化统计',
   await context.setOffline(true)
   await page.goto('/#/library/food')
   await page.reload()
-  await expect(page.locator('.entry-list li')).toHaveCount(2)
+  await expect(page.locator('.entry-list li')).toHaveCount(10)
   await page.goto('/#/words/wl-0005')
   await page.reload()
   await page.getByRole('button', { name: '翻卡查看释义' }).click()

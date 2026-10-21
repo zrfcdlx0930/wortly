@@ -4,7 +4,7 @@
 
 当前阶段：05；当前归档任务：phase05-lexicon。
 
-索引覆盖的内容提交：209c0f232a63fefa285dab712f8b3076ce4f9a7e。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：9bb4c1861f52a235e0b53afdf7075fe49117ae45。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -162,6 +162,15 @@
 - [unit](test-results/2026-10-20T15-09-06-610Z-unit.json)：退出码 1，2026-10-20T15:09:06.610Z，35016ms；[原始输出](test-results/2026-10-20T15-09-06-610Z-unit.log)
 - [unit](test-results/2026-10-20T15-11-41-788Z-unit.json)：退出码 0，2026-10-20T15:11:41.788Z，33354ms；[原始输出](test-results/2026-10-20T15-11-41-788Z-unit.log)
 - [typecheck](test-results/2026-10-20T15-13-42-082Z-typecheck.json)：退出码 0，2026-10-20T15:13:42.082Z，12919ms；[原始输出](test-results/2026-10-20T15-13-42-082Z-typecheck.log)
+- [lint](test-results/2026-10-20T15-15-53-198Z-lint.json)：退出码 0，2026-10-20T15:15:53.198Z，18722ms；[原始输出](test-results/2026-10-20T15-15-53-198Z-lint.log)
+- [build](test-results/2026-10-20T15-16-53-813Z-build.json)：退出码 0，2026-10-20T15:16:53.813Z，28789ms；[原始输出](test-results/2026-10-20T15-16-53-813Z-build.log)
+- [e2e](test-results/2026-10-20T15-20-54-023Z-e2e.json)：退出码 1，2026-10-20T15:20:54.023Z，135260ms；[原始输出](test-results/2026-10-20T15-20-54-023Z-e2e.log)
+- [e2e](test-results/2026-10-20T15-23-57-191Z-e2e.json)：退出码 0，2026-10-20T15:23:57.191Z，115359ms；[原始输出](test-results/2026-10-20T15-23-57-191Z-e2e.log)
+- [unit](test-results/2026-10-20T15-27-24-706Z-unit.json)：退出码 0，2026-10-20T15:27:24.706Z，38129ms；[原始输出](test-results/2026-10-20T15-27-24-706Z-unit.log)
+- [typecheck](test-results/2026-10-20T15-28-58-250Z-typecheck.json)：退出码 0，2026-10-20T15:28:58.250Z，13776ms；[原始输出](test-results/2026-10-20T15-28-58-250Z-typecheck.log)
+- [lint](test-results/2026-10-20T15-30-00-825Z-lint.json)：退出码 0，2026-10-20T15:30:00.825Z，14281ms；[原始输出](test-results/2026-10-20T15-30-00-825Z-lint.log)
+- [licenses](test-results/2026-10-20T15-31-08-971Z-licenses.json)：退出码 0，2026-10-20T15:31:08.971Z，3119ms；[原始输出](test-results/2026-10-20T15-31-08-971Z-licenses.log)
+- [format](test-results/2026-10-20T15-33-53-678Z-format.json)：退出码 0，2026-10-20T15:33:53.678Z，8011ms；[原始输出](test-results/2026-10-20T15-33-53-678Z-format.log)
 
 ## 快速入口
 

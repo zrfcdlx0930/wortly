@@ -60,6 +60,13 @@ export function SettingsPage() {
       <section className="offline-info">
         <h2>关于离线使用</h2>
         <p>
+          <a
+            href={`${import.meta.env.BASE_URL}licenses/THIRD-PARTY-NOTICES.txt`}
+          >
+            查看第三方软件与字体许可
+          </a>
+        </p>
+        <p>
           生产版本首次联网打开并完成缓存后，可离线学习已打包内容并保存或恢复本机进度。外部来源链接需联网；本阶段没有发音或在线AI功能。
         </p>
         <p>

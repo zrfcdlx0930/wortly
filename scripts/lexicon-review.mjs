@@ -17,7 +17,8 @@ import {
 } from '../src/domain/lexicon/approval-policy.ts'
 
 const root = realpathSync(process.cwd())
-const read = (file) => JSON.parse(readFileSync(file, 'utf8'))
+const read = (file) =>
+  JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, ''))
 function inside(relative) {
   const resolved = realpathSync(path.resolve(root, relative))
   if (!resolved.startsWith(root + path.sep) || !statSync(resolved).isFile())
@@ -46,6 +47,7 @@ try {
         '--catalog',
         '--registry',
         '--apply',
+        '--output',
       ].includes(key) ||
       key in options
     )
@@ -53,6 +55,8 @@ try {
     options[key] = key === '--apply' ? true : args[++i]
     if (options[key] === undefined) throw new Error(`缺少参数值：${key}`)
   }
+  if (options['--output'] && command !== 'template')
+    throw new Error('--output仅用于保存待填写模板')
   if (command === 'help') {
     console.log(
       'inspect/template --ids ID,ID；register --file 真实审批批次.json [--apply]；check/transition --ids ID,ID --to reviewed|published [--apply]。默认只预检，不写回。',
@@ -144,7 +148,19 @@ try {
                 },
         })),
       )
-      console.log(JSON.stringify({ schemaVersion: 1, records }, null, 2))
+      const template =
+        JSON.stringify({ schemaVersion: 1, records }, null, 2) + '\n'
+      if (options['--output']) {
+        const file = path.resolve(root, options['--output'])
+        const parent = realpathSync(path.dirname(file))
+        if (parent !== root && !parent.startsWith(root + path.sep))
+          throw new Error('模板不能写到项目外')
+        // 直接写UTF-8，避免Windows旧PowerShell重定向为UTF-16；拒绝覆盖已有人工材料。
+        writeFileSync(path.join(parent, path.basename(file)), template, {
+          flag: 'wx',
+        })
+        console.log('待填写模板已保存为UTF-8；未登记、未审核、未发布。')
+      } else console.log(template)
     } else if (command === 'register') {
       if (!options['--file'])
         throw new Error('register需要真实审批批次--file，不生成审核结论')

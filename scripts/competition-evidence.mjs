@@ -25,6 +25,7 @@ export const profiles = {
   e2e: ['run', 'test:e2e'],
   format: ['run', 'format:check'],
   lexicon: ['run', 'lexicon:validate'],
+  licenses: ['run', 'licenses:check'],
 }
 const read = (file) => readFileSync(file, 'utf8')
 const json = (file) => JSON.parse(read(file))

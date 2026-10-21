@@ -175,3 +175,13 @@
 {"recordedAt":"2026-10-20T15:09:41.637Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":1}
 {"recordedAt":"2026-10-20T15:12:15.153Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":0}
 {"recordedAt":"2026-10-20T15:13:55.013Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T15:15:04.476Z","type":"git_commit","hash":"9bb4c1861f52a235e0b53afdf7075fe49117ae45","stageId":"phase05-lexicon"}
+{"recordedAt":"2026-10-20T15:16:11.935Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-20T15:17:22.619Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-20T15:23:09.294Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-20T15:25:52.559Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-20T15:28:02.847Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-20T15:29:12.038Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-20T15:30:15.116Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-20T15:31:12.104Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"licenses","exitCode":0}
+{"recordedAt":"2026-10-20T15:34:01.699Z","type":"test_recorded","stageId":"phase05-lexicon","profile":"format","exitCode":0}

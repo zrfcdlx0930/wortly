@@ -165,7 +165,7 @@ export default function ReviewPage({
           )}
           {!pool.length && (
             <p>
-              没有已发布内容可用于正式学习或复习。现有10词仍为draft，可进入独立演示验证。
+              没有已发布内容可用于正式学习或复习。候选词仍需审核，可进入独立演示验证。
             </p>
           )}
           <div className="learning-actions">

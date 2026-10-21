@@ -63,7 +63,7 @@ export default function LearningPage() {
       <section className="learning-empty">
         <PageHeading
           title="还没有已发布词条"
-          description="现有10个候选仍为draft，暂时无法生成正式新词计划。"
+          description="候选词尚未发布，暂时无法生成正式新词计划。"
         />
         <p>
           正式学习只接受published内容。候选预览和开发演示均不会写入正式学习统计。

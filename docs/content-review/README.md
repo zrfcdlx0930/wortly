@@ -9,8 +9,9 @@
 在项目根目录PowerShell运行；按逗号分隔ID批量处理，默认只预检，只有--apply写入。先小批审核，失败整批拒绝写入，不先发布部分词。
 
 ```powershell
+New-Item -ItemType Directory -Force .competition-local/inbox | Out-Null
 npm run lexicon:review -- inspect --ids wl-0001,wl-0011
-npm run lexicon:review -- template --ids wl-0001,wl-0011 > .competition-local/inbox/review-batch.json
+npm run lexicon:review -- template --ids wl-0001,wl-0011 --output .competition-local/inbox/review-batch.json
 ```
 
 模板含当前正文快照，但审核人、时间、实际来源和通过结论留空/false，不可直接登记。不要批量把false改成true冒充核验。人工完成后将实际批次与非空证据文件放在docs/content-review/approvals/等项目内明确位置；未实际审核时不生成80份空证据。

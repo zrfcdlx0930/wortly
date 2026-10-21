@@ -72,6 +72,28 @@ afterEach(() => {
   }
 })
 describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
+  it('直接保存UTF-8空审核模板，拒绝覆盖和越界', () => {
+    const f = setup(),
+      output = path.join(f.folder, 'template.json')
+    expect(
+      f.run('template', '--ids', 'wl-0001', '--output', output).status,
+    ).toBe(0)
+    expect(
+      JSON.parse(readFileSync(output, 'utf8')).records[0].verification.passed,
+    ).toBe(false)
+    expect(
+      f.run('template', '--ids', 'wl-0001', '--output', output).status,
+    ).toBe(1)
+    expect(
+      f.run(
+        'template',
+        '--ids',
+        'wl-0001',
+        '--output',
+        '../outside-template.json',
+      ).status,
+    ).toBe(1)
+  })
   it('模板不补人/日期/通过，缺审批拒绝且不写入', () => {
     const f = setup(),
       before = readFileSync(f.catalog, 'utf8')
