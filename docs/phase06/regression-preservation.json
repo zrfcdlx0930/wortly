@@ -1,0 +1,689 @@
+{
+  "baseline": "97a904a",
+  "capturedAt": "2026-10-21T08:00:25.658Z",
+  "entries": [
+    {
+      "original": "docs/phase02/screenshots/1366x768-adjective.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-adjective.png",
+      "baselineSha256": "b489ffb9f47927bf897475bb71a61cc2fba2a7a57c0e1d2f59d99881750b9b69",
+      "currentPhaseSha256": "7255bab3da621e1ea7dd4d0c641c5aea16b9b3acf912e6dc36eb1143f2fb36d8",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-food.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-food.png",
+      "baselineSha256": "6ef647d7af46fec81c98481ee106911d1e5f395414ff202a3429905fec4e4fdd",
+      "currentPhaseSha256": "5cd84f5bc83de57b67f8c19e10ec4e2872919574072aa2c9440b1dd5f77567cc",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-library.png",
+      "baselineSha256": "7c7edf24078d0619b49fce9b705d7a625439e355e26f333041ba1ef0b7632fd2",
+      "currentPhaseSha256": "aa763396214b224425c5101f0e5c483b87a53e59155f829be07ef93edb39daa7",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-noun-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-noun-back.png",
+      "baselineSha256": "1fcea125f3e2bb9dc404f0a07e15c1d5a79f814415590bb17110039564817608",
+      "currentPhaseSha256": "9bf7c5d1bec25de675bb7d816f0fdb37842a56d86576f9df52a7696f1dee5c26",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-noun-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-noun-front.png",
+      "baselineSha256": "d2958fdc3a5b25a802eae5a603925c8c4e2f51c41afb1cf57400802b859e06a6",
+      "currentPhaseSha256": "83e21524051d4bcafeeca00271f868a35853c606e978c7c114b7ebcabe860f3d",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-pending-details.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-pending-details.png",
+      "baselineSha256": "14647586735027fa5e3f59657b044ba33ed78d4cd7075bff10d29d4853dafb08",
+      "currentPhaseSha256": "cd3cf88acede2e7506f0b4d04fce72582930a4ec095b5a8d267a7a92054d7e56",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-pending-field.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-pending-field.png",
+      "baselineSha256": "3c1542bd82de898f453a596168bb57491948f8714b1d81e7c7c93d7d27cbecbc",
+      "currentPhaseSha256": "810ca3e37fa47e5d24088f5ceb235241377ea8e546d7dbc4ae45a7c423fc82c4",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-preposition.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-preposition.png",
+      "baselineSha256": "483d08e88a6cb88be0bb2d44289f3d21fba4421dbcbef90a538df90b1c7a0318",
+      "currentPhaseSha256": "fc9dade7d0bbb9d6439bf7eeb4f7db5e06db450de118c12cda2051e76ba35232",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-verb-grammar.png",
+      "baselineSha256": "2325950ace68dfcf7ae89496f698ee903f178d57a96b0583ea52e9cb757152b7",
+      "currentPhaseSha256": "88c675455b153111e72ef22fad782a26167f6bc7c3745fd779c033874e34e002",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-verb.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-verb.png",
+      "baselineSha256": "2325950ace68dfcf7ae89496f698ee903f178d57a96b0583ea52e9cb757152b7",
+      "currentPhaseSha256": "88c675455b153111e72ef22fad782a26167f6bc7c3745fd779c033874e34e002",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-adjective.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-adjective.png",
+      "baselineSha256": "b4fa184e4c85e10cf2d9b2509dba402159806df9fe73d7d01d434ec1d581cbe2",
+      "currentPhaseSha256": "94e9d200267b7c1f8aceae35fe4c4211c541bde1289bb9f272bd7771a2a5b431",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-food.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-food.png",
+      "baselineSha256": "727f6525b9d69478d4336bae2a6973ff0f8e2caf214502e2d73a65b218ec12ac",
+      "currentPhaseSha256": "dd8acf5ba6983809c276dfa2eea2e3e0e37657eedfbcbad81b6f2b1d49b5bbe5",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-library.png",
+      "baselineSha256": "4e8e500f5037154aa2280adb46091cb0082510d994964e333b975de229a5e3f3",
+      "currentPhaseSha256": "0df2955afde9bf329382e25fd85b551d9000816df450a4ee9c18822bc8f80aec",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-noun-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-noun-back.png",
+      "baselineSha256": "2b4950da78b49e098f4e270c17e3aad4873b14df620a513ea0500fe531ebda21",
+      "currentPhaseSha256": "6b7a95d69a89d25c677c9a1966068d49ff9819e9675256a9333a9b64e6e756a6",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-noun-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-noun-front.png",
+      "baselineSha256": "776106c9edac5de4b444aaf3ee128a6d04f7e858fabe1bcc70b43750deef3b7e",
+      "currentPhaseSha256": "4babe9c347c8e5539c1dceedfa05c146ddbff32ce6ba8bc5cc5206c62b0a1a52",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-pending-details.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-pending-details.png",
+      "baselineSha256": "448cb33aa761628e9e21d1581be879e1eec5f0a24465be9be4fc3f74c0b15835",
+      "currentPhaseSha256": "6550847fd64a9cd822f94268c27964da474cd77e3ddb4f7ff3d2e7fadb9631a5",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-pending-field.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-pending-field.png",
+      "baselineSha256": "1d42ebafc41d7ec4380c05eda5863112b8a76125a969459d1afaa6af9a960f69",
+      "currentPhaseSha256": "b83e3b7d81825b60ee2937283ae451b7dd2fab4a1d8ba738ba84e2df7fe38144",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-preposition.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-preposition.png",
+      "baselineSha256": "6ee46e1ab8feeae1e6c6095d936bd2217c8f05e3ee6e37e3adae752e20e2ff91",
+      "currentPhaseSha256": "890b89e73326ea2389885d06a6f0b7d860f29f1f357455386f9b50dbefeaaaa2",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-verb.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-verb.png",
+      "baselineSha256": "40073256be2684d23aa37804eb52e74b51668abda8c73fd88952f1f0c17f477e",
+      "currentPhaseSha256": "933accefcd9b9dc20889f4b438650f828d87c30c5357ac7d2f19d93ea8155561",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-adjective.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-adjective.png",
+      "baselineSha256": "63b34c302b08e20da09d4ea879dbcfbb07e18c60905227ad5265cd26fb7a9b1a",
+      "currentPhaseSha256": "710aec69bb7746f3b4c371dbd85706b2a61899b0941da38ed95fdb4a97989ce5",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-food.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-food.png",
+      "baselineSha256": "99de251ea9cb02ffd438431454e45de72ed104b230b3ad4ac43194df74b44937",
+      "currentPhaseSha256": "8e8777ac597040ebac233da30794354b98b45a0b320cccf433deb377e28685c1",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-library.png",
+      "baselineSha256": "c3d000342e34fe56d08ca601a1649e9afab99812c290b7c8623ef0daea503301",
+      "currentPhaseSha256": "cf4f5d53967da43426f45037083636d1fce9318e07893e819bfc527d50d37b9b",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-noun-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-noun-back.png",
+      "baselineSha256": "4e43443ee38883582daf6bddc8c731d4232ce8de24449dadb5649752a34c3088",
+      "currentPhaseSha256": "f131714c6344e660a3a706b582832795f18d665c2063acb008914dd92b9df23a",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-noun-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-noun-front.png",
+      "baselineSha256": "bc0e385b81997e4c9039d26dab5111b4c0c820b248a296a6ff001db233c2990b",
+      "currentPhaseSha256": "fe219465e248314e0aaddc177bdb868c0692af24ad9435101fdd59f2e9a7dbcb",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-pending-details.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-pending-details.png",
+      "baselineSha256": "5a0fb209bd3e5cae8e008e1cf4b9c1c768086cc19e86c984288a29c602157791",
+      "currentPhaseSha256": "92301d018a422f7452d9ab0b0892f928a4517a62e1c9f44a87936a29f14f8a69",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-pending-field.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-pending-field.png",
+      "baselineSha256": "0eb7e8bcca1b9cd4bd7650e47ecb3ec51864915b4a5c5906949fafcfcdad5007",
+      "currentPhaseSha256": "16bc48d3dda83e891ec27d34eb5e7e63d06428175944d56af271dc79f017d7da",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-preposition.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-preposition.png",
+      "baselineSha256": "81d11742a0ea9c1ef8bab9ee44258ec395dbeb5ad77f367d9713813d419d399f",
+      "currentPhaseSha256": "2fbe259fa2f3aa4a7a7fc058b26f17269e6573680b586ac522b317415c368081",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-verb.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-verb.png",
+      "baselineSha256": "a2888dd7484009109f133cbd524139e5d84ca5ca6577006244addb107819ac83",
+      "currentPhaseSha256": "2a4a0f0671cb581602a347a210822cb6daeebfefabcd05cf674800d47c810064",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/offline-verb.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/offline-verb.png",
+      "baselineSha256": "ec776098dc6707218fe047c2b4af3938447a61c69477b323f5b2131d6867a1c2",
+      "currentPhaseSha256": "f158f64d5d6111df98f16d3326ac02ed33976a7c814a291731d5034edfcdcb43",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-card-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase03/screenshots/1366x768-card-back.png",
+      "baselineSha256": "9916922e53920089ad8cf126799a7747ec8cd861d5c618c92efd1ccb9a8b3452",
+      "currentPhaseSha256": "2294d8f28fc28484b5e7f18b0b7c0ab3d6e0a66fa5bd0879f137218615829d25",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase03/screenshots/1366x768-complete.png",
+      "baselineSha256": "a9847578563886d7cba4cd5399e1fec50776bc46321fa8fdffa58737e0ca5b63",
+      "currentPhaseSha256": "a1aec2219fbe459749b2fcd061938c52db5672bef9e306d0b3566fb1fc796629",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase03/screenshots/1366x768-wrong-feedback.png",
+      "baselineSha256": "064bbfea1f4c0dd241c4825e3b5c9ca7a45b31967a67b15e5299fb36b12b37a5",
+      "currentPhaseSha256": "ca32bed4a73529272c07f71399a5fc387c1f9eb191f864755af4b544fc4ee8c0",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase03/screenshots/320x844-complete.png",
+      "baselineSha256": "8c50ea82d85603756e98958d3fdca5b61e747fe9121820e2bb4e473a81bb78a2",
+      "currentPhaseSha256": "ba0fa248154dd25dbd5d66623e921801112e0a72a18798b5cd130631bc99b57e",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase03/screenshots/390x844-complete.png",
+      "baselineSha256": "4d44293fbb5c04a00f4f16364a19179204c328810d2fce8d4019b56da10f1db9",
+      "currentPhaseSha256": "b3b246227bfb66837df959cb5ce5821e8a434f2afa2cc35c60cf0d9dd1e04ef1",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase03/screenshots/offline-browser-reopened.png",
+      "baselineSha256": "1e82ed1b241c212c3bca681e3c7bde56be7d36336e0d4c271b21ea373077e8d6",
+      "currentPhaseSha256": "f77b4f7ff61929cb43ffd3031486fea0db3e2ab7a0cfd44feb0f06d81b66f350",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x500-font100-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x500-font100-expanded.png",
+      "baselineSha256": "4fab18ebbdbe77dced0c8868a54178812f6846f8a427c66ea245be68c4371848",
+      "currentPhaseSha256": "3a3e9ce7aa14aa85c7b0a38ee2a695c103dcd92f8c861645a429940659e9e7bf",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-complete-expanded.png",
+      "baselineSha256": "bc0553ad7b0dd9dc2e4d096aa6db4244f8111801d017492261745b357e6674f5",
+      "currentPhaseSha256": "46a74c72cf3f9fc56fdde277e9896a0e6e9f2297d368f1235d4b6be9bfd9725c",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-complete.png",
+      "baselineSha256": "77176a5e3cee586825707def819e17ae5432f90962725af0b171a7903f05d9e7",
+      "currentPhaseSha256": "c62a468ef74242fd4b8b6f939569895cc716b895e5d2a00feb96fae9a988d715",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-font150-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-font150-expanded.png",
+      "baselineSha256": "a874a9789bfdc477c81b524496305c6ee90ad3ea751da6c9791760907aa6adb6",
+      "currentPhaseSha256": "edb8e1e55fd4f62015b257ea944e062ebad4c2b9a16031998cf361ae305fb33e",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-home.png",
+      "baselineSha256": "9fab8da4825066e5f835598e1417c63f7dda437228c2dbfa97f0f346e4cfb638",
+      "currentPhaseSha256": "2deb9aaf811bf7d843bfbd65d3493152c17aeb8fba50bf9464dce184ee19ccee",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-library.png",
+      "baselineSha256": "e3c3bcb0906aef2d2e0d94c804e895837780c17c531e1b6e4ebb12d846b57172",
+      "currentPhaseSha256": "16b91f5b38cba9f24f662d466def3c75970b18c815b442e8a7d3540b37eb5309",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-measurements.json",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-measurements.json",
+      "baselineSha256": "ee4ea49088c024f0346537ae180e194f6055c19744301040fe29bac54a30b86b",
+      "currentPhaseSha256": "685920727243bc640aed469c7f72b6e21a34ae2d487a321f2d95a71bfa8b0254",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-records.png",
+      "baselineSha256": "a6749eb4192ce6858fc71ce24f765bf6b634913d5a9b102e557643dcdf6571a3",
+      "currentPhaseSha256": "b98973fffc07632655342437c032ad1b059c1e15579b3b3d9ac72efe1a578ad1",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-settings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-settings.png",
+      "baselineSha256": "33975d7ec811b115e1d91f3e6f5d6771a3c95b7f6ba0868c17d1d7116840ce02",
+      "currentPhaseSha256": "ec0997bdde41e53e4c85340cab7123f898a184e7a07877fb3d75b35b61253c07",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-word-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-word-back.png",
+      "baselineSha256": "e3ff0657ab224b6f3a9d117ff1e4785a47f0c01931d043c83d3f80b0e00bda3b",
+      "currentPhaseSha256": "7a10e19753b155e25e3bbfc7ef09361b778f4846a29fc8a4ebdf56d7838e0eca",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1280x720-word-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1280x720-word-front.png",
+      "baselineSha256": "869fece1f80f300be5af511c035b6a934ffcda2198a7df9039ac537db2281561",
+      "currentPhaseSha256": "edf2c1734aa230fb4a925df280eeb81b2cb17d0a702fb4b9d5f95cbbc8cd3a1c",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-complete-expanded.png",
+      "baselineSha256": "7a1fe47e520e179af623c5de15e771bbbb70703d1c5e0b1babd20458b8cfd8d9",
+      "currentPhaseSha256": "43b575dff2c2d713c9bfba0b47119d51a898d484ec721f56c40afe4162c7bbc8",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-complete.png",
+      "baselineSha256": "a9847578563886d7cba4cd5399e1fec50776bc46321fa8fdffa58737e0ca5b63",
+      "currentPhaseSha256": "a1aec2219fbe459749b2fcd061938c52db5672bef9e306d0b3566fb1fc796629",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-home.png",
+      "baselineSha256": "b45c9585ec5a88cef74f169ed4f2b48fddea60969aa6473222697cff212e0cc5",
+      "currentPhaseSha256": "f6f0e9e366f596be58200e397fade64e60a24891982d02674d3163faaefd8f69",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-library.png",
+      "baselineSha256": "7c7edf24078d0619b49fce9b705d7a625439e355e26f333041ba1ef0b7632fd2",
+      "currentPhaseSha256": "46556651e254db177a87e32017126d59ae24f99a78987a97d01a2a00a5805861",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-measurements.json",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-measurements.json",
+      "baselineSha256": "510b5fdd3216d36505d9fa86dd97037f04ca9b0af401e88bedf79f416297f65a",
+      "currentPhaseSha256": "343e9434a3295ed510c67e8399d2893a4cba7120c8dc11dac25c6e6913624eb5",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-records.png",
+      "baselineSha256": "1f27d91fc77663f03b369fc0fa43eb14ccbdef83f2995aeda102de522ab4e355",
+      "currentPhaseSha256": "95a9be9cc8c8d3ba4441f187255cc279f519b90458fdfc70f0c8abddd1ac3642",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-settings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-settings.png",
+      "baselineSha256": "35b5efd66e7f0127e29f97da7c1e1ea75286a9ce8ecd46bea8917fc51d1669f2",
+      "currentPhaseSha256": "6a1d17a2a3e2eb0eefe64c8710069eec240dfcba9096d1471365f28d41c00233",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-word-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-word-back.png",
+      "baselineSha256": "24a85e7d79172ad020bec2fb4267b2ee1131c771a5e581d56b157ce80c9c6a1c",
+      "currentPhaseSha256": "bd96ecdbd019fe77c594533a44817308c0f861d23038a1665e60db05f169ac9e",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1366x768-word-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1366x768-word-front.png",
+      "baselineSha256": "d2958fdc3a5b25a802eae5a603925c8c4e2f51c41afb1cf57400802b859e06a6",
+      "currentPhaseSha256": "83e21524051d4bcafeeca00271f868a35853c606e978c7c114b7ebcabe860f3d",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-complete-expanded.png",
+      "baselineSha256": "4d347a23c1b96b74e92d3cbeaedf700b1df10d76fed13f99a1d3275c2a761430",
+      "currentPhaseSha256": "4ecf491d1720faa67adb6cc5123bd57138eba904fe85643b03a339c495f480cc",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-complete.png",
+      "baselineSha256": "6598c89414ab938c835194b3293a5e8e5985d74cbc6547d9b44d2f3d0d636074",
+      "currentPhaseSha256": "eed6493e7662e280e8c0eccb76cb16cbeae046b9eaef79f11b01ae22db140eb7",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-home.png",
+      "baselineSha256": "9426c79c984c765322314d1e4dd02149712a34a3fcb04655cd80df6f443f1211",
+      "currentPhaseSha256": "6ba35c3e89c30124eb3fd6cc20f114c6270dae22dfef11748be4096e9785c187",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-library.png",
+      "baselineSha256": "0b93e31f9b5b691830a96d8f28db066b696f415868235bfb3a50c12de9d1447b",
+      "currentPhaseSha256": "064a5c457410db85bbf174ed01563c4f8f03948bb887ce559d8fba74c1b16f98",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-measurements.json",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-measurements.json",
+      "baselineSha256": "30e4880e9611ff9fcfd3d852b410430fa70318b6529f6fdc1c9fd9fcde5d3cd5",
+      "currentPhaseSha256": "ee2fcf7a5a146101bda7083b38ccef65ec926c61e0cbb949dd0bd0babea8c7dd",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-records.png",
+      "baselineSha256": "46a8597911c0e56d94ac38e72c32d410e7a3a27e04d33178fad1bdcaf41ab2a7",
+      "currentPhaseSha256": "9adb23859907c65e8b46db49324e0883eea7ea626bf3905c58b7d832ea174aa1",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-settings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-settings.png",
+      "baselineSha256": "22afafb75f904efa56de86fe994e7c9cb5efd9235da794d870126ed37088c1f1",
+      "currentPhaseSha256": "1f67f6a8e5681011ebe9500ecc0f354df471b12340d61409c134d6e19449d3e9",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-word-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-word-back.png",
+      "baselineSha256": "b87fd3c43274c788d5090ba56607ac9be8dbdab4a18508aba7af3568be72c8f8",
+      "currentPhaseSha256": "9563799de430ea4f3cb685a850ac26d39e054e5adc640df6b498c16a6cba040d",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/1920x1080-word-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/1920x1080-word-front.png",
+      "baselineSha256": "6b5a0884ada1a93d5909296e1a4db7d51fc3b834c34006ca208ab95b67802184",
+      "currentPhaseSha256": "f59e5ba03a18f3a3101a815867225e36a762988cf2688dc050d82c888e321d80",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-complete-expanded.png",
+      "baselineSha256": "5e1997858a08deaa9f8bc7808e62bc9c80000bb38e9cb64b7ad8d72185e1ebe6",
+      "currentPhaseSha256": "8b4164a742d3cba3d284e4f1eed2ec732ec253737bc65beca53c5fc4996eb6bd",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-complete.png",
+      "baselineSha256": "8c50ea82d85603756e98958d3fdca5b61e747fe9121820e2bb4e473a81bb78a2",
+      "currentPhaseSha256": "ba0fa248154dd25dbd5d66623e921801112e0a72a18798b5cd130631bc99b57e",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-home.png",
+      "baselineSha256": "58fb37a7e3c0f8ac639cb7e9aa9da75e2ca7d7cf3d9d0e71a32458afd8410d84",
+      "currentPhaseSha256": "9748b2d771d3755841d1245d0f58836c46e0e34d3c94c86b68b2e72cdc9d7ef6",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-library.png",
+      "baselineSha256": "4e8e500f5037154aa2280adb46091cb0082510d994964e333b975de229a5e3f3",
+      "currentPhaseSha256": "0df2955afde9bf329382e25fd85b551d9000816df450a4ee9c18822bc8f80aec",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-measurements.json",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-measurements.json",
+      "baselineSha256": "68496dcc5bf8fb18f78bc3cb5c4f9a99434dfda75f412d39c87426349babbad5",
+      "currentPhaseSha256": "463a71ab1c8dfe3d12ba395ee0e3df9d96a523226b6506a1f4ac44d5f65a7652",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-records.png",
+      "baselineSha256": "b7f4e329d76d0db517cdc0126ac1b32ead28bd4fe1daac5698013bebb1936e09",
+      "currentPhaseSha256": "dc307acc18f65adee32731e8008b5dbe607ec25028606c4d2b1dd53158888f97",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-settings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-settings.png",
+      "baselineSha256": "44bc08ecd4eeac438bb3b42d3b62b58cab274a06e86dfcf37553923b8ff15f97",
+      "currentPhaseSha256": "1be9d84d48250876745670fe7cff28fa41f8cef28cd4656cb957e7f88c248bf3",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-word-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-word-back.png",
+      "baselineSha256": "1264336772fbe1cdf39d4dc465f7878c9e65e182a0bd6a2cd1d349763aac75d7",
+      "currentPhaseSha256": "24ea33ec5f886dacc70abbe20f6223d28e1a6368a9bed8389fae206670843ee5",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/320x844-word-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/320x844-word-front.png",
+      "baselineSha256": "776106c9edac5de4b444aaf3ee128a6d04f7e858fabe1bcc70b43750deef3b7e",
+      "currentPhaseSha256": "4babe9c347c8e5539c1dceedfa05c146ddbff32ce6ba8bc5cc5206c62b0a1a52",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-complete-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-complete-expanded.png",
+      "baselineSha256": "320b89f15cb0f5bd223fd3f2338c39f9bba739cf0660d23b521aa9895c2da885",
+      "currentPhaseSha256": "b872115c021a83a3079c9aba198083ba4c7bcb510f39217bcf41b3de12289f2b",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-complete.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-complete.png",
+      "baselineSha256": "4d44293fbb5c04a00f4f16364a19179204c328810d2fce8d4019b56da10f1db9",
+      "currentPhaseSha256": "b3b246227bfb66837df959cb5ce5821e8a434f2afa2cc35c60cf0d9dd1e04ef1",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-home.png",
+      "baselineSha256": "a038a2d5945925f8290047401045d1e416f53c1dcbc350cf10b30295580cff19",
+      "currentPhaseSha256": "4113cb5ef6899851167d7ffb5111ecf37182e625b7fe22b17c5ce723b96438c7",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-library.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-library.png",
+      "baselineSha256": "c3d000342e34fe56d08ca601a1649e9afab99812c290b7c8623ef0daea503301",
+      "currentPhaseSha256": "cf4f5d53967da43426f45037083636d1fce9318e07893e819bfc527d50d37b9b",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-measurements.json",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-measurements.json",
+      "baselineSha256": "3a3be50ab66910cd77205ce80ba13819226b48bfd64e32cd0480ab70cbbff461",
+      "currentPhaseSha256": "215003404a331ff9cbd8bd075abd9a28c98f446f095a571d9735f49a9ab48fd7",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-records.png",
+      "baselineSha256": "5e534b9c937f48ed787ba6dfec039280137cc4cec329e9511fb540fd82bb07eb",
+      "currentPhaseSha256": "ebdaea89d646b244c48fc932e7c987e7a2b39dbfd736536c0d612020b02588d3",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-settings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-settings.png",
+      "baselineSha256": "c9d566251b64518a847de4f08beba0d2a05870f3d756b2889b37bd669ebe8554",
+      "currentPhaseSha256": "8b68b172ca3ffe68f6850cd117d8db2177fc0cba705c6966423d3e57deedf04e",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-word-back.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-word-back.png",
+      "baselineSha256": "bdcb06024e90b0e1e3504ad7648579d84122cd9351047734572b6b2fbbd32dcd",
+      "currentPhaseSha256": "3481b6ef9648989e7973e7e6c3b35d3191c672f7979f7e93de9bae94eb59c3a4",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/390x844-word-front.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/390x844-word-front.png",
+      "baselineSha256": "bc0e385b81997e4c9039d26dab5111b4c0c820b248a296a6ff001db233c2990b",
+      "currentPhaseSha256": "fe219465e248314e0aaddc177bdb868c0692af24ad9435101fdd59f2e9a7dbcb",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase035/after/640x360-font100-expanded.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase035/after/640x360-font100-expanded.png",
+      "baselineSha256": "9c78833b1853388765d381ff2c823be67d6e06a4e1859654979bb21d47cfc663",
+      "currentPhaseSha256": "701d0ae1eedf91ac767d4af1805eb386f59bc8d2242a566bff16ea98e54ec612",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-plan.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase04/screenshots/1280x720-plan.png",
+      "baselineSha256": "3518cf8828aaff7162add1ec1e6b156a89e91587cd849581d2f7a7c0e8a6478c",
+      "currentPhaseSha256": "c0d372cb8a761951b284db47ba9ed81bd967fc32bcc10d2588755f221f356cae",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-plan.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase04/screenshots/1366x768-plan.png",
+      "baselineSha256": "7b940849d69dd570d9361a8894aee533bab9644fe5542f7a7b0fefe9f181c0f3",
+      "currentPhaseSha256": "8f89b3c2517a89ba5e547d2d661c093cfe0ce4275ee7ade0355a36056f8342be",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-plan.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase04/screenshots/1920x1080-plan.png",
+      "baselineSha256": "0ad94df9160e00758baa8fafd6a7775fb045e029c837b35a3b766f21df4b9e90",
+      "currentPhaseSha256": "dd88fc0741b95ab4d1ea1be9cd009460580feaa3691aedbfa929e13e4e211b9b",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-plan.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase04/screenshots/320x844-plan.png",
+      "baselineSha256": "628542e5b05bb8ee7579434f1b5b46b5f00bd948c32754df3dee2c2ca83983e2",
+      "currentPhaseSha256": "dabb25ee4350cc26bb9b1c98d7fe9e7b17cf6c5144c0684ef434a7f3104d1cbf",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-plan.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase04/screenshots/390x844-plan.png",
+      "baselineSha256": "cfdf72af4357c3cbc95ad8f933ff0932c1e045c9f0debba5f693e539e984a878",
+      "currentPhaseSha256": "9d778250de107477cbfbe3c75628fd05ebb3f7edecf95a789d14773e403a4c95",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/offline-review-restored.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase04/screenshots/offline-review-restored.png",
+      "baselineSha256": "6d32ab4c3de64078284eb27aa81e408b81c0ac4ccb8777826ea8ba0a124a346d",
+      "currentPhaseSha256": "3881cd0b4a4777bb47c235bb3ad3361d6beeceb771f2510a01d77e645129c97e",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-greetings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase05/screenshots/1366-greetings.png",
+      "baselineSha256": "7c2b7e2ad8f728b89c17deaf1cd8200bc494bc92280b0766a9c052375e6e008e",
+      "currentPhaseSha256": "003d7f57248952cd33ad6b34c20b1dc0edf3f533d3684c47510736b3ff3a95ba",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-greetings.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase05/screenshots/320-greetings.png",
+      "baselineSha256": "565ad4fbb896dc8768a7d05fd2d3c9268767e2c70b9cb8b9a0c144f0bff9ac20",
+      "currentPhaseSha256": "c4cee687d05e2bbf202f592c0d8888a5249848798f6ef9e61a48fb657f85ec52",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/ui-optimization/after/1366x500-font100-home.png",
+      "baselineSha256": "42ec2b9d7c9746df8fcf3456dc47e55f4f4276eeba3e94f204f439f713dcd544",
+      "currentPhaseSha256": "ebac1e95a070a1358a221b0665f4225bbe6483791ff8e87505755725e384e86c",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/ui-optimization/after/1366x500-font100-records.png",
+      "baselineSha256": "a8e5d37a3657770d2f0b9ac45721b66e230e112df3b8f619d407c4e01b25a179",
+      "currentPhaseSha256": "a4f6e05088f86d4727c15b4775833b29ab8206224e2e52726bc8a03d518bdf82",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "currentPhaseCopy": "docs/phase06/regression/ui-optimization/after/1366x768-font150-home.png",
+      "baselineSha256": "70c9ca8c8667fd10ac622847371934c8d63b5d1a4c6052f14d3a8a49aaec94eb",
+      "currentPhaseSha256": "97a9388e494155eb06d3c46c9ebbe68b69bd65f0ff0d22319cb183922359d3c5",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "currentPhaseCopy": "docs/phase06/regression/ui-optimization/after/1366x768-font150-records.png",
+      "baselineSha256": "66b76ba57e92d74475bec07f71bb931274ba59129500ac00a6efbea33e2ff792",
+      "currentPhaseSha256": "665da6489de1d55acffad662b17de9f78be7adb9622e209ceb8c675cb854b847",
+      "method": "copy real regression output, restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-family.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/1366x768-family.png",
+      "currentPhaseSha256": "925b3e698083c423c5d54e74c3b1888d0d4e2ba9caee638fc656250deaf802fb",
+      "method": "move new generated output into current phase"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-family.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/320x844-family.png",
+      "currentPhaseSha256": "dcd9c3370abfae29cf4143074ee29beaff859e50f9b179e517600d595d8d5b38",
+      "method": "move new generated output into current phase"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-family.png",
+      "currentPhaseCopy": "docs/phase06/regression/phase02/screenshots/390x844-family.png",
+      "currentPhaseSha256": "c2cba0e24a37cacc7de67c376982992c208ddaef4f89fc7224599407c5f37524",
+      "method": "move new generated output into current phase"
+    }
+  ]
+}

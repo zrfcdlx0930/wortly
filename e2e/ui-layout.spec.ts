@@ -37,6 +37,10 @@ for (const [width, height] of [
     for (const route of ['/', '/records']) {
       await page.goto(`/#${route}`)
       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+      // 缓存提示异步出现；必须在它占位后验证首屏，不能靠时序漏测。
+      await expect(
+        page.getByRole('complementary', { name: '应用缓存提示' }),
+      ).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
       if (route === '/')
         await expect(page.locator('.daily-card > div').first()).toHaveCSS(
@@ -56,6 +60,10 @@ for (const [width, height] of [
       expect(bounds.scroll).toBeLessThanOrEqual(bounds.available + 1)
       expect(bounds.contentBottom).toBeLessThanOrEqual(bounds.mainBottom)
       expect(bounds.navTop).toBeGreaterThanOrEqual(bounds.mainBottom)
+      if (width === 1366)
+        await page.screenshot({
+          path: `docs/phase06/screenshots/1366-cache-notice-${route === '/' ? 'home' : 'records'}-after-fix.png`,
+        })
     }
   })
 }

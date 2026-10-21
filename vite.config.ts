@@ -34,6 +34,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // 等待用户确认激活；本地事务由界面等待完成，旧版打开新库会拒绝写入。
+        skipWaiting: false,
+        clientsClaim: true,
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',

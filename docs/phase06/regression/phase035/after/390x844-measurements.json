@@ -1,0 +1,106 @@
+[
+  {
+    "name": "home",
+    "documentScroll": 1483,
+    "viewport": 844,
+    "mainScroll": 1403,
+    "mainClient": 1403,
+    "horizontal": false
+  },
+  {
+    "name": "library",
+    "documentScroll": 3126,
+    "viewport": 844,
+    "mainScroll": 3046,
+    "mainClient": 3046,
+    "horizontal": false
+  },
+  {
+    "name": "records",
+    "documentScroll": 1557,
+    "viewport": 844,
+    "mainScroll": 1477,
+    "mainClient": 1477,
+    "horizontal": false
+  },
+  {
+    "name": "settings",
+    "documentScroll": 1603,
+    "viewport": 844,
+    "mainScroll": 1523,
+    "mainClient": 1523,
+    "horizontal": false
+  },
+  {
+    "name": "legacy-demo",
+    "documentScroll": 844,
+    "viewport": 844,
+    "mainScroll": 764,
+    "mainClient": 764,
+    "horizontal": false
+  },
+  {
+    "name": "word-front",
+    "documentScroll": 844,
+    "viewport": 844,
+    "mainScroll": 764,
+    "mainClient": 764,
+    "horizontal": false
+  },
+  {
+    "name": "word-back",
+    "documentScroll": 922,
+    "viewport": 844,
+    "mainScroll": 842,
+    "mainClient": 842,
+    "horizontal": false
+  },
+  {
+    "name": "learning-front",
+    "documentScroll": 1218,
+    "viewport": 844,
+    "mainScroll": 1138,
+    "mainClient": 1138,
+    "horizontal": false
+  },
+  {
+    "name": "learning-back",
+    "documentScroll": 1360,
+    "viewport": 844,
+    "mainScroll": 1280,
+    "mainClient": 1280,
+    "horizontal": false
+  },
+  {
+    "name": "question",
+    "documentScroll": 1201,
+    "viewport": 844,
+    "mainScroll": 1121,
+    "mainClient": 1121,
+    "horizontal": false
+  },
+  {
+    "name": "wrong-feedback",
+    "documentScroll": 1128,
+    "viewport": 844,
+    "mainScroll": 1048,
+    "mainClient": 1048,
+    "horizontal": false
+  },
+  {
+    "name": "complete",
+    "documentScroll": 1158,
+    "viewport": 844,
+    "mainScroll": 1078,
+    "mainClient": 1078,
+    "horizontal": false
+  },
+  {
+    "name": "complete-expanded",
+    "documentScroll": 1593,
+    "viewport": 844,
+    "mainScroll": 1513,
+    "mainClient": 1513,
+    "horizontal": false
+  }
+]

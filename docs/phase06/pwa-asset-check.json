@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-10-21T07:24:44.442Z",
+  "manifest": {
+    "name": "Wortly · 德语词汇学习",
+    "short_name": "Wortly",
+    "description": "每天一点德语，从一个单词开始。",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#F7F9F5",
+    "theme_color": "#F7F9F5",
+    "lang": "zh-CN",
+    "scope": "./",
+    "id": "./",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      },
+      {
+        "src": "icons/maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+    ]
+  },
+  "icons": [
+    {
+      "file": "public/icons/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "format": "png",
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+    },
+    {
+      "file": "public/icons/maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+    }
+  ],
+  "actualOsInstallation": "未验证"
+}
