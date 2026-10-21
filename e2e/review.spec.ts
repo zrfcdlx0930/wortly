@@ -298,7 +298,7 @@ test('浏览器v1迁移、双击和多页同事件去重、跨天刷新、暂停
         r.onerror = () => reject(r.error)
       }),
   )
-  expect(raw.version).toBe(2)
+  expect(raw.version).toBe(3)
   expect(raw.backups[0]!.rawState).toEqual(old)
   expect(raw.events.some((e) => e.id === oldEvent.id)).toBe(true)
   await page.getByRole('button', { name: '翻卡查看释义' }).click()

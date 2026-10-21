@@ -1,0 +1,407 @@
+import { z } from 'zod'
+import {
+  learningStateSchema,
+  learningCommandSchema,
+  dimensions,
+} from '../learning/model'
+import type { LearningScope, LearningState } from '../learning/model'
+import type { LexiconEntry } from '../lexicon/schema'
+import {
+  instantSchema,
+  fsrsLogSchema,
+  reviewExtensionSchema,
+} from '../review/model'
+
+export const preferencesSchema = z
+  .object({
+    version: z.literal(1),
+    ttsEnabled: z.boolean(),
+    voiceURI: z.string().max(500).nullable(),
+  })
+  .strict()
+export type Preferences = z.infer<typeof preferencesSchema>
+export const defaultPreferences = (): Preferences => ({
+  version: 1,
+  ttsEnabled: false,
+  voiceURI: null,
+})
+const feedback = z
+  .object({
+    wordId: z.string().optional(),
+    dimension: z.enum(dimensions),
+    correct: z.boolean(),
+    selectedLabel: z.string().optional(),
+    correctLabel: z.string().optional(),
+    explanation: z.string().optional(),
+  })
+  .strict()
+export const storedEventSchema = z
+  .object({
+    id: z.string().min(1).max(250),
+    scope: z.enum(['real', 'demo']),
+    at: instantSchema,
+    day: z.string().optional(),
+    type: z.string().optional(),
+    command: learningCommandSchema.optional(),
+    clockMode: z.enum(['system', 'demo-simulated']).optional(),
+    observedAt: instantSchema.nullable().optional(),
+    wordId: z.string().nullable().optional(),
+    fsrs: reviewExtensionSchema.shape.reviewLogs.element.nullable().optional(),
+    feedback: feedback.nullable().optional(),
+    flow: z.enum(['new', 'reinforcement', 'review', 'settings']).optional(),
+    taskKind: z
+      .enum(['initial', 'retry', 'plural-check'])
+      .nullable()
+      .optional(),
+    sessionId: z.string().nullable().optional(),
+    completedGroup: z
+      .enum(['new', 'review', 'reinforcement'])
+      .nullable()
+      .optional(),
+  })
+  .strict()
+export type StoredEvent = z.infer<typeof storedEventSchema>
+export interface LearningSnapshot {
+  state: LearningState
+  events: StoredEvent[]
+  preferences: Preferences
+}
+export const backupSchema = z
+  .object({
+    application: z.literal('Wortly'),
+    formatVersion: z.literal(1),
+    storageVersion: z.literal(3),
+    fsrsVersion: z.literal('5.4.2'),
+    id: z.uuid(),
+    exportedAt: instantSchema,
+    scope: z.enum(['real', 'demo']),
+    catalog: z.array(
+      z
+        .object({
+          id: z.string(),
+          contentVersion: z.string().regex(/^\d+\.\d+\.\d+$/),
+        })
+        .strict(),
+    ),
+    payload: z
+      .object({
+        state: learningStateSchema,
+        events: z.array(storedEventSchema),
+        preferences: preferencesSchema,
+      })
+      .strict(),
+  })
+  .strict()
+export type LearningBackup = z.infer<typeof backupSchema>
+export const maxBackupBytes = 20 * 1024 * 1024
+export function activeEvents(events: readonly StoredEvent[]): StoredEvent[] {
+  const reset = Math.max(
+    -1,
+    ...events
+      .filter((event) => event.type === 'reset-demo')
+      .map((event) => event.command?.expectedRevision ?? -1),
+  )
+  return events.filter(
+    (event) => !event.command || event.command.expectedRevision >= reset,
+  )
+}
+function references(snapshot: LearningSnapshot): Set<string> {
+  const s = snapshot.state,
+    ids = new Set<string>()
+  const add = (values: readonly string[]) => values.forEach((id) => ids.add(id))
+  add(Object.keys(s.progress))
+  add(Object.keys(s.memoryCards))
+  add(Object.keys(s.weakness))
+  Object.values(s.plans).forEach((plan) => add(plan.wordIds))
+  s.groups.forEach((group) => add(group.wordIds))
+  if (s.session) {
+    add(s.session.wordIds)
+    add(Object.keys(s.session.versions))
+    add(s.session.history)
+    add(s.session.pending.map((task) => task.wordId))
+    add([s.session.task.wordId])
+    if (s.session.feedback) add([s.session.feedback.wordId])
+  }
+  if (s.reviewSession) {
+    add(s.reviewSession.wordIds)
+    add(Object.keys(s.reviewSession.versions))
+    add(Object.keys(s.reviewSession.cardRevisions))
+    add(s.reviewSession.ratings.map((rating) => rating.wordId))
+  }
+  if (s.reinforcementSession) {
+    add(Object.keys(s.reinforcementSession.versions))
+    add(s.reinforcementSession.tasks.map((task) => task.wordId))
+    add(s.reinforcementSession.pending.map((task) => task.wordId))
+    if (s.reinforcementSession.feedback)
+      add([s.reinforcementSession.feedback.wordId])
+  }
+  add(s.reviewLogs.map((log) => log.wordId))
+  for (const event of snapshot.events) {
+    if (event.wordId) add([event.wordId])
+    if (event.feedback?.wordId) add([event.feedback.wordId])
+    if (event.fsrs) add([event.fsrs.wordId])
+    if (event.command && 'wordId' in event.command) add([event.command.wordId])
+  }
+  return ids
+}
+const validDay = (day: string) =>
+  /^\d{4}-\d{2}-\d{2}$/.test(day) &&
+  Number.isFinite(Date.parse(day)) &&
+  new Date(`${day}T00:00:00Z`).toISOString().slice(0, 10) === day
+export function validateBackup(
+  input: unknown,
+  scope: LearningScope,
+  catalog: readonly LexiconEntry[],
+): { backup: LearningBackup; warnings: string[] } {
+  const parsed = backupSchema.safeParse(input)
+  if (!parsed.success)
+    throw new Error(
+      '备份结构或版本不兼容：' +
+        parsed.error.issues
+          .slice(0, 5)
+          .map((issue) => `${issue.path.join('.')} ${issue.message}`)
+          .join('；'),
+    )
+  const b = parsed.data,
+    s = b.payload.state,
+    problems: string[] = [],
+    warnings: string[] = []
+  if (b.scope !== scope || s.scope !== scope)
+    problems.push('正式与演示模式不匹配，拒绝跨模式恢复')
+  if (scope === 'real' && s.demoOffsetMs !== 0)
+    problems.push('正式数据不能含演示时钟')
+  const manifest = new Map(
+      b.catalog.map((word) => [word.id, word.contentVersion]),
+    ),
+    ids = references(b.payload)
+  if (manifest.size !== b.catalog.length || manifest.size !== ids.size)
+    problems.push('词条清单重复或与引用不完整对应')
+  const allowed = (id: string) =>
+    scope === 'real' ? /^wl-\d{4}$/.test(id) : /^fixture-wl-\d{4}$/.test(id)
+  for (const id of ids) {
+    const word = catalog.find((entry) => entry.id === id)
+    if (!allowed(id) || !word) problems.push(`未知或跨模式词条：${id}`)
+    else if (word.contentVersion !== manifest.get(id))
+      problems.push(`${id}词条版本不兼容，不会丢弃记录`)
+    else if (scope === 'real' && word.review.status !== 'published')
+      warnings.push(`${id}当前未发布，保留历史但不能正式学习/复习`)
+  }
+  for (const id of manifest.keys())
+    if (!ids.has(id)) problems.push(`多余词条引用：${id}`)
+  const version = (id: string, value: string) => {
+    if (manifest.get(id) !== value) problems.push(`${id}记录内容版本不匹配`)
+  }
+  for (const p of Object.values(s.progress)) {
+    version(p.wordId, p.contentVersion)
+    if (
+      !!p.firstCompletedAt !== !!p.firstCompletedDay ||
+      (p.firstCompletedDay && !validDay(p.firstCompletedDay))
+    )
+      problems.push('首次完成时间/日期不匹配')
+    for (const score of Object.values(p.dimensions))
+      if (
+        score &&
+        (score.correct + score.wrong !== score.attempts ||
+          score.retryAttempts > score.attempts)
+      )
+        problems.push('维度次数关系错误')
+  }
+  for (const [key, plan] of Object.entries(s.plans))
+    if (
+      key !== plan.day ||
+      !validDay(key) ||
+      new Set(plan.wordIds).size !== plan.wordIds.length
+    )
+      problems.push('每日计划日期或词条重复')
+  if (
+    s.activityDays.some((day) => !validDay(day)) ||
+    new Set(s.activityDays).size !== s.activityDays.length
+  )
+    problems.push('活跃日期无效或重复')
+  if (new Set(s.groups.map((group) => group.id)).size !== s.groups.length)
+    problems.push('已完成学习组重复')
+  const sessions = [s.session, s.reviewSession, s.reinforcementSession]
+  for (const session of sessions)
+    if (session) {
+      if (scope === 'real' && session.phase !== 'complete' && Object.keys(session.versions).some((id) => catalog.find((entry) => entry.id === id)?.review.status !== 'published')) problems.push('未完成正式会话引用未发布词条，需匹配的已发布词库才能恢复')
+      for (const [id, v] of Object.entries(session.versions)) version(id, v)
+      if ((session.phase === 'complete') !== !!session.finishedAt)
+        problems.push('会话阶段与完成时间不一致')
+    }
+  if (s.session) {
+    const session = s.session
+    if (
+      new Set(session.wordIds).size !== session.wordIds.length ||
+      session.nextIndex > session.wordIds.length ||
+      !session.wordIds.includes(session.task.wordId) ||
+      session.history.some((id) => !session.wordIds.includes(id)) ||
+      session.pending.some((task) => !session.wordIds.includes(task.wordId))
+    )
+      problems.push('新词会话队列或位置无效')
+    for (const id of session.wordIds)
+      if (!session.versions[id]) problems.push('新词会话缺少版本')
+    if (
+      (session.phase === 'question' && !session.question) ||
+      (session.phase === 'feedback' && !session.feedback)
+    )
+      problems.push('新词会话缺少题目/反馈')
+  }
+  const checkQuestion = (
+    q: { choices: { key: string; label: string }[]; correctKey: string } | null,
+  ) => {
+    if (
+      q &&
+      (q.choices.length < 2 ||
+        q.choices.length > 4 ||
+        new Set(q.choices.map((choice) => choice.key)).size !==
+          q.choices.length ||
+        !q.choices.some((choice) => choice.key === q.correctKey))
+    )
+      problems.push('题目选项或答案关联无效')
+  }
+  checkQuestion(s.session?.question ?? null)
+  checkQuestion(s.reinforcementSession?.question ?? null)
+  if (s.reinforcementSession) {
+    const session = s.reinforcementSession
+    if (
+      !session.tasks.length ||
+      session.index > session.tasks.length ||
+      (session.phase !== 'complete' && session.index >= session.tasks.length)
+    )
+      problems.push('强化会话位置无效')
+    for (const task of session.tasks)
+      if (!s.progress[task.wordId] || !session.versions[task.wordId])
+        problems.push('强化目标没有学习记录或版本')
+  }
+  const eventIds = new Set<string>(),
+    events = activeEvents(b.payload.events)
+  for (const event of b.payload.events) {
+    if (eventIds.has(event.id)) problems.push('事件ID重复，拒绝重复计数')
+    eventIds.add(event.id)
+    if (
+      event.scope !== scope ||
+      (scope === 'real' && event.clockMode === 'demo-simulated')
+    )
+      problems.push('事件模式不匹配')
+    if (event.day && !validDay(event.day)) problems.push('事件日期无效')
+    if (
+      event.command &&
+      (event.command.id !== event.id ||
+        event.command.scope !== event.scope ||
+        event.command.type !== event.type ||
+        event.command.at !== event.at ||
+        event.command.day !== event.day ||
+        event.command.expectedRevision >= s.revision)
+    )
+      problems.push('事件与命令或状态版本不匹配')
+    if (event.feedback?.wordId && event.wordId !== event.feedback.wordId)
+      problems.push('答案反馈词条不匹配')
+    if (
+      event.fsrs &&
+      (event.type !== 'review-rate' ||
+        event.fsrs.id !== event.id ||
+        event.fsrs.wordId !== event.wordId ||
+        event.fsrs.log.review !== event.at)
+    )
+      problems.push('FSRS事件关联不匹配')
+  }
+  for (const log of s.reviewLogs) {
+    fsrsLogSchema.parse(log.log)
+    if (!validDay(log.day) || !s.memoryCards[log.wordId])
+      problems.push('复习日志日期或记忆卡关联无效')
+    const e = events.find((event) => event.id === log.id)
+    if (!e || !e.fsrs || JSON.stringify(e.fsrs) !== JSON.stringify(log))
+      problems.push('复习日志缺少对应唯一持久化事件')
+    if (log.log.rating !== { Again: 1, Hard: 2, Good: 3 }[log.rating])
+      problems.push('评分名称与FSRS等级不匹配')
+  }
+  for (const event of events)
+    if (
+      event.type === 'review-rate' &&
+      !s.reviewLogs.some((log) => log.id === event.id)
+    )
+      problems.push('评分事件没有对应调度日志')
+  for (const [id, memory] of Object.entries(s.memoryCards)) {
+    version(id, memory.contentVersion)
+    const card = memory.card,
+      logs = s.reviewLogs.filter((log) => log.wordId === id)
+    if (
+      card.lapses > card.reps ||
+      card.reps !== logs.length ||
+      memory.revision !== logs.length ||
+      memory.firstCompletionAt !== s.progress[id]?.firstCompletedAt
+    )
+      problems.push('FSRS计数或首次完成关联不一致')
+    if (
+      card.reps === 0
+        ? card.state !== 0 || !!card.last_review
+        : !card.last_review || card.stability <= 0 || card.state === 0
+    )
+      problems.push('FSRS状态与评分次数不一致')
+    if (
+      card.last_review &&
+      (Date.parse(card.due) < Date.parse(card.last_review) ||
+        logs.at(-1)?.log.review !== card.last_review)
+    )
+      problems.push('FSRS到期或最后复习时间不一致')
+  }
+  if (s.reviewSession) {
+    const session = s.reviewSession
+    for (const id of session.wordIds)
+      if (
+        !s.memoryCards[id] ||
+        !session.versions[id] ||
+        session.cardRevisions[id] === undefined
+      )
+        problems.push('复习队列没有对应长期卡/版本')
+    if (
+      session.ratings.length !==
+      session.index + (session.phase === 'rated' ? 1 : 0)
+    )
+      problems.push('复习位置与评分数量不匹配')
+  }
+  if (problems.length)
+    throw new Error(
+      '备份校验失败：' + [...new Set(problems)].slice(0, 8).join('；'),
+    )
+  return { backup: b, warnings: [...new Set(warnings)] }
+}
+export function createBackup(
+  snapshot: LearningSnapshot,
+  catalog: readonly LexiconEntry[],
+  at = new Date(),
+  id = crypto.randomUUID(),
+): LearningBackup {
+  const manifest = [...references(snapshot)].sort().map((id) => ({
+    id,
+    contentVersion:
+      catalog.find((entry) => entry.id === id)?.contentVersion ?? 'unknown',
+  }))
+  const backup = {
+    application: 'Wortly',
+    formatVersion: 1,
+    storageVersion: 3,
+    fsrsVersion: '5.4.2',
+    id,
+    exportedAt: at.toISOString(),
+    scope: snapshot.state.scope,
+    catalog: manifest,
+    payload: structuredClone(snapshot),
+  }
+  return validateBackup(backup, snapshot.state.scope, catalog).backup
+}
+export function parseBackup(
+  text: string,
+  scope: LearningScope,
+  catalog: readonly LexiconEntry[],
+) {
+  if (new TextEncoder().encode(text).byteLength > maxBackupBytes)
+    throw new Error('备份超过20MB，未读取或修改数据')
+  let input: unknown
+  try {
+    input = JSON.parse(text.replace(/^\uFEFF/, ''))
+  } catch {
+    throw new Error('不是有效的UTF-8 JSON备份，未修改数据')
+  }
+  return validateBackup(input, scope, catalog)
+}

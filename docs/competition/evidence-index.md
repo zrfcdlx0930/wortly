@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：05；当前归档任务：phase05-lexicon。
+当前阶段：06；当前归档任务：phase06-integration。
 
-索引覆盖的内容提交：20050f4d2a63f75ddd8a87118dddc32043d6960e。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：97a904a1731629431d1e219d40b57d4378251b73。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -30,6 +30,7 @@
 - **全站学习体验与视觉精修**： [Prompt](prompt-history/phase035-experience/original-prompt.txt) · [工作摘要](prompt-history/phase035-experience/work-summary.md) · [可见消息](prompt-history/phase035-experience/visible-messages-2026-10-19T15-51-00-704Z.md) · 待手动导出
 - **FSRS间隔复习与分维度强化**： [Prompt](prompt-history/phase04-fsrs/original-prompt.txt) · [工作摘要](prompt-history/phase04-fsrs/work-summary.md) · [可见消息](prompt-history/phase04-fsrs/visible-messages-2026-10-20T00-23-57-831Z.md) · 待手动导出
 - **80词扩充与审核发布**： [Prompt](prompt-history/phase05-lexicon/original-prompt.txt) · [工作摘要](prompt-history/phase05-lexicon/work-summary.md) · [可见消息](prompt-history/phase05-lexicon/visible-messages-2026-10-20T05-22-58-372Z.md) · 待手动导出
+- **离线与备份恢复及记录集成**： [Prompt](prompt-history/phase06-integration/original-prompt.txt) · [工作摘要](prompt-history/phase06-integration/work-summary.md) · [可见消息](prompt-history/phase06-integration/visible-messages-2026-10-21T02-16-01-425Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -171,6 +172,7 @@
 - [lint](test-results/2026-10-20T15-30-00-825Z-lint.json)：退出码 0，2026-10-20T15:30:00.825Z，14281ms；[原始输出](test-results/2026-10-20T15-30-00-825Z-lint.log)
 - [licenses](test-results/2026-10-20T15-31-08-971Z-licenses.json)：退出码 0，2026-10-20T15:31:08.971Z，3119ms；[原始输出](test-results/2026-10-20T15-31-08-971Z-licenses.log)
 - [format](test-results/2026-10-20T15-33-53-678Z-format.json)：退出码 0，2026-10-20T15:33:53.678Z，8011ms；[原始输出](test-results/2026-10-20T15-33-53-678Z-format.log)
+- [unit](test-results/2026-10-21T02-19-46-651Z-unit.json)：退出码 0，2026-10-21T02:19:46.651Z，36949ms；[原始输出](test-results/2026-10-21T02-19-46-651Z-unit.log)
 
 ## 快速入口
 

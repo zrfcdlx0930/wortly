@@ -31,7 +31,7 @@ export const fsrsCardSchema = z
     last_review: instantSchema.optional(),
   })
   .strict() satisfies z.ZodType<StoredFSRSCard>
-const fsrsLogSchema = z
+export const fsrsLogSchema = z
   .object({
     rating: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     state: z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]),

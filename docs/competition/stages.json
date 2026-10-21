@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "05",
-  "currentStage": "phase05-lexicon",
+  "currentPhase": "06",
+  "currentStage": "phase06-integration",
   "stages": [
     {
       "id": "foundation",
@@ -482,6 +482,31 @@
         "docs/third-party-licenses.md",
         "docs/content-review/entry-register.md",
         "docs/phase04/human-acceptance.md"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase06-integration",
+      "phase": "06",
+      "title": "离线与备份恢复及记录集成",
+      "module": "备份事务/PWA更新/TTS/持久化统计/集成验证",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/",
+        "e2e/",
+        "tests/",
+        "docs/",
+        "README.md",
+        "PRODUCT.md",
+        "vite.config.ts",
+        "package.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase06-integration/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-21T02-19-46-651Z-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

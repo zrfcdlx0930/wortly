@@ -1,4 +1,16 @@
 import type { LexiconEntry } from '../domain/lexicon/schema'
+import {
+  createBackup,
+  validateBackup,
+  defaultPreferences,
+  preferencesSchema,
+  storedEventSchema,
+} from '../domain/backup/model'
+import type {
+  LearningBackup,
+  LearningSnapshot,
+  Preferences,
+} from '../domain/backup/model'
 import { migrateLearningState } from './learning-migration'
 import { ensureMemoryCards } from '../domain/review/state'
 import { applyLearningCommand } from '../domain/learning/engine'
@@ -22,6 +34,20 @@ export type LearningWriteResult = {
   state: LearningState
 }
 export interface LearningRepository {
+  readSnapshot?(): Promise<LearningSnapshot>
+  savePreferences?(
+    preferences: Preferences,
+    expectedRevision: number,
+  ): Promise<void>
+  exportBackup?(
+    catalog: readonly LexiconEntry[],
+    at?: Date,
+  ): Promise<LearningBackup>
+  restoreBackup?(
+    backup: LearningBackup,
+    catalog: readonly LexiconEntry[],
+    expectedRevision: number,
+  ): Promise<void>
   load(pool?: readonly LexiconEntry[]): Promise<LearningState>
   execute(
     command: LearningCommand,
@@ -43,7 +69,7 @@ export class IndexedLearningRepository implements LearningRepository {
       )
     if (!this.database) {
       this.database = new Promise((resolve, reject) => {
-        const request = this.factory!.open(learningDatabaseNames[this.scope], 2)
+        const request = this.factory!.open(learningDatabaseNames[this.scope], 3)
         let rejected = false
         let migrationFailure: unknown
         request.onupgradeneeded = (event) => {
@@ -54,7 +80,10 @@ export class IndexedLearningRepository implements LearningRepository {
             db.createObjectStore('events', { keyPath: 'id' })
           if (!db.objectStoreNames.contains('migration-backups'))
             db.createObjectStore('migration-backups')
-          if (event.oldVersion === 0) return
+          if (!db.objectStoreNames.contains('preferences'))
+            db.createObjectStore('preferences')
+          // v2状态无需改写；只新增设置存储。v1仍沿用原转换，不清空数据库。
+          if (event.oldVersion === 0 || event.oldVersion >= 2) return
           const tx = request.transaction!
           const states = tx.objectStore('state')
           const root = states.get('root')
@@ -98,7 +127,9 @@ export class IndexedLearningRepository implements LearningRepository {
             new Error(
               migrationFailure
                 ? '旧学习记录迁移失败，原数据已保留；未删除数据库。请保留当前浏览器数据后联系开发者。'
-                : '无法打开本地学习存储，请检查浏览器是否允许本站保存数据，然后重试。',
+                : request.error?.name === 'VersionError'
+                  ? '当前应用早于本地数据库版本，请更新应用后重试；原数据未改动。'
+                  : '无法打开本地学习存储，请检查浏览器是否允许本站保存数据，然后重试。',
             ),
           )
         }
@@ -213,6 +244,30 @@ export class IndexedLearningRepository implements LearningRepository {
             }
             learningStateSchema.parse(next)
             states.put(next, 'root')
+            if (command.type === 'reset-demo') events.clear()
+            const flow =
+              command.type.startsWith('review-') ||
+              command.type === 'start-review'
+                ? 'review'
+                : command.type.startsWith('reinforcement-') ||
+                    command.type === 'start-reinforcement'
+                  ? 'reinforcement'
+                  : ['set-goal', 'reset-demo', 'demo-advance-time'].includes(
+                        command.type,
+                      )
+                    ? 'settings'
+                    : 'new'
+            const finished =
+              flow === 'new'
+                ? next.session?.phase === 'complete' &&
+                  previous.session?.phase !== 'complete'
+                : flow === 'review'
+                  ? next.reviewSession?.phase === 'complete' &&
+                    previous.reviewSession?.phase !== 'complete'
+                  : flow === 'reinforcement'
+                    ? next.reinforcementSession?.phase === 'complete' &&
+                      previous.reinforcementSession?.phase !== 'complete'
+                    : false
             events.add({
               id: command.id,
               scope: this.scope,
@@ -220,16 +275,30 @@ export class IndexedLearningRepository implements LearningRepository {
               day: command.day,
               type: command.type,
               command,
+              flow,
+              taskKind:
+                flow === 'new' ? (previous.session?.task.kind ?? null) : null,
+              sessionId:
+                flow === 'new'
+                  ? (next.session?.id ?? null)
+                  : flow === 'review'
+                    ? (next.reviewSession?.id ?? null)
+                    : flow === 'reinforcement'
+                      ? (next.reinforcementSession?.id ?? null)
+                      : null,
+              completedGroup: finished ? flow : null,
               clockMode: this.scope === 'demo' ? 'demo-simulated' : 'system',
               observedAt: command.observedAt ?? null,
               wordId:
-                command.type === 'review-rate'
-                  ? command.wordId
-                  : command.type.startsWith('reinforcement-')
-                    ? (previous.reinforcementSession?.tasks[
-                        previous.reinforcementSession.index
-                      ]?.wordId ?? null)
-                    : (previous.session?.task.wordId ?? null),
+                command.type === 'reset-demo'
+                  ? null
+                  : command.type === 'review-rate'
+                    ? command.wordId
+                    : command.type.startsWith('reinforcement-')
+                      ? (previous.reinforcementSession?.tasks[
+                          previous.reinforcementSession.index
+                        ]?.wordId ?? null)
+                      : (previous.session?.task.wordId ?? null),
               fsrs:
                 command.type === 'review-rate'
                   ? (next.reviewLogs.at(-1) ?? null)
@@ -255,6 +324,138 @@ export class IndexedLearningRepository implements LearningRepository {
         reject(failure ?? new Error('保存被中断，本次变更未提交。'))
       transaction.oncomplete = () =>
         result ? resolve(result) : reject(new Error('保存没有返回结果。'))
+    })
+  }
+
+  async readSnapshot(): Promise<LearningSnapshot> {
+    const db = await this.open()
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(['state', 'events', 'preferences'], 'readonly')
+      const state = tx.objectStore('state').get('root'),
+        events = tx.objectStore('events').getAll(),
+        preferences = tx.objectStore('preferences').get('root')
+      tx.oncomplete = () => {
+        try {
+          resolve({
+            state: this.parseStored(state.result),
+            events: events.result.map((event: unknown) =>
+              storedEventSchema.parse(event),
+            ),
+            preferences:
+              preferences.result === undefined
+                ? defaultPreferences()
+                : preferencesSchema.parse(preferences.result),
+          })
+        } catch {
+          reject(
+            new Error(
+              '本地状态、事件或设置格式不兼容，原数据保留；未导出或清空。',
+            ),
+          )
+        }
+      }
+      tx.onabort = () =>
+        reject(new Error('读取完整学习快照失败，原数据未改动。'))
+    })
+  }
+
+  async savePreferences(
+    input: Preferences,
+    expectedRevision: number,
+  ): Promise<void> {
+    const preferences = preferencesSchema.parse(input),
+      db = await this.open()
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(['state', 'preferences'], 'readwrite'),
+        states = tx.objectStore('state'),
+        request = states.get('root')
+      let failure: unknown
+      request.onsuccess = () => {
+        try {
+          const state = this.parseStored(request.result)
+          if (state.revision !== expectedRevision)
+            throw new Error('进度或设置已在其他页面变化，请重新读取后操作。')
+          state.revision++
+          states.put(state, 'root')
+          tx.objectStore('preferences').put(preferences, 'root')
+        } catch (error) {
+          failure = error
+          tx.abort()
+        }
+      }
+      tx.oncomplete = () => resolve()
+      tx.onabort = () =>
+        reject(failure ?? new Error('设置保存失败，原设置未改动。'))
+    })
+  }
+
+  async exportBackup(
+    catalog: readonly LexiconEntry[],
+    at = new Date(),
+  ): Promise<LearningBackup> {
+    return createBackup(await this.readSnapshot(), catalog, at)
+  }
+
+  async restoreBackup(
+    input: LearningBackup,
+    catalog: readonly LexiconEntry[],
+    expectedRevision: number,
+  ): Promise<void> {
+    const { backup } = validateBackup(input, this.scope, catalog),
+      db = await this.open()
+    return new Promise((resolve, reject) => {
+      const tx = db.transaction(
+        ['state', 'events', 'preferences', 'migration-backups'],
+        'readwrite',
+      )
+      const states = tx.objectStore('state'),
+        events = tx.objectStore('events'),
+        preferences = tx.objectStore('preferences')
+      const oldState = states.get('root'),
+        oldEvents = events.getAll(),
+        oldPreferences = preferences.get('root')
+      let ready = 0,
+        failure: unknown
+      const replace = () => {
+        if (++ready !== 3) return
+        try {
+          const previous = this.parseStored(oldState.result)
+          if (previous.revision !== expectedRevision)
+            throw new Error(
+              '预览后进度或设置已变化，请重新选择文件预览；没有覆盖。',
+            )
+          tx.objectStore('migration-backups').put(
+            {
+              kind: 'before-restore',
+              savedAt: new Date().toISOString(),
+              sourceBackupId: backup.id,
+              state: oldState.result ?? previous,
+              events: oldEvents.result,
+              preferences: oldPreferences.result ?? defaultPreferences(),
+            },
+            `before-restore:${crypto.randomUUID()}`,
+          )
+          const restored = structuredClone(backup.payload.state)
+          // revision是本机并发栅栏；学习、FSRS、会话与事件内容不重新计算。
+          restored.revision = Math.max(previous.revision, restored.revision) + 1
+          states.put(restored, 'root')
+          events.clear()
+          for (const event of backup.payload.events) events.add(event)
+          preferences.put(backup.payload.preferences, 'root')
+        } catch (error) {
+          failure = error
+          tx.abort()
+        }
+      }
+      oldState.onsuccess = replace
+      oldEvents.onsuccess = replace
+      oldPreferences.onsuccess = replace
+      tx.oncomplete = () => resolve()
+      tx.onabort = () =>
+        reject(
+          failure ??
+            new Error('恢复未完成，事务已回滚，原状态、事件和设置均保留。'),
+        )
     })
   }
 
