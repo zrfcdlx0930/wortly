@@ -112,7 +112,7 @@
 - [实际工作摘要](prompt-history/phase06-integration/work-summary.md)
 - [原始 Prompt](prompt-history/phase06-integration/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：8ac55d8、7075cb4。
+- 已关联提交：8ac55d8、7075cb4、99804d3。
 
 ## 本地归档事件
 
@@ -334,3 +334,4 @@
 - 2026-10-21T08:00:45.623Z · test_recorded · phase06-integration
 - 2026-10-21T08:01:33.600Z · test_recorded · phase06-integration
 - 2026-10-21T08:03:08.130Z · git_commit · phase06-integration · 7075cb4d8a6f35c5c992071626cce0c8dfe70611
+- 2026-10-21T08:04:43.226Z · git_commit · phase06-integration · 99804d36b35476631b9b15548eb631b8ffa4f214
