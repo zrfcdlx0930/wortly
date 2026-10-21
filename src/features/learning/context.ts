@@ -1,5 +1,7 @@
 import { createContext, useContext } from 'react'
 import type { LexiconEntry } from '../../domain/lexicon/schema'
+import type { LearningSnapshot, Preferences } from '../../domain/backup/model'
+import type { LearningRepository } from '../../storage/learning-repository'
 import type {
   LearningIntent,
   LearningScope,
@@ -19,6 +21,11 @@ export interface LearningContextValue {
   message: string | null
   send(intent: LearningIntent): Promise<void>
   reload(): Promise<void>
+  snapshot?: LearningSnapshot
+  preferences?: Preferences
+  runStorage?<T>(
+    operation: (repository: LearningRepository) => Promise<T>,
+  ): Promise<T>
 }
 export const LearningContext = createContext<LearningContextValue | null>(null)
 export function useLearning(): LearningContextValue {

@@ -294,11 +294,25 @@ export class IndexedLearningRepository implements LearningRepository {
                   ? null
                   : command.type === 'review-rate'
                     ? command.wordId
-                    : command.type.startsWith('reinforcement-')
-                      ? (previous.reinforcementSession?.tasks[
-                          previous.reinforcementSession.index
-                        ]?.wordId ?? null)
-                      : (previous.session?.task.wordId ?? null),
+                    : flow === 'review'
+                      ? (previous.reviewSession?.wordIds[
+                          previous.reviewSession.index
+                        ] ??
+                        next.reviewSession?.wordIds[next.reviewSession.index] ??
+                        null)
+                      : flow === 'reinforcement'
+                        ? (previous.reinforcementSession?.tasks[
+                            previous.reinforcementSession.index
+                          ]?.wordId ??
+                          next.reinforcementSession?.tasks[
+                            next.reinforcementSession.index
+                          ]?.wordId ??
+                          null)
+                        : flow === 'new'
+                          ? ((command.type === 'start'
+                              ? next.session?.task.wordId
+                              : previous.session?.task.wordId) ?? null)
+                          : null,
               fsrs:
                 command.type === 'review-rate'
                   ? (next.reviewLogs.at(-1) ?? null)

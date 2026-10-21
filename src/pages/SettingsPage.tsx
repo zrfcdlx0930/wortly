@@ -1,5 +1,8 @@
 import { Archive, Flag, SpeakerHigh } from '@phosphor-icons/react'
-import { BackLink, Button, PageHeading } from '../components/ui'
+import { BackLink, PageHeading } from '../components/ui'
+import { BackupPanel } from '../features/backup/BackupPanel'
+import { SpeechSettings } from '../features/speech/SpeechSettings'
+import { InstallInfo } from '../components/InstallInfo'
 import { useLearning } from '../features/learning/context'
 import {
   GoalSelector,
@@ -8,15 +11,21 @@ import {
 } from '../features/learning/LearningStatus'
 
 export function SettingsPage() {
-  const { ready, error } = useLearning()
+  const { ready, error, scope } = useLearning()
   if (!ready || error) return <LearningStorageStatus />
   return (
     <>
       <BackLink />
       <PageHeading
         title="按照自己的节奏。"
-        description="每日目标保存在当前浏览器；备份和发音尚未实现。"
+        description="每日目标、学习记录与语音偏好保存在当前浏览器，可导出JSON备份。"
       />
+      {scope === 'demo' && (
+        <p className="demo-notice">
+          <span className="demo-label">隔离演示设置</span>
+          这里的备份与设置只作用于演示库。
+        </p>
+      )}
       <div className="settings-list">
         <section className="setting-section">
           <Flag size={26} aria-hidden="true" />
@@ -32,32 +41,21 @@ export function SettingsPage() {
           <Archive size={26} aria-hidden="true" />
           <div>
             <h2>数据与备份</h2>
-            <p>学习进度使用本机IndexedDB；JSON导入导出备份尚未实现。</p>
-            <div className="flex flex-wrap gap-3">
-              <Button variant="secondary" disabled>
-                导出备份
-              </Button>
-              <Button variant="secondary" disabled>
-                导入备份
-              </Button>
-            </div>
+            <BackupPanel />
           </div>
-          <span className="small-tag">尚未实现</span>
+          <span className="small-tag">JSON</span>
         </section>
         <section className="setting-section">
           <SpeakerHigh size={26} aria-hidden="true" />
           <div>
             <h2>德语发音</h2>
-            <p>发音方式与自动播放选项将在后续加入，本阶段不提供语音。</p>
-            <label className="disabled-toggle">
-              <input type="checkbox" disabled />
-              自动播放单词发音
-            </label>
+            <SpeechSettings />
           </div>
-          <span className="small-tag">尚未实现</span>
+          <span className="small-tag">设备可选</span>
         </section>
       </div>
       <section className="offline-info">
+        <InstallInfo />
         <h2>关于离线使用</h2>
         <p>
           <a
@@ -67,7 +65,7 @@ export function SettingsPage() {
           </a>
         </p>
         <p>
-          生产版本首次联网打开并完成缓存后，可离线学习已打包内容并保存或恢复本机进度。外部来源链接需联网；本阶段没有发音或在线AI功能。
+          生产版本首次联网并完成缓存后，可离线使用已打包内容与本机进度。首次未缓存不能保证离线启动；外部来源需联网。离线发音依赖设备本地德语声音，不承诺所有设备可用。
         </p>
         <p>
           可通过支持 PWA 的浏览器菜单安装 Wortly；iOS 可在 Safari

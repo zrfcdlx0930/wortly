@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { dayAtOffset } from '../review/queries'
 import {
   learningStateSchema,
   learningCommandSchema,
@@ -95,11 +96,12 @@ export const backupSchema = z
 export type LearningBackup = z.infer<typeof backupSchema>
 export const maxBackupBytes = 20 * 1024 * 1024
 export function activeEvents(events: readonly StoredEvent[]): StoredEvent[] {
-  const reset = Math.max(
+  const reset = events.reduce(
+    (latest, event) =>
+      event.type === 'reset-demo'
+        ? Math.max(latest, event.command?.expectedRevision ?? -1)
+        : latest,
     -1,
-    ...events
-      .filter((event) => event.type === 'reset-demo')
-      .map((event) => event.command?.expectedRevision ?? -1),
   )
   return events.filter(
     (event) => !event.command || event.command.expectedRevision >= reset,
@@ -152,6 +154,7 @@ export function validateBackup(
   input: unknown,
   scope: LearningScope,
   catalog: readonly LexiconEntry[],
+  purpose: 'restore' | 'export' = 'restore',
 ): { backup: LearningBackup; warnings: string[] } {
   const parsed = backupSchema.safeParse(input)
   if (!parsed.success)
@@ -180,10 +183,11 @@ export function validateBackup(
     scope === 'real' ? /^wl-\d{4}$/.test(id) : /^fixture-wl-\d{4}$/.test(id)
   for (const id of ids) {
     const word = catalog.find((entry) => entry.id === id)
-    if (!allowed(id) || !word) problems.push(`未知或跨模式词条：${id}`)
-    else if (word.contentVersion !== manifest.get(id))
+    if (!allowed(id) || (!word && purpose === 'restore'))
+      problems.push(`未知或跨模式词条：${id}`)
+    else if (purpose === 'restore' && word?.contentVersion !== manifest.get(id))
       problems.push(`${id}词条版本不兼容，不会丢弃记录`)
-    else if (scope === 'real' && word.review.status !== 'published')
+    else if (scope === 'real' && word?.review.status !== 'published')
       warnings.push(`${id}当前未发布，保留历史但不能正式学习/复习`)
   }
   for (const id of manifest.keys())
@@ -220,10 +224,25 @@ export function validateBackup(
     problems.push('活跃日期无效或重复')
   if (new Set(s.groups.map((group) => group.id)).size !== s.groups.length)
     problems.push('已完成学习组重复')
+  for (const group of s.groups)
+    if (group.wordIds.some((id) => !s.progress[id]?.firstCompletedAt))
+      problems.push('已完成组缺少对应首次完成记录')
   const sessions = [s.session, s.reviewSession, s.reinforcementSession]
   for (const session of sessions)
     if (session) {
-      if (scope === 'real' && session.phase !== 'complete' && Object.keys(session.versions).some((id) => catalog.find((entry) => entry.id === id)?.review.status !== 'published')) problems.push('未完成正式会话引用未发布词条，需匹配的已发布词库才能恢复')
+      if (
+        purpose === 'restore' &&
+        scope === 'real' &&
+        session.phase !== 'complete' &&
+        Object.keys(session.versions).some(
+          (id) =>
+            catalog.find((entry) => entry.id === id)?.review.status !==
+            'published',
+        )
+      )
+        problems.push(
+          '未完成正式会话引用未发布词条，需匹配的已发布词库才能恢复',
+        )
       for (const [id, v] of Object.entries(session.versions)) version(id, v)
       if ((session.phase === 'complete') !== !!session.finishedAt)
         problems.push('会话阶段与完成时间不一致')
@@ -284,6 +303,11 @@ export function validateBackup(
     )
       problems.push('事件模式不匹配')
     if (event.day && !validDay(event.day)) problems.push('事件日期无效')
+    if (
+      event.command?.offsetMinutes !== undefined &&
+      dayAtOffset(event.at, event.command.offsetMinutes) !== event.day
+    )
+      problems.push('事件本地日期与时区偏移不匹配')
     if (
       event.command &&
       (event.command.id !== event.id ||
@@ -359,6 +383,33 @@ export function validateBackup(
       session.index + (session.phase === 'rated' ? 1 : 0)
     )
       problems.push('复习位置与评分数量不匹配')
+    const ratedIds = session.wordIds.slice(
+      0,
+      session.index + (session.phase === 'rated' ? 1 : 0),
+    )
+    if (
+      JSON.stringify(session.ratings.map((rating) => rating.wordId)) !==
+      JSON.stringify(ratedIds)
+    )
+      problems.push('复习评分与队列顺序不匹配')
+    for (const id of session.wordIds)
+      if (
+        s.memoryCards[id]?.revision !==
+        (session.cardRevisions[id] ?? -1) + (ratedIds.includes(id) ? 1 : 0)
+      )
+        problems.push('复习会话卡片版本不匹配')
+    for (const rating of session.ratings)
+      if (
+        !s.reviewLogs.some(
+          (log) =>
+            log.sessionId === session.id &&
+            log.wordId === rating.wordId &&
+            log.rating === rating.rating &&
+            log.log.review === rating.at,
+        ) ||
+        rating.due !== s.memoryCards[rating.wordId]?.card.due
+      )
+        problems.push('复习会话评分缺少匹配日志或到期状态')
   }
   if (problems.length)
     throw new Error(
@@ -375,7 +426,13 @@ export function createBackup(
   const manifest = [...references(snapshot)].sort().map((id) => ({
     id,
     contentVersion:
-      catalog.find((entry) => entry.id === id)?.contentVersion ?? 'unknown',
+      snapshot.state.progress[id]?.contentVersion ??
+      snapshot.state.memoryCards[id]?.contentVersion ??
+      snapshot.state.session?.versions[id] ??
+      snapshot.state.reviewSession?.versions[id] ??
+      snapshot.state.reinforcementSession?.versions[id] ??
+      catalog.find((entry) => entry.id === id)?.contentVersion ??
+      'unknown',
   }))
   const backup = {
     application: 'Wortly',
@@ -388,7 +445,20 @@ export function createBackup(
     catalog: manifest,
     payload: structuredClone(snapshot),
   }
-  return validateBackup(backup, snapshot.state.scope, catalog).backup
+  const validated = validateBackup(
+    backup,
+    snapshot.state.scope,
+    catalog,
+    'export',
+  ).backup
+  if (
+    new TextEncoder().encode(JSON.stringify(validated, null, 2)).byteLength >
+    maxBackupBytes
+  )
+    throw new Error(
+      '学习数据超过20MB备份上限，未生成无法恢复的文件；请保留浏览器数据并联系开发者。',
+    )
+  return validated
 }
 export function parseBackup(
   text: string,

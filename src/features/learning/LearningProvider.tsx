@@ -6,13 +6,14 @@ import type {
   LearningCommand,
   LearningIntent,
   LearningScope,
-  LearningState,
 } from '../../domain/learning/model'
 import type { LexiconEntry } from '../../domain/lexicon/schema'
 import { learningRepository } from '../../storage/learning-repository'
 import type { LearningRepository } from '../../storage/learning-repository'
 import { learningPool } from './catalog'
 import { LearningContext } from './context'
+import { defaultPreferences } from '../../domain/backup/model'
+import type { LearningSnapshot } from '../../domain/backup/model'
 
 const wallClock = () => new Date()
 export function LearningProvider({
@@ -36,7 +37,12 @@ export function LearningProvider({
     () => injectedPool ?? learningPool(scope),
     [injectedPool, scope],
   )
-  const [data, setData] = useState(() => emptyLearningState(scope))
+  const [snapshot, setSnapshot] = useState<LearningSnapshot>(() => ({
+    state: emptyLearningState(scope),
+    events: [],
+    preferences: defaultPreferences(),
+  }))
+  const data = snapshot.state
   const [wallNow, setWallNow] = useState(() => clock())
   const [ready, setReady] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -45,17 +51,22 @@ export function LearningProvider({
   const busyRef = useRef(false)
   const mounted = useRef(false)
   const channel = useRef<BroadcastChannel | null>(null)
-  const accept = useCallback((next: LearningState) => {
-    setData((previous) =>
-      next.revision >= previous.revision ? next : previous,
+  const accept = useCallback((next: LearningSnapshot) => {
+    setSnapshot((previous) =>
+      next.state.revision >= previous.state.revision ? next : previous,
     )
   }, [])
   const reload = useCallback(
     () =>
       repository
         .load(pool)
+        .then(async (state) =>
+          repository.readSnapshot
+            ? repository.readSnapshot()
+            : { state, events: [], preferences: defaultPreferences() },
+        )
         .then((loaded) => {
-          assertSessionCatalog(loaded, pool)
+          assertSessionCatalog(loaded.state, pool)
           if (mounted.current) {
             accept(loaded)
             setWallNow(clock())
@@ -145,8 +156,8 @@ export function LearningProvider({
             : {}),
         } as LearningCommand
         const result = await repository.execute(command, pool)
+        await reload()
         if (mounted.current) {
-          accept(result.state)
           setWallNow(clock())
           if (result.status === 'conflict')
             setMessage('其他页面已更新此步骤，已载入最新进度，请继续当前步骤。')
@@ -171,7 +182,31 @@ export function LearningProvider({
         if (mounted.current) setBusy(false)
       }
     },
-    [ready, error, data, scope, clock, repository, pool, accept],
+    [ready, error, data, scope, clock, repository, pool, reload],
+  )
+  const runStorage = useCallback(
+    async <T,>(
+      operation: (repo: LearningRepository) => Promise<T>,
+    ): Promise<T> => {
+      if (busyRef.current || !ready || error)
+        throw new Error('正在保存或存储未就绪，请稍后重试。')
+      busyRef.current = true
+      setBusy(true)
+      try {
+        const result = await operation(repository)
+        await reload()
+        try {
+          channel.current?.postMessage({ storageChanged: true })
+        } catch {
+          /* 聚焦后仍可重读。 */
+        }
+        return result
+      } finally {
+        busyRef.current = false
+        if (mounted.current) setBusy(false)
+      }
+    },
+    [repository, reload, ready, error],
   )
   const now = useMemo(
     () => new Date(wallNow.getTime() + data.demoOffsetMs),
@@ -195,6 +230,9 @@ export function LearningProvider({
       message,
       send,
       reload,
+      snapshot,
+      preferences: snapshot.preferences,
+      runStorage,
     }),
     [
       scope,
@@ -208,6 +246,8 @@ export function LearningProvider({
       message,
       send,
       reload,
+      snapshot,
+      runStorage,
     ],
   )
   return (

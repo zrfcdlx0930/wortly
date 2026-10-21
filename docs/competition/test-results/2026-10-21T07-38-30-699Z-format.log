@@ -1,0 +1,9 @@
+
+> wortly@0.1.0 format:check
+> prettier --check .
+
+Checking formatting...
+[warn] e2e/integration.spec.ts
+[warn] src/features/lexicon/WordCard.tsx
+[warn] src/features/review/StudyPage.tsx
+[warn] Code style issues found in 3 files. Run Prettier with --write to fix.

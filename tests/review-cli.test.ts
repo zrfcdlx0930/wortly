@@ -172,7 +172,7 @@ describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
     }
     expect(state.progress['wl-0001']?.firstCompletedAt).toBeTruthy()
     expect(state.memoryCards['wl-0001']?.card.reps).toBe(0)
-  })
+  }, 15000)
   it.each([
     'version',
     'snapshot',

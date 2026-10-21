@@ -99,6 +99,16 @@ export default function StudyPage() {
           </>
         )}
         <div className="study-links">
+          {scope === 'demo' && (
+            <>
+              <Link className="back-link" to="/settings/demo">
+                演示备份与设置
+              </Link>
+              <Link className="back-link" to="/records/demo">
+                演示学习记录
+              </Link>
+            </>
+          )}
           <Link className="button button-secondary" to={href.review}>
             查看到期复习
           </Link>

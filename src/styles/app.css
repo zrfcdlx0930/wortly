@@ -2184,22 +2184,42 @@ select {
     margin-bottom: 10px;
   }
   .home-page .initial-state-notice {
-    margin-bottom: 12px;
+    margin-bottom: 8px;
   }
   .home-page .daily-card {
     padding: 18px 24px;
   }
   .home-page .home-explore {
-    margin-top: 12px;
+    margin-top: 8px;
   }
   .home-page .theme-preview {
-    padding-block: 10px;
+    padding-block: 8px;
   }
   .setting-section {
     padding: 18px;
   }
   .offline-info {
     margin-top: 16px;
+  }
+  /* 缓存提示出现时仍为记录页预留首屏空间，不缩小文字或裁切详情。 */
+  .records-page .weakness-panel {
+    padding: 20px;
+  }
+  .records-page .dimension-list {
+    margin-top: 14px;
+    gap: 12px;
+  }
+  .records-page .dimension-empty + .dimension-empty {
+    padding-top: 12px;
+  }
+  .records-page .record-empty {
+    margin-top: 10px;
+  }
+  .records-page .record-stats section {
+    padding-block: 16px;
+  }
+  .records-page .record-empty .back-link {
+    margin-bottom: 8px;
   }
   .demo-main:not(.preview-main) .word-identity {
     padding-top: 8px;
@@ -2259,6 +2279,94 @@ select {
 .rating-buttons small {
   font-size: 0.75rem;
   font-weight: 400;
+}
+.backup-panel {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.backup-file {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.backup-file input {
+  max-width: 100%;
+  min-width: 0;
+  font-size: 0.85rem;
+}
+.backup-preview {
+  padding: 16px;
+  margin-top: 12px;
+  border: 1px solid var(--color-brand-deep);
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.backup-preview h3 {
+  font-size: 1rem;
+}
+.backup-confirm {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin: 12px 0;
+}
+.backup-confirm input {
+  flex: 0 0 auto;
+  margin-top: 5px;
+}
+.voice-select {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+.voice-select select {
+  max-width: 100%;
+  min-width: 0;
+}
+.speech-control {
+  margin: 4px 0;
+}
+.speech-control p {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.record-details {
+  margin: 10px 0;
+}
+.pwa-inline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  background: var(--color-brand-soft);
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+.pwa-inline .button {
+  min-height: 36px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+}
+.record-details summary {
+  cursor: pointer;
+  color: var(--color-brand-deep);
+}
+.record-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0;
+}
+.record-metrics dt {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.record-metrics dd {
+  margin: 2px 0;
+  font-weight: 700;
 }
 .study-next-title {
   margin: 22px 0 12px;

@@ -491,7 +491,7 @@
       "phase": "06",
       "title": "离线与备份恢复及记录集成",
       "module": "备份事务/PWA更新/TTS/持久化统计/集成验证",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "src/",
         "e2e/",
@@ -503,10 +503,42 @@
         "package.json"
       ],
       "prompts": [
-        "docs/competition/prompt-history/phase06-integration/original-prompt.txt"
+        "docs/competition/prompt-history/phase06-integration/original-prompt.txt",
+        "docs/competition/prompt-history/phase06-integration/follow-up-2026-10-21T07-13-44-525Z.txt"
       ],
       "reportRefs": [
-        "docs/competition/test-results/2026-10-21T02-19-46-651Z-unit.json"
+        "docs/competition/test-results/2026-10-21T02-19-46-651Z-unit.json",
+        "docs/competition/test-results/2026-10-21T02-29-18-918Z-unit.json",
+        "docs/competition/test-results/2026-10-21T02-30-51-871Z-lint.json",
+        "docs/competition/test-results/2026-10-21T02-32-43-908Z-lint.json",
+        "docs/competition/test-results/2026-10-21T02-35-08-617Z-unit.json",
+        "docs/competition/test-results/2026-10-21T02-36-22-887Z-build.json",
+        "docs/competition/test-results/2026-10-21T02-38-49-490Z-unit.json",
+        "docs/competition/test-results/2026-10-21T02-40-53-716Z-typecheck.json",
+        "docs/competition/test-results/2026-10-21T07-14-36-695Z-build.json",
+        "docs/competition/test-results/2026-10-21T07-17-14-503Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T07-20-59-062Z-build.json",
+        "docs/competition/test-results/2026-10-21T07-25-06-478Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T07-30-10-443Z-lint.json",
+        "docs/competition/test-results/2026-10-21T07-34-21-079Z-typecheck.json",
+        "docs/phase06/test-results.md",
+        "docs/phase06/architecture.md",
+        "docs/phase06/manual-acceptance.md",
+        "docs/phase06/scope-verification.json",
+        "docs/phase06/pwa-asset-check.json",
+        "docs/phase06/regression-preservation.json",
+        "docs/phase05/human-acceptance.md",
+        "docs/competition/test-results/2026-10-21T07-38-30-699Z-format.json",
+        "docs/competition/test-results/2026-10-21T07-39-16-167Z-format.json",
+        "docs/competition/test-results/2026-10-21T07-40-24-503Z-build.json",
+        "docs/competition/test-results/2026-10-21T07-41-12-769Z-unit.json",
+        "docs/competition/test-results/2026-10-21T07-45-28-054Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T07-48-25-937Z-build.json",
+        "docs/competition/test-results/2026-10-21T07-51-54-303Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T07-56-36-884Z-build.json",
+        "docs/competition/test-results/2026-10-21T07-57-47-769Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T08-00-31-355Z-lint.json",
+        "docs/competition/test-results/2026-10-21T08-01-23-389Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

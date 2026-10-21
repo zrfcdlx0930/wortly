@@ -1,0 +1,21 @@
+
+> wortly@0.1.0 lint
+> eslint . --max-warnings 0
+
+
+[PROJECT_ROOT]/src\features\backup\BackupPanel.tsx
+  171:49  error  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+[PROJECT_ROOT]/src\features\backup\BackupPanel.tsx:171:49
+  169 |           ))}
+  170 |           {state.clockCheckpoint &&
+> 171 |             Date.parse(state.clockCheckpoint) > Date.now() && (
+      |                                                 ^^^^^^^^^^ Cannot call impure function
+  172 |               <p>最近记录晚于本机时间，恢复后需校准时间才能继续评分。</p>
+  173 |             )}
+  174 |           <label className="backup-confirm">  react-hooks/purity
+
+✖ 1 problem (1 error, 0 warnings)
+

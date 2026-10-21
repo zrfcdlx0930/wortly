@@ -11,6 +11,8 @@ import {
   validateBackup,
 } from '../domain/backup/model'
 import { reviewCommand, testNow } from '../../tests/review-fixture'
+import { recordSummary } from '../domain/learning/records'
+import { emptyLearningState } from '../domain/learning/model'
 
 async function learned() {
   const factory = new IDBFactory(),
@@ -59,6 +61,37 @@ async function learned() {
 }
 
 describe('备份完整覆盖与事务保护', () => {
+  it('导出保留旧版本记录，不冒充已兼容；新词库恢复明确拒绝', async () => {
+    const { repo } = await learned(),
+      changed = demoLearningFixtures.map((entry) => ({
+        ...entry,
+        contentVersion: '99.0.0',
+      })),
+      backup = await repo.exportBackup(changed)
+    expect(backup.catalog[0]?.contentVersion).not.toBe('99.0.0')
+    expect(() => validateBackup(backup, 'demo', changed)).toThrow('版本不兼容')
+    repo.close()
+  })
+  it('持久化事件区分首学/重练/FSRS，重复事件、设置与刷新不增加次数', async () => {
+    const { repo } = await learned(),
+      snapshot = await repo.readSnapshot(),
+      stats = recordSummary(snapshot)
+    expect(stats.initial).toBeGreaterThan(0)
+    expect(stats.short).toBeGreaterThan(0)
+    expect(stats.reinforcement).toBe(0)
+    expect(stats.reviews).toBe(1)
+    expect(stats.sessions).toBe(2)
+    const flip = snapshot.events.find((event) => event.type === 'review-flip')!
+    expect(flip.wordId).toBe(snapshot.state.reviewSession?.wordIds[0])
+    expect(
+      recordSummary({
+        ...snapshot,
+        events: [...snapshot.events, ...snapshot.events],
+      }),
+    ).toEqual(stats)
+    expect(recordSummary(await repo.readSnapshot())).toEqual(stats)
+    repo.close()
+  })
   it('完整导出→覆盖→关闭刷新保留进度/FSRS/弱项/设置/已评分会话；旧操作失效', async () => {
     const { repo, factory } = await learned(),
       original = await repo.readSnapshot()
@@ -159,6 +192,10 @@ describe('备份完整覆盖与事务保护', () => {
         b.payload.state.reviewSession!.index = 999
       },
       (b) => {
+        const id = b.payload.state.reviewSession!.wordIds[0]!
+        b.payload.state.reviewSession!.cardRevisions[id] = 999
+      },
+      (b) => {
         b.payload.state.progress[
           Object.keys(b.payload.state.progress)[0]!
         ]!.dimensions.meaning!.correct = 999
@@ -187,12 +224,29 @@ describe('备份完整覆盖与事务保护', () => {
         r.result.createObjectStore('migration-backups')
       }
       r.onsuccess = () => {
-        r.result.close()
-        resolve()
+        const db = r.result,
+          tx = db.transaction(['state', 'events'], 'readwrite'),
+          state = emptyLearningState('real')
+        state.goal = 15
+        state.revision = 1
+        tx.objectStore('state').put(state, 'root')
+        tx.objectStore('events').add({
+          id: 'legacy-setting-test',
+          scope: 'real',
+          at: '2026-10-20T00:00:00.000Z',
+          type: 'set-goal',
+        })
+        tx.oncomplete = () => {
+          db.close()
+          resolve()
+        }
+        tx.onabort = () => reject(tx.error)
       }
       r.onerror = () => reject(r.error)
     })
     const repo = new IndexedLearningRepository('real', factory)
+    expect((await repo.readSnapshot()).state.goal).toBe(15)
+    expect((await repo.readSnapshot()).events).toHaveLength(1)
     expect((await repo.readSnapshot()).preferences).toEqual(
       defaultPreferences(),
     )

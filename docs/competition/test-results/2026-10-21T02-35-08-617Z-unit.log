@@ -1,0 +1,32 @@
+
+> wortly@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ tests/review-cli.test.ts (10 tests | 1 failed) 20499ms
+   ❯ 批量审核CLI与正式学习门槛（临时测试夹具） (10)
+     × 完整证据先登记再逐步升级，预检不写回；发布集合可完成真实领域学习建FSRS卡 6236ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/review-cli.test.ts > 批量审核CLI与正式学习门槛（临时测试夹具） > 完整证据先登记再逐步升级，预检不写回；发布集合可完成真实领域学习建FSRS卡
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/review-cli.test.ts:118:3
+    116|     expect(readFileSync(f.catalog, 'utf8')).toBe(before)
+    117|   })
+    118|   it('完整证据先登记再逐步升级，预检不写回；发布集合可完成真实领域学习建FSRS卡', () => {
+       |   ^
+    119|     const f = setup(),
+    120|       empty = readFileSync(f.registry, 'utf8')
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 18 passed (19)
+      Tests  1 failed | 122 passed (123)
+   Start at  10:35:11
+   Duration  46.21s (import 61%, environment 24%, tests 8%, setup 6%, transform 1%)
+

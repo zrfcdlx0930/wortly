@@ -112,7 +112,7 @@
 - [实际工作摘要](prompt-history/phase06-integration/work-summary.md)
 - [原始 Prompt](prompt-history/phase06-integration/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：8ac55d8。
 
 ## 本地归档事件
 
@@ -307,3 +307,29 @@
 - 2026-10-21T02:14:06.205Z · stage_started · phase06-integration
 - 2026-10-21T02:16:01.435Z · visible_messages_captured · phase06-integration
 - 2026-10-21T02:20:23.610Z · test_recorded · phase06-integration
+- 2026-10-21T02:22:06.042Z · git_commit · phase06-integration · 8ac55d8123d0d867f12eda01c664fa2d8133c674
+- 2026-10-21T02:30:02.531Z · test_recorded · phase06-integration
+- 2026-10-21T02:31:10.968Z · test_recorded · phase06-integration
+- 2026-10-21T02:33:02.449Z · test_recorded · phase06-integration
+- 2026-10-21T02:35:58.452Z · test_recorded · phase06-integration
+- 2026-10-21T02:37:00.485Z · test_recorded · phase06-integration
+- 2026-10-21T02:39:41.951Z · test_recorded · phase06-integration
+- 2026-10-21T02:41:10.830Z · test_recorded · phase06-integration
+- 2026-10-21T07:13:44.536Z · followup_captured · phase06-integration
+- 2026-10-21T07:15:06.039Z · test_recorded · phase06-integration
+- 2026-10-21T07:19:11.632Z · test_recorded · phase06-integration
+- 2026-10-21T07:21:25.120Z · test_recorded · phase06-integration
+- 2026-10-21T07:27:07.597Z · test_recorded · phase06-integration
+- 2026-10-21T07:30:25.654Z · test_recorded · phase06-integration
+- 2026-10-21T07:34:35.297Z · test_recorded · phase06-integration
+- 2026-10-21T07:38:41.280Z · test_recorded · phase06-integration
+- 2026-10-21T07:39:26.807Z · test_recorded · phase06-integration
+- 2026-10-21T07:40:51.729Z · test_recorded · phase06-integration
+- 2026-10-21T07:41:50.329Z · test_recorded · phase06-integration
+- 2026-10-21T07:47:30.994Z · test_recorded · phase06-integration
+- 2026-10-21T07:48:53.208Z · test_recorded · phase06-integration
+- 2026-10-21T07:53:47.684Z · test_recorded · phase06-integration
+- 2026-10-21T07:57:04.858Z · test_recorded · phase06-integration
+- 2026-10-21T07:59:42.372Z · test_recorded · phase06-integration
+- 2026-10-21T08:00:45.623Z · test_recorded · phase06-integration
+- 2026-10-21T08:01:33.600Z · test_recorded · phase06-integration

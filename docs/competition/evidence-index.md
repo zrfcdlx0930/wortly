@@ -4,11 +4,11 @@
 
 当前阶段：06；当前归档任务：phase06-integration。
 
-索引覆盖的内容提交：97a904a1731629431d1e219d40b57d4378251b73。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：8ac55d8123d0d867f12eda01c664fa2d8133c674。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
-- 核心功能迭代候选：6/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 核心功能迭代候选：7/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
 - 已确认完整原始 Prompt 链：0/至少 3 次。
 - Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
 - README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
@@ -173,6 +173,30 @@
 - [licenses](test-results/2026-10-20T15-31-08-971Z-licenses.json)：退出码 0，2026-10-20T15:31:08.971Z，3119ms；[原始输出](test-results/2026-10-20T15-31-08-971Z-licenses.log)
 - [format](test-results/2026-10-20T15-33-53-678Z-format.json)：退出码 0，2026-10-20T15:33:53.678Z，8011ms；[原始输出](test-results/2026-10-20T15-33-53-678Z-format.log)
 - [unit](test-results/2026-10-21T02-19-46-651Z-unit.json)：退出码 0，2026-10-21T02:19:46.651Z，36949ms；[原始输出](test-results/2026-10-21T02-19-46-651Z-unit.log)
+- [unit](test-results/2026-10-21T02-29-18-918Z-unit.json)：退出码 0，2026-10-21T02:29:18.918Z，43601ms；[原始输出](test-results/2026-10-21T02-29-18-918Z-unit.log)
+- [lint](test-results/2026-10-21T02-30-51-871Z-lint.json)：退出码 1，2026-10-21T02:30:51.871Z，19087ms；[原始输出](test-results/2026-10-21T02-30-51-871Z-lint.log)
+- [lint](test-results/2026-10-21T02-32-43-908Z-lint.json)：退出码 0，2026-10-21T02:32:43.908Z，18528ms；[原始输出](test-results/2026-10-21T02-32-43-908Z-lint.log)
+- [unit](test-results/2026-10-21T02-35-08-617Z-unit.json)：退出码 1，2026-10-21T02:35:08.617Z，49822ms；[原始输出](test-results/2026-10-21T02-35-08-617Z-unit.log)
+- [build](test-results/2026-10-21T02-36-22-887Z-build.json)：退出码 0，2026-10-21T02:36:22.887Z，37581ms；[原始输出](test-results/2026-10-21T02-36-22-887Z-build.log)
+- [unit](test-results/2026-10-21T02-38-49-490Z-unit.json)：退出码 0，2026-10-21T02:38:49.490Z，52449ms；[原始输出](test-results/2026-10-21T02-38-49-490Z-unit.log)
+- [typecheck](test-results/2026-10-21T02-40-53-716Z-typecheck.json)：退出码 0，2026-10-21T02:40:53.716Z，17100ms；[原始输出](test-results/2026-10-21T02-40-53-716Z-typecheck.log)
+- [build](test-results/2026-10-21T07-14-36-695Z-build.json)：退出码 0，2026-10-21T07:14:36.695Z，29333ms；[原始输出](test-results/2026-10-21T07-14-36-695Z-build.log)
+- [e2e](test-results/2026-10-21T07-17-14-503Z-e2e.json)：退出码 0，2026-10-21T07:17:14.503Z，117123ms；[原始输出](test-results/2026-10-21T07-17-14-503Z-e2e.log)
+- [build](test-results/2026-10-21T07-20-59-062Z-build.json)：退出码 0，2026-10-21T07:20:59.062Z，26049ms；[原始输出](test-results/2026-10-21T07-20-59-062Z-build.log)
+- [e2e](test-results/2026-10-21T07-25-06-478Z-e2e.json)：退出码 0，2026-10-21T07:25:06.478Z，121113ms；[原始输出](test-results/2026-10-21T07-25-06-478Z-e2e.log)
+- [lint](test-results/2026-10-21T07-30-10-443Z-lint.json)：退出码 0，2026-10-21T07:30:10.443Z，15200ms；[原始输出](test-results/2026-10-21T07-30-10-443Z-lint.log)
+- [typecheck](test-results/2026-10-21T07-34-21-079Z-typecheck.json)：退出码 0，2026-10-21T07:34:21.079Z，14207ms；[原始输出](test-results/2026-10-21T07-34-21-079Z-typecheck.log)
+- [format](test-results/2026-10-21T07-38-30-699Z-format.json)：退出码 1，2026-10-21T07:38:30.699Z，10571ms；[原始输出](test-results/2026-10-21T07-38-30-699Z-format.log)
+- [format](test-results/2026-10-21T07-39-16-167Z-format.json)：退出码 0，2026-10-21T07:39:16.167Z，10627ms；[原始输出](test-results/2026-10-21T07-39-16-167Z-format.log)
+- [build](test-results/2026-10-21T07-40-24-503Z-build.json)：退出码 0，2026-10-21T07:40:24.503Z，27216ms；[原始输出](test-results/2026-10-21T07-40-24-503Z-build.log)
+- [unit](test-results/2026-10-21T07-41-12-769Z-unit.json)：退出码 0，2026-10-21T07:41:12.769Z，37549ms；[原始输出](test-results/2026-10-21T07-41-12-769Z-unit.log)
+- [e2e](test-results/2026-10-21T07-45-28-054Z-e2e.json)：退出码 1，2026-10-21T07:45:28.054Z，122934ms；[原始输出](test-results/2026-10-21T07-45-28-054Z-e2e.log)
+- [build](test-results/2026-10-21T07-48-25-937Z-build.json)：退出码 0，2026-10-21T07:48:25.937Z，27261ms；[原始输出](test-results/2026-10-21T07-48-25-937Z-build.log)
+- [e2e](test-results/2026-10-21T07-51-54-303Z-e2e.json)：退出码 1，2026-10-21T07:51:54.303Z，113374ms；[原始输出](test-results/2026-10-21T07-51-54-303Z-e2e.log)
+- [build](test-results/2026-10-21T07-56-36-884Z-build.json)：退出码 0，2026-10-21T07:56:36.884Z，27965ms；[原始输出](test-results/2026-10-21T07-56-36-884Z-build.log)
+- [e2e](test-results/2026-10-21T07-57-47-769Z-e2e.json)：退出码 0，2026-10-21T07:57:47.769Z，114597ms；[原始输出](test-results/2026-10-21T07-57-47-769Z-e2e.log)
+- [lint](test-results/2026-10-21T08-00-31-355Z-lint.json)：退出码 0，2026-10-21T08:00:31.355Z，14258ms；[原始输出](test-results/2026-10-21T08-00-31-355Z-lint.log)
+- [format](test-results/2026-10-21T08-01-23-389Z-format.json)：退出码 0，2026-10-21T08:01:23.389Z，10200ms；[原始输出](test-results/2026-10-21T08-01-23-389Z-format.log)
 
 ## 快速入口
 

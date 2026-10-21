@@ -7,11 +7,19 @@ import { useLearning } from '../features/learning/context'
 import { LearningStorageStatus } from '../features/learning/LearningStatus'
 import { DimensionStats } from '../features/learning/DimensionStats'
 import { weaknessTargets } from '../domain/review/state'
+import { recordSummary } from '../domain/learning/records'
+import { defaultPreferences } from '../domain/backup/model'
+import { reviewSummary } from '../domain/review/queries'
 
 export function RecordsPage() {
-  const { data, pool, day, now, ready, error } = useLearning()
+  const { data, pool, day, now, ready, error, scope, snapshot } = useLearning()
   if (!ready || error) return <LearningStorageStatus />
   const stats = learningStats(data, day, now)
+  const records = recordSummary(
+    snapshot ?? { state: data, events: [], preferences: defaultPreferences() },
+  )
+  const due = reviewSummary(data, pool, now, day).due
+  const suffix = scope === 'demo' ? '/demo' : ''
   const targets = weaknessTargets(data, pool)
   const weakCounts = Object.fromEntries(
     (['gender', 'plural', 'meaning', 'present', 'case'] as Dimension[]).map(
@@ -21,19 +29,27 @@ export function RecordsPage() {
       ],
     ),
   )
-  const scores = dimensionTotals(data)
+  const historicScores = dimensionTotals(data)
+  const scores = snapshot ? records.scores : historicScores
   const visible: Dimension[] = ['gender', 'plural', 'meaning']
-  if (scores.present.attempts) visible.push('present')
-  if (scores.case.attempts) visible.push('case')
+  if (scores.present.attempts || historicScores.present.attempts)
+    visible.push('present')
+  if (scores.case.attempts || historicScores.case.attempts) visible.push('case')
   return (
     <div className="records-page">
       <PageHeading
         title="每一步，都留下印记。"
         description="从第一词开始积累，按照自己的节奏慢慢来。"
       />
-      {!Object.keys(data.progress).length && !data.session && (
-        <InitialStateNotice />
+      {scope === 'demo' && (
+        <p className="demo-notice">
+          <span className="demo-label">隔离演示记录</span>
+          这些事件只来自演示库，不计入正式学习。
+        </p>
       )}
+      {scope !== 'demo' &&
+        !Object.keys(data.progress).length &&
+        !data.session && <InitialStateNotice />}
       <div className="records-layout">
         <div className="record-overview">
           <div className="record-stats">
@@ -49,7 +65,7 @@ export function RecordsPage() {
               <CheckCircle size={28} aria-hidden="true" />
               <h2 id="reviews-title">完成复习数量</h2>
               <p>
-                <strong>{stats.reviews}</strong>
+                <strong>{snapshot ? records.reviews : stats.reviews}</strong>
                 <span>次</span>
               </p>
             </section>
@@ -61,15 +77,65 @@ export function RecordsPage() {
                 : '第一步，还没开始。'}
             </h2>
             <p>
-              累计词数表示首次学习完成，不代表长期掌握。复习次数仅统计有效FSRS评分；隔离演示和候选预览不写入这里。
+              当前到期{due}词 · 有效作答会话{records.sessions}次 · 客观正确率
+              {records.accuracy === null ? '暂无数据' : `${records.accuracy}%`}
+              。
             </p>
-            <Link className="button button-primary" to="/learn">
-              进入正式学习
+            <details className="record-details">
+              <summary>查看学习次数与作答明细</summary>
+              <dl className="record-metrics">
+                <div>
+                  <dt>已完成会话组</dt>
+                  <dd>{records.completedGroups}</dd>
+                </div>
+                <div>
+                  <dt>新词客观作答</dt>
+                  <dd>{records.initial}</dd>
+                </div>
+                <div>
+                  <dt>组内短期重练</dt>
+                  <dd>{records.short}</dd>
+                </div>
+                <div>
+                  <dt>独立薄弱点强化</dt>
+                  <dd>{records.reinforcement}</dd>
+                </div>
+                <div>
+                  <dt>有效FSRS评分</dt>
+                  <dd>{records.reviews}</dd>
+                </div>
+                <div>
+                  <dt>客观题答对 / 作答</dt>
+                  <dd>
+                    {records.correct} / {records.attempts}
+                  </dd>
+                </div>
+              </dl>
+              {records.historical && (
+                <>
+                  <p>
+                    旧日志缺少会话/题型字段，无法区分的旧客观题计入新词测验；不补造独立会话或重练次数。首次完成投影保留历史记录。
+                  </p>
+                  <h3>历史累计投影（不与事件次数相加）</h3>
+                  <DimensionStats
+                    scores={historicScores}
+                    dimensions={visible}
+                  />
+                </>
+              )}
+            </details>
+            <p>
+              {scope === 'demo'
+                ? '这些是隔离演示记录，不计入正式学习。'
+                : '累计词数表示首次学习完成，不代表长期掌握。复习次数仅统计有效FSRS评分；隔离演示和候选预览不写入这里。'}
+            </p>
+            <Link className="button button-primary" to={`/learn${suffix}`}>
+              {scope === 'demo' ? '进入演示学习' : '进入正式学习'}
             </Link>
-            <Link className="back-link" to="/review">
+            <Link className="back-link" to={`/review${suffix}`}>
               查看到期复习
             </Link>
-            <Link className="back-link" to="/reinforce">
+            <Link className="back-link" to={`/reinforce${suffix}`}>
               薄弱点强化
             </Link>
           </section>

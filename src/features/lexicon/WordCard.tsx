@@ -4,6 +4,7 @@ import { ArrowClockwise } from '@phosphor-icons/react'
 import { Button } from '../../components/ui'
 import type { ContentField, LexiconEntry } from '../../domain/lexicon/schema'
 import { partOfSpeechNames } from './labels'
+import { SpeechButton } from '../speech/Speech'
 
 const genderNames = {
   masculine: '阳性',
@@ -162,6 +163,14 @@ export function WordCard({
         )}
         <h2 lang="de">{entry.lemma}</h2>
       </div>
+      <SpeechButton
+        text={
+          entry.partOfSpeech === 'noun' &&
+          entry.grammar.article.state === 'provided'
+            ? `${entry.grammar.article.value} ${entry.lemma}`
+            : entry.lemma
+        }
+      />
       <div id={contentId} className="word-content">
         {!back ? (
           <div className="card-front" key="front">

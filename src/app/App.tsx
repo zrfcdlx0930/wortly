@@ -26,11 +26,12 @@ const navigation = [
 
 export function App() {
   const location = useLocation()
-  const scope = /^\/(learn|review|reinforce|study)\/demo(?:\/|$)/.test(
-    location.pathname,
-  )
-    ? 'demo'
-    : 'real'
+  const scope =
+    /^\/(learn|review|reinforce|study|settings|records)\/demo(?:\/|$)/.test(
+      location.pathname,
+    )
+      ? 'demo'
+      : 'real'
   return (
     <LearningProvider key={scope} scope={scope}>
       <AppShell />
@@ -63,6 +64,8 @@ function AppShell() {
       '/reinforce/demo': '隔离强化演示',
       '/study': '今日安排',
       '/study/demo': '隔离复习与强化演示',
+      '/settings/demo': '隔离演示设置',
+      '/records/demo': '隔离演示记录',
     }
     const name = location.pathname.startsWith('/words/')
       ? '候选词卡'
@@ -113,12 +116,15 @@ function AppShell() {
         tabIndex={-1}
         ref={mainRef}
       >
+        <PwaNotice />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/library" element={<LibraryPage />} />
           <Route path="/library/:themeId" element={<ThemePage />} />
           <Route path="/records" element={<RecordsPage />} />
           <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/settings/demo" element={<SettingsPage />} />
+          <Route path="/records/demo" element={<RecordsPage />} />
           <Route path="/demo" element={<DemoPage />} />
           <Route path="/words/:wordId" element={<PreviewPage />} />
           {['/learn', '/learn/demo'].map((path) => (
@@ -201,7 +207,6 @@ function AppShell() {
           ))}
         </nav>
       )}
-      <PwaNotice />
     </>
   )
 }
