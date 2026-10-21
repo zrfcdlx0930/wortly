@@ -2,7 +2,7 @@
 
 面向中文母语德语初学者的词汇学习 PWA。移动端优先，免费、无需注册、本地优先。
 
-当前版本是 **V1.0 阶段04：FSRS间隔复习与分维度强化**，保留阶段03新词闭环和03.5布局。正式学习与复习只接受 `published` 词条；现有10个候选仍为 `draft`，因此正式入口显示合理空状态。独立演示可验证新词、真实FSRS、强化和恢复，不能污染正式记录。没有练习记录时正确率显示“暂无数据”。
+当前版本是 **V1.0 阶段05：80词候选与批量审核发布流程**，保留新词学习、FSRS和现有布局。8个稳定主题各10词，原10词ID、内容版本和语言字段不变。全部80词仍为`draft`，真实人工审批0条，正式入口显示合理空状态；AI起草与机器校验不等于人工审核。独立演示仍使用前10词夹具，不污染正式记录。无记录时正确率显示“暂无数据”。
 
 ## 环境与启动
 
@@ -57,7 +57,7 @@ npm run build
 npm run test:e2e
 ```
 
-测试会自动启动4173端口的预览服务；如果该端口已有其他项目，请先停止它。阶段04截图在`docs/phase04/screenshots/`。旧用例会写原阶段截图路径，本轮已将实际回归输出另存`docs/phase04/regression/`并恢复历史快照，避免混淆旧对比。失败跟踪和专用临时配置在被Git忽略的`test-results/`；测试不读取个人浏览器资料。
+测试会自动启动4173端口的预览服务；如果该端口已有其他项目，请先停止它。阶段05截图在`docs/phase05/screenshots/`，旧路径的实际回归输出另存本阶段regression并恢复历史快照。失败跟踪和专用临时配置在被Git忽略的`test-results/`；测试不读取个人浏览器资料。
 
 ## 当前可以体验什么
 
@@ -91,9 +91,23 @@ npm run test:e2e
 
 修改词库后运行 `npm run lexicon:validate`。也可用 `npm run lexicon:validate -- --file 项目内路径.json` 检查另一个项目内 JSON；错误返回非零退出码，不覆盖输入、不猜测缺失内容、不自动发布。Schema、来源及人工审核流程见 [阶段 02 架构](docs/phase02/architecture.md)和[内容核对清单](docs/phase02/content-review.md)。
 
+## 词库审核与许可
+
+集中审核表：[80词登记表](docs/content-review/entry-register.md)。操作流程：[批量审核及发布](docs/content-review/README.md)。高风险字段与实际访问/未访问来源均明确标注；发布前必须实际人工核验，不能只清空待办。
+
+```powershell
+npm run lexicon:review -- inspect --ids wl-0001,wl-0011
+npm run lexicon:review -- template --ids wl-0001,wl-0011
+npm run lexicon:review -- check --ids wl-0001,wl-0011 --to reviewed
+npm run lexicon:register-table
+npm run licenses:check
+```
+
+没有审批时check返回非零码是正常发布阻断；不要为使其通过伪造人、日期或许可。register/transition默认只预检，只有真实证据齐全并显式--apply才变更。实际审批后重新构建，正式学习和FSRS沿用原published门槛。软件/字体/图标许可见[清单](docs/third-party-licenses.md)，设置页可打开已缓存的许可原文。许可脚本检查的是软件文件，不代替词条使用权审核。
+
 ## 尚未实现
 
-人工审核与正式发布词库、80词扩充、用户进度JSON备份、发音、个性化FSRS参数训练和在线AI错因解释。没有聊天、登录、云数据库、排行榜、社交或支付。已实现v1→v2自动迁移，但尚无通用损坏记录修复；内容版本/发布状态不符的卡保留且暂不使用。系统时间早于历史记录会保护性阻止写入，不自动改写过去的评分。未开发阶段05。
+80词的真实人工语言核验与发布批准尚未提供；工具可执行，但没有自动发布任何词条。用户进度JSON备份、发音、个性化FSRS参数训练和在线AI解释尚未实现。没有聊天、登录、云数据库、排行、社交或支付；未开发阶段06或全站视觉重设计。内容版本不符的历史卡保留且暂停使用，时钟倒退保护数据，不自动改写历史。
 
 ## PWA 离线边界
 
@@ -102,7 +116,7 @@ npm run test:e2e
 3. 缓存完成后关闭网络，再刷新应用，可以打开页面、浏览已打包内容，操作学习流程并保存/恢复本机进度。正式学习仍受published内容门槛约束。
 4. 在支持安装的浏览器菜单中选择安装应用；iOS Safari 使用“添加到主屏幕”。安装体验因浏览器而异。
 
-缓存的是当前版本HTML、JS（包含词库与学习页面）、CSS、自托管字体和图标。外部词典链接需要联网。首次从未联网访问、浏览器清理或回收缓存后无法保证离线打开；隐私窗口退出、清理站点数据或存储回收可能丢失本机进度，当前没有备份或云同步。发音和AI不承诺离线可用。更新会重载页面；学习会话按内容版本校验，旧三词样板仍会重置。
+缓存的是当前版本HTML、JS（包含词库与学习页面）、CSS、自托管字体、图标和许可原文。外部词典链接需要联网。首次从未联网访问、浏览器清理或回收缓存后无法保证离线打开；隐私窗口退出、清理站点数据或存储回收可能丢失本机进度，当前没有备份或云同步。发音和AI不承诺离线可用。更新会重载页面；学习会话按内容版本校验，旧三词样板仍会重置。
 
 线上需要 HTTPS；localhost / 127.0.0.1 可用于开发测试。当前未发布到远程站点。操作系统真实安装流程与 Safari / Firefox 的离线表现未验证，详见测试记录。
 
@@ -138,7 +152,7 @@ npm run test:e2e
 - [阶段03实际验证、截图与文件说明](docs/phase03/test-results.md)
 - [阶段03.5视觉精修、前后截图与真实测试](docs/phase035/report.md)
 - [阶段04迁移架构](docs/phase04/architecture.md)、[实际验证与截图](docs/phase04/test-results.md)、[人工验收步骤](docs/phase04/manual-acceptance.md)
-- [词条语言核验与发布授权流程](docs/content-review/README.md)及[10词审核登记表](docs/content-review/entry-register.md)
+- [词条语言核验与发布授权流程](docs/content-review/README.md)及[80词审核登记表](docs/content-review/entry-register.md)
 
 直接依赖使用精确版本，间接依赖由 `package-lock.json` 锁定。修改依赖后应重新运行检查、构建和浏览器测试。不要将密钥、`.env`、账号配置或 `node_modules` 提交到 Git。
 

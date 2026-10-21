@@ -1,0 +1,128 @@
+{
+  "baseline": "0953aab",
+  "capturedAt": "2026-10-21T01:34:21.157Z",
+  "kind": "actual-repository-comparison-not-language-review",
+  "originalTen": [
+    {
+      "id": "wl-0001",
+      "contentVersion": "0.1.1",
+      "baselineSha256": "2dfdf9ea35298bde253b441f5607f7e6cae1552bed575f5b7f4ce695fc4e495e",
+      "currentSha256": "2dfdf9ea35298bde253b441f5607f7e6cae1552bed575f5b7f4ce695fc4e495e",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0002",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "dd8edcce3d25f3071ebaa2730e3e8e0b05ffa8a8f90ccc1611858e1fece97d98",
+      "currentSha256": "dd8edcce3d25f3071ebaa2730e3e8e0b05ffa8a8f90ccc1611858e1fece97d98",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0003",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "491252ba162e5da592abe958ab03d68b80a71b4cd6096d5f6e5aeea8b9ca8e1d",
+      "currentSha256": "491252ba162e5da592abe958ab03d68b80a71b4cd6096d5f6e5aeea8b9ca8e1d",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0004",
+      "contentVersion": "0.1.1",
+      "baselineSha256": "f0f209107536e248e4d1f84ee3ee7a87aee75db038cd522af5db325fad3ff0b2",
+      "currentSha256": "f0f209107536e248e4d1f84ee3ee7a87aee75db038cd522af5db325fad3ff0b2",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0005",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "d285bb65556aca25baca67e21e0f25a9e6e80ee114357451511607bacb4ccf23",
+      "currentSha256": "d285bb65556aca25baca67e21e0f25a9e6e80ee114357451511607bacb4ccf23",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0006",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "5ea4151e99f944cfddeb9006488129c065c782320dc52bb85f138ff8ddf556ea",
+      "currentSha256": "5ea4151e99f944cfddeb9006488129c065c782320dc52bb85f138ff8ddf556ea",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0007",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "b32096a6ac4176190774d73168b67c5cef4e5ada904c3857eadfe1b4f3b8a9d8",
+      "currentSha256": "b32096a6ac4176190774d73168b67c5cef4e5ada904c3857eadfe1b4f3b8a9d8",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0008",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "ca87307a53c3134c90127c3a48fc5247864dba6df85f36e864e2711f314960bd",
+      "currentSha256": "ca87307a53c3134c90127c3a48fc5247864dba6df85f36e864e2711f314960bd",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0009",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "a0ff76f69aa2e9ff8741867dd53bb58bf96eeb1ddf202254a56fe1361e766c51",
+      "currentSha256": "a0ff76f69aa2e9ff8741867dd53bb58bf96eeb1ddf202254a56fe1361e766c51",
+      "unchanged": true
+    },
+    {
+      "id": "wl-0010",
+      "contentVersion": "0.1.0",
+      "baselineSha256": "afdf9679d99160ed0646a1ff6b1906a61f03313501430dbb510a8235c9c4030b",
+      "currentSha256": "afdf9679d99160ed0646a1ff6b1906a61f03313501430dbb510a8235c9c4030b",
+      "unchanged": true
+    }
+  ],
+  "preservedLearningAndFsrs": [
+    {
+      "file": "src/storage/learning-repository.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/storage/learning-migration.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/learning/engine.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/learning/model.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/review/engine.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/review/fsrs.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/domain/review/state.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/features/learning/catalog.ts",
+      "unchanged": true
+    }
+  ],
+  "total": 80,
+  "themes": {
+    "greetings": 10,
+    "food": 10,
+    "family": 10,
+    "home": 10,
+    "city": 10,
+    "time": 10,
+    "life": 10,
+    "hobbies": 10
+  },
+  "statuses": {
+    "draft": 80,
+    "reviewed": 0,
+    "published": 0
+  },
+  "realApprovalRecords": 0
+}

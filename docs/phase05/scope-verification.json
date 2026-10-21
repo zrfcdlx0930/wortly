@@ -1,0 +1,272 @@
+{
+  "kind": "repository-and-test-consistency-not-human-language-review",
+  "capturedAt": "2026-10-21T01:34:21.599Z",
+  "baseline": "0953aab",
+  "exactOriginalPrompt": true,
+  "source": [
+    {
+      "file": "e2e/collection.spec.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-23-57-191Z-e2e.json",
+      "currentSha256": "45015e0ea0e03f39fdf052e091054b60c78623cabf479d00b163e10dac85b690",
+      "testedSha256": "45015e0ea0e03f39fdf052e091054b60c78623cabf479d00b163e10dac85b690",
+      "matches": true
+    },
+    {
+      "file": "e2e/lexicon.spec.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-23-57-191Z-e2e.json",
+      "currentSha256": "119ad3e3fc0e92a7ba820540e48a48bb1dabc8d751bf4d9eb20ede34d0f8a76c",
+      "testedSha256": "119ad3e3fc0e92a7ba820540e48a48bb1dabc8d751bf4d9eb20ede34d0f8a76c",
+      "matches": true
+    },
+    {
+      "file": "package.json",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "59d3320c4cda7c04a087b9a62bf79541ca954e83bf5c5451449263ee0a2c80c3",
+      "testedSha256": "59d3320c4cda7c04a087b9a62bf79541ca954e83bf5c5451449263ee0a2c80c3",
+      "matches": true
+    },
+    {
+      "file": "public/licenses/THIRD-PARTY-NOTICES.txt",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4",
+      "testedSha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4",
+      "matches": true
+    },
+    {
+      "file": "scripts/competition-evidence.mjs",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "abeb624e91c896e2287fe662a79b4ba82f5a947817134f521ddd7f4045ee81f7",
+      "testedSha256": "abeb624e91c896e2287fe662a79b4ba82f5a947817134f521ddd7f4045ee81f7",
+      "matches": true
+    },
+    {
+      "file": "scripts/generate-review-register.mjs",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "41ccbef97597c62f0502bb4e9a7e110f249cb50a392bcb330df3d2c6b43c6f36",
+      "testedSha256": "41ccbef97597c62f0502bb4e9a7e110f249cb50a392bcb330df3d2c6b43c6f36",
+      "matches": true
+    },
+    {
+      "file": "scripts/lexicon-review.mjs",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "26b312de339608c13474d35bd4484eb3a785caf7b9c1c99966fd3b29462293a1",
+      "testedSha256": "26b312de339608c13474d35bd4484eb3a785caf7b9c1c99966fd3b29462293a1",
+      "matches": true
+    },
+    {
+      "file": "scripts/license-inventory.mjs",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "45e293b3d7c01f96ad8cdd70c1cef574e428c70ecf4c0368f2c765a81d3663e4",
+      "testedSha256": "45e293b3d7c01f96ad8cdd70c1cef574e428c70ecf4c0368f2c765a81d3663e4",
+      "matches": true
+    },
+    {
+      "file": "scripts/validate-lexicon.mjs",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "ce2ea961b1553e269a519b11c2a0d6d05a5dd68431b914edb6add1367e062146",
+      "testedSha256": "ce2ea961b1553e269a519b11c2a0d6d05a5dd68431b914edb6add1367e062146",
+      "matches": true
+    },
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd",
+      "testedSha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/engine.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "cd6dfceb72653fee7899b3a3215d2a008a2dfdb966e3ae47e498aaca46bd5c54",
+      "testedSha256": "cd6dfceb72653fee7899b3a3215d2a008a2dfdb966e3ae47e498aaca46bd5c54",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/approval-policy.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "b31db5ef843bcc00d41a7723b7e6565eab103467f63da2a4300cee09324a32bd",
+      "testedSha256": "b31db5ef843bcc00d41a7723b7e6565eab103467f63da2a4300cee09324a32bd",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/catalog.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "9cdfedc6f7c27a1abdca7bf3d6c92a8ad0975d29542f31bb737a681e831979f8",
+      "testedSha256": "9cdfedc6f7c27a1abdca7bf3d6c92a8ad0975d29542f31bb737a681e831979f8",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/quality.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "db56035668bbde5461e82283c206b0dbaa4c9510bf4cdd2e10de22db84bcff4b",
+      "testedSha256": "db56035668bbde5461e82283c206b0dbaa4c9510bf4cdd2e10de22db84bcff4b",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/schema.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "788009ad2383f348635119073c41a3e6a3c6d75e3e98ba4c8f945c2efd39c9cf",
+      "testedSha256": "788009ad2383f348635119073c41a3e6a3c6d75e3e98ba4c8f945c2efd39c9cf",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/schema.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8",
+      "testedSha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8",
+      "matches": true
+    },
+    {
+      "file": "src/features/learning/LearningPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "12632385fe34d30d900d823323d75865be00e8c24989b5d62faecf60d77c5d28",
+      "testedSha256": "12632385fe34d30d900d823323d75865be00e8c24989b5d62faecf60d77c5d28",
+      "matches": true
+    },
+    {
+      "file": "src/features/lexicon/PreviewPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "f7fb88246bf14e23ff2c2e6207b4298255b6951d99afcdf091f4b0504211a605",
+      "testedSha256": "f7fb88246bf14e23ff2c2e6207b4298255b6951d99afcdf091f4b0504211a605",
+      "matches": true
+    },
+    {
+      "file": "src/features/review/ReviewPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "b708057ac8e852f9a500a91e79527be484756c63bc2b56e801301b6a09490ff9",
+      "testedSha256": "b708057ac8e852f9a500a91e79527be484756c63bc2b56e801301b6a09490ff9",
+      "matches": true
+    },
+    {
+      "file": "src/features/review/StudyPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "d1d063d7de830129dd4ee39c7fbafa667a36d91f40664e0b573547dab7c6ff89",
+      "testedSha256": "d1d063d7de830129dd4ee39c7fbafa667a36d91f40664e0b573547dab7c6ff89",
+      "matches": true
+    },
+    {
+      "file": "src/pages/SettingsPage.tsx",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "395fcb922084ee4c882b33a015de4e162e85f12148e6c7d2b239f1744cd8c3d7",
+      "testedSha256": "395fcb922084ee4c882b33a015de4e162e85f12148e6c7d2b239f1744cd8c3d7",
+      "matches": true
+    },
+    {
+      "file": "src/pages/initial-state.test.tsx",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "219ba0d641ddec8d46c45a6a9f585ee1fb1cc5dd88ac82d89760556a9395866a",
+      "testedSha256": "219ba0d641ddec8d46c45a6a9f585ee1fb1cc5dd88ac82d89760556a9395866a",
+      "matches": true
+    },
+    {
+      "file": "tests/approval-fixture.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "fa15a01cc0172c9079b5456535698cc64ea6f909a836bf01b8601a33fd5dc404",
+      "testedSha256": "fa15a01cc0172c9079b5456535698cc64ea6f909a836bf01b8601a33fd5dc404",
+      "matches": true
+    },
+    {
+      "file": "tests/content-cli.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "341265918e1f5ac17abb317ece800209099745ae722e9281b3186ca1c4f24375",
+      "testedSha256": "341265918e1f5ac17abb317ece800209099745ae722e9281b3186ca1c4f24375",
+      "matches": true
+    },
+    {
+      "file": "tests/review-cli.test.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "d0b28d881a8c6fa8529c919a1d57628e9c98b53e73784b9b417bff8f83f4e38a",
+      "testedSha256": "d0b28d881a8c6fa8529c919a1d57628e9c98b53e73784b9b417bff8f83f4e38a",
+      "matches": true
+    },
+    {
+      "file": "tests/review-fixture.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "currentSha256": "ae8ccdc7940afb052d36b0aebafb16fed5417156b6dbaa6277b8d95f1ac1511e",
+      "testedSha256": "ae8ccdc7940afb052d36b0aebafb16fed5417156b6dbaa6277b8d95f1ac1511e",
+      "matches": true
+    },
+    {
+      "file": "vite.config.ts",
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "currentSha256": "c3e61a642d81d19bc00ed1c9334edbb3368781be03138d1a73b6baadd150128e",
+      "testedSha256": "c3e61a642d81d19bc00ed1c9334edbb3368781be03138d1a73b6baadd150128e",
+      "matches": true
+    }
+  ],
+  "reports": {
+    "unit": {
+      "report": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:27:24.706Z",
+      "endedAt": "2026-10-20T15:28:02.839Z",
+      "durationMs": 38129
+    },
+    "lexicon": {
+      "report": "docs/competition/test-results/2026-10-20T05-26-51-707Z-lexicon.json",
+      "exitCode": 0,
+      "head": "0953aab76b41f971c9568ce13df1229a6e6c62b6",
+      "startedAt": "2026-10-20T05:26:51.707Z",
+      "endedAt": "2026-10-20T05:26:53.882Z",
+      "durationMs": 2170
+    },
+    "typecheck": {
+      "report": "docs/competition/test-results/2026-10-20T15-28-58-250Z-typecheck.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:28:58.250Z",
+      "endedAt": "2026-10-20T15:29:12.030Z",
+      "durationMs": 13776
+    },
+    "lint": {
+      "report": "docs/competition/test-results/2026-10-20T15-30-00-825Z-lint.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:30:00.825Z",
+      "endedAt": "2026-10-20T15:30:15.109Z",
+      "durationMs": 14281
+    },
+    "build": {
+      "report": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:16:53.813Z",
+      "endedAt": "2026-10-20T15:17:22.607Z",
+      "durationMs": 28789
+    },
+    "e2e": {
+      "report": "docs/competition/test-results/2026-10-20T15-23-57-191Z-e2e.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:23:57.191Z",
+      "endedAt": "2026-10-20T15:25:52.554Z",
+      "durationMs": 115359
+    },
+    "licenses": {
+      "report": "docs/competition/test-results/2026-10-20T15-31-08-971Z-licenses.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:31:08.971Z",
+      "endedAt": "2026-10-20T15:31:12.093Z",
+      "durationMs": 3119
+    },
+    "format": {
+      "report": "docs/competition/test-results/2026-10-20T15-33-53-678Z-format.json",
+      "exitCode": 0,
+      "head": "9bb4c1861f52a235e0b53afdf7075fe49117ae45",
+      "startedAt": "2026-10-20T15:33:53.678Z",
+      "endedAt": "2026-10-20T15:34:01.692Z",
+      "durationMs": 8011
+    }
+  },
+  "entries": 80,
+  "statuses": { "draft": 80, "reviewed": 0, "published": 0 },
+  "actualApprovalRecords": 0,
+  "regressionOutputsPreserved": 89,
+  "screenshots": 9,
+  "notes": [
+    "客户端/公开资产/构建配置对照成功build指纹，浏览器用例对照成功e2e，CLI及测试对照最后成功unit。",
+    "没有将AI查阅、测试夹具、软件许可或用户功能验收当作80词人工语言/授权审批。"
+  ]
+}
