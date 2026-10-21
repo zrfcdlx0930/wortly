@@ -120,7 +120,7 @@
 - [实际工作摘要](prompt-history/phase06-tts-fix/work-summary.md)
 - [原始 Prompt](prompt-history/phase06-tts-fix/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：19d5e46。
 
 ## 本地归档事件
 
@@ -354,3 +354,4 @@
 - 2026-10-21T13:06:42.049Z · test_recorded · phase06-tts-fix
 - 2026-10-21T13:07:58.750Z · test_recorded · phase06-tts-fix
 - 2026-10-21T13:10:32.176Z · test_recorded · phase06-tts-fix
+- 2026-10-21T13:12:24.227Z · git_commit · phase06-tts-fix · 19d5e464543f587f8b99cdaa0e684f84af70f7e2

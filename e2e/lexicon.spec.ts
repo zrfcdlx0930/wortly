@@ -11,9 +11,12 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   ).toHaveAttribute('aria-current', 'page')
   await expect(page.locator('.entry-list li')).toHaveCount(10)
   await page.getByRole('link', { name: /der Apfel/ }).click()
+  await expect(page).toHaveURL(/#\/words\/wl-0001\?theme=food$/)
   await expect(page.getByText('内容预览模式', { exact: true })).toBeVisible()
   await expect(
-    page.getByText('draft · 待正式确认', { exact: true }),
+    page
+      .getByRole('article', { name: '候选词卡：Apfel' })
+      .getByText('draft · 待正式确认', { exact: true }),
   ).toBeVisible()
   const flip = page.getByRole('button', { name: '翻卡查看释义' })
   await flip.focus()

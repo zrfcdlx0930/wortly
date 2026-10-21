@@ -1,0 +1,83 @@
+{
+  "kind": "automated-consistency-not-human-audio-acceptance",
+  "capturedAt": "2026-10-21T13:11:53.445Z",
+  "baseline": "9ba8729",
+  "exactOriginalPrompt": true,
+  "source": [
+    {
+      "file": "e2e/lexicon.spec.ts",
+      "report": "docs/competition/test-results/2026-10-21T13-03-27-671Z-e2e.json",
+      "currentSha256": "09ac2ca55c6e789dcc493caec375a6983cf3fcc607cf7e765288e07a32b77559",
+      "testedSha256": "09ac2ca55c6e789dcc493caec375a6983cf3fcc607cf7e765288e07a32b77559",
+      "matches": true
+    },
+    {
+      "file": "src/features/lexicon/WordCard.test.tsx",
+      "report": "docs/competition/test-results/2026-10-21T12-50-03-832Z-unit.json",
+      "currentSha256": "2e817751e9f97d897b68ba85949b6f7312330f5d402fe02b1308fb02c7a519ae",
+      "testedSha256": "2e817751e9f97d897b68ba85949b6f7312330f5d402fe02b1308fb02c7a519ae",
+      "matches": true
+    },
+    {
+      "file": "src/features/lexicon/WordCard.tsx",
+      "report": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+      "currentSha256": "5cc60959888a30e04d34d45bfcd6204581927c35e8cb4afd3700e1dad0756615",
+      "testedSha256": "5cc60959888a30e04d34d45bfcd6204581927c35e8cb4afd3700e1dad0756615",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/Speech.test.tsx",
+      "report": "docs/competition/test-results/2026-10-21T12-50-03-832Z-unit.json",
+      "currentSha256": "3089fc4d4b940ffb9f38cc8001ea19194c313a030510b17673565110c09cbef8",
+      "testedSha256": "3089fc4d4b940ffb9f38cc8001ea19194c313a030510b17673565110c09cbef8",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/Speech.tsx",
+      "report": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+      "currentSha256": "d381daa80fbe84062ebe395c4c8ee7e2bbd02558b8a5ef27384d485f9a811553",
+      "testedSha256": "d381daa80fbe84062ebe395c4c8ee7e2bbd02558b8a5ef27384d485f9a811553",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/SpeechSettings.tsx",
+      "report": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+      "currentSha256": "3145041606a2265a63081353f56052f1682d71bb6deb35055e765966c1e303ec",
+      "testedSha256": "3145041606a2265a63081353f56052f1682d71bb6deb35055e765966c1e303ec",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/voices.ts",
+      "report": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+      "currentSha256": "76afdc4a386accda8f472a46e99dc8f898158d6009244796e87a625cb50e7538",
+      "testedSha256": "76afdc4a386accda8f472a46e99dc8f898158d6009244796e87a625cb50e7538",
+      "matches": true
+    },
+    {
+      "file": "src/styles/app.css",
+      "report": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+      "currentSha256": "b5ee6ecc7805212eba8a663054b9876b2cdce1746d8875f4fd96585f3a6671f6",
+      "testedSha256": "b5ee6ecc7805212eba8a663054b9876b2cdce1746d8875f4fd96585f3a6671f6",
+      "matches": true
+    },
+    {
+      "file": "e2e/speech.spec.ts",
+      "report": "docs/competition/test-results/2026-10-21T13-03-27-671Z-e2e.json",
+      "currentSha256": "5725b065e7d8b00ca0cd10f6d79e61e039881c96a9467f4c5f8adeb1caefc64b",
+      "testedSha256": "5725b065e7d8b00ca0cd10f6d79e61e039881c96a9467f4c5f8adeb1caefc64b",
+      "matches": true
+    }
+  ],
+  "unchanged": [
+    { "file": "src/content/lexicon/candidates.json", "matches": true },
+    { "file": "src/content/lexicon/human-reviews.json", "matches": true },
+    { "file": "src/domain/learning/engine.ts", "matches": true },
+    { "file": "src/domain/review/fsrs.ts", "matches": true },
+    { "file": "src/storage/learning-repository.ts", "matches": true },
+    { "file": "src/domain/backup/model.ts", "matches": true }
+  ],
+  "candidates": 80,
+  "draft": 80,
+  "realPublished": 0,
+  "completeRawConversation": false
+}
