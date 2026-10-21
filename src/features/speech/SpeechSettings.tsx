@@ -35,50 +35,37 @@ export function SpeechSettings() {
   return (
     <div>
       <p>
-        使用浏览器/系统德语声音，点击才朗读；部分声音需联网，离线只尝试本地声音，无声音不影响学习。
+        词卡单词旁的扬声器按钮始终可用，点击才朗读，不自动播放。优先本地德语声音、同类声音中优先de-DE；部分声音需联网，离线只尝试本地声音，无声音不影响学习。
       </p>
-      <label>
-        <input
-          type="checkbox"
-          checked={preferences.ttsEnabled}
+      <label className="voice-select">
+        德语声音
+        <select
+          aria-label="德语声音"
+          value={preferences.voiceURI ?? ''}
           disabled={busy || !runStorage}
           onChange={(event) => {
-            void save({ ...preferences, ttsEnabled: event.target.checked })
+            void save({
+              ...preferences,
+              voiceURI: event.target.value || null,
+            })
           }}
-        />
-        启用可选德语朗读
-      </label>
-      {preferences.ttsEnabled && (
-        <label className="voice-select">
-          德语声音
-          <select
-            aria-label="德语声音"
-            value={preferences.voiceURI ?? ''}
-            disabled={busy || !runStorage}
-            onChange={(event) => {
-              void save({
-                ...preferences,
-                voiceURI: event.target.value || null,
-              })
-            }}
-          >
-            <option value="">自动选择（本地优先）</option>
-            {preferences.voiceURI &&
-              !voices.some(
-                (voice) => voice.voiceURI === preferences.voiceURI,
-              ) && (
-                <option value={preferences.voiceURI}>
-                  已保存声音（当前不可用）
-                </option>
-              )}
-            {voices.map((voice) => (
-              <option key={voice.voiceURI} value={voice.voiceURI}>
-                {voice.name} · {voice.localService ? '本地' : '可能需联网'}
+        >
+          <option value="">自动选择（本地德语优先）</option>
+          {preferences.voiceURI &&
+            !voices.some(
+              (voice) => voice.voiceURI === preferences.voiceURI,
+            ) && (
+              <option value={preferences.voiceURI}>
+                已保存声音（当前不可用）
               </option>
-            ))}
-          </select>
-        </label>
-      )}
+            )}
+          {voices.map((voice) => (
+            <option key={voice.voiceURI} value={voice.voiceURI}>
+              {voice.name} · {voice.localService ? '本地' : '可能需联网'}
+            </option>
+          ))}
+        </select>
+      </label>
       {error && <p role="alert">{error}</p>}
     </div>
   )

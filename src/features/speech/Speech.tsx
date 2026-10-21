@@ -1,15 +1,15 @@
 import { useContext, useEffect, useRef, useState } from 'react'
 import { LearningContext } from '../learning/context'
 import { Button } from '../../components/ui'
+import { SpeakerHigh } from '@phosphor-icons/react'
 import { germanVoices } from './voices'
 export function SpeechButton({ text }: { text: string }) {
   const learning = useContext(LearningContext)
-  if (!learning?.preferences?.ttsEnabled) return null
   return (
     <SpeechPlayer
       key={text}
       text={text}
-      voiceURI={learning.preferences.voiceURI}
+      voiceURI={learning?.preferences?.voiceURI ?? null}
     />
   )
 }
@@ -50,7 +50,7 @@ function SpeechPlayer({
     if (!voice) {
       setMessage(
         navigator.onLine
-          ? '设备没有可用的德语声音，可稍后重试；不影响学习。'
+          ? '未找到可用的德语声音。可稍后重试，或在系统中添加德语语音；不会使用中文声音替代，不影响学习。'
           : '离线时没有可用的本地德语声音，文字学习仍可继续。',
       )
       return
@@ -102,8 +102,19 @@ function SpeechPlayer({
   }
   return (
     <div className="speech-control">
-      <Button variant="quiet" disabled={speaking} onClick={speak}>
-        朗读德语
+      <Button
+        variant="quiet"
+        className="speech-button"
+        aria-label={`朗读德语：${text}`}
+        title={`朗读 ${text}`}
+        disabled={speaking}
+        onClick={(event) => {
+          event.stopPropagation()
+          speak()
+        }}
+      >
+        <SpeakerHigh size={20} aria-hidden="true" />
+        <span>朗读</span>
       </Button>
       {message && <p role="status">{message}</p>}
     </div>

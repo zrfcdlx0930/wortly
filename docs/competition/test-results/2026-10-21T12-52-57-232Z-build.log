@@ -1,0 +1,124 @@
+
+> wortly@0.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@0.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：80 条；draft 80，reviewed 0，published 0。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+- wl-0001 Apfel：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0002 Buch：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0003 Haus：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0004 Wasser：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0005 lernen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0006 gehen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0007 gut：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0008 klein：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0009 mit：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0010 in：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0011 Name：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0012 heißen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0013 kommen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0014 wohnen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0015 sprechen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0016 sein：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0017 haben：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0018 freundlich：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0019 neu：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0020 aus：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0021 Brot：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0022 Milch：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0023 Kaffee：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0024 Tee：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0025 essen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0026 trinken：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0027 Banane：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0028 Ei：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0029 Mutter：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0030 Vater：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0031 Kind：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0032 Bruder：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0033 Schwester：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0034 Freund：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0035 Freundin：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0036 Familie：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0037 Mann：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0038 Frau：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0039 Tisch：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0040 Stuhl：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0041 Zimmer：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0042 Tür：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0043 Fenster：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0044 Bett：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0045 Lampe：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0046 Küche：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0047 Bahnhof：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0048 Bus：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0049 Zug：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0050 Straße：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0051 Auto：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0052 links：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0053 rechts：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0054 Tag：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0055 Woche：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0056 Monat：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0057 Jahr：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0058 Uhr：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0059 heute：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0060 morgen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0061 jetzt：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0062 früh：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0063 spät：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0064 arbeiten：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0065 machen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0066 kaufen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0067 brauchen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0068 schreiben：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0069 lesen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0070 fragen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0071 antworten：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0072 spielen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0073 hören：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0074 sehen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0075 schwimmen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0076 kochen：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0077 Musik：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0078 Sport：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0079 Film：draft，仅限内容预览；自动校验不等于语言审核
+- wl-0080 gern：draft，仅限内容预览；自动校验不等于语言审核
+
+> wortly@0.1.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 4714 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                       0.48 kB
+dist/index.html                                                 0.82 kB │ gzip:   0.51 kB
+dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2   27.90 kB
+dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2       31.07 kB
+dist/assets/index-Bm1QTdhk.css                                 41.78 kB │ gzip:   9.20 kB
+dist/assets/XCircle.es-DPlo0uk9.js                              2.45 kB │ gzip:   0.79 kB
+dist/assets/StudyPage-j35pQwqs.js                               3.65 kB │ gzip:   1.59 kB
+dist/assets/workbox-window.prod.es5-Bd17z0YL.js                 5.65 kB │ gzip:   2.20 kB
+dist/assets/ReviewPage-00_VQZpn.js                              8.80 kB │ gzip:   3.61 kB
+dist/assets/LearningPage-Cvz5rZT9.js                           10.17 kB │ gzip:   3.75 kB
+dist/assets/index-C_o1-35D.js                                 640.92 kB │ gzip: 180.71 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 520ms
+
+PWA v2.0.0
+mode      generateSW
+precache  24 entries (794.21 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-9c191d2f.js

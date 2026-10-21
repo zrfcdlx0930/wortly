@@ -112,7 +112,15 @@
 - [实际工作摘要](prompt-history/phase06-integration/work-summary.md)
 - [原始 Prompt](prompt-history/phase06-integration/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：8ac55d8、7075cb4、99804d3。
+- 已关联提交：8ac55d8、7075cb4、99804d3、9ba8729。
+
+## phase06-tts-fix · 德语朗读入口修复
+
+- 阶段：06；模块：词卡朗读与语音降级。
+- [实际工作摘要](prompt-history/phase06-tts-fix/work-summary.md)
+- [原始 Prompt](prompt-history/phase06-tts-fix/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -335,3 +343,14 @@
 - 2026-10-21T08:01:33.600Z · test_recorded · phase06-integration
 - 2026-10-21T08:03:08.130Z · git_commit · phase06-integration · 7075cb4d8a6f35c5c992071626cce0c8dfe70611
 - 2026-10-21T08:04:43.226Z · git_commit · phase06-integration · 99804d36b35476631b9b15548eb631b8ffa4f214
+- 2026-10-21T12:44:23.523Z · stage_started · phase06-tts-fix
+- 2026-10-21T12:48:11.751Z · test_recorded · phase06-tts-fix
+- 2026-10-21T12:50:18.061Z · test_recorded · phase06-tts-fix
+- 2026-10-21T12:51:19.719Z · visible_messages_captured · phase06-tts-fix
+- 2026-10-21T12:53:07.802Z · test_recorded · phase06-tts-fix
+- 2026-10-21T12:55:48.422Z · test_recorded · phase06-tts-fix
+- 2026-10-21T13:02:10.853Z · test_recorded · phase06-tts-fix
+- 2026-10-21T13:04:49.353Z · test_recorded · phase06-tts-fix
+- 2026-10-21T13:06:42.049Z · test_recorded · phase06-tts-fix
+- 2026-10-21T13:07:58.750Z · test_recorded · phase06-tts-fix
+- 2026-10-21T13:10:32.176Z · test_recorded · phase06-tts-fix

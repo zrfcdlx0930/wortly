@@ -161,16 +161,18 @@ export function WordCard({
               : '冠词待核实'}
           </span>
         )}
-        <h2 lang="de">{entry.lemma}</h2>
+        <div className="word-heading-row">
+          <h2 lang="de">{entry.lemma}</h2>
+          <SpeechButton
+            text={
+              entry.partOfSpeech === 'noun' &&
+              entry.grammar.article.state === 'provided'
+                ? `${entry.grammar.article.value} ${entry.lemma}`
+                : entry.lemma
+            }
+          />
+        </div>
       </div>
-      <SpeechButton
-        text={
-          entry.partOfSpeech === 'noun' &&
-          entry.grammar.article.state === 'provided'
-            ? `${entry.grammar.article.value} ${entry.lemma}`
-            : entry.lemma
-        }
-      />
       <div id={contentId} className="word-content">
         {!back ? (
           <div className="card-front" key="front">

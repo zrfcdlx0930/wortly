@@ -5,6 +5,26 @@ import { findEntry } from '../../domain/lexicon/catalog'
 import { WordCard } from './WordCard'
 
 describe('不同词性的分层词卡', () => {
+  it.each(['preview', 'learning', 'learning-demo'] as const)(
+    '%s词卡正反面均在德语词旁提供独立朗读入口',
+    async (usage) => {
+      const user = userEvent.setup()
+      render(<WordCard entry={findEntry('wl-0004')!} usage={usage} />)
+      const button = screen.getByRole('button', {
+        name: '朗读德语：das Wasser',
+      })
+      expect(button.closest('.word-heading-row')).toContainElement(
+        screen.getByRole('heading', { name: 'Wasser' }),
+      )
+      await user.click(button)
+      expect(screen.getByRole('article')).toHaveAttribute('data-face', 'front')
+      await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
+      expect(
+        screen.getByRole('button', { name: '朗读德语：das Wasser' }),
+      ).toBeVisible()
+      expect(screen.getByRole('article')).toHaveAttribute('data-face', 'back')
+    },
+  )
   it('名词冠词、翻面、复数、例句与语法展开收起', async () => {
     const user = userEvent.setup()
     render(<WordCard entry={findEntry('wl-0001')!} />)

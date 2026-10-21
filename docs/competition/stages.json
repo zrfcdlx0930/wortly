@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "06",
-  "currentStage": "phase06-integration",
+  "currentStage": "phase06-tts-fix",
   "stages": [
     {
       "id": "foundation",
@@ -539,6 +539,46 @@
         "docs/competition/test-results/2026-10-21T07-57-47-769Z-e2e.json",
         "docs/competition/test-results/2026-10-21T08-00-31-355Z-lint.json",
         "docs/competition/test-results/2026-10-21T08-01-23-389Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase06-tts-fix",
+      "phase": "06",
+      "title": "德语朗读入口修复",
+      "module": "词卡朗读与语音降级",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/features/speech/",
+        "src/features/lexicon/",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "src/styles/app.css",
+        "e2e/speech.spec.ts",
+        "docs/competition/",
+        "docs/phase06/tts-fix/",
+        "README.md",
+        "docs/phase06/manual-acceptance.md",
+        "e2e/lexicon.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase06-tts-fix/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-21T12-48-06-177Z-typecheck.json",
+        "docs/competition/test-results/2026-10-21T12-50-03-832Z-unit.json",
+        "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+        "docs/competition/test-results/2026-10-21T12-54-41-719Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T13-00-56-769Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T13-03-27-671Z-e2e.json",
+        "docs/competition/test-results/2026-10-21T13-06-35-645Z-typecheck.json",
+        "docs/competition/test-results/2026-10-21T13-07-51-906Z-lint.json",
+        "docs/phase06/tts-fix/report.md",
+        "docs/phase06/tts-fix/scope-verification.json",
+        "docs/phase06/tts-fix/regression-preservation.json",
+        "docs/phase06/manual-acceptance.md",
+        "docs/competition/test-results/2026-10-21T13-10-25-712Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

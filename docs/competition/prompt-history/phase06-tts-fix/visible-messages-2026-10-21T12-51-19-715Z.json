@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "phase06-tts-fix",
+  "capturedAt": "2026-10-21T12:51:19.715Z",
+  "completeRawConversation": false,
+  "sourceKind": "官方read_thread当前回合用户/助手可见消息筛选；不含工具、推理、系统或其他回合；非完整对话",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "8a568061e55f2a1c0a366cd4e15f6307d646188d8fa841047df83734c082bcff",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a15e7d-04c8-7ab2-8ead-f78988df5bf0",
+      "sourceTurnStartedAt": null,
+      "text": "请检查 Wortly 阶段06的德语朗读功能。\n\n我在 `/#/study/demo` 隔离学习演示页面中发现，德语单词卡片没有显示朗读按钮，例如 `das Wasser`。\n\n请完成以下工作：\n\n1. 检查现有 TTS 实现和按钮的显示条件，确认为什么演示学习卡片没有朗读入口。\n2. 在正式学习和隔离演示的单词卡片上提供清晰、易发现的德语朗读按钮，优先放在德语单词旁边，使用扬声器图标。\n3. 点击后朗读当前德语单词，使用浏览器 SpeechSynthesis，优先选择德语语音（de-DE）。\n4. 如果没有可用的德语语音，给出友好的提示，不要错误地使用中文语音朗读德语。\n5. 保证朗读不影响学习进度、FSRS评分、翻卡和离线学习。\n6. 补充必要测试，并运行现有相关检查。\n7. 按项目现有比赛证据和 Git 规范记录真实修改。\n\n本次只修复朗读功能，不进行整体UI重设计，也不进入下一开发阶段。\n\n完成后告诉我朗读按钮具体位于哪里，以及如何人工验收。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_05a96e086720917d016ad8b385d65c8191adb47a6edbddb64e",
+      "sourceTurnStartedAt": null,
+      "text": "我会沿用项目现有的 Windows 环境，检查朗读按钮的显示条件及学习卡片的接入位置，再修复入口并验证它不会影响学习和复习记录。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_05a96e086720917d016ad8b3e0dd888191915d93176438fd30",
+      "sourceTurnStartedAt": null,
+      "text": "原因找到了：朗读组件已经接入学习词卡，但只有当前模式的“TTS启用”设置为开时才显示；正式和演示设置又是分开的，所以演示模式默认看不到按钮。\n\n我会把扬声器按钮固定放在德语词旁，点击才朗读，设置页保留语音选择。也会按 React 检查规范复核焦点、事件和组件清理，确保朗读不写入学习记录。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_05a96e086720917d016ad8b445bb688191a932186568bdb206",
+      "sourceTurnStartedAt": null,
+      "text": "已把“扬声器＋朗读”按钮放到单词旁，正式和隔离演示词卡都会显示，点击时才播放。没有德语声音时会提示，不会改用中文声音；旧备份字段继续兼容，点击朗读不会修改设置、学习进度或评分。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_05a96e086720917d016ad8b533a3288191bd3719149a3e6d75",
+      "sourceTurnStartedAt": null,
+      "text": "已补充测试：覆盖默认关闭设置时的按钮显示、de-DE语音选择、无德语声音提示，以及点击朗读后不翻卡、不写入学习数据。浏览器测试会从您使用的演示入口走到Wasser词卡，并检查复习评分是否独立；自动化只验证调用，不代替真人试听。\n",
+      "textRedacted": false
+    }
+  ]
+}

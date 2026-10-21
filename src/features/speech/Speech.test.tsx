@@ -39,6 +39,106 @@ afterEach(() => {
   vi.restoreAllMocks()
 })
 describe('可选TTS降级', () => {
+  it.each(['real', 'demo'] as const)(
+    '%s模式旧开关关闭仍可显式朗读，且不写入任何学习或设置数据',
+    (scope) => {
+      const send = vi.fn(),
+        runStorage = vi.fn(),
+        speak = vi.fn()
+      const context = {
+        ...value,
+        scope,
+        data: emptyLearningState(scope),
+        preferences: { version: 1 as const, ttsEnabled: false, voiceURI: null },
+        send,
+        runStorage,
+      }
+      const before = JSON.stringify(context.data)
+      vi.stubGlobal('speechSynthesis', {
+        getVoices: () => [local],
+        cancel: vi.fn(),
+        speak,
+      })
+      vi.stubGlobal(
+        'SpeechSynthesisUtterance',
+        class {
+          constructor(public text: string) {}
+        },
+      )
+      render(
+        <LearningContext.Provider value={context}>
+          <SpeechButton text="das Wasser" />
+        </LearningContext.Provider>,
+      )
+      fireEvent.click(
+        screen.getByRole('button', { name: '朗读德语：das Wasser' }),
+      )
+      expect(speak).toHaveBeenCalledOnce()
+      expect(speak.mock.calls[0]![0]).toMatchObject({
+        text: 'das Wasser',
+        lang: 'de-DE',
+        voice: local,
+      })
+      expect(send).not.toHaveBeenCalled()
+      expect(runStorage).not.toHaveBeenCalled()
+      expect(JSON.stringify(context.data)).toBe(before)
+      expect(context.preferences.ttsEnabled).toBe(false)
+    },
+  )
+  it('同类声音优先de-DE，不改变原始声音列表，中文不能作为候选', () => {
+    const austrian = { ...local, lang: 'de-AT', voiceURI: 'at' }
+    const chinese = { ...local, lang: 'zh-CN', voiceURI: 'zh' }
+    const input = [austrian, chinese, local]
+    expect(germanVoices(input, true)).toEqual([local, austrian])
+    expect(input).toEqual([austrian, chinese, local])
+  })
+  it('只有中文声音时友好提示，不交给系统默认声音', () => {
+    const speak = vi.fn()
+    vi.stubGlobal('speechSynthesis', {
+      getVoices: () => [{ ...local, lang: 'zh-CN' }],
+      cancel: vi.fn(),
+      speak,
+    })
+    vi.stubGlobal('SpeechSynthesisUtterance', class {})
+    open()
+    fireEvent.click(screen.getByRole('button', { name: /^朗读德语/ }))
+    expect(screen.getByRole('status')).toHaveTextContent('未找到可用的德语声音')
+    expect(speak).not.toHaveBeenCalled()
+  })
+  it('声音延迟加载可再次点击，切词停止旧朗读，点击不冒泡翻卡', () => {
+    let voices: SpeechSynthesisVoice[] = []
+    const speak = vi.fn(),
+      cancel = vi.fn(),
+      flip = vi.fn()
+    vi.stubGlobal('speechSynthesis', { getVoices: () => voices, speak, cancel })
+    vi.stubGlobal(
+      'SpeechSynthesisUtterance',
+      class {
+        constructor(public text: string) {}
+      },
+    )
+    const wrap = (text: string) => (
+      <div onClick={flip}>
+        <SpeechButton text={text} />
+      </div>
+    )
+    const view = render(wrap('das Wasser'))
+    fireEvent.click(
+      screen.getByRole('button', { name: '朗读德语：das Wasser' }),
+    )
+    expect(speak).not.toHaveBeenCalled()
+    voices = [local]
+    fireEvent.click(
+      screen.getByRole('button', { name: '朗读德语：das Wasser' }),
+    )
+    expect(speak).toHaveBeenCalledOnce()
+    view.rerender(wrap('der Apfel'))
+    expect(cancel).toHaveBeenCalled()
+    expect(
+      screen.getByRole('button', { name: '朗读德语：der Apfel' }),
+    ).toBeEnabled()
+    expect(flip).not.toHaveBeenCalled()
+  })
   it.each(['voices', 'cancel', 'constructor'])(
     '设备接口抛异常也不阻塞：%s',
     (where) => {
@@ -61,7 +161,7 @@ describe('可选TTS降级', () => {
         },
       )
       open()
-      fireEvent.click(screen.getByRole('button', { name: '朗读德语' }))
+      fireEvent.click(screen.getByRole('button', { name: /^朗读德语/ }))
       expect(screen.getByRole('status')).toHaveTextContent('不可用')
       expect(screen.getByRole('button')).toBeEnabled()
     },
@@ -81,7 +181,7 @@ describe('可选TTS降级', () => {
   it('没有语音API不抛错、不阻止学习', () => {
     vi.stubGlobal('speechSynthesis', undefined)
     open()
-    fireEvent.click(screen.getByRole('button', { name: '朗读德语' }))
+    fireEvent.click(screen.getByRole('button', { name: /^朗读德语/ }))
     expect(screen.getByRole('status')).toHaveTextContent('不支持')
   })
   it('离线无本地声音时明确降级，不调用网络声音', () => {
@@ -94,7 +194,7 @@ describe('可选TTS降级', () => {
     })
     vi.stubGlobal('SpeechSynthesisUtterance', class {})
     open()
-    fireEvent.click(screen.getByRole('button', { name: '朗读德语' }))
+    fireEvent.click(screen.getByRole('button', { name: /^朗读德语/ }))
     expect(screen.getByRole('status')).toHaveTextContent('离线')
     expect(speak).not.toHaveBeenCalled()
   })
@@ -109,7 +209,7 @@ describe('可选TTS降级', () => {
     })
     vi.stubGlobal('SpeechSynthesisUtterance', class {})
     open()
-    fireEvent.click(screen.getByRole('button', { name: '朗读德语' }))
+    fireEvent.click(screen.getByRole('button', { name: /^朗读德语/ }))
     expect(screen.getByRole('button')).toBeDisabled()
     act(() => {
       utterance?.onerror?.({} as SpeechSynthesisErrorEvent)

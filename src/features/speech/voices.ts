@@ -7,7 +7,11 @@ export function germanVoices(
       (voice) =>
         /^de(?:-|$)/i.test(voice.lang) && (online || voice.localService),
     )
-    .sort((a, b) => Number(b.localService) - Number(a.localService))
+    .sort(
+      (a, b) =>
+        Number(b.localService) - Number(a.localService) ||
+        Number(/^de-DE$/i.test(b.lang)) - Number(/^de-DE$/i.test(a.lang)),
+    )
 }
 export function deviceGermanVoices(online: boolean): SpeechSynthesisVoice[] {
   try {

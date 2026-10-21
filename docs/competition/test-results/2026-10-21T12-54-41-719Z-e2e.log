@@ -1,0 +1,121 @@
+
+> wortly@0.1.0 test:e2e
+> playwright test
+
+
+Running 53 tests using 4 workers
+
+(node:35116) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31964) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37644) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:39244) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (893ms)
+  ok  2 [chromium] › e2e\app.spec.ts:34:1 › 词卡完整流程、键盘交互与减少动效 (1.3s)
+  ok  4 [chromium] › e2e\app.spec.ts:90:3 › 320x844 页面布局、可访问性与真实截图 (4.3s)
+  ok  3 [chromium] › e2e\app.spec.ts:90:3 › 390x844 页面布局、可访问性与真实截图 (4.4s)
+  ok  5 [chromium] › e2e\app.spec.ts:90:3 › 1366x768 页面布局、可访问性与真实截图 (4.0s)
+  ok  6 [chromium] › e2e\app.spec.ts:90:3 › 1440x900 页面布局、可访问性与真实截图 (4.0s)
+  ok  9 [chromium] › e2e\collection.spec.ts:4:1 › 许可原文可从设置打开并在生产缓存后离线读取 (695ms)
+  ok  8 [chromium] › e2e\app.spec.ts:143:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (1.8s)
+  ok 10 [chromium] › e2e\collection.spec.ts:20:1 › 八主题各10词，80个稳定ID不重复；预览不进入正式学习统计 (1.8s)
+  ok  7 [chromium] › e2e\app.spec.ts:90:3 › 1920x1080 页面布局、可访问性与真实截图 (4.1s)
+  ok 11 [chromium] › e2e\collection.spec.ts:75:3 › 1366px 新候选与主题实际截图、无横向溢出 (2.9s)
+  ok 12 [chromium] › e2e\collection.spec.ts:75:3 › 320px 新候选与主题实际截图、无横向溢出 (2.9s)
+  ok 13 [chromium] › e2e\experience.spec.ts:79:3 › 1280x720 全站核心操作、折叠统计与改版后截图 (10.3s)
+  ok 14 [chromium] › e2e\experience.spec.ts:79:3 › 1366x768 全站核心操作、折叠统计与改版后截图 (10.3s)
+  ok 15 [chromium] › e2e\experience.spec.ts:79:3 › 1920x1080 全站核心操作、折叠统计与改版后截图 (10.5s)
+  ok 16 [chromium] › e2e\experience.spec.ts:79:3 › 320x844 全站核心操作、折叠统计与改版后截图 (10.1s)
+  ok 18 [chromium] › e2e\experience.spec.ts:205:1 › 短时反馈、按下状态、键盘焦点及减少动效 (818ms)
+  ok 21 [chromium] › e2e\learning.spec.ts:79:1 › 正式入口为空，目标切换真实持久化，演示目标不影响正式设置 (1.2s)
+  ok 17 [chromium] › e2e\experience.spec.ts:79:3 › 390x844 全站核心操作、折叠统计与改版后截图 (10.5s)
+  ok 19 [chromium] › e2e\experience.spec.ts:245:1 › 小高度、放大字体与等效缩放下展开内容仍可到达 (9.2s)
+  ok 23 [chromium] › e2e\learning.spec.ts:160:1 › 原生双击和另一页面同时作答，唯一事件和分数均只有一份 (1.0s)
+  ok 22 [chromium] › e2e\learning.spec.ts:108:1 › 词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环 (9.3s)
+  ok 20 [chromium] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (5.3s)
+  ok 27 [chromium] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (1.2s)
+  ok 24 [chromium] › e2e\learning.spec.ts:205:3 › 1366x768 学习状态截图、核心操作与可访问性 (5.4s)
+  ok 28 [chromium] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认 (1.5s)
+  ok 25 [chromium] › e2e\learning.spec.ts:205:3 › 320x844 学习状态截图、核心操作与可访问性 (5.4s)
+  x  31 [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 (633ms)
+  ok 26 [chromium] › e2e\learning.spec.ts:205:3 › 390x844 学习状态截图、核心操作与可访问性 (5.6s)
+(node:43360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 30 [chromium] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认 (1.6s)
+  ok 29 [chromium] › e2e\learning.spec.ts:274:1 › 持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独立数据库 (3.1s)
+  ok 35 [chromium] › e2e\lexicon.spec.ts:179:1 › 缓存后离线加载未访问词条与主题，浏览不持久化统计 (1.3s)
+  ok 32 [chromium] › e2e\lexicon.spec.ts:91:3 › 320x844 候选预览截图、键盘名称与可访问性 (6.7s)
+  ok 33 [chromium] › e2e\lexicon.spec.ts:91:3 › 390x844 候选预览截图、键盘名称与可访问性 (6.7s)
+  ok 34 [chromium] › e2e\lexicon.spec.ts:91:3 › 1366x768 候选预览截图、键盘名称与可访问性 (7.0s)
+  ok 37 [chromium] › e2e\review.spec.ts:267:1 › 浏览器v1迁移、双击和多页同事件去重、跨天刷新、暂停跳过积压 (1.9s)
+  ok 38 [chromium] › e2e\review.spec.ts:343:1 › 演示推进时间只改变演示时钟，系统倒退阻止评分且可恢复 (3.0s)
+  ok 36 [chromium] › e2e\review.spec.ts:192:1 › 正式空状态、真实首次学习建卡、FSRS评分与两次独立强化闭环 (7.7s)
+  ok 39 [chromium] › e2e\review.spec.ts:381:3 › 1280x720 复习与强化核心操作、键盘、减少动效和截图 (8.4s)
+  ok 40 [chromium] › e2e\review.spec.ts:381:3 › 1366x768 复习与强化核心操作、键盘、减少动效和截图 (8.2s)
+  ok 41 [chromium] › e2e\review.spec.ts:381:3 › 1920x1080 复习与强化核心操作、键盘、减少动效和截图 (8.3s)
+  ok 42 [chromium] › e2e\review.spec.ts:381:3 › 320x844 复习与强化核心操作、键盘、减少动效和截图 (8.3s)
+  ok 46 [chromium] › e2e\speech.spec.ts:110:3 › 320px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (4.7s)
+  ok 43 [chromium] › e2e\review.spec.ts:381:3 › 390x844 复习与强化核心操作、键盘、减少动效和截图 (8.4s)
+  ok 44 [chromium] › e2e\review.spec.ts:459:1 › 关闭Chromium后断网重开恢复已评分复习，不追加评分 (7.9s)
+  ok 48 [chromium] › e2e\speech.spec.ts:186:1 › 无德语声音与生产缓存后离线均友好降级，不调用中文声音 (793ms)
+  ok 49 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (1.2s)
+  ok 50 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (661ms)
+  ok 51 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (570ms)
+  ok 52 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (613ms)
+  ok 45 [chromium] › e2e\speech.spec.ts:110:3 › 1366px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (8.2s)
+  ok 47 [chromium] › e2e\speech.spec.ts:110:3 › 390px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (4.7s)
+  ok 53 [chromium] › e2e\ui-layout.spec.ts:71:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (2.1s)
+
+
+  1) [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 ─────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('draft · 待正式确认', { exact: true })
+    Expected: visible
+    Error: strict mode violation: getByText('draft · 待正式确认', { exact: true }) resolved to 10 elements:
+        1) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'der Apfel 名词 · 苹果 draft' })
+        2) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'das Wasser 名词 · 水 draft' })
+        3) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'das Brot 名词 · 面包 draft · 待正式确认' })
+        4) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'die Milch 名词 · 奶；牛奶 draft' })
+        5) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'der Kaffee 名词 · 咖啡 draft' })
+        6) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'der Tee 名词 · 茶 draft · 待正式确认' })
+        7) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'essen 动词 · 吃 draft · 待正式确认' })
+        8) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'trinken 动词 · 喝 draft · 待正式确认' })
+        9) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'die Banane 名词 · 香蕉 draft' })
+        10) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('link', { name: 'das Ei 名词 · 蛋；鸡蛋 draft · 待正式确认' })
+
+    Call log:
+      - Expect "toBeVisible" getByText('draft · 待正式确认', { exact: true }) with timeout 5000ms
+      - waiting for getByText('draft · 待正式确认', { exact: true })
+
+
+      15 |   await expect(
+      16 |     page.getByText('draft · 待正式确认', { exact: true }),
+    > 17 |   ).toBeVisible()
+         |     ^
+      18 |   const flip = page.getByRole('button', { name: '翻卡查看释义' })
+      19 |   await flip.focus()
+      20 |   await page.keyboard.press('Enter')
+        at [PROJECT_ROOT]/e2e\lexicon.spec.ts:17:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\lexicon-真实主题筛选、词性信息与浏览统计隔离-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\lexicon-真实主题筛选、词性信息与浏览统计隔离-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\lexicon-真实主题筛选、词性信息与浏览统计隔离-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\lexicon-真实主题筛选、词性信息与浏览统计隔离-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 ──────────────────────────────────────
+  52 passed (1.1m)
