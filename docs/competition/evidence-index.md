@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：07.1；当前归档任务：phase071-release-prep。
+当前阶段：07.2；当前归档任务：phase072-ui-polish。
 
-索引覆盖的内容提交：e3aa3406331ae3901af585843787816b13d9f948。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ce290073fd4e45c57cbbce104ff8a8df1db0adbf。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -33,6 +33,7 @@
 - **离线与备份恢复及记录集成**： [Prompt](prompt-history/phase06-integration/original-prompt.txt) · [工作摘要](prompt-history/phase06-integration/work-summary.md) · [可见消息](prompt-history/phase06-integration/visible-messages-2026-10-21T02-16-01-425Z.md) · 待手动导出
 - **德语朗读入口修复**： [Prompt](prompt-history/phase06-tts-fix/original-prompt.txt) · [工作摘要](prompt-history/phase06-tts-fix/work-summary.md) · [可见消息](prompt-history/phase06-tts-fix/visible-messages-2026-10-21T12-51-19-715Z.md) · 待手动导出
 - **80词正式发布准备与外部核对**： [Prompt](prompt-history/phase071-release-prep/original-prompt.txt) · [工作摘要](prompt-history/phase071-release-prep/work-summary.md) · [可见消息](prompt-history/phase071-release-prep/visible-messages-2026-10-21T13-25-16-410Z.md) · 待手动导出
+- **UI视觉与交互体验统一优化**： [Prompt](prompt-history/phase072-ui-polish/original-prompt.txt) · [工作摘要](prompt-history/phase072-ui-polish/work-summary.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-05-00-459Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -218,6 +219,7 @@
 - [licenses](test-results/2026-10-22T00-05-31-322Z-licenses.json)：退出码 0，2026-10-22T00:05:31.322Z，1743ms；[原始输出](test-results/2026-10-22T00-05-31-322Z-licenses.log)
 - [e2e](test-results/2026-10-22T00-06-32-945Z-e2e.json)：退出码 0，2026-10-22T00:06:32.945Z，79788ms；[原始输出](test-results/2026-10-22T00-06-32-945Z-e2e.log)
 - [format](test-results/2026-10-22T04-56-21-172Z-format.json)：退出码 0，2026-10-22T04:56:21.172Z，8301ms；[原始输出](test-results/2026-10-22T04-56-21-172Z-format.log)
+- [unit](test-results/2026-10-22T05-06-16-621Z-unit.json)：退出码 0，2026-10-22T05:06:16.621Z，41956ms；[原始输出](test-results/2026-10-22T05-06-16-621Z-unit.log)
 
 ## 快速入口
 

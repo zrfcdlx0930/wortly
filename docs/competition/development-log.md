@@ -128,7 +128,15 @@
 - [实际工作摘要](prompt-history/phase071-release-prep/work-summary.md)
 - [原始 Prompt](prompt-history/phase071-release-prep/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：a148511、e3aa340。
+- 已关联提交：a148511、e3aa340、ce29007。
+
+## phase072-ui-polish · UI视觉与交互体验统一优化
+
+- 阶段：07.2；模块：UI与朗读反馈。
+- [实际工作摘要](prompt-history/phase072-ui-polish/work-summary.md)
+- [原始 Prompt](prompt-history/phase072-ui-polish/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -380,3 +388,6 @@
 - 2026-10-22T04:56:29.480Z · test_recorded · phase071-release-prep
 - 2026-10-22T04:57:05.792Z · followup_captured · phase071-release-prep
 - 2026-10-22T04:57:37.922Z · git_commit · phase071-release-prep · e3aa3406331ae3901af585843787816b13d9f948
+- 2026-10-22T05:03:20.292Z · stage_started · phase072-ui-polish
+- 2026-10-22T05:05:00.467Z · visible_messages_captured · phase072-ui-polish
+- 2026-10-22T05:06:58.584Z · test_recorded · phase072-ui-polish

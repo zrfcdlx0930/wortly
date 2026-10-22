@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "07.1",
-  "currentStage": "phase071-release-prep",
+  "currentPhase": "07.2",
+  "currentStage": "phase072-ui-polish",
   "stages": [
     {
       "id": "foundation",
@@ -630,6 +630,36 @@
         "docs/content-review/entry-register.md",
         "docs/phase071/test-results.md",
         "docs/competition/test-results/2026-10-22T04-56-21-172Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase072-ui-polish",
+      "phase": "07.2",
+      "title": "UI视觉与交互体验统一优化",
+      "module": "UI与朗读反馈",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/styles/",
+        "src/features/speech/",
+        "src/components/ui.tsx",
+        "src/pages/",
+        "src/features/lexicon/WordCard.tsx",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "e2e/",
+        "docs/competition/",
+        "docs/phase072/",
+        "DESIGN.md",
+        "PRODUCT.md",
+        "README.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase072-ui-polish/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-22T05-06-16-621Z-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

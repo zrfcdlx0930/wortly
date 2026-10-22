@@ -35,10 +35,79 @@ function open() {
   )
 }
 afterEach(() => {
+  vi.useRealTimers()
   vi.unstubAllGlobals()
   vi.restoreAllMocks()
 })
 describe('可选TTS降级', () => {
+  it('延迟启动立即显示准备状态，快速点击只排入一次，启动和结束分别更新反馈', () => {
+    let utterance: SpeechSynthesisUtterance | undefined
+    const speak = vi.fn((value: SpeechSynthesisUtterance) => {
+      utterance = value
+    })
+    vi.stubGlobal('speechSynthesis', {
+      getVoices: () => [local],
+      cancel: vi.fn(),
+      speak,
+    })
+    vi.stubGlobal('SpeechSynthesisUtterance', class {})
+    open()
+    const button = screen.getByRole('button', { name: /^朗读德语/ })
+    act(() => {
+      fireEvent.click(button)
+      fireEvent.click(button)
+    })
+    expect(button).toHaveTextContent('准备中')
+    expect(button).toHaveAttribute('aria-busy', 'true')
+    expect(button).toBeDisabled()
+    expect(speak).toHaveBeenCalledOnce()
+    act(() => {
+      utterance?.onstart?.({} as SpeechSynthesisEvent)
+    })
+    expect(button).toHaveTextContent('朗读中')
+    act(() => {
+      utterance?.onend?.({} as SpeechSynthesisEvent)
+    })
+    expect(button).toBeEnabled()
+    expect(button).toHaveAttribute('aria-busy', 'false')
+    expect(screen.getByRole('status')).toHaveTextContent('朗读完成')
+    fireEvent.click(button)
+    expect(speak).toHaveBeenCalledTimes(2)
+  })
+  it('超时释放按钮，旧语音的迟到回调不能覆盖新请求', () => {
+    vi.useFakeTimers()
+    const calls: SpeechSynthesisUtterance[] = []
+    const cancel = vi.fn()
+    vi.stubGlobal('speechSynthesis', {
+      getVoices: () => [local],
+      cancel,
+      speak: (u: SpeechSynthesisUtterance) => {
+        calls.push(u)
+      },
+    })
+    vi.stubGlobal('SpeechSynthesisUtterance', class {})
+    open()
+    const button = screen.getByRole('button', { name: /^朗读德语/ })
+    fireEvent.click(button)
+    act(() => {
+      vi.advanceTimersByTime(10000)
+    })
+    expect(button).toBeEnabled()
+    expect(screen.getByRole('status')).toHaveTextContent('未响应')
+    expect(cancel).toHaveBeenCalledTimes(2)
+    fireEvent.click(button)
+    act(() => {
+      calls[0]?.onstart?.({} as SpeechSynthesisEvent)
+      calls[0]?.onend?.({} as SpeechSynthesisEvent)
+      calls[0]?.onerror?.({} as SpeechSynthesisErrorEvent)
+    })
+    expect(button).toHaveTextContent('准备中')
+    expect(button).toBeDisabled()
+    act(() => {
+      calls[1]?.onstart?.({} as SpeechSynthesisEvent)
+    })
+    expect(button).toHaveTextContent('朗读中')
+  })
   it.each(['real', 'demo'] as const)(
     '%s模式旧开关关闭仍可显式朗读，且不写入任何学习或设置数据',
     (scope) => {

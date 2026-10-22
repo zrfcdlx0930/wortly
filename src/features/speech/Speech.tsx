@@ -1,4 +1,4 @@
-import { useContext, useEffect, useRef, useState } from 'react'
+import { useContext, useEffect, useId, useRef, useState } from 'react'
 import { LearningContext } from '../learning/context'
 import { Button } from '../../components/ui'
 import { SpeakerHigh } from '@phosphor-icons/react'
@@ -21,12 +21,17 @@ function SpeechPlayer({
   voiceURI: string | null
 }) {
   const [message, setMessage] = useState(''),
-    [speaking, setSpeaking] = useState(false),
+    [phase, setPhase] = useState<'idle' | 'preparing' | 'playing'>('idle'),
+    busy = useRef(false),
+    utteranceRef = useRef<SpeechSynthesisUtterance | null>(null),
     active = useRef(0),
     timer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const statusId = useId()
   useEffect(
     () => () => {
       active.current++
+      busy.current = false
+      utteranceRef.current = null
       if (timer.current) clearTimeout(timer.current)
       try {
         if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()
@@ -61,19 +66,30 @@ function SpeechPlayer({
     const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = 'de-DE'
     utterance.voice = voice
+    utteranceRef.current = utterance
     const finish = () => {
       if (request !== active.current) return false
       active.current++
       if (timer.current) clearTimeout(timer.current)
-      setSpeaking(false)
+      busy.current = false
+      utteranceRef.current = null
+      setPhase('idle')
       return true
     }
-    utterance.onend = finish
+    utterance.onstart = () => {
+      if (request !== active.current) return
+      setPhase('playing')
+      setMessage('正在朗读德语。')
+    }
+    utterance.onend = () => {
+      if (finish()) setMessage('朗读完成，可以再次播放。')
+    }
     utterance.onerror = () => {
       if (finish()) setMessage('设备语音未能播放，已降级为文字，不影响学习。')
     }
     try {
-      setSpeaking(true)
+      setPhase('preparing')
+      setMessage('正在准备德语语音，请稍候。')
       timer.current = setTimeout(() => {
         if (finish()) {
           try {
@@ -91,12 +107,18 @@ function SpeechPlayer({
     }
   }
   function speak() {
+    // 同一轮事件尚未重新渲染时也不能重复排入语音队列。
+    if (busy.current) return
+    busy.current = true
     try {
       performSpeak()
+      if (!utteranceRef.current) busy.current = false
     } catch {
       active.current++
       if (timer.current) clearTimeout(timer.current)
-      setSpeaking(false)
+      busy.current = false
+      utteranceRef.current = null
+      setPhase('idle')
       setMessage('语音引擎不可用，文字学习可继续。')
     }
   }
@@ -106,17 +128,36 @@ function SpeechPlayer({
         variant="quiet"
         className="speech-button"
         aria-label={`朗读德语：${text}`}
+        aria-describedby={statusId}
+        aria-busy={phase !== 'idle'}
+        data-state={phase}
         title={`朗读 ${text}`}
-        disabled={speaking}
+        disabled={phase !== 'idle'}
         onClick={(event) => {
           event.stopPropagation()
           speak()
         }}
       >
         <SpeakerHigh size={20} aria-hidden="true" />
-        <span>朗读</span>
+        <span>
+          {phase === 'preparing'
+            ? '准备中'
+            : phase === 'playing'
+              ? '朗读中'
+              : '朗读'}
+        </span>
       </Button>
-      {message && <p role="status">{message}</p>}
+      <p
+        id={statusId}
+        role="status"
+        className={
+          phase !== 'idle' || message === '朗读完成，可以再次播放。'
+            ? 'sr-only'
+            : undefined
+        }
+      >
+        {message}
+      </p>
     </div>
   )
 }
