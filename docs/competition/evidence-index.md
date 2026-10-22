@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：07.2；当前归档任务：phase072-ui-polish。
+当前阶段：07.2；当前归档任务：phase072-flip3d。
 
-索引覆盖的内容提交：94d9ee53e08464b7fcd5fb8c27864576d96cbf7b。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：4009865f12559cc1f1048edbdfc7a2393f3e13e0。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -34,6 +34,7 @@
 - **德语朗读入口修复**： [Prompt](prompt-history/phase06-tts-fix/original-prompt.txt) · [工作摘要](prompt-history/phase06-tts-fix/work-summary.md) · [可见消息](prompt-history/phase06-tts-fix/visible-messages-2026-10-21T12-51-19-715Z.md) · 待手动导出
 - **80词正式发布准备与外部核对**： [Prompt](prompt-history/phase071-release-prep/original-prompt.txt) · [工作摘要](prompt-history/phase071-release-prep/work-summary.md) · [可见消息](prompt-history/phase071-release-prep/visible-messages-2026-10-21T13-25-16-410Z.md) · 待手动导出
 - **UI视觉与交互体验统一优化**： [Prompt](prompt-history/phase072-ui-polish/original-prompt.txt) · [工作摘要](prompt-history/phase072-ui-polish/work-summary.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-05-00-459Z.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-22-10-996Z.md) · 待手动导出
+- **德语词卡3D翻转交互**： [Prompt](prompt-history/phase072-flip3d/original-prompt.txt) · [工作摘要](prompt-history/phase072-flip3d/work-summary.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-22T12-02-31-305Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -230,6 +231,10 @@
 - [build](test-results/2026-10-22T05-18-30-314Z-build.json)：退出码 0，2026-10-22T05:18:30.314Z，16371ms；[原始输出](test-results/2026-10-22T05-18-30-314Z-build.log)
 - [e2e](test-results/2026-10-22T05-19-19-804Z-e2e.json)：退出码 0，2026-10-22T05:19:19.804Z，95230ms；[原始输出](test-results/2026-10-22T05-19-19-804Z-e2e.log)
 - [format](test-results/2026-10-22T05-22-44-175Z-format.json)：退出码 0，2026-10-22T05:22:44.175Z，9042ms；[原始输出](test-results/2026-10-22T05-22-44-175Z-format.log)
+- [unit](test-results/2026-10-22T12-03-53-995Z-unit.json)：退出码 0，2026-10-22T12:03:53.995Z，41174ms；[原始输出](test-results/2026-10-22T12-03-53-995Z-unit.log)
+- [lint](test-results/2026-10-22T12-06-18-077Z-lint.json)：退出码 0，2026-10-22T12:06:18.077Z，13671ms；[原始输出](test-results/2026-10-22T12-06-18-077Z-lint.log)
+- [typecheck](test-results/2026-10-22T12-08-23-049Z-typecheck.json)：退出码 2，2026-10-22T12:08:23.049Z，12744ms；[原始输出](test-results/2026-10-22T12-08-23-049Z-typecheck.log)
+- [typecheck](test-results/2026-10-22T12-10-15-890Z-typecheck.json)：退出码 0，2026-10-22T12:10:15.890Z，10160ms；[原始输出](test-results/2026-10-22T12-10-15-890Z-typecheck.log)
 
 ## 快速入口
 

@@ -2,6 +2,7 @@ import { useId, useState } from 'react'
 import type { ReactNode } from 'react'
 import { ArrowClockwise } from '@phosphor-icons/react'
 import { Button } from '../../components/ui'
+import { FlipCardSurface } from '../../components/FlipCardSurface'
 import type { ContentField, LexiconEntry } from '../../domain/lexicon/schema'
 import { partOfSpeechNames } from './labels'
 import { SpeechButton } from '../speech/Speech'
@@ -128,12 +129,9 @@ export function WordCard({
   const [localBack, setBack] = useState(false)
   const back = flipped ?? localBack
   const contentId = useId()
-  return (
-    <article
-      className={`word-card lexicon-word-card ${usage !== 'preview' ? 'learning-word-card' : ''}`}
-      aria-label={`${usage === 'preview' ? '候选' : '学习'}词卡：${entry.lemma}`}
-      data-face={back ? 'back' : 'front'}
-    >
+  const requestFlip = onFlip ?? (() => setBack((value) => !value))
+  const face = (faceBack: boolean) => (
+    <>
       <div className="word-card-meta">
         <span>
           {partOfSpeechNames[entry.partOfSpeech]} · {entry.cefr}
@@ -173,8 +171,8 @@ export function WordCard({
           />
         </div>
       </div>
-      <div id={contentId} className="word-content">
-        {!back ? (
+      <div className="word-content">
+        {!faceBack ? (
           <div className="card-front" key="front">
             <p>
               {usage === 'preview'
@@ -258,13 +256,26 @@ export function WordCard({
           </div>
         )}
       </div>
+    </>
+  )
+  return (
+    <FlipCardSurface
+      className={`word-card lexicon-word-card ${usage !== 'preview' ? 'learning-word-card' : ''}`}
+      label={`${usage === 'preview' ? '候选' : '学习'}词卡：${entry.lemma}`}
+      contentId={contentId}
+      front={face(false)}
+      reverse={face(true)}
+      flipped={back}
+      disabled={disabled}
+      onFlip={requestFlip}
+    >
       <Button
         className="flip-button"
         variant="quiet"
         aria-expanded={back}
         aria-controls={contentId}
         disabled={disabled}
-        onClick={onFlip ?? (() => setBack((value) => !value))}
+        onClick={requestFlip}
       >
         <ArrowClockwise size={18} aria-hidden="true" />
         {back ? '回到正面' : '翻卡查看释义'}
@@ -304,6 +315,6 @@ export function WordCard({
           ))}
         </div>
       </details>
-    </article>
+    </FlipCardSurface>
   )
 }

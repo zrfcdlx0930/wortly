@@ -1,0 +1,7 @@
+
+> wortly@0.1.0 typecheck
+> tsc -b
+
+e2e/flip-card.spec.ts(90,25): error TS2339: Property 'getKeyframes' does not exist on type 'AnimationEffect'.
+e2e/flip-card.spec.ts(90,45): error TS7006: Parameter 'f' implicitly has an 'any' type.
+e2e/flip-card.spec.ts(97,8): error TS7006: Parameter 'f' implicitly has an 'any' type.

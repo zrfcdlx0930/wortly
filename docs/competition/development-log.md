@@ -136,7 +136,15 @@
 - [实际工作摘要](prompt-history/phase072-ui-polish/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-ui-polish/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：db5f502、94d9ee5。
+- 已关联提交：db5f502、94d9ee5、4009865。
+
+## phase072-flip3d · 德语词卡3D翻转交互
+
+- 阶段：07.2；模块：共享词卡展示。
+- [实际工作摘要](prompt-history/phase072-flip3d/work-summary.md)
+- [原始 Prompt](prompt-history/phase072-flip3d/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -404,3 +412,9 @@
 - 2026-10-22T05:22:11.001Z · visible_messages_captured · phase072-ui-polish
 - 2026-10-22T05:22:53.224Z · test_recorded · phase072-ui-polish
 - 2026-10-22T05:25:51.806Z · git_commit · phase072-ui-polish · 94d9ee53e08464b7fcd5fb8c27864576d96cbf7b
+- 2026-10-22T11:58:26.880Z · stage_started · phase072-flip3d
+- 2026-10-22T12:02:31.312Z · visible_messages_captured · phase072-flip3d
+- 2026-10-22T12:04:35.177Z · test_recorded · phase072-flip3d
+- 2026-10-22T12:06:31.758Z · test_recorded · phase072-flip3d
+- 2026-10-22T12:08:35.802Z · test_recorded · phase072-flip3d
+- 2026-10-22T12:10:26.059Z · test_recorded · phase072-flip3d

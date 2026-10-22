@@ -1,0 +1,112 @@
+/* 只作用于共享词卡；高度跟随当前面，长内容始终可自然展开。 */
+.word-card.lexicon-word-card.flip3d-card {
+  display: block;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.flip3d-scene {
+  perspective: 1100px;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transform-style: preserve-3d;
+  transition: transform 260ms cubic-bezier(0.2, 0.8, 0.3, 1.08);
+}
+.flip3d-rotor {
+  display: grid;
+  position: relative;
+  transform-style: preserve-3d;
+}
+.flip3d-card .flip3d-face {
+  grid-area: 1 / 1;
+  min-width: 0;
+  position: relative;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(0deg);
+}
+.flip3d-card .flip3d-face[hidden] {
+  display: none !important;
+}
+.flip3d-card .flip3d-face[data-side='back'] {
+  transform: rotateY(180deg);
+}
+.flip3d-rotor[data-turning] > .flip3d-face {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+.flip3d-face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    ellipse at var(--shine-x, 50%) var(--shine-y, 50%),
+    rgb(229 245 236 / 45%),
+    transparent 65%
+  );
+  opacity: var(--shine, 0);
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+.flip3d-face > * {
+  position: relative;
+  z-index: 1;
+}
+.flip3d-card .card-front,
+.flip3d-card .card-back {
+  animation: none;
+}
+.flip3d-card > .flip-button {
+  width: 100%;
+  min-height: 44px;
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  background: var(--color-brand-soft);
+}
+.flip3d-card > .entry-sources {
+  margin-top: 4px;
+}
+@media (min-width: 1024px) {
+  .flip3d-card .flip3d-face[data-side='back'] {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    column-gap: 20px;
+    align-items: start;
+  }
+  .flip3d-face[data-side='back'] > .word-card-meta {
+    grid-column: 1 / -1;
+  }
+  .flip3d-card .flip3d-face[data-side='back'] > .word-identity {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+    padding-top: 24px;
+  }
+  .flip3d-face[data-side='back'] > .word-content {
+    grid-column: 2;
+    min-width: 0;
+    padding-left: 16px;
+    border-left: 1px solid var(--border);
+  }
+}
+@media (hover: none), (pointer: coarse) {
+  .flip3d-scene {
+    transform: none;
+  }
+  .flip3d-face::after {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip3d-scene,
+  .flip3d-rotor,
+  .flip3d-card .flip3d-face {
+    transform: none !important;
+    transition: none;
+  }
+  .flip3d-face::after {
+    display: none;
+  }
+}

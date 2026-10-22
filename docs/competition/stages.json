@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "07.2",
-  "currentStage": "phase072-ui-polish",
+  "currentStage": "phase072-flip3d",
   "stages": [
     {
       "id": "foundation",
@@ -675,6 +675,39 @@
         "docs/phase072/scope-verification.json",
         "docs/phase072/regression-preservation.json",
         "docs/competition/test-results/2026-10-22T05-22-44-175Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase072-flip3d",
+      "phase": "07.2",
+      "title": "德语词卡3D翻转交互",
+      "module": "共享词卡展示",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/components/FlipCardSurface.tsx",
+        "src/components/FlipCardSurface.test.tsx",
+        "src/features/lexicon/WordCard.tsx",
+        "src/features/lexicon/WordCard.test.tsx",
+        "src/styles/flip-card.css",
+        "e2e/flip-card.spec.ts",
+        "e2e/experience.spec.ts",
+        "e2e/lexicon.spec.ts",
+        "docs/competition/",
+        "docs/phase072-flip3d/",
+        "DESIGN.md",
+        "PRODUCT.md",
+        "README.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase072-flip3d/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-22T12-03-53-995Z-unit.json",
+        "docs/competition/test-results/2026-10-22T12-06-18-077Z-lint.json",
+        "docs/competition/test-results/2026-10-22T12-08-23-049Z-typecheck.json",
+        "docs/competition/test-results/2026-10-22T12-10-15-890Z-typecheck.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

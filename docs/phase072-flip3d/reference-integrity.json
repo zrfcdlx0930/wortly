@@ -1,0 +1,9 @@
+{
+  "capturedAt": "2026-10-22T11:58:25.399Z",
+  "source": "本轮用户粘贴的React Bits FlipCard参考，元数据组件名为undefined，未附许可证",
+  "rawTaskSha256": "10f37e9959604dc1be641417911e3a404e9d4c8383f1c0980b126fa01f5e0388",
+  "referenceSha256": "b0b108077141b9bef8cb5ec19169bbf870eb6e7e6262e575889264e037632197",
+  "publicPromptRedacted": true,
+  "completeConversation": false,
+  "implementation": "参考几何与交互方式，自主编写TypeScript/CSS与原生动画；不复制参考源码，不新增motion依赖"
+}
