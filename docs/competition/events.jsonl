@@ -240,3 +240,8 @@
 {"recordedAt":"2026-10-21T23:56:55.819Z","type":"test_recorded","stageId":"phase071-release-prep","profile":"unit","exitCode":0}
 {"recordedAt":"2026-10-21T23:58:24.997Z","type":"test_recorded","stageId":"phase071-release-prep","profile":"lint","exitCode":0}
 {"recordedAt":"2026-10-21T23:59:43.815Z","type":"test_recorded","stageId":"phase071-release-prep","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-22T00:04:27.554Z","type":"git_commit","hash":"a148511bea1de60ba8d62cda66f9c5a27d102753","stageId":"phase071-release-prep"}
+{"recordedAt":"2026-10-22T00:05:33.071Z","type":"test_recorded","stageId":"phase071-release-prep","profile":"licenses","exitCode":0}
+{"recordedAt":"2026-10-22T00:07:52.739Z","type":"test_recorded","stageId":"phase071-release-prep","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-22T04:56:29.480Z","type":"test_recorded","stageId":"phase071-release-prep","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-22T04:57:05.792Z","type":"followup_captured","stageId":"phase071-release-prep"}

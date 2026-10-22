@@ -1,0 +1,321 @@
+{
+  "kind": "git-and-test-consistency-not-language-or-rights-approval",
+  "capturedAt": "2026-10-22T04:56:48.691Z",
+  "baseline": "8690e11",
+  "source": [
+    {
+      "file": "package.json",
+      "report": "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json",
+      "currentSha256": "cde062621108887b1c05e26fab67a8771ec288561240e5bf983fdea2f6235f9d",
+      "testedSha256": "cde062621108887b1c05e26fab67a8771ec288561240e5bf983fdea2f6235f9d",
+      "matches": true
+    },
+    {
+      "file": "scripts/audit-lexicon.mjs",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "a02510311dbd493d5d258ee5b4a774c00201dc78b654dca9753c6407fd91921c",
+      "testedSha256": "a02510311dbd493d5d258ee5b4a774c00201dc78b654dca9753c6407fd91921c",
+      "matches": true
+    },
+    {
+      "file": "scripts/extract-reference-observations.mjs",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "39d902a28148e7a86332e98eb88829de43a5e066dad516eb19146323d9b6a4d9",
+      "testedSha256": "39d902a28148e7a86332e98eb88829de43a5e066dad516eb19146323d9b6a4d9",
+      "matches": true
+    },
+    {
+      "file": "scripts/generate-review-register.mjs",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "a26e4138fe47ea91dc1bc77a1438bf022bb81f8bb719898cf737ba3136a67f94",
+      "testedSha256": "a26e4138fe47ea91dc1bc77a1438bf022bb81f8bb719898cf737ba3136a67f94",
+      "matches": true
+    },
+    {
+      "file": "scripts/lexicon-review.mjs",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "05f729ac4b013d399037b8e1adfe22bb2e1444c78a257b6c344cf6bb8fef5545",
+      "testedSha256": "05f729ac4b013d399037b8e1adfe22bb2e1444c78a257b6c344cf6bb8fef5545",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/release-audit.ts",
+      "report": "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json",
+      "currentSha256": "a58f5c640d23127ec42cffca45c46f37a665db3c9c307bbb7fbf8ec9c8cbb7e4",
+      "testedSha256": "a58f5c640d23127ec42cffca45c46f37a665db3c9c307bbb7fbf8ec9c8cbb7e4",
+      "matches": true
+    },
+    {
+      "file": "tests/reference-extract.test.mjs",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "41410f6ef96c557a81267ebab45c83059589f02bcae7c71857435b5596988aef",
+      "testedSha256": "41410f6ef96c557a81267ebab45c83059589f02bcae7c71857435b5596988aef",
+      "matches": true
+    },
+    {
+      "file": "tests/release-audit.test.ts",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "4e691c9b2cf30ffd5367092b24ed57cc5c647206d75c8daa1ced6121f2ce38e2",
+      "testedSha256": "4e691c9b2cf30ffd5367092b24ed57cc5c647206d75c8daa1ced6121f2ce38e2",
+      "matches": true
+    },
+    {
+      "file": "tests/review-cli.test.ts",
+      "report": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "currentSha256": "4558e145babfe879f33fc3de80a9fed594893efa4cd856cf16f483f892d5da97",
+      "testedSha256": "4558e145babfe879f33fc3de80a9fed594893efa4cd856cf16f483f892d5da97",
+      "matches": true
+    },
+    {
+      "file": "vite.config.ts",
+      "report": "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json",
+      "currentSha256": "8b452e8248bd09f6da8a4f0a9e132583d727349fe25c1fa99047a121aaf46179",
+      "testedSha256": "8b452e8248bd09f6da8a4f0a9e132583d727349fe25c1fa99047a121aaf46179",
+      "matches": true
+    }
+  ],
+  "unchanged": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "currentSha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd",
+      "baselineSha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd",
+      "matches": true
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "currentSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "baselineSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "matches": true
+    },
+    {
+      "file": "src/domain/lexicon/schema.ts",
+      "currentSha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8",
+      "baselineSha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/engine.ts",
+      "currentSha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22",
+      "baselineSha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22",
+      "matches": true
+    },
+    {
+      "file": "src/domain/learning/questions.ts",
+      "currentSha256": "d7372923cf82972622d4cf14d7267c1d1e4234242e5763591cdfc86f58052dd7",
+      "baselineSha256": "d7372923cf82972622d4cf14d7267c1d1e4234242e5763591cdfc86f58052dd7",
+      "matches": true
+    },
+    {
+      "file": "src/domain/review/fsrs.ts",
+      "currentSha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d",
+      "baselineSha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d",
+      "matches": true
+    },
+    {
+      "file": "src/storage/learning-repository.ts",
+      "currentSha256": "740427bb80777413d89c61fb59492bd24e0b24d45a5c01b36eed7933533947e8",
+      "baselineSha256": "740427bb80777413d89c61fb59492bd24e0b24d45a5c01b36eed7933533947e8",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/Speech.tsx",
+      "currentSha256": "d381daa80fbe84062ebe395c4c8ee7e2bbd02558b8a5ef27384d485f9a811553",
+      "baselineSha256": "d381daa80fbe84062ebe395c4c8ee7e2bbd02558b8a5ef27384d485f9a811553",
+      "matches": true
+    },
+    {
+      "file": "src/features/lexicon/WordCard.tsx",
+      "currentSha256": "5cc60959888a30e04d34d45bfcd6204581927c35e8cb4afd3700e1dad0756615",
+      "baselineSha256": "5cc60959888a30e04d34d45bfcd6204581927c35e8cb4afd3700e1dad0756615",
+      "matches": true
+    },
+    {
+      "file": "src/styles/app.css",
+      "currentSha256": "b5ee6ecc7805212eba8a663054b9876b2cdce1746d8875f4fd96585f3a6671f6",
+      "baselineSha256": "b5ee6ecc7805212eba8a663054b9876b2cdce1746d8875f4fd96585f3a6671f6",
+      "matches": true
+    },
+    {
+      "file": "package-lock.json",
+      "currentSha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f",
+      "baselineSha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f",
+      "matches": true
+    }
+  ],
+  "exactOriginalPrompt": true,
+  "wordCount": 80,
+  "statuses": { "draft": 80, "reviewed": 0, "published": 0 },
+  "categories": {
+    "ready-for-human": 31,
+    "needs-changes": 4,
+    "missing-evidence": 45
+  },
+  "publicationBlocked": 80,
+  "realApprovalCount": 0,
+  "batches": [
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-001.json",
+      "sha256": "d0c560541e6ecacc93e86d7738617871df5d8f6e903da559f92fafce1025ec00",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-006.json",
+      "sha256": "a6f7fccb51e995f8f64a7e940570d5cc0fdc020c81e87a1eb9ab65b5bd32f029",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-011.json",
+      "sha256": "089bab404334676205befbe315eee9d0b2ec9703bccb019c7eddbda4e7a4c849",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-016.json",
+      "sha256": "fb27a700f73b55595410b6721fd2bdb4102179ac800479d8e37ce7d1c519542b",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-021.json",
+      "sha256": "4b46ff3557630ce469c4dd1bdbd4f224ebd180211878e5294e5b64e58056b629",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-026.json",
+      "sha256": "40b2d18db29c45d785b64a79052a08c08e4c468c00fd0d6598e87076baae0782",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-031.json",
+      "sha256": "be6653a29c0dfabcca060a99b5840d7ff241c02e7b65a29df68a9c0f44746cb2",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-036.json",
+      "sha256": "c5919fee934fede3797255fa6cf82f9c377acbcce647715b990a1ffb037c561d",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-041.json",
+      "sha256": "40d6a8dc2813332b824151e82493a429f4aa601f1e7e3f8d4915dfd9aae293e6",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-046.json",
+      "sha256": "a60f5e263ae7807cd0e7990c60ce5cd560628677eef610faa270d6fd77171b2b",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-051.json",
+      "sha256": "422f236b4878ceb70fec0e2c93dc5508535ec9ebc1d0aefc4a969e2a1b3c2e84",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-056.json",
+      "sha256": "bf008b0104e1147c68c1b96e7651a166c300532f48b27d1723a163c289ba7faf",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-061.json",
+      "sha256": "2afefd45e207669ba321941ee012189418d90dc3339014a057a33d4773b96564",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-066.json",
+      "sha256": "1808850d735478db0afdf2e2c2f7228ab5ad6c5b88035e11788eb98332f28b01",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-071.json",
+      "sha256": "b83cede2d10416bcc3d7f028defe020a5c51c3ef8bdd84a595b76268ce498966",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-duden-076.json",
+      "sha256": "3358dd2e9e519adb982ab7710b8d3d1295c94b60e38bdb75cbb66cbbd98b613d",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-001.json",
+      "sha256": "f57d89b71b3036efb19513286dd230f3d3dc905f19c753e76d6197ac632105ec",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-006.json",
+      "sha256": "025c84066df5dcd2fdc0a46ee256fce595ff9cf71b60f9cf7e8052d31ae87582",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-011.json",
+      "sha256": "41145e6ac5f685e2896bf081246a6e9dc4ea689759731d6608a3e5d75c1ee5ee",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-016.json",
+      "sha256": "2aae5aa1c62bc0ebde7a62f5b1e84a7ea85c2bd9ceff41824cafd14243c440a0",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-021.json",
+      "sha256": "08e2f178f80e53f6d1498392062b51f9bd91d11883e4d4e5195b57d59afbe154",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-026.json",
+      "sha256": "1fffdafff53f3fea075e5faddbb3ab77dc5aa9f455869c9ef6975a7d941efbf7",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-031.json",
+      "sha256": "a2ba0f47b04b47a9e9355dfede156fc291837e8029c8e2319fd8ac4f7c9ef8bf",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-036.json",
+      "sha256": "9cfd9bde0f68821cbae39d7271d55baecbafe57771b81ebd484a09e159680be0",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-041.json",
+      "sha256": "0ada31413a7e6b6c5c4e1430169f164f4a324b236cbbbd6ab647eb38aac0e281",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-046.json",
+      "sha256": "d4ee3dcaa9895bf494239d62b5b5047bef3fab58cbf61f6c64e81ce610c3d888",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-051.json",
+      "sha256": "befc4cd34d2491641b0a7d7dae25d2717bee99f8de934d912f4c81db566659fa",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-056.json",
+      "sha256": "42271bd0728f2d582badf5112a8059d2e2b8579f457c11f531028e16e2f02891",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-061.json",
+      "sha256": "6d69eb9080bc4f73ae4cd80fac28ecbc8a95ac431e38d0506fb49b5046db06cf",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-066.json",
+      "sha256": "5e9848ce78bbf3a20ac92c1b0435b2ac75d01036a1a35704cb8a2d2b9c033355",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-071.json",
+      "sha256": "2c0f801e3a365789533c7fcbfc5743e8d32fada472ff792dff42c6fc70d88b55",
+      "rows": 5
+    },
+    {
+      "file": "docs/content-review/reference-batches/phase071-wiki-076.json",
+      "sha256": "9407aecb170f006b5fa0b6585062fd6a4c66b844c1c747268209eb20f427ea27",
+      "rows": 5
+    }
+  ],
+  "referenceResultCount": 160,
+  "questionCount": 744,
+  "examplePairs": 81,
+  "completeOriginalConversation": false
+}

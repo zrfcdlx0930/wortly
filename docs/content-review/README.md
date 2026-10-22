@@ -1,5 +1,7 @@
 # 词条语言核验与发布授权流程
 
+阶段07.1先运行`npm run lexicon:audit -- --write`更新准备分类，再生成集中表。`--ids-file`按JSON数组批量准备、预检、升级，仍须真实审批且整批失败不部分发布。[当前分类、逐词缺口、许可边界与批量步骤](../phase071/report.md)。旧阶段05访问仅为历史，07.1访问和中断请求轨迹分开标注。
+
 阶段05沿用human-reviews.json唯一审批登记与candidates.json词库，没有第二套审批系统。当前80词均draft，正式审批0条。[80词集中表](entry-register.md)由实际JSON生成，不直接手改；实际结论进入审批批次后重新生成。旧10词表与清单保留在Git历史0953aab，阶段02初审及修订仍见[原记录](../phase02/content-review.md)。
 
 释义、例句、译文和语法由Codex候选撰写，Apfel译文/Wasser提示含用户初审修订。AI辅助独立起草不等于语言核验、原创性保证或无版权风险。[本轮访问日志](reference-access-phase05.json)仅为AI实际读取/有限事实比对，未访问的入口待查；两个域名不自动证明独立。软件许可见[归属表](../third-party-licenses.md)，不替代词条使用权检查。

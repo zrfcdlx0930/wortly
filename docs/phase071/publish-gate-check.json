@@ -1,0 +1,21 @@
+{
+  "kind": "expected-publication-block-no-mutation",
+  "command": ["node", "scripts/audit-lexicon.mjs", "--require-publishable"],
+  "startedAt": "2026-10-21T23:59:38.764Z",
+  "endedAt": "2026-10-21T23:59:39.114Z",
+  "head": "8690e11c4961b08d0edc66d6ea2d9bb2a4c95952",
+  "exitCode": 1,
+  "stdout": "{\n  \"structuralErrors\": 0,\n  \"words\": 80,\n  \"questionCount\": 744,\n  \"examplePairs\": 81,\n  \"categories\": {\n    \"ready-for-human\": 31,\n    \"needs-changes\": 4,\n    \"missing-evidence\": 45\n  },\n  \"publicationBlocked\": 80,\n  \"humanApprovals\": 0\n}\n",
+  "stderr": "",
+  "before": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "sha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd"
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "sha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3"
+    }
+  ],
+  "unchanged": true
+}

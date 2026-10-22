@@ -608,7 +608,8 @@
       ],
       "prompts": [
         "docs/competition/prompt-history/phase071-release-prep/original-prompt.txt",
-        "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-21T23-42-20-177Z.txt"
+        "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-21T23-42-20-177Z.txt",
+        "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-22T04-57-05-782Z.txt"
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-10-21T23-48-38-442Z-unit.json",
@@ -617,7 +618,18 @@
         "docs/competition/test-results/2026-10-21T23-55-07-525Z-typecheck.json",
         "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
         "docs/competition/test-results/2026-10-21T23-58-16-766Z-lint.json",
-        "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json"
+        "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json",
+        "docs/competition/test-results/2026-10-22T00-05-31-322Z-licenses.json",
+        "docs/competition/test-results/2026-10-22T00-06-32-945Z-e2e.json",
+        "docs/phase071/report.md",
+        "docs/phase071/human-feedback.md",
+        "docs/phase071/publish-gate-check.json",
+        "docs/phase071/scope-verification.json",
+        "docs/phase071/regression-preservation.json",
+        "docs/content-review/audit-phase071.json",
+        "docs/content-review/entry-register.md",
+        "docs/phase071/test-results.md",
+        "docs/competition/test-results/2026-10-22T04-56-21-172Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

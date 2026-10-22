@@ -1,0 +1,4995 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-21T23:55:02.014Z",
+  "phase": "07.1",
+  "catalogVersion": "0.2.0",
+  "structuralErrors": [],
+  "questionCount": 744,
+  "questionPairs": [
+    {
+      "entryId": "wl-0001",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0001",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0001",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0002",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0002",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0002",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0003",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0003",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0003",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0004",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0004",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0005",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0005",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0006",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0006",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0007",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0008",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0009",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0009",
+      "dimension": "case",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0010",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0010",
+      "dimension": "case",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0011",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0011",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0011",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0012",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0012",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0013",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0013",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0014",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0014",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0015",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0015",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0016",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0016",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0017",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0017",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0018",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0019",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0020",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0020",
+      "dimension": "case",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0021",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0021",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0021",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0022",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0022",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0023",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0023",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0023",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0024",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0024",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0024",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0025",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0025",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0026",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0026",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0027",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0027",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0027",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0028",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0028",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0028",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0029",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0029",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0029",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0030",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0030",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0030",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0031",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0031",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0031",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0032",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0032",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0032",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0033",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0033",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0033",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0034",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0034",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0034",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0035",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0035",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0035",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0036",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0036",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0036",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0037",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0037",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0037",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0038",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0038",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0038",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0039",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0039",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0039",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0040",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0040",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0040",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0041",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0041",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0041",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0042",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0042",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0042",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0043",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0043",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0043",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0044",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0044",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0044",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0045",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0045",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0045",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0046",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0046",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0046",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0047",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0047",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0047",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0048",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0048",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0048",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0049",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0049",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0049",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0050",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0050",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0050",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0051",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0051",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0051",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0052",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0053",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0054",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0054",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0054",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0055",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0055",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0055",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0056",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0056",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0056",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0057",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0057",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0057",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0058",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0058",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0058",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0059",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0060",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0061",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0062",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0063",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0064",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0064",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0065",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0065",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0066",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0066",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0067",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0067",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0068",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0068",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0069",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0069",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0070",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0070",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0071",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0071",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0072",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0072",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0073",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0073",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0074",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0074",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0075",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0075",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0076",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0076",
+      "dimension": "present",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0077",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0077",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0078",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0078",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0079",
+      "dimension": "meaning",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0079",
+      "dimension": "gender",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0079",
+      "dimension": "plural",
+      "seeds": 4
+    },
+    {
+      "entryId": "wl-0080",
+      "dimension": "meaning",
+      "seeds": 4
+    }
+  ],
+  "examplePairs": 81,
+  "categories": {
+    "ready-for-human": 31,
+    "needs-changes": 4,
+    "missing-evidence": 45
+  },
+  "publicationBlocked": 80,
+  "actualHumanApprovals": 0,
+  "notice": "分组仅代表终审准备度；未核实的语义、独立性、许可和人工审批仍阻断，AI比对不改变审核状态。",
+  "entries": [
+    {
+      "id": "wl-0001",
+      "lemma": "Apfel",
+      "contentVersion": "0.1.1",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Apfel",
+            "https://de.wiktionary.org/wiki/Apfel"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Apfel",
+            "https://de.wiktionary.org/wiki/Apfel"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Äpfel",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Apfel"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "1a739f08991a59822b72ed92b56cbd1b0cc3428a297341840a2de152f4780ec2"
+    },
+    {
+      "id": "wl-0002",
+      "lemma": "Buch",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Buch"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Buch"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Bücher",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Buch"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "ebd974193bf93940835694c340ad8c870f0fe554f3324aa0d9be89adf919f69e"
+    },
+    {
+      "id": "wl-0003",
+      "lemma": "Haus",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Haus"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Haus"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Häuser",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Haus"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "908e3d5b93da00cf6b3068da96feaab6d60bddaab263ae87eccdda13384ce828"
+    },
+    {
+      "id": "wl-0004",
+      "lemma": "Wasser",
+      "contentVersion": "0.1.1",
+      "category": "needs-changes",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/Wasser"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/Wasser"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de"],
+      "notes": [
+        "复数未确定：义项、是否通常不用复数、特殊形式及展示边界",
+        "待核语法需人工明确义项/词形表示并按内容版本修订；不代表当前候选已确定错误"
+      ],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "ccc739f011440a24c793935e82f69c17a747152fa9efe9f065bcca4b768770dd"
+    },
+    {
+      "id": "wl-0005",
+      "lemma": "lernen",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "lerne",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "lernst",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "lernt",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "lernen",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "lernt",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "lernen",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [
+        "present.ich",
+        "present.du",
+        "present.erSieEs",
+        "present.wir",
+        "present.ihr",
+        "present.sieSie",
+        "第二来源可用事实证据"
+      ],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "611c61010cdcbb68ccd91fb60f033a9194e0f2b673ecd13fddb24f67e6eda9cd"
+    },
+    {
+      "id": "wl-0006",
+      "lemma": "gehen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "gehe",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Agehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "gehst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Agehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "geht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Agehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "gehen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Agehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "geht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Agehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "gehen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Agehen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "11359978a704fa0337f0e9bd511235526338f0df8b75573b6bac0e49f13a6fce"
+    },
+    {
+      "id": "wl-0007",
+      "lemma": "gut",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adjektiv",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/gut"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "0142e702476358c401125bef6181474b93c2e032af350809c44e3837972b58e5"
+    },
+    {
+      "id": "wl-0008",
+      "lemma": "klein",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adjektiv",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/klein"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "589c4abc7dc907ae661fb6a71174bf64f82fb62344f2189c65b44fe45b1acc50"
+    },
+    {
+      "id": "wl-0009",
+      "lemma": "mit",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "governs",
+          "expected": ["dative"],
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/mit_inklusive_auch_mitsamt",
+            "https://de.wiktionary.org/wiki/mit"
+          ],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["核对支配格与例句义项；双格不能简化成移动即第四格"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "c815c90dd414c686a1bd1b36648046885ddbeaa72413f58a6bebc2877f224213"
+    },
+    {
+      "id": "wl-0010",
+      "lemma": "in",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "governs",
+          "expected": ["dative", "accusative"],
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/in_innen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["核对支配格与例句义项；双格不能简化成移动即第四格"],
+      "examplePairs": 2,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "74bfe00e716b94fb72183ef909db946668b92b49ccd3523d9a592a0b5ed300a2"
+    },
+    {
+      "id": "wl-0011",
+      "lemma": "Name",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Name"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Name"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Namen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Name"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "f70ed26df4cd1c4544b2242ce7cf5ef1490f487e1d9a2cb7d68b9a403fde0d36"
+    },
+    {
+      "id": "wl-0012",
+      "lemma": "heißen",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "heiße",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "heißt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "heißt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "heißen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "heißt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "heißen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "b5fa93f2dd4420e49658a74218b77beaa0c8a0269e52976d6b82eb66e72465db"
+    },
+    {
+      "id": "wl-0013",
+      "lemma": "kommen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "komme",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akommen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "kommst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akommen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "kommt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akommen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "kommen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akommen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "kommt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akommen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "kommen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akommen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "3df29406bad37144da10c5512ff3c7836a3d645e43f3fa950a21381d876fd2db"
+    },
+    {
+      "id": "wl-0014",
+      "lemma": "wohnen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "wohne",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Awohnen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "wohnst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Awohnen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "wohnt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Awohnen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "wohnen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Awohnen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "wohnt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Awohnen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "wohnen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Awohnen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "84ccc586152d2cf0db3290c8b32836f584215493ff1e15b7402b545a2887d4d8"
+    },
+    {
+      "id": "wl-0015",
+      "lemma": "sprechen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "spreche",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asprechen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "sprichst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asprechen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "spricht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asprechen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "sprechen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asprechen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "sprecht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asprechen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "sprechen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asprechen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "d4f36133075a12b62ff164a0d0ca211e0e16be30e01ea7f2eee4bfffacfb4a05"
+    },
+    {
+      "id": "wl-0016",
+      "lemma": "sein",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "bin",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asein"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "bist",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asein"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "ist",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asein"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "sind",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asein"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "seid",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asein"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "sind",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asein"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "40a4aaa6d17c3bdd19b16ca42c49e6350bc58d2225c04dffafcc8260aa7c15e9"
+    },
+    {
+      "id": "wl-0017",
+      "lemma": "haben",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "habe",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahaben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "hast",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahaben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "hat",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahaben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "haben",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahaben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "habt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahaben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "haben",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ahaben"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "c4cde55559c176bdbf8461e9d5271b89ce1c556488ae8f3f5be521c6dfc54efd"
+    },
+    {
+      "id": "wl-0018",
+      "lemma": "freundlich",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adjektiv",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/freundlich",
+            "https://de.wiktionary.org/wiki/freundlich"
+          ],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "06eb8e02fdd97e24ba43fb9bb162daefef00b7cafb730526a669a8c4f6cff48f"
+    },
+    {
+      "id": "wl-0019",
+      "lemma": "neu",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adjektiv",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/neu"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "54ca964236215de6c95fb8d108b22ba30346fa293f812e601c45b33837375fa1"
+    },
+    {
+      "id": "wl-0020",
+      "lemma": "aus",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "governs",
+          "expected": ["dative"],
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/aus"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["核对支配格与例句义项；双格不能简化成移动即第四格"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "3f6357a9f88d7e43624bc483c85b98f18158de0871a7d7c51f2ca63e7b6f8987"
+    },
+    {
+      "id": "wl-0021",
+      "lemma": "Brot",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Brot"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Brot"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Brote",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Brot"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "8f0ad1137e08a0188492fde9c60f8326530a9ebdeebbb6eae9369843acaa02aa"
+    },
+    {
+      "id": "wl-0022",
+      "lemma": "Milch",
+      "contentVersion": "0.1.0",
+      "category": "needs-changes",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Milch",
+            "https://de.wiktionary.org/wiki/Milch"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Milch",
+            "https://de.wiktionary.org/wiki/Milch"
+          ],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [
+        "复数未确定：义项、是否通常不用复数、特殊形式及展示边界",
+        "待核语法需人工明确义项/词形表示并按内容版本修订；不代表当前候选已确定错误"
+      ],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "99e38fb43f91c15aaf96079aae490c9deb80341627b20407d37974735b2ab188"
+    },
+    {
+      "id": "wl-0023",
+      "lemma": "Kaffee",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Kaffee"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Kaffee"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Kaffees",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Kaffee"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "97dd2069e4f98cfb626bbf5d861641b3928116b95d630fd768cc51df4eca2e5c"
+    },
+    {
+      "id": "wl-0024",
+      "lemma": "Tee",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tee"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tee"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Tees",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tee"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "5f68a5ef1d556d568af2b01fd4f5a7f57b381708ffe7691e1f7756db429189df"
+    },
+    {
+      "id": "wl-0025",
+      "lemma": "essen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "esse",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aessen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "isst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aessen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "isst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aessen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "essen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aessen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "esst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aessen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "essen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aessen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "a845ff5e9fc86923eea7a45d88302545b477b4634481709272c0e93f75d90332"
+    },
+    {
+      "id": "wl-0026",
+      "lemma": "trinken",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "trinke",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Atrinken"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "trinkst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Atrinken"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "trinkt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Atrinken"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "trinken",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Atrinken"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "trinkt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Atrinken"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "trinken",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Atrinken"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "5bc70b191381c110b3e3935d98cfe895b8b5adea3f0585fbdc80d4f67ae74052"
+    },
+    {
+      "id": "wl-0027",
+      "lemma": "Banane",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Banane"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Banane"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Bananen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Banane"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "9e907b4a063ca96dc0eeb648887afa3da55990321a3a713c67c30f0d7b4f4cff"
+    },
+    {
+      "id": "wl-0028",
+      "lemma": "Ei",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Ei",
+            "https://de.wiktionary.org/wiki/Ei"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Ei",
+            "https://de.wiktionary.org/wiki/Ei"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Eier",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Ei"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "9960e6505a5149ded2deb54082fca367659093041280b2f0cf7b9c58d2acf5eb"
+    },
+    {
+      "id": "wl-0029",
+      "lemma": "Mutter",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Mütter",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["article", "gender", "plural", "第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": [],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "f8c1f37fa7811bb1246fe575f1668e9cbbad72b8dc86ee84fbe3425f3d29529f"
+    },
+    {
+      "id": "wl-0030",
+      "lemma": "Vater",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/Vater"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/Vater"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Väter",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["plural", "第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "5cb528e09af0963e01f3a5c7906e9751e3ae4f9ee37124e7042960de0b9155d9"
+    },
+    {
+      "id": "wl-0031",
+      "lemma": "Kind",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Kind",
+            "https://de.wiktionary.org/wiki/Kind"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Kind",
+            "https://de.wiktionary.org/wiki/Kind"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Kinder",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Kind"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "59fe2a1d0dcbe6293b0f5df787fc266bd38c3a4279be071bfe10b0a789319237"
+    },
+    {
+      "id": "wl-0032",
+      "lemma": "Bruder",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Bruder",
+            "https://de.wiktionary.org/wiki/Bruder"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Bruder",
+            "https://de.wiktionary.org/wiki/Bruder"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Brüder",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bruder"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "1bccbf917b30634c1a1a724dd43e034463adaf0b967375c3ba1cce0dee2efa12"
+    },
+    {
+      "id": "wl-0033",
+      "lemma": "Schwester",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Schwester",
+            "https://de.wiktionary.org/wiki/Schwester"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Schwester",
+            "https://de.wiktionary.org/wiki/Schwester"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Schwestern",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Schwester"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "55ca62d4bbc05ef44224e6bc26c40a174902b3cbdc7a4c611810823b3d5f6ac9"
+    },
+    {
+      "id": "wl-0034",
+      "lemma": "Freund",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Freund"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Freund"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Freunde",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Freund"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "a1be823488134eb317517501fe5fd950999dd5e75bcb92a70783c2545bc06f72"
+    },
+    {
+      "id": "wl-0035",
+      "lemma": "Freundin",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Freundin",
+            "https://de.wiktionary.org/wiki/Freundin"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Freundin",
+            "https://de.wiktionary.org/wiki/Freundin"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Freundinnen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Freundin"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "be403cd10b19179fb1b66b4c2ab3dca7270c01f28162a4c31c61f81c4375ee78"
+    },
+    {
+      "id": "wl-0036",
+      "lemma": "Familie",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Familie",
+            "https://de.wiktionary.org/wiki/Familie"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Familie",
+            "https://de.wiktionary.org/wiki/Familie"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Familien",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Familie"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "55e74ab937c7ed5d7a01d01a6d44b9b7d6c66c6d619e6ad6699885ebc7caa31e"
+    },
+    {
+      "id": "wl-0037",
+      "lemma": "Mann",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Mann"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Mann"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Männer",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Mann"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "6684a49e28204bc7896bacc0ddce143d08036655e45de0d4949cf961e69f962b"
+    },
+    {
+      "id": "wl-0038",
+      "lemma": "Frau",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Frau",
+            "https://de.wiktionary.org/wiki/Frau"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Frau",
+            "https://de.wiktionary.org/wiki/Frau"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Frauen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Frau"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "92fa7c511f5746076633418794a06e970a0a8923853456eeec2c977972c7b969"
+    },
+    {
+      "id": "wl-0039",
+      "lemma": "Tisch",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Tisch",
+            "https://de.wiktionary.org/wiki/Tisch"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Tisch",
+            "https://de.wiktionary.org/wiki/Tisch"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Tische",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tisch"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "89c6f1718859935e4a5b184af52c92ab96354228fb70df28f293647f84f7d971"
+    },
+    {
+      "id": "wl-0040",
+      "lemma": "Stuhl",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Stuhl",
+            "https://de.wiktionary.org/wiki/Stuhl"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Stuhl",
+            "https://de.wiktionary.org/wiki/Stuhl"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Stühle",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Stuhl"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "281fcfb4638eb986496676a99cc1afa7ac00614c05d4f000500635fd9aecd93c"
+    },
+    {
+      "id": "wl-0041",
+      "lemma": "Zimmer",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/Zimmer"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/Zimmer"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Zimmer",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["plural", "第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "e300c5f0d24f3c5666451659f78455759fe89b08badfa04914160556cea7d897"
+    },
+    {
+      "id": "wl-0042",
+      "lemma": "Tür",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/T%C3%BCr"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/T%C3%BCr"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Türen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/T%C3%BCr"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "56fbd6dffac6cf80bb3945a1c3fbd7c42a2b409116bcfff1cf3b656bc795cf07"
+    },
+    {
+      "id": "wl-0043",
+      "lemma": "Fenster",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Fenster",
+            "https://de.wiktionary.org/wiki/Fenster"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Fenster",
+            "https://de.wiktionary.org/wiki/Fenster"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Fenster",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Fenster"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "7f3e67bce875f620a57fce705ae84bef8a33cbb12926ba3c693b1a4212e5e99e"
+    },
+    {
+      "id": "wl-0044",
+      "lemma": "Bett",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bett"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bett"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Betten",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bett"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "22dcabc25d1703cb7047b71beab87f272325d93f4975915492e19239b11d9da2"
+    },
+    {
+      "id": "wl-0045",
+      "lemma": "Lampe",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Lampe"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Lampe"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Lampen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Lampe"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "547d9ed4da4d753b509922212e21ddf2217b7a8a85e35ede5ba161dd618f0108"
+    },
+    {
+      "id": "wl-0046",
+      "lemma": "Küche",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Kueche",
+            "https://de.wiktionary.org/wiki/K%C3%BCche"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Kueche",
+            "https://de.wiktionary.org/wiki/K%C3%BCche"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Küchen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/K%C3%BCche"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "be4c502278b71dee9dd02d3b7d5428af50fe3a34cd6f054ebd05a07dad81abfe"
+    },
+    {
+      "id": "wl-0047",
+      "lemma": "Bahnhof",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bahnhof"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bahnhof"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Bahnhöfe",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bahnhof"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "a8c22f20406e904c92c4e54d7c5b4789d6a055e40982621fa2a517073c0b97fd"
+    },
+    {
+      "id": "wl-0048",
+      "lemma": "Bus",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bus"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bus"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Busse",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Bus"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "ff0b1cf4ceebadfb1964f331c340dd1e534b7b0d75eeb3f1601a4a8226753d23"
+    },
+    {
+      "id": "wl-0049",
+      "lemma": "Zug",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Zug"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Zug"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Züge",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Zug"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "def726c4067ce8f57befa30a81566cccaeeb771db433d9c808dbfac3b1750be2"
+    },
+    {
+      "id": "wl-0050",
+      "lemma": "Straße",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Strasze",
+            "https://de.wiktionary.org/wiki/Stra%C3%9Fe"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Strasze",
+            "https://de.wiktionary.org/wiki/Stra%C3%9Fe"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Straßen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Stra%C3%9Fe"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "19d52bb758394cfa211f2442c84e662f3e41bb9e6eb564952dc0d2e7ed5774a9"
+    },
+    {
+      "id": "wl-0051",
+      "lemma": "Auto",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Auto"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Auto"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Autos",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Auto"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "7bce9e3ddc0e7ae0b2d0c302f82b2f483eff28f578bfbf82522523033a5aedc8"
+    },
+    {
+      "id": "wl-0052",
+      "lemma": "links",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["partOfSpeechLabel", "第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": [],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "a42c747487d5a95f9501a81b8fa2798b2495261e5e87958dd92c5281c79ea959"
+    },
+    {
+      "id": "wl-0053",
+      "lemma": "rechts",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["partOfSpeechLabel", "第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": [],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "483680a17a0965141a2d54d131315236dd5c59349367c8e5dc3ab6ffc4457947"
+    },
+    {
+      "id": "wl-0054",
+      "lemma": "Tag",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tag"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tag"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Tage",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Tag"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "9cc3638550e312a15c90ee388cbbe3d6c914c0431d3930af9c982e7a8d62949d"
+    },
+    {
+      "id": "wl-0055",
+      "lemma": "Woche",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Woche"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Woche"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Wochen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Woche"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "50e2c4c65770c07bc411ea76148a18f5c4facc00bf4c9c3d5bfddec9dd667433"
+    },
+    {
+      "id": "wl-0056",
+      "lemma": "Monat",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Monat"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Monat"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Monate",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Monat"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "d9359f85d79275785f292f197103c8fde1f899041a6fb3a54c90a91039ad2a11"
+    },
+    {
+      "id": "wl-0057",
+      "lemma": "Jahr",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "das",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Jahr"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "neuter",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Jahr"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Jahre",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Jahr"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "604ad7555f6699c0cf38bf081a823b312d6ced0d84d37e6aad9af0ce2c7eb338"
+    },
+    {
+      "id": "wl-0058",
+      "lemma": "Uhr",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Uhr",
+            "https://de.wiktionary.org/wiki/Uhr"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/Uhr",
+            "https://de.wiktionary.org/wiki/Uhr"
+          ],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Uhren",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Uhr"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["可数/物质义、词形或语境歧义需重点核对"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "1c6511c9a41b5db7c278d50541a03435e3de20083060e7a92ac87f2332b913f1"
+    },
+    {
+      "id": "wl-0059",
+      "lemma": "heute",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "matched-excerpt",
+          "urls": ["https://www.duden.de/rechtschreibung/heute"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de"],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "579009541e6a98414c17b31800359667082a09fb0e9a9a7259bd5a8dbf60c32c"
+    },
+    {
+      "id": "wl-0060",
+      "lemma": "morgen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/morgen",
+            "https://de.wiktionary.org/wiki/morgen"
+          ],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "8bdae55b4607f09ce12d4c2446361b2f3192838284e730e9bb9b9c2929badc1a"
+    },
+    {
+      "id": "wl-0061",
+      "lemma": "jetzt",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/jetzt"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "4f92582d49d5ecee5562cd4436d781702cb0a079677fb4fd91f779d98d0916b9"
+    },
+    {
+      "id": "wl-0062",
+      "lemma": "früh",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/fr%C3%BCh"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "d408a246097b90d119ac0623b57ac6f657a64bbc525eded383cc43ffa5e53ed4"
+    },
+    {
+      "id": "wl-0063",
+      "lemma": "spät",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "unverified",
+          "urls": [],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["partOfSpeechLabel", "第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": [],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "d95926e121d6fdfd73dd38a4e438e6bd7360dbd467ef0daacedf48eb31d68bd0"
+    },
+    {
+      "id": "wl-0064",
+      "lemma": "arbeiten",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "arbeite",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aarbeiten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "arbeitest",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aarbeiten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "arbeitet",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aarbeiten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "arbeiten",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aarbeiten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "arbeitet",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aarbeiten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "arbeiten",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aarbeiten"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "3e48416cf5f64172b2c3015e2d86832389f6b24f60143379c5784d4615410aef"
+    },
+    {
+      "id": "wl-0065",
+      "lemma": "machen",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "mache",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Amachen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "machst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Amachen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "macht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Amachen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "machen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Amachen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "macht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Amachen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "machen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Amachen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "74bdb5a75c87901a8ee13c555f0f3e38386e72d3bae9ae868da811555fa0c98c"
+    },
+    {
+      "id": "wl-0066",
+      "lemma": "kaufen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "kaufe",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akaufen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "kaufst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akaufen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "kauft",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akaufen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "kaufen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akaufen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "kauft",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akaufen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "kaufen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akaufen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "673fc8d9ad6e1c92fa64794b5e8050800b4db8db83f671328495149e1eebf6f7"
+    },
+    {
+      "id": "wl-0067",
+      "lemma": "brauchen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "brauche",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Abrauchen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "brauchst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Abrauchen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "braucht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Abrauchen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "brauchen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Abrauchen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "braucht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Abrauchen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "brauchen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Abrauchen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "878a7ee7490d4b810081de41594d5d3943f2f27c78975b6b1ce38efd6c079ab9"
+    },
+    {
+      "id": "wl-0068",
+      "lemma": "schreiben",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "schreibe",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschreiben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "schreibst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschreiben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "schreibt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschreiben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "schreiben",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschreiben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "schreibt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschreiben"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "schreiben",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschreiben"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "56ac0008e374fb5ed62fd4d033ad9202b98a430017f81692d03517ee8b8281c7"
+    },
+    {
+      "id": "wl-0069",
+      "lemma": "lesen",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "lese",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Alesen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "liest",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Alesen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "liest",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Alesen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "lesen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Alesen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "lest",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Alesen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "lesen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Alesen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "eec873d7f1d2587c9a6a87df6a0896eb01be80c50b04265ccc6b4552bc88359c"
+    },
+    {
+      "id": "wl-0070",
+      "lemma": "fragen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "frage",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Afragen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "fragst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Afragen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "fragt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Afragen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "fragen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Afragen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "fragt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Afragen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "fragen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Afragen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "216e17f27e3484772592a615f806e4e1627a478132c7df4086a2cd6f76245d09"
+    },
+    {
+      "id": "wl-0071",
+      "lemma": "antworten",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "antworte",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aantworten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "antwortest",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aantworten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "antwortet",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aantworten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "antworten",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aantworten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "antwortet",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aantworten"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "antworten",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aantworten"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "2a275f184fb24a4c3495ac3e398983a0e978bfd31f70f5b14926569a99ab6968"
+    },
+    {
+      "id": "wl-0072",
+      "lemma": "spielen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "spiele",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aspielen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "spielst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aspielen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "spielt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aspielen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "spielen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aspielen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "spielt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aspielen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "spielen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aspielen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "42699c9cacae642af6ceab16b979bebb0fc85299dcbe3313c0f723ae081975c5"
+    },
+    {
+      "id": "wl-0073",
+      "lemma": "hören",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "höre",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ah%C3%B6ren"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "hörst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ah%C3%B6ren"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "hört",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ah%C3%B6ren"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "hören",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ah%C3%B6ren"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "hört",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ah%C3%B6ren"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "hören",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Ah%C3%B6ren"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "c9dffd34612e8e8b9deb1fc1307a829c4cb6905637369ae0d163c03823fe3df5"
+    },
+    {
+      "id": "wl-0074",
+      "lemma": "sehen",
+      "contentVersion": "0.1.0",
+      "category": "ready-for-human",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "sehe",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "siehst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "sieht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "sehen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "seht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asehen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "sehen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Asehen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": [],
+      "conflicts": [],
+      "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "f9c2dd93fb39b6ea493380cd2a6f5ac97a61d6d95c397d76084994c7df22d0ee"
+    },
+    {
+      "id": "wl-0075",
+      "lemma": "schwimmen",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "schwimme",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschwimmen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "schwimmst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschwimmen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "schwimmt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschwimmen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "schwimmen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschwimmen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "schwimmt",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschwimmen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "schwimmen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Aschwimmen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "f312e8a6af1740b586cd3e8b00d8ed32b46aba6cb99fd686a60b7d4e0da7a952"
+    },
+    {
+      "id": "wl-0076",
+      "lemma": "kochen",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "present.ich",
+          "expected": "koche",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akochen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.du",
+          "expected": "kochst",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akochen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.erSieEs",
+          "expected": "kocht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akochen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.wir",
+          "expected": "kochen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akochen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.ihr",
+          "expected": "kocht",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akochen"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "present.sieSie",
+          "expected": "kochen",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Flexion%3Akochen"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["逐人称核对现在时、例句搭配和宾语格，勿套用规则"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "31f9d53b9624d62d3b88eda6d4032e972ef25c64c991658b408ac5388872a2bd"
+    },
+    {
+      "id": "wl-0077",
+      "lemma": "Musik",
+      "contentVersion": "0.1.0",
+      "category": "needs-changes",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "die",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Musik"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "feminine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Musik"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [
+        "复数未确定：义项、是否通常不用复数、特殊形式及展示边界",
+        "待核语法需人工明确义项/词形表示并按内容版本修订；不代表当前候选已确定错误"
+      ],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "cd253f37a6a333ed9f2e700fe0d67983273a20c29064ce9173f14e73f41f40d2"
+    },
+    {
+      "id": "wl-0078",
+      "lemma": "Sport",
+      "contentVersion": "0.1.0",
+      "category": "needs-changes",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Sport"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Sport"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [
+        "复数未确定：义项、是否通常不用复数、特殊形式及展示边界",
+        "待核语法需人工明确义项/词形表示并按内容版本修订；不代表当前候选已确定错误"
+      ],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "eddeaba479c9413fde57976c997ef9adc71997678d3b60567d8f8ef22b2187e5"
+    },
+    {
+      "id": "wl-0079",
+      "lemma": "Film",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "article",
+          "expected": "der",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Film"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "gender",
+          "expected": "masculine",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Film"],
+          "conflictingUrls": []
+        },
+        {
+          "field": "plural",
+          "expected": "die Filme",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/Film"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": [],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "26318a24ee95d97f51c5495496c20229632dfdac020e6d1572146b890f632c6f"
+    },
+    {
+      "id": "wl-0080",
+      "lemma": "gern",
+      "contentVersion": "0.1.0",
+      "category": "missing-evidence",
+      "fields": [
+        {
+          "field": "partOfSpeechLabel",
+          "expected": "Adverb",
+          "status": "matched-excerpt",
+          "urls": ["https://de.wiktionary.org/wiki/gern"],
+          "conflictingUrls": []
+        }
+      ],
+      "missing": ["第二来源可用事实证据"],
+      "conflicts": [],
+      "sourceGroups": ["de.wiktionary.org"],
+      "notes": ["核对副词义项与同形名词/形容词区别"],
+      "examplePairs": 1,
+      "exampleTargetFormPresent": true,
+      "manualPending": [
+        "中文释义与例句译文语义",
+        "语法说明适用范围/干扰项语义",
+        "A1目标范围",
+        "第二来源真正独立性",
+        "制作方式/相似性/引用边界",
+        "实际人工语言审核与使用权/发布批准"
+      ],
+      "publicationBlocked": true,
+      "reviewStatus": "draft",
+      "contentSha256": "381bc0359787993663f6791c1d4d8e392d024bd1b2cb486d7c1eb72f3711f9fb"
+    }
+  ]
+}

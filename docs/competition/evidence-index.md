@@ -4,7 +4,7 @@
 
 当前阶段：07.1；当前归档任务：phase071-release-prep。
 
-索引覆盖的内容提交：8690e11c4961b08d0edc66d6ea2d9bb2a4c95952。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：a148511bea1de60ba8d62cda66f9c5a27d102753。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -215,6 +215,9 @@
 - [unit](test-results/2026-10-21T23-56-30-090Z-unit.json)：退出码 0，2026-10-21T23:56:30.090Z，25722ms；[原始输出](test-results/2026-10-21T23-56-30-090Z-unit.log)
 - [lint](test-results/2026-10-21T23-58-16-766Z-lint.json)：退出码 0，2026-10-21T23:58:16.766Z，8224ms；[原始输出](test-results/2026-10-21T23-58-16-766Z-lint.log)
 - [build](test-results/2026-10-21T23-59-28-973Z-build.json)：退出码 0，2026-10-21T23:59:28.973Z，14835ms；[原始输出](test-results/2026-10-21T23-59-28-973Z-build.log)
+- [licenses](test-results/2026-10-22T00-05-31-322Z-licenses.json)：退出码 0，2026-10-22T00:05:31.322Z，1743ms；[原始输出](test-results/2026-10-22T00-05-31-322Z-licenses.log)
+- [e2e](test-results/2026-10-22T00-06-32-945Z-e2e.json)：退出码 0，2026-10-22T00:06:32.945Z，79788ms；[原始输出](test-results/2026-10-22T00-06-32-945Z-e2e.log)
+- [format](test-results/2026-10-22T04-56-21-172Z-format.json)：退出码 0，2026-10-22T04:56:21.172Z，8301ms；[原始输出](test-results/2026-10-22T04-56-21-172Z-format.log)
 
 ## 快速入口
 
