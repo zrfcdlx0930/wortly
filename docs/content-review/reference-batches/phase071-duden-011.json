@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0011",
+      "lemma": "Name",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Name",
+      "observedAt": "2026-10-21T23:46:18.846Z",
+      "status": "failed",
+      "toolCitation": "turn97view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn97view0 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Name\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/heiszen",
+      "observedAt": "2026-10-21T23:46:18.846Z",
+      "status": "failed",
+      "toolCitation": "turn97view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn97view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/heiszen\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0013",
+      "lemma": "kommen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/kommen",
+      "observedAt": "2026-10-21T23:46:18.846Z",
+      "status": "read-facts",
+      "toolCitation": "turn97view2",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 80
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0014",
+      "lemma": "wohnen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/wohnen",
+      "observedAt": "2026-10-21T23:46:18.846Z",
+      "status": "read-facts",
+      "toolCitation": "turn97view3",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 86
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0015",
+      "lemma": "sprechen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/sprechen",
+      "observedAt": "2026-10-21T23:46:18.846Z",
+      "status": "read-facts",
+      "toolCitation": "turn97view4",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

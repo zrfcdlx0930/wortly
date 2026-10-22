@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0001",
+      "lemma": "Apfel",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Apfel",
+      "observedAt": "2026-10-21T23:46:13.326Z",
+      "status": "read-facts",
+      "toolCitation": "turn95view0",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 86
+        },
+        {
+          "field": "article",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0002",
+      "lemma": "Buch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Buch",
+      "observedAt": "2026-10-21T23:46:13.326Z",
+      "status": "failed",
+      "toolCitation": "turn95view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn95view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Buch\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0003",
+      "lemma": "Haus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Haus",
+      "observedAt": "2026-10-21T23:46:13.326Z",
+      "status": "failed",
+      "toolCitation": "turn95view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn95view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Haus\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Wasser",
+      "observedAt": "2026-10-21T23:46:13.326Z",
+      "status": "read-facts",
+      "toolCitation": "turn95view3",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0005",
+      "lemma": "lernen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/lernen",
+      "observedAt": "2026-10-21T23:46:13.326Z",
+      "status": "read-facts",
+      "toolCitation": "turn95view4",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

@@ -72,6 +72,49 @@ afterEach(() => {
   }
 })
 describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
+  it('ID文件批量选择可复用；拒绝null、空列表、重复、未知ID及冲突参数', () => {
+    const f = setup(),
+      file = path.join(f.folder, 'ids.json')
+    for (const input of [
+      null,
+      [],
+      ['wl-0001', 'wl-0001'],
+      ['wl-9999'],
+      { ids: ['wl-0001'] },
+    ]) {
+      writeFileSync(file, JSON.stringify(input))
+      expect(f.run('inspect', '--ids-file', file).status).toBe(1)
+    }
+    writeFileSync(file, JSON.stringify(['wl-0001']))
+    expect(f.run('inspect', '--ids-file', file).status).toBe(0)
+    expect(
+      f.run('inspect', '--ids', 'wl-0001', '--ids-file', file).status,
+    ).toBe(1)
+    const before = readFileSync(f.catalog, 'utf8')
+    expect(
+      f.run('transition', '--ids-file', file, '--to', 'published', '--apply')
+        .status,
+    ).toBe(1)
+    expect(readFileSync(f.catalog, 'utf8')).toBe(before)
+  }, 15000)
+  it('批量内任意一词缺证据时整批不升级，保留原始词库', () => {
+    const f = setup(),
+      data = JSON.parse(readFileSync(f.catalog, 'utf8'))
+    const second = JSON.parse(
+      readFileSync('src/content/lexicon/candidates.json', 'utf8'),
+    ).entries[1]
+    data.entries.push(second)
+    writeFileSync(f.catalog, JSON.stringify(data))
+    expect(f.run('register', '--file', f.batchFile, '--apply').status).toBe(0)
+    const before = readFileSync(f.catalog, 'utf8'),
+      file = path.join(f.folder, 'ids.json')
+    writeFileSync(file, JSON.stringify(['wl-0001', 'wl-0002']))
+    expect(
+      f.run('transition', '--ids-file', file, '--to', 'reviewed', '--apply')
+        .status,
+    ).toBe(1)
+    expect(readFileSync(f.catalog, 'utf8')).toBe(before)
+  })
   it('直接保存UTF-8空审核模板，拒绝覆盖和越界', () => {
     const f = setup(),
       output = path.join(f.folder, 'template.json')
@@ -118,6 +161,8 @@ describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
   it('完整证据先登记再逐步升级，预检不写回；发布集合可完成真实领域学习建FSRS卡', () => {
     const f = setup(),
       empty = readFileSync(f.registry, 'utf8')
+    const selectedIds = path.join(f.folder, 'approved-ids.json')
+    writeFileSync(selectedIds, JSON.stringify(['wl-0001']))
     expect(f.run('register', '--file', f.batchFile).status).toBe(0)
     expect(readFileSync(f.registry, 'utf8')).toBe(empty)
     expect(f.run('register', '--file', f.batchFile, '--apply').status).toBe(0)
@@ -129,17 +174,29 @@ describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
         .status,
     ).toBe(1)
     expect(
-      f.run('transition', '--ids', 'wl-0001', '--to', 'reviewed', '--apply')
-        .status,
+      f.run(
+        'transition',
+        '--ids-file',
+        selectedIds,
+        '--to',
+        'reviewed',
+        '--apply',
+      ).status,
     ).toBe(0)
     const before = readFileSync(f.catalog, 'utf8')
-    expect(f.run('check', '--ids', 'wl-0001', '--to', 'published').status).toBe(
-      0,
-    )
+    expect(
+      f.run('check', '--ids-file', selectedIds, '--to', 'published').status,
+    ).toBe(0)
     expect(readFileSync(f.catalog, 'utf8')).toBe(before)
     expect(
-      f.run('transition', '--ids', 'wl-0001', '--to', 'published', '--apply')
-        .status,
+      f.run(
+        'transition',
+        '--ids-file',
+        selectedIds,
+        '--to',
+        'published',
+        '--apply',
+      ).status,
     ).toBe(0)
     const pool = publishedEntries(
       JSON.parse(readFileSync(f.catalog, 'utf8')),
@@ -172,6 +229,13 @@ describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
     }
     expect(state.progress['wl-0001']?.firstCompletedAt).toBeTruthy()
     expect(state.memoryCards['wl-0001']?.card.reps).toBe(0)
+    const learnedAt = state.progress['wl-0001']!.firstCompletedAt
+    move({ type: 'start-review' })
+    move({ type: 'review-flip' })
+    move({ type: 'review-rate', rating: 'Good' })
+    expect(state.memoryCards['wl-0001']?.card.reps).toBe(1)
+    expect(state.reviewLogs).toHaveLength(1)
+    expect(state.progress['wl-0001']!.firstCompletedAt).toBe(learnedAt)
   }, 15000)
   it.each([
     'version',

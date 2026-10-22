@@ -120,7 +120,15 @@
 - [实际工作摘要](prompt-history/phase06-tts-fix/work-summary.md)
 - [原始 Prompt](prompt-history/phase06-tts-fix/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：19d5e46、e343d12。
+- 已关联提交：19d5e46、e343d12、8690e11。
+
+## phase071-release-prep · 80词正式发布准备与外部核对
+
+- 阶段：07.1；模块：词库质量检查及语言来源证据。
+- [实际工作摘要](prompt-history/phase071-release-prep/work-summary.md)
+- [原始 Prompt](prompt-history/phase071-release-prep/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -356,3 +364,13 @@
 - 2026-10-21T13:10:32.176Z · test_recorded · phase06-tts-fix
 - 2026-10-21T13:12:24.227Z · git_commit · phase06-tts-fix · 19d5e464543f587f8b99cdaa0e684f84af70f7e2
 - 2026-10-21T13:12:53.489Z · git_commit · phase06-tts-fix · e343d12d3a95fe423d0c0058e246168d56915698
+- 2026-10-21T13:22:24.347Z · stage_started · phase071-release-prep
+- 2026-10-21T13:25:16.413Z · visible_messages_captured · phase071-release-prep
+- 2026-10-21T23:42:20.188Z · followup_captured · phase071-release-prep
+- 2026-10-21T23:49:05.390Z · test_recorded · phase071-release-prep
+- 2026-10-21T23:52:25.048Z · test_recorded · phase071-release-prep
+- 2026-10-21T23:53:58.943Z · test_recorded · phase071-release-prep
+- 2026-10-21T23:55:14.501Z · test_recorded · phase071-release-prep
+- 2026-10-21T23:56:55.819Z · test_recorded · phase071-release-prep
+- 2026-10-21T23:58:24.997Z · test_recorded · phase071-release-prep
+- 2026-10-21T23:59:43.815Z · test_recorded · phase071-release-prep

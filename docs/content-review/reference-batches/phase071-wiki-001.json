@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web返回片段的原子事实/失败记录；不是全文、完整语言核验或来源独立性确认",
+  "records": [
+    {
+      "entryId": "wl-0005",
+      "lemma": "lernen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Alernen",
+      "observedAt": "2026-10-21T23:44:51.950Z",
+      "status": "failed",
+      "toolCitation": "turn79view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "l Error () citeturn79view0 [wordlim: 200] Source: open({\"ref_id\":\"https://de.wiktionary.org/wiki/Flexion%3Alernen\",\"lineno\":153}); Total lines: 1 L0: Failed to fetch https://de.wiktionary.org/wiki/Flexion%3Alernen: (400) Timeout fetching"
+    },
+    {
+      "entryId": "wl-0001",
+      "lemma": "Apfel",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Apfel",
+      "observedAt": "2026-10-21T23:44:51.950Z",
+      "status": "read-facts",
+      "toolCitation": "turn79view1",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Äpfel"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 179
+        },
+        {
+          "field": "gender",
+          "line": 179
+        },
+        {
+          "field": "plural",
+          "line": 179
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0002",
+      "lemma": "Buch",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Buch",
+      "observedAt": "2026-10-21T23:44:51.950Z",
+      "status": "read-facts",
+      "toolCitation": "turn79view2",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Bücher"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 184
+        },
+        {
+          "field": "gender",
+          "line": 184
+        },
+        {
+          "field": "plural",
+          "line": 184
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0003",
+      "lemma": "Haus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Haus",
+      "observedAt": "2026-10-21T23:44:51.950Z",
+      "status": "read-facts",
+      "toolCitation": "turn79view3",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Häuser"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 191
+        },
+        {
+          "field": "gender",
+          "line": 191
+        },
+        {
+          "field": "plural",
+          "line": 191
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Wasser",
+      "observedAt": "2026-10-21T23:44:51.950Z",
+      "status": "failed",
+      "toolCitation": "turn79view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn79view4 [wordlim: 200] Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/Wasser\",\"pattern\":\"Nominativ\"}); Total lines: 1 No matching text found for \"Nominativ\""
+    }
+  ]
+}

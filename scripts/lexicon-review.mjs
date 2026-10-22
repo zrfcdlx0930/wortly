@@ -42,6 +42,7 @@ try {
     if (
       ![
         '--ids',
+        '--ids-file',
         '--to',
         '--file',
         '--catalog',
@@ -59,7 +60,7 @@ try {
     throw new Error('--output仅用于保存待填写模板')
   if (command === 'help') {
     console.log(
-      'inspect/template --ids ID,ID；register --file 真实审批批次.json [--apply]；check/transition --ids ID,ID --to reviewed|published [--apply]。默认只预检，不写回。',
+      'inspect/template/check/transition可用--ids ID,ID或--ids-file 项目内JSON数组；不指定ID则全量。register --file 真实审批批次.json [--apply]；check/transition --to reviewed|published [--apply]。默认只预检，不写回。',
     )
   } else {
     if (
@@ -80,8 +81,27 @@ try {
       registry = approvalRegistrySchema.parse(JSON.parse(originalRegistry))
     const current = validateLexicon(catalog, registry)
     if (!current.ok) throw new Error(current.errors.join('\n'))
+    if (options['--ids'] && options['--ids-file'])
+      throw new Error('--ids与--ids-file不可同时提供')
+    const selection = options['--ids-file']
+      ? read(inside(options['--ids-file']))
+      : null
+    if (
+      options['--ids-file'] &&
+      (!Array.isArray(selection) ||
+        !selection.every(
+          (id) => typeof id === 'string' && /^wl-\d{4}$/.test(id),
+        ))
+    )
+      throw new Error('ID文件必须是稳定词条ID组成的JSON数组')
+    if (options['--ids-file'] && command === 'register')
+      throw new Error(
+        '--ids-file不适用于register；登记对象以审批批次内entryId为准',
+      )
     const ids =
-      options['--ids']?.split(',') ?? current.entries.map((entry) => entry.id)
+      selection ??
+      options['--ids']?.split(',') ??
+      current.entries.map((entry) => entry.id)
     if (!ids.length || new Set(ids).size !== ids.length)
       throw new Error('ID列表为空或重复')
     const entries = ids.map((id) => {

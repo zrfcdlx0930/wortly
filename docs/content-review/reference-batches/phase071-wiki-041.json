@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0041",
+      "lemma": "Zimmer",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Zimmer",
+      "observedAt": "2026-10-21T23:45:26.568Z",
+      "status": "failed",
+      "toolCitation": "turn87view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn87view0 [wordlim: 200] Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/Zimmer\",\"pattern\":\"Nominativ\"}); Total lines: 1 No matching text found for \"Nominativ\""
+    },
+    {
+      "entryId": "wl-0042",
+      "lemma": "Tür",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/T%C3%BCr",
+      "observedAt": "2026-10-21T23:45:26.568Z",
+      "status": "read-facts",
+      "toolCitation": "turn87view1",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Türen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 162
+        },
+        {
+          "field": "gender",
+          "line": 162
+        },
+        {
+          "field": "plural",
+          "line": 162
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0043",
+      "lemma": "Fenster",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Fenster",
+      "observedAt": "2026-10-21T23:45:26.568Z",
+      "status": "read-facts",
+      "toolCitation": "turn87view2",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Fenster"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 162
+        },
+        {
+          "field": "gender",
+          "line": 162
+        },
+        {
+          "field": "plural",
+          "line": 162
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0044",
+      "lemma": "Bett",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bett",
+      "observedAt": "2026-10-21T23:45:26.568Z",
+      "status": "read-facts",
+      "toolCitation": "turn87view3",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Betten"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 166
+        },
+        {
+          "field": "gender",
+          "line": 166
+        },
+        {
+          "field": "plural",
+          "line": 166
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Lampe",
+      "observedAt": "2026-10-21T23:45:26.568Z",
+      "status": "read-facts",
+      "toolCitation": "turn87view4",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Lampen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 149
+        },
+        {
+          "field": "gender",
+          "line": 149
+        },
+        {
+          "field": "plural",
+          "line": 149
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

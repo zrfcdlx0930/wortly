@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0056",
+      "lemma": "Monat",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Monat",
+      "observedAt": "2026-10-21T23:45:35.129Z",
+      "status": "read-facts",
+      "toolCitation": "turn90view0",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Monate"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 162
+        },
+        {
+          "field": "gender",
+          "line": 162
+        },
+        {
+          "field": "plural",
+          "line": 162
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0057",
+      "lemma": "Jahr",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Jahr",
+      "observedAt": "2026-10-21T23:45:35.129Z",
+      "status": "read-facts",
+      "toolCitation": "turn90view1",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Jahre"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 179
+        },
+        {
+          "field": "gender",
+          "line": 179
+        },
+        {
+          "field": "plural",
+          "line": 179
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0058",
+      "lemma": "Uhr",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Uhr",
+      "observedAt": "2026-10-21T23:45:35.129Z",
+      "status": "read-facts",
+      "toolCitation": "turn90view2",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Uhren"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 156
+        },
+        {
+          "field": "gender",
+          "line": 156
+        },
+        {
+          "field": "plural",
+          "line": 156
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0059",
+      "lemma": "heute",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/heute",
+      "observedAt": "2026-10-21T23:45:35.129Z",
+      "status": "failed",
+      "toolCitation": "turn90view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "e.wiktionary.org/wiki/heute) citeturn90view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/heute\",\"pattern\":\"Adverb\"}); Total lines: 507 No matching text found for \"Adverb\""
+    },
+    {
+      "entryId": "wl-0060",
+      "lemma": "morgen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/morgen",
+      "observedAt": "2026-10-21T23:45:35.129Z",
+      "status": "read-facts",
+      "toolCitation": "turn90view4",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 165
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

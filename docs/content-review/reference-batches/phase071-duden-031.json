@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0031",
+      "lemma": "Kind",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Kind",
+      "observedAt": "2026-10-21T23:46:30.991Z",
+      "status": "read-facts",
+      "toolCitation": "turn101view0",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0032",
+      "lemma": "Bruder",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bruder",
+      "observedAt": "2026-10-21T23:46:30.991Z",
+      "status": "read-facts",
+      "toolCitation": "turn101view1",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 88
+        },
+        {
+          "field": "article",
+          "line": 65
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0033",
+      "lemma": "Schwester",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Schwester",
+      "observedAt": "2026-10-21T23:46:30.991Z",
+      "status": "read-facts",
+      "toolCitation": "turn101view2",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 80
+        },
+        {
+          "field": "article",
+          "line": 57
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0034",
+      "lemma": "Freund",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Freund",
+      "observedAt": "2026-10-21T23:46:30.991Z",
+      "status": "failed",
+      "toolCitation": "turn101view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn101view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Freund\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0035",
+      "lemma": "Freundin",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Freundin",
+      "observedAt": "2026-10-21T23:46:30.991Z",
+      "status": "read-facts",
+      "toolCitation": "turn101view4",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

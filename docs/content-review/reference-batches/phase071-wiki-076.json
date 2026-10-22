@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0076",
+      "lemma": "kochen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Akochen",
+      "observedAt": "2026-10-21T23:45:47.275Z",
+      "status": "read-facts",
+      "toolCitation": "turn94view0",
+      "facts": {
+        "present.ich": ["koche"],
+        "present.du": ["kochst"],
+        "present.erSieEs": ["kocht"],
+        "present.wir": ["kochen"],
+        "present.ihr": ["kocht"],
+        "present.sieSie": ["kochen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 148
+        },
+        {
+          "field": "present.du",
+          "line": 149
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 150
+        },
+        {
+          "field": "present.wir",
+          "line": 151
+        },
+        {
+          "field": "present.ihr",
+          "line": 152
+        },
+        {
+          "field": "present.sieSie",
+          "line": 153
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Musik",
+      "observedAt": "2026-10-21T23:45:47.275Z",
+      "status": "read-facts",
+      "toolCitation": "turn94view1",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Musiken"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 160
+        },
+        {
+          "field": "gender",
+          "line": 160
+        },
+        {
+          "field": "plural",
+          "line": 160
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Sport",
+      "observedAt": "2026-10-21T23:45:47.275Z",
+      "status": "read-facts",
+      "toolCitation": "turn94view2",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Sporte"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 149
+        },
+        {
+          "field": "gender",
+          "line": 149
+        },
+        {
+          "field": "plural",
+          "line": 149
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0079",
+      "lemma": "Film",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Film",
+      "observedAt": "2026-10-21T23:45:47.275Z",
+      "status": "read-facts",
+      "toolCitation": "turn94view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Filme"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 146
+        },
+        {
+          "field": "gender",
+          "line": 146
+        },
+        {
+          "field": "plural",
+          "line": 146
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0080",
+      "lemma": "gern",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/gern",
+      "observedAt": "2026-10-21T23:45:47.275Z",
+      "status": "read-facts",
+      "toolCitation": "turn94view4",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 124
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

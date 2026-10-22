@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0064",
+      "lemma": "arbeiten",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Aarbeiten",
+      "observedAt": "2026-10-21T23:45:37.981Z",
+      "status": "read-facts",
+      "toolCitation": "turn91view0",
+      "facts": {
+        "present.ich": ["arbeite"],
+        "present.du": ["arbeitest"],
+        "present.erSieEs": ["arbeitet"],
+        "present.wir": ["arbeiten"],
+        "present.ihr": ["arbeitet"],
+        "present.sieSie": ["arbeiten"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 147
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 148
+        },
+        {
+          "field": "present.wir",
+          "line": 149
+        },
+        {
+          "field": "present.ihr",
+          "line": 150
+        },
+        {
+          "field": "present.sieSie",
+          "line": 151
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0065",
+      "lemma": "machen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Amachen",
+      "observedAt": "2026-10-21T23:45:37.981Z",
+      "status": "read-facts",
+      "toolCitation": "turn91view1",
+      "facts": {
+        "present.ich": ["mache"],
+        "present.du": ["machst"],
+        "present.erSieEs": ["macht"],
+        "present.wir": ["machen"],
+        "present.ihr": ["macht"],
+        "present.sieSie": ["machen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 149
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 152
+        },
+        {
+          "field": "present.wir",
+          "line": 154
+        },
+        {
+          "field": "present.ihr",
+          "line": 155
+        },
+        {
+          "field": "present.sieSie",
+          "line": 157
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0061",
+      "lemma": "jetzt",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/jetzt",
+      "observedAt": "2026-10-21T23:45:37.981Z",
+      "status": "read-facts",
+      "toolCitation": "turn91view2",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 147
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/fr%C3%BCh",
+      "observedAt": "2026-10-21T23:45:37.981Z",
+      "status": "read-facts",
+      "toolCitation": "turn91view3",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 271
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0063",
+      "lemma": "spät",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/sp%C3%A4t",
+      "observedAt": "2026-10-21T23:45:37.981Z",
+      "status": "read-partial",
+      "toolCitation": "turn91view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0061",
+      "lemma": "jetzt",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/jetzt",
+      "observedAt": "2026-10-21T23:46:48.846Z",
+      "status": "failed",
+      "toolCitation": "turn107view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn107view0 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/jetzt\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/frueh",
+      "observedAt": "2026-10-21T23:46:48.846Z",
+      "status": "failed",
+      "toolCitation": "turn107view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn107view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/frueh\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0063",
+      "lemma": "spät",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/spaet",
+      "observedAt": "2026-10-21T23:46:48.846Z",
+      "status": "failed",
+      "toolCitation": "turn107view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn107view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/spaet\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0064",
+      "lemma": "arbeiten",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/arbeiten",
+      "observedAt": "2026-10-21T23:46:48.846Z",
+      "status": "failed",
+      "toolCitation": "turn107view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn107view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/arbeiten\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0065",
+      "lemma": "machen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/machen",
+      "observedAt": "2026-10-21T23:46:48.846Z",
+      "status": "failed",
+      "toolCitation": "turn107view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn107view4 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/machen\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    }
+  ]
+}

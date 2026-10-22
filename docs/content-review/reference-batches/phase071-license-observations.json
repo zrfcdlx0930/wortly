@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "records": [
+    {
+      "url": "https://de.wiktionary.org/wiki/Apfel",
+      "observedAt": "2026-10-21T23:50:48.749Z",
+      "toolCitation": "turn111view0",
+      "status": "read-partial",
+      "footerCCBYSA4": true,
+      "notes": "仅记录实际页脚许可提示；文本和媒体条件可能不同，本轮未复制释义/例句/媒体正文"
+    },
+    {
+      "url": "https://www.duden.de/service/allgemeine_nutzungsbedingungen",
+      "observedAt": "2026-10-21T23:50:48.749Z",
+      "toolCitation": "turn111view1",
+      "status": "failed",
+      "footerCCBYSA4": false,
+      "notes": "只记录网站实际使用条款入口；未取得批量转载或发布许可，不能把可访问当授权"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "observedAt": "2026-10-21T23:50:48.749Z",
+      "toolCitation": "turn111view2",
+      "status": "read-partial",
+      "footerCCBYSA4": true,
+      "notes": "已读取官方4.0摘要：署名、修改标注与相同方式共享等条件；不替代完整法律文本及本项目适用性确认"
+    }
+  ],
+  "rightsConclusion": "未完成项目使用权审批，不自动设置permission-recorded；AI独立起草记录不自动证明原创性或无版权风险"
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web返回片段的原子事实/失败记录；不是全文、完整语言核验或来源独立性确认",
+  "records": [
+    {
+      "entryId": "wl-0016",
+      "lemma": "sein",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Asein",
+      "observedAt": "2026-10-21T23:45:00.720Z",
+      "status": "read-facts",
+      "toolCitation": "turn82view0",
+      "facts": {
+        "present.ich": ["bin"],
+        "present.du": ["bist"],
+        "present.erSieEs": ["ist"],
+        "present.wir": ["sind"],
+        "present.ihr": ["seid"],
+        "present.sieSie": ["sind"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 151
+        },
+        {
+          "field": "present.du",
+          "line": 152
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 154
+        },
+        {
+          "field": "present.wir",
+          "line": 155
+        },
+        {
+          "field": "present.ihr",
+          "line": 156
+        },
+        {
+          "field": "present.sieSie",
+          "line": 157
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Ahaben",
+      "observedAt": "2026-10-21T23:45:00.720Z",
+      "status": "read-facts",
+      "toolCitation": "turn82view1",
+      "facts": {
+        "present.ich": ["habe"],
+        "present.du": ["hast"],
+        "present.erSieEs": ["hat"],
+        "present.wir": ["haben"],
+        "present.ihr": ["habt"],
+        "present.sieSie": ["haben"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 156
+        },
+        {
+          "field": "present.du",
+          "line": 157
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 158
+        },
+        {
+          "field": "present.wir",
+          "line": 159
+        },
+        {
+          "field": "present.ihr",
+          "line": 160
+        },
+        {
+          "field": "present.sieSie",
+          "line": 161
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0018",
+      "lemma": "freundlich",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/freundlich",
+      "observedAt": "2026-10-21T23:45:00.720Z",
+      "status": "read-facts",
+      "toolCitation": "turn82view2",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 131
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0019",
+      "lemma": "neu",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/neu",
+      "observedAt": "2026-10-21T23:45:00.720Z",
+      "status": "read-facts",
+      "toolCitation": "turn82view3",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 173
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/aus",
+      "observedAt": "2026-10-21T23:45:00.720Z",
+      "status": "read-facts",
+      "toolCitation": "turn82view4",
+      "facts": {
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "governs",
+          "line": 168
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0041",
+      "lemma": "Zimmer",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Zimmer",
+      "observedAt": "2026-10-21T23:46:36.497Z",
+      "status": "read-facts",
+      "toolCitation": "turn103view0",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 86
+        },
+        {
+          "field": "article",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0042",
+      "lemma": "Tür",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tuer",
+      "observedAt": "2026-10-21T23:46:36.497Z",
+      "status": "failed",
+      "toolCitation": "turn103view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn103view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Tuer\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0043",
+      "lemma": "Fenster",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Fenster",
+      "observedAt": "2026-10-21T23:46:36.497Z",
+      "status": "read-facts",
+      "toolCitation": "turn103view2",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 86
+        },
+        {
+          "field": "article",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0044",
+      "lemma": "Bett",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bett",
+      "observedAt": "2026-10-21T23:46:36.497Z",
+      "status": "failed",
+      "toolCitation": "turn103view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn103view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Bett\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Lampe",
+      "observedAt": "2026-10-21T23:46:36.497Z",
+      "status": "failed",
+      "toolCitation": "turn103view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn103view4 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Lampe\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    }
+  ]
+}

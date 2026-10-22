@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0076",
+      "lemma": "kochen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/kochen",
+      "observedAt": "2026-10-21T23:46:56.981Z",
+      "status": "failed",
+      "toolCitation": "turn110view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn110view0 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/kochen\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Musik",
+      "observedAt": "2026-10-21T23:46:56.981Z",
+      "status": "failed",
+      "toolCitation": "turn110view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn110view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Musik\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Sport",
+      "observedAt": "2026-10-21T23:46:56.981Z",
+      "status": "failed",
+      "toolCitation": "turn110view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn110view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Sport\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0079",
+      "lemma": "Film",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Film",
+      "observedAt": "2026-10-21T23:46:56.981Z",
+      "status": "failed",
+      "toolCitation": "turn110view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn110view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Film\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0080",
+      "lemma": "gern",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gern",
+      "observedAt": "2026-10-21T23:46:56.981Z",
+      "status": "failed",
+      "toolCitation": "turn110view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn110view4 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/gern\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    }
+  ]
+}

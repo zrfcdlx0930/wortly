@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0036",
+      "lemma": "Familie",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Familie",
+      "observedAt": "2026-10-21T23:46:33.713Z",
+      "status": "read-facts",
+      "toolCitation": "turn102view0",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 86
+        },
+        {
+          "field": "article",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0037",
+      "lemma": "Mann",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Mann",
+      "observedAt": "2026-10-21T23:46:33.713Z",
+      "status": "failed",
+      "toolCitation": "turn102view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn102view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Mann\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0038",
+      "lemma": "Frau",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Frau",
+      "observedAt": "2026-10-21T23:46:33.713Z",
+      "status": "read-facts",
+      "toolCitation": "turn102view2",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 81
+        },
+        {
+          "field": "article",
+          "line": 58
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0039",
+      "lemma": "Tisch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tisch",
+      "observedAt": "2026-10-21T23:46:33.713Z",
+      "status": "read-facts",
+      "toolCitation": "turn102view3",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0040",
+      "lemma": "Stuhl",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Stuhl",
+      "observedAt": "2026-10-21T23:46:33.713Z",
+      "status": "read-facts",
+      "toolCitation": "turn102view4",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

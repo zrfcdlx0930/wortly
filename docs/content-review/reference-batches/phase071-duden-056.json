@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0056",
+      "lemma": "Monat",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Monat",
+      "observedAt": "2026-10-21T23:46:45.256Z",
+      "status": "failed",
+      "toolCitation": "turn106view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn106view0 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Monat\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0057",
+      "lemma": "Jahr",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Jahr",
+      "observedAt": "2026-10-21T23:46:45.256Z",
+      "status": "failed",
+      "toolCitation": "turn106view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn106view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Jahr\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0058",
+      "lemma": "Uhr",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Uhr",
+      "observedAt": "2026-10-21T23:46:45.256Z",
+      "status": "read-facts",
+      "toolCitation": "turn106view2",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "article",
+          "line": 64
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0059",
+      "lemma": "heute",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/heute",
+      "observedAt": "2026-10-21T23:46:45.256Z",
+      "status": "read-facts",
+      "toolCitation": "turn106view3",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 85
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0060",
+      "lemma": "morgen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/morgen",
+      "observedAt": "2026-10-21T23:46:45.256Z",
+      "status": "read-facts",
+      "toolCitation": "turn106view4",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 85
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

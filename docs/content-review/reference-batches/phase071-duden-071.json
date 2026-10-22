@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0071",
+      "lemma": "antworten",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/antworten",
+      "observedAt": "2026-10-21T23:46:54.466Z",
+      "status": "failed",
+      "toolCitation": "turn109view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn109view0 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/antworten\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0072",
+      "lemma": "spielen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/spielen",
+      "observedAt": "2026-10-21T23:46:54.466Z",
+      "status": "read-facts",
+      "toolCitation": "turn109view1",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0073",
+      "lemma": "hören",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/hoeren",
+      "observedAt": "2026-10-21T23:46:54.466Z",
+      "status": "read-facts",
+      "toolCitation": "turn109view2",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0074",
+      "lemma": "sehen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/sehen",
+      "observedAt": "2026-10-21T23:46:54.466Z",
+      "status": "read-facts",
+      "toolCitation": "turn109view3",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0075",
+      "lemma": "schwimmen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/schwimmen",
+      "observedAt": "2026-10-21T23:46:54.466Z",
+      "status": "failed",
+      "toolCitation": "turn109view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn109view4 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/schwimmen\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    }
+  ]
+}

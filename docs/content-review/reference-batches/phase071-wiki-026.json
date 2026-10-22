@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0026",
+      "lemma": "trinken",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Atrinken",
+      "observedAt": "2026-10-21T23:45:17.816Z",
+      "status": "read-facts",
+      "toolCitation": "turn84view0",
+      "facts": {
+        "present.ich": ["trinke"],
+        "present.du": ["trinkst"],
+        "present.erSieEs": ["trinkt"],
+        "present.wir": ["trinken"],
+        "present.ihr": ["trinkt"],
+        "present.sieSie": ["trinken"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 155
+        },
+        {
+          "field": "present.du",
+          "line": 156
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 157
+        },
+        {
+          "field": "present.wir",
+          "line": 158
+        },
+        {
+          "field": "present.ihr",
+          "line": 159
+        },
+        {
+          "field": "present.sieSie",
+          "line": 160
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0027",
+      "lemma": "Banane",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Banane",
+      "observedAt": "2026-10-21T23:45:17.816Z",
+      "status": "read-facts",
+      "toolCitation": "turn84view1",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Bananen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 164
+        },
+        {
+          "field": "gender",
+          "line": 164
+        },
+        {
+          "field": "plural",
+          "line": 164
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0028",
+      "lemma": "Ei",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Ei",
+      "observedAt": "2026-10-21T23:45:17.816Z",
+      "status": "read-facts",
+      "toolCitation": "turn84view2",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Eier"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 179
+        },
+        {
+          "field": "gender",
+          "line": 179
+        },
+        {
+          "field": "plural",
+          "line": 179
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Mutter",
+      "observedAt": "2026-10-21T23:45:17.816Z",
+      "status": "failed",
+      "toolCitation": "turn84view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn84view3 [wordlim: 200] Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/Mutter\",\"pattern\":\"Nominativ\"}); Total lines: 1 No matching text found for \"Nominativ\""
+    },
+    {
+      "entryId": "wl-0030",
+      "lemma": "Vater",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Vater",
+      "observedAt": "2026-10-21T23:45:17.816Z",
+      "status": "failed",
+      "toolCitation": "turn84view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn84view4 [wordlim: 200] Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/Vater\",\"pattern\":\"Nominativ\"}); Total lines: 1 No matching text found for \"Nominativ\""
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web返回片段的原子事实/失败记录；不是全文、完整语言核验或来源独立性确认",
+  "records": [
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Ahei%C3%9Fen",
+      "observedAt": "2026-10-21T23:44:57.907Z",
+      "status": "read-facts",
+      "toolCitation": "turn81view0",
+      "facts": {
+        "present.ich": ["heiße"],
+        "present.du": ["heißt"],
+        "present.erSieEs": ["heißt"],
+        "present.wir": ["heißen"],
+        "present.ihr": ["heißt"],
+        "present.sieSie": ["heißen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 147
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 149
+        },
+        {
+          "field": "present.wir",
+          "line": 150
+        },
+        {
+          "field": "present.ihr",
+          "line": 151
+        },
+        {
+          "field": "present.sieSie",
+          "line": 152
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0013",
+      "lemma": "kommen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Akommen",
+      "observedAt": "2026-10-21T23:44:57.907Z",
+      "status": "read-facts",
+      "toolCitation": "turn81view1",
+      "facts": {
+        "present.ich": ["komme"],
+        "present.du": ["kommst"],
+        "present.erSieEs": ["kommt"],
+        "present.wir": ["kommen"],
+        "present.ihr": ["kommt"],
+        "present.sieSie": ["kommen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 151
+        },
+        {
+          "field": "present.du",
+          "line": 152
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 153
+        },
+        {
+          "field": "present.wir",
+          "line": 154
+        },
+        {
+          "field": "present.ihr",
+          "line": 155
+        },
+        {
+          "field": "present.sieSie",
+          "line": 156
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0014",
+      "lemma": "wohnen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Awohnen",
+      "observedAt": "2026-10-21T23:44:57.907Z",
+      "status": "read-facts",
+      "toolCitation": "turn81view2",
+      "facts": {
+        "present.ich": ["wohn", "wohne"],
+        "present.du": ["wohnst"],
+        "present.erSieEs": ["wohnt"],
+        "present.wir": ["wohnen"],
+        "present.ihr": ["wohnt"],
+        "present.sieSie": ["wohnen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 148
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 149
+        },
+        {
+          "field": "present.wir",
+          "line": 150
+        },
+        {
+          "field": "present.ihr",
+          "line": 151
+        },
+        {
+          "field": "present.sieSie",
+          "line": 152
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0015",
+      "lemma": "sprechen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Asprechen",
+      "observedAt": "2026-10-21T23:44:57.907Z",
+      "status": "read-facts",
+      "toolCitation": "turn81view3",
+      "facts": {
+        "present.ich": ["spreche"],
+        "present.du": ["sprichst"],
+        "present.erSieEs": ["spricht"],
+        "present.wir": ["sprechen"],
+        "present.ihr": ["sprecht"],
+        "present.sieSie": ["sprechen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 149
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 151
+        },
+        {
+          "field": "present.wir",
+          "line": 152
+        },
+        {
+          "field": "present.ihr",
+          "line": 153
+        },
+        {
+          "field": "present.sieSie",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0011",
+      "lemma": "Name",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Name",
+      "observedAt": "2026-10-21T23:44:57.907Z",
+      "status": "read-facts",
+      "toolCitation": "turn81view4",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Namen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 167
+        },
+        {
+          "field": "gender",
+          "line": 167
+        },
+        {
+          "field": "plural",
+          "line": 167
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

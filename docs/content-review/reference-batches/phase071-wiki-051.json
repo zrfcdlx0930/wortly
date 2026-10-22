@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0051",
+      "lemma": "Auto",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Auto",
+      "observedAt": "2026-10-21T23:45:32.238Z",
+      "status": "read-facts",
+      "toolCitation": "turn89view0",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Autos"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 167
+        },
+        {
+          "field": "gender",
+          "line": 167
+        },
+        {
+          "field": "plural",
+          "line": 167
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0052",
+      "lemma": "links",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/links",
+      "observedAt": "2026-10-21T23:45:32.238Z",
+      "status": "read-partial",
+      "toolCitation": "turn89view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0053",
+      "lemma": "rechts",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/rechts",
+      "observedAt": "2026-10-21T23:45:32.238Z",
+      "status": "read-partial",
+      "toolCitation": "turn89view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0054",
+      "lemma": "Tag",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Tag",
+      "observedAt": "2026-10-21T23:45:32.238Z",
+      "status": "read-facts",
+      "toolCitation": "turn89view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Tage"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 190
+        },
+        {
+          "field": "gender",
+          "line": 190
+        },
+        {
+          "field": "plural",
+          "line": 190
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0055",
+      "lemma": "Woche",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Woche",
+      "observedAt": "2026-10-21T23:45:32.238Z",
+      "status": "read-facts",
+      "toolCitation": "turn89view4",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Wochen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 163
+        },
+        {
+          "field": "gender",
+          "line": 163
+        },
+        {
+          "field": "plural",
+          "line": 163
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

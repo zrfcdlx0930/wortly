@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0046",
+      "lemma": "Küche",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Kueche",
+      "observedAt": "2026-10-21T23:46:39.335Z",
+      "status": "read-facts",
+      "toolCitation": "turn104view0",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 86
+        },
+        {
+          "field": "article",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0047",
+      "lemma": "Bahnhof",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bahnhof",
+      "observedAt": "2026-10-21T23:46:39.335Z",
+      "status": "failed",
+      "toolCitation": "turn104view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn104view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Bahnhof\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0048",
+      "lemma": "Bus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bus",
+      "observedAt": "2026-10-21T23:46:39.335Z",
+      "status": "failed",
+      "toolCitation": "turn104view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn104view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Bus\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0049",
+      "lemma": "Zug",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Zug",
+      "observedAt": "2026-10-21T23:46:39.335Z",
+      "status": "failed",
+      "toolCitation": "turn104view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn104view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Zug\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0050",
+      "lemma": "Straße",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Strasze",
+      "observedAt": "2026-10-21T23:46:39.335Z",
+      "status": "read-facts",
+      "toolCitation": "turn104view4",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "article",
+          "line": 64
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

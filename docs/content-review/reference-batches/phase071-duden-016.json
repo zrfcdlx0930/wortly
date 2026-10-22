@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0016",
+      "lemma": "sein",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/sein_Verb_Vollverb",
+      "observedAt": "2026-10-21T23:46:21.488Z",
+      "status": "read-facts",
+      "toolCitation": "turn98view0",
+      "facts": {
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/haben",
+      "observedAt": "2026-10-21T23:46:21.488Z",
+      "status": "failed",
+      "toolCitation": "turn98view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn98view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/haben\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0018",
+      "lemma": "freundlich",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/freundlich",
+      "observedAt": "2026-10-21T23:46:21.488Z",
+      "status": "read-facts",
+      "toolCitation": "turn98view2",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0019",
+      "lemma": "neu",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/neu",
+      "observedAt": "2026-10-21T23:46:21.488Z",
+      "status": "failed",
+      "toolCitation": "turn98view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn98view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/neu\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/aus",
+      "observedAt": "2026-10-21T23:46:21.488Z",
+      "status": "failed",
+      "toolCitation": "turn98view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn98view4 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/aus\",\"pattern\":\"Dativ\"}); Total lines: 1 No matching text found for \"Dativ\""
+    }
+  ]
+}

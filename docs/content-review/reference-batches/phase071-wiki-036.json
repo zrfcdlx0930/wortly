@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0036",
+      "lemma": "Familie",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Familie",
+      "observedAt": "2026-10-21T23:45:23.619Z",
+      "status": "read-facts",
+      "toolCitation": "turn86view0",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Familien"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 165
+        },
+        {
+          "field": "gender",
+          "line": 165
+        },
+        {
+          "field": "plural",
+          "line": 165
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0037",
+      "lemma": "Mann",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Mann",
+      "observedAt": "2026-10-21T23:45:23.619Z",
+      "status": "read-facts",
+      "toolCitation": "turn86view1",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Männer / die Mannen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 180
+        },
+        {
+          "field": "gender",
+          "line": 180
+        },
+        {
+          "field": "plural",
+          "line": 180
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0038",
+      "lemma": "Frau",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Frau",
+      "observedAt": "2026-10-21T23:45:23.619Z",
+      "status": "read-facts",
+      "toolCitation": "turn86view2",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Frauen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 184
+        },
+        {
+          "field": "gender",
+          "line": 184
+        },
+        {
+          "field": "plural",
+          "line": 184
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0039",
+      "lemma": "Tisch",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Tisch",
+      "observedAt": "2026-10-21T23:45:23.619Z",
+      "status": "read-facts",
+      "toolCitation": "turn86view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Tische"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 159
+        },
+        {
+          "field": "gender",
+          "line": 159
+        },
+        {
+          "field": "plural",
+          "line": 159
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0040",
+      "lemma": "Stuhl",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Stuhl",
+      "observedAt": "2026-10-21T23:45:23.619Z",
+      "status": "read-facts",
+      "toolCitation": "turn86view4",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Stühle"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 164
+        },
+        {
+          "field": "gender",
+          "line": 164
+        },
+        {
+          "field": "plural",
+          "line": 164
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

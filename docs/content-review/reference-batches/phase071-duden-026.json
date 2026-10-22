@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0026",
+      "lemma": "trinken",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/trinken",
+      "observedAt": "2026-10-21T23:46:27.904Z",
+      "status": "read-facts",
+      "toolCitation": "turn100view0",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 80
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0027",
+      "lemma": "Banane",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Banane",
+      "observedAt": "2026-10-21T23:46:27.904Z",
+      "status": "failed",
+      "toolCitation": "turn100view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn100view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Banane\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0028",
+      "lemma": "Ei",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Ei",
+      "observedAt": "2026-10-21T23:46:27.904Z",
+      "status": "read-facts",
+      "toolCitation": "turn100view2",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 80
+        },
+        {
+          "field": "article",
+          "line": 57
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Mutter",
+      "observedAt": "2026-10-21T23:46:27.904Z",
+      "status": "failed",
+      "toolCitation": "turn100view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn100view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Mutter\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0030",
+      "lemma": "Vater",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Vater",
+      "observedAt": "2026-10-21T23:46:27.904Z",
+      "status": "read-facts",
+      "toolCitation": "turn100view4",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "article",
+          "line": 64
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

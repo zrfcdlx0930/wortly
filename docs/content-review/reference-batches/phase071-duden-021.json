@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0021",
+      "lemma": "Brot",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Brot",
+      "observedAt": "2026-10-21T23:46:25.147Z",
+      "status": "failed",
+      "toolCitation": "turn99view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn99view0 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Brot\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Milch",
+      "observedAt": "2026-10-21T23:46:25.147Z",
+      "status": "read-facts",
+      "toolCitation": "turn99view1",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 78
+        },
+        {
+          "field": "article",
+          "line": 55
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0023",
+      "lemma": "Kaffee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Kaffee",
+      "observedAt": "2026-10-21T23:46:25.147Z",
+      "status": "failed",
+      "toolCitation": "turn99view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn99view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Kaffee\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tee",
+      "observedAt": "2026-10-21T23:46:25.147Z",
+      "status": "failed",
+      "toolCitation": "turn99view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn99view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/Tee\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0025",
+      "lemma": "essen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/essen",
+      "observedAt": "2026-10-21T23:46:25.147Z",
+      "status": "read-facts",
+      "toolCitation": "turn99view4",
+      "facts": {
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 80
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

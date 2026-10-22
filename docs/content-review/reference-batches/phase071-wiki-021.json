@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web返回片段的原子事实/失败记录；不是全文、完整语言核验或来源独立性确认",
+  "records": [
+    {
+      "entryId": "wl-0025",
+      "lemma": "essen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Aessen",
+      "observedAt": "2026-10-21T23:45:03.544Z",
+      "status": "read-facts",
+      "toolCitation": "turn83view0",
+      "facts": {
+        "present.ich": ["esse"],
+        "present.du": ["isst"],
+        "present.erSieEs": ["isst"],
+        "present.wir": ["essen"],
+        "present.ihr": ["esst"],
+        "present.sieSie": ["essen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 155
+        },
+        {
+          "field": "present.du",
+          "line": 156
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 157
+        },
+        {
+          "field": "present.wir",
+          "line": 158
+        },
+        {
+          "field": "present.ihr",
+          "line": 159
+        },
+        {
+          "field": "present.sieSie",
+          "line": 160
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0021",
+      "lemma": "Brot",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Brot",
+      "observedAt": "2026-10-21T23:45:03.544Z",
+      "status": "read-facts",
+      "toolCitation": "turn83view1",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Brote"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 181
+        },
+        {
+          "field": "gender",
+          "line": 181
+        },
+        {
+          "field": "plural",
+          "line": 181
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Milch",
+      "observedAt": "2026-10-21T23:45:03.544Z",
+      "status": "read-facts",
+      "toolCitation": "turn83view2",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Milche / die Milchen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 175
+        },
+        {
+          "field": "gender",
+          "line": 175
+        },
+        {
+          "field": "plural",
+          "line": 175
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0023",
+      "lemma": "Kaffee",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Kaffee",
+      "observedAt": "2026-10-21T23:45:03.544Z",
+      "status": "read-facts",
+      "toolCitation": "turn83view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Kaffees"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 153
+        },
+        {
+          "field": "gender",
+          "line": 153
+        },
+        {
+          "field": "plural",
+          "line": 153
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Tee",
+      "observedAt": "2026-10-21T23:45:03.544Z",
+      "status": "read-facts",
+      "toolCitation": "turn83view4",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Tees"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 161
+        },
+        {
+          "field": "gender",
+          "line": 161
+        },
+        {
+          "field": "plural",
+          "line": 161
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

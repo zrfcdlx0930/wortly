@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0006",
+      "lemma": "gehen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gehen",
+      "observedAt": "2026-10-21T23:46:16.077Z",
+      "status": "read-facts",
+      "toolCitation": "turn96view0",
+      "facts": {
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 88
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0007",
+      "lemma": "gut",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gut",
+      "observedAt": "2026-10-21T23:46:16.077Z",
+      "status": "failed",
+      "toolCitation": "turn96view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn96view1 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/gut\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0008",
+      "lemma": "klein",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/klein",
+      "observedAt": "2026-10-21T23:46:16.077Z",
+      "status": "failed",
+      "toolCitation": "turn96view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn96view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/klein\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0009",
+      "lemma": "mit",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/mit_inklusive_auch_mitsamt",
+      "observedAt": "2026-10-21T23:46:16.077Z",
+      "status": "read-facts",
+      "toolCitation": "turn96view3",
+      "facts": {
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "governs",
+          "line": 212
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0010",
+      "lemma": "in",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/in_innen",
+      "observedAt": "2026-10-21T23:46:16.077Z",
+      "status": "read-facts",
+      "toolCitation": "turn96view4",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative", "accusative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 86
+        },
+        {
+          "field": "governs",
+          "line": 117
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

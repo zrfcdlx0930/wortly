@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "06",
-  "currentStage": "phase06-tts-fix",
+  "currentPhase": "07.1",
+  "currentStage": "phase071-release-prep",
   "stages": [
     {
       "id": "foundation",
@@ -579,6 +579,45 @@
         "docs/phase06/tts-fix/regression-preservation.json",
         "docs/phase06/manual-acceptance.md",
         "docs/competition/test-results/2026-10-21T13-10-25-712Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase071-release-prep",
+      "phase": "07.1",
+      "title": "80词正式发布准备与外部核对",
+      "module": "词库质量检查及语言来源证据",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/domain/lexicon/",
+        "src/content/lexicon/candidates.json",
+        "src/domain/learning/questions.test.ts",
+        "scripts/validate-lexicon.mjs",
+        "scripts/generate-review-register.mjs",
+        "scripts/lexicon-review.mjs",
+        "scripts/audit-lexicon.mjs",
+        "tests/",
+        "e2e/",
+        "docs/",
+        "README.md",
+        "PRODUCT.md",
+        "package.json",
+        "scripts/extract-reference-observations.mjs",
+        "vite.config.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase071-release-prep/original-prompt.txt",
+        "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-21T23-42-20-177Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-21T23-48-38-442Z-unit.json",
+        "docs/competition/test-results/2026-10-21T23-51-59-595Z-unit.json",
+        "docs/competition/test-results/2026-10-21T23-53-51-164Z-typecheck.json",
+        "docs/competition/test-results/2026-10-21T23-55-07-525Z-typecheck.json",
+        "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+        "docs/competition/test-results/2026-10-21T23-58-16-766Z-lint.json",
+        "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

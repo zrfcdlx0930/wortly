@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web返回片段的原子事实/失败记录；不是全文、完整语言核验或来源独立性确认",
+  "records": [
+    {
+      "entryId": "wl-0006",
+      "lemma": "gehen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion%3Agehen",
+      "observedAt": "2026-10-21T23:44:54.786Z",
+      "status": "read-facts",
+      "toolCitation": "turn80view0",
+      "facts": {
+        "present.ich": ["gehe"],
+        "present.du": ["gehst"],
+        "present.erSieEs": ["geht"],
+        "present.wir": ["gehen"],
+        "present.ihr": ["geht"],
+        "present.sieSie": ["gehen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 153
+        },
+        {
+          "field": "present.du",
+          "line": 154
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 155
+        },
+        {
+          "field": "present.wir",
+          "line": 156
+        },
+        {
+          "field": "present.ihr",
+          "line": 157
+        },
+        {
+          "field": "present.sieSie",
+          "line": 158
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0007",
+      "lemma": "gut",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/gut",
+      "observedAt": "2026-10-21T23:44:54.786Z",
+      "status": "read-facts",
+      "toolCitation": "turn80view1",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 176
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0008",
+      "lemma": "klein",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/klein",
+      "observedAt": "2026-10-21T23:44:54.786Z",
+      "status": "read-facts",
+      "toolCitation": "turn80view2",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 451
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0009",
+      "lemma": "mit",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/mit",
+      "observedAt": "2026-10-21T23:44:54.786Z",
+      "status": "read-facts",
+      "toolCitation": "turn80view3",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 171
+        },
+        {
+          "field": "governs",
+          "line": 187
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0010",
+      "lemma": "in",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/in",
+      "observedAt": "2026-10-21T23:44:54.786Z",
+      "status": "read-facts",
+      "toolCitation": "turn80view4",
+      "facts": {
+        "partOfSpeechLabel": "Präposition"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 499
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

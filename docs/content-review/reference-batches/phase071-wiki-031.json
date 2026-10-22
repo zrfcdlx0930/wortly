@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0031",
+      "lemma": "Kind",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Kind",
+      "observedAt": "2026-10-21T23:45:20.710Z",
+      "status": "read-facts",
+      "toolCitation": "turn85view0",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Kinder"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 169
+        },
+        {
+          "field": "gender",
+          "line": 169
+        },
+        {
+          "field": "plural",
+          "line": 169
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0032",
+      "lemma": "Bruder",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bruder",
+      "observedAt": "2026-10-21T23:45:20.710Z",
+      "status": "read-facts",
+      "toolCitation": "turn85view1",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Brüder"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 169
+        },
+        {
+          "field": "gender",
+          "line": 169
+        },
+        {
+          "field": "plural",
+          "line": 169
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0033",
+      "lemma": "Schwester",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Schwester",
+      "observedAt": "2026-10-21T23:45:20.710Z",
+      "status": "read-facts",
+      "toolCitation": "turn85view2",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Schwestern"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 158
+        },
+        {
+          "field": "gender",
+          "line": 158
+        },
+        {
+          "field": "plural",
+          "line": 158
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0034",
+      "lemma": "Freund",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Freund",
+      "observedAt": "2026-10-21T23:45:20.710Z",
+      "status": "read-facts",
+      "toolCitation": "turn85view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Freunde"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 167
+        },
+        {
+          "field": "gender",
+          "line": 167
+        },
+        {
+          "field": "plural",
+          "line": 167
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0035",
+      "lemma": "Freundin",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Freundin",
+      "observedAt": "2026-10-21T23:45:20.710Z",
+      "status": "read-facts",
+      "toolCitation": "turn85view4",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Freundinnen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 142
+        },
+        {
+          "field": "gender",
+          "line": 142
+        },
+        {
+          "field": "plural",
+          "line": 142
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

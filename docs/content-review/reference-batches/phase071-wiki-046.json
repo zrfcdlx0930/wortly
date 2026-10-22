@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0046",
+      "lemma": "Küche",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/K%C3%BCche",
+      "observedAt": "2026-10-21T23:45:29.428Z",
+      "status": "read-facts",
+      "toolCitation": "turn88view0",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Küchen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 149
+        },
+        {
+          "field": "gender",
+          "line": 149
+        },
+        {
+          "field": "plural",
+          "line": 149
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0047",
+      "lemma": "Bahnhof",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bahnhof",
+      "observedAt": "2026-10-21T23:45:29.428Z",
+      "status": "read-facts",
+      "toolCitation": "turn88view1",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Bahnhöfe"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 146
+        },
+        {
+          "field": "gender",
+          "line": 146
+        },
+        {
+          "field": "plural",
+          "line": 146
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0048",
+      "lemma": "Bus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bus",
+      "observedAt": "2026-10-21T23:45:29.428Z",
+      "status": "read-facts",
+      "toolCitation": "turn88view2",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Busse"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 155
+        },
+        {
+          "field": "gender",
+          "line": 155
+        },
+        {
+          "field": "plural",
+          "line": 155
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0049",
+      "lemma": "Zug",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Zug",
+      "observedAt": "2026-10-21T23:45:29.428Z",
+      "status": "read-facts",
+      "toolCitation": "turn88view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Züge"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 151
+        },
+        {
+          "field": "gender",
+          "line": 151
+        },
+        {
+          "field": "plural",
+          "line": 151
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0050",
+      "lemma": "Straße",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Stra%C3%9Fe",
+      "observedAt": "2026-10-21T23:45:29.428Z",
+      "status": "read-facts",
+      "toolCitation": "turn88view4",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Straßen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 155
+        },
+        {
+          "field": "gender",
+          "line": 155
+        },
+        {
+          "field": "plural",
+          "line": 155
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

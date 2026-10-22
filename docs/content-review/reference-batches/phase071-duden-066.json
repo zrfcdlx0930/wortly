@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.1",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "官方Web原子词形/失败记录，不是全文或人工审核",
+  "records": [
+    {
+      "entryId": "wl-0066",
+      "lemma": "kaufen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/kaufen",
+      "observedAt": "2026-10-21T23:46:51.550Z",
+      "status": "read-facts",
+      "toolCitation": "turn108view0",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0067",
+      "lemma": "brauchen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/brauchen",
+      "observedAt": "2026-10-21T23:46:51.550Z",
+      "status": "read-facts",
+      "toolCitation": "turn108view1",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0068",
+      "lemma": "schreiben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/schreiben",
+      "observedAt": "2026-10-21T23:46:51.550Z",
+      "status": "failed",
+      "toolCitation": "turn108view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn108view2 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/schreiben\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0069",
+      "lemma": "lesen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/lesen",
+      "observedAt": "2026-10-21T23:46:51.550Z",
+      "status": "failed",
+      "toolCitation": "turn108view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn108view3 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/lesen\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0070",
+      "lemma": "fragen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/fragen",
+      "observedAt": "2026-10-21T23:46:51.550Z",
+      "status": "read-facts",
+      "toolCitation": "turn108view4",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 86
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

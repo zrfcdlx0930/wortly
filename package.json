@@ -16,6 +16,7 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "lexicon:validate": "node scripts/validate-lexicon.mjs",
+    "lexicon:audit": "node scripts/audit-lexicon.mjs",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "check": "npm run typecheck && npm run lint && npm run format:check && npm test",
