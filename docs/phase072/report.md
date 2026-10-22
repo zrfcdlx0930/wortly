@@ -33,6 +33,8 @@
 
 实际输出、最后结果见[测试报告](test-results.md)。[首轮失败证据](first-pass-failures/)和[记录页失败证据](second-pass-failures/)保留；原始断言文本另存txt以免格式化修改其内容。完整失败/成功日志在比赛归档中。没有声称自动无障碍扫描等于所有辅助设备均已验收。
 
+失败目录使用便于工具处理的ASCII归档名，原路径和未变的字节哈希见[路径映射](failure-path-mapping.json)。应用源码与测试哈希不受目录规范影响。本地功能提交为db5f502（朗读）与94d9ee5（视觉/动效及浏览器验证）；最终纯文档检查点的哈希由Git历史保存，避免自引用循环。
+
 复现本轮生产构建与截图测试（PowerShell，先按README安装依赖及Chromium）：
 
 ```powershell

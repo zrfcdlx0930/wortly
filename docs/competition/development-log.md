@@ -136,7 +136,7 @@
 - [实际工作摘要](prompt-history/phase072-ui-polish/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-ui-polish/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：db5f502。
+- 已关联提交：db5f502、94d9ee5。
 
 ## 本地归档事件
 
@@ -403,3 +403,4 @@
 - 2026-10-22T05:20:55.038Z · test_recorded · phase072-ui-polish
 - 2026-10-22T05:22:11.001Z · visible_messages_captured · phase072-ui-polish
 - 2026-10-22T05:22:53.224Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:25:51.806Z · git_commit · phase072-ui-polish · 94d9ee53e08464b7fcd5fb8c27864576d96cbf7b

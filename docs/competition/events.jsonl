@@ -261,3 +261,4 @@
 {"recordedAt":"2026-10-22T05:20:55.038Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"e2e","exitCode":0}
 {"recordedAt":"2026-10-22T05:22:11.001Z","type":"visible_messages_captured","stageId":"phase072-ui-polish"}
 {"recordedAt":"2026-10-22T05:22:53.224Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-22T05:25:51.806Z","type":"git_commit","hash":"94d9ee53e08464b7fcd5fb8c27864576d96cbf7b","stageId":"phase072-ui-polish"}
