@@ -1,0 +1,2454 @@
+{
+  "schemaVersion": 1,
+  "stageId": "phase071-release-prep",
+  "capturedAt": "2026-10-22T04:58:51.794Z",
+  "contentHead": "e3aa3406331ae3901af585843787816b13d9f948",
+  "evidenceFiles": [
+    {
+      "file": "docs/competition/acceptance.md",
+      "sha256": "1efa8a20f2d44e9287091dc50bb801cde38a9926034d2297d46d45ebaa2b76ab",
+      "gitBlobOid": "aa92b66972dbc0feac1121921d1a3ce90fb9c6c1"
+    },
+    {
+      "file": "docs/competition/conversation-export-status.md",
+      "sha256": "632ea0959d90470f11b7e32154e202f6a9e75ba5eed4230d99d588f4e29d35e6",
+      "gitBlobOid": "bc8246c5c07e34c15819c931f21f62cfda740add"
+    },
+    {
+      "file": "docs/competition/delivery-checklist.md",
+      "sha256": "c5ae20dd3cd43fb105913ed826328368180cd25b141daa1ff2d8b4a5eacf73dc",
+      "gitBlobOid": "2c8956a7034516567c702e0b6271d1d89d1a722c"
+    },
+    {
+      "file": "docs/competition/development-log.md",
+      "sha256": "bc4a03898cb7872f1588ecf809b49c18e3006b7bf6f20c99fbce0e44a6fa6aa2",
+      "gitBlobOid": "2cf182206c65ca981931092f72d63cd815c7e0a6"
+    },
+    {
+      "file": "docs/competition/events.jsonl",
+      "sha256": "638c5839e307e17d685445ee59d617b2256744e58e1c27d4e688b49f0982def8",
+      "gitBlobOid": "28a2f5dde0d1af22d93fb3c334354fe92e4bc818"
+    },
+    {
+      "file": "docs/competition/evidence-index.md",
+      "sha256": "946f4efc4c114de8a079f50677d27e706c92c662e08430194f61aee5fe7e1978",
+      "gitBlobOid": "321dfed36be18e38221e496ab1fb1d3c48fd626d"
+    },
+    {
+      "file": "docs/competition/git-milestones.md",
+      "sha256": "ea8296d11a86d32c1dc3a164235b9062f30431653167cbef005f1d293ddf87b4",
+      "gitBlobOid": "85e704bfd729b660e15bc4de61b6f11076e46278"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.integrity.json",
+      "sha256": "959f62d2761e8121921787e0430fde2a8d9bbf88dd0c236f7413d2e11b329cff",
+      "gitBlobOid": "6767565c9e8219364164256d448ca9dd22aff49f"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.txt",
+      "sha256": "3e59f06c0ef8ff3c60084234dd9b2e8c8c8f7225117881fb521cd430b3d993a4",
+      "gitBlobOid": "3b4c0ad20e7fcacdb83978a75f383c49ee5a41b4"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/integrity.json",
+      "sha256": "353e56f72db5708039321fc9735c2017b230884875824416a20ff75c294b0335",
+      "gitBlobOid": "9d853d22469c829157bb5689a126af0c9dad7db7"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/original-prompt.txt",
+      "sha256": "d6bcbda63a7c0dcec2ee039e0f8aa6a654cf2b92020e981446e128b72332569b",
+      "gitBlobOid": "bcac14c83d5348d057a299d7d2aaf53571367f4a"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/source.json",
+      "sha256": "215dfcd99433f63eb96843fddcdd7275603870320f4a9801dd4cc1339b28e9c1",
+      "gitBlobOid": "fa1029649ca1e2c4c7b5d32f6ab6cea080878bee"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/visible-messages-2026-10-18T13-36-31-334Z.json",
+      "sha256": "85b6475a62892492ffe0f8b82b36d58d57fb9e535ecd689e1e5e66f728b5ca54",
+      "gitBlobOid": "72898d6001c4baf80d284ee03a9429ce5c0214cd"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/visible-messages-2026-10-18T13-36-31-334Z.md",
+      "sha256": "8cad28901aeede30ef41783351b629ab1112965a0ffbdc1eab073b7ca8bca0b3",
+      "gitBlobOid": "1e3d423aad76ac76f9114378548de1aa029d3e3c"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/visible-messages.json",
+      "sha256": "e5e3181d72d0b89f270c924586116425acde6aa3a31b86026dcb47a1ea565c58",
+      "gitBlobOid": "7ceb3919dcde902a1f82a5d6fa8a2a505585933f"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/visible-messages.md",
+      "sha256": "e4897bceddf4e7a864a1eebddc7674e1faf52b2afb68e6d5fa327f008a20c1a2",
+      "gitBlobOid": "af0931b7a4740d19b66773b49ab1f784b9bf6868"
+    },
+    {
+      "file": "docs/competition/prompt-history/evidence-workflow/work-summary.md",
+      "sha256": "9ac310f033961b6c336ea0b59524b404c9001f2ac70189ceecd9c57f77762849",
+      "gitBlobOid": "ff5c9b528384e45a4a0112870f33e3dcbec79e2d"
+    },
+    {
+      "file": "docs/competition/prompt-history/foundation/integrity.json",
+      "sha256": "04f3bf3863a06249d3971fd2a45dcf1f004621a443ab673ec2360c24f2913f63",
+      "gitBlobOid": "80f7013f06584dc5044a28b08c3ff6e3a45e1133"
+    },
+    {
+      "file": "docs/competition/prompt-history/foundation/original-prompt.txt",
+      "sha256": "a279a074c0afd7b4356d71ff6d34ad1834d715f8cda3463a2d3be203ba5462c7",
+      "gitBlobOid": "daa7b0da2c0e718c8376846bb25a0c28fbd9be80"
+    },
+    {
+      "file": "docs/competition/prompt-history/foundation/source.json",
+      "sha256": "863851b656a88ce27d3a2efdd96f4b4c8ef3388f30bb04765c2ebeb8da4d6c6b",
+      "gitBlobOid": "4591ae57f6a59be928080a94f0af4b4fc3d0aa0d"
+    },
+    {
+      "file": "docs/competition/prompt-history/foundation/visible-messages.json",
+      "sha256": "25f763ba7b5d538660e9b8aa5014824895ae1e6b793f1a0cfaf95ac757d53cbe",
+      "gitBlobOid": "79ef2a004ae5a9f1d792ad292747cd1daed5ecf3"
+    },
+    {
+      "file": "docs/competition/prompt-history/foundation/visible-messages.md",
+      "sha256": "684aa707c220369e36e3f8ca5414fc62395ce0872fc48ec64ebb26c6b38cf29c",
+      "gitBlobOid": "6792943951d3ac9b2cfb118376fb77c179a7872a"
+    },
+    {
+      "file": "docs/competition/prompt-history/foundation/work-summary.md",
+      "sha256": "74881aa0b7b8e0fa6d763567ccae599682e2ef70d807e87fe9d0ecbfa3924f92",
+      "gitBlobOid": "0d2dac56ccdc87b404cf81dc3c384c17e53befe8"
+    },
+    {
+      "file": "docs/competition/prompt-history/install-fix/integrity.json",
+      "sha256": "77a6d6f0353423611194479c7fd74567a47cc400b14d53666d5579f303c2f6d0",
+      "gitBlobOid": "9ec852f8d4fdf7f3b90505c98d27f9af16a1acf4"
+    },
+    {
+      "file": "docs/competition/prompt-history/install-fix/original-prompt.txt",
+      "sha256": "28624ef9f06e213affa34ebdbe09104ec1054bfa0a5c0d84a855eec5fb1dc188",
+      "gitBlobOid": "77aabf032caf53373e307c745007b6327b2d841f"
+    },
+    {
+      "file": "docs/competition/prompt-history/install-fix/source.json",
+      "sha256": "3f3b65914028101f990e792505c33022d69c8b492c5484f6b599999c8c9e1e78",
+      "gitBlobOid": "5fcc10e98e85e33391f7807f49491760b7a575c7"
+    },
+    {
+      "file": "docs/competition/prompt-history/install-fix/visible-messages.json",
+      "sha256": "211a3a26e0c09d0e1de17e7f87d732355873ce17bb782c42c2a1ce4dd01aea6c",
+      "gitBlobOid": "3d8c44ce196b34dc4b5c5a96e1b5b223f453a4a9"
+    },
+    {
+      "file": "docs/competition/prompt-history/install-fix/visible-messages.md",
+      "sha256": "718f09af9aa906caa1d613a80d61ae716960c86427c23b5cb4d7c4617918e026",
+      "gitBlobOid": "a3313661fa366182c63f5ee7534963a455fa43c0"
+    },
+    {
+      "file": "docs/competition/prompt-history/install-fix/work-summary.md",
+      "sha256": "9b9056a8668f2e348dc88d3fe3f98d5c8b572da2e6853b631d5e7d04c57e63c4",
+      "gitBlobOid": "a65371c8544d6e2999386498f85b1f7b517bec24"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/follow-up-2026-10-19T05-28-05-348Z.integrity.json",
+      "sha256": "bdb72dbde49b291139b1dec3f89c19d3d4f5dc094e85251f9650d54c0f3db563",
+      "gitBlobOid": "5e0e306092a1c144240b396ec4f46bd3e1ab8df5"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/follow-up-2026-10-19T05-28-05-348Z.txt",
+      "sha256": "790ce365c093c6985803e513abf11eb5c5a24ed1164a5eab7e78c80f94642969",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/integrity.json",
+      "sha256": "01e5b9f7604da5c6566c6186c6d696ea93f7ae9d62287015b7d19954ad29945f",
+      "gitBlobOid": "9e2050c2baa5732564eb9b69d78c35a8198ae26b"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/original-prompt.txt",
+      "sha256": "9614523152f9576da72033b517caedd3cbc41ec0b1538e3830aace655db35791",
+      "gitBlobOid": "83187c9f9e17c711cee7761170eb711f7e725a7b"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/source.json",
+      "sha256": "eccff0f216e896d8e375979f1580e5ae63563b8d30c2bbaceb75c2290064d607",
+      "gitBlobOid": "bee06ce6eb53a4f98b014980ced7bfe1a194979f"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.json",
+      "sha256": "5360fcfa22ba1e03665ec3b60d4a792ba0388fbc554df692738a00bf7321b574",
+      "gitBlobOid": "8f56a4b7919e5c895016a61f0ab2d34195143a2e"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/visible-messages-2026-10-19T05-55-41-836Z.md",
+      "sha256": "410b81b3c885c3c9276b77965d79d1b0a2cc3b66e9114461e7a8d03c8bcf7290",
+      "gitBlobOid": "cecb9f2bdc4a0b643691cfe744d4b245b1248f75"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-closeout/work-summary.md",
+      "sha256": "4f7bf81de4226ac6ed8d86881478d4cdfe94d6ffe34d5c2e556f5a58c5156ea2",
+      "gitBlobOid": "439db48a636143736eee06b49ffef432a90352ea"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-human-review/integrity.json",
+      "sha256": "eecf881df93ae34ab6224c3352df0db2b5fe346686ac09ec6a4b305c6bc5e440",
+      "gitBlobOid": "c8a05df24737a9ac70b5a4e9f70a524819e87cdd"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-human-review/original-prompt.txt",
+      "sha256": "1b21e5ac5c54d55a5378ef16fcc2a52db236d2e94b0adda86de56beaa2e09f3d",
+      "gitBlobOid": "6d2b425940f72f26555ce03c182056996648aae8"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-human-review/source.json",
+      "sha256": "fa7085fc00211f457db4215d14ebd507212cee6e275947b261a6f23896a498e0",
+      "gitBlobOid": "9bd740728ea8bc062d26cd274a1a6e20b5089d85"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.json",
+      "sha256": "c2ab44bf6e86ff5737389bd0cbe104acfe0a8e6acd3ae3e254b7b5d7185af0ed",
+      "gitBlobOid": "8f0ee86d0ecbe7d75643a3aef0c0979262e8de43"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-human-review/visible-messages-2026-10-19T04-38-33-190Z.md",
+      "sha256": "c1558f1f049e0ab7e5b297eeba42d594c874cd369171c83a75b4367a1dbe293c",
+      "gitBlobOid": "96a426dfc707f7c038f028012cde1abc93307f40"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-human-review/work-summary.md",
+      "sha256": "77a7b6d7948adf754d64c4f00abdfaf1b5ec8175a901a95ce3c5f7b911ee45c0",
+      "gitBlobOid": "165959bf9e237f75265157b75543feb950484399"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/follow-up-2026-10-19T00-25-26-506Z.integrity.json",
+      "sha256": "84118d3e98374f044bf483046c43f7dc09d232be855842e9fa9260cc71c09d31",
+      "gitBlobOid": "ee314335310b3960cd1472ee3a3ef2ecff58e65d"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/follow-up-2026-10-19T00-25-26-506Z.txt",
+      "sha256": "790ce365c093c6985803e513abf11eb5c5a24ed1164a5eab7e78c80f94642969",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/integrity.json",
+      "sha256": "d823eb34f34bc035b4eba7e3392d863d6c5df4ec0a220395bd81f93ed56d9ee0",
+      "gitBlobOid": "4940d358bb168189f7d886e3f032f953892d2197"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/original-prompt.txt",
+      "sha256": "2c7f67c5593b3aa5eaa2482e90588b62caaac5279833763502f60d5490c98f47",
+      "gitBlobOid": "aaeebcee38521109dfc33bcb4a015686ac2c35cd"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/source.json",
+      "sha256": "3168e77c967e76e55a3896d12c6eaa00f98f4e20f7660557feb6b0782111ebd2",
+      "gitBlobOid": "ff90ba80f5dd0c95d8ead709c1cd44690e49ec87"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.json",
+      "sha256": "7fb3308ab4762b7938d90dc63e186748663cc916911f43c672ecd6b9a980e1de",
+      "gitBlobOid": "53e64a9392693f83e7fb37f9a68cdae6a1a95ec4"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-44-08-107Z.md",
+      "sha256": "836d3c8bdc4547875525bb82782e6c62be8136f4a008f87686a19d925647b01d",
+      "gitBlobOid": "2ed15852139caf7460a59dbcd2842f3360e29cc0"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-58-00-703Z.json",
+      "sha256": "789b91ef627134cb04b65c0f9139cd7e330ef6e0ca964cf85b887bffb99d8aa7",
+      "gitBlobOid": "c73b596b986f7c86d7c6b8185c3ba6b4f3acec30"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/visible-messages-2026-10-19T00-58-00-703Z.md",
+      "sha256": "9e22040804ad07361f55a515457916ab1c2d372e13ceaf9b3146dcc4fd4735c6",
+      "gitBlobOid": "08f27c79cc8883458bb602013747d50465e1ef41"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase02-lexicon/work-summary.md",
+      "sha256": "0bbd08ad575e9414fb0089f73563f5e39ce505cd7ff9e0e765afea62f07d25e6",
+      "gitBlobOid": "ae1b6ad73a01bf20a00e4cf557b9460fe67cb64c"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/consistency-check.json",
+      "sha256": "b07c69e717bc343c18e8aef99d1e9111f028f0a3c416bbe5ea0eccd0a0f7d4d8",
+      "gitBlobOid": "bc7d3f2f8be637b10a99733ba088bf8c3b436686"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/integrity.json",
+      "sha256": "9450e735bad76ce9567028921147cf814e73d5f9313e4d6f35b14e6e0b88b203",
+      "gitBlobOid": "b973dbc6a99a899a40a64ddab807e722e7328d02"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/original-prompt.txt",
+      "sha256": "5c86d7939f89ce9db04d1eef7f5dbfaf2f2a467c8ace939b7f5fbe480787c822",
+      "gitBlobOid": "f63ba3b91d17548c49db1a2bf401b29161f1acc7"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/source.json",
+      "sha256": "ff673ebba855d94fcc55e09eccdfc3d391d159c346a54bd9afd5c12e26dd6f8e",
+      "gitBlobOid": "fa20f3be5726649efcfa02b56421b6f2773a4333"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/visible-messages-2026-10-19T12-38-38-795Z.json",
+      "sha256": "0bd6123f8468229ea324fdf909a40388882e804d6d47f1301879b1c09dcfaad0",
+      "gitBlobOid": "a9266c7ba422e5d238ff46f3e87a4b843bf48155"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/visible-messages-2026-10-19T12-38-38-795Z.md",
+      "sha256": "f157d4d0ee3dc0f220521433e14a2f4738fc5fbe5e79dadbc2b3c9cadbe6588d",
+      "gitBlobOid": "d3cc66ea7e6b17566eb2b8bd989f354bb8d5831c"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-acceptance-review-checklist/work-summary.md",
+      "sha256": "9bd309bad5a2f15e44ab3bfc510941982467d145813eaa94b81c36dce6cd5579",
+      "gitBlobOid": "b6ec76e14725d73d7dcee7a69ad7c2d06a42f46a"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/follow-up-2026-10-19T10-47-49-279Z.integrity.json",
+      "sha256": "520e881576802c1c48819dda1e4eb25a760d0d8bfbcc2526610b8ab6a540d196",
+      "gitBlobOid": "4f27b0c849deb52f05563102623c110cce19f700"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/follow-up-2026-10-19T10-47-49-279Z.txt",
+      "sha256": "790ce365c093c6985803e513abf11eb5c5a24ed1164a5eab7e78c80f94642969",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/integrity.json",
+      "sha256": "1dbce532cd0cd198c16cdbe4ef9f2a8a020e20b0a30e4c412a9f9db244953693",
+      "gitBlobOid": "469431f5e8c48c52f742d91b0e7f992569a11ace"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/original-prompt.txt",
+      "sha256": "b529c3c112d77126832599c229f230ecedf40f183a716b68de1b1fc704c1c444",
+      "gitBlobOid": "ca17bd3009bdc03c0621e2efe8efadb483a4598d"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/source.json",
+      "sha256": "d5e132167878306cfc8df6e09e6558a6b1ec9a8ed4d7034a99804a410f8f578c",
+      "gitBlobOid": "a196c78f7143322b86569f7bc3d679a42594515b"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.json",
+      "sha256": "7961d83315aec6deaee38a78d4590d5ff09a30b4109027ea17c366bf9f6d31eb",
+      "gitBlobOid": "f50b950124923261d99456c7589e93efed4738e4"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.md",
+      "sha256": "87aedbe23f0e0da58e2a733c3d1fbee7585de2da6ccfb007abeaf15aa58066f4",
+      "gitBlobOid": "cadd12313c62471ef9edfdb71821fb2876e5df2d"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-learning/work-summary.md",
+      "sha256": "0aafaaffb59865e3a627617f7d6bacf7bb1a1781e5720ed9431da994e86f2365",
+      "gitBlobOid": "9420e5831f1c715fad9cc101eb0544e50c2b4c40"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-release-register/integrity.json",
+      "sha256": "173ddce655f0d1287141a8786eeefeeaedc0df0be043f8eac7493867f15283fd",
+      "gitBlobOid": "d12092bc5ad158e35062b6fa0380506be5a1cf99"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-release-register/original-prompt.txt",
+      "sha256": "b529c3c112d77126832599c229f230ecedf40f183a716b68de1b1fc704c1c444",
+      "gitBlobOid": "ca17bd3009bdc03c0621e2efe8efadb483a4598d"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-release-register/source.json",
+      "sha256": "beece8f25ce965918a2fb4262fd343b39f6a70304e4bf8d765f839e7de54e7dc",
+      "gitBlobOid": "cf8321ea42cef0aa6fae30ba195c07720f53ed53"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase03-release-register/work-summary.md",
+      "sha256": "0f266b4f0b94fbed6239f6e1b85f5a2f2ac5fa0983224ff0b8c6fe63fdb699d4",
+      "gitBlobOid": "1cbebbb6e336330d18cc73ac8fc4947cd8a872b1"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/follow-up-2026-10-19T23-40-48-337Z.integrity.json",
+      "sha256": "5ca1b5ef6388fccae3777951ad15bc2b00a307a8939afccf49f367a8c0b22464",
+      "gitBlobOid": "b66f2891956741c46611236008612147b332014b"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/follow-up-2026-10-19T23-40-48-337Z.txt",
+      "sha256": "790ce365c093c6985803e513abf11eb5c5a24ed1164a5eab7e78c80f94642969",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/integrity.json",
+      "sha256": "93704315bbe003c47a42f527ab1773cf1fa9805e2a61034cd0ec09ac351c5371",
+      "gitBlobOid": "1f858144d4b5d2142b05ac486e1093c0b54a968f"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/original-prompt.txt",
+      "sha256": "dcc0ca6cd22b9a6cc2651f14400d4e33caf57ee728ee3703dea4c4ae94f191c8",
+      "gitBlobOid": "e4d00b7c8249fdb6cf7709f1e7b82c42716d48cf"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/source.json",
+      "sha256": "f151f7b49d27b0c3e6b695e17ba7ddf7095a619d6438e754adde4e7cc51f72a8",
+      "gitBlobOid": "5e1f6e3e2c4ebb9e67928cc437755c3a0dac6ed6"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/visible-messages-2026-10-19T15-51-00-704Z.json",
+      "sha256": "865fc40237e9f9aac34579a7e954725e2d8432ab35057dc5d13d5920946cb99c",
+      "gitBlobOid": "482e4cd23f0e658f5a6659137fb2fc6d790e1c7d"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/visible-messages-2026-10-19T15-51-00-704Z.md",
+      "sha256": "d8da397281d1bf1fc987eb5dfec732657a252399e19382e23a9e05b80ff10e5c",
+      "gitBlobOid": "f6479f83464c8533c643a90499296034b21ca788"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase035-experience/work-summary.md",
+      "sha256": "26b74db1f2bc7c39f3c15254205c880c9c083c2902b754a798bf9ac8e68cb7cf",
+      "gitBlobOid": "b43fb999845491cea76576d45fc851e2f54b39f8"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/follow-up-2026-10-20T05-09-26-329Z.integrity.json",
+      "sha256": "ab52643bcd3eca0c5ca6b8cce317c1497f7f87961b83906e91a92750d4a74ff3",
+      "gitBlobOid": "ca430a0e55cb054e4e5af6508300d30e54728548"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/follow-up-2026-10-20T05-09-26-329Z.txt",
+      "sha256": "28bf9b1eebdd32bc68dc52e93bde2ad716e47b145a8c032086be087a8febec30",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/integrity.json",
+      "sha256": "8f474153130554635577c97b2ebefa4555d7db07bab10952897f1caed260c8bf",
+      "gitBlobOid": "77fda2ca9f2c8d56927c30a266971fd15d583dd2"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/original-prompt.txt",
+      "sha256": "5d5b1b4f8e19fdc3eeb3f805ba2511dbad6ff505d6271e04d7675dc778f8d142",
+      "gitBlobOid": "5b92295d60d1205a0197713209f665552fa05c94"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/source.json",
+      "sha256": "49e7223afd706a4e3c0e33f7722eef2da35be6e642a2a1c046b41ea51ba62529",
+      "gitBlobOid": "fd725094a764555f5d1b1ac740174bef53105ed4"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/visible-messages-2026-10-20T00-23-57-831Z.json",
+      "sha256": "b6548408ec88b5c4b1d140408b4ba39df1832d430ec251070ef477623282b193",
+      "gitBlobOid": "83a33b419d2366dd7a7a4a447dd067d76e2c7562"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/visible-messages-2026-10-20T00-23-57-831Z.md",
+      "sha256": "953ad08c52d52f92b1088e58002bf4dd1ee43f99789d2e135d9f6fc34210e53f",
+      "gitBlobOid": "6fea1f384a7394e95c03d69d09a8cfc610311734"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase04-fsrs/work-summary.md",
+      "sha256": "5a4ff9423854e3eab38cf455033525a2c896e5750fcf1461e3f43f5bda0e8f48",
+      "gitBlobOid": "9efdf0f5f8dc29f8a023edb639026f4aa88e16a5"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/follow-up-2026-10-20T15-05-21-963Z.integrity.json",
+      "sha256": "b7e2139176be8e0c59600fe16f80099ab78656cc3741506111e556e52bede487",
+      "gitBlobOid": "7383f0b46c1ec9dfbe7b8c3e0ac6870d90c0bce1"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/follow-up-2026-10-20T15-05-21-963Z.txt",
+      "sha256": "28bf9b1eebdd32bc68dc52e93bde2ad716e47b145a8c032086be087a8febec30",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/integrity.json",
+      "sha256": "e41258e2f323e59eb8808d4bbc738d3b384edd0b1bdae5b36b3bd30bc73ea7c1",
+      "gitBlobOid": "b9ce154d60290a2d0acf31f7905866b835e1bf73"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/original-prompt.txt",
+      "sha256": "d103e7f76c4031869d0e786bb7865dfb882756b44ba1002fb3ad3992a508927d",
+      "gitBlobOid": "9bff23b8269cadabfbd9162646bc80b15c2584a8"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/visible-messages-2026-10-20T05-22-58-372Z.json",
+      "sha256": "1229bc7680d63e6c220eb2df40c58ddf2b1ed353c57cbd0e637e002c83db8b9d",
+      "gitBlobOid": "343855e3cf9331532116a216634805ae5bd4888a"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/visible-messages-2026-10-20T05-22-58-372Z.md",
+      "sha256": "a1692445bf765f801a28c4f16a326e9344a5c41740153d79e136e391d74f81db",
+      "gitBlobOid": "2ca65c36419722b54786736403ade0284e7b5be5"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase05-lexicon/work-summary.md",
+      "sha256": "383038d5c93a7b87c5eda38e43cefa3b46baad01e1fcde1f6f9f99f9910d2dfc",
+      "gitBlobOid": "f45e1be23af90b1a4cc9e953947f5be87c8bab13"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/follow-up-2026-10-21T07-13-44-525Z.integrity.json",
+      "sha256": "993b7ff23f3135e601e105d08695d2e61caf41a9f9d3b8743d7c7b7cf487cb7d",
+      "gitBlobOid": "58946ed0197fd7de9816626063e636818c0725d9"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/follow-up-2026-10-21T07-13-44-525Z.txt",
+      "sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
+      "gitBlobOid": "6d6a5fefe0370ed88aa362534bba62066c854027"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/integrity.json",
+      "sha256": "3710eb2cdd9ca8aa5188b062cf8353bf202bba6876ae059037e57cabe7b718c7",
+      "gitBlobOid": "5fcf6bd3d310c7edba54cc09994be91519f5cb64"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/original-prompt.txt",
+      "sha256": "259db0077a7c026c08737762ed1fc4319214dbafac62ecac0af3186387020d4c",
+      "gitBlobOid": "e10931345712e49b32ac4d43b0bda52e97d4d55d"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/visible-messages-2026-10-21T02-16-01-425Z.json",
+      "sha256": "3c56ded016b02b7e57d2311cb5768d2053f6f6a43e836909e200a521cb6947a5",
+      "gitBlobOid": "87dd0fd1e740d6f6ff87958afc61982117ab8904"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/visible-messages-2026-10-21T02-16-01-425Z.md",
+      "sha256": "194eec06c53e5cbd27928e42ecb30acd7296c1c4fe5efa84db3d1f97587e5b28",
+      "gitBlobOid": "b3f571c31844b570fbd38e231207ff8aa38a7319"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-integration/work-summary.md",
+      "sha256": "eb40720d3584d7bb946b24fa0da301df58d6660d9cea0b8ccf4dc5484f787cd6",
+      "gitBlobOid": "2fadad2d3c534b4c22b77b43e58d7a7a8f698347"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-tts-fix/integrity.json",
+      "sha256": "f6353771379a1d1acc2e450802ab9351f2442501af7d4cc55ae081a3bda91d04",
+      "gitBlobOid": "a540ca74e8536483362b2f34f04d03b3f70aeff7"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-tts-fix/original-prompt.txt",
+      "sha256": "8944326e2b63dad267d079ea17a6dbe4232bb6c642fc0a47e7792885d58cad48",
+      "gitBlobOid": "350f54b755924444f8739f7a765e6e7ef6a8a1ca"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-tts-fix/visible-messages-2026-10-21T12-51-19-715Z.json",
+      "sha256": "15e80ef8aec49f9c7b9f37be40039ac031489a42e6b2326b8916d5d3c168f74d",
+      "gitBlobOid": "7d0c9842f949c1bf8f324dc926e7f2aea2d646fa"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-tts-fix/visible-messages-2026-10-21T12-51-19-715Z.md",
+      "sha256": "f4e99f7a14a2e7e72e83788870eb30ff8da06c3ac65697ce71d7db3e3ba4248a",
+      "gitBlobOid": "85d0f7426368cc177d9482c3bb2eb6891044ed99"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase06-tts-fix/work-summary.md",
+      "sha256": "7cadd73f9aa64c97c24f5a3eb72742e68bc6981dfcd522e1ad8babd77fe07f26",
+      "gitBlobOid": "9e23700bc6304ca04ffe927a94114f1ec4cd4d12"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-21T23-42-20-177Z.integrity.json",
+      "sha256": "2dc8648a51d63f57277de2d90b89fa735a93a796f802907705028e6fd64a7ee7",
+      "gitBlobOid": "69dd8f52c89e47537bfa9a39628a9d2ce97596cb"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-21T23-42-20-177Z.txt",
+      "sha256": "790ce365c093c6985803e513abf11eb5c5a24ed1164a5eab7e78c80f94642969",
+      "gitBlobOid": "d4844463c7be870b21295f2e7284274e78ac0764"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-22T04-57-05-782Z.integrity.json",
+      "sha256": "11e4444468b2eb920efb0f031e755dc04fba18da5008516e39d822658ed14300",
+      "gitBlobOid": "3814e90b8126ce9b98e2092d45bfd7811ab479d9"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/follow-up-2026-10-22T04-57-05-782Z.txt",
+      "sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
+      "gitBlobOid": "6d6a5fefe0370ed88aa362534bba62066c854027"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/integrity.json",
+      "sha256": "63b4052f77163754d9dc9255a0246069c4f0071921d3035811c041eb12e88a3b",
+      "gitBlobOid": "97def5fac9f03896f81cf5fabc8335e1e8f68ca9"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/original-prompt.txt",
+      "sha256": "b1f0343b60e22cb52ac41edb4753c200741d2365d122b2dd2dda18466e15cd97",
+      "gitBlobOid": "8d0559c93597f723d5c4ce436452f1148d13660c"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/visible-messages-2026-10-21T13-25-16-410Z.json",
+      "sha256": "7630c333ea40e34822e02527fde2f7d0abcf7be8794c52f56beaa25ea32d91a5",
+      "gitBlobOid": "4385ce2a0305fc9cb4e7f0d6f773416bf7073795"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/visible-messages-2026-10-21T13-25-16-410Z.md",
+      "sha256": "807296a939386c989e79ef6a67c2284c3a63419b624f18da14434489e3aec0cc",
+      "gitBlobOid": "792d06cc942e68795e3631af6ff8fce256469c61"
+    },
+    {
+      "file": "docs/competition/prompt-history/phase071-release-prep/work-summary.md",
+      "sha256": "b137cef2907adcadf76b87fe1dbae045cbbce5e2116bb24022f01d04bab99d55",
+      "gitBlobOid": "770e3e28c1b9b7fb646216398115b29e865e04e1"
+    },
+    {
+      "file": "docs/competition/prompt-history/ui-optimization/integrity.json",
+      "sha256": "bba349b9d17fec0f1f7f64f6e8c9b7f23aa46db865f26d214a3714a07315299d",
+      "gitBlobOid": "6f16ec23a1a2621a65204b50192d509e60c0329b"
+    },
+    {
+      "file": "docs/competition/prompt-history/ui-optimization/original-prompt.txt",
+      "sha256": "badaef2fa7e25ccda17f0463ecf810078e262afa339475764d29c4b464ebb847",
+      "gitBlobOid": "0c80a43ba34bf8e91626a18d39bf394737ad43a6"
+    },
+    {
+      "file": "docs/competition/prompt-history/ui-optimization/source.json",
+      "sha256": "ba1026c9feb7b7e357b9a2848684304cc4f3ff4a716e08a924fa281ac53a61d3",
+      "gitBlobOid": "07adedb868055bf2aee5d23def7510cfc488d492"
+    },
+    {
+      "file": "docs/competition/prompt-history/ui-optimization/visible-messages.json",
+      "sha256": "8639bb735c6a2b6426eee9ef0b78afb56ee961fbd20cc5568e346f73e02aff39",
+      "gitBlobOid": "749fbdf0f5cf78b368efd0507067c0b97fbb8278"
+    },
+    {
+      "file": "docs/competition/prompt-history/ui-optimization/visible-messages.md",
+      "sha256": "1bdce9757d84dd26f05cbc042e3be0b200f528ed86dbec09cd7940531bd6fdcc",
+      "gitBlobOid": "9a8f8872aea891ce7607321941518ead79659383"
+    },
+    {
+      "file": "docs/competition/prompt-history/ui-optimization/work-summary.md",
+      "sha256": "827c7c6d3a3914166f5b2fc6925625ca652e285e7b368d230225394821e1c053",
+      "gitBlobOid": "507c63b7b25324df52a7799a362b19740bb40118"
+    },
+    {
+      "file": "docs/competition/README.md",
+      "sha256": "ea4cd604b5650d280cc66e0d8b695a756310bac97d586bf16e66fdb1ea172bdd",
+      "gitBlobOid": "45bf04d5b53e90062eca7badd1598457fabda152"
+    },
+    {
+      "file": "docs/competition/stages.json",
+      "sha256": "9e8786a7d25b7127f80bcc190c9fca3be45d9653aaeb6499c3406ca6ffe7e66b",
+      "gitBlobOid": "236ab4452eefb7e247a9917354bdbedfc0dc36f0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T09-29-31-216Z-archive.json",
+      "sha256": "850301cec9550989d190c47d59b6aea1f885154bbee2f4e14c16d4d40dfbf51b",
+      "gitBlobOid": "38824b8cd21002847916daef1a9e97ad6c5c749b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T09-29-31-216Z-archive.log",
+      "sha256": "07e1c61b037d3a6987fd327f4ae4bdafac15ccb94d65c0b32ba38745ef20a27b",
+      "gitBlobOid": "fd3ad315084941830f9d38d90cf623fffbfbfab1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-20-37-348Z-archive.json",
+      "sha256": "2be8d03afc5a7d2557ae0ba40b54d76e83cb388e0b7a89c33403d42b50016880",
+      "gitBlobOid": "dc536ff42e6a89ec45298a97f7f1460fe05a00a4"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-20-37-348Z-archive.log",
+      "sha256": "7258b3bd62a9018e0c10e82c89f8c4297af52c8b8f6727136dd6fa3a655aef4a",
+      "gitBlobOid": "5b8bbb90882b2b24c0fc925ffee5c296911e05a2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-23-31-097Z-lint.json",
+      "sha256": "88a65b6e1ad63ae8d18efd58887c990e1b3dd16df597061961d8d613b5049188",
+      "gitBlobOid": "cd5a44a36b2ebe0d5ce4ae6a1d48070f05420a82"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-23-31-097Z-lint.log",
+      "sha256": "423dfb5f391dc217bed944edd616d5958c563d19a8ff50f665ef3563dc03b949",
+      "gitBlobOid": "ad127ddd61cebb9fd403fb57fa122ad7b98f8bd2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-35-16-502Z-archive.json",
+      "sha256": "f779534f12c0032af080607407f827396ed2543c5738c1b84343be1449ee726a",
+      "gitBlobOid": "c481a8234561bf62eabee92080aca1c5f929a0ea"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-35-16-502Z-archive.log",
+      "sha256": "3bfd3dcc47403349745744cbb5272afdc20aa70c75f3c7683ab2a1c719891fd0",
+      "gitBlobOid": "84904fdc7559d466f2a7a13411a7b2e2c596ecef"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-36-05-812Z-lint.json",
+      "sha256": "61a7c511e1c3c8a1311176df1209ed01aeb756b95fa7ff57b4078315549518be",
+      "gitBlobOid": "450e8e9295f3d127b4d1a52a9ba4714d59f80267"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-36-05-812Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-36-15-111Z-typecheck.json",
+      "sha256": "5b2473da6cfa66824ade6e1b4fc3130b717aa024928a3ff1e65cbc13214309b2",
+      "gitBlobOid": "5f20de7fd91dadcef9fb931f80437c7d7151e7aa"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-36-15-111Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-36-23-489Z-format.json",
+      "sha256": "a86f767ed0f7b145985110e0c6ba6a459f171426624c3a0b47903277fcfcbaca",
+      "gitBlobOid": "70ec4cd0d034bcadc90184827668b7b0c96ea80c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-36-23-489Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-39-03-797Z-archive.json",
+      "sha256": "e79ab88ae0731f3f6d46560790eed022ee52aa2164bc8f7b75846ae6ae4cb7e3",
+      "gitBlobOid": "058899e69599a00c80f63bfa3ef6abe4e97bdd4a"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-39-03-797Z-archive.log",
+      "sha256": "fbd0a8bb666b9efdf895adb1e756a62a7d4db0bfcc4725c351f2672e46a3c73e",
+      "gitBlobOid": "53a81b059a2e0d55d262324242a6683074ae102f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-39-40-347Z-lint.json",
+      "sha256": "6f4edfad82b9e52d3f1dd4433ccd2b346e779b26c77dc60bb6c18cd1d36df26a",
+      "gitBlobOid": "f5d05aeb55c91082df8ab2f959d8bc7ae63eb0b7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-39-40-347Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-39-48-897Z-format.json",
+      "sha256": "e1fd99ac4549bd634f50c689e49d50cb75d7c85d645c72e69c88d2d20f44377f",
+      "gitBlobOid": "08dd0971f84f527d9abf935bf21a57f5dbcc2526"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-39-48-897Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-48-39-457Z-archive.json",
+      "sha256": "28532a5cd1d9df86bbe7a1e5c84f8f633fa2ab1e78f3023658e8bef6b8cc458b",
+      "gitBlobOid": "4280051665d5d967e7e8b9a3e68db833cf0f4dce"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-48-39-457Z-archive.log",
+      "sha256": "1fa64e2d8bb8b88eeb9394c26babbcacad9a7dbea96e12e1ace869353543cccb",
+      "gitBlobOid": "8415995d8b5d13d048be19d5162265466d881d0c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-52-08-104Z-lint.json",
+      "sha256": "da4a2a253ec08571fc1a99dfcdc8e9f7f93050656630f444f4a74e1e95641aa0",
+      "gitBlobOid": "c83b0badb680af6468ff34d82478d3a3a38a3b5d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-52-08-104Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-52-16-267Z-format.json",
+      "sha256": "bba8f8b7514e8576a3af6053d87def627e0f8625f8a59ea1e464ebc08fae4886",
+      "gitBlobOid": "b420343676fb24ca306bbb679c9f8fe11c47ca6a"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T13-52-16-267Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-19-41-148Z-unit.json",
+      "sha256": "62de74cfc9a817fc113ab3602cc989c40695bdc5a2e4a5c0789fbd5aeefbb82a",
+      "gitBlobOid": "1d6108cf05148449ddc1bb148ae88c7c0ff52215"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-19-41-148Z-unit.log",
+      "sha256": "d9954c95a744d94cfa1459bdb8718758870176a512316c484b5f5f062e80abee",
+      "gitBlobOid": "0840909df876004b33b3f97d70ff66254e84ddcc"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-19-54-812Z-archive.json",
+      "sha256": "189aa174c1829b08c4548c1389e65e45355e265cb4dc615dc4e51710eeb8bd31",
+      "gitBlobOid": "185ac3b36fddc92140add81d898b80ee2a1fbce5"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-19-54-812Z-archive.log",
+      "sha256": "d6540c3c1a5092ac4e9901545629f9b142bdc1b4dd7a262cac0ff3e6080805a3",
+      "gitBlobOid": "66c9be210770d2b9be05546a287f640496e46285"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-21-54-675Z-typecheck.json",
+      "sha256": "8f71d556720efe93c7d433185acb0b3b705defb2a206b82a1275259458689669",
+      "gitBlobOid": "1f17074da0610ea59c8fa207b734d7e0ad480038"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-21-54-675Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-22-05-750Z-lint.json",
+      "sha256": "857621aa6605b4a4b8af37607a1e05071d73dfb8b8f055c303ae9965ac5877ea",
+      "gitBlobOid": "b84d35698ae2291e1e33d41e78973d117969c437"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-22-05-750Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-23-18-983Z-archive.json",
+      "sha256": "35d8d7c5f63b2cd8ea66c34245ba339e3a4a3a9cfaaae892b45c4a37a206d059",
+      "gitBlobOid": "055d6ba0fba65d9b384ac6e6f44fa638103a7926"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-23-18-983Z-archive.log",
+      "sha256": "5e30372bc3948cb8cafeae485123005d752d8e6b59846d8842f5cc58f0157b4a",
+      "gitBlobOid": "fbcfd9b00586bd14e37c59a01aa50b74e454b5d0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-24-35-850Z-typecheck.json",
+      "sha256": "0958c4a3b5bf557b80df6672369fee03b34cff46622a0c1a3522f17ff4f268c7",
+      "gitBlobOid": "b2d3e1e6d74af2c47f8676903ecca26368a10499"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-24-35-850Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-24-47-202Z-lint.json",
+      "sha256": "7a52c9ce8063b44c50283bed14de23adb08231cd2aa74940ad346086d161fc1c",
+      "gitBlobOid": "03fa5cdb318989f53b74f15935a13aa46e92da20"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-24-47-202Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-27-22-323Z-lexicon.json",
+      "sha256": "a100f82b019213c0031f396262e41cc337624d5386af5b8be61481bbeff61f2f",
+      "gitBlobOid": "06cf236003e20f85d38272616e4b9394b6c31379"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-27-22-323Z-lexicon.log",
+      "sha256": "cc262af59f60b1f987f652bdbe57c9130cf165aeb1c39f4adcbaddb8edd51ab4",
+      "gitBlobOid": "c64118bd87ccd8036ab60956770f9dbd06655cbf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-27-27-388Z-typecheck.json",
+      "sha256": "6f3a5de6a855ff857ae5aa6b4e2af0a32c510bbe85e7423d6de4f92b66cc2c58",
+      "gitBlobOid": "66fb431786e621fa30c73acb433b909a6e6e2ab2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-27-27-388Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-27-38-723Z-unit.json",
+      "sha256": "261df95a8912468342928fa49413aba21b073cc959970a696bc80285c17b0ae5",
+      "gitBlobOid": "2c38a168ef0589e535c4e9b13136763d8bc35a12"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-27-38-723Z-unit.log",
+      "sha256": "3d2907f85d00a3a52cdc2f082e94d6aa428e8a0d55e8aff2b531f5332258bea8",
+      "gitBlobOid": "066acb13b11b272479465c159c46e77eca72f8f8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-28-54-757Z-unit.json",
+      "sha256": "2d3b0936d96f39a9e0637286f4ca2422b2767d5d2e98959806791f27b1731c7a",
+      "gitBlobOid": "588e8fee9d6c46c85f292ceb8627e74d151b354d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-28-54-757Z-unit.log",
+      "sha256": "97dcac739fa8b7597c7b3f281893aa1b50fb0bd393aad6b29709e3089bc43b20",
+      "gitBlobOid": "dad4f5ccebe683982af7b0b1c07952fcb2f1c42c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-29-22-498Z-lint.json",
+      "sha256": "f5a9f1c166502561f9f728f4a10bc419bd74f9d45bf7bff8368f173ee05b7e95",
+      "gitBlobOid": "af5a3fd9e593c9da2b077434964b166345fc01a9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-29-22-498Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-33-58-582Z-typecheck.json",
+      "sha256": "ed295aa5c4490a7a4622522e71e930f9022ac6e944de92f9cf25aaf10e83ac89",
+      "gitBlobOid": "d06015255e3dbd7ff6e506f918ccd8621eebb246"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-33-58-582Z-typecheck.log",
+      "sha256": "05f29f34d3f2db7ee946468de4272e4b3c3c6fff67c0392b049aefe423349a51",
+      "gitBlobOid": "725422c67f1851a631ea7ffe13e0654ea7d47c64"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-34-09-730Z-unit.json",
+      "sha256": "b9ebcfc1b7b220eaf43938e8cdde8e60bdebbe22858dd9dde51ab8520d176ca1",
+      "gitBlobOid": "0ba1960e9e90719139c573025659661347db022e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-34-09-730Z-unit.log",
+      "sha256": "ad7b6673270eab13dcafb1117fbc14e04f406a3491ce0cb2c6a3b2daa53649f0",
+      "gitBlobOid": "974ff4b1be7f1b26b7e889d3b88361594b99b478"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-34-36-971Z-lint.json",
+      "sha256": "37e6f9cb0906e99651f13119e1ac1295864bf2a923d1cf1cdf0189227e2923d3",
+      "gitBlobOid": "963a3da89011aa2cf8eb54ab040e75af0bd1f539"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-34-36-971Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-36-06-168Z-typecheck.json",
+      "sha256": "080ee23ed21ba258909583dfb46ee66f8b4a0bd137ffaad0fa266ea108012d8f",
+      "gitBlobOid": "858eae9410998f13c44c9416eb4c840f7d9a3614"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-36-06-168Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-36-15-760Z-lint.json",
+      "sha256": "f0b8a54871100bcc0700940ad558c82a617f4b4ca5457fb91c8ebf80ea9eca44",
+      "gitBlobOid": "aafaa61b978ed7015f1fd9861806868c6e3f44b1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-18T14-36-15-760Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-25-54-733Z-typecheck.json",
+      "sha256": "cc4088ab977b67bd404fe8a74170adb7c54ce25af919ea208530c4bfc1d9de5c",
+      "gitBlobOid": "266825b5fc6a724d6c65db7ec82621305ac28745"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-25-54-733Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-26-04-347Z-unit.json",
+      "sha256": "c167c09939de138fe987caedaedac5c4920dbc20b48825abf2eefdf8796d3f22",
+      "gitBlobOid": "f50e5644f91224301cb41bfd78b47b4edf3fe26f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-26-04-347Z-unit.log",
+      "sha256": "1e5b6f952a67be25ac9587fcd2fb94d3a5f18cae44d3271642e4d84eb4f59cbb",
+      "gitBlobOid": "a67bcc12d4a4f1ba4397db379faa6faa470f1b3d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-26-24-320Z-lint.json",
+      "sha256": "07760f83724394fa557ee4082e12324c2da5f2c1b2c15e6e9d0372536cab0e86",
+      "gitBlobOid": "19a902c0e69e98d0751795527f47f49d56a04e70"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-26-24-320Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-28-57-144Z-typecheck.json",
+      "sha256": "7661807516e815f1e9009e368c1a86bf8665d8cf81f4529a79fbe4ce0bc365a6",
+      "gitBlobOid": "9954eb312188143d2f0376d28f84ff903cb5cc32"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-28-57-144Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-06-262Z-unit.json",
+      "sha256": "16b8178dfe9179fac0cd8d9217a6a99aa3f00f3aa426b0a4de5d6019eb1b64dc",
+      "gitBlobOid": "d1a7942097e6b3c8346c709eb7c57cb4aa485656"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-06-262Z-unit.log",
+      "sha256": "8b7570202bb0e2f5b5ee5c281ba06fa0116098b036554891d8d0662b8500ff87",
+      "gitBlobOid": "413181cec3645f02cb1735fbd2ac006436080feb"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-25-194Z-lint.json",
+      "sha256": "d92a78d9769c24be57eea504410286c4fabf0c94d352161029d6a325b66c8015",
+      "gitBlobOid": "4494baa3bbae60a194cf04e17de680eba1ae3756"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-25-194Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-35-904Z-build.json",
+      "sha256": "f5664b4cec81735a870695af5d4a24a48e1f65e814933b675d62016e7c504465",
+      "gitBlobOid": "3cf34395185180a810c60896fe9c94fec0060f00"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-35-904Z-build.log",
+      "sha256": "288ad5ffccfc9e796ec1210991884eac2cef3614ddd3da68465e017227ba44ed",
+      "gitBlobOid": "1111eeebf4bad460ec9847c08e5e66e84968e733"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-59-037Z-typecheck.json",
+      "sha256": "4130b6389c6f0bf9b61ab8eab7e86419de7e754aac7c79aa4825e56247e59d1d",
+      "gitBlobOid": "6d9bc6f800322a36f908245ebb71d24c301caf5d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-29-59-037Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-40-56-648Z-e2e.json",
+      "sha256": "feb432198ebc6449803ee304e98444424eed131983b5288fc0fa431b3d7746a0",
+      "gitBlobOid": "269a1a6a313bce832ffc2fe39224fe21b9971263"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-40-56-648Z-e2e.log",
+      "sha256": "94b33b37cb3d7e0739868f5e6592c07ef8f05dc0b10b87224935366bc263eecf",
+      "gitBlobOid": "6e99a95eeabc855a1c26820fcb9e4e0f7c3a0f5e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-43-07-471Z-typecheck.json",
+      "sha256": "347b70796970f7487cf016bc4bb5fcaed9f60ad2ef068f191d44b5bcf9f548a1",
+      "gitBlobOid": "f4585a28151573ba4002256d89455203d743a89f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-43-07-471Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-43-22-020Z-unit.json",
+      "sha256": "37d24dcadf309b727662ed6178490181b20d65884f92c00eef92b7264b697f2f",
+      "gitBlobOid": "ed14e8bebffd585f6f643c235db5923d741a94e6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-43-22-020Z-unit.log",
+      "sha256": "273d8e01fcbb111007ebced3a9fcd71bee9a7fdcaedd12a880da4d4eefc1105b",
+      "gitBlobOid": "4049291d79017673e93263d2045cca08de1b9b77"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-44-12-966Z-lint.json",
+      "sha256": "4f4a03d53830cbf94819eee73ff22cd77fe47de17afc002d62f816443422f590",
+      "gitBlobOid": "93b55bdae23f8c918c157091022157a62aada555"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-44-12-966Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-46-03-748Z-build.json",
+      "sha256": "b5289cdb638713fd09790dd9cd23dccbd46306b9f1cb5d5c3c6a083a7af214e5",
+      "gitBlobOid": "7fbbd81c5c3b3ec330896d40fca785d0df903bfe"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-46-03-748Z-build.log",
+      "sha256": "88dbb316e9883d438b2d7d7af6064b9756bbe425b682dde79e773b257a246cb8",
+      "gitBlobOid": "8448df626a2d805d6d90230004dfe28030f38cb0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-46-56-532Z-e2e.json",
+      "sha256": "d8d9ac75b64e3dcef18f9ed8381378578bdbbeb322cdea6a0dd7fadda74b8f27",
+      "gitBlobOid": "365d0685cbd729d3100c80fe56e7525a7a75e760"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-46-56-532Z-e2e.log",
+      "sha256": "8e8b62b3da5bcd8ec3f653e9c769a34ebb2fc3a56f5236e5dcc0800dd2d87e62",
+      "gitBlobOid": "9e576b6fe507d3ffaacbef100c3406a2b1349571"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-48-46-066Z-archive.json",
+      "sha256": "229a1d50fd3a689631b209b23327092ce306bc638bbdc6e755d730e3df6a2b2e",
+      "gitBlobOid": "29ffdd2db09a57201c762829a2ee64db664eebb8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-48-46-066Z-archive.log",
+      "sha256": "95383217566ad40634227500f7c74b6f62979020f1ce826fb1b7094a7534fb70",
+      "gitBlobOid": "f662580f130dbdf5699ac774a520005e4b393d9d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-49-48-411Z-typecheck.json",
+      "sha256": "cdfedd2352f7d012aaf088d3082e53c4837883a19b68acba6fcb5fac60a3444f",
+      "gitBlobOid": "cc5bff844436077dd058b25384fcd6dffe88e1c1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-49-48-411Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-50-01-620Z-lint.json",
+      "sha256": "8d079c690576f4c9e36aa2b7873bc9a0ed422680fb318fb5141c017358f0ee1a",
+      "gitBlobOid": "2817bf1949af1e20eaa5ca468c7022195bf3753a"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-50-01-620Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-52-28-014Z-e2e.json",
+      "sha256": "5b28378dbacf372044a67d5b87770a69fbb752775da011d4686a6cc0cfdee2c7",
+      "gitBlobOid": "33ced340e658e46cc71d373683c0dd5b7a600c50"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-52-28-014Z-e2e.log",
+      "sha256": "34fba024a2c44e03bb5b82e0bae5582fc9e65cdf04ef7174f6d1e156fba4e07e",
+      "gitBlobOid": "000f9194a40efd85b1f01fea8ca4c166a0dfa213"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-54-33-708Z-typecheck.json",
+      "sha256": "9da34c0f6372af8d671b80c971efb2eedb462501ed8eccbeeeb78e0bfa39edb6",
+      "gitBlobOid": "f55c3e207d99cce8bb43bd4c6d4b6b4d177d0ee7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-54-33-708Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-54-48-868Z-lint.json",
+      "sha256": "a13143a22475f0e3dff26b5e6d8cfd5799307901982d912663a748df9227661f",
+      "gitBlobOid": "be8afa265c7df825575d5e070e711781793c61fd"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-54-48-868Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-55-02-521Z-build.json",
+      "sha256": "f5ce944ff6c6367c8f4dea06955340fa6e08e4c474808f71b4bffee616b0e92e",
+      "gitBlobOid": "bc28cf95e8d8f92d018329594cd91c15818eb3bd"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-55-02-521Z-build.log",
+      "sha256": "d9f6417bca276fe268364b7a6d10df9f14662b3bd00f9994d047be0fc66ab2d6",
+      "gitBlobOid": "df32126c03850d934dfd306a93a07d55640bf5c3"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-55-20-447Z-e2e.json",
+      "sha256": "929d68d19143644b385a9f6a4b4bc697f59a9a7479b0da0867b30262d34abf1f",
+      "gitBlobOid": "da5891e2204d31cc8ab61123f9b51fc5ffa99c54"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-55-20-447Z-e2e.log",
+      "sha256": "f802c5b16bc485f1549018a612ff653592f6ed47ae514b17ae1367420ba3943e",
+      "gitBlobOid": "2b484d3b59068578ae939ba7b95c2bdee0c63330"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-55-56-856Z-format.json",
+      "sha256": "7fa239c43c8adf7b2626af4a1607050b9626d27205612d85a0cfe56dd8df7fff",
+      "gitBlobOid": "40ffbf947002ad87e144f9236690c2d742080fe7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-55-56-856Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-58-07-217Z-format.json",
+      "sha256": "e4528caf9aeb45113046bd397131748928f7cea574e4f82804dcaed4b64e6853",
+      "gitBlobOid": "f2fe637dec08db56c7456f4530748bcd710459bb"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T00-58-07-217Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T01-00-10-655Z-archive.json",
+      "sha256": "da348a2ea02ca2fc18843f4923f0643ff09a9d2238caeb2541680a393241eff3",
+      "gitBlobOid": "792b8fee65a44aeca96ab7fab83e70a10c6683d8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T01-00-10-655Z-archive.log",
+      "sha256": "01cabdeb666b276687cfd21076acfe588c3fd98e0792d11cf973c58f4108acc3",
+      "gitBlobOid": "42789e295be91483d90b6f0b038ad9f88d0ed171"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T01-00-50-135Z-lint.json",
+      "sha256": "dc555248348d6e247fd4b7a6bc25b9f67d9e92685f8cad78ab1905c00fc27486",
+      "gitBlobOid": "f87e457d147229070c41d5460239665e94ae0fb7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T01-00-50-135Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T01-02-49-722Z-format.json",
+      "sha256": "754985e6ef99d3df70409e72c774755c1850406603c07b8a519014f9728e1999",
+      "gitBlobOid": "5bee245c78a84193223c6c3657247eb48b60eb06"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T01-02-49-722Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-35-45-448Z-lexicon.json",
+      "sha256": "cb6af5e18e4235147acd58707049eba8963e92880684f91400e4db6ce0c10cc6",
+      "gitBlobOid": "ca5409f06d11195fbacc8a1ed57e57ce947451be"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-35-45-448Z-lexicon.log",
+      "sha256": "cc262af59f60b1f987f652bdbe57c9130cf165aeb1c39f4adcbaddb8edd51ab4",
+      "gitBlobOid": "c64118bd87ccd8036ab60956770f9dbd06655cbf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-37-13-603Z-format.json",
+      "sha256": "433565aca18bf4b3871fd0434ffa2696077fd0c4ef1123a569e2d0b45bb5687b",
+      "gitBlobOid": "f21c533539189c8477d000585c81961ce64801e8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-37-13-603Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-52-35-164Z-lexicon.json",
+      "sha256": "fd8affa5ea3c985af75f1e30fecdc0f068471d2423e213bb7acb2cbb2ebb6d78",
+      "gitBlobOid": "76582a88c0e256164b2415bc6e3684e6f89ec90f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-52-35-164Z-lexicon.log",
+      "sha256": "cc262af59f60b1f987f652bdbe57c9130cf165aeb1c39f4adcbaddb8edd51ab4",
+      "gitBlobOid": "c64118bd87ccd8036ab60956770f9dbd06655cbf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-53-01-988Z-typecheck.json",
+      "sha256": "917920453a2070441d762042fe6bcd10a1b55e42553227dcb9cbdd87f5439676",
+      "gitBlobOid": "5a067d95ee7ef2c44b84f0d405505813d76ca1d2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-53-01-988Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-53-32-643Z-unit.json",
+      "sha256": "3f25c9299724836d74e1cca268788df8d4ca8ffd4ec746e6fb91a08e6f1d05f0",
+      "gitBlobOid": "b73b6504e8f587f13545b7e017bbe49edbc56e9c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-53-32-643Z-unit.log",
+      "sha256": "3df9f4a4fe0822e851e06e8a37ad9d3a3c8823df9ddf98377e1b12a6ab1f9faa",
+      "gitBlobOid": "09240f64dd9514edc9d79b5c8be42667f4a37a33"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-54-16-077Z-lint.json",
+      "sha256": "d600203e911f14761a821e67ca3f1f910138474604e27c1e8d58e6111774a2f2",
+      "gitBlobOid": "a7e756cec5c63c846c7ff5c19dfe80e0f7ebea29"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T04-54-16-077Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-28-19-507Z-typecheck.json",
+      "sha256": "f43b3f9813e6d76b04316cb3cfff5d32d88e73783a19a7dc6956dee83ad9a671",
+      "gitBlobOid": "7eb5d49d1baf2cc5f64446243009f2102740e7be"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-28-19-507Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-28-42-210Z-unit.json",
+      "sha256": "8ab774a32a6e458285da8ec09fc815049f49dce54dc0041d32a96afae3d411ef",
+      "gitBlobOid": "29df9ba83ab7d1ea9fd247c704900e1591b2330b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-28-42-210Z-unit.log",
+      "sha256": "a3ac7f0a6a884c81b68608e241061829b83e7fa8cdbafb11a9f865e6174a4c96",
+      "gitBlobOid": "d93f2614eac8330763ff5761d21613433fd430ee"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-29-14-190Z-lint.json",
+      "sha256": "5a71d2c65f327ee91f12c68b1773103d8d5c9b5d1eae2fb07451cffa875bd538",
+      "gitBlobOid": "7f3d6e431e33b3e1509b931d1a1c90f2074c78f8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-29-14-190Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-29-38-234Z-build.json",
+      "sha256": "d03178d1caae5943bb83d2527dfc5b610beb0ca8c7c935dc716c587ae8231d2d",
+      "gitBlobOid": "ac076ba4daf08b7042340df54aaf14ca566ad21c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-29-38-234Z-build.log",
+      "sha256": "e38073e7f0ea176e78e95582f1421817805ad14e7ca06b5744c6f287ba258949",
+      "gitBlobOid": "ac6b05041745ed4e1d6d70bdf856ae25d5da63ae"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-49-34-511Z-e2e.json",
+      "sha256": "72e09ab5e43595d7beb04cdcc8cac086688c63fe6360c566c9d13a4cfd5289dd",
+      "gitBlobOid": "6aaea2365937c835418016520366703cdbb172b1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-49-34-511Z-e2e.log",
+      "sha256": "f967bae1ef001dec214066a10c1505f0cd7791fdccf98677486912f1438c0659",
+      "gitBlobOid": "0bbbba0cecbfa870ad66e13b6a27561ef7948410"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-56-21-903Z-format.json",
+      "sha256": "db1ce7ff3ecd8363974308b1f7484b712acd152d7b4bab5ee27424cba1f6b6bc",
+      "gitBlobOid": "6425966e258add9bbb2b15e21cd63f570acf2746"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-56-21-903Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-59-49-025Z-format.json",
+      "sha256": "1b56aeda947e5496b422b813e174a85d4be79e32771dcd22ef33b855facb083f",
+      "gitBlobOid": "5458a47418928d10bdc300f54e19f0e8be423fd1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T05-59-49-025Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-06-08-748Z-typecheck.json",
+      "sha256": "94ddccd35a399c069a2e3a5176408ab5df19a8be9adb1b605b4d1d71ac05c2c1",
+      "gitBlobOid": "3d151184514e81a3178aec6bec83780983d2fe78"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-06-08-748Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-07-07-434Z-unit.json",
+      "sha256": "8db11b06e6899269356978d5d02772ac9f8e9344c2d2e3405d291ce625645126",
+      "gitBlobOid": "f95d78c6b5e56d7cefa95c490704e738f728c14d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-07-07-434Z-unit.log",
+      "sha256": "25632c0a7b69cf8511ebc71ac2d831603bbc4eb20ded127ad4992d957727ae56",
+      "gitBlobOid": "d3df7c75488d2173d12c618c18217e9088c9ae40"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-08-27-488Z-lint.json",
+      "sha256": "594fcfaa504a7b57f5fbdbdaa7c693cc7f289db29b2b5ead3058dd8e9c58a2d0",
+      "gitBlobOid": "63128296b4f4c1ab677bb873af160e76f0883f17"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-08-27-488Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-14-50-846Z-typecheck.json",
+      "sha256": "d8829bb2081932bef11bb91545efccfb31dfc5c8b7467ee02d56b87d07890971",
+      "gitBlobOid": "2c617f724a581293a250152e89f0814901ee9a28"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-14-50-846Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-15-13-475Z-unit.json",
+      "sha256": "a19566bb72f3f58136ae09980e9b20eab99963913e6d18ee4f7ed26f57571ace",
+      "gitBlobOid": "c5b49c5a6320ec237c6563924aa3c446c6b9d268"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-15-13-475Z-unit.log",
+      "sha256": "1b02114bcda08fa437f07a79e17cedfe096190b29e0b7ef83d83dad11ce5206f",
+      "gitBlobOid": "d878bcd7ddb736843840b79fe8217de9e6aa4a08"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-15-54-825Z-lint.json",
+      "sha256": "6d251ffc32cad012f74e7ac276893d976348c2d4517aaab83c46fcba61a67eb4",
+      "gitBlobOid": "8c4e6e55a4a157c23a6fbdc73c96706167a41f0f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-15-54-825Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-34-02-407Z-typecheck.json",
+      "sha256": "0f8e561d69dbebb066a62814084bb92749169c7a2547d4824dad721bb7012bd3",
+      "gitBlobOid": "722a7d27eae43985ec3dc83e27e8c762c4033800"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-34-02-407Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-34-23-472Z-unit.json",
+      "sha256": "4241383dc16ddf3fdb927b3c57e465accd81b09bb65e0ccfe8725002b9ff1317",
+      "gitBlobOid": "0bfc2d0e43c4e46319d69ca0685e9c6b512109ef"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-34-23-472Z-unit.log",
+      "sha256": "e30f45709c82df5dc0f998989fcc70171365f4e2e46e0281b1755372380d5b15",
+      "gitBlobOid": "211d8f6b8c66fefae186aed7a4b11efdfb63937b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-35-00-011Z-lint.json",
+      "sha256": "70aedc5758c0314068e618c886907db8f1bc067fa22adc5f22be56391babda4d",
+      "gitBlobOid": "e4845cdde9d4fe3c6fabfa17aafb05afd1bca136"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-35-00-011Z-lint.log",
+      "sha256": "fffb09f9703b91b8091b89f5a5348a72edc871c8c3c9943b5730786ed4f2df31",
+      "gitBlobOid": "205131d18d3c3b7882f159abddc7fa271532b4ef"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-39-13-570Z-lint.json",
+      "sha256": "11f16a5a191056d820cb4a7c859b74bc0cead93e6538cd12136845269445c256",
+      "gitBlobOid": "ae9890ac148674a70568010af9ad2bbc85b68e56"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-39-13-570Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-41-41-273Z-typecheck.json",
+      "sha256": "f31998474039950720e2255807ea145e231ba0bd10e8752228f5d8963855f303",
+      "gitBlobOid": "1813507eb3ed452c24f171f0b7abcfc16b7326e6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-41-41-273Z-typecheck.log",
+      "sha256": "d6f13bf836999e15f126a181ad072625c0b231e1b5f9f4585588422ec0f85579",
+      "gitBlobOid": "611af99a8022691ae5d464edab0bf45300ad6137"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-42-02-182Z-unit.json",
+      "sha256": "ac0d5b0409e36cf28676f8cb04c8d9c339b6233f92d2049c1e70e36a88fa92a2",
+      "gitBlobOid": "05c61a1d5c68d034b3a7d740ea64e503b6823154"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-42-02-182Z-unit.log",
+      "sha256": "be7a29afacc60d4b7b3cad5da0b9b5157a17b3389d7dd8c9dbf2348ab41c1d06",
+      "gitBlobOid": "cdfab53c6f6d836d9502abd31df8b8fffc683b0d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-42-39-341Z-lint.json",
+      "sha256": "506b1099fdd0fe6773554d2b1bc389355f49b1b7d12fd6c1ca2b1b910772fed6",
+      "gitBlobOid": "7ba749be0c0665dd0b52dd61784fb74b15a3ba04"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-42-39-341Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-43-02-413Z-build.json",
+      "sha256": "11c2af1b19cc3313c024a91c429f1e10cae6b98ddfc8d4e3b09b623173a33058",
+      "gitBlobOid": "94e4269d8e7775f9a991389ab25df1c4b7fc25d3"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-43-02-413Z-build.log",
+      "sha256": "66b4aa373cc1b14298d33528242162d51cd8a2e94fe5cb667e71119e67a9a986",
+      "gitBlobOid": "c8cb558b67f36c1cfffde63687d787e88b51b0ba"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-44-25-403Z-typecheck.json",
+      "sha256": "080fd48c7453d7b1ae37498a775880491887870eeb49aa824191457d343b5e80",
+      "gitBlobOid": "8941aee510b3fa7e671f5bfb29d9f10c97b5aab5"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-44-25-403Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-44-46-111Z-build.json",
+      "sha256": "b702ae9d1eb125f516fd2261fe293fc4567dbf78cbac0c47db4b17155dde7a9b",
+      "gitBlobOid": "f0204f4f7f82ed6866f533782e1bfa365a19181d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T07-44-46-111Z-build.log",
+      "sha256": "627c2669de886a00e7c1a0c28e6f76ea6ac6bd610161edc2914d5fa1fb3ec737",
+      "gitBlobOid": "90f6209627e372f13d6aec3419d7012a6dead705"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T10-48-56-848Z-e2e.json",
+      "sha256": "69c924054413a38f98f4aa7d5f8ba0ae024929166e25f5d0f61c2ea967993958",
+      "gitBlobOid": "8f239814e2716940aea1af11d9845a1856988252"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T10-48-56-848Z-e2e.log",
+      "sha256": "28372e35bdd89ab0b8952155dc69a6c5369090f1dd648b974b705acec88d3991",
+      "gitBlobOid": "9397c9f7cda4e83f9d1ceb5ab67268bf1f7b332c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T10-57-25-738Z-unit.json",
+      "sha256": "d31fe3d8a1fc1ab2c321bfdcad418d06ce4d7a71b69bc3317fc1c2b874c9402f",
+      "gitBlobOid": "71c458655cfffb12e7ce5b630dc5592fdd305335"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T10-57-25-738Z-unit.log",
+      "sha256": "e6210d4d4164d9f1f36df0c90dca1213a94adfe3e6c829a27f7675d53511801e",
+      "gitBlobOid": "e7b70c3cb37192786ae11c4e3b4c6631cdd4f793"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-05-08-183Z-unit.json",
+      "sha256": "5b3940edda2cc430aa17ad57c81244267d4e9830fb90e17999f11caf4083248b",
+      "gitBlobOid": "c23e67f01fc456560b0916ad50343ad4f4c90d19"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-05-08-183Z-unit.log",
+      "sha256": "9bca1bce4e57276f0503225f6aaf93cf420e7d28e571ee797bc8c535dd1c9527",
+      "gitBlobOid": "c69dcf0d2b7952a24bd8f86ab23a9f23236933fa"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-05-58-054Z-typecheck.json",
+      "sha256": "017a6e12623fc07768695258353aa1c9e5d8cd9530bb1d9975f4d4fadaf8c9ae",
+      "gitBlobOid": "779c873439f5d9dd6a03f6976b79f66fd5514d92"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-05-58-054Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-06-08-721Z-lint.json",
+      "sha256": "91cb74058a7c30b08a70e17c22533947ded27522e93f1291eda7069611bc7f5a",
+      "gitBlobOid": "ca73811028ed3940e0bd516444a06f9061c84c49"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-06-08-721Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-06-19-107Z-build.json",
+      "sha256": "a5e6a30ba81a54993a8c28affd258a1118332b5efec349c3cb6eb0210ea186db",
+      "gitBlobOid": "44085d83dfd51b4afde3e55962a94967aa5eb599"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-06-19-107Z-build.log",
+      "sha256": "0311d1d226829eff0197fe25975e4af7d0366e97d3d59e453bb9406353264074",
+      "gitBlobOid": "6ef0b2ac0a35e2bd0a13e639d263c7c8495a650f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-07-10-937Z-e2e.json",
+      "sha256": "0b4b2098f9068e9edbf1018d381076eb7c888f7df1ce17d8dd056b380a330f92",
+      "gitBlobOid": "04d478c3f3a8207ba7c4fec0db3f1941681605ae"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-07-10-937Z-e2e.log",
+      "sha256": "00b66c83f0ee697d1e8e45b3445f265977b4ea5b6dc565b17d91d50bdf4ed64d",
+      "gitBlobOid": "5ab3587c349bc43317761570bd11b0e9963df3e4"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-10-21-778Z-format.json",
+      "sha256": "d3ba164bf1eef8192ce12367ceb2df12a5cf75c964612645c8791927cf9a7cc2",
+      "gitBlobOid": "434b5cce1f4126643ce649de7a6861d63393ef5a"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-10-21-778Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-19-02-882Z-lexicon.json",
+      "sha256": "abb500b6c9a11de3250832d23fc2715070213c2f10fe6d66bf12d234ee4c2a0e",
+      "gitBlobOid": "f4832bc945d2c90dd982ccccffbfc2d65d41a941"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-19-02-882Z-lexicon.log",
+      "sha256": "cc262af59f60b1f987f652bdbe57c9130cf165aeb1c39f4adcbaddb8edd51ab4",
+      "gitBlobOid": "c64118bd87ccd8036ab60956770f9dbd06655cbf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-19-45-054Z-format.json",
+      "sha256": "ab62b1f6673014c8d21b78143d7b3032c838a0560f59a268e195396608b163a7",
+      "gitBlobOid": "7683f501dd2da5ab7d6b0ab7f8b5b61e2d9c4269"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-19-45-054Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-20-29-053Z-archive.json",
+      "sha256": "835963d78f2c25f18afbc4efda8cc569233a54a2ed226b0143cdae3e18b8c177",
+      "gitBlobOid": "0d730c3e18f0a6ec5f4cc6a557e3fd21b4e890c7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-20-29-053Z-archive.log",
+      "sha256": "30c8ccda74e0cb19cf1f0734ec2ec67a72ef0b013d4313e1fe6e8f367c0ce726",
+      "gitBlobOid": "84a4671871f20c749eddaacbcace7883392b5734"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-21-50-488Z-archive.json",
+      "sha256": "3ac9164394da27705b64088c3ec460a5e8f68a724b54955e8d7209ee475625b3",
+      "gitBlobOid": "7cfbd8841f739f34c1d04c0727b6055f7a553bea"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T11-21-50-488Z-archive.log",
+      "sha256": "dba83a26f3501c83930009a06340386b4232b01cd4c3dc5ef9f70b18765b7b09",
+      "gitBlobOid": "cf57e5498050ecd8c740690c368f4937300353b6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T12-44-09-900Z-format.json",
+      "sha256": "a1cf5d755ed6c7bff8c1fa6462a7b335e42b15ba51bae2a3b38ba4541a44bc8d",
+      "gitBlobOid": "cda1c0bf38aa086c433bb24ac079e880e3442fbd"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T12-44-09-900Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-48-47-725Z-build.json",
+      "sha256": "86784ba4f5a3f8e771d64d746f26d7fa2cf5c6c9b41c76bf9fa0dbdcd49e7a69",
+      "gitBlobOid": "a66f0859f13b9c7a89bc50019b61e19f0c9fe92f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-48-47-725Z-build.log",
+      "sha256": "a9f8aac5728cc5994ff1f747a3f9d1e9a910a896f122ec8a243c19c083baf563",
+      "gitBlobOid": "84582c3df95742ef3a8e034ac8d94fcd2053e39c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-55-55-962Z-typecheck.json",
+      "sha256": "3fd8f389592c45f670ccf7b0e464962b8ec69f7c026d36ea0d89f08f10707df5",
+      "gitBlobOid": "1d9fc86990b856f9f6a63774fe84fdbf2950d16b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-55-55-962Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-57-37-325Z-typecheck.json",
+      "sha256": "c0a229ea5365552af14be71955a04e8c00d326b5ac337ccd39d052f84fe63222",
+      "gitBlobOid": "598fb75bebba479a8f833d0173e672610e65ea45"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-57-37-325Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-58-47-685Z-unit.json",
+      "sha256": "1c4ff0cbe24d7f578a4a545fc9598901e651e6c56c7c491ec9b545f98ea6c114",
+      "gitBlobOid": "2164f621cc4d7d27ebf0b86cd9bac5e1459ac6af"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T15-58-47-685Z-unit.log",
+      "sha256": "c2d4592432702c77f8e3aeb6e4dd5afed7a238c56865d340e2e437ed02bfcb7c",
+      "gitBlobOid": "b0ae3299670200562f0407183a5bdb59a39fc9ac"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T16-00-06-906Z-lint.json",
+      "sha256": "4ad0dbe7c563e3b8717f470d0dcbba6500f7bfc1d9ce3e40809d81617e27a64c",
+      "gitBlobOid": "435a5014ebdcb0996183a81a5c30b7a9e3876f52"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T16-00-06-906Z-lint.log",
+      "sha256": "01612ddd7a022ff4c45b08475236ff4e1482dd8aa971b61b27acb0ea90fd88e2",
+      "gitBlobOid": "b5b1e1f79d13b046967e3f9fe6d7659a0e8db94d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T16-00-33-947Z-build.json",
+      "sha256": "7772bdbf1184aba6fb80481c20d3d7d02f4cade135c4a549b79835e006082cb0",
+      "gitBlobOid": "67e704aaef3bf5c45149d498c9576c31d190f57c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T16-00-33-947Z-build.log",
+      "sha256": "2214d9b5270e14d56040f901367514f57fe88987b1424a8d962b135e561ff19d",
+      "gitBlobOid": "a267d80bd0712281e7216dcf1a51573ea001dce8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T23-38-23-608Z-e2e.json",
+      "sha256": "4409c0f107d0a6756cf67e20aeaf2568a31bd60675ec9c7f3e1359e10f173f21",
+      "gitBlobOid": "a5a60bb03918e1b1ff84477afae5b519fa622644"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T23-38-23-608Z-e2e.log",
+      "sha256": "9cd9ed9a5b7df571521d1b10845e3aa139a07d89dcf705866bfa1aacbff01234",
+      "gitBlobOid": "d0be4f963ac6637a94f59b5b208ac3e9f92747c8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T23-40-11-341Z-lint.json",
+      "sha256": "f4e42bad9fcfc993ebde428d87692725d16cb09991f2b85570affd8c83d504d4",
+      "gitBlobOid": "3c16fa41bfc9ab1431f4e2bc9c58f565ada442c6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T23-40-11-341Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T23-44-43-260Z-format.json",
+      "sha256": "29d2bdba636e5914edcd87cfa0b7a093b8ab8a6d2dec9ffaa964d6198de97beb",
+      "gitBlobOid": "7621c4f5f58dade184e0e2237e4f57ff8a8f66c5"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-19T23-44-43-260Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-30-05-894Z-typecheck.json",
+      "sha256": "2be25cc24a45bb82e0479edfff60aa898ac752a5f9cdcd46eb17e6031dac86fc",
+      "gitBlobOid": "c6f9e6f59521f111cba283442cdb7bd79abb7533"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-30-05-894Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-31-09-935Z-unit.json",
+      "sha256": "a19620c015c079e5c2d1eb51f27a4f5ee1d70f1716f9f928f88c925849c887cd",
+      "gitBlobOid": "0b95424a80de9a2923c62110716c3fcc838d5eb5"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-31-09-935Z-unit.log",
+      "sha256": "7db67d6a01ec8aeff4dc5c02e7dbabf97ef5bde265a02482a2910c3328a291b6",
+      "gitBlobOid": "2c8ff21631d09f8389d1bfd500b801d04d1f94fb"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-36-40-649Z-typecheck.json",
+      "sha256": "0aea4da43494f775996347eacaeb7d72533f6c9c8b157daeeead285dc6e2dbe6",
+      "gitBlobOid": "f82afd8ce7be7aa59ffb680aadeee2240d7ea073"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-36-40-649Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-37-47-678Z-unit.json",
+      "sha256": "2629229cdb7c0ae8997b00f4676f06f1f0ea252e7de3e5c0cd229190bf59f0f8",
+      "gitBlobOid": "0103afa647fc52f6419b49307a8a1f03bedbb116"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-37-47-678Z-unit.log",
+      "sha256": "d2cd04824065087e0afa4b938bd7545683d8c3263651500099e764c43509c92e",
+      "gitBlobOid": "34ff1753fd7050fbddee1e7e63c8d75bd10668de"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-39-47-910Z-typecheck.json",
+      "sha256": "2d63bf6c1d98091a70886426b0320f1030a11798029f393ec293a6d383e142b7",
+      "gitBlobOid": "dc8c5af3d51d6e0cd24d59ac93bdc61f1443928a"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-39-47-910Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-40-35-707Z-unit.json",
+      "sha256": "04651aacc7a36b1fd2515de7a6c820aafae89e3868b6c7444726a60e2a98ca64",
+      "gitBlobOid": "34a0365003f5eeeddfd8755e7346bf68417c9325"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T00-40-35-707Z-unit.log",
+      "sha256": "bb798491b947ebe5c2b4ce11c0ddd7e19d00949aaf7273c0cfed3d69dfa96eea",
+      "gitBlobOid": "03308f84eaccceb8fb94f69e9cd2e9de64e29101"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-45-28-307Z-typecheck.json",
+      "sha256": "57576dac8bb328685728b1a7c5deeb6bf9ded82fd0bb8a092508992715a10b84",
+      "gitBlobOid": "1f133c5742e319d2f03edb305c862cd8767be004"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-45-28-307Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-47-17-038Z-lint.json",
+      "sha256": "c4d3b749f149fab268e2ee394a66010bb439b353e5cbedd3710ffe605e771ca5",
+      "gitBlobOid": "fe5369139773652c712c2215dba2e8106d838ddc"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-47-17-038Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-51-12-075Z-unit.json",
+      "sha256": "879817c1875cefc3724ce56855cb1e94a8f560a63d2975e4454492b776f26200",
+      "gitBlobOid": "9e193140d6bbff144bf8397c4de79ef28c21c4c0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-51-12-075Z-unit.log",
+      "sha256": "759d1d623c85e3f248caea574b3bde2f985d3c7909e048b5144c92974d50a85f",
+      "gitBlobOid": "bef789ee0329f85decefc28dfeb14234f23e6b79"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.json",
+      "sha256": "699854338a6c7dde3dbbcd0ab809eb0292358230f58ca7e41d5d47d7312c5f5d",
+      "gitBlobOid": "26f5994e19285d1fc4c05ae0da0f0121a356b3fb"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-53-23-204Z-build.log",
+      "sha256": "3ce42c8f334424eaa772975f487e2da176159fbbfde8043acd945fd92b1232b9",
+      "gitBlobOid": "8f9b34fe5c533de3f63cdcef80c5a641a6137cf4"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-56-29-970Z-e2e.json",
+      "sha256": "1357e438787421859715b8fe427eb26604ee602b48025e7ee6bad34a3ae75070",
+      "gitBlobOid": "6d3f37e16e1108ac554273832b9083ba2c9cb1bd"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T04-56-29-970Z-e2e.log",
+      "sha256": "3fe950316a6ff2bf16d964446eaf8abce85048f05c2c1ee597544646c5317dd4",
+      "gitBlobOid": "4b3242f5d3d430c068ea240163a886aa5017ff29"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-00-02-035Z-e2e.json",
+      "sha256": "babdc7b115c49105c4b212f9df7176189391315e101c1dc38b97725fbffd91ef",
+      "gitBlobOid": "8fb4c3bc2de822c18c7f8a180bf9de2906c14761"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-00-02-035Z-e2e.log",
+      "sha256": "45db27a282c82f2f6a8b50256d3963456f7a68938dabf098a7d55d5dd8303fb7",
+      "gitBlobOid": "95a7b68c964d80474a9f18b59b86b24ffbe636ec"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-03-00-938Z-typecheck.json",
+      "sha256": "0eb5e7469ea415bdcfce9a32d9a6a9b958dc42c6b87e7ce75f352a0e18b57104",
+      "gitBlobOid": "07ff91b345201c447ba9982c683535d719b7cad7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-03-00-938Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-06-31-762Z-lint.json",
+      "sha256": "2e2c5af8dafdef1bba8f2fb1b56fc7eb0105f468769ab5e0c67d9e71eb020dca",
+      "gitBlobOid": "9c94f94ef8363361b28e73b581ef8fe3895ff694"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-06-31-762Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-09-42-847Z-format.json",
+      "sha256": "575b2ec1bedd49b36750ffcadd24b735a25d189d0e26e3ced788816776cec920",
+      "gitBlobOid": "a2828fae1ad906bb757d5c0f0a676c843d0693c2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-09-42-847Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-11-18-943Z-format.json",
+      "sha256": "7f242277c3c9e4dfebf2bcc960070715f93e1ad3fb3b106d06ad893774558c30",
+      "gitBlobOid": "29fd24f29a1a9a73d858953ea648256d09f770dd"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-11-18-943Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-24-58-266Z-unit.json",
+      "sha256": "4fd6eb4a5ffc20d6970e869c17130f7fed9a9c95489212bf8f81d947af316edc",
+      "gitBlobOid": "0f1400b05221c503fe42e4496b40862fd5f60a8d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-24-58-266Z-unit.log",
+      "sha256": "b1ed2f3c15eb31d77422c1a2654218e1179413bc02bac1a377a51ece308a9e5d",
+      "gitBlobOid": "8543bb13dc00aa5ebbd913ff3fa7284ab03958e3"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-26-51-707Z-lexicon.json",
+      "sha256": "c8e92e4819988ba96ac8dbd4e9bcf0ec270cc1e31a5326e1e810cb95006dffe7",
+      "gitBlobOid": "2861a358b92613c2d42b8118fa67aab99a911f53"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T05-26-51-707Z-lexicon.log",
+      "sha256": "b7ec3ef84f403a4db769819d85772c73bf825ebbeb61f23468973a44b074e6cb",
+      "gitBlobOid": "0069cc974e0fba60cd46558cb7d54e133b798d00"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-09-06-610Z-unit.json",
+      "sha256": "36498700efc4a77d5920423f981a9e9d521bb643ecbe11b8033e9985069c0a3c",
+      "gitBlobOid": "de52648ac72fa1b140eab823d42ff55dd4c583bc"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-09-06-610Z-unit.log",
+      "sha256": "a27f9a0c3f4306ff4db10e5667ec3a030badda2b0183f5c90a2743dcdf42b616",
+      "gitBlobOid": "245937d24e2d1f7fc7f9c94ddbfe08ba3f76fc2f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-11-41-788Z-unit.json",
+      "sha256": "9f96f99cbc5e9ab4b358dd3b319671e1f2d2a0d7924414b69cb2fcefa10bfd23",
+      "gitBlobOid": "e1942b2112ac5cdaf2582b0346e3f8a3f3a5a2d0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-11-41-788Z-unit.log",
+      "sha256": "3f5fc7b6fc50b376a562afe33a0dc44bed11eb8f26c114a865ebd41a3b6ca097",
+      "gitBlobOid": "b3313da269a44cde02f38cea4fd6968246a5d9aa"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-13-42-082Z-typecheck.json",
+      "sha256": "4210ebc01602c7dc9ced16ec40b8d48686d52b7be7ba9f14b5f9f884aafa692d",
+      "gitBlobOid": "691856a3d8e586c1c48c0ac75b48917fbf487c25"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-13-42-082Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-15-53-198Z-lint.json",
+      "sha256": "27eec2fba572f7373b4f48b8079b3170c9d724c0581f608b68160267c4a837d1",
+      "gitBlobOid": "5be35b487622a2aacacea492925ba15b12a138e1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-15-53-198Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.json",
+      "sha256": "9e08193ee74d6fac22bc71a80ac964891987be36bc0cb117c080c34d4df00d27",
+      "gitBlobOid": "9a7a0aea3fb130763e8679dfcfae5fc48f9e50e5"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-16-53-813Z-build.log",
+      "sha256": "321a04f281e50660f23ee512055897a757717eb1d68a6751caf43598c835d03c",
+      "gitBlobOid": "b54631f879927e41fa1f315b5816e83d247380fe"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-20-54-023Z-e2e.json",
+      "sha256": "75a8d56f82a2300295e38b935866247ea3d4dfa552d3f4f704f4dd560855cb0f",
+      "gitBlobOid": "25bb9f999051e8f958c80b4007a75eeff2b2143e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-20-54-023Z-e2e.log",
+      "sha256": "f54cc1e1f96cad8ba07579ae2f0477313c033a0b2bb615a94ad411e83d17c513",
+      "gitBlobOid": "15cfc9ee29f0a273915e3a4c063b5f99fce8c41c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-23-57-191Z-e2e.json",
+      "sha256": "8e06498f20a6cd8edfc28bec7d3b9694652f4876eeba5f17882e8105932b8977",
+      "gitBlobOid": "b97bf35e812b960007ecdad4069361faf5fe3517"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-23-57-191Z-e2e.log",
+      "sha256": "81669855d038e50b0c16bb425a48d0ea1eda8bdc7159b3a1edb311a79e41e25c",
+      "gitBlobOid": "1cc6ee8b586f92a33a480708f95140ee00a10e89"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.json",
+      "sha256": "b7d80f99bed2a5ea3bb8f97f3f1b0b8d14b3cb69b7f908a7dd24d55da56817c3",
+      "gitBlobOid": "8d8ca84a2a23a052a9a4a088783738f865635d13"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-27-24-706Z-unit.log",
+      "sha256": "7791291aef41187ecbe23938098edb94dadb87f3628f2defce1c3cdcc07f8ad6",
+      "gitBlobOid": "1d993a0d075ac4b011c9e12a3d9ab4044844c11b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-28-58-250Z-typecheck.json",
+      "sha256": "fc73d83b10140bdc618b4245748acd3db2426986acd2f3fd4f60b1b0a8ee96d9",
+      "gitBlobOid": "0e554b528c7c8388a804328afa8fdaab51c669c4"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-28-58-250Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-30-00-825Z-lint.json",
+      "sha256": "ebda044d67f79362380b9f40aa7c05d56b43ec0598440020d7cc41b806418d18",
+      "gitBlobOid": "1afa27db7a2db453f0f7c5b8af40386d0120fe56"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-30-00-825Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-31-08-971Z-licenses.json",
+      "sha256": "dbdc6ab494db816a249917cdcc8d5a8756f564b26803114ea7a1b2ecb5c9df7f",
+      "gitBlobOid": "025b3f18298c83c3435be7ba8dd85c236980b9d6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-31-08-971Z-licenses.log",
+      "sha256": "1bfca2656a65191e46b2c055ad89cd616d3b3b2404f180838ffb764ce39a76c0",
+      "gitBlobOid": "1097aae036cdd1870100f4cd93ba8aabdfff76bf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-33-53-678Z-format.json",
+      "sha256": "e55b2aaa9808ac0c056e158bab1f0ecd7698caeb86784b27460e128bfa64c84b",
+      "gitBlobOid": "1d1e9f39fc898cf0fca13396f71ad5527b36f3ed"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-20T15-33-53-678Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-19-46-651Z-unit.json",
+      "sha256": "aa83529ed5e9de69b8bd2ecc6b68d0359dd1f63d422d521a459a363f3a965824",
+      "gitBlobOid": "7dee6ac9687e904267e38b871a27cf7368c2c020"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-19-46-651Z-unit.log",
+      "sha256": "4748923c39b2369d57d323bd7e3646fa74f9c172f08b11536bbaa97b6e2085c2",
+      "gitBlobOid": "e3943497d46b275fe5fdbea232e0574dab09053d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-29-18-918Z-unit.json",
+      "sha256": "2ef8ed2e32ae92b913581119e710d51a5077459aadd5f0d61ab686a281cdc49c",
+      "gitBlobOid": "4ea8b97ab2332b94b00104bd3ece9ddf3d431874"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-29-18-918Z-unit.log",
+      "sha256": "5bbb0a35be4d3fdbfc335a1e9c5d5223c6f9229bdaf1c44299caeaea86512a2c",
+      "gitBlobOid": "b281239611ea1525d9cbe4c1fb2332757f7b7983"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-30-51-871Z-lint.json",
+      "sha256": "2b58b68037b67a13297b54b6367d3fb23bf82503cb46cdf1998e3da1f4dfe4e2",
+      "gitBlobOid": "7acba2f95cd20b2c5af7c4668b338c8d44b96646"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-30-51-871Z-lint.log",
+      "sha256": "8aaa287dd4ad0bcf0be7eac76782bad477da01ae5c123f046f4be473cbbafdfc",
+      "gitBlobOid": "dfd47211a1f13aafee3df874e9b8862d35ca5b57"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-32-43-908Z-lint.json",
+      "sha256": "8d189b7bbd704a0a3f62fc0c1466052c54f9ed7bf59623e3bbc98efb54a773d8",
+      "gitBlobOid": "09f77625c056141fc3a6f48eceadc348ea97b85e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-32-43-908Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-35-08-617Z-unit.json",
+      "sha256": "fb4ec92ba6ff697e0a7ed542c249fb511125eef1d58f14e73b5867fa441d0a59",
+      "gitBlobOid": "b1f001b2361aeef940c316ba8d5389f461cf4b90"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-35-08-617Z-unit.log",
+      "sha256": "9b26b8354a526a69a69c0a8ee88708f1084e94c9f22081f614b00d5069d7f6d4",
+      "gitBlobOid": "525506f92967ec50e7eb970671963019d271b96c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-36-22-887Z-build.json",
+      "sha256": "d613ed92795b337881723177966674bf4ccbc0cd8adc4e2411920384471e5950",
+      "gitBlobOid": "0088db4017484ebe9994a8208e53de1577b1cfc4"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-36-22-887Z-build.log",
+      "sha256": "601c2fb11aa449cc469102e584dd55a5a3c488757d2a24a47b49603f8c9a9579",
+      "gitBlobOid": "e0e3cb609902de526dbb06ecb730f982f4074197"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-38-49-490Z-unit.json",
+      "sha256": "0d94955ab74fed470c12223d8ad24b5caef324d63a164ed72ca9cf5e769e65cc",
+      "gitBlobOid": "a842176a7e19f8ec7e5b1e25799b9361c39739a8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-38-49-490Z-unit.log",
+      "sha256": "3da91506022106b48d7994780cb5b7a8966e5edb95bda8908c438a02e4c634bd",
+      "gitBlobOid": "b4f825153465aa4efae0d6438ab0eeee67014a01"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-40-53-716Z-typecheck.json",
+      "sha256": "670828e22ebe585c2f7e754210ccf556baa9688df4f227823737b22e0b546751",
+      "gitBlobOid": "27424df423497efb8123cf1151ef6b9fcaaf22fa"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T02-40-53-716Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-14-36-695Z-build.json",
+      "sha256": "e32031992f59fa4a1ec40f7174f11856df543a541e771a376d5d9e8a78a395c3",
+      "gitBlobOid": "66af2a0502b7b08670e3f5f33a26c2c35ccd8ad9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-14-36-695Z-build.log",
+      "sha256": "87e884ac590a2522607f5cfd446638d7e5c3b303e9a047d05637b942f5f4bae4",
+      "gitBlobOid": "36a92efc6fe6145269f1800de26256d4e2dac50f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-17-14-503Z-e2e.json",
+      "sha256": "099f0b92d3f6763b58dd4ddf8b0caa522b39b91a2ec0929d9eef8a0e8d043ff7",
+      "gitBlobOid": "6831a2f7bc7473ac8c7b4390d964042ae0df961d"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-17-14-503Z-e2e.log",
+      "sha256": "d671fb4e44f89ae384439231b8502f11def86e40300888e6288cdf509ed9ff90",
+      "gitBlobOid": "412128930245aeac4ad889194f6f5b413e0993a6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-20-59-062Z-build.json",
+      "sha256": "e43d0629f3e40d5552112e34e54021cabbc383a78905f72bbab770975439162c",
+      "gitBlobOid": "f50a2a45fc56a3b31c59134759d7446bdb503ef7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-20-59-062Z-build.log",
+      "sha256": "7d8cd84d5150da3df1d79ad5cce8a60a81b44c45264b1de8d15ea7d17224bc88",
+      "gitBlobOid": "ec9dd761d35402d9bbea279272140b3904b2803e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-25-06-478Z-e2e.json",
+      "sha256": "8e8a2382b00f5d2598a313a7c1d8cc459a18d66b7be7ac6e72ce85c7e21516aa",
+      "gitBlobOid": "739b749f35390aa4a2d4aff79d17dd9bbae4ec4b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-25-06-478Z-e2e.log",
+      "sha256": "4626427029f7e18f9af70a06a8d08290ff3ff71009cccb70d253e5767ca0bb0c",
+      "gitBlobOid": "8acd61dbe635ddd26c2617d48e2d18502fe5cc8f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-30-10-443Z-lint.json",
+      "sha256": "4b699540b348ccb08a15978ed9e7dfe2c0b30944955ad66581f71b2c9f2e0b78",
+      "gitBlobOid": "b379ac1c72bb16c031cdfa47491fac23fe750f94"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-30-10-443Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-34-21-079Z-typecheck.json",
+      "sha256": "d4d15ef1d4023840aa917a14454487cf2d88cb2551125f09e797dc8308750aea",
+      "gitBlobOid": "06652443caa1c959fda931fb9f5c4ae25f8106fb"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-34-21-079Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-38-30-699Z-format.json",
+      "sha256": "70cdd75293d4aef8ca2477050a4d7c347eece8289ae14d9f1f57847cbde8f18e",
+      "gitBlobOid": "7480bad1f21b683cb134b656c3823ab7e59a9efd"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-38-30-699Z-format.log",
+      "sha256": "3ef7e9f47489098e1f30ff269cef31405d21c1147e5e6e813656507baa1019a3",
+      "gitBlobOid": "718295487fb8adf029ed8611038978e822721863"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-39-16-167Z-format.json",
+      "sha256": "cbdda9f2748a9131871bed0d06dfd16a034cf3d753a0c0cd7951349951eb6027",
+      "gitBlobOid": "1cfb746abd46533bfef936d4ed70657ddab3dfea"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-39-16-167Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-40-24-503Z-build.json",
+      "sha256": "9078c189d44d7e95386bbeb676ea3b64e446361f5cdd00e3f50cd09e2e0abc3f",
+      "gitBlobOid": "78006a2f341791d0a19e37ee6db6922933818b37"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-40-24-503Z-build.log",
+      "sha256": "d08785c055279597bd5f23ee8986311692ac6f806ae51206d169ad582f6319e9",
+      "gitBlobOid": "edf53b761441e5b68a6a5eb253258c4ef43f5672"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-41-12-769Z-unit.json",
+      "sha256": "4e90a936b3902397401afd8d039fb9908099adc3b193d69197600fe394bb4606",
+      "gitBlobOid": "ee3f92d58fa86c0456525abcf4059374c1f336bf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-41-12-769Z-unit.log",
+      "sha256": "bfb5dbb196fe6f1b37df1c99c4e22d499fa8418e61f513590789e6a908afa6a5",
+      "gitBlobOid": "b817423b96fa82f7830f7ecd6d4ecf6b4395c9e3"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-45-28-054Z-e2e.json",
+      "sha256": "c1e6e3f962659d12bd617bf31f484b3beeb56dc6dda8f38ef835e98f79a687ac",
+      "gitBlobOid": "1052dff7a45d9dd555cbbdd14ad201e2526f3816"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-45-28-054Z-e2e.log",
+      "sha256": "82b4e8e91435cc3485709a8189916d20564f68840648b2a8232c1fa1fb535f09",
+      "gitBlobOid": "0099776567c0447d58ca388d3944ed0aae72f082"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-48-25-937Z-build.json",
+      "sha256": "a4b5b9ba59d91ea8030c6c449db26924e7c467c370ac6973a5878d4d835117c6",
+      "gitBlobOid": "f77c773f120076cbf3356e07b252832a0b40cc27"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-48-25-937Z-build.log",
+      "sha256": "1f48034195705a2f2ea411eabf1471fcdd91c8c4d0b5f9f9ac94646889f4f808",
+      "gitBlobOid": "4d8df93eafcada014ecd0608d8ca44295cfbafed"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-51-54-303Z-e2e.json",
+      "sha256": "caaf46355bf91d2878db9416273db48518271d0fefcc1f38537618dec4ce26b9",
+      "gitBlobOid": "727b501efda258dbb69477a17d2271e5f6fdd465"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-51-54-303Z-e2e.log",
+      "sha256": "eace7e7fabc3379d9db9e480e11227f839d38924583e237b0add737d8140e5e3",
+      "gitBlobOid": "76ee077b00c8bd34691d9352ad380054b735dafb"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-56-36-884Z-build.json",
+      "sha256": "6ff0285a5ac4018af640f79070c3c4ed272e70744282c8a4e1f7901961486925",
+      "gitBlobOid": "b98a7575a2d6ce65c39fc3edc9c503a5ef2da78c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-56-36-884Z-build.log",
+      "sha256": "c9c11d897a78a4d1bcbea0f92d4ab1935c116a1c804bf7b3642096dd5eed50ea",
+      "gitBlobOid": "fbc739dcb2656a0acc23eee09ce6a6933be061c6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-57-47-769Z-e2e.json",
+      "sha256": "e5d2df2b00ccb928d55ecb9f5f275cc1861ac74a74f444c3454095888fc8e6db",
+      "gitBlobOid": "26d8869915a8f2d86651d983da2704934005472e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T07-57-47-769Z-e2e.log",
+      "sha256": "f49a679b4c1cdbdbe7e111f61731976bcaa320b4470c672fb05ee584fd5b75df",
+      "gitBlobOid": "d88b383be78d69c06f14a520c364bba037c33e47"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T08-00-31-355Z-lint.json",
+      "sha256": "981f0b0ca6aa2ae274ab403b18bde3fcb49977ef846b1c32a7ffaa6704b96f06",
+      "gitBlobOid": "b7057c491ba3f7970a7022b87f1e45510fe05a72"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T08-00-31-355Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T08-01-23-389Z-format.json",
+      "sha256": "4026457c0364985a479deabbd28be42d28bda79de79011e56bb1fb627a13298d",
+      "gitBlobOid": "8b95220e22098627111401300b61a9124b784a22"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T08-01-23-389Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-48-06-177Z-typecheck.json",
+      "sha256": "40b5873fdaa8c760ddd6a69872e0351795c0e1888f0832fc8d8e0e2be7e089e3",
+      "gitBlobOid": "9c36b2f1893231dd89ceb9cda4da38ba6e703e6f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-48-06-177Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-50-03-832Z-unit.json",
+      "sha256": "f291bae65ac074bd3d26623ec3509155130f1c2a4bb9af2fd2cc5c866319aed2",
+      "gitBlobOid": "ffc84408ef253dfe1b432be62fd0762018f450e1"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-50-03-832Z-unit.log",
+      "sha256": "e07d92eb40459bff5e11dad617643bce0bf51891dd1ec1e4ce65abd353ec6968",
+      "gitBlobOid": "1acc353e80ab186adbb47797c8f6b1f0fa83c18b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.json",
+      "sha256": "8938b1123ef23f5d9c9a8f6afce63d6fb68c304768dc7a1e38a467e4177f6bcd",
+      "gitBlobOid": "1443155de5d1cf99209e10eace34159b4004454c"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-52-57-232Z-build.log",
+      "sha256": "0517a4ee4bfe21387cb2c2de2af7fe1aa0b8416eb95ff7b4dbab63b85aa566e0",
+      "gitBlobOid": "b7ce84870b70221344bd178a4d5a8e906657c245"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-54-41-719Z-e2e.json",
+      "sha256": "f5c7e9e9b7fd9d58df526338ad984356acd5ee61196646253b75119ca7fc0b01",
+      "gitBlobOid": "ebfaf163048983e9c972ff75348a5e37d09e8e92"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T12-54-41-719Z-e2e.log",
+      "sha256": "f01b87fe4a9ec655373e3b2359b2a69623c680e678a32069792a275917331ad3",
+      "gitBlobOid": "00a29b87838e357b32b0d4846d503d81bb5f09b0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-00-56-769Z-e2e.json",
+      "sha256": "b3648969696aded1c5c036c0a8938d839055ce0afec26b622cd52513b1969ff6",
+      "gitBlobOid": "06876710cdc85ec9a35fa5a53b3cc0574cabffdf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-00-56-769Z-e2e.log",
+      "sha256": "75d7f7fcdeaf2a85e768ff3259997a914ecdd22af2ad43b43fecd35f75db79c5",
+      "gitBlobOid": "aadf6f2b38f267c08f159361580967d07c707f6b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-03-27-671Z-e2e.json",
+      "sha256": "2d15f205da7d79d7fad65308fa7b5ba27cf3d61389f166c7c293e5972dc2ee1e",
+      "gitBlobOid": "ced3a21fd28a4c3e651ad97d5366f16ac8152e6b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-03-27-671Z-e2e.log",
+      "sha256": "545a6a0198bc3fda88f03020c21e2110bb0ec525a7055ed8b79d6c97d195ea2a",
+      "gitBlobOid": "85869e7c0ee55c7b07e8844aaf4b64bc0979b099"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-06-35-645Z-typecheck.json",
+      "sha256": "210918fb172e6a91cd484a76a6aa35fede566ab59cd3e7e45902bd52e0006384",
+      "gitBlobOid": "647f7afc62e71d966497b4e40b8d0b0493c76c98"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-06-35-645Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-07-51-906Z-lint.json",
+      "sha256": "f6377717bac9255bd208c519beb35ce3bd7876ac46aa436cc70f1fdfe1421b2d",
+      "gitBlobOid": "e0648a7ca4463ba15491ea1ba20d43c2003d8c59"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-07-51-906Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-10-25-712Z-format.json",
+      "sha256": "966f006ecbfc20fab1d3f154f44b227ebe4eb73c8fd18f087441cf81c0e45c41",
+      "gitBlobOid": "6c383293c931c62b721fd0b8e5b9bbb53b3b9e85"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T13-10-25-712Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-48-38-442Z-unit.json",
+      "sha256": "af17be5a2a92827dca0e6a7489be551756c74c03ae1a7bc0a89992449c443cbf",
+      "gitBlobOid": "f2aa8ef116c89c8dfe28016fdf2afb3c442b8b06"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-48-38-442Z-unit.log",
+      "sha256": "8ad3568110ca2c26a6a9d83efdb7a0dac85b36f5f2db596a870334fcdd559aca",
+      "gitBlobOid": "d35a0ceeeb545e2914d78ea87d1337f849050bd8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-51-59-595Z-unit.json",
+      "sha256": "b708ed8cda7338543c712daca0d958aa435e4dc9c580a63d4907242da77ebf06",
+      "gitBlobOid": "a7e739f3bb33727c471238d1ba23a71b5d85b0e8"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-51-59-595Z-unit.log",
+      "sha256": "4d61c427e9d30cbea8b5cd50e7d0fa7deedc2fa06d0859f5d38e83fc104b57de",
+      "gitBlobOid": "62f7946276ba7ceccb21e6d8c4e6f4d0c6043452"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-53-51-164Z-typecheck.json",
+      "sha256": "5b1374398e3bf503e68e54a6176700d5b09800c63b91c3943cb7c29986f41cc5",
+      "gitBlobOid": "7135ac6086b311363b4176cb16a23c1be52884ac"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-53-51-164Z-typecheck.log",
+      "sha256": "7b0d1ce9caa072274167650c6cb5ce35c17d8ec0cd41f8f738b5dcafa35a96e7",
+      "gitBlobOid": "b78259643d0148e9a01dcde673ae426d6936cf43"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-55-07-525Z-typecheck.json",
+      "sha256": "64ce63bbe5d04b79bcaaffea76c7a31c9d8b4ba5140330f1275d6a2169e54f98",
+      "gitBlobOid": "0238ae80dda604aac7f9552d2b4910dfd87974b0"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-55-07-525Z-typecheck.log",
+      "sha256": "c6aba64cff410a2d1479bd461705460157681b6668ea80aa33033d3d4dc1095c",
+      "gitBlobOid": "cc23602f9c841b69c89301b0066553008344160b"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.json",
+      "sha256": "1aed9a481f4a759e332d7b135551c0eccbe62913b5a2cdfeb427c50ada6bfe87",
+      "gitBlobOid": "81addf1eee842c24db93375e063c3628971bc2a7"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-56-30-090Z-unit.log",
+      "sha256": "3c516d39f5e5edd89167002785a8098b162b60355fc9e8fbdfd331a510cae683",
+      "gitBlobOid": "4663509b6354114cad8c88604712e165890e4647"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-58-16-766Z-lint.json",
+      "sha256": "894728da41ac89d1c1b60b5e98aaa3d81e284feb6c1ec985c2896d3eec280d00",
+      "gitBlobOid": "e45b0dd9389dfbdd9abd93ad7c71abd7231f189e"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-58-16-766Z-lint.log",
+      "sha256": "720c0120366030c652fdd1bd038823b8d491a688ed603128ce355cb95594d925",
+      "gitBlobOid": "19f4d57423e0fe380ed95da9a67695bcb8998de2"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.json",
+      "sha256": "f10b03bde76b21f2ee13d8db3e07b10a2cba71d7e0f6e14c6cb5bcac5de8bba8",
+      "gitBlobOid": "5cbeea1b51b6332f2295520df758502b918a8777"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-21T23-59-28-973Z-build.log",
+      "sha256": "ccd5d019776db55a5ff55793f11f743a4695caecf9c29b31d480e4b55e4b5d22",
+      "gitBlobOid": "7c9ac5dcdda458b1d22aa0d6d23401f9c58908b6"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-22T00-05-31-322Z-licenses.json",
+      "sha256": "2dd0e7cc1fd31ce99a4dd0507360e857c6e7a6c8a1904a22613a096068abcbad",
+      "gitBlobOid": "fb11103e5cb2960371f337be8b90f686ebbc5d97"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-22T00-05-31-322Z-licenses.log",
+      "sha256": "1bfca2656a65191e46b2c055ad89cd616d3b3b2404f180838ffb764ce39a76c0",
+      "gitBlobOid": "1097aae036cdd1870100f4cd93ba8aabdfff76bf"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-22T00-06-32-945Z-e2e.json",
+      "sha256": "11aa27e992986707c8a491c522ea388b8d746eadde8cf9f2873df5de5e146c53",
+      "gitBlobOid": "b40332094cc3a4fa60308654af50e876f94798b9"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-22T00-06-32-945Z-e2e.log",
+      "sha256": "5f20c9983a996708921f7a93c27f397122a726533e34f84bd6252d9074d75417",
+      "gitBlobOid": "b21100a740289028f233dab6c5d28b4f84c42b4f"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-22T04-56-21-172Z-format.json",
+      "sha256": "61aca5e346fbfa710ca29dc4bd773c1ef53ce27426696e520240faf0f2fd5a46",
+      "gitBlobOid": "40422fbcd7651e2c068b861b68a0b84504512005"
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-22T04-56-21-172Z-format.log",
+      "sha256": "8745e9cda07a456f2c0ad1e2f032f5e2f9e4b0fc58221b1a5b83f32bbb2bcfd3",
+      "gitBlobOid": "296aba5692284f01747fba6f17a06123f39ef9f9"
+    },
+    {
+      "file": "docs/competition/test-results/README.md",
+      "sha256": "888829323df6283ebbcc1ab49599c78c1cabb66e284cd240517b0ba595d9c873",
+      "gitBlobOid": "71e2a1760282e872747e657ebf594d0f46890cc0"
+    }
+  ],
+  "note": "索引覆盖至真实内容提交；检查点自身哈希由Git保存，不递归生成自引用索引。"
+}

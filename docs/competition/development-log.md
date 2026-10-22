@@ -128,7 +128,7 @@
 - [实际工作摘要](prompt-history/phase071-release-prep/work-summary.md)
 - [原始 Prompt](prompt-history/phase071-release-prep/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：a148511。
+- 已关联提交：a148511、e3aa340。
 
 ## 本地归档事件
 
@@ -379,3 +379,4 @@
 - 2026-10-22T00:07:52.739Z · test_recorded · phase071-release-prep
 - 2026-10-22T04:56:29.480Z · test_recorded · phase071-release-prep
 - 2026-10-22T04:57:05.792Z · followup_captured · phase071-release-prep
+- 2026-10-22T04:57:37.922Z · git_commit · phase071-release-prep · e3aa3406331ae3901af585843787816b13d9f948
