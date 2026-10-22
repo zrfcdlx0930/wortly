@@ -38,7 +38,7 @@ export function Progress({
       aria-valuemax={safeMax}
       aria-valuenow={safeValue}
     >
-      <span style={{ width: `${(safeValue / safeMax) * 100}%` }} />
+      <span style={{ transform: `scaleX(${safeValue / safeMax})` }} />
     </div>
   )
 }

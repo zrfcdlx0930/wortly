@@ -249,3 +249,15 @@
 {"recordedAt":"2026-10-22T05:03:20.292Z","type":"stage_started","stageId":"phase072-ui-polish","startHead":"ce290073fd4e45c57cbbce104ff8a8df1db0adbf"}
 {"recordedAt":"2026-10-22T05:05:00.467Z","type":"visible_messages_captured","stageId":"phase072-ui-polish"}
 {"recordedAt":"2026-10-22T05:06:58.584Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-22T05:08:31.604Z","type":"git_commit","hash":"db5f5029ef0d0ccf5b578e29b22b5ee1b6609265","stageId":"phase072-ui-polish"}
+{"recordedAt":"2026-10-22T05:09:10.116Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-22T05:09:57.713Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-22T05:11:15.220Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-22T05:12:10.874Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-22T05:14:16.918Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-22T05:15:34.208Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-22T05:17:38.078Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-22T05:18:46.693Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-22T05:20:55.038Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-22T05:22:11.001Z","type":"visible_messages_captured","stageId":"phase072-ui-polish"}
+{"recordedAt":"2026-10-22T05:22:53.224Z","type":"test_recorded","stageId":"phase072-ui-polish","profile":"format","exitCode":0}

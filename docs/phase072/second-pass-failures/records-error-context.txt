@@ -1,0 +1,244 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: ui-layout.spec.ts >> 1366x768 首页与记录核心信息完整处于首屏
+- Location: e2e\ui-layout.spec.ts:33:3
+
+# Error details
+
+```
+Error: expect(received).toBeLessThanOrEqual(expected)
+
+Expected: <= 637
+Received:    653
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [active] [ref=e12]:
+    - complementary "应用缓存提示" [ref=e13]:
+      - status [ref=e14]: 页面已缓存，现在可以离线打开。
+      - button "知道了" [ref=e16] [cursor=pointer]
+    - generic [ref=e17]:
+      - generic [ref=e19]:
+        - heading "每一步，都留下印记。" [level=1] [ref=e20]
+        - paragraph [ref=e21]: 从第一词开始积累，按照自己的节奏慢慢来。
+      - paragraph [ref=e22]:
+        - generic [ref=e23]: 未开始
+        - text: 当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - region [ref=e27]:
+              - heading "累计学习词汇" [level=2] [ref=e30]
+              - paragraph [ref=e31]:
+                - strong [ref=e32]: "0"
+                - generic [ref=e33]: 词
+            - region [ref=e34]:
+              - heading "完成复习数量" [level=2] [ref=e37]
+              - paragraph [ref=e38]:
+                - strong [ref=e39]: "0"
+                - generic [ref=e40]: 次
+          - generic [ref=e41]:
+            - heading "第一步，还没开始。" [level=2] [ref=e42]
+            - paragraph [ref=e43]: 当前到期0词 · 有效作答会话0次 · 客观正确率暂无数据。
+            - group [ref=e44]:
+              - generic "查看学习次数与作答明细" [ref=e45] [cursor=pointer]
+            - paragraph [ref=e46]: 累计词数表示首次学习完成，不代表长期掌握。复习次数仅统计有效FSRS评分；隔离演示和候选预览不写入这里。
+            - link "进入正式学习" [ref=e47] [cursor=pointer]:
+              - /url: "#/learn"
+            - link "查看到期复习" [ref=e48] [cursor=pointer]:
+              - /url: "#/review"
+            - link "薄弱点强化" [ref=e49] [cursor=pointer]:
+              - /url: "#/reinforce"
+        - region [ref=e50]:
+          - heading "薄弱维度概览" [level=2] [ref=e51]
+          - paragraph [ref=e52]: 有练习记录后，再显示各维度的正确率。
+          - paragraph [ref=e53]: 当前0项可强化弱项，标记与历史错误次数分别保存。
+          - generic [ref=e54]:
+            - region "名词词性" [ref=e55]:
+              - generic [ref=e56]:
+                - heading "名词词性" [level=3] [ref=e57]
+                - generic [ref=e58]: 暂无数据
+              - paragraph [ref=e59]: 把 der、die、das 和单词一起记
+            - region "名词复数" [ref=e60]:
+              - generic [ref=e61]:
+                - heading "名词复数" [level=3] [ref=e62]
+                - generic [ref=e63]: 暂无数据
+              - paragraph [ref=e64]: 留意词尾，也留意变音
+            - region "中文释义" [ref=e65]:
+              - generic [ref=e66]:
+                - heading "中文释义" [level=3] [ref=e67]
+                - generic [ref=e68]: 暂无数据
+              - paragraph [ref=e69]: 先认出意思，再放进例句
+          - paragraph [ref=e70]: 统计客观题累计表现；整体FSRS评分独立保存。弱项需两个不同后续会话成功才解除，同一会话最多计一次。没有记录时不计算正确率。
+  - navigation "主导航" [ref=e71]:
+    - link "学习" [ref=e72] [cursor=pointer]:
+      - /url: "#/"
+    - link "主题词库" [ref=e76] [cursor=pointer]:
+      - /url: "#/library"
+    - link "学习记录" [ref=e80] [cursor=pointer]:
+      - /url: "#/records"
+```
+
+# Test source
+
+```ts
+  1   | import { expect, test } from '@playwright/test'
+  2   | 
+  3   | test('完成演示并刷新后，正常页面仍是未开始状态', async ({ page }) => {
+  4   |   await page.goto('/#/demo')
+  5   |   for (let i = 0; i < 3; i++) {
+  6   |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  7   |     await page.getByRole('button', { name: '记住了', exact: true }).click()
+  8   |     await page
+  9   |       .getByRole('button', { name: i === 2 ? '完成演示' : '下一个词' })
+  10  |       .click()
+  11  |   }
+  12  |   await page.getByRole('link', { name: '返回学习首页' }).first().click()
+  13  |   await expect(page.locator('.daily-count strong')).toHaveText('0')
+  14  |   await expect(page.locator('.review-card strong')).toHaveText('0')
+  15  |   await expect(page.locator('.streak-title strong')).toHaveText('0')
+  16  |   await page.getByRole('link', { name: '学习记录', exact: true }).click()
+  17  |   await page.reload()
+  18  |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  19  |   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
+  20  |   await expect(page.getByRole('progressbar')).toHaveCount(0)
+  21  |   await page.getByRole('link', { name: '主题词库', exact: true }).click()
+  22  |   await expect(page.locator('.published-count')).toHaveCount(8)
+  23  |   await expect(page.locator('.published-count')).toHaveText(
+  24  |     Array(8).fill('0 个已发布'),
+  25  |   )
+  26  | })
+  27  | 
+  28  | for (const [width, height] of [
+  29  |   [1366, 768],
+  30  |   [1440, 900],
+  31  |   [1920, 1080],
+  32  | ] as const) {
+  33  |   test(`${width}x${height} 首页与记录核心信息完整处于首屏`, async ({
+  34  |     page,
+  35  |   }) => {
+  36  |     await page.setViewportSize({ width, height })
+  37  |     for (const route of ['/', '/records']) {
+  38  |       await page.goto(`/#${route}`)
+  39  |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  40  |       // 缓存提示异步出现；必须在它占位后验证首屏，不能靠时序漏测。
+  41  |       await expect(
+  42  |         page.getByRole('complementary', { name: '应用缓存提示' }),
+  43  |       ).toBeVisible()
+  44  |       await page.evaluate(() => document.fonts.ready)
+  45  |       if (route === '/')
+  46  |         await expect(page.locator('.daily-card > div').first()).toHaveCSS(
+  47  |           'display',
+  48  |           'flex',
+  49  |         )
+  50  |       const bounds = await page.evaluate(() => {
+  51  |         const main = document.querySelector('main')!
+  52  |         return {
+  53  |           scroll: main.scrollHeight,
+  54  |           available: main.clientHeight,
+  55  |           contentBottom: main.lastElementChild!.getBoundingClientRect().bottom,
+  56  |           mainBottom: main.getBoundingClientRect().bottom,
+  57  |           navTop: document.querySelector('nav')!.getBoundingClientRect().top,
+  58  |         }
+  59  |       })
+> 60  |       expect(bounds.scroll).toBeLessThanOrEqual(bounds.available + 1)
+      |                             ^ Error: expect(received).toBeLessThanOrEqual(expected)
+  61  |       expect(bounds.contentBottom).toBeLessThanOrEqual(bounds.mainBottom)
+  62  |       expect(bounds.navTop).toBeGreaterThanOrEqual(bounds.mainBottom)
+  63  |       if (width === 1366)
+  64  |         await page.screenshot({
+  65  |           path: `docs/phase06/screenshots/1366-cache-notice-${route === '/' ? 'home' : 'records'}-after-fix.png`,
+  66  |         })
+  67  |     }
+  68  |   })
+  69  | }
+  70  | 
+  71  | test('低窗口、200% 等效视口与放大字体下保留完整可滚动内容', async ({
+  72  |   page,
+  73  | }) => {
+  74  |   // 683×384 CSS 视口等效于 1366×768 屏幕在 200% 页面缩放时的布局空间。
+  75  |   for (const scenario of [
+  76  |     { width: 1366, height: 500, font: 100 },
+  77  |     { width: 683, height: 384, font: 100 },
+  78  |     { width: 1366, height: 768, font: 150 },
+  79  |   ]) {
+  80  |     await page.setViewportSize(scenario)
+  81  |     for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
+  82  |       await page.goto(`/#${route}`)
+  83  |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  84  |       await page.evaluate((font) => {
+  85  |         document.documentElement.style.fontSize = `${font}%`
+  86  |       }, scenario.font)
+  87  |       await page.evaluate(() => document.fonts.ready)
+  88  |       expect(
+  89  |         await page.evaluate(
+  90  |           () => document.documentElement.scrollWidth <= innerWidth,
+  91  |         ),
+  92  |       ).toBe(true)
+  93  |       if (route === '/' || route === '/records') {
+  94  |         if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  95  |           await page.getByRole('button', { name: '知道了' }).click()
+  96  |         await page.screenshot({
+  97  |           path: `docs/ui-optimization/after/${scenario.width}x${scenario.height}-font${scenario.font}-${route === '/' ? 'home' : 'records'}.png`,
+  98  |         })
+  99  |       }
+  100 |       const main = page.getByRole('main')
+  101 |       // 滚动到末尾后，最后一段内容应能完全到达可见区域，且不被导航遮住。
+  102 |       await main.evaluate((el) => {
+  103 |         el.scrollTop = el.scrollHeight
+  104 |         window.scrollTo(0, document.documentElement.scrollHeight)
+  105 |       })
+  106 |       const tail =
+  107 |         route === '/demo'
+  108 |           ? page.locator('.demo-bottom-note')
+  109 |           : route === '/settings'
+  110 |             ? page.locator('.offline-info p').last()
+  111 |             : route === '/records'
+  112 |               ? page.locator('.panel-footnote')
+  113 |               : route === '/library'
+  114 |                 ? page.locator('.inline-callout')
+  115 |                 : page.locator('.home-explore')
+  116 |       await tail.scrollIntoViewIfNeeded()
+  117 |       const bounds = await tail.boundingBox()
+  118 |       expect(bounds).not.toBeNull()
+  119 |       expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(
+  120 |         scenario.height + 1,
+  121 |       )
+  122 |       if (scenario.width >= 1024) {
+  123 |         const mainBounds = await main.boundingBox()
+  124 |         expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(
+  125 |           mainBounds!.y + mainBounds!.height + 1,
+  126 |         )
+  127 |       } else if (route !== '/demo') {
+  128 |         const navigation = await page
+  129 |           .getByRole('navigation', { name: '主导航' })
+  130 |           .boundingBox()
+  131 |         expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(navigation!.y)
+  132 |       }
+  133 |     }
+  134 |     await page.evaluate(() => {
+  135 |       document.documentElement.style.fontSize = ''
+  136 |     })
+  137 |   }
+  138 | })
+  139 | 
+```

@@ -5,7 +5,7 @@ import {
   Check,
 } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { InitialStateNotice, PageHeading } from '../components/ui'
+import { InitialStateNotice, PageHeading, Progress } from '../components/ui'
 import { themes } from '../domain/themes'
 import { learningStats, dailyPlan } from '../domain/learning/engine'
 import { localDay } from '../domain/learning/model'
@@ -64,6 +64,11 @@ export function HomePage() {
             <strong>{stats.newWords}</strong>
             <span>/ {data.goal} 词 · 今日首次学习</span>
           </div>
+          <Progress
+            value={stats.newWords}
+            max={data.goal}
+            label="今日首次学习进度"
+          />
           <p className="daily-empty-status">
             {active
               ? '未完成会话已保存，随时继续。'
@@ -83,6 +88,7 @@ export function HomePage() {
                     : next === 'reinforce'
                       ? '强化薄弱维度'
                       : '开始学习'}
+            <ArrowUpRight size={20} aria-hidden="true" />
           </Link>
           <span className="demo-caption">
             {pool.length
@@ -126,7 +132,7 @@ export function HomePage() {
             <div className="week-row">
               {['一', '二', '三', '四', '五', '六', '日'].map(
                 (label, index) => (
-                  <div key={label}>
+                  <div key={label} data-today={week[index] === day}>
                     <span>{label}</span>
                     <span
                       className={`day-dot ${data.activityDays.includes(week[index]!) ? 'done' : ''}`}

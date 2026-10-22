@@ -1,0 +1,267 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: lexicon.spec.ts >> 320x844 候选预览截图、键盘名称与可访问性
+- Location: e2e\lexicon.spec.ts:94:3
+
+# Error details
+
+```
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  -  1
++ Received  + 25
+
+- Array []
++ Array [
++   Object {
++     "id": "color-contrast",
++     "targets": Array [
++       Array [
++         ".conjugation-grid > div:nth-child(1) > dt",
++       ],
++       Array [
++         "div:nth-child(2) > dt",
++       ],
++       Array [
++         "div:nth-child(3) > dt",
++       ],
++       Array [
++         "div:nth-child(4) > dt",
++       ],
++       Array [
++         "div:nth-child(5) > dt",
++       ],
++       Array [
++         "div:nth-child(6) > dt",
++       ],
++     ],
++   },
++ ]
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - link "返回候选词列表" [ref=e14] [cursor=pointer]:
+        - /url: "#/library/all"
+      - generic [ref=e18]:
+        - heading "候选词卡" [level=1] [ref=e19]
+        - paragraph [ref=e20]: 全部候选 · 浏览位置 4 / 80
+      - paragraph [ref=e21]:
+        - generic [ref=e22]: 内容预览模式
+        - text: 未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。
+      - generic [ref=e23]:
+        - article "候选词卡：Wasser" [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: 名词 · A1候选
+            - generic [ref=e27]: draft · 待正式确认
+          - generic [ref=e28]:
+            - generic [ref=e29]: das
+            - generic [ref=e30]:
+              - heading "Wasser" [level=2] [ref=e31]
+              - button "朗读德语：das Wasser" [ref=e33] [cursor=pointer]:
+                - generic [ref=e36]: 朗读
+          - generic [ref=e38]:
+            - heading "水" [level=3] [ref=e39]
+            - generic [ref=e41]:
+              - term [ref=e42]: 复数
+              - definition [ref=e43]:
+                - paragraph [ref=e44]: 日常表示『水』时通常不用复数
+                - group [ref=e45]:
+                  - generic "复数候选与待核说明" [ref=e46] [cursor=pointer]
+                  - generic [ref=e47]:
+                    - strong [ref=e48]: 待核实
+                    - generic [ref=e49]: 候选：Wässer（特定义项/专业语境）
+                    - generic [ref=e50]: 日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。
+            - generic [ref=e52]:
+              - paragraph [ref=e53]: Ich trinke heute Wasser.
+              - paragraph [ref=e54]: 我今天喝水。
+            - group [ref=e55]:
+              - generic "看看基础语法" [ref=e56] [cursor=pointer]
+          - button "回到正面" [expanded] [ref=e57] [cursor=pointer]
+          - group [ref=e60]:
+            - generic "来源与审核说明" [ref=e61] [cursor=pointer]
+        - navigation "候选词浏览" [ref=e62]:
+          - link "上一个词" [ref=e63] [cursor=pointer]:
+            - /url: "#/words/wl-0003"
+          - link "下一个词" [ref=e66] [cursor=pointer]:
+            - /url: "#/words/wl-0005"
+```
+
+# Test source
+
+```ts
+  57  |     'lernst',
+  58  |     'lernt',
+  59  |     'lernen',
+  60  |     'lernt',
+  61  |     'lernen',
+  62  |   ])
+  63  |   await expect(page.getByText('复数', { exact: true })).toHaveCount(0)
+  64  |   await page.goto('/#/words/wl-0010')
+  65  |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  66  |   await expect(page.locator('.word-facts')).toContainText(
+  67  |     '第三格（Dativ） / 第四格（Akkusativ）',
+  68  |   )
+  69  |   await expect(page.getByText('我把书放进包里。')).toBeVisible()
+  70  |   await page.goto('/#/words/unknown')
+  71  |   await expect(
+  72  |     page.getByRole('heading', { name: '没有找到这个词条' }),
+  73  |   ).toBeVisible()
+  74  |   await page.goto('/#/library/unknown')
+  75  |   await expect(
+  76  |     page.getByRole('heading', { name: '没有这个主题' }),
+  77  |   ).toBeVisible()
+  78  | 
+  79  |   await page.goto('/#/records')
+  80  |   await page.reload()
+  81  |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  82  |   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
+  83  |   await page.goto('/')
+  84  |   await expect(page.locator('.daily-count strong')).toHaveText('0')
+  85  |   await expect(page.locator('.review-card strong')).toHaveText('0')
+  86  |   await expect(page.locator('.streak-title strong')).toHaveText('0')
+  87  | })
+  88  | 
+  89  | for (const [width, height] of [
+  90  |   [1366, 768],
+  91  |   [320, 844],
+  92  |   [390, 844],
+  93  | ] as const) {
+  94  |   test(`${width}x${height} 候选预览截图、键盘名称与可访问性`, async ({
+  95  |     page,
+  96  |   }) => {
+  97  |     test.setTimeout(90000)
+  98  |     await page.setViewportSize({ width, height })
+  99  |     await page.emulateMedia({ reducedMotion: 'reduce' })
+  100 |     const states = [
+  101 |       { route: '/library', name: 'library' },
+  102 |       { route: '/library/food', name: 'food' },
+  103 |       { route: '/library/family', name: 'family' },
+  104 |       { route: '/words/wl-0001', name: 'noun-front' },
+  105 |       { route: '/words/wl-0001', name: 'noun-back', back: true, grammar: true },
+  106 |       { route: '/words/wl-0005', name: 'verb', back: true, grammar: true },
+  107 |       { route: '/words/wl-0007', name: 'adjective', back: true, grammar: true },
+  108 |       {
+  109 |         route: '/words/wl-0010',
+  110 |         name: 'preposition',
+  111 |         back: true,
+  112 |         grammar: true,
+  113 |       },
+  114 |       { route: '/words/wl-0004', name: 'pending-field', back: true },
+  115 |       {
+  116 |         route: '/words/wl-0004',
+  117 |         name: 'pending-details',
+  118 |         back: true,
+  119 |         pluralDetails: true,
+  120 |       },
+  121 |     ]
+  122 |     for (const state of states) {
+  123 |       await page.goto(`/#${state.route}`)
+  124 |       await page.getByRole('heading', { level: 1 }).waitFor()
+  125 |       await page.evaluate(() => document.fonts.ready)
+  126 |       if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  127 |         await page.getByRole('button', { name: '知道了' }).click()
+  128 |       // 相同ID的hash导航不重新挂载词卡，显式恢复正面再配置本次截图状态。
+  129 |       if (
+  130 |         state.route.startsWith('/words/') &&
+  131 |         (await page.getByRole('button', { name: '回到正面' }).isVisible())
+  132 |       )
+  133 |         await page.getByRole('button', { name: '回到正面' }).click()
+  134 |       if (state.back)
+  135 |         await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  136 |       if (state.grammar) await page.getByText('看看基础语法').click()
+  137 |       if (state.pluralDetails)
+  138 |         await page.getByText('复数候选与待核说明').click()
+  139 |       const bounds = await page.evaluate(() => ({
+  140 |         documentWidth: document.documentElement.scrollWidth,
+  141 |         available: document.documentElement.clientWidth,
+  142 |         mainWidth: document.querySelector('main')!.scrollWidth,
+  143 |         mainAvailable: document.querySelector('main')!.clientWidth,
+  144 |       }))
+  145 |       expect(bounds.documentWidth).toBeLessThanOrEqual(bounds.available)
+  146 |       expect(bounds.mainWidth).toBeLessThanOrEqual(bounds.mainAvailable)
+  147 |       const scan = await new AxeBuilder({ page })
+  148 |         .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+  149 |         .analyze()
+  150 |       expect
+  151 |         .soft(
+  152 |           scan.violations.map((issue) => ({
+  153 |             id: issue.id,
+  154 |             targets: issue.nodes.map((node) => node.target),
+  155 |           })),
+  156 |         )
+> 157 |         .toEqual([])
+      |          ^ Error: expect(received).toEqual(expected) // deep equality
+  158 |       // 缓存通知可能在可访问性扫描期间异步出现，截图前再检查一次。
+  159 |       if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  160 |         await page.getByRole('button', { name: '知道了' }).click()
+  161 |       await page.evaluate(() => {
+  162 |         if (document.activeElement instanceof HTMLElement)
+  163 |           document.activeElement.blur()
+  164 |         document.querySelector('main')!.scrollTo(0, 0)
+  165 |         window.scrollTo(0, 0)
+  166 |       })
+  167 |       await page.mouse.move(0, 0)
+  168 |       await page.screenshot({
+  169 |         path: `docs/phase02/screenshots/${width}x${height}-${state.name}.png`,
+  170 |         fullPage: width < 1024,
+  171 |       })
+  172 |       if (state.name === 'verb' && width >= 1024) {
+  173 |         await page.locator('.conjugation-grid').scrollIntoViewIfNeeded()
+  174 |         await page.screenshot({
+  175 |           path: `docs/phase02/screenshots/${width}x${height}-verb-grammar.png`,
+  176 |         })
+  177 |       }
+  178 |     }
+  179 |   })
+  180 | }
+  181 | 
+  182 | test('缓存后离线加载未访问词条与主题，浏览不持久化统计', async ({
+  183 |   page,
+  184 |   context,
+  185 | }) => {
+  186 |   await page.goto('/')
+  187 |   await page.evaluate(async () => {
+  188 |     await navigator.serviceWorker.ready
+  189 |   })
+  190 |   await page.reload()
+  191 |   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
+  192 |   await context.setOffline(true)
+  193 |   await page.goto('/#/library/food')
+  194 |   await page.reload()
+  195 |   await expect(page.locator('.entry-list li')).toHaveCount(10)
+  196 |   await page.goto('/#/words/wl-0005')
+  197 |   await page.reload()
+  198 |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  199 |   await page.getByText('看看基础语法').click()
+  200 |   await expect(page.getByText('lernst', { exact: true })).toBeVisible()
+  201 |   expect(await page.evaluate(() => navigator.onLine)).toBe(false)
+  202 |   await page.screenshot({
+  203 |     path: 'docs/phase02/screenshots/offline-verb.png',
+  204 |     fullPage: true,
+  205 |   })
+  206 |   await page.goto('/#/records')
+  207 |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  208 | })
+  209 | 
+```

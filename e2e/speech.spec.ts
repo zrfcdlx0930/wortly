@@ -3,59 +3,132 @@ import type { Page } from '@playwright/test'
 import type { LearningState } from '../src/domain/learning/model'
 import AxeBuilder from '@axe-core/playwright'
 
-async function mockSpeech(page: Page, german = true) {
+async function mockSpeech(page: Page, german = true, delayed = false) {
   // 只模拟当前测试页的设备声音；验证UI与调用参数，不冒充实体听音验收。
-  await page.addInitScript((german) => {
-    const target = window as unknown as {
-      speechCalls: { text: string; lang: string; voice: string }[]
-    }
-    target.speechCalls = []
-    const voices = [
-      { name: '测试中文', voiceURI: 'zh', lang: 'zh-CN', localService: true },
-      ...(german
-        ? [
-            {
-              name: '测试奥地利德语',
-              voiceURI: 'at',
-              lang: 'de-AT',
-              localService: true,
-            },
-            {
-              name: '测试德国德语',
-              voiceURI: 'de',
-              lang: 'de-DE',
-              localService: true,
-            },
-          ]
-        : []),
-    ]
-    Object.defineProperty(window, 'SpeechSynthesisUtterance', {
-      configurable: true,
-      value: class {
-        text: string
-        constructor(text: string) {
-          this.text = text
-        }
-      },
-    })
-    Object.defineProperty(window, 'speechSynthesis', {
-      configurable: true,
-      value: {
-        getVoices: () => voices,
-        cancel: () => {},
-        addEventListener: () => {},
-        removeEventListener: () => {},
-        speak: (utterance: SpeechSynthesisUtterance) => {
-          target.speechCalls.push({
-            text: utterance.text,
-            lang: utterance.lang,
-            voice: utterance.voice?.lang ?? '',
-          })
-          queueMicrotask(() => utterance.onend?.({} as SpeechSynthesisEvent))
+  await page.addInitScript(
+    ({ german, delayed }) => {
+      const target = window as unknown as {
+        speechCalls: { text: string; lang: string; voice: string }[]
+        startSpeech?: () => void
+        endSpeech?: () => void
+      }
+      target.speechCalls = []
+      const voices = [
+        { name: '测试中文', voiceURI: 'zh', lang: 'zh-CN', localService: true },
+        ...(german
+          ? [
+              {
+                name: '测试奥地利德语',
+                voiceURI: 'at',
+                lang: 'de-AT',
+                localService: true,
+              },
+              {
+                name: '测试德国德语',
+                voiceURI: 'de',
+                lang: 'de-DE',
+                localService: true,
+              },
+            ]
+          : []),
+      ]
+      Object.defineProperty(window, 'SpeechSynthesisUtterance', {
+        configurable: true,
+        value: class {
+          text: string
+          constructor(text: string) {
+            this.text = text
+          }
         },
-      },
+      })
+      Object.defineProperty(window, 'speechSynthesis', {
+        configurable: true,
+        value: {
+          getVoices: () => voices,
+          cancel: () => {},
+          addEventListener: () => {},
+          removeEventListener: () => {},
+          speak: (utterance: SpeechSynthesisUtterance) => {
+            target.speechCalls.push({
+              text: utterance.text,
+              lang: utterance.lang,
+              voice: utterance.voice?.lang ?? '',
+            })
+            if (delayed) {
+              target.startSpeech = () =>
+                utterance.onstart?.({} as SpeechSynthesisEvent)
+              target.endSpeech = () =>
+                utterance.onend?.({} as SpeechSynthesisEvent)
+            } else
+              queueMicrotask(() =>
+                utterance.onend?.({} as SpeechSynthesisEvent),
+              )
+          },
+        },
+      })
+    },
+    { german, delayed },
+  )
+}
+
+for (const width of [1366, 320, 390]) {
+  test(`${width}px 延迟语音即时反馈、防重入且不改变词卡与进度`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: width === 1366 ? 768 : 844 })
+    await mockSpeech(page, true, true)
+    await page.goto('/#/learn/demo')
+    await page
+      .getByRole('button', { name: '开始本组学习', exact: true })
+      .click()
+    const button = page.getByRole('button', { name: /^朗读德语/ })
+    await expect(button).toBeVisible()
+    const before = await snapshot(page)
+    const size = await button.boundingBox()
+    await button.focus()
+    await page.keyboard.press('Enter')
+    await expect(button).toHaveText('准备中')
+    await expect(button).toHaveAttribute('aria-busy', 'true')
+    await expect(button).toBeDisabled()
+    await page.evaluate(() =>
+      document.querySelector<HTMLButtonElement>('.speech-button')!.click(),
+    )
+    expect(await button.boundingBox()).toEqual(size)
+    await page.screenshot({
+      path: `docs/phase072/after/${width}-speech-preparing.png`,
+      fullPage: width < 1024,
     })
-  }, german)
+    await page.evaluate(() =>
+      (window as unknown as { startSpeech: () => void }).startSpeech(),
+    )
+    await expect(button).toHaveText('朗读中')
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    expect(
+      await button
+        .locator('svg')
+        .evaluate((e) => getComputedStyle(e).animationName),
+    ).toBe('none')
+    await page.evaluate(() =>
+      (window as unknown as { endSpeech: () => void }).endSpeech(),
+    )
+    await expect(button).toBeEnabled()
+    expect(
+      await page.evaluate(
+        () => (window as unknown as { speechCalls: unknown[] }).speechCalls,
+      ),
+    ).toHaveLength(1)
+    expect(await snapshot(page)).toEqual(before)
+    await expect(page.locator('.lexicon-word-card')).toHaveAttribute(
+      'data-face',
+      'front',
+    )
+    await button.click()
+    expect(
+      await page.evaluate(
+        () => (window as unknown as { speechCalls: unknown[] }).speechCalls,
+      ),
+    ).toHaveLength(2)
+  })
 }
 async function snapshot(page: Page) {
   return page.evaluate(

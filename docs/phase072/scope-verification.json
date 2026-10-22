@@ -1,0 +1,694 @@
+{
+  "baseline": "ce29007",
+  "verifiedAt": "2026-10-22T05:23:23.669Z",
+  "originalPromptMatchesOfficialVisibleMessage": true,
+  "source": [
+    {
+      "file": "e2e/experience.spec.ts",
+      "report": "docs/competition/test-results/2026-10-22T05-19-19-804Z-e2e.json",
+      "testedSha256": "1f8cbc2928afc21c6c38e74c5b56c6686462be461158b689174257c2b87f8606",
+      "currentSha256": "1f8cbc2928afc21c6c38e74c5b56c6686462be461158b689174257c2b87f8606",
+      "matches": true
+    },
+    {
+      "file": "e2e/speech.spec.ts",
+      "report": "docs/competition/test-results/2026-10-22T05-19-19-804Z-e2e.json",
+      "testedSha256": "98daf124a289622130464bc309fbc5e907e851f63a2920ba434cfa5845e8161c",
+      "currentSha256": "98daf124a289622130464bc309fbc5e907e851f63a2920ba434cfa5845e8161c",
+      "matches": true
+    },
+    {
+      "file": "src/components/ui.tsx",
+      "report": "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+      "testedSha256": "b9829dcc6f17d0a827f4d79a326f352eb93a9a7375ca05e085cdda6634702fd7",
+      "currentSha256": "b9829dcc6f17d0a827f4d79a326f352eb93a9a7375ca05e085cdda6634702fd7",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/Speech.test.tsx",
+      "report": "docs/competition/test-results/2026-10-22T05-10-34-346Z-unit.json",
+      "testedSha256": "76a1fb5821da082824257aa1f8d5d3de59671ddec80f5b917997649a02c571ad",
+      "currentSha256": "76a1fb5821da082824257aa1f8d5d3de59671ddec80f5b917997649a02c571ad",
+      "matches": true
+    },
+    {
+      "file": "src/features/speech/Speech.tsx",
+      "report": "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+      "testedSha256": "cada8f3bddd5170fe6962732d3b0f938f2d3dd006b4ae021b6025a068ced5c19",
+      "currentSha256": "cada8f3bddd5170fe6962732d3b0f938f2d3dd006b4ae021b6025a068ced5c19",
+      "matches": true
+    },
+    {
+      "file": "src/pages/HomePage.tsx",
+      "report": "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+      "testedSha256": "a2ec88d3c51ada5a9efad11995002b2ab6a7a2f97f152dc2b848a1358b19e20d",
+      "currentSha256": "a2ec88d3c51ada5a9efad11995002b2ab6a7a2f97f152dc2b848a1358b19e20d",
+      "matches": true
+    },
+    {
+      "file": "src/styles/app.css",
+      "report": "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+      "testedSha256": "2c1739fd675eb572c60fdfe3a8a939312f475c24b044fe48051906a5283e26d6",
+      "currentSha256": "2c1739fd675eb572c60fdfe3a8a939312f475c24b044fe48051906a5283e26d6",
+      "matches": true
+    },
+    {
+      "file": "src/styles/tokens.css",
+      "report": "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+      "testedSha256": "bc0cdc7ad3f8df7725e2a523ca07eaea9a05475d73d0b0f449cff14b01a8bcac",
+      "currentSha256": "bc0cdc7ad3f8df7725e2a523ca07eaea9a05475d73d0b0f449cff14b01a8bcac",
+      "matches": true
+    }
+  ],
+  "unchanged": [
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "currentSha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd",
+      "baselineSha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd"
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "currentSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3",
+      "baselineSha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3"
+    },
+    {
+      "file": "src/domain/lexicon/schema.ts",
+      "currentSha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8",
+      "baselineSha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8"
+    },
+    {
+      "file": "src/domain/learning/engine.ts",
+      "currentSha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22",
+      "baselineSha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22"
+    },
+    {
+      "file": "src/domain/learning/questions.ts",
+      "currentSha256": "d7372923cf82972622d4cf14d7267c1d1e4234242e5763591cdfc86f58052dd7",
+      "baselineSha256": "d7372923cf82972622d4cf14d7267c1d1e4234242e5763591cdfc86f58052dd7"
+    },
+    {
+      "file": "src/domain/review/fsrs.ts",
+      "currentSha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d",
+      "baselineSha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d"
+    },
+    {
+      "file": "src/storage/learning-repository.ts",
+      "currentSha256": "740427bb80777413d89c61fb59492bd24e0b24d45a5c01b36eed7933533947e8",
+      "baselineSha256": "740427bb80777413d89c61fb59492bd24e0b24d45a5c01b36eed7933533947e8"
+    },
+    {
+      "file": "src/features/learning/LearningProvider.tsx",
+      "currentSha256": "bf96f5e2fa2f57d345b78320311d918cd0a23511aa5521c554fa7d9631f915fa",
+      "baselineSha256": "bf96f5e2fa2f57d345b78320311d918cd0a23511aa5521c554fa7d9631f915fa"
+    },
+    {
+      "file": "src/app/App.tsx",
+      "currentSha256": "261b8e71320089b3411838ff927d2b0bc58b70d4d622d5ccb1db49e815811e97",
+      "baselineSha256": "261b8e71320089b3411838ff927d2b0bc58b70d4d622d5ccb1db49e815811e97"
+    },
+    {
+      "file": "package-lock.json",
+      "currentSha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f",
+      "baselineSha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f"
+    }
+  ],
+  "guardedDirectories": [
+    "src/domain",
+    "src/storage",
+    "src/content",
+    "src/features/learning",
+    "src/features/review",
+    "src/app"
+  ],
+  "guardedDirectoryDiff": [],
+  "words": 80,
+  "statuses": { "draft": 80, "reviewed": 0, "published": 0 },
+  "realApprovalCount": 0,
+  "reports": {
+    "unit": "docs/competition/test-results/2026-10-22T05-10-34-346Z-unit.json",
+    "typecheck": "docs/competition/test-results/2026-10-22T05-09-01-624Z-typecheck.json",
+    "lint": "docs/competition/test-results/2026-10-22T05-09-42-897Z-lint.json",
+    "build": "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+    "e2e": "docs/competition/test-results/2026-10-22T05-19-19-804Z-e2e.json",
+    "format": "docs/competition/test-results/2026-10-22T05-22-44-175Z-format.json"
+  },
+  "screenshots": [
+    {
+      "file": "docs/phase072/before/1280x500-font100-expanded.png",
+      "sha256": "d228c6cd53cb3dddd0f487c1f28b4449b891f5b7f38c0cdf960e0ff103586ad9"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-complete-expanded.png",
+      "sha256": "46a74c72cf3f9fc56fdde277e9896a0e6e9f2297d368f1235d4b6be9bfd9725c"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-complete.png",
+      "sha256": "c62a468ef74242fd4b8b6f939569895cc716b895e5d2a00feb96fae9a988d715"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-font150-expanded.png",
+      "sha256": "06fd415e598550e85e9f19e1618d755852a5455e84b6456ece68c3ba762dc5d3"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-home.png",
+      "sha256": "2deb9aaf811bf7d843bfbd65d3493152c17aeb8fba50bf9464dce184ee19ccee"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-learning-back.png",
+      "sha256": "ea7a1d1f65f9a6f5e5495bbe36f659964b6e006ee0e3738465c4202ce2ba2178"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-learning-front.png",
+      "sha256": "02f870e2cb73af143e489bf5475137814a5751be46b454a4799350500b664cbe"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-legacy-demo.png",
+      "sha256": "749592abe136c1bbd6ad3ad80d31a2a80fe8fc6703517c4d000ce9994f922c77"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-library.png",
+      "sha256": "16b91f5b38cba9f24f662d466def3c75970b18c815b442e8a7d3540b37eb5309"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-question.png",
+      "sha256": "c68fbbe97ac18c0f798f08d1acf3016f42c2b010965998af89b88bfa21eced32"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-records.png",
+      "sha256": "b98973fffc07632655342437c032ad1b059c1e15579b3b3d9ac72efe1a578ad1"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-settings.png",
+      "sha256": "cc5423d870cc430eaafb22ee22c77b728244d4be05452c3409ba21e419e61523"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-word-back.png",
+      "sha256": "22b7064e426a483f17b5eaed90d339c6dea1f1f7938c43f0393cb35f0bf2735f"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-word-front.png",
+      "sha256": "b67eb66079cff0a0a7a16be22c59c2a0f824e0d76d2cd1afad0c7da4f06c0812"
+    },
+    {
+      "file": "docs/phase072/before/1280x720-wrong-feedback.png",
+      "sha256": "e6fe9b3f374f735f2640e0ff61d1b2e75a86f5507c6412c74432f296dc4d83c0"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-complete-expanded.png",
+      "sha256": "43b575dff2c2d713c9bfba0b47119d51a898d484ec721f56c40afe4162c7bbc8"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-complete.png",
+      "sha256": "a1aec2219fbe459749b2fcd061938c52db5672bef9e306d0b3566fb1fc796629"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-home.png",
+      "sha256": "f6f0e9e366f596be58200e397fade64e60a24891982d02674d3163faaefd8f69"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-learning-back.png",
+      "sha256": "1cd799714434cc7bbe7f93dafb8894dfc055921aeee8dabaa8ccfbe747e3e382"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-learning-front.png",
+      "sha256": "2c44387c9132ad351405699d2a4107491a4e8cea28716a6c4527b0ca10209071"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-legacy-demo.png",
+      "sha256": "6b0e878c1c45eaf81439d21774de12323515b68de11fc9d8fec2cb580681e67f"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-library.png",
+      "sha256": "46556651e254db177a87e32017126d59ae24f99a78987a97d01a2a00a5805861"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-question.png",
+      "sha256": "f1172dc1f7d1143175e778a4bbb0775ab5fd3e7634882ff855ee37653a78c740"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-records.png",
+      "sha256": "95a9be9cc8c8d3ba4441f187255cc279f519b90458fdfc70f0c8abddd1ac3642"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-settings.png",
+      "sha256": "4489fe6d598b8cad708215c813614ec9e4497248e239f08338ab39b09e2d0cfb"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-word-back.png",
+      "sha256": "69732d206648c2162d39bb51c7fe9dd0a5270edf2814cd4818719826a51d3f4a"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-word-front.png",
+      "sha256": "4e94d94c0d6486f3323c90239227db48fecd5a3d95094a78096dee132657b5c2"
+    },
+    {
+      "file": "docs/phase072/before/1366x768-wrong-feedback.png",
+      "sha256": "064bbfea1f4c0dd241c4825e3b5c9ca7a45b31967a67b15e5299fb36b12b37a5"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-complete-expanded.png",
+      "sha256": "4ecf491d1720faa67adb6cc5123bd57138eba904fe85643b03a339c495f480cc"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-complete.png",
+      "sha256": "eed6493e7662e280e8c0eccb76cb16cbeae046b9eaef79f11b01ae22db140eb7"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-home.png",
+      "sha256": "6ba35c3e89c30124eb3fd6cc20f114c6270dae22dfef11748be4096e9785c187"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-learning-back.png",
+      "sha256": "6b91fcba236afb92d4cf549e7addbbaf48901cd1d90b18ac5d89246098d8c1e7"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-learning-front.png",
+      "sha256": "e40162d30c90a63ac9a41b6c83e087e2b8c721a1df9b56481bdebfeca86ae7d8"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-legacy-demo.png",
+      "sha256": "e3aef4f9113eb8eb4058012f673f667d6275ac5c7d4e40c9f17e23b7117b9c3d"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-library.png",
+      "sha256": "064a5c457410db85bbf174ed01563c4f8f03948bb887ce559d8fba74c1b16f98"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-question.png",
+      "sha256": "5463e2b0f5eaa20e865e3c4a701851c9cd7a5ee8c5aa58bbdf448f4b6f62b04a"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-records.png",
+      "sha256": "9adb23859907c65e8b46db49324e0883eea7ea626bf3905c58b7d832ea174aa1"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-settings.png",
+      "sha256": "b9534fd70464b9c2cf6499f420b209448d60438bf94c728fe3af2cfc8bd6b642"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-word-back.png",
+      "sha256": "6695a4aeb73868463bac66aa943240d01af525530205958db5abcfbc20c9229b"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-word-front.png",
+      "sha256": "4597af1bc244729127a1b59d13ddba25a840c0c132f6753acf041fefb6354e1e"
+    },
+    {
+      "file": "docs/phase072/before/1920x1080-wrong-feedback.png",
+      "sha256": "787385c64ec458a8c19005243b5a45a65772a696c09e0d0b1c926f1a592b0f75"
+    },
+    {
+      "file": "docs/phase072/before/320x844-complete-expanded.png",
+      "sha256": "8b4164a742d3cba3d284e4f1eed2ec732ec253737bc65beca53c5fc4996eb6bd"
+    },
+    {
+      "file": "docs/phase072/before/320x844-complete.png",
+      "sha256": "ba0fa248154dd25dbd5d66623e921801112e0a72a18798b5cd130631bc99b57e"
+    },
+    {
+      "file": "docs/phase072/before/320x844-home.png",
+      "sha256": "9748b2d771d3755841d1245d0f58836c46e0e34d3c94c86b68b2e72cdc9d7ef6"
+    },
+    {
+      "file": "docs/phase072/before/320x844-learning-back.png",
+      "sha256": "409c5ad8e349c4e103f5a3db538561cd732dee7fbf1c54323be9469ee25200b9"
+    },
+    {
+      "file": "docs/phase072/before/320x844-learning-front.png",
+      "sha256": "7c1101035d344440c9c9f8dc19b0e4c6cc5f4ce0939aa34ee064687ec2ba0b97"
+    },
+    {
+      "file": "docs/phase072/before/320x844-legacy-demo.png",
+      "sha256": "63db394887ee7d228b0436f5fff5a03236cc837b4855e27b5a5ad59e3b976a07"
+    },
+    {
+      "file": "docs/phase072/before/320x844-library.png",
+      "sha256": "0df2955afde9bf329382e25fd85b551d9000816df450a4ee9c18822bc8f80aec"
+    },
+    {
+      "file": "docs/phase072/before/320x844-question.png",
+      "sha256": "56c90bab1ce9f35b169cf7c0f1c0f38969f989cbb39c433aff1e543c62f20648"
+    },
+    {
+      "file": "docs/phase072/before/320x844-records.png",
+      "sha256": "dc307acc18f65adee32731e8008b5dbe607ec25028606c4d2b1dd53158888f97"
+    },
+    {
+      "file": "docs/phase072/before/320x844-settings.png",
+      "sha256": "fef9175c75f292eff908501e05c8ae574140b51ce90d7f9d696bc628b34f2b96"
+    },
+    {
+      "file": "docs/phase072/before/320x844-word-back.png",
+      "sha256": "60c681dfe71280ff603130b06d86a894acedff6c929ab489b716813b86f80a5d"
+    },
+    {
+      "file": "docs/phase072/before/320x844-word-front.png",
+      "sha256": "1ca4678a544a5a53273a38a38f8b82cde408a4e1939846a9d3d0177fd380a835"
+    },
+    {
+      "file": "docs/phase072/before/320x844-wrong-feedback.png",
+      "sha256": "119ca75910fb29b8d6f5b8adbf4c03ffbb98fca45de3d0f51ec33ed20116f75e"
+    },
+    {
+      "file": "docs/phase072/before/390x844-complete-expanded.png",
+      "sha256": "b872115c021a83a3079c9aba198083ba4c7bcb510f39217bcf41b3de12289f2b"
+    },
+    {
+      "file": "docs/phase072/before/390x844-complete.png",
+      "sha256": "b3b246227bfb66837df959cb5ce5821e8a434f2afa2cc35c60cf0d9dd1e04ef1"
+    },
+    {
+      "file": "docs/phase072/before/390x844-home.png",
+      "sha256": "4113cb5ef6899851167d7ffb5111ecf37182e625b7fe22b17c5ce723b96438c7"
+    },
+    {
+      "file": "docs/phase072/before/390x844-learning-back.png",
+      "sha256": "1f5b33594ddca14c615c4aa5a44c06eb1664348af9f3e1467831d2566be17efc"
+    },
+    {
+      "file": "docs/phase072/before/390x844-learning-front.png",
+      "sha256": "07c551b074be80a6041d4835383857953d76498f0b3d9a1220e8d859eaed6b36"
+    },
+    {
+      "file": "docs/phase072/before/390x844-legacy-demo.png",
+      "sha256": "1819825e9b8be2d932aeda6c5bdec2ddc1b0dc1d7e702173702d183596c5ee43"
+    },
+    {
+      "file": "docs/phase072/before/390x844-library.png",
+      "sha256": "cf4f5d53967da43426f45037083636d1fce9318e07893e819bfc527d50d37b9b"
+    },
+    {
+      "file": "docs/phase072/before/390x844-question.png",
+      "sha256": "5ae556b01b1663712c2167e3fdabb652256fa78629d1b4298d2ee8e19f9cb01a"
+    },
+    {
+      "file": "docs/phase072/before/390x844-records.png",
+      "sha256": "ebdaea89d646b244c48fc932e7c987e7a2b39dbfd736536c0d612020b02588d3"
+    },
+    {
+      "file": "docs/phase072/before/390x844-settings.png",
+      "sha256": "e8f91e5f73356f07bee481909d91e3c933c9d5ed4584404ac52aae0130833255"
+    },
+    {
+      "file": "docs/phase072/before/390x844-word-back.png",
+      "sha256": "8377d9c5cf54bbf6a4bfc438b92f614d3b020ee8cdad9214606c2a5ea02e28ca"
+    },
+    {
+      "file": "docs/phase072/before/390x844-word-front.png",
+      "sha256": "f4cb9f66ea9fbba8ed4b02a749323577a6a9c8e14425fbb7563c15dfafa6c817"
+    },
+    {
+      "file": "docs/phase072/before/390x844-wrong-feedback.png",
+      "sha256": "efe586697b0757565342f013ff3bad79356023c0d11e98efa7aec404b63ebedc"
+    },
+    {
+      "file": "docs/phase072/before/640x360-font100-expanded.png",
+      "sha256": "b45225d6431e052eb1076b81b57bc6703402ccf94ba1bb0c27e2e5e97cf5de8c"
+    },
+    {
+      "file": "docs/phase072/after/1280x500-font100-expanded.png",
+      "sha256": "ebcac69a8094467b99d61877389d043db7d29630773b33b0bcb3e4e48b8c24c1"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-complete-expanded.png",
+      "sha256": "31b2f6d6c5734a380696a5214e39b4713e5adbc340efd1c19636996ab59c2ccf"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-complete.png",
+      "sha256": "57f1aa8ad808d81c679df70a677a42ddbd1f392be57e9de930e58fbbe1d000b6"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-font150-expanded.png",
+      "sha256": "5495ee64dfec5e994c553b22cdb37c2a51e881cbe202ed8d622a20e3ef26c7b6"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-home.png",
+      "sha256": "be87f3ddb31c5a8531ddadd78b518dcf0b28a148bd5b59b7d52da9cb7343bbaa"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-learning-back.png",
+      "sha256": "5d7068c7efe5eb096616557a9d0f861441d9fac4a68ec65d890fc2edad9f4847"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-learning-front.png",
+      "sha256": "3e5d8bcacb240999043f0bb7607d92add07d1570a1d1ca0bf294142ca2ce3766"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-legacy-demo.png",
+      "sha256": "7d05d8c6548dddec1856bcdbd9e2a397b0fdce841d8c4bf408ff81cd4eb65065"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-library.png",
+      "sha256": "8419cab5cc6620b3047c2d64799b1a9c269240fadb874a470ae9c9a9effe6fb1"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-question.png",
+      "sha256": "a6e9af9d8bf38f9963ae11bc74a36747f155971e9ed3528db327e87407c248f7"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-records.png",
+      "sha256": "d88986b405a87cf231d6b4a34bbee8a546ad63a1a595122b2dbbc82495a1fcf4"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-settings.png",
+      "sha256": "7954af84a9382b1eb6ab7cb28ea9fc86086d4f4cf6d8229aff1b0e3e0669acbe"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-word-back.png",
+      "sha256": "bd2721c821765a379de5c1c2c895c9955edbf076a2af837602d2984d63df1d5f"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-word-front.png",
+      "sha256": "1a42a09b1582e766836b43a32c77c4bf772ed46f2ee477d0e29f14a601e86e38"
+    },
+    {
+      "file": "docs/phase072/after/1280x720-wrong-feedback.png",
+      "sha256": "7f123cb6373945ea220e48e5f6c096d6946942ca46e7073a3c986a59f18e75e7"
+    },
+    {
+      "file": "docs/phase072/after/1366-speech-preparing.png",
+      "sha256": "2affdd501566340e7517887ca886de974173f82a8e43457bdfb83348c18da238"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-complete-expanded.png",
+      "sha256": "65ea2bac872c31aa0c8bfb7ed39baacfe70d2ad1cbc5d7f5f6c88a1df844fa63"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-complete.png",
+      "sha256": "64db6e1df42bcd71bdce4cf0f0210d94e2660edc8c0af2d46703c916f98b4af5"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-home.png",
+      "sha256": "9aa7302578555ec012e6924907d080578567e95ef9501b03a0e778b8054aa876"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-learning-back.png",
+      "sha256": "29019ab602dfc89b53560b1bff801eaa5b70aa672c441423dbf08579a258c611"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-learning-front.png",
+      "sha256": "16490943e749ff565a819e3431e8f18805465429516463c5850edbb6a8f7f963"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-legacy-demo.png",
+      "sha256": "e6e476601c2398f9b2a3939a2c6f2d553b208571fc543f8573288983c810c92d"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-library.png",
+      "sha256": "d338a11076540ffbf45779e46d72c1621e890383deb35b3381e107693cb86576"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-question.png",
+      "sha256": "831c3cdbaa01173c87100f6524963c46077fc87945818327dadae4fdff2c813a"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-records.png",
+      "sha256": "8d306ab5b5c1d7c8450081b67a9146a2a55470780c37f19825a45ebee93d51a1"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-settings.png",
+      "sha256": "d6565fec054e586807e0a642f5200e78d018fbd16f3b05db796311e7fc424c0c"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-word-back.png",
+      "sha256": "cf25f071f9c2c7e57fbe7f234defa278184127ec2e1e122110dde2cf9c910017"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-word-front.png",
+      "sha256": "849e5a6db3515d91052450207f5792e29bd8757c258a3dd6ebf72ae874a5af43"
+    },
+    {
+      "file": "docs/phase072/after/1366x768-wrong-feedback.png",
+      "sha256": "193ea82397e49fa950b0d65d8177be157505cbec5e694f7ae79b7abb777b7a15"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-complete-expanded.png",
+      "sha256": "249eae0b77e87845e736699b2af4616511a6b7cf7b437b8e448d4aecf4661a94"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-complete.png",
+      "sha256": "fb1fa82b6c7901da9661f9646f1e3453694b34be5a748f51504b0696467df1ce"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-home.png",
+      "sha256": "24ea51283b26e5afd3c5fa748e265b4fdc041dee0e12acfbb85641b953156c41"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-learning-back.png",
+      "sha256": "f75b01691cc3893e075c33e23fe513cc7b8c38ff90f8a5a070aedbe4fda8686d"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-learning-front.png",
+      "sha256": "f294024122a7a9f7613a9d5e24f8f21276fca7043d3ddd25de712e878233533e"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-legacy-demo.png",
+      "sha256": "567612926dbed663c1a128732a5c0d13aafcbc1307cc724dcf6355ae305e197d"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-library.png",
+      "sha256": "061869695fcf3cd80028e71ab36ca6d927be4c56716e2783b760c3249c445f0b"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-question.png",
+      "sha256": "fb04cebf5659eb97de04a86b87e81d0ca251419cc6bfb6e037205d6c8b897a7d"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-records.png",
+      "sha256": "24ff5114cd78e0d987ef4525beedee2a90a8808575b753bc319f5c1d33e8f73f"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-settings.png",
+      "sha256": "7cb24e53ee0890063f97a3fcc0c53fcf2a5fc3ed7a12bbdb0aa9c0309ca83fc1"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-word-back.png",
+      "sha256": "c0e544b4943cc8b4baa0f23b20d2b449044e194aa6036c39f7e7e23331851ce4"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-word-front.png",
+      "sha256": "5570324deec808d69cda02fea9109367d19f1d2323b0363f706126a7025c9644"
+    },
+    {
+      "file": "docs/phase072/after/1920x1080-wrong-feedback.png",
+      "sha256": "ee3b36d8a70064311a9dfdeaeacc0bd637cf2947f75ad8b3ad1de5cb61c71db5"
+    },
+    {
+      "file": "docs/phase072/after/320-speech-preparing.png",
+      "sha256": "bbe0fae6180407ec3b5507dcf8dac60066bdc5477c231b0a06a49a28bc7873f2"
+    },
+    {
+      "file": "docs/phase072/after/320x844-complete-expanded.png",
+      "sha256": "756360625db129d5964153b338f14836fc172ccaa76734a07991d40721405e79"
+    },
+    {
+      "file": "docs/phase072/after/320x844-complete.png",
+      "sha256": "1634d072450196eba4f523b3953b3de46146367a1ead77ea371547e280cc704c"
+    },
+    {
+      "file": "docs/phase072/after/320x844-home.png",
+      "sha256": "e26737b88945dc76063347651b9ce8366b92cb982b4d6ba625a06984c059f1cb"
+    },
+    {
+      "file": "docs/phase072/after/320x844-learning-back.png",
+      "sha256": "1bcd28d14918c18c69cb24fafcaf7fbcd301d24309d3a7d00e96235f33810cb8"
+    },
+    {
+      "file": "docs/phase072/after/320x844-learning-front.png",
+      "sha256": "10946a79c8eb7faae0961d165810d16dc2052d6d98f64590041624a5ccc9ce58"
+    },
+    {
+      "file": "docs/phase072/after/320x844-legacy-demo.png",
+      "sha256": "cceb4691e014ccb22a6cf13033ed3446fcb3eb3e19ba76e26fc1c1fdbec42a5d"
+    },
+    {
+      "file": "docs/phase072/after/320x844-library.png",
+      "sha256": "8f9b589087587311001916460504039512fc37fbefc69388756f06042bf2274f"
+    },
+    {
+      "file": "docs/phase072/after/320x844-question.png",
+      "sha256": "f057d4c25b69b1d1345de048e1b6e37e0884f903989bef54bf0ed34f6ede5833"
+    },
+    {
+      "file": "docs/phase072/after/320x844-records.png",
+      "sha256": "8b6fdd6b0fb3295796f6caa038fd0e57cf8277ef466be58159053107e2685ef9"
+    },
+    {
+      "file": "docs/phase072/after/320x844-settings.png",
+      "sha256": "e843e98033f4f016e6008355fbda0be92bf7bbdb8f13ab697ae5b33b7d8a6c35"
+    },
+    {
+      "file": "docs/phase072/after/320x844-word-back.png",
+      "sha256": "efdb1f4fa6d374e70350f5411020db7d51ed5d39af82aed1084f66a46a9283ce"
+    },
+    {
+      "file": "docs/phase072/after/320x844-word-front.png",
+      "sha256": "ec01171501eea646ff02195f77f48ebdb452ad05a0fef394c037393a00fd4786"
+    },
+    {
+      "file": "docs/phase072/after/320x844-wrong-feedback.png",
+      "sha256": "dfc4fcfe0a9263d95ff37205fd405d2940342e6d497ddb5c2ad4b3bbdeae03dd"
+    },
+    {
+      "file": "docs/phase072/after/390-speech-preparing.png",
+      "sha256": "fcd004b48e7368c5b94345564f8c08e3e6cec56e6fc64a1136454a68bc94f882"
+    },
+    {
+      "file": "docs/phase072/after/390x844-complete-expanded.png",
+      "sha256": "d02016a46ffde24e366895a542be7c0c758a8959bc8fc81c0db5b22d30127320"
+    },
+    {
+      "file": "docs/phase072/after/390x844-complete.png",
+      "sha256": "27dd0726b9e5e628e230bf2c010c2def828196424c887fde9d791e08e9dd7ac9"
+    },
+    {
+      "file": "docs/phase072/after/390x844-home.png",
+      "sha256": "28771db3b0432f90510838a5619f2e7bab620487bd7fe58ea2deef2946e14ae2"
+    },
+    {
+      "file": "docs/phase072/after/390x844-learning-back.png",
+      "sha256": "b23b23e5663eb984dd8965d51aa48550e5864852ca347f21d71d927952f836f2"
+    },
+    {
+      "file": "docs/phase072/after/390x844-learning-front.png",
+      "sha256": "df5e6eff944ec02f0b688e4f4d3c994ab1dade714264dcd3a873227fa73b1eba"
+    },
+    {
+      "file": "docs/phase072/after/390x844-legacy-demo.png",
+      "sha256": "c3160f1b1b671f405a0580e4f69f37ed60d1b4c8dbc72348d12a88987a4ac267"
+    },
+    {
+      "file": "docs/phase072/after/390x844-library.png",
+      "sha256": "014b5fd741b0c3b9e1ed37b9d400c265bbd0c365c5c9f99e6e579b497de8c451"
+    },
+    {
+      "file": "docs/phase072/after/390x844-question.png",
+      "sha256": "abfc0cd2ffcbede6be8ce679e2f9e4f1bc5a5c507d7133386f54abed7f908191"
+    },
+    {
+      "file": "docs/phase072/after/390x844-records.png",
+      "sha256": "7463a0c48a5fc4109d4008df0d7533f55b5491e5349504fb768e965149978620"
+    },
+    {
+      "file": "docs/phase072/after/390x844-settings.png",
+      "sha256": "70cf417e834450b6c34ecbd858bd5c047a5ec8fb2fc5020aa129f34ea14bdc5b"
+    },
+    {
+      "file": "docs/phase072/after/390x844-word-back.png",
+      "sha256": "0ed671bf43d382560c09111ad4afd38669403800100f10c3e00931a2eccb74ae"
+    },
+    {
+      "file": "docs/phase072/after/390x844-word-front.png",
+      "sha256": "a0bfd2dff0a3b636b2bf188cec265cc82704dc62478caa0c2acd6c61855d30e0"
+    },
+    {
+      "file": "docs/phase072/after/390x844-wrong-feedback.png",
+      "sha256": "9dc258c44336be46ef46cefad4e415bed3c0ed3f9985fd5a13b09c7951dece26"
+    },
+    {
+      "file": "docs/phase072/after/640x360-font100-expanded.png",
+      "sha256": "80b8c2e3f0d48041a57b280a81e3fda1dba08e68dd9804c965b9431300808e54"
+    }
+  ],
+  "completeOriginalConversation": false
+}

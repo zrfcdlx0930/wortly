@@ -1,0 +1,446 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: collection.spec.ts >> 1366px 新候选与主题实际截图、无横向溢出
+- Location: e2e\collection.spec.ts:75:3
+
+# Error details
+
+```
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  -   1
++ Received  + 233
+
+- Array []
++ Array [
++   Object {
++     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
++     "help": "Elements must meet minimum color contrast ratio thresholds",
++     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
++     "id": "color-contrast",
++     "impact": "serious",
++     "nodes": Array [
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#e5f5ec",
++               "contrastRatio": 4.42,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<details class=\"grammar\" open=\"\">",
++                 "target": Array [
++                   ".grammar",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<dt lang=\"de\">ich</dt>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           ".conjugation-grid > div:nth-child(1) > dt",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#e5f5ec",
++               "contrastRatio": 4.42,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<details class=\"grammar\" open=\"\">",
++                 "target": Array [
++                   ".grammar",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<dt lang=\"de\">du</dt>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           "div:nth-child(2) > dt",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#e5f5ec",
++               "contrastRatio": 4.42,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<details class=\"grammar\" open=\"\">",
++                 "target": Array [
++                   ".grammar",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<dt lang=\"de\">er / sie / es</dt>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           "div:nth-child(3) > dt",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#e5f5ec",
++               "contrastRatio": 4.42,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<details class=\"grammar\" open=\"\">",
++                 "target": Array [
++                   ".grammar",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<dt lang=\"de\">wir</dt>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           "div:nth-child(4) > dt",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#e5f5ec",
++               "contrastRatio": 4.42,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<details class=\"grammar\" open=\"\">",
++                 "target": Array [
++                   ".grammar",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<dt lang=\"de\">ihr</dt>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           "div:nth-child(5) > dt",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#e5f5ec",
++               "contrastRatio": 4.42,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<details class=\"grammar\" open=\"\">",
++                 "target": Array [
++                   ".grammar",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.42 (foreground color: #64736b, background color: #e5f5ec, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<dt lang=\"de\">sie / Sie</dt>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           "div:nth-child(6) > dt",
++         ],
++       },
++     ],
++     "tags": Array [
++       "cat.color",
++       "wcag2aa",
++       "wcag143",
++       "TTv5",
++       "TT13.c",
++       "EN-301-549",
++       "EN-9.1.4.3",
++       "ACT",
++       "RGAAv4",
++       "RGAA-3.2.1",
++     ],
++   },
++ ]
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - link "返回候选词列表" [ref=e14] [cursor=pointer]:
+        - /url: "#/library/all"
+      - generic [ref=e18]:
+        - heading "候选词卡" [level=1] [ref=e19]
+        - paragraph [ref=e20]: 全部候选 · 浏览位置 16 / 80
+      - paragraph [ref=e21]:
+        - generic [ref=e22]: 内容预览模式
+        - text: 未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。
+      - generic [ref=e23]:
+        - article "候选词卡：sein" [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: 动词 · A1候选
+            - generic [ref=e27]: draft · 待正式确认
+          - generic [ref=e29]:
+            - heading "sein" [level=2] [ref=e30]
+            - button "朗读德语：sein" [ref=e32] [cursor=pointer]:
+              - generic [ref=e35]: 朗读
+          - generic [ref=e37]:
+            - heading "是；处于" [level=3] [ref=e38]
+            - generic [ref=e40]:
+              - term [ref=e41]: 不定式
+              - definition [ref=e42]: sein
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: Ich bin heute hier.
+              - paragraph [ref=e46]: 我今天在这里。
+            - group [ref=e47]:
+              - generic "看看基础语法" [active] [ref=e48] [cursor=pointer]
+              - generic [ref=e49]:
+                - heading "基础现在时" [level=4] [ref=e50]
+                - generic [ref=e51]:
+                  - generic [ref=e52]:
+                    - term [ref=e53]: ich
+                    - definition [ref=e54]: bin
+                  - generic [ref=e55]:
+                    - term [ref=e56]: du
+                    - definition [ref=e57]: bist
+                  - generic [ref=e58]:
+                    - term [ref=e59]: er / sie / es
+                    - definition [ref=e60]: ist
+                  - generic [ref=e61]:
+                    - term [ref=e62]: wir
+                    - definition [ref=e63]: sind
+                  - generic [ref=e64]:
+                    - term [ref=e65]: ihr
+                    - definition [ref=e66]: seid
+                  - generic [ref=e67]:
+                    - term [ref=e68]: sie / Sie
+                    - definition [ref=e69]: sind
+                - paragraph [ref=e70]: 本词现在时不规则；本例表示所在位置，不讲复合时态。
+          - button "回到正面" [expanded] [ref=e71] [cursor=pointer]
+          - group [ref=e74]:
+            - generic "来源与审核说明" [ref=e75] [cursor=pointer]
+        - navigation "候选词浏览" [ref=e76]:
+          - link "上一个词" [ref=e77] [cursor=pointer]:
+            - /url: "#/words/wl-0015"
+          - link "下一个词" [ref=e80] [cursor=pointer]:
+            - /url: "#/words/wl-0017"
+```
+
+# Test source
+
+```ts
+  10  |     await navigator.serviceWorker.ready
+  11  |   })
+  12  |   await page.reload()
+  13  |   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
+  14  |   await context.setOffline(true)
+  15  |   await page.getByRole('link', { name: '查看第三方软件与字体许可' }).click()
+  16  |   await expect(page.locator('body')).toContainText('ts-fsrs 5.4.2')
+  17  |   await expect(page.locator('body')).toContainText('SIL OPEN FONT LICENSE')
+  18  | })
+  19  | 
+  20  | test('八主题各10词，80个稳定ID不重复；预览不进入正式学习统计', async ({
+  21  |   page,
+  22  | }) => {
+  23  |   const ids = new Set<string>()
+  24  |   for (const theme of [
+  25  |     'greetings',
+  26  |     'food',
+  27  |     'family',
+  28  |     'home',
+  29  |     'city',
+  30  |     'time',
+  31  |     'life',
+  32  |     'hobbies',
+  33  |   ]) {
+  34  |     await page.goto(`/#/library/${theme}`)
+  35  |     await expect(page.locator('.entry-list li')).toHaveCount(10)
+  36  |     await expect(page.locator('.draft-badge')).toHaveCount(10)
+  37  |     for (const href of await page
+  38  |       .locator('.entry-link')
+  39  |       .evaluateAll((links) =>
+  40  |         links.map((link) => link.getAttribute('href')!),
+  41  |       )) {
+  42  |       const id = href.match(/wl-\d{4}/)![0]
+  43  |       expect(ids.has(id)).toBe(false)
+  44  |       ids.add(id)
+  45  |     }
+  46  |   }
+  47  |   expect(ids.size).toBe(80)
+  48  |   await page.goto('/#/words/wl-0016')
+  49  |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  50  |   await page.getByText('看看基础语法').click()
+  51  |   await expect(page.locator('.conjugation-grid dd')).toHaveText([
+  52  |     'bin',
+  53  |     'bist',
+  54  |     'ist',
+  55  |     'sind',
+  56  |     'seid',
+  57  |     'sind',
+  58  |   ])
+  59  |   await page.goto('/#/learn')
+  60  |   await expect(
+  61  |     page.getByRole('heading', { name: '还没有已发布词条' }),
+  62  |   ).toBeVisible()
+  63  |   await page.goto('/#/review')
+  64  |   await expect(
+  65  |     page.getByText('目前没有到期复习', { exact: true }).first(),
+  66  |   ).toBeVisible()
+  67  |   await page.goto('/#/records')
+  68  |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  69  | })
+  70  | 
+  71  | for (const [width, height] of [
+  72  |   [1366, 768],
+  73  |   [320, 844],
+  74  | ] as const)
+  75  |   test(`${width}px 新候选与主题实际截图、无横向溢出`, async ({ page }) => {
+  76  |     test.setTimeout(90000)
+  77  |     await page.setViewportSize({ width, height })
+  78  |     await page.emulateMedia({ reducedMotion: 'reduce' })
+  79  |     for (const [route, name, back] of [
+  80  |       ['/library/greetings', 'greetings', false],
+  81  |       ['/words/wl-0016', 'sein', true],
+  82  |       ['/words/wl-0022', 'milk-pending', true],
+  83  |       ['/words/wl-0080', 'gern', true],
+  84  |     ] as const) {
+  85  |       await page.goto(`/#${route}`)
+  86  |       await page.getByRole('heading', { level: 1 }).waitFor()
+  87  |       if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  88  |         await page.getByRole('button', { name: '知道了' }).click()
+  89  |       if (back) {
+  90  |         await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  91  |         await page.getByText('看看基础语法').click()
+  92  |       }
+  93  |       await page.evaluate(() => document.fonts.ready)
+  94  |       if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  95  |         await page.getByRole('button', { name: '知道了' }).click()
+  96  |       expect(
+  97  |         await page.evaluate(
+  98  |           () =>
+  99  |             document.documentElement.scrollWidth <= innerWidth &&
+  100 |             document.querySelector('main')!.scrollWidth <=
+  101 |               document.querySelector('main')!.clientWidth,
+  102 |         ),
+  103 |       ).toBe(true)
+  104 |       expect(
+  105 |         (
+  106 |           await new AxeBuilder({ page })
+  107 |             .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+  108 |             .analyze()
+  109 |         ).violations,
+> 110 |       ).toEqual([])
+      |         ^ Error: expect(received).toEqual(expected) // deep equality
+  111 |       // 缓存提示可能在扫描期间异步出现，截图前再次关闭，不改应用状态。
+  112 |       if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  113 |         await page.getByRole('button', { name: '知道了' }).click()
+  114 |       await page.screenshot({
+  115 |         path: `docs/phase05/screenshots/${width}-${name}.png`,
+  116 |         fullPage: true,
+  117 |       })
+  118 |     }
+  119 |   })
+  120 | 
+```

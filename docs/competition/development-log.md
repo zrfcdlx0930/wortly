@@ -136,7 +136,7 @@
 - [实际工作摘要](prompt-history/phase072-ui-polish/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-ui-polish/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：db5f502。
 
 ## 本地归档事件
 
@@ -391,3 +391,15 @@
 - 2026-10-22T05:03:20.292Z · stage_started · phase072-ui-polish
 - 2026-10-22T05:05:00.467Z · visible_messages_captured · phase072-ui-polish
 - 2026-10-22T05:06:58.584Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:08:31.604Z · git_commit · phase072-ui-polish · db5f5029ef0d0ccf5b578e29b22b5ee1b6609265
+- 2026-10-22T05:09:10.116Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:09:57.713Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:11:15.220Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:12:10.874Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:14:16.918Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:15:34.208Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:17:38.078Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:18:46.693Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:20:55.038Z · test_recorded · phase072-ui-polish
+- 2026-10-22T05:22:11.001Z · visible_messages_captured · phase072-ui-polish
+- 2026-10-22T05:22:53.224Z · test_recorded · phase072-ui-polish

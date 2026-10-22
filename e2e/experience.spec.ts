@@ -4,6 +4,9 @@ import AxeBuilder from '@axe-core/playwright'
 import { mkdir, writeFile } from 'node:fs/promises'
 import type { LearningState } from '../src/domain/learning/model'
 
+// 新阶段可另存对比图，避免浏览器回归覆盖旧阶段证据。
+const captureRoot = process.env.WORTLY_UI_CAPTURE_DIR ?? 'docs/phase035/after'
+
 async function snapshot(page: Page): Promise<LearningState> {
   return page.evaluate(
     () =>
@@ -82,11 +85,20 @@ for (const [width, height] of [
     test.setTimeout(120000)
     await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
-    await mkdir('docs/phase035/after', { recursive: true })
+    await mkdir(captureRoot, { recursive: true })
     const measurements: unknown[] = []
     const capture = async (name: string, core?: Locator) => {
       await top(page)
       if (width >= 1024 && core) await withinViewport(page, core)
+      if (width >= 1024 && name === 'library') {
+        const lastTheme = page.locator('.theme-browse').last()
+        await withinViewport(page, lastTheme)
+        const main = await page.locator('main').boundingBox()
+        const last = await lastTheme.boundingBox()
+        expect(last!.y + last!.height).toBeLessThanOrEqual(
+          main!.y + main!.height,
+        )
+      }
       const measurement = await page.evaluate(() => ({
         documentScroll: document.documentElement.scrollHeight,
         viewport: innerHeight,
@@ -116,7 +128,7 @@ for (const [width, height] of [
       })
       await page.mouse.move(0, 0)
       await page.screenshot({
-        path: `docs/phase035/after/${width}x${height}-${name}.png`,
+        path: `${captureRoot}/${width}x${height}-${name}.png`,
         fullPage: width < 1024,
       })
     }
@@ -194,7 +206,7 @@ for (const [width, height] of [
     )
     expect(await snapshot(page)).toEqual(saved)
     await writeFile(
-      `docs/phase035/after/${width}x${height}-measurements.json`,
+      `${captureRoot}/${width}x${height}-measurements.json`,
       JSON.stringify(measurements, null, 2) + '\n',
     )
     await page.goto('/#/records')
@@ -278,7 +290,7 @@ test('小高度、放大字体与等效缩放下展开内容仍可到达', async
       ),
     ).toBe(true)
     await page.screenshot({
-      path: `docs/phase035/after/${width}x${height}-font${font}-expanded.png`,
+      path: `${captureRoot}/${width}x${height}-font${font}-expanded.png`,
       fullPage: width! < 1024,
     })
     await context.close()

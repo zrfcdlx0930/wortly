@@ -1,0 +1,280 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: ui-layout.spec.ts >> 1366x768 首页与记录核心信息完整处于首屏
+- Location: e2e\ui-layout.spec.ts:33:3
+
+# Error details
+
+```
+Error: expect(received).toBeLessThanOrEqual(expected)
+
+Expected: <= 637
+Received:    649
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [active] [ref=e12]:
+    - complementary "应用缓存提示" [ref=e13]:
+      - status [ref=e14]: 页面已缓存，现在可以离线打开。
+      - button "知道了" [ref=e16] [cursor=pointer]
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "Hallo，今天也见面了。" [level=1] [ref=e20]
+          - paragraph [ref=e21]: 每天一点德语，让新的世界近一点。
+        - generic [ref=e22]: Schön, dass du da bist.
+      - paragraph [ref=e23]:
+        - generic [ref=e24]: 未开始
+        - text: 当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。
+      - generic [ref=e25]:
+        - region [ref=e26]:
+          - generic [ref=e27]:
+            - heading "今天的几个新朋友" [level=2] [ref=e28]
+            - generic [ref=e29]: 每日新词
+          - paragraph [ref=e30]: 从一个词开始，按自己的节奏认识德语。
+          - generic [ref=e31]:
+            - strong [ref=e32]: "0"
+            - generic [ref=e33]: / 10 词 · 今日首次学习
+          - progressbar "今日首次学习进度" [ref=e34]
+          - paragraph [ref=e35]: 今日尚未开始 · 计划仅使用已发布词条
+          - link "开始学习" [ref=e36] [cursor=pointer]:
+            - /url: "#/learn"
+          - generic [ref=e39]: 暂无已发布词条，正式入口显示空状态。
+          - generic [ref=e40]:
+            - link "隔离学习演示" [ref=e41] [cursor=pointer]:
+              - /url: "#/learn/demo"
+            - link "复习与强化演示" [ref=e42] [cursor=pointer]:
+              - /url: "#/study/demo"
+            - link "体验词卡演示" [ref=e43] [cursor=pointer]:
+              - /url: "#/demo"
+        - generic [ref=e44]:
+          - link "查看到期复习" [ref=e45] [cursor=pointer]:
+            - /url: "#/review"
+            - generic [ref=e49]:
+              - heading "温故，才能知新" [level=2] [ref=e50]
+              - paragraph [ref=e51]:
+                - text: 待复习
+                - strong [ref=e52]: "0"
+                - text: 个词
+              - text: 暂无到期词 · 点击查看复习计划
+          - region "连续学习未开始" [ref=e53]:
+            - heading [level=2] [ref=e58]:
+              - text: 一点一滴，连续
+              - strong [ref=e59]: "0"
+              - text: 天
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - generic [ref=e62]: 一
+                - img "周一暂无学习记录" [ref=e63]
+              - generic [ref=e65]:
+                - generic [ref=e66]: 二
+                - img "周二暂无学习记录" [ref=e67]
+              - generic [ref=e69]:
+                - generic [ref=e70]: 三
+                - img "周三暂无学习记录" [ref=e71]
+              - generic [ref=e73]:
+                - generic [ref=e74]: 四
+                - img "周四暂无学习记录" [ref=e75]
+              - generic [ref=e77]:
+                - generic [ref=e78]: 五
+                - img "周五暂无学习记录" [ref=e79]
+              - generic [ref=e81]:
+                - generic [ref=e82]: 六
+                - img "周六暂无学习记录" [ref=e83]
+              - generic [ref=e85]:
+                - generic [ref=e86]: 日
+                - img "周日暂无学习记录" [ref=e87]
+            - paragraph [ref=e89]: 还没有连续学习记录，从第一天开始。
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - heading "从生活里，认识德语" [level=2] [ref=e92]
+          - link "全部主题" [ref=e93] [cursor=pointer]:
+            - /url: "#/library"
+        - generic [ref=e96]:
+          - link [ref=e97] [cursor=pointer]:
+            - /url: "#/library"
+            - generic [ref=e102]:
+              - heading "你好，世界" [level=3] [ref=e103]
+              - paragraph [ref=e104]: Hallo, Welt
+          - link [ref=e107] [cursor=pointer]:
+            - /url: "#/library"
+            - generic [ref=e112]:
+              - heading "吃点什么" [level=3] [ref=e113]
+              - paragraph [ref=e114]: Essen & Trinken
+          - link [ref=e117] [cursor=pointer]:
+            - /url: "#/library"
+            - generic [ref=e122]:
+              - heading "家人与朋友" [level=3] [ref=e123]
+              - paragraph [ref=e124]: Familie & Freunde
+  - navigation "主导航" [ref=e127]:
+    - link "学习" [ref=e128] [cursor=pointer]:
+      - /url: "#/"
+    - link "主题词库" [ref=e132] [cursor=pointer]:
+      - /url: "#/library"
+    - link "学习记录" [ref=e136] [cursor=pointer]:
+      - /url: "#/records"
+```
+
+# Test source
+
+```ts
+  1   | import { expect, test } from '@playwright/test'
+  2   | 
+  3   | test('完成演示并刷新后，正常页面仍是未开始状态', async ({ page }) => {
+  4   |   await page.goto('/#/demo')
+  5   |   for (let i = 0; i < 3; i++) {
+  6   |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  7   |     await page.getByRole('button', { name: '记住了', exact: true }).click()
+  8   |     await page
+  9   |       .getByRole('button', { name: i === 2 ? '完成演示' : '下一个词' })
+  10  |       .click()
+  11  |   }
+  12  |   await page.getByRole('link', { name: '返回学习首页' }).first().click()
+  13  |   await expect(page.locator('.daily-count strong')).toHaveText('0')
+  14  |   await expect(page.locator('.review-card strong')).toHaveText('0')
+  15  |   await expect(page.locator('.streak-title strong')).toHaveText('0')
+  16  |   await page.getByRole('link', { name: '学习记录', exact: true }).click()
+  17  |   await page.reload()
+  18  |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  19  |   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
+  20  |   await expect(page.getByRole('progressbar')).toHaveCount(0)
+  21  |   await page.getByRole('link', { name: '主题词库', exact: true }).click()
+  22  |   await expect(page.locator('.published-count')).toHaveCount(8)
+  23  |   await expect(page.locator('.published-count')).toHaveText(
+  24  |     Array(8).fill('0 个已发布'),
+  25  |   )
+  26  | })
+  27  | 
+  28  | for (const [width, height] of [
+  29  |   [1366, 768],
+  30  |   [1440, 900],
+  31  |   [1920, 1080],
+  32  | ] as const) {
+  33  |   test(`${width}x${height} 首页与记录核心信息完整处于首屏`, async ({
+  34  |     page,
+  35  |   }) => {
+  36  |     await page.setViewportSize({ width, height })
+  37  |     for (const route of ['/', '/records']) {
+  38  |       await page.goto(`/#${route}`)
+  39  |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  40  |       // 缓存提示异步出现；必须在它占位后验证首屏，不能靠时序漏测。
+  41  |       await expect(
+  42  |         page.getByRole('complementary', { name: '应用缓存提示' }),
+  43  |       ).toBeVisible()
+  44  |       await page.evaluate(() => document.fonts.ready)
+  45  |       if (route === '/')
+  46  |         await expect(page.locator('.daily-card > div').first()).toHaveCSS(
+  47  |           'display',
+  48  |           'flex',
+  49  |         )
+  50  |       const bounds = await page.evaluate(() => {
+  51  |         const main = document.querySelector('main')!
+  52  |         return {
+  53  |           scroll: main.scrollHeight,
+  54  |           available: main.clientHeight,
+  55  |           contentBottom: main.lastElementChild!.getBoundingClientRect().bottom,
+  56  |           mainBottom: main.getBoundingClientRect().bottom,
+  57  |           navTop: document.querySelector('nav')!.getBoundingClientRect().top,
+  58  |         }
+  59  |       })
+> 60  |       expect(bounds.scroll).toBeLessThanOrEqual(bounds.available + 1)
+      |                             ^ Error: expect(received).toBeLessThanOrEqual(expected)
+  61  |       expect(bounds.contentBottom).toBeLessThanOrEqual(bounds.mainBottom)
+  62  |       expect(bounds.navTop).toBeGreaterThanOrEqual(bounds.mainBottom)
+  63  |       if (width === 1366)
+  64  |         await page.screenshot({
+  65  |           path: `docs/phase06/screenshots/1366-cache-notice-${route === '/' ? 'home' : 'records'}-after-fix.png`,
+  66  |         })
+  67  |     }
+  68  |   })
+  69  | }
+  70  | 
+  71  | test('低窗口、200% 等效视口与放大字体下保留完整可滚动内容', async ({
+  72  |   page,
+  73  | }) => {
+  74  |   // 683×384 CSS 视口等效于 1366×768 屏幕在 200% 页面缩放时的布局空间。
+  75  |   for (const scenario of [
+  76  |     { width: 1366, height: 500, font: 100 },
+  77  |     { width: 683, height: 384, font: 100 },
+  78  |     { width: 1366, height: 768, font: 150 },
+  79  |   ]) {
+  80  |     await page.setViewportSize(scenario)
+  81  |     for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
+  82  |       await page.goto(`/#${route}`)
+  83  |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  84  |       await page.evaluate((font) => {
+  85  |         document.documentElement.style.fontSize = `${font}%`
+  86  |       }, scenario.font)
+  87  |       await page.evaluate(() => document.fonts.ready)
+  88  |       expect(
+  89  |         await page.evaluate(
+  90  |           () => document.documentElement.scrollWidth <= innerWidth,
+  91  |         ),
+  92  |       ).toBe(true)
+  93  |       if (route === '/' || route === '/records') {
+  94  |         if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  95  |           await page.getByRole('button', { name: '知道了' }).click()
+  96  |         await page.screenshot({
+  97  |           path: `docs/ui-optimization/after/${scenario.width}x${scenario.height}-font${scenario.font}-${route === '/' ? 'home' : 'records'}.png`,
+  98  |         })
+  99  |       }
+  100 |       const main = page.getByRole('main')
+  101 |       // 滚动到末尾后，最后一段内容应能完全到达可见区域，且不被导航遮住。
+  102 |       await main.evaluate((el) => {
+  103 |         el.scrollTop = el.scrollHeight
+  104 |         window.scrollTo(0, document.documentElement.scrollHeight)
+  105 |       })
+  106 |       const tail =
+  107 |         route === '/demo'
+  108 |           ? page.locator('.demo-bottom-note')
+  109 |           : route === '/settings'
+  110 |             ? page.locator('.offline-info p').last()
+  111 |             : route === '/records'
+  112 |               ? page.locator('.panel-footnote')
+  113 |               : route === '/library'
+  114 |                 ? page.locator('.inline-callout')
+  115 |                 : page.locator('.home-explore')
+  116 |       await tail.scrollIntoViewIfNeeded()
+  117 |       const bounds = await tail.boundingBox()
+  118 |       expect(bounds).not.toBeNull()
+  119 |       expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(
+  120 |         scenario.height + 1,
+  121 |       )
+  122 |       if (scenario.width >= 1024) {
+  123 |         const mainBounds = await main.boundingBox()
+  124 |         expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(
+  125 |           mainBounds!.y + mainBounds!.height + 1,
+  126 |         )
+  127 |       } else if (route !== '/demo') {
+  128 |         const navigation = await page
+  129 |           .getByRole('navigation', { name: '主导航' })
+  130 |           .boundingBox()
+  131 |         expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(navigation!.y)
+  132 |       }
+  133 |     }
+  134 |     await page.evaluate(() => {
+  135 |       document.documentElement.style.fontSize = ''
+  136 |     })
+  137 |   }
+  138 | })
+  139 | 
+```

@@ -659,7 +659,22 @@
         "docs/competition/prompt-history/phase072-ui-polish/original-prompt.txt"
       ],
       "reportRefs": [
-        "docs/competition/test-results/2026-10-22T05-06-16-621Z-unit.json"
+        "docs/competition/test-results/2026-10-22T05-06-16-621Z-unit.json",
+        "docs/competition/test-results/2026-10-22T05-09-01-624Z-typecheck.json",
+        "docs/competition/test-results/2026-10-22T05-09-42-897Z-lint.json",
+        "docs/competition/test-results/2026-10-22T05-10-34-346Z-unit.json",
+        "docs/competition/test-results/2026-10-22T05-11-43-904Z-build.json",
+        "docs/competition/test-results/2026-10-22T05-12-34-360Z-e2e.json",
+        "docs/competition/test-results/2026-10-22T05-15-16-485Z-build.json",
+        "docs/competition/test-results/2026-10-22T05-16-02-239Z-e2e.json",
+        "docs/competition/test-results/2026-10-22T05-18-30-314Z-build.json",
+        "docs/competition/test-results/2026-10-22T05-19-19-804Z-e2e.json",
+        "docs/phase072/report.md",
+        "docs/phase072/decisions.md",
+        "docs/phase072/test-results.md",
+        "docs/phase072/scope-verification.json",
+        "docs/phase072/regression-preservation.json",
+        "docs/competition/test-results/2026-10-22T05-22-44-175Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

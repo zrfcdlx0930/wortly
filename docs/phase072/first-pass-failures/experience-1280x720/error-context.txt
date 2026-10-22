@@ -1,0 +1,385 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: experience.spec.ts >> 1280x720 全站核心操作、折叠统计与改版后截图
+- Location: e2e\experience.spec.ts:82:3
+
+# Error details
+
+```
+Error: expect(received).toBeLessThanOrEqual(expected)
+
+Expected: <= 644
+Received:    647.875
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - heading "把德语，放进生活。" [level=1] [ref=e16]
+          - paragraph [ref=e17]: 8 个日常主题 · 80 个候选 / 0 个已发布
+        - link "查看全部候选" [ref=e18] [cursor=pointer]:
+          - /url: "#/library/all"
+      - paragraph [ref=e21]:
+        - generic [ref=e22]: 内容预览模式
+        - text: 未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。
+      - generic [ref=e23]:
+        - article [ref=e24]:
+          - link "浏览你好，世界主题" [ref=e25] [cursor=pointer]:
+            - /url: "#/library/greetings"
+            - generic [ref=e26]: 待正式确认
+            - heading "你好，世界" [level=2] [ref=e32]
+            - paragraph [ref=e33]: Hallo, Welt
+            - paragraph [ref=e34]: 问候、自我介绍与礼貌表达
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - strong [ref=e37]: "10"
+                - text: 个候选
+              - generic [ref=e38]:
+                - strong [ref=e39]: "0"
+                - text: 个已发布
+            - generic [ref=e40]: 浏览主题
+        - article [ref=e43]:
+          - link "浏览吃点什么主题" [ref=e44] [cursor=pointer]:
+            - /url: "#/library/food"
+            - generic [ref=e45]: 待正式确认
+            - heading "吃点什么" [level=2] [ref=e51]
+            - paragraph [ref=e52]: Essen & Trinken
+            - paragraph [ref=e53]: 从一颗苹果到一杯咖啡
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - strong [ref=e56]: "10"
+                - text: 个候选
+              - generic [ref=e57]:
+                - strong [ref=e58]: "0"
+                - text: 个已发布
+            - generic [ref=e59]: 浏览主题
+        - article [ref=e62]:
+          - link "浏览家人与朋友主题" [ref=e63] [cursor=pointer]:
+            - /url: "#/library/family"
+            - generic [ref=e64]: 待正式确认
+            - heading "家人与朋友" [level=2] [ref=e70]
+            - paragraph [ref=e71]: Familie & Freunde
+            - paragraph [ref=e72]: 介绍身边重要的人
+            - generic [ref=e73]:
+              - generic [ref=e74]:
+                - strong [ref=e75]: "10"
+                - text: 个候选
+              - generic [ref=e76]:
+                - strong [ref=e77]: "0"
+                - text: 个已发布
+            - generic [ref=e78]: 浏览主题
+        - article [ref=e81]:
+          - link "浏览我的小天地主题" [ref=e82] [cursor=pointer]:
+            - /url: "#/library/home"
+            - generic [ref=e83]: 待正式确认
+            - heading "我的小天地" [level=2] [ref=e89]
+            - paragraph [ref=e90]: Zu Hause
+            - paragraph [ref=e91]: 房间、家具与日常物品
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - strong [ref=e94]: "10"
+                - text: 个候选
+              - generic [ref=e95]:
+                - strong [ref=e96]: "0"
+                - text: 个已发布
+            - generic [ref=e97]: 浏览主题
+        - article [ref=e100]:
+          - link "浏览走进城市主题" [ref=e101] [cursor=pointer]:
+            - /url: "#/library/city"
+            - generic [ref=e102]: 待正式确认
+            - heading "走进城市" [level=2] [ref=e108]
+            - paragraph [ref=e109]: In der Stadt
+            - paragraph [ref=e110]: 认路、出行与城市生活
+            - generic [ref=e111]:
+              - generic [ref=e112]:
+                - strong [ref=e113]: "10"
+                - text: 个候选
+              - generic [ref=e114]:
+                - strong [ref=e115]: "0"
+                - text: 个已发布
+            - generic [ref=e116]: 浏览主题
+        - article [ref=e119]:
+          - link "浏览时间与数字主题" [ref=e120] [cursor=pointer]:
+            - /url: "#/library/time"
+            - generic [ref=e121]: 待正式确认
+            - heading "时间与数字" [level=2] [ref=e127]
+            - paragraph [ref=e128]: Zeit & Zahlen
+            - paragraph [ref=e129]: 日期、时间与基础数字
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - strong [ref=e132]: "10"
+                - text: 个候选
+              - generic [ref=e133]:
+                - strong [ref=e134]: "0"
+                - text: 个已发布
+            - generic [ref=e135]: 浏览主题
+        - article [ref=e138]:
+          - link "浏览日常这件事主题" [ref=e139] [cursor=pointer]:
+            - /url: "#/library/life"
+            - generic [ref=e140]: 待正式确认
+            - heading "日常这件事" [level=2] [ref=e146]
+            - paragraph [ref=e147]: Mein Alltag
+            - paragraph [ref=e148]: 学习、工作与日常动作
+            - generic [ref=e149]:
+              - generic [ref=e150]:
+                - strong [ref=e151]: "10"
+                - text: 个候选
+              - generic [ref=e152]:
+                - strong [ref=e153]: "0"
+                - text: 个已发布
+            - generic [ref=e154]: 浏览主题
+        - article [ref=e157]:
+          - link "浏览喜欢的事主题" [ref=e158] [cursor=pointer]:
+            - /url: "#/library/hobbies"
+            - generic [ref=e159]: 待正式确认
+            - heading "喜欢的事" [level=2] [ref=e165]
+            - paragraph [ref=e166]: Meine Freizeit
+            - paragraph [ref=e167]: 兴趣、运动与闲暇时光
+            - generic [ref=e168]:
+              - generic [ref=e169]:
+                - strong [ref=e170]: "10"
+                - text: 个候选
+              - generic [ref=e171]:
+                - strong [ref=e172]: "0"
+                - text: 个已发布
+            - generic [ref=e173]: 浏览主题
+      - generic [ref=e179]:
+        - heading "逐个核对候选词" [level=2] [ref=e180]
+        - paragraph [ref=e181]: 浏览全部 80 个候选内容，不改变学习记录。
+      - paragraph [ref=e182]:
+        - link "阶段01独立交互演示" [ref=e183] [cursor=pointer]:
+          - /url: "#/demo"
+        - text: · 三个样板词不计入本页词库数量
+  - navigation "主导航" [ref=e184]:
+    - link "学习" [ref=e185] [cursor=pointer]:
+      - /url: "#/"
+    - link "主题词库" [ref=e189] [cursor=pointer]:
+      - /url: "#/library"
+    - link "学习记录" [ref=e193] [cursor=pointer]:
+      - /url: "#/records"
+```
+
+# Test source
+
+```ts
+  1   | import { expect, test } from '@playwright/test'
+  2   | import type { Locator, Page } from '@playwright/test'
+  3   | import AxeBuilder from '@axe-core/playwright'
+  4   | import { mkdir, writeFile } from 'node:fs/promises'
+  5   | import type { LearningState } from '../src/domain/learning/model'
+  6   | 
+  7   | // 新阶段可另存对比图，避免浏览器回归覆盖旧阶段证据。
+  8   | const captureRoot = process.env.WORTLY_UI_CAPTURE_DIR ?? 'docs/phase035/after'
+  9   | 
+  10  | async function snapshot(page: Page): Promise<LearningState> {
+  11  |   return page.evaluate(
+  12  |     () =>
+  13  |       new Promise((resolve, reject) => {
+  14  |         const open = indexedDB.open('wortly-learning-demo-v1')
+  15  |         open.onerror = () => reject(open.error)
+  16  |         open.onsuccess = () => {
+  17  |           const db = open.result
+  18  |           const tx = db.transaction('state')
+  19  |           const request = tx.objectStore('state').get('root')
+  20  |           tx.oncomplete = () => {
+  21  |             db.close()
+  22  |             resolve(request.result)
+  23  |           }
+  24  |           tx.onabort = () => {
+  25  |             db.close()
+  26  |             reject(tx.error)
+  27  |           }
+  28  |         }
+  29  |       }),
+  30  |   )
+  31  | }
+  32  | async function start(page: Page) {
+  33  |   await page.goto('/#/learn/demo')
+  34  |   await page.getByRole('button', { name: '开始本组学习', exact: true }).click()
+  35  |   await page.getByRole('button', { name: '翻卡查看释义' }).waitFor()
+  36  | }
+  37  | async function finish(page: Page) {
+  38  |   for (let guard = 0; guard < 150; guard++) {
+  39  |     const current = await snapshot(page)
+  40  |     if (current.session!.phase === 'complete') {
+  41  |       await page.getByRole('heading', { name: /这组.*个新词/ }).waitFor()
+  42  |       return
+  43  |     }
+  44  |     if (current.session!.phase === 'introduce') {
+  45  |       if (!current.session!.hasRevealed)
+  46  |         await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  47  |       await page.getByRole('button', { name: '开始基础测验' }).click()
+  48  |     } else if (current.session!.phase === 'question') {
+  49  |       await page
+  50  |         .locator(`[data-choice-key="${current.session!.question!.correctKey}"]`)
+  51  |         .click()
+  52  |     } else await page.getByRole('button', { name: '继续', exact: true }).click()
+  53  |     await expect
+  54  |       .poll(async () => (await snapshot(page)).revision)
+  55  |       .toBeGreaterThan(current.revision)
+  56  |   }
+  57  |   throw Error('小组没有在有限步骤内完成')
+  58  | }
+  59  | async function top(page: Page) {
+  60  |   await page.evaluate(() => document.fonts.ready)
+  61  |   const toast = page.getByRole('button', { name: '知道了' })
+  62  |   if (await toast.isVisible()) await toast.click()
+  63  |   await page.evaluate(() => {
+  64  |     document.querySelector('main')!.scrollTo(0, 0)
+  65  |     window.scrollTo(0, 0)
+  66  |   })
+  67  | }
+  68  | async function withinViewport(page: Page, locator: Locator) {
+  69  |   await expect(locator).toBeVisible()
+  70  |   const box = await locator.boundingBox()
+  71  |   expect(box!.y).toBeGreaterThanOrEqual(0)
+  72  |   expect(box!.y + box!.height).toBeLessThanOrEqual(page.viewportSize()!.height)
+  73  | }
+  74  | 
+  75  | for (const [width, height] of [
+  76  |   [1280, 720],
+  77  |   [1366, 768],
+  78  |   [1920, 1080],
+  79  |   [320, 844],
+  80  |   [390, 844],
+  81  | ] as const) {
+  82  |   test(`${width}x${height} 全站核心操作、折叠统计与改版后截图`, async ({
+  83  |     page,
+  84  |   }) => {
+  85  |     test.setTimeout(120000)
+  86  |     await page.setViewportSize({ width, height })
+  87  |     await page.emulateMedia({ reducedMotion: 'reduce' })
+  88  |     await mkdir(captureRoot, { recursive: true })
+  89  |     const measurements: unknown[] = []
+  90  |     const capture = async (name: string, core?: Locator) => {
+  91  |       await top(page)
+  92  |       if (width >= 1024 && core) await withinViewport(page, core)
+  93  |       if (width >= 1024 && name === 'library') {
+  94  |         const lastTheme = page.locator('.theme-browse').last()
+  95  |         await withinViewport(page, lastTheme)
+  96  |         const main = await page.locator('main').boundingBox()
+  97  |         const last = await lastTheme.boundingBox()
+> 98  |         expect(last!.y + last!.height).toBeLessThanOrEqual(
+      |                                        ^ Error: expect(received).toBeLessThanOrEqual(expected)
+  99  |           main!.y + main!.height,
+  100 |         )
+  101 |       }
+  102 |       const measurement = await page.evaluate(() => ({
+  103 |         documentScroll: document.documentElement.scrollHeight,
+  104 |         viewport: innerHeight,
+  105 |         mainScroll: document.querySelector('main')!.scrollHeight,
+  106 |         mainClient: document.querySelector('main')!.clientHeight,
+  107 |         horizontal:
+  108 |           document.documentElement.scrollWidth > innerWidth ||
+  109 |           document.querySelector('main')!.scrollWidth >
+  110 |             document.querySelector('main')!.clientWidth,
+  111 |       }))
+  112 |       expect(measurement.horizontal).toBe(false)
+  113 |       if (width >= 1024)
+  114 |         expect(measurement.documentScroll).toBeLessThanOrEqual(height + 1)
+  115 |       const scan = await new AxeBuilder({ page })
+  116 |         .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+  117 |         .analyze()
+  118 |       expect(
+  119 |         scan.violations.map((v) => ({
+  120 |           id: v.id,
+  121 |           targets: v.nodes.map((n) => n.target),
+  122 |         })),
+  123 |       ).toEqual([])
+  124 |       measurements.push({ name, ...measurement })
+  125 |       await page.evaluate(() => {
+  126 |         if (document.activeElement instanceof HTMLElement)
+  127 |           document.activeElement.blur()
+  128 |       })
+  129 |       await page.mouse.move(0, 0)
+  130 |       await page.screenshot({
+  131 |         path: `${captureRoot}/${width}x${height}-${name}.png`,
+  132 |         fullPage: width < 1024,
+  133 |       })
+  134 |     }
+  135 |     for (const [route, name, selector] of [
+  136 |       ['/', 'home', '.daily-card .button'],
+  137 |       ['/library', 'library', '.library-page > .page-heading .button'],
+  138 |       ['/records', 'records', '.record-empty .button'],
+  139 |       ['/settings', 'settings', '#daily-goal'],
+  140 |       ['/demo', 'legacy-demo', '.flip-button'],
+  141 |       ['/words/wl-0001', 'word-front', '.preview-controls .button:last-child'],
+  142 |     ]) {
+  143 |       await page.goto(`/#${route}`)
+  144 |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  145 |       await capture(name!, page.locator(selector!))
+  146 |     }
+  147 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  148 |     await page.getByRole('button', { name: '回到正面' }).waitFor()
+  149 |     await capture('word-back', page.getByRole('button', { name: '回到正面' }))
+  150 |     if (width >= 1024)
+  151 |       await withinViewport(page, page.getByRole('link', { name: '下一个词' }))
+  152 |     await start(page)
+  153 |     await capture(
+  154 |       'learning-front',
+  155 |       page.getByRole('button', { name: '翻卡查看释义' }),
+  156 |     )
+  157 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  158 |     await page.getByRole('button', { name: '回到正面' }).waitFor()
+  159 |     await capture(
+  160 |       'learning-back',
+  161 |       page.getByRole('button', { name: '开始基础测验' }),
+  162 |     )
+  163 |     if (width >= 1024)
+  164 |       await withinViewport(page, page.getByRole('button', { name: '回到正面' }))
+  165 |     await page.getByRole('button', { name: '开始基础测验' }).click()
+  166 |     await page.locator('[data-choice-key]').first().waitFor()
+  167 |     await capture('question', page.locator('[data-choice-key]').last())
+  168 |     const q = (await snapshot(page)).session!.question!
+  169 |     await page
+  170 |       .locator(
+  171 |         `[data-choice-key="${q.choices.find((c) => c.key !== q.correctKey)!.key}"]`,
+  172 |       )
+  173 |       .click()
+  174 |     await page.getByRole('heading', { name: '再核对一遍。' }).waitFor()
+  175 |     await capture(
+  176 |       'wrong-feedback',
+  177 |       page.getByRole('button', { name: '继续', exact: true }),
+  178 |     )
+  179 |     await finish(page)
+  180 |     await expect(page.locator('.completion-details')).not.toHaveAttribute(
+  181 |       'open',
+  182 |     )
+  183 |     await expect(page.locator('.dimension-list')).not.toBeVisible()
+  184 |     await capture(
+  185 |       'complete',
+  186 |       page.getByRole('button', { name: '学习下一组', exact: true }),
+  187 |     )
+  188 |     const saved = await snapshot(page)
+  189 |     const summary = page.locator('.completion-details > summary')
+  190 |     await summary.focus()
+  191 |     await page.keyboard.press('Enter')
+  192 |     await expect(page.locator('.dimension-list')).toBeVisible()
+  193 |     expect(await snapshot(page)).toEqual(saved)
+  194 |     await capture('complete-expanded')
+  195 |     await summary.click()
+  196 |     await expect(page.locator('.completion-details')).not.toHaveAttribute(
+  197 |       'open',
+  198 |     )
+```

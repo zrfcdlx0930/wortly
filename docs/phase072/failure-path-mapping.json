@@ -1,0 +1,104 @@
+{
+  "capturedAt": "2026-10-22T05:25:32.532Z",
+  "reason": "Git默认路径转义导致既有归档钩子前缀误判；只规范文件名，未改钩子、Git配置或原始证据字节",
+  "mappings": [
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/collection-1366px-新候选与主题实际截图、无横向溢出-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/collection-1366px",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "40fd6240a6da29bedb9dccb465d1c8f9c94a9ac7f4365739ae9d8aefbe9ab36f"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "398b1a3d808af6701163ac3ffd762ca827e782fea5eddd0f290ef3cbbdcbac5c"
+        }
+      ]
+    },
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/collection-320px-新候选与主题实际截图、无横向溢出-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/collection-320px",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "10153447b5284fa02778e051ebe87fa3754ace7d3eac6a1a5c78571a160894a5"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "43af19e4c85af18f6b39d782daeb5420aeabf1df25e2090b1d5fb9eee43a3d1e"
+        }
+      ]
+    },
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/experience-1280x720-全站核心操作、折叠统计与改版后截图-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/experience-1280x720",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "dea167e51ec4c393906c294e94ad828b18757303c2b909e734d19309354e5fa2"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "8ac57e2fd11405a4fb4cebb2a43ed5ac330a29d0b71c17e8a1bd4a863a3ccff9"
+        }
+      ]
+    },
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/lexicon-1366x768-候选预览截图、键盘名称与可访问性-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/lexicon-1366x768",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "b244d6b169441e248e557b5c47d29f4ffe546ca623d41b47a2a7cf2ac366575d"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "88d9fce6d0ae11d16693bd2db1af0134c1be9069f42188e9b17af715ff26207d"
+        }
+      ]
+    },
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/lexicon-320x844-候选预览截图、键盘名称与可访问性-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/lexicon-320x844",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "729a510ca925918de422f9255ad4627ad793e7700fb1666f4479e3c461f3ce24"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "8990e5f27a09a0f1ef00ed9eed7b45bb0675898eafa81d58d1727cc450263849"
+        }
+      ]
+    },
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/lexicon-390x844-候选预览截图、键盘名称与可访问性-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/lexicon-390x844",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "91ddccd682148efbf5f7402a77833346132a9ef7d11a3a541bc7a6967c4d064f"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "ce67d2215baa79e3a3e2128c0f6d127b92eede9a6fe1ec2d88d7ab75eed64261"
+        }
+      ]
+    },
+    {
+      "previousArchiveDirectory": "docs/phase072/first-pass-failures/ui-layout-1366x768-首页与记录核心信息完整处于首屏-chromium",
+      "archiveDirectory": "docs/phase072/first-pass-failures/ui-layout-1366x768",
+      "files": [
+        {
+          "file": "error-context.txt",
+          "sha256": "a637f1957802bbe86755d3846a5bdbea727f863a78d189b28e28145d24e7177b"
+        },
+        {
+          "file": "test-failed-1.png",
+          "sha256": "38fc36ab1dd9afcf3c9633c1ca67d305c19ffbe71baf5062278875656c4f8daa"
+        }
+      ]
+    }
+  ]
+}

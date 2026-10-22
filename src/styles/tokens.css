@@ -9,12 +9,16 @@
   --color-brand-soft: #e5f5ec;
   --color-error: #9c4032;
   --color-error-soft: #fff0eb;
+  --color-reward-soft: #fbf1d9;
+  --color-secondary: #edf1eb;
+  --color-secondary-hover: #dfe8df;
+  --color-disabled: #e9ede7;
   --font-sans:
     'Nunito Sans Variable', 'PingFang SC', 'Microsoft YaHei', system-ui,
     sans-serif;
-  --radius-card: 28px;
+  --radius-card: 24px;
   --radius-control: 14px;
-  --shadow-card: 0 8px 28px rgb(37 54 47 / 5%);
+  --shadow-card: 0 4px 20px rgb(37 54 47 / 5%);
 }
 
 :root {
@@ -24,4 +28,13 @@
   --duration: 180ms;
   --duration-feedback: 220ms;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --text-caption: 0.8125rem;
+  --text-label: 0.875rem;
+  --shadow-action: 0 3px 8px rgb(23 106 76 / 12%);
 }
