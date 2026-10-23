@@ -144,7 +144,7 @@
 - [实际工作摘要](prompt-history/phase072-flip3d/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-flip3d/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：d7f9ab1。
+- 已关联提交：d7f9ab1、deab235。
 
 ## 本地归档事件
 
@@ -427,3 +427,4 @@
 - 2026-10-23T02:06:16.535Z · followup_captured · phase072-flip3d
 - 2026-10-23T02:07:13.373Z · visible_messages_captured · phase072-flip3d
 - 2026-10-23T02:08:11.903Z · test_recorded · phase072-flip3d
+- 2026-10-23T02:19:40.529Z · git_commit · phase072-flip3d · deab2355935e0c5b969958320b724f17e5822a10
