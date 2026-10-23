@@ -69,9 +69,6 @@ export default function LearningPage() {
           正式学习只接受published内容。候选预览和开发演示均不会写入正式学习统计。
         </p>
         <div className="learning-actions">
-          <Link className="button button-primary" to="/learn/demo">
-            进入隔离学习演示
-          </Link>
           <Link className="button button-secondary" to="/library">
             查看候选词库
           </Link>

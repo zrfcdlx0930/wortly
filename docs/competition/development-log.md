@@ -152,7 +152,7 @@
 - [实际工作摘要](prompt-history/phase072-dark/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-dark/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：5e0252e。
 
 ## 本地归档事件
 
@@ -442,3 +442,17 @@
 - 2026-10-23T02:56:32.959Z · test_recorded · phase072-dark
 - 2026-10-23T02:58:30.230Z · test_recorded · phase072-dark
 - 2026-10-23T03:01:42.539Z · test_recorded · phase072-dark
+- 2026-10-23T03:04:37.686Z · git_commit · phase072-dark · 5e0252e75d84ab204fd37e01933e30cb351cf6d3
+- 2026-10-23T03:06:15.010Z · test_recorded · phase072-dark
+- 2026-10-23T03:07:20.028Z · test_recorded · phase072-dark
+- 2026-10-23T03:11:26.264Z · test_recorded · phase072-dark
+- 2026-10-23T03:14:00.395Z · test_recorded · phase072-dark
+- 2026-10-23T11:38:03.553Z · test_recorded · phase072-dark
+- 2026-10-23T11:40:49.798Z · test_recorded · phase072-dark
+- 2026-10-23T11:42:46.134Z · test_recorded · phase072-dark
+- 2026-10-23T11:46:36.434Z · test_recorded · phase072-dark
+- 2026-10-23T11:51:29.098Z · test_recorded · phase072-dark
+- 2026-10-23T11:52:08.290Z · test_recorded · phase072-dark
+- 2026-10-23T11:53:51.034Z · visible_messages_captured · phase072-dark
+- 2026-10-23T11:55:15.028Z · test_recorded · phase072-dark
+- 2026-10-23T11:55:49.902Z · test_recorded · phase072-dark

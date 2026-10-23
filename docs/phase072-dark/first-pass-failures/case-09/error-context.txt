@@ -1,0 +1,167 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: integration.spec.ts >> 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新
+- Location: e2e\integration.spec.ts:126:1
+
+# Error details
+
+```
+Error: 双版本构建未产生真实资源差异
+```
+
+# Test source
+
+```ts
+  1   | import { test, expect } from '@playwright/test'
+  2   | import type { Page } from '@playwright/test'
+  3   | import { spawnSync } from 'node:child_process'
+  4   | import { createServer } from 'node:http'
+  5   | import type { Server } from 'node:http'
+  6   | import { readFile, mkdir } from 'node:fs/promises'
+  7   | import { readFileSync } from 'node:fs'
+  8   | import path from 'node:path'
+  9   | import AxeBuilder from '@axe-core/playwright'
+  10  | test.describe.configure({ mode: 'serial' })
+  11  | 
+  12  | const parent = path.resolve('test-results/phase06-isolated-builds')
+  13  | let server: Server, url: string, activeRoot: string, indexB: string
+  14  | test.beforeAll(async () => {
+  15  |   test.setTimeout(120000)
+  16  |   const vite = path.resolve('node_modules/vite/bin/vite.js')
+  17  |   for (const version of ['A', 'B']) {
+  18  |     const out = path.join(parent, version)
+  19  |     const result = spawnSync(
+  20  |       process.execPath,
+  21  |       [
+  22  |         vite,
+  23  |         'build',
+  24  |         '--config',
+  25  |         'tests/pwa-fixture.config.ts',
+  26  |         '--outDir',
+  27  |         out,
+  28  |       ],
+  29  |       {
+  30  |         cwd: process.cwd(),
+  31  |         env: { ...process.env, VITE_APP_BUILD: `isolated-${version}` },
+  32  |         encoding: 'utf8',
+  33  |         windowsHide: true,
+  34  |       },
+  35  |     )
+  36  |     if (result.status !== 0)
+  37  |       throw new Error('隔离生产夹具构建失败：' + result.stdout + result.stderr)
+  38  |   }
+  39  |   indexB = readFileSync(path.join(parent, 'B/index.html'), 'utf8').match(
+  40  |     /<script[^>]+src="([^"]+)"/,
+  41  |   )![1]!
+  42  |   const indexA = readFileSync(path.join(parent, 'A/index.html'), 'utf8').match(
+  43  |     /<script[^>]+src="([^"]+)"/,
+  44  |   )![1]!
+> 45  |   if (indexA === indexB) throw new Error('双版本构建未产生真实资源差异')
+      |                                ^ Error: 双版本构建未产生真实资源差异
+  46  |   activeRoot = path.join(parent, 'A')
+  47  |   server = createServer(async (request, response) => {
+  48  |     try {
+  49  |       const route = decodeURIComponent(
+  50  |         new URL(request.url ?? '/', 'http://localhost').pathname,
+  51  |       )
+  52  |       const file = path.resolve(
+  53  |         activeRoot,
+  54  |         `.${route === '/' ? '/index.html' : route}`,
+  55  |       )
+  56  |       if (!file.startsWith(activeRoot + path.sep)) {
+  57  |         response.writeHead(403).end()
+  58  |         return
+  59  |       }
+  60  |       const data = await readFile(file)
+  61  |       const mime: Record<string, string> = {
+  62  |         '.html': 'text/html; charset=utf-8',
+  63  |         '.js': 'application/javascript',
+  64  |         '.css': 'text/css',
+  65  |         '.json': 'application/json',
+  66  |         '.webmanifest': 'application/manifest+json',
+  67  |         '.svg': 'image/svg+xml',
+  68  |         '.png': 'image/png',
+  69  |         '.txt': 'text/plain; charset=utf-8',
+  70  |         '.woff2': 'font/woff2',
+  71  |       }
+  72  |       response
+  73  |         .writeHead(200, {
+  74  |           'Content-Type':
+  75  |             mime[path.extname(file)] ?? 'application/octet-stream',
+  76  |           'Cache-Control': 'no-store',
+  77  |         })
+  78  |         .end(data)
+  79  |     } catch {
+  80  |       response.writeHead(404).end()
+  81  |     }
+  82  |   })
+  83  |   await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve))
+  84  |   const address = server.address()
+  85  |   if (!address || typeof address === 'string') throw new Error('临时端口不可用')
+  86  |   url = `http://127.0.0.1:${address.port}`
+  87  | })
+  88  | test.afterAll(async () => {
+  89  |   if (server)
+  90  |     await new Promise<void>((resolve) => server.close(() => resolve()))
+  91  | })
+  92  | async function dismiss(page: Page) {
+  93  |   const button = page.getByRole('button', { name: '知道了' })
+  94  |   if (await button.isVisible()) await button.click()
+  95  | }
+  96  | async function snapshot(page: Page, databaseName = 'wortly-learning-v1') {
+  97  |   return page.evaluate(
+  98  |     (name) =>
+  99  |       new Promise<{
+  100 |         state: Record<string, unknown>
+  101 |         events: unknown[]
+  102 |         preferences: unknown
+  103 |       }>((resolve, reject) => {
+  104 |         const r = indexedDB.open(name)
+  105 |         r.onerror = () => reject(r.error)
+  106 |         r.onsuccess = () => {
+  107 |           const db = r.result,
+  108 |             tx = db.transaction(['state', 'events', 'preferences'])
+  109 |           const s = tx.objectStore('state').get('root'),
+  110 |             e = tx.objectStore('events').getAll(),
+  111 |             p = tx.objectStore('preferences').get('root')
+  112 |           tx.oncomplete = () => {
+  113 |             db.close()
+  114 |             resolve({
+  115 |               state: s.result,
+  116 |               events: e.result,
+  117 |               preferences: p.result,
+  118 |             })
+  119 |           }
+  120 |         }
+  121 |       }),
+  122 |     databaseName,
+  123 |   )
+  124 | }
+  125 | 
+  126 | test('独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新', async ({
+  127 |   browser,
+  128 | }) => {
+  129 |   test.setTimeout(150000)
+  130 |   const context = await browser.newContext({
+  131 |       serviceWorkers: 'allow',
+  132 |       acceptDownloads: true,
+  133 |     }),
+  134 |     page = await context.newPage()
+  135 |   await page.clock.setFixedTime(new Date('2026-10-21T10:00:00Z'))
+  136 |   await page.goto(url + '/#/learn')
+  137 |   await expect(
+  138 |     page.getByText('隔离自动测试夹具', { exact: false }),
+  139 |   ).toBeVisible()
+  140 |   await page.evaluate(async () => {
+  141 |     await navigator.serviceWorker.ready
+  142 |   })
+  143 |   await page.reload()
+  144 |   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
+  145 |   await dismiss(page)
+```

@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright'
 
 test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) => {
   await page.goto('/#/library')
-  await page.getByRole('link', { name: '浏览吃点什么主题' }).click()
+  await page.getByRole('link', { name: /吃点什么/ }).click()
   await expect(
     page
       .getByRole('navigation', { name: '主导航' })

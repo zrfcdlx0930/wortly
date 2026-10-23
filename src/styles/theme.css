@@ -51,6 +51,16 @@
 .setting-section select {
   border-color: var(--control-border);
 }
+.word-card.feedback-correct,
+.record-stats section:first-child {
+  --color-muted: var(--color-brand-deep);
+}
+.word-card.feedback-incorrect {
+  --color-muted: var(--color-error);
+}
+.record-stats section:nth-child(2) {
+  --color-muted: var(--reward-ink);
+}
 dialog {
   background: var(--color-surface);
   color: var(--color-ink);

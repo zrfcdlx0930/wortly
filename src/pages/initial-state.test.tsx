@@ -54,10 +54,10 @@ describe('阶段 01 默认未开始状态', () => {
       screen.getByRole('region', { name: '连续学习未开始' }),
     ).toHaveTextContent('连续 0 天')
     expect(container.querySelectorAll('.day-dot.done')).toHaveLength(0)
-    expect(screen.getByRole('link', { name: '体验词卡演示' })).toHaveAttribute(
-      'href',
-      '/demo',
-    )
+    expect(
+      screen.queryByRole('link', { name: '体验词卡演示' }),
+    ).not.toBeInTheDocument()
+    expect(container.querySelector('a[href$="/demo"]')).toBeNull()
     expect(container.querySelector('.review-card strong')).toHaveTextContent(
       '0',
     )
@@ -69,7 +69,7 @@ describe('阶段 01 默认未开始状态', () => {
       </MemoryRouter>,
     )
     expect(screen.getAllByRole('article')).toHaveLength(8)
-    const food = screen.getByRole('link', { name: '浏览吃点什么主题' })
+    const food = screen.getByRole('link', { name: /吃点什么/ })
     expect(food).toHaveAttribute('href', '/library/food')
     expect(food).toHaveTextContent('10 个候选')
     expect(food).toHaveTextContent('0 个已发布')

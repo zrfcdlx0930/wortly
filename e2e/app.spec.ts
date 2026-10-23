@@ -27,7 +27,7 @@ test('三个主导航、设置与返回', async ({ page }) => {
   ).toHaveValue('10')
   await expect(page.getByRole('button', { name: '导出备份' })).toBeEnabled()
   await page.getByRole('link', { name: '返回学习首页' }).click()
-  await expect(page.getByRole('link', { name: '体验词卡演示' })).toBeVisible()
+  await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)
   expect(errors).toEqual([])
 })
 

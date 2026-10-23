@@ -1,0 +1,1242 @@
+
+> wortly@0.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:30828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 67 tests using 4 workers
+
+(node:49260) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45808) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:47568) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  4 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (2.3s)
+  ok  1 [chromium] › e2e\app.spec.ts:34:1 › 词卡完整流程、键盘交互与减少动效 (3.0s)
+  x   3 [chromium] › e2e\app.spec.ts:90:3 › 320x844 页面布局、可访问性与真实截图 (11.6s)
+  x   2 [chromium] › e2e\app.spec.ts:90:3 › 390x844 页面布局、可访问性与真实截图 (11.6s)
+(node:35168) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   5 [chromium] › e2e\app.spec.ts:90:3 › 1366x768 页面布局、可访问性与真实截图 (10.6s)
+  x   6 [chromium] › e2e\app.spec.ts:90:3 › 1440x900 页面布局、可访问性与真实截图 (10.3s)
+(node:48192) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:33200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [chromium] › e2e\appearance.spec.ts:6:1 › 主应用加载前已应用主题，非法旧值安全跟随系统 (2.4s)
+  ok  8 [chromium] › e2e\app.spec.ts:143:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (4.3s)
+  ok 10 [chromium] › e2e\appearance.spec.ts:35:1 › 关闭Chromium再打开仍保持主题选择 (4.3s)
+  ok 11 [chromium] › e2e\appearance.spec.ts:64:1 › 外观默认跟随系统、手动优先、刷新/新页持久化和离线 (2.4s)
+  x  12 [chromium] › e2e\appearance.spec.ts:106:3 › 1366px 深色全站对比度、3D及正式入口 (3.2s)
+(node:53056) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  14 [chromium] › e2e\appearance.spec.ts:106:3 › 390px 深色全站对比度、3D及正式入口 (3.0s)
+  x  13 [chromium] › e2e\appearance.spec.ts:106:3 › 320px 深色全站对比度、3D及正式入口 (3.1s)
+(node:36196) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 15 [chromium] › e2e\appearance.spec.ts:176:1 › 深色3D仍有旋转和光泽，安装资源与应用身份一致 (1.6s)
+(node:40896) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   7 [chromium] › e2e\app.spec.ts:90:3 › 1920x1080 页面布局、可访问性与真实截图 (11.0s)
+(node:29768) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 18 [chromium] › e2e\collection.spec.ts:4:1 › 许可原文可从设置打开并在生产缓存后离线读取 (1.7s)
+  ok 17 [chromium] › e2e\collection.spec.ts:20:1 › 八主题各10词，80个稳定ID不重复；预览不进入正式学习统计 (3.6s)
+  ok 16 [chromium] › e2e\collection.spec.ts:75:3 › 1366px 新候选与主题实际截图、无横向溢出 (5.7s)
+  ok 20 [chromium] › e2e\collection.spec.ts:75:3 › 320px 新候选与主题实际截图、无横向溢出 (5.0s)
+  ok 19 [chromium] › e2e\experience.spec.ts:82:3 › 1280x720 全站核心操作、折叠统计与改版后截图 (19.2s)
+  ok 21 [chromium] › e2e\experience.spec.ts:82:3 › 1366x768 全站核心操作、折叠统计与改版后截图 (19.5s)
+  ok 25 [chromium] › e2e\experience.spec.ts:217:1 › 短时反馈、按下状态、键盘焦点及减少动效 (1.6s)
+  ok 22 [chromium] › e2e\experience.spec.ts:82:3 › 1920x1080 全站核心操作、折叠统计与改版后截图 (20.7s)
+  ok 23 [chromium] › e2e\experience.spec.ts:82:3 › 320x844 全站核心操作、折叠统计与改版后截图 (19.8s)
+  ok 27 [chromium] › e2e\flip-card.spec.ts:60:1 › 桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点 (3.8s)
+  ok 28 [chromium] › e2e\flip-card.spec.ts:127:3 › 320px触屏自然滚动、展开变位和隐藏面隔离 (3.5s)
+  ok 30 [chromium] › e2e\flip-card.spec.ts:177:1 › 学习演示翻卡只保存展示状态，不作答、不完成新词或产生FSRS评分 (2.0s)
+  ok 29 [chromium] › e2e\flip-card.spec.ts:127:3 › 390px触屏自然滚动、展开变位和隐藏面隔离 (3.6s)
+  ok 32 [chromium] › e2e\learning.spec.ts:79:1 › 正式入口为空，目标切换真实持久化，演示目标不影响正式设置 (2.3s)
+  ok 26 [chromium] › e2e\experience.spec.ts:261:1 › 小高度、放大字体与等效缩放下展开内容仍可到达 (16.8s)
+  ok 24 [chromium] › e2e\experience.spec.ts:82:3 › 390x844 全站核心操作、折叠统计与改版后截图 (22.4s)
+  ok 34 [chromium] › e2e\learning.spec.ts:162:1 › 原生双击和另一页面同时作答，唯一事件和分数均只有一份 (2.3s)
+  ok 33 [chromium] › e2e\learning.spec.ts:110:1 › 词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环 (13.8s)
+  x  31 [chromium] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (0ms)
+  -  38 [chromium] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝
+  -  39 [chromium] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认
+  -  40 [chromium] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认
+(node:34104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 35 [chromium] › e2e\learning.spec.ts:207:3 › 1366x768 学习状态截图、核心操作与可访问性 (11.6s)
+  ok 36 [chromium] › e2e\learning.spec.ts:207:3 › 320x844 学习状态截图、核心操作与可访问性 (11.5s)
+  ok 42 [chromium] › e2e\lexicon.spec.ts:4:1 › 真实主题筛选、词性信息与浏览统计隔离 (3.5s)
+  ok 41 [chromium] › e2e\learning.spec.ts:276:1 › 持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独立数据库 (6.2s)
+  ok 37 [chromium] › e2e\learning.spec.ts:207:3 › 390x844 学习状态截图、核心操作与可访问性 (11.2s)
+  ok 46 [chromium] › e2e\lexicon.spec.ts:183:1 › 缓存后离线加载未访问词条与主题，浏览不持久化统计 (3.3s)
+  ok 43 [chromium] › e2e\lexicon.spec.ts:95:3 › 1366x768 候选预览截图、键盘名称与可访问性 (14.6s)
+  ok 44 [chromium] › e2e\lexicon.spec.ts:95:3 › 320x844 候选预览截图、键盘名称与可访问性 (14.2s)
+  ok 48 [chromium] › e2e\review.spec.ts:267:1 › 浏览器v1迁移、双击和多页同事件去重、跨天刷新、暂停跳过积压 (3.7s)
+  ok 47 [chromium] › e2e\review.spec.ts:192:1 › 正式空状态、真实首次学习建卡、FSRS评分与两次独立强化闭环 (12.1s)
+  ok 45 [chromium] › e2e\lexicon.spec.ts:95:3 › 390x844 候选预览截图、键盘名称与可访问性 (15.8s)
+  ok 49 [chromium] › e2e\review.spec.ts:343:1 › 演示推进时间只改变演示时钟，系统倒退阻止评分且可恢复 (5.8s)
+  ok 50 [chromium] › e2e\review.spec.ts:381:3 › 1280x720 复习与强化核心操作、键盘、减少动效和截图 (19.0s)
+  ok 51 [chromium] › e2e\review.spec.ts:381:3 › 1366x768 复习与强化核心操作、键盘、减少动效和截图 (18.9s)
+  ok 52 [chromium] › e2e\review.spec.ts:381:3 › 1920x1080 复习与强化核心操作、键盘、减少动效和截图 (19.0s)
+  ok 53 [chromium] › e2e\review.spec.ts:381:3 › 320x844 复习与强化核心操作、键盘、减少动效和截图 (17.9s)
+  ok 56 [chromium] › e2e\speech.spec.ts:75:3 › 1366px 延迟语音即时反馈、防重入且不改变词卡与进度 (1.7s)
+  ok 57 [chromium] › e2e\speech.spec.ts:75:3 › 320px 延迟语音即时反馈、防重入且不改变词卡与进度 (1.5s)
+  ok 58 [chromium] › e2e\speech.spec.ts:75:3 › 390px 延迟语音即时反馈、防重入且不改变词卡与进度 (1.7s)
+  ok 60 [chromium] › e2e\speech.spec.ts:183:3 › 320px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (8.1s)
+  ok 55 [chromium] › e2e\review.spec.ts:459:1 › 关闭Chromium后断网重开恢复已评分复习，不追加评分 (13.3s)
+  ok 62 [chromium] › e2e\speech.spec.ts:259:1 › 无德语声音与生产缓存后离线均友好降级，不调用中文声音 (1.8s)
+  ok 59 [chromium] › e2e\speech.spec.ts:183:3 › 1366px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (14.0s)
+  ok 54 [chromium] › e2e\review.spec.ts:381:3 › 390x844 复习与强化核心操作、键盘、减少动效和截图 (19.5s)
+  ok 63 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (2.4s)
+  ok 64 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (1.6s)
+  ok 65 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (1.3s)
+  ok 66 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (1.3s)
+  ok 61 [chromium] › e2e\speech.spec.ts:183:3 › 390px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (8.4s)
+  ok 67 [chromium] › e2e\ui-layout.spec.ts:71:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (4.6s)
+
+
+  1) [chromium] › e2e\app.spec.ts:90:3 › 320x844 页面布局、可访问性与真实截图 ────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 163
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>示例 01</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(1)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>名词 · A1 示例</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(2)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>复数</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".plural > span",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.8pt (13px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<p>我吃一个苹果。</p>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".example > p:nth-child(2)",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      133 |       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      134 |       .analyze()
+    > 135 |     expect(result.violations).toEqual([])
+          |                               ^
+      136 |     await page.screenshot({
+      137 |       path: `test-results/ui-checks/${width}-demo-back.png`,
+      138 |       fullPage: true,
+        at [PROJECT_ROOT]/e2e\app.spec.ts:135:31
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-320x844-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-320x844-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-320x844-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-320x844-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\app.spec.ts:90:3 › 390x844 页面布局、可访问性与真实截图 ────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 163
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>示例 01</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(1)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>名词 · A1 示例</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(2)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>复数</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".plural > span",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.8pt (13px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<p>我吃一个苹果。</p>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".example > p:nth-child(2)",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      133 |       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      134 |       .analyze()
+    > 135 |     expect(result.violations).toEqual([])
+          |                               ^
+      136 |     await page.screenshot({
+      137 |       path: `test-results/ui-checks/${width}-demo-back.png`,
+      138 |       fullPage: true,
+        at [PROJECT_ROOT]/e2e\app.spec.ts:135:31
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-390x844-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-390x844-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-390x844-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-390x844-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\app.spec.ts:90:3 › 1366x768 页面布局、可访问性与真实截图 ───────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 163
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>示例 01</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(1)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>名词 · A1 示例</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(2)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>复数</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".plural > span",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.8pt (13px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<p>我吃一个苹果。</p>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".example > p:nth-child(2)",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      133 |       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      134 |       .analyze()
+    > 135 |     expect(result.violations).toEqual([])
+          |                               ^
+      136 |     await page.screenshot({
+      137 |       path: `test-results/ui-checks/${width}-demo-back.png`,
+      138 |       fullPage: true,
+        at [PROJECT_ROOT]/e2e\app.spec.ts:135:31
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-1366x768-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › e2e\app.spec.ts:90:3 › 1440x900 页面布局、可访问性与真实截图 ───────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 163
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>示例 01</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(1)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>名词 · A1 示例</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(2)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>复数</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".plural > span",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.8pt (13px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<p>我吃一个苹果。</p>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".example > p:nth-child(2)",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      133 |       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      134 |       .analyze()
+    > 135 |     expect(result.violations).toEqual([])
+          |                               ^
+      136 |     await page.screenshot({
+      137 |       path: `test-results/ui-checks/${width}-demo-back.png`,
+      138 |       fullPage: true,
+        at [PROJECT_ROOT]/e2e\app.spec.ts:135:31
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-1440x900-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › e2e\app.spec.ts:90:3 › 1920x1080 页面布局、可访问性与真实截图 ──────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -   1
+    + Received  + 163
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>示例 01</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(1)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>名词 · A1 示例</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".word-card-meta > span:nth-child(2)",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.0pt (12px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<span>复数</span>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".plural > span",
+    +         ],
+    +       },
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#fff0eb",
+    +               "contrastRatio": 4.49,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#64736b",
+    +               "fontSize": "9.8pt (13px)",
+    +               "fontWeight": "normal",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
+    +                 "target": Array [
+    +                   "article",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
+    +         "html": "<p>我吃一个苹果。</p>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".example > p:nth-child(2)",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      133 |       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      134 |       .analyze()
+    > 135 |     expect(result.violations).toEqual([])
+          |                               ^
+      136 |     await page.screenshot({
+      137 |       path: `test-results/ui-checks/${width}-demo-back.png`,
+      138 |       fullPage: true,
+        at [PROJECT_ROOT]/e2e\app.spec.ts:135:31
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\app-1920x1080-页面布局、可访问性与真实截图-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [chromium] › e2e\appearance.spec.ts:106:3 › 1366px 深色全站对比度、3D及正式入口 ────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "label-content-name-mismatch",
+    +     "nodes": Array [
+    +       Array [
+    +         ".review-card",
+    +       ],
+    +     ],
+    +   },
+    + ]
+
+      133 |           nodes: v.nodes.map((n) => n.target),
+      134 |         })),
+    > 135 |       ).toEqual([])
+          |         ^
+      136 |       await page.screenshot({
+      137 |         path: `docs/phase072-dark/screenshots/${width}-${name}.png`,
+      138 |         fullPage: width < 1024,
+        at [PROJECT_ROOT]/e2e\appearance.spec.ts:135:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\appearance-1366px-深色全站对比度、3D及正式入口-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\appearance-1366px-深色全站对比度、3D及正式入口-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\appearance-1366px-深色全站对比度、3D及正式入口-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\appearance-1366px-深色全站对比度、3D及正式入口-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [chromium] › e2e\appearance.spec.ts:106:3 › 320px 深色全站对比度、3D及正式入口 ─────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "label-content-name-mismatch",
+    +     "nodes": Array [
+    +       Array [
+    +         ".review-card",
+    +       ],
+    +     ],
+    +   },
+    + ]
+
+      133 |           nodes: v.nodes.map((n) => n.target),
+      134 |         })),
+    > 135 |       ).toEqual([])
+          |         ^
+      136 |       await page.screenshot({
+      137 |         path: `docs/phase072-dark/screenshots/${width}-${name}.png`,
+      138 |         fullPage: width < 1024,
+        at [PROJECT_ROOT]/e2e\appearance.spec.ts:135:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\appearance-320px-深色全站对比度、3D及正式入口-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\appearance-320px-深色全站对比度、3D及正式入口-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\appearance-320px-深色全站对比度、3D及正式入口-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\appearance-320px-深色全站对比度、3D及正式入口-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [chromium] › e2e\appearance.spec.ts:106:3 › 390px 深色全站对比度、3D及正式入口 ─────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 10
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "id": "label-content-name-mismatch",
+    +     "nodes": Array [
+    +       Array [
+    +         ".review-card",
+    +       ],
+    +     ],
+    +   },
+    + ]
+
+      133 |           nodes: v.nodes.map((n) => n.target),
+      134 |         })),
+    > 135 |       ).toEqual([])
+          |         ^
+      136 |       await page.screenshot({
+      137 |         path: `docs/phase072-dark/screenshots/${width}-${name}.png`,
+      138 |         fullPage: width < 1024,
+        at [PROJECT_ROOT]/e2e\appearance.spec.ts:135:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\appearance-390px-深色全站对比度、3D及正式入口-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\appearance-390px-深色全站对比度、3D及正式入口-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\appearance-390px-深色全站对比度、3D及正式入口-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\appearance-390px-深色全站对比度、3D及正式入口-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [chromium] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 ───────────
+
+    Error: 双版本构建未产生真实资源差异
+
+      43 |     /<script[^>]+src="([^"]+)"/,
+      44 |   )![1]!
+    > 45 |   if (indexA === indexB) throw new Error('双版本构建未产生真实资源差异')
+         |                                ^
+      46 |   activeRoot = path.join(parent, 'A')
+      47 |   server = createServer(async (request, response) => {
+      48 |     try {
+        at [PROJECT_ROOT]/e2e\integration.spec.ts:45:32
+
+    Error Context: test-results\integration-独立生产构建：离线已发布结构夹具学习-复习→完整备份恢复→真实SW双版本更新-chromium\error-context.md
+
+    Error Context: test-results\integration-独立生产构建：离线已发布结构夹具学习-复习→完整备份恢复→真实SW双版本更新-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\integration-独立生产构建：离线已发布结构夹具学习-复习→完整备份恢复→真实SW双版本更新-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\integration-独立生产构建：离线已发布结构夹具学习-复习→完整备份恢复→真实SW双版本更新-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9 failed
+    [chromium] › e2e\app.spec.ts:90:3 › 320x844 页面布局、可访问性与真实截图 ─────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:90:3 › 390x844 页面布局、可访问性与真实截图 ─────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:90:3 › 1366x768 页面布局、可访问性与真实截图 ────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:90:3 › 1440x900 页面布局、可访问性与真实截图 ────────────────────────────────────
+    [chromium] › e2e\app.spec.ts:90:3 › 1920x1080 页面布局、可访问性与真实截图 ───────────────────────────────────
+    [chromium] › e2e\appearance.spec.ts:106:3 › 1366px 深色全站对比度、3D及正式入口 ─────────────────────────────
+    [chromium] › e2e\appearance.spec.ts:106:3 › 320px 深色全站对比度、3D及正式入口 ──────────────────────────────
+    [chromium] › e2e\appearance.spec.ts:106:3 › 390px 深色全站对比度、3D及正式入口 ──────────────────────────────
+    [chromium] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 ────────────
+  3 did not run
+  55 passed (2.5m)

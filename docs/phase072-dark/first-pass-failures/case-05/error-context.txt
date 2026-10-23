@@ -1,0 +1,395 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: app.spec.ts >> 390x844 页面布局、可访问性与真实截图
+- Location: e2e\app.spec.ts:90:3
+
+# Error details
+
+```
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  -   1
++ Received  + 163
+
+- Array []
++ Array [
++   Object {
++     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
++     "help": "Elements must meet minimum color contrast ratio thresholds",
++     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
++     "id": "color-contrast",
++     "impact": "serious",
++     "nodes": Array [
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#fff0eb",
++               "contrastRatio": 4.49,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
++                 "target": Array [
++                   "article",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<span>示例 01</span>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           ".word-card-meta > span:nth-child(1)",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#fff0eb",
++               "contrastRatio": 4.49,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
++                 "target": Array [
++                   "article",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<span>名词 · A1 示例</span>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           ".word-card-meta > span:nth-child(2)",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#fff0eb",
++               "contrastRatio": 4.49,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.0pt (12px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
++                 "target": Array [
++                   "article",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<span>复数</span>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           ".plural > span",
++         ],
++       },
++       Object {
++         "all": Array [],
++         "any": Array [
++           Object {
++             "data": Object {
++               "bgColor": "#fff0eb",
++               "contrastRatio": 4.49,
++               "expectedContrastRatio": "4.5:1",
++               "fgColor": "#64736b",
++               "fontSize": "9.8pt (13px)",
++               "fontWeight": "normal",
++               "messageKey": null,
++             },
++             "id": "color-contrast",
++             "impact": "serious",
++             "message": "Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
++             "relatedNodes": Array [
++               Object {
++                 "html": "<article class=\"word-card feedback-incorrect\" aria-label=\"示例词卡 1\">",
++                 "target": Array [
++                   "article",
++                 ],
++               },
++             ],
++           },
++         ],
++         "failureSummary": "Fix any of the following:
++   Element has insufficient color contrast of 4.49 (foreground color: #64736b, background color: #fff0eb, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1",
++         "html": "<p>我吃一个苹果。</p>",
++         "impact": "serious",
++         "none": Array [],
++         "target": Array [
++           ".example > p:nth-child(2)",
++         ],
++       },
++     ],
++     "tags": Array [
++       "cat.color",
++       "wcag2aa",
++       "wcag143",
++       "TTv5",
++       "TT13.c",
++       "EN-301-549",
++       "EN-9.1.4.3",
++       "ACT",
++       "RGAAv4",
++       "RGAA-3.2.1",
++     ],
++   },
++ ]
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [ref=e12]:
+    - link "返回学习首页" [ref=e13] [cursor=pointer]:
+      - /url: "#/"
+    - generic [ref=e16]:
+      - heading "词卡交互演示" [level=1] [ref=e17]
+      - generic [ref=e18]: 0 / 3
+    - progressbar "词卡演示进度" [ref=e19]
+    - paragraph [ref=e20]:
+      - generic [ref=e21]: 演示模式
+      - text: 3 个示例词，仅验证交互。退出或刷新会重置，不保存学习结果。
+    - generic [ref=e22]:
+      - article "示例词卡 1" [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]: 示例 01
+          - generic [ref=e26]: 名词 · A1 示例
+        - generic [ref=e27]:
+          - generic [ref=e28]: der
+          - heading "Apfel" [level=2] [ref=e29]
+        - generic [ref=e30]:
+          - heading "苹果" [level=3] [ref=e31]
+          - paragraph [ref=e32]:
+            - generic [ref=e33]: 复数
+            - strong [ref=e34]: die Äpfel
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Ich esse einen Apfel.
+            - paragraph [ref=e37]: 我吃一个苹果。
+          - group [ref=e38]:
+            - generic "看看基础语法" [ref=e39] [cursor=pointer]
+            - paragraph [ref=e41]: Apfel 是阳性名词，记忆时把 der 和单词一起记。复数为 Äpfel，a 变为 ä。例句中 einen Apfel 作直接宾语，使用第四格。
+        - button "收起释义" [ref=e42] [cursor=pointer]
+      - generic [ref=e46]:
+        - status [ref=e47]:
+          - strong [ref=e48]: 没关系，再看一遍。
+          - paragraph [ref=e51]: 一起记：der Apfel，苹果。
+        - button "下一个词" [ref=e52] [cursor=pointer]
+      - paragraph [ref=e55]: 记不住，也是学习的一部分。
+```
+
+# Test source
+
+```ts
+  35  |   await page.emulateMedia({ reducedMotion: 'reduce' })
+  36  |   await page.goto('/#/demo')
+  37  |   const flip = page.getByRole('button', { name: '翻卡查看释义' })
+  38  |   await flip.focus()
+  39  |   await page.keyboard.press('Enter')
+  40  |   await expect(page.getByText('die Äpfel')).toBeVisible()
+  41  |   const grammar = page.getByText('看看基础语法')
+  42  |   await grammar.focus()
+  43  |   await page.keyboard.press('Space')
+  44  |   await expect(page.locator('details')).toHaveAttribute('open', '')
+  45  |   await page.keyboard.press('Space')
+  46  |   await expect(page.locator('details')).not.toHaveAttribute('open', '')
+  47  |   await page.getByRole('button', { name: '还没记住' }).click()
+  48  |   await expect(
+  49  |     page.getByRole('status').filter({ hasText: '没关系' }),
+  50  |   ).toBeVisible()
+  51  |   await page.getByRole('button', { name: '下一个词' }).click()
+  52  |   for (let i = 1; i < 3; i++) {
+  53  |     await flip.click()
+  54  |     await page.getByRole('button', { name: '记住了', exact: true }).click()
+  55  |     await expect(
+  56  |       page.getByRole('status').filter({ hasText: '答对了' }),
+  57  |     ).toBeVisible()
+  58  |     await page
+  59  |       .getByRole('button', { name: i === 2 ? '完成演示' : '下一个词' })
+  60  |       .click()
+  61  |   }
+  62  |   await expect(
+  63  |     page.getByRole('heading', { name: '一小步，完成了！' }),
+  64  |   ).toBeVisible()
+  65  |   await expect(page.getByRole('progressbar')).toHaveAttribute(
+  66  |     'aria-valuenow',
+  67  |     '3',
+  68  |   )
+  69  |   await page.getByRole('button', { name: '再体验一次' }).click()
+  70  |   await expect(page.getByRole('heading', { name: 'Apfel' })).toBeVisible()
+  71  |   expect(
+  72  |     await page
+  73  |       .getByRole('button', { name: '翻卡查看释义' })
+  74  |       .evaluate((el) => getComputedStyle(el).transitionDuration),
+  75  |   ).toBe('0s')
+  76  |   await page.reload()
+  77  |   await expect(page.getByRole('progressbar')).toHaveAttribute(
+  78  |     'aria-valuenow',
+  79  |     '0',
+  80  |   )
+  81  | })
+  82  | 
+  83  | for (const [width, height] of [
+  84  |   [320, 844],
+  85  |   [390, 844],
+  86  |   [1366, 768],
+  87  |   [1440, 900],
+  88  |   [1920, 1080],
+  89  | ] as const) {
+  90  |   test(`${width}x${height} 页面布局、可访问性与真实截图`, async ({ page }) => {
+  91  |     // 此用例连续检查五页及词卡反馈，预算覆盖完整扫描，不省略任何断言。
+  92  |     test.setTimeout(90000)
+  93  |     await page.setViewportSize({ width, height })
+  94  |     await page.emulateMedia({ reducedMotion: 'reduce' })
+  95  |     await mkdir('test-results/ui-checks', { recursive: true })
+  96  |     for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
+  97  |       await page.goto(`/#${route}`)
+  98  |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  99  |       await page.evaluate(() => document.fonts.ready)
+  100 |       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  101 |       if (await page.getByRole('button', { name: '知道了' }).isVisible())
+  102 |         await page.getByRole('button', { name: '知道了' }).click()
+  103 |       const dimensions = await page.evaluate(() => ({
+  104 |         scroll: document.documentElement.scrollWidth,
+  105 |         client: document.documentElement.clientWidth,
+  106 |       }))
+  107 |       expect(dimensions.scroll).toBeLessThanOrEqual(dimensions.client)
+  108 |       const result = await new AxeBuilder({ page })
+  109 |         .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+  110 |         .analyze()
+  111 |       expect
+  112 |         .soft(
+  113 |           result.violations.map(({ id, nodes }) => ({
+  114 |             id,
+  115 |             targets: nodes.map((node) => node.target),
+  116 |           })),
+  117 |         )
+  118 |         .toEqual([])
+  119 |       await page.screenshot({
+  120 |         path: `test-results/ui-checks/${width}-${route === '/' ? 'home' : route.slice(1)}.png`,
+  121 |         fullPage: true,
+  122 |       })
+  123 |     }
+  124 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  125 |     await page.getByText('看看基础语法').click()
+  126 |     await page.getByRole('button', { name: '还没记住' }).click()
+  127 |     expect(
+  128 |       await page.evaluate(
+  129 |         () => document.documentElement.scrollWidth <= innerWidth,
+  130 |       ),
+  131 |     ).toBe(true)
+  132 |     const result = await new AxeBuilder({ page })
+  133 |       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+  134 |       .analyze()
+> 135 |     expect(result.violations).toEqual([])
+      |                               ^ Error: expect(received).toEqual(expected) // deep equality
+  136 |     await page.screenshot({
+  137 |       path: `test-results/ui-checks/${width}-demo-back.png`,
+  138 |       fullPage: true,
+  139 |     })
+  140 |   })
+  141 | }
+  142 | 
+  143 | test('生产 PWA：缓存完成后断网，重载所有页面并操作词卡', async ({
+  144 |   page,
+  145 |   context,
+  146 | }) => {
+  147 |   await page.goto('/')
+  148 |   await page.evaluate(async () => {
+  149 |     await navigator.serviceWorker.ready
+  150 |   })
+  151 |   await page.reload()
+  152 |   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
+  153 |   const manifest = await page.request.get('/manifest.webmanifest')
+  154 |   expect(manifest.ok()).toBe(true)
+  155 |   const json = await manifest.json()
+  156 |   expect(json.display).toBe('standalone')
+  157 |   expect(json.icons).toEqual(
+  158 |     expect.arrayContaining([
+  159 |       expect.objectContaining({ sizes: '192x192' }),
+  160 |       expect.objectContaining({ sizes: '512x512', purpose: 'maskable' }),
+  161 |     ]),
+  162 |   )
+  163 |   expect(
+  164 |     await page.evaluate(async () => (await caches.keys()).length),
+  165 |   ).toBeGreaterThan(0)
+  166 |   await context.setOffline(true)
+  167 |   for (const route of ['/', '/library', '/records', '/settings', '/demo']) {
+  168 |     await page.goto(`/#${route}`)
+  169 |     await page.reload()
+  170 |     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+  171 |     expect(await page.evaluate(() => navigator.onLine)).toBe(false)
+  172 |     expect(
+  173 |       await page
+  174 |         .locator('.brand img')
+  175 |         .evaluate((img) => (img as HTMLImageElement).naturalWidth),
+  176 |     ).toBeGreaterThan(0)
+  177 |   }
+  178 |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  179 |   await expect(page.getByText('die Äpfel')).toBeVisible()
+  180 |   await page.getByText('看看基础语法').click()
+  181 |   await expect(page.locator('details')).toHaveAttribute('open', '')
+  182 |   await page.screenshot({
+  183 |     path: 'test-results/ui-checks/offline-demo.png',
+  184 |     fullPage: true,
+  185 |   })
+  186 | })
+  187 | 
+```

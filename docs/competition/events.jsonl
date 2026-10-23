@@ -284,3 +284,17 @@
 {"recordedAt":"2026-10-23T02:56:32.959Z","type":"test_recorded","stageId":"phase072-dark","profile":"typecheck","exitCode":0}
 {"recordedAt":"2026-10-23T02:58:30.230Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":1}
 {"recordedAt":"2026-10-23T03:01:42.539Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-23T03:04:37.686Z","type":"git_commit","hash":"5e0252e75d84ab204fd37e01933e30cb351cf6d3","stageId":"phase072-dark"}
+{"recordedAt":"2026-10-23T03:06:15.010Z","type":"test_recorded","stageId":"phase072-dark","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-23T03:07:20.028Z","type":"test_recorded","stageId":"phase072-dark","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-23T03:11:26.264Z","type":"test_recorded","stageId":"phase072-dark","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-23T03:14:00.395Z","type":"test_recorded","stageId":"phase072-dark","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-23T11:38:03.553Z","type":"test_recorded","stageId":"phase072-dark","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-23T11:40:49.798Z","type":"test_recorded","stageId":"phase072-dark","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-23T11:42:46.134Z","type":"test_recorded","stageId":"phase072-dark","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-23T11:46:36.434Z","type":"test_recorded","stageId":"phase072-dark","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-23T11:51:29.098Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":1}
+{"recordedAt":"2026-10-23T11:52:08.290Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-23T11:53:51.034Z","type":"visible_messages_captured","stageId":"phase072-dark"}
+{"recordedAt":"2026-10-23T11:55:15.028Z","type":"test_recorded","stageId":"phase072-dark","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-23T11:55:49.902Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":0}

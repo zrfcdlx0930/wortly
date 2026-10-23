@@ -5,6 +5,7 @@ import { HomePage } from '../pages/HomePage'
 import { LibraryPage } from '../pages/LibraryPage'
 import { RecordsPage } from '../pages/RecordsPage'
 import { SettingsPage } from '../pages/SettingsPage'
+import { CompetitionPage } from '../pages/CompetitionPage'
 import { DemoPage } from '../features/card-demo/DemoPage'
 import { PwaNotice } from '../components/PwaNotice'
 import { BackLink } from '../components/ui'
@@ -55,6 +56,7 @@ function AppShell() {
       '/library': '主题词库',
       '/records': '学习记录',
       '/settings': '设置',
+      '/competition': '比赛与开发演示',
       '/demo': '词卡交互演示',
       '/learn': '新词学习',
       '/learn/demo': '隔离学习演示',
@@ -123,6 +125,7 @@ function AppShell() {
           <Route path="/library/:themeId" element={<ThemePage />} />
           <Route path="/records" element={<RecordsPage />} />
           <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/competition" element={<CompetitionPage />} />
           <Route path="/settings/demo" element={<SettingsPage />} />
           <Route path="/records/demo" element={<RecordsPage />} />
           <Route path="/demo" element={<DemoPage />} />

@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "profile": "e2e",
+  "stageId": "phase072-dark",
+  "command": [
+    "npm",
+    "run",
+    "test:e2e"
+  ],
+  "startedAt": "2026-10-23T11:36:41.911Z",
+  "endedAt": "2026-10-23T11:38:03.550Z",
+  "durationMs": 81637,
+  "head": "5e0252e75d84ab204fd37e01933e30cb351cf6d3",
+  "workingTree": "M docs/competition/development-log.md\n M docs/competition/events.jsonl\n M docs/competition/evidence-index.md\n M docs/competition/git-milestones.md\n M docs/competition/stages.json\n M docs/phase02/screenshots/1366x768-adjective.png\n M docs/phase02/screenshots/1366x768-food.png\n M docs/phase02/screenshots/1366x768-library.png\n M docs/phase02/screenshots/1366x768-noun-back.png\n M docs/phase02/screenshots/1366x768-noun-front.png\n M docs/phase02/screenshots/1366x768-pending-details.png\n M docs/phase02/screenshots/1366x768-pending-field.png\n M docs/phase02/screenshots/1366x768-preposition.png\n M docs/phase02/screenshots/1366x768-verb-grammar.png\n M docs/phase02/screenshots/1366x768-verb.png\n M docs/phase02/screenshots/320x844-adjective.png\n M docs/phase02/screenshots/320x844-food.png\n M docs/phase02/screenshots/320x844-library.png\n M docs/phase02/screenshots/320x844-noun-back.png\n M docs/phase02/screenshots/320x844-noun-front.png\n M docs/phase02/screenshots/320x844-pending-details.png\n M docs/phase02/screenshots/320x844-pending-field.png\n M docs/phase02/screenshots/320x844-preposition.png\n M docs/phase02/screenshots/320x844-verb.png\n M docs/phase02/screenshots/390x844-adjective.png\n M docs/phase02/screenshots/390x844-food.png\n M docs/phase02/screenshots/390x844-library.png\n M docs/phase02/screenshots/390x844-noun-back.png\n M docs/phase02/screenshots/390x844-noun-front.png\n M docs/phase02/screenshots/390x844-pending-details.png\n M docs/phase02/screenshots/390x844-pending-field.png\n M docs/phase02/screenshots/390x844-preposition.png\n M docs/phase02/screenshots/390x844-verb.png\n M docs/phase02/screenshots/offline-verb.png\n M docs/phase03/screenshots/1366x768-card-back.png\n M docs/phase03/screenshots/1366x768-complete.png\n M docs/phase03/screenshots/1366x768-intro.png\n M docs/phase03/screenshots/1366x768-question.png\n M docs/phase03/screenshots/1366x768-wrong-feedback.png\n M docs/phase03/screenshots/320x844-card-back.png\n M docs/phase03/screenshots/320x844-complete.png\n M docs/phase03/screenshots/320x844-intro.png\n M docs/phase03/screenshots/320x844-question.png\n M docs/phase03/screenshots/320x844-wrong-feedback.png\n M docs/phase03/screenshots/390x844-card-back.png\n M docs/phase03/screenshots/390x844-complete.png\n M docs/phase03/screenshots/390x844-intro.png\n M docs/phase03/screenshots/390x844-question.png\n M docs/phase03/screenshots/390x844-wrong-feedback.png\n M docs/phase03/screenshots/offline-browser-reopened.png\n M docs/phase04/screenshots/1280x720-graded.png\n M docs/phase04/screenshots/1280x720-plan.png\n M docs/phase04/screenshots/1280x720-rating.png\n M docs/phase04/screenshots/1280x720-recall.png\n M docs/phase04/screenshots/1280x720-review-complete.png\n M docs/phase04/screenshots/1280x720-weak-complete.png\n M docs/phase04/screenshots/1280x720-weak-feedback.png\n M docs/phase04/screenshots/1280x720-weak-question.png\n M docs/phase04/screenshots/1366x768-graded.png\n M docs/phase04/screenshots/1366x768-plan.png\n M docs/phase04/screenshots/1366x768-rating.png\n M docs/phase04/screenshots/1366x768-recall.png\n M docs/phase04/screenshots/1366x768-review-complete.png\n M docs/phase04/screenshots/1366x768-weak-complete.png\n M docs/phase04/screenshots/1366x768-weak-feedback.png\n M docs/phase04/screenshots/1366x768-weak-question.png\n M docs/phase04/screenshots/1920x1080-graded.png\n M docs/phase04/screenshots/1920x1080-plan.png\n M docs/phase04/screenshots/1920x1080-rating.png\n M docs/phase04/screenshots/1920x1080-recall.png\n M docs/phase04/screenshots/1920x1080-review-complete.png\n M docs/phase04/screenshots/1920x1080-weak-complete.png\n M docs/phase04/screenshots/1920x1080-weak-feedback.png\n M docs/phase04/screenshots/1920x1080-weak-question.png\n M docs/phase04/screenshots/320x844-graded.png\n M docs/phase04/screenshots/320x844-plan.png\n M docs/phase04/screenshots/320x844-rating.png\n M docs/phase04/screenshots/320x844-recall.png\n M docs/phase04/screenshots/320x844-review-complete.png\n M docs/phase04/screenshots/320x844-weak-complete.png\n M docs/phase04/screenshots/320x844-weak-feedback.png\n M docs/phase04/screenshots/320x844-weak-question.png\n M docs/phase04/screenshots/390x844-graded.png\n M docs/phase04/screenshots/390x844-plan.png\n M docs/phase04/screenshots/390x844-rating.png\n M docs/phase04/screenshots/390x844-recall.png\n M docs/phase04/screenshots/390x844-review-complete.png\n M docs/phase04/screenshots/390x844-weak-complete.png\n M docs/phase04/screenshots/390x844-weak-feedback.png\n M docs/phase04/screenshots/390x844-weak-question.png\n M docs/phase04/screenshots/offline-review-restored.png\n M docs/phase05/screenshots/1366-gern.png\n M docs/phase05/screenshots/1366-greetings.png\n M docs/phase05/screenshots/1366-milk-pending.png\n M docs/phase05/screenshots/1366-sein.png\n M docs/phase05/screenshots/320-gern.png\n M docs/phase05/screenshots/320-greetings.png\n M docs/phase05/screenshots/320-milk-pending.png\n M docs/phase05/screenshots/320-sein.png\n M docs/phase06/screenshots/1366-cache-notice-home-after-fix.png\n M docs/phase06/screenshots/1366-cache-notice-records-after-fix.png\n M docs/phase06/tts-fix/screenshots/1366-wasser.png\n M docs/phase06/tts-fix/screenshots/320-wasser.png\n M docs/phase06/tts-fix/screenshots/390-wasser.png\n M docs/phase072-flip3d/screenshots/320-grammar.png\n M docs/phase072-flip3d/screenshots/390-grammar.png\n M docs/phase072-flip3d/screenshots/desktop-mid-flip.png\n M docs/phase072/after/1366-speech-preparing.png\n M docs/phase072/after/320-speech-preparing.png\n M docs/phase072/after/390-speech-preparing.png\n M docs/ui-optimization/after/1366x500-font100-home.png\n M docs/ui-optimization/after/1366x500-font100-records.png\n M docs/ui-optimization/after/1366x768-font150-home.png\n M docs/ui-optimization/after/1366x768-font150-records.png\n M docs/ui-optimization/after/683x384-font100-home.png\n M docs/ui-optimization/after/683x384-font100-records.png\n M e2e/app.spec.ts\n M e2e/integration.spec.ts\n M e2e/learning.spec.ts\n M src/app/App.tsx\n M src/features/learning/LearningPage.tsx\n M src/features/review/ReviewPage.tsx\n M src/features/review/StudyPage.tsx\n M src/pages/HomePage.tsx\n M src/pages/LibraryPage.tsx\n M src/pages/initial-state.test.tsx\n M src/styles/theme.css\n?? docs/competition/test-results/2026-10-23T03-05-34-534Z-unit.json\n?? docs/competition/test-results/2026-10-23T03-05-34-534Z-unit.log\n?? docs/competition/test-results/2026-10-23T03-06-48-603Z-build.json\n?? docs/competition/test-results/2026-10-23T03-06-48-603Z-build.log\n?? docs/competition/test-results/2026-10-23T03-08-52-647Z-e2e.json\n?? docs/competition/test-results/2026-10-23T03-08-52-647Z-e2e.log\n?? docs/competition/test-results/2026-10-23T03-13-28-856Z-build.json\n?? docs/competition/test-results/2026-10-23T03-13-28-856Z-build.log\n?? docs/phase02/screenshots/1366x768-family.png\n?? docs/phase02/screenshots/320x844-family.png\n?? docs/phase02/screenshots/390x844-family.png\n?? docs/phase072-dark/first-pass-failures/\n?? docs/phase072-dark/screenshots/\n?? e2e/appearance.spec.ts\n?? src/pages/CompetitionPage.tsx",
+  "sourceFiles": [
+    {
+      "file": "e2e/appearance.spec.ts",
+      "sha256": "bec7455435a4f956e3410c1d8ca6a15ac0fd4172057d2fd58f867dba570393ab"
+    },
+    {
+      "file": "src/pages/CompetitionPage.tsx",
+      "sha256": "20488994dc733d8e844ee1cd6968ccb6dc98367e6253e2607249dfd4254f8237"
+    },
+    {
+      "file": ".githooks/post-commit",
+      "sha256": "95e0e3ffa568790e84babc12e2bacdcb8c019786065e386c695d7e001174071e"
+    },
+    {
+      "file": ".githooks/pre-commit",
+      "sha256": "29b8cc8b0c0e69a7ca1cf4cd0dcd53a864dfccf12f72ed0ce5d6ace6e2f2a1e5"
+    },
+    {
+      "file": ".npmrc",
+      "sha256": "cde76ca04e048c3eba070a2c0dfcf5b723cf6014eab177157096b924f24ec4ca"
+    },
+    {
+      "file": "e2e/app.spec.ts",
+      "sha256": "401283a37e0d0b3a6c6652709a91d666bd9db9f23c5fe14c14a2b4df8468f7e5"
+    },
+    {
+      "file": "e2e/collection.spec.ts",
+      "sha256": "45015e0ea0e03f39fdf052e091054b60c78623cabf479d00b163e10dac85b690"
+    },
+    {
+      "file": "e2e/experience.spec.ts",
+      "sha256": "7fdbb1ab0b2bb28b85d0768d7152e09ba778fbc5440cd2429844b01185bbb00b"
+    },
+    {
+      "file": "e2e/flip-card.spec.ts",
+      "sha256": "3e6fc9aee0de7b219bac36ff3b688fa272f219d0b33d2bc4c71606d2def47d12"
+    },
+    {
+      "file": "e2e/integration.spec.ts",
+      "sha256": "7347f1d4756a648869f6491aca4c321d546823b7a546908cb6caf2d73a067d6b"
+    },
+    {
+      "file": "e2e/learning.spec.ts",
+      "sha256": "9c7bec7dac7b4e7b87ce7be8f3258698c5a49e5555ed58533f680ba0b192a0cb"
+    },
+    {
+      "file": "e2e/lexicon.spec.ts",
+      "sha256": "9cceaba2c14c8caeec6d3dedb1487f3845be5e95f8c3c62d8e4e02517fc92e37"
+    },
+    {
+      "file": "e2e/review.spec.ts",
+      "sha256": "a054b54b05787bcbd94a4bdafbfcedaac2aa2702a028eaffe78486620848e1c7"
+    },
+    {
+      "file": "e2e/speech.spec.ts",
+      "sha256": "98daf124a289622130464bc309fbc5e907e851f63a2920ba434cfa5845e8161c"
+    },
+    {
+      "file": "e2e/ui-layout.spec.ts",
+      "sha256": "d73a1f288bac0f3a31041be58a21b848b5d830c6f5818ff25803e6d595ecc00a"
+    },
+    {
+      "file": "eslint.config.js",
+      "sha256": "ee95b8bced0120b743f76042aa233ea0632fae50611eb26f9769f52848e3fc95"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "f75b842929aeb620e37da8477594cacd926b01bf145b0d7771f7034fbbf4cb2f"
+    },
+    {
+      "file": "package.json",
+      "sha256": "cde062621108887b1c05e26fab67a8771ec288561240e5bf983fdea2f6235f9d"
+    },
+    {
+      "file": "playwright.config.ts",
+      "sha256": "d3bfc66524788724915af2b28a7481f53feb117065ceddf43d51750c5b50e781"
+    },
+    {
+      "file": "public/appearance-init.js",
+      "sha256": "6599fb8f145475c96c0d62f03f7f381085e92f11b2abade749c6cb525a8489d7"
+    },
+    {
+      "file": "public/icons/apple-touch-icon.png",
+      "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611"
+    },
+    {
+      "file": "public/icons/icon-192.png",
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+    },
+    {
+      "file": "public/icons/maskable-512.png",
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+    },
+    {
+      "file": "public/icons/wortly.svg",
+      "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7"
+    },
+    {
+      "file": "public/licenses/Nunito-Sans-OFL.txt",
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "public/licenses/Phosphor-MIT.txt",
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "public/licenses/THIRD-PARTY-NOTICES.txt",
+      "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4"
+    },
+    {
+      "file": "scripts/audit-lexicon.mjs",
+      "sha256": "a02510311dbd493d5d258ee5b4a774c00201dc78b654dca9753c6407fd91921c"
+    },
+    {
+      "file": "scripts/capture-ui.mjs",
+      "sha256": "90f87e1012184616f1ca5ad7270e393c9623af6155cc2def861c58274b8b14c4"
+    },
+    {
+      "file": "scripts/competition-evidence.mjs",
+      "sha256": "abeb624e91c896e2287fe662a79b4ba82f5a947817134f521ddd7f4045ee81f7"
+    },
+    {
+      "file": "scripts/competition-evidence.test.mjs",
+      "sha256": "e44e2d51c33ec50119d074751dbc38df25a318d4fc69cfed3a245c2c9c933932"
+    },
+    {
+      "file": "scripts/extract-reference-observations.mjs",
+      "sha256": "39d902a28148e7a86332e98eb88829de43a5e066dad516eb19146323d9b6a4d9"
+    },
+    {
+      "file": "scripts/generate-icons.mjs",
+      "sha256": "851b4d00ff726ee74cd7096203e06774e7a559a6246959c299d345cfe27e80f7"
+    },
+    {
+      "file": "scripts/generate-review-register.mjs",
+      "sha256": "a26e4138fe47ea91dc1bc77a1438bf022bb81f8bb719898cf737ba3136a67f94"
+    },
+    {
+      "file": "scripts/lexicon-review.mjs",
+      "sha256": "05f729ac4b013d399037b8e1adfe22bb2e1444c78a257b6c344cf6bb8fef5545"
+    },
+    {
+      "file": "scripts/license-inventory.mjs",
+      "sha256": "45e293b3d7c01f96ad8cdd70c1cef574e428c70ecf4c0368f2c765a81d3663e4"
+    },
+    {
+      "file": "scripts/validate-lexicon.mjs",
+      "sha256": "ce2ea961b1553e269a519b11c2a0d6d05a5dd68431b914edb6add1367e062146"
+    },
+    {
+      "file": "src/app/App.tsx",
+      "sha256": "6a914f28fda71ab1311c667f7df9422e0b7371f5acc67977913cee24c08becae"
+    },
+    {
+      "file": "src/components/FlipCardSurface.test.tsx",
+      "sha256": "261ddb29a940cf1ac8b6d1f0de511ca9cdcf839afe7fa7ecb0d621dfe02b5a22"
+    },
+    {
+      "file": "src/components/FlipCardSurface.tsx",
+      "sha256": "3393fca214e221afb3203a8dd990e6bf1505cd23596667585505934088fa2f6a"
+    },
+    {
+      "file": "src/components/InstallInfo.tsx",
+      "sha256": "73887d051826e5847e98bc39e01aa8840ef35bafe06fd5dd30703be5c90c8598"
+    },
+    {
+      "file": "src/components/PwaNotice.test.tsx",
+      "sha256": "07119eccb3c765c0c3aa556a67ca2d95c04ce222cf3d476b657ad4eec901ac42"
+    },
+    {
+      "file": "src/components/PwaNotice.tsx",
+      "sha256": "0d5fd45f15602750fc490840de1d036d916cc79f62253e820e37e0f95892720b"
+    },
+    {
+      "file": "src/components/ThemeIcon.tsx",
+      "sha256": "3ce6fdc4274a63eaa94d9d344f96fb2334c5cb60e0e9c50e7dfe8b901a72cc1f"
+    },
+    {
+      "file": "src/components/ui.test.tsx",
+      "sha256": "fe58f0b6e2873e891656d1a334bfb78b88a59fc93a20e1ffd9e0ded23c39cf31"
+    },
+    {
+      "file": "src/components/ui.tsx",
+      "sha256": "b9829dcc6f17d0a827f4d79a326f352eb93a9a7375ca05e085cdda6634702fd7"
+    },
+    {
+      "file": "src/content/lexicon/candidates.json",
+      "sha256": "49ddf12b86b416c5e00e8e708553898e2fa833692a83ae1ee11a9782a36cbdbd"
+    },
+    {
+      "file": "src/content/lexicon/human-reviews.json",
+      "sha256": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3"
+    },
+    {
+      "file": "src/domain/backup/model.ts",
+      "sha256": "33611e6bf971052b5dc13db464ea55d5ce28283a8e71908ba7bfd779bb3b3dcf"
+    },
+    {
+      "file": "src/domain/demo-content.ts",
+      "sha256": "0bf5a01ae0905394e8d0de333c89ec3052dc44b31c10dd4342b87e0eecda4961"
+    },
+    {
+      "file": "src/domain/learning/catalog-policy.ts",
+      "sha256": "5bc312495d074d2b68ac4461388612894c77e123d7c0f2c10be06ca2a5dbb64a"
+    },
+    {
+      "file": "src/domain/learning/engine.test.ts",
+      "sha256": "cd6dfceb72653fee7899b3a3215d2a008a2dfdb966e3ae47e498aaca46bd5c54"
+    },
+    {
+      "file": "src/domain/learning/engine.ts",
+      "sha256": "2a6ac3fc5b7b26817c91e8ce9c1586b4fa1f3988e0c61f289953fa56da8cfa22"
+    },
+    {
+      "file": "src/domain/learning/model.ts",
+      "sha256": "6b5d517caf277997c63ab5af1b05a5911209f0ffb46b268dfc3b4797284a45d7"
+    },
+    {
+      "file": "src/domain/learning/questions.ts",
+      "sha256": "d7372923cf82972622d4cf14d7267c1d1e4234242e5763591cdfc86f58052dd7"
+    },
+    {
+      "file": "src/domain/learning/records.ts",
+      "sha256": "4f7d67dee11d277ad76a4b37875ba6680f36ce1d8181072cfe9e5778cb544ba5"
+    },
+    {
+      "file": "src/domain/learning/shared.ts",
+      "sha256": "2c22683ffc163ce27e36d58f8b44698e443eb841c87e490811fb0a4ef00b1591"
+    },
+    {
+      "file": "src/domain/lexicon/approval-policy.ts",
+      "sha256": "b31db5ef843bcc00d41a7723b7e6565eab103467f63da2a4300cee09324a32bd"
+    },
+    {
+      "file": "src/domain/lexicon/catalog.test.ts",
+      "sha256": "9cdfedc6f7c27a1abdca7bf3d6c92a8ad0975d29542f31bb737a681e831979f8"
+    },
+    {
+      "file": "src/domain/lexicon/catalog.ts",
+      "sha256": "a6d8d4172b062b6c2b528f2325fa37adcc3aa801ae99e04138987b609024b88b"
+    },
+    {
+      "file": "src/domain/lexicon/quality.ts",
+      "sha256": "db56035668bbde5461e82283c206b0dbaa4c9510bf4cdd2e10de22db84bcff4b"
+    },
+    {
+      "file": "src/domain/lexicon/release-audit.ts",
+      "sha256": "a58f5c640d23127ec42cffca45c46f37a665db3c9c307bbb7fbf8ec9c8cbb7e4"
+    },
+    {
+      "file": "src/domain/lexicon/schema.test.ts",
+      "sha256": "788009ad2383f348635119073c41a3e6a3c6d75e3e98ba4c8f945c2efd39c9cf"
+    },
+    {
+      "file": "src/domain/lexicon/schema.ts",
+      "sha256": "14b04731ff9203a27162f16e265d08102c7abe40ac5bff0c1f6066cbef4ebed8"
+    },
+    {
+      "file": "src/domain/review/engine.ts",
+      "sha256": "66075166e4d18263b3758fc54dfa16f8b517a9ec3b5b5c6f0479b1536a200e44"
+    },
+    {
+      "file": "src/domain/review/fsrs.ts",
+      "sha256": "647fdfc34dd3a964e8d380769137ee622162ee1a0d94b4a0598488047cc6173d"
+    },
+    {
+      "file": "src/domain/review/model.ts",
+      "sha256": "6bc41fd50ed654612e60c1758608847f8f8a70731574dbbec47b0541bd265996"
+    },
+    {
+      "file": "src/domain/review/queries.ts",
+      "sha256": "6090e3d7a40c9fde3c31336c998bea91e53bccc99e48c237312cf8b837ce38a5"
+    },
+    {
+      "file": "src/domain/review/review.test.ts",
+      "sha256": "ad1f409a727d16fc9b1272f691f64094c65166cf95c1848b543c9d0c09465f0d"
+    },
+    {
+      "file": "src/domain/review/state.ts",
+      "sha256": "1a9918093444f9790feae5c8879de77e06da50a7169616fb49a4c7c1119d6f35"
+    },
+    {
+      "file": "src/domain/themes.ts",
+      "sha256": "64a341819bc179e508382863d60e8eae317c0d6a4bc562e23554d7c69487508f"
+    },
+    {
+      "file": "src/features/appearance/AppearanceSettings.tsx",
+      "sha256": "00e21fd8d2bc0e37130f9d2807f719e1a928c8c4905ebbaa0469900adc466b7b"
+    },
+    {
+      "file": "src/features/appearance/theme.test.ts",
+      "sha256": "e2146a33f201f230054f5f380a92edff714528896e15ac00522be874ed8cc0ed"
+    },
+    {
+      "file": "src/features/appearance/theme.ts",
+      "sha256": "de21e1380e0d48f44813605d3ed089750419b7dd1cda7a523000a416fa7d92d9"
+    },
+    {
+      "file": "src/features/backup/BackupPanel.test.tsx",
+      "sha256": "e12752f26d5e18949d657d8c78055852a9a12a92e910847f8444f269cb9a9497"
+    },
+    {
+      "file": "src/features/backup/BackupPanel.tsx",
+      "sha256": "d0150a256e88368d7018545e4a71580fe7d631608c66c8ccb2813873fd5ab4db"
+    },
+    {
+      "file": "src/features/card-demo/DemoPage.test.tsx",
+      "sha256": "6ad1f7443f4b5a2bf7f5f157f0285b8bfb5c62c019d28444ea5962abeac87789"
+    },
+    {
+      "file": "src/features/card-demo/DemoPage.tsx",
+      "sha256": "9655034ba4cf39222eb48d6049d57dacf753dd7b530caeb1f10e1e18ecc31b63"
+    },
+    {
+      "file": "src/features/card-demo/demo-machine.test.ts",
+      "sha256": "5ee82b9c250a744a12ec06afbf61a2703014fd5c116d11f3fe2fecf07a1426d3"
+    },
+    {
+      "file": "src/features/card-demo/demo-machine.ts",
+      "sha256": "03ac306ccb09eac62ec890505bef8008870ba9b9443087e93a0002917efa4a80"
+    },
+    {
+      "file": "src/features/learning/DimensionStats.tsx",
+      "sha256": "065069484075966a2e87a9309717587d05bd9124adb1bbc5ecd1cfeda3645f3b"
+    },
+    {
+      "file": "src/features/learning/LearningCompletion.tsx",
+      "sha256": "f6d9bf41385a8dd564d9bd773973681bfa0ae7073daf4154ac9544187d1276e1"
+    },
+    {
+      "file": "src/features/learning/LearningPage.test.tsx",
+      "sha256": "6b5f9100d0abbe5b75c5b577d2069187c837ab0507ad7b87d989d186d74f4cef"
+    },
+    {
+      "file": "src/features/learning/LearningPage.tsx",
+      "sha256": "d13b284f8bccd671542d290aad7d0e21a712c315bf8fc85aabb90c3095725cf8"
+    },
+    {
+      "file": "src/features/learning/LearningProvider.tsx",
+      "sha256": "bf96f5e2fa2f57d345b78320311d918cd0a23511aa5521c554fa7d9631f915fa"
+    },
+    {
+      "file": "src/features/learning/LearningStatus.tsx",
+      "sha256": "7382b4aa14f0a226e30e2d4bb355c97852708996bf745e04400f274f1927608b"
+    },
+    {
+      "file": "src/features/learning/catalog.ts",
+      "sha256": "cf8e80cf3a47c9bcdcff202d47b1c9102cfea9f1c7ae54b5214d2b49222806b1"
+    },
+    {
+      "file": "src/features/learning/context.ts",
+      "sha256": "b0479737f9dba78bd688384d8541888c5318e748a5515dd68d2a7ddb449154a9"
+    },
+    {
+      "file": "src/features/lexicon/PreviewPage.tsx",
+      "sha256": "f7fb88246bf14e23ff2c2e6207b4298255b6951d99afcdf091f4b0504211a605"
+    },
+    {
+      "file": "src/features/lexicon/ThemePage.tsx",
+      "sha256": "8ba5eb78d9182983521b6383415ef4d0d305ec9fa29f86850903da5e37b3465b"
+    },
+    {
+      "file": "src/features/lexicon/WordCard.test.tsx",
+      "sha256": "cb74e16d74e9d0abefb5bc27006ba4a9147e33d497a00b280cf1485336b674fa"
+    },
+    {
+      "file": "src/features/lexicon/WordCard.tsx",
+      "sha256": "f2a215ccec3a575be267a3f52f806852adfa53bca005d02a1c5bd9c4a9292a50"
+    },
+    {
+      "file": "src/features/lexicon/labels.ts",
+      "sha256": "9444568d52c19d949d138483bfe2f6106a7702ac03ca5de35778e78c9be69238"
+    },
+    {
+      "file": "src/features/review/ReviewPage.test.tsx",
+      "sha256": "e314ffbd758f023d3168aa0e409c0d2ffd6b6161e37179ab59b11d5462dab550"
+    },
+    {
+      "file": "src/features/review/ReviewPage.tsx",
+      "sha256": "58318c317070e3dc189c75952f5a45b8d87860127309b0936914de49f3023ac8"
+    },
+    {
+      "file": "src/features/review/StudyPage.tsx",
+      "sha256": "aed5662c65855c546213f63e66443223a2fe93b96fdfe0aec996f3f16623b5f2"
+    },
+    {
+      "file": "src/features/review/format.ts",
+      "sha256": "75771ea511857310d286d253dd09c2a00b1057d12c5f3224a120d00a02af1d3a"
+    },
+    {
+      "file": "src/features/speech/Speech.test.tsx",
+      "sha256": "76a1fb5821da082824257aa1f8d5d3de59671ddec80f5b917997649a02c571ad"
+    },
+    {
+      "file": "src/features/speech/Speech.tsx",
+      "sha256": "cada8f3bddd5170fe6962732d3b0f938f2d3dd006b4ae021b6025a068ced5c19"
+    },
+    {
+      "file": "src/features/speech/SpeechSettings.tsx",
+      "sha256": "3145041606a2265a63081353f56052f1682d71bb6deb35055e765966c1e303ec"
+    },
+    {
+      "file": "src/features/speech/voices.ts",
+      "sha256": "76afdc4a386accda8f472a46e99dc8f898158d6009244796e87a625cb50e7538"
+    },
+    {
+      "file": "src/main.tsx",
+      "sha256": "353c29e32266fa1743fe7f3020b988f4975a3df83e80850a35ab9e7e143b9d7e"
+    },
+    {
+      "file": "src/pages/HomePage.tsx",
+      "sha256": "9f0f9591b4f70eee4846075a4e524c1b36b110447efed88654336264cf261563"
+    },
+    {
+      "file": "src/pages/LibraryPage.tsx",
+      "sha256": "01f184c66396353fd053bcd0c900adab5d0cf5ff54d270094aa227b6324cc070"
+    },
+    {
+      "file": "src/pages/RecordsPage.tsx",
+      "sha256": "e01280ea798adf880d1dc47deb88bb19432a216397421f0443f198924ad1ee35"
+    },
+    {
+      "file": "src/pages/SettingsPage.tsx",
+      "sha256": "0e584e2835c00fb61a1e033abf2da5cd3c545c84bd895b43de23f1ebd6393be5"
+    },
+    {
+      "file": "src/pages/initial-state.test.tsx",
+      "sha256": "533253124d2bb1c5d61ebd35511e907c23876944585c05072de73cfe8c5f9850"
+    },
+    {
+      "file": "src/storage/backup.test.ts",
+      "sha256": "eb8c24f15aeedf81e55090a0eaaeb5c03d507e9a4651e30f25e5d12afe0451ef"
+    },
+    {
+      "file": "src/storage/learning-migration.ts",
+      "sha256": "e339e694a375a0dc4f529f0667b7c5c59eaa75af0a60db3d9e62f997f0557431"
+    },
+    {
+      "file": "src/storage/learning-repository.test.ts",
+      "sha256": "3cad25d8aa703d7ea5cd43604802bb0131f5b09170403b8e8ad17b05ea149bca"
+    },
+    {
+      "file": "src/storage/learning-repository.ts",
+      "sha256": "740427bb80777413d89c61fb59492bd24e0b24d45a5c01b36eed7933533947e8"
+    },
+    {
+      "file": "src/storage/review-migration.test.ts",
+      "sha256": "9791f49faacc9604e407907e7321eea833190e78c7bd8801bcc3f80afc75723e"
+    },
+    {
+      "file": "src/styles/app.css",
+      "sha256": "a0e85e5b6c8ce69fa2ca867dfe5f2fd2da4996856a152d3f3047d01df72a0b26"
+    },
+    {
+      "file": "src/styles/flip-card.css",
+      "sha256": "4151f0c0e21690f144e024995760692a3797333f2dd588f03db4985f7fb0c53f"
+    },
+    {
+      "file": "src/styles/fonts.css",
+      "sha256": "c8d8a757e61926ee74e723a4ff8646f120d93130e94a0a5a9699d3f9184952f8"
+    },
+    {
+      "file": "src/styles/theme.css",
+      "sha256": "40d2d6aa00e1a0c025baf78b17e6ea7824d85bb422504f118e0a56ec03c78f93"
+    },
+    {
+      "file": "src/styles/tokens.css",
+      "sha256": "bc0cdc7ad3f8df7725e2a523ca07eaea9a05475d73d0b0f449cff14b01a8bcac"
+    },
+    {
+      "file": "src/test/setup.ts",
+      "sha256": "e20f6c79ce7842f29f0dd93957e8230a5cbb3b5f6ee691fef96d4f393b964cb3"
+    },
+    {
+      "file": "tailwind.css",
+      "sha256": "fa575a64e0bfa086ebf8d49d65cf4ef7091d89cca8b79f72b9d522bd609ec083"
+    },
+    {
+      "file": "tests/approval-fixture.ts",
+      "sha256": "fa15a01cc0172c9079b5456535698cc64ea6f909a836bf01b8601a33fd5dc404"
+    },
+    {
+      "file": "tests/content-cli.test.ts",
+      "sha256": "341265918e1f5ac17abb317ece800209099745ae722e9281b3186ca1c4f24375"
+    },
+    {
+      "file": "tests/pwa-fixture.config.ts",
+      "sha256": "73fac8f02461b3bb1e277906b7ca7471c98d2a4389dc432b3b3167a84c552205"
+    },
+    {
+      "file": "tests/reference-extract.test.mjs",
+      "sha256": "41410f6ef96c557a81267ebab45c83059589f02bcae7c71857435b5596988aef"
+    },
+    {
+      "file": "tests/release-audit.test.ts",
+      "sha256": "4e691c9b2cf30ffd5367092b24ed57cc5c647206d75c8daa1ced6121f2ce38e2"
+    },
+    {
+      "file": "tests/review-cli.test.ts",
+      "sha256": "4558e145babfe879f33fc3de80a9fed594893efa4cd856cf16f483f892d5da97"
+    },
+    {
+      "file": "tests/review-fixture.ts",
+      "sha256": "ae8ccdc7940afb052d36b0aebafb16fed5417156b6dbaa6277b8d95f1ac1511e"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "file": "vite.config.ts",
+      "sha256": "8b452e8248bd09f6da8a4f0a9e132583d727349fe25c1fa99047a121aaf46179"
+    }
+  ],
+  "exitCode": 1,
+  "outputRedacted": true,
+  "log": "docs/competition/test-results/2026-10-23T11-36-41-911Z-e2e.log"
+}

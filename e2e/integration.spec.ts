@@ -37,10 +37,10 @@ test.beforeAll(async () => {
       throw new Error('隔离生产夹具构建失败：' + result.stdout + result.stderr)
   }
   indexB = readFileSync(path.join(parent, 'B/index.html'), 'utf8').match(
-    /<script[^>]+src="([^"]+)"/,
+    /<script\b(?=[^>]*\btype="module")[^>]*\bsrc="([^"]+)"/,
   )![1]!
   const indexA = readFileSync(path.join(parent, 'A/index.html'), 'utf8').match(
-    /<script[^>]+src="([^"]+)"/,
+    /<script\b(?=[^>]*\btype="module")[^>]*\bsrc="([^"]+)"/,
   )![1]!
   if (indexA === indexB) throw new Error('双版本构建未产生真实资源差异')
   activeRoot = path.join(parent, 'A')

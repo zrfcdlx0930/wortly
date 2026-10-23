@@ -1,0 +1,38 @@
+[
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-01",
+    "source": "app-1366x768-页面布局、可访问性与真实截图-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-02",
+    "source": "app-1440x900-页面布局、可访问性与真实截图-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-03",
+    "source": "app-1920x1080-页面布局、可访问性与真实截图-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-04",
+    "source": "app-320x844-页面布局、可访问性与真实截图-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-05",
+    "source": "app-390x844-页面布局、可访问性与真实截图-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-06",
+    "source": "appearance-1366px-深色全站对比度、3D及正式入口-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-07",
+    "source": "appearance-320px-深色全站对比度、3D及正式入口-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-08",
+    "source": "appearance-390px-深色全站对比度、3D及正式入口-chromium"
+  },
+  {
+    "archive": "docs/phase072-dark/first-pass-failures/case-09",
+    "source": "integration-独立生产构建：离线已发布结构夹具学习-复习→完整备份恢复→真实SW双版本更新-chromium"
+  }
+]

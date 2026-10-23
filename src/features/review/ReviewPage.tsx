@@ -164,9 +164,7 @@ export default function ReviewPage({
             </>
           )}
           {!pool.length && (
-            <p>
-              没有已发布内容可用于正式学习或复习。候选词仍需审核，可进入独立演示验证。
-            </p>
+            <p>没有已发布内容可用于正式学习或复习。候选词仍需完成审核。</p>
           )}
           <div className="learning-actions">
             {available > 0 && (
@@ -196,11 +194,6 @@ export default function ReviewPage({
             <Link className="button button-quiet" to={`/study${suffix}`}>
               查看今日安排
             </Link>
-            {!demo && (
-              <Link className="button button-secondary" to="/study/demo">
-                进入隔离复习演示
-              </Link>
-            )}
           </div>
         </section>
       ) : (

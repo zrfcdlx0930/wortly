@@ -143,11 +143,6 @@ export default function StudyPage() {
         <LearningSaveStatus />
       </section>
       <LearningOptions />
-      {scope === 'real' && (
-        <Link className="back-link" to="/study/demo">
-          进入隔离复习演示
-        </Link>
-      )}
     </div>
   )
 }

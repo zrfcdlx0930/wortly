@@ -96,14 +96,11 @@ export function HomePage() {
               : '暂无已发布词条，正式入口显示空状态。'}
           </span>
           <div className="home-learning-links">
-            <Link to="/learn/demo">隔离学习演示</Link>
-            <Link to="/study/demo">复习与强化演示</Link>
-            <Link to="/demo">体验词卡演示</Link>
             {reviews.due > 0 && <Link to="/learn">跳过积压，继续新词</Link>}
           </div>
         </section>
         <div className="home-side">
-          <Link className="review-card" to="/review" aria-label="查看到期复习">
+          <Link className="review-card" to="/review">
             <div className="section-icon">
               <ArrowClockwise size={24} aria-hidden="true" />
             </div>

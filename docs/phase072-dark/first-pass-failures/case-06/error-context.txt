@@ -1,0 +1,333 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: appearance.spec.ts >> 1366px 深色全站对比度、3D及正式入口
+- Location: e2e\appearance.spec.ts:106:3
+
+# Error details
+
+```
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  -  1
++ Received  + 10
+
+- Array []
++ Array [
++   Object {
++     "id": "label-content-name-mismatch",
++     "nodes": Array [
++       Array [
++         ".review-card",
++       ],
++     ],
++   },
++ ]
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [active] [ref=e12]:
+    - complementary "应用缓存提示" [ref=e13]:
+      - status [ref=e14]: 页面已缓存，现在可以离线打开。
+      - button "知道了" [ref=e16] [cursor=pointer]
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "Hallo，今天也见面了。" [level=1] [ref=e20]
+          - paragraph [ref=e21]: 每天一点德语，让新的世界近一点。
+        - generic [ref=e22]: Schön, dass du da bist.
+      - paragraph [ref=e23]:
+        - generic [ref=e24]: 未开始
+        - text: 当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。
+      - generic [ref=e25]:
+        - region [ref=e26]:
+          - generic [ref=e27]:
+            - heading "今天的几个新朋友" [level=2] [ref=e28]
+            - generic [ref=e29]: 每日新词
+          - paragraph [ref=e30]: 从一个词开始，按自己的节奏认识德语。
+          - generic [ref=e31]:
+            - strong [ref=e32]: "0"
+            - generic [ref=e33]: / 10 词 · 今日首次学习
+          - progressbar "今日首次学习进度" [ref=e34]
+          - paragraph [ref=e35]: 今日尚未开始 · 计划仅使用已发布词条
+          - link "开始学习" [ref=e36] [cursor=pointer]:
+            - /url: "#/learn"
+          - generic [ref=e39]: 暂无已发布词条，正式入口显示空状态。
+        - generic [ref=e40]:
+          - link "查看到期复习" [ref=e41] [cursor=pointer]:
+            - /url: "#/review"
+            - generic [ref=e45]:
+              - heading "温故，才能知新" [level=2] [ref=e46]
+              - paragraph [ref=e47]:
+                - text: 待复习
+                - strong [ref=e48]: "0"
+                - text: 个词
+              - text: 暂无到期词 · 点击查看复习计划
+          - region "连续学习未开始" [ref=e49]:
+            - heading [level=2] [ref=e54]:
+              - text: 一点一滴，连续
+              - strong [ref=e55]: "0"
+              - text: 天
+            - generic [ref=e56]:
+              - generic [ref=e57]:
+                - generic [ref=e58]: 一
+                - img "周一暂无学习记录" [ref=e59]
+              - generic [ref=e61]:
+                - generic [ref=e62]: 二
+                - img "周二暂无学习记录" [ref=e63]
+              - generic [ref=e65]:
+                - generic [ref=e66]: 三
+                - img "周三暂无学习记录" [ref=e67]
+              - generic [ref=e69]:
+                - generic [ref=e70]: 四
+                - img "周四暂无学习记录" [ref=e71]
+              - generic [ref=e73]:
+                - generic [ref=e74]: 五
+                - img "周五暂无学习记录" [ref=e75]
+              - generic [ref=e77]:
+                - generic [ref=e78]: 六
+                - img "周六暂无学习记录" [ref=e79]
+              - generic [ref=e81]:
+                - generic [ref=e82]: 日
+                - img "周日暂无学习记录" [ref=e83]
+            - paragraph [ref=e85]: 还没有连续学习记录，从第一天开始。
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - heading "从生活里，认识德语" [level=2] [ref=e88]
+          - link "全部主题" [ref=e89] [cursor=pointer]:
+            - /url: "#/library"
+        - generic [ref=e92]:
+          - link [ref=e93] [cursor=pointer]:
+            - /url: "#/library"
+            - generic [ref=e98]:
+              - heading "你好，世界" [level=3] [ref=e99]
+              - paragraph [ref=e100]: Hallo, Welt
+          - link [ref=e103] [cursor=pointer]:
+            - /url: "#/library"
+            - generic [ref=e108]:
+              - heading "吃点什么" [level=3] [ref=e109]
+              - paragraph [ref=e110]: Essen & Trinken
+          - link [ref=e113] [cursor=pointer]:
+            - /url: "#/library"
+            - generic [ref=e118]:
+              - heading "家人与朋友" [level=3] [ref=e119]
+              - paragraph [ref=e120]: Familie & Freunde
+  - navigation "主导航" [ref=e123]:
+    - link "学习" [ref=e124] [cursor=pointer]:
+      - /url: "#/"
+    - link "主题词库" [ref=e128] [cursor=pointer]:
+      - /url: "#/library"
+    - link "学习记录" [ref=e132] [cursor=pointer]:
+      - /url: "#/records"
+```
+
+# Test source
+
+```ts
+  35  | test('关闭Chromium再打开仍保持主题选择', async ({ baseURL }) => {
+  36  |   await mkdir('test-results', { recursive: true })
+  37  |   const profile = await mkdtemp(path.resolve('test-results/appearance-'))
+  38  |   let context = await chromium.launchPersistentContext(profile, {
+  39  |     baseURL,
+  40  |     colorScheme: 'light',
+  41  |   })
+  42  |   try {
+  43  |     let page = await context.newPage()
+  44  |     await page.goto('/#/settings')
+  45  |     await page
+  46  |       .getByRole('combobox', { name: '主题', exact: true })
+  47  |       .selectOption('dark')
+  48  |     await context.close()
+  49  |     context = await chromium.launchPersistentContext(profile, {
+  50  |       baseURL,
+  51  |       colorScheme: 'light',
+  52  |     })
+  53  |     page = await context.newPage()
+  54  |     await page.goto('/#/settings')
+  55  |     await expect(
+  56  |       page.getByRole('combobox', { name: '主题', exact: true }),
+  57  |     ).toHaveValue('dark')
+  58  |     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  59  |   } finally {
+  60  |     await context.close()
+  61  |   }
+  62  | })
+  63  | 
+  64  | test('外观默认跟随系统、手动优先、刷新/新页持久化和离线', async ({
+  65  |   page,
+  66  |   context,
+  67  | }) => {
+  68  |   await page.emulateMedia({ colorScheme: 'dark' })
+  69  |   await page.goto('/#/settings')
+  70  |   const select = page.getByRole('combobox', { name: '主题', exact: true })
+  71  |   await expect(select).toHaveValue('system')
+  72  |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  73  |   await page.emulateMedia({ colorScheme: 'light' })
+  74  |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  75  |   await select.selectOption('dark')
+  76  |   await page.reload()
+  77  |   await expect(select).toHaveValue('dark')
+  78  |   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
+  79  |     'content',
+  80  |     '#141a17',
+  81  |   )
+  82  |   const other = await context.newPage()
+  83  |   await other.emulateMedia({ colorScheme: 'light' })
+  84  |   await other.goto('/#/settings')
+  85  |   await expect(other.locator('html')).toHaveAttribute('data-theme', 'dark')
+  86  |   await other
+  87  |     .getByRole('combobox', { name: '主题', exact: true })
+  88  |     .selectOption('light')
+  89  |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  90  |   await select.selectOption('dark')
+  91  |   await page.evaluate(async () => {
+  92  |     await navigator.serviceWorker.ready
+  93  |   })
+  94  |   await expect
+  95  |     .poll(() => page.evaluate(() => !!navigator.serviceWorker.controller))
+  96  |     .toBe(true)
+  97  |   await context.setOffline(true)
+  98  |   await page.reload()
+  99  |   await expect(select).toHaveValue('dark')
+  100 |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  101 |   await context.setOffline(false)
+  102 |   await other.close()
+  103 | })
+  104 | 
+  105 | for (const width of [1366, 320, 390])
+  106 |   test(`${width}px 深色全站对比度、3D及正式入口`, async ({ page }) => {
+  107 |     test.setTimeout(120000)
+  108 |     await page.setViewportSize({ width, height: width === 1366 ? 768 : 844 })
+  109 |     await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' })
+  110 |     for (const [route, name] of [
+  111 |       ['/', 'home'],
+  112 |       ['/library', 'library'],
+  113 |       ['/records', 'records'],
+  114 |       ['/settings', 'settings'],
+  115 |       ['/learn', 'empty'],
+  116 |       ['/review', 'review-empty'],
+  117 |       ['/study', 'study'],
+  118 |       ['/competition', 'competition'],
+  119 |     ]) {
+  120 |       await page.goto('/#' + route)
+  121 |       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  122 |       await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  123 |       if (route !== '/competition')
+  124 |         await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)
+  125 |       expect(
+  126 |         await page.evaluate(
+  127 |           () => document.documentElement.scrollWidth <= innerWidth,
+  128 |         ),
+  129 |       ).toBe(true)
+  130 |       expect(
+  131 |         (await new AxeBuilder({ page }).analyze()).violations.map((v) => ({
+  132 |           id: v.id,
+  133 |           nodes: v.nodes.map((n) => n.target),
+  134 |         })),
+> 135 |       ).toEqual([])
+      |         ^ Error: expect(received).toEqual(expected) // deep equality
+  136 |       await page.screenshot({
+  137 |         path: `docs/phase072-dark/screenshots/${width}-${name}.png`,
+  138 |         fullPage: width < 1024,
+  139 |       })
+  140 |     }
+  141 |     await page.goto('/#/words/wl-0005')
+  142 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  143 |     await page.getByText('看看基础语法').click()
+  144 |     await expect(page.locator('.grammar')).toHaveAttribute('open', '')
+  145 |     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  146 |     await page.screenshot({
+  147 |       path: `docs/phase072-dark/screenshots/${width}-word-back.png`,
+  148 |       fullPage: width < 1024,
+  149 |     })
+  150 |     await page.goto('/#/learn/demo')
+  151 |     await page
+  152 |       .getByRole('button', { name: '开始本组学习', exact: true })
+  153 |       .click()
+  154 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  155 |     await page.getByRole('button', { name: '开始基础测验' }).click()
+  156 |     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  157 |     await page.screenshot({
+  158 |       path: `docs/phase072-dark/screenshots/${width}-question.png`,
+  159 |       fullPage: width < 1024,
+  160 |     })
+  161 |     await page.goto('/#/settings/demo')
+  162 |     const download = page.waitForEvent('download')
+  163 |     await page.getByRole('button', { name: '导出备份' }).click()
+  164 |     const file = await (await download).path()
+  165 |     await page.getByLabel('选择JSON备份', { exact: true }).setInputFiles(file!)
+  166 |     await expect(
+  167 |       page.getByRole('region', { name: '备份恢复预览' }),
+  168 |     ).toBeVisible()
+  169 |     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  170 |     await page.screenshot({
+  171 |       path: `docs/phase072-dark/screenshots/${width}-restore-preview.png`,
+  172 |       fullPage: width < 1024,
+  173 |     })
+  174 |   })
+  175 | 
+  176 | test('深色3D仍有旋转和光泽，安装资源与应用身份一致', async ({
+  177 |   page,
+  178 |   request,
+  179 | }) => {
+  180 |   await page.emulateMedia({
+  181 |     colorScheme: 'dark',
+  182 |     reducedMotion: 'no-preference',
+  183 |   })
+  184 |   await page.goto('/#/words/wl-0001')
+  185 |   const card = page.locator('.flip3d-card'),
+  186 |     box = await card.boundingBox()
+  187 |   await page.mouse.move(box!.x + box!.width - 30, box!.y + 30)
+  188 |   await expect
+  189 |     .poll(() => card.evaluate((e) => e.style.getPropertyValue('--shine')))
+  190 |     .toBe('1')
+  191 |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  192 |   await page.locator('.flip3d-rotor').evaluate((element) => {
+  193 |     const animation = element.getAnimations()[0]
+  194 |     if (!animation) throw Error('深色翻转动画未运行')
+  195 |     animation.pause()
+  196 |     animation.currentTime = 95
+  197 |   })
+  198 |   await page.screenshot({
+  199 |     path: 'docs/phase072-dark/screenshots/desktop-dark-mid-flip.png',
+  200 |   })
+  201 |   await page
+  202 |     .locator('.flip3d-rotor')
+  203 |     .evaluate((element) =>
+  204 |       element.getAnimations().forEach((animation) => animation.finish()),
+  205 |     )
+  206 |   await expect(page.locator('.flip3d-rotor')).toHaveCSS(
+  207 |     'transform-style',
+  208 |     'preserve-3d',
+  209 |   )
+  210 |   await expect(page.getByRole('button', { name: '回到正面' })).toBeVisible()
+  211 |   const manifest = await (await request.get('/manifest.webmanifest')).json()
+  212 |   expect(manifest.short_name).toBe('Wortly')
+  213 |   expect(manifest.id).toBe('./')
+  214 |   for (const icon of manifest.icons) {
+  215 |     const res = await request.get('/' + icon.src)
+  216 |     expect(res.ok()).toBe(true)
+  217 |     expect(res.headers()['content-type']).toContain('image/png')
+  218 |   }
+  219 |   expect((await request.get('/appearance-init.js')).ok()).toBe(true)
+  220 | })
+  221 | 
+```

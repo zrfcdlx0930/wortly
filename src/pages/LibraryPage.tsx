@@ -41,11 +41,7 @@ export function LibraryPage() {
           const counts = countsForTheme(theme.id)
           return (
             <article className="theme-card" key={theme.id}>
-              <Link
-                className="theme-content-link"
-                to={`/library/${theme.id}`}
-                aria-label={`浏览${theme.name}主题`}
-              >
+              <Link className="theme-content-link" to={`/library/${theme.id}`}>
                 <div className="theme-card-top">
                   <span className={`theme-icon theme-tone-${i % 3}`}>
                     <ThemeIcon name={theme.icon} />
@@ -83,10 +79,6 @@ export function LibraryPage() {
           <p>浏览全部 {previewEntries.length} 个候选内容，不改变学习记录。</p>
         </div>
       </section>
-      <p className="legacy-demo-link">
-        <Link to="/demo">阶段01独立交互演示</Link> ·
-        三个样板词不计入本页词库数量
-      </p>
     </div>
   )
 }

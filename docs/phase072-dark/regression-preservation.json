@@ -1,0 +1,836 @@
+{
+  "baseline": "6e0f72c",
+  "capturedAt": "2026-10-23T11:47:50.291Z",
+  "entries": [
+    {
+      "original": "docs/phase02/screenshots/1366x768-adjective.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-adjective.png",
+      "sha256": "b82ba3662eb06929b1f4f4c978a911e51350e958997d6cc6698cc82df6585588",
+      "baselineSha256": "b489ffb9f47927bf897475bb71a61cc2fba2a7a57c0e1d2f59d99881750b9b69",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-food.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-food.png",
+      "sha256": "8346158e88866a7e24c42ef06d5abb3f8114d21594c352b60082a90fad3c503c",
+      "baselineSha256": "6ef647d7af46fec81c98481ee106911d1e5f395414ff202a3429905fec4e4fdd",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-library.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-library.png",
+      "sha256": "e84a448d5e131df165b9d5aab2396f0d710fb8239d6f199ff1290cd5cd1efcd2",
+      "baselineSha256": "7c7edf24078d0619b49fce9b705d7a625439e355e26f333041ba1ef0b7632fd2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-noun-back.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-noun-back.png",
+      "sha256": "b5fdeca9b7a2eb4f5741f737d6b1033aa2407a90398482eb84f77b26647c0c42",
+      "baselineSha256": "1fcea125f3e2bb9dc404f0a07e15c1d5a79f814415590bb17110039564817608",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-noun-front.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-noun-front.png",
+      "sha256": "211d7f893cf46eb92c21c2656d5c5f48ec48e45e62700ecf7465ec42dfa27995",
+      "baselineSha256": "d2958fdc3a5b25a802eae5a603925c8c4e2f51c41afb1cf57400802b859e06a6",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-pending-details.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-pending-details.png",
+      "sha256": "5f86c71eebc80a6668684ebb5551288766d26a748205aa87e840dbeb1195e26e",
+      "baselineSha256": "14647586735027fa5e3f59657b044ba33ed78d4cd7075bff10d29d4853dafb08",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-pending-field.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-pending-field.png",
+      "sha256": "544e723e4c24d028fd8fe678734304566cd494b63c17b68ae15b27060de62201",
+      "baselineSha256": "3c1542bd82de898f453a596168bb57491948f8714b1d81e7c7c93d7d27cbecbc",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-preposition.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-preposition.png",
+      "sha256": "6c18a6d7b4bb43bd415a968e86301835e15c676bf9fabf68c739c0a931179653",
+      "baselineSha256": "483d08e88a6cb88be0bb2d44289f3d21fba4421dbcbef90a538df90b1c7a0318",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-verb-grammar.png",
+      "sha256": "1b9c814a662edd370be476180454aa7b7cc84169acf061098dd9cfb95ce32df1",
+      "baselineSha256": "2325950ace68dfcf7ae89496f698ee903f178d57a96b0583ea52e9cb757152b7",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-verb.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-verb.png",
+      "sha256": "1b9c814a662edd370be476180454aa7b7cc84169acf061098dd9cfb95ce32df1",
+      "baselineSha256": "2325950ace68dfcf7ae89496f698ee903f178d57a96b0583ea52e9cb757152b7",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-adjective.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-adjective.png",
+      "sha256": "feb79ba2a07e789bc57c8f43815e415619ae602c9db2ede3885ed11767f00d25",
+      "baselineSha256": "b4fa184e4c85e10cf2d9b2509dba402159806df9fe73d7d01d434ec1d581cbe2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-food.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-food.png",
+      "sha256": "7806ce2bf11416a0237812770e9a3e0f79fba1b05a3080925c4d228347eb2cd5",
+      "baselineSha256": "727f6525b9d69478d4336bae2a6973ff0f8e2caf214502e2d73a65b218ec12ac",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-library.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-library.png",
+      "sha256": "71ae0585b8bd8000aaaf4c9aad5a37d6fe5ca1f2489eb69a9b9cf8013894cafd",
+      "baselineSha256": "4e8e500f5037154aa2280adb46091cb0082510d994964e333b975de229a5e3f3",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-noun-back.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-noun-back.png",
+      "sha256": "9edcad39902ba4e8a764d48a3bb794091dda8bd43455ebc7832cde65e7829896",
+      "baselineSha256": "2b4950da78b49e098f4e270c17e3aad4873b14df620a513ea0500fe531ebda21",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-noun-front.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-noun-front.png",
+      "sha256": "47ef27d1450e9871658cbe47bba995bfc7943d55f78dd5841f85462ed377a425",
+      "baselineSha256": "776106c9edac5de4b444aaf3ee128a6d04f7e858fabe1bcc70b43750deef3b7e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-pending-details.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-pending-details.png",
+      "sha256": "ccefb2c1bc1d9909357d446d135ef2b1be206fa173188a7d4bc2e506f875efa4",
+      "baselineSha256": "448cb33aa761628e9e21d1581be879e1eec5f0a24465be9be4fc3f74c0b15835",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-pending-field.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-pending-field.png",
+      "sha256": "85e245bbfe75d0c53d67fd892e9630a1f326cdd857998c71f0102e6cda3a3dce",
+      "baselineSha256": "1d42ebafc41d7ec4380c05eda5863112b8a76125a969459d1afaa6af9a960f69",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-preposition.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-preposition.png",
+      "sha256": "af0f1f31c35c702d23c27180f048b87d498b5bd618ad47074f364274d2e16e76",
+      "baselineSha256": "6ee46e1ab8feeae1e6c6095d936bd2217c8f05e3ee6e37e3adae752e20e2ff91",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-verb.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-verb.png",
+      "sha256": "778593a8128a52d5e29db3de1a6fe523b13370888ee8a1acb8e59463e8916ff9",
+      "baselineSha256": "40073256be2684d23aa37804eb52e74b51668abda8c73fd88952f1f0c17f477e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-adjective.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-adjective.png",
+      "sha256": "2679ce2a4d9a62d5992c7062e707de8a0991cd58f7703ac93bd13bc5291ef2a5",
+      "baselineSha256": "63b34c302b08e20da09d4ea879dbcfbb07e18c60905227ad5265cd26fb7a9b1a",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-food.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-food.png",
+      "sha256": "eb390c6b826ac023f73dce891008680642c1760d7ab922198af80f730e85a09e",
+      "baselineSha256": "99de251ea9cb02ffd438431454e45de72ed104b230b3ad4ac43194df74b44937",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-library.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-library.png",
+      "sha256": "81cdb4ac1d7b0b007672f34c2193dad22770c0d2d2c94bc8216219277ce86bb8",
+      "baselineSha256": "c3d000342e34fe56d08ca601a1649e9afab99812c290b7c8623ef0daea503301",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-noun-back.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-noun-back.png",
+      "sha256": "d5bc1f95fae022cf957475f09c6fda2da50a2767b46dce4b61fef128201792a2",
+      "baselineSha256": "4e43443ee38883582daf6bddc8c731d4232ce8de24449dadb5649752a34c3088",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-noun-front.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-noun-front.png",
+      "sha256": "7755d1ee317a2fd1fdeafa837b9bf77d0376b32fdda529298f41dbbdf3783168",
+      "baselineSha256": "bc0e385b81997e4c9039d26dab5111b4c0c820b248a296a6ff001db233c2990b",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-pending-details.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-pending-details.png",
+      "sha256": "63f8f24acf22792981fe9ead8f13e2a9f9503cad9896956b987d23cd0b3b5026",
+      "baselineSha256": "5a0fb209bd3e5cae8e008e1cf4b9c1c768086cc19e86c984288a29c602157791",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-pending-field.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-pending-field.png",
+      "sha256": "74da9c13de3fdd779d3d766213e60a62d6e4bdb4c9909b8afc42b83655dafd13",
+      "baselineSha256": "0eb7e8bcca1b9cd4bd7650e47ecb3ec51864915b4a5c5906949fafcfcdad5007",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-preposition.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-preposition.png",
+      "sha256": "98931acc8497dcb2b06cade43e1e4ae720207cfb680b67102c66232eb90a1bc0",
+      "baselineSha256": "81d11742a0ea9c1ef8bab9ee44258ec395dbeb5ad77f367d9713813d419d399f",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-verb.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-verb.png",
+      "sha256": "3675b4b4b60ca20b3f9a34847dd2412d680a24a5645f193d0815147821e4b5e1",
+      "baselineSha256": "a2888dd7484009109f133cbd524139e5d84ca5ca6577006244addb107819ac83",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/offline-verb.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/offline-verb.png",
+      "sha256": "3a0f91edd975b276cace93ec901ad31f67b87d71d8e2da84eb5e0c14096c8ab0",
+      "baselineSha256": "ec776098dc6707218fe047c2b4af3938447a61c69477b323f5b2131d6867a1c2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-card-back.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/1366x768-card-back.png",
+      "sha256": "714ce90f9693d8abe37a957859a8f9d664fea4c9038d67ad7f862c58d2d9a17a",
+      "baselineSha256": "9916922e53920089ad8cf126799a7747ec8cd861d5c618c92efd1ccb9a8b3452",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/1366x768-complete.png",
+      "sha256": "641920932967b5f7aad41a7187674b3e1d80d23e06048a97e4b3e6ac4ca9da0a",
+      "baselineSha256": "a9847578563886d7cba4cd5399e1fec50776bc46321fa8fdffa58737e0ca5b63",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-intro.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/1366x768-intro.png",
+      "sha256": "0362ef01bc65d8b3d516fac4d6c20b7a5c9e1d53bc71a06fcdc5ed387daabd2d",
+      "baselineSha256": "388add5417ebdf16eaeb2beb6128f004b048b72f5708054dde59b64dec173f08",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/1366x768-question.png",
+      "sha256": "5fd63e84b92c1c2973404f353c7db6121389b637392f73a1609014bbf3afd63d",
+      "baselineSha256": "f1172dc1f7d1143175e778a4bbb0775ab5fd3e7634882ff855ee37653a78c740",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/1366x768-wrong-feedback.png",
+      "sha256": "01ce5c157379895ce78a679fea66d294288ad11338f5d3997c1c7e3662d58697",
+      "baselineSha256": "064bbfea1f4c0dd241c4825e3b5c9ca7a45b31967a67b15e5299fb36b12b37a5",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-card-back.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/320x844-card-back.png",
+      "sha256": "ad8ef8465b78d5f0088b983e736cb3e9e50c1a5feaf541e5a1d21cf1306f73d9",
+      "baselineSha256": "947603ea8d5340d592c05916135b210b7ffbf0e7b639a4dee0eee426978e8ae5",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/320x844-complete.png",
+      "sha256": "0fec3afac8d1cff50394c7064d01e0ac677912f3395e2ad472a83635f16d717f",
+      "baselineSha256": "8c50ea82d85603756e98958d3fdca5b61e747fe9121820e2bb4e473a81bb78a2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-intro.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/320x844-intro.png",
+      "sha256": "e798aa6ea0c03ce7724a54b8a0f86426befb48494e9c25a583592ee58ed5b981",
+      "baselineSha256": "abd1d79a347b44aaa628fa6935e78bb0ad2438b212c8b060fb1e6864abb42468",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/320x844-question.png",
+      "sha256": "8be94716ea4aabb4e06c1d5e12affa5d3be229334217e6720a85295f9e64ecbd",
+      "baselineSha256": "56c90bab1ce9f35b169cf7c0f1c0f38969f989cbb39c433aff1e543c62f20648",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/320x844-wrong-feedback.png",
+      "sha256": "d48b9518f31b43ba9dbc7cef7abad4b56323f01aefcc473f365e95ffbd1aa3a6",
+      "baselineSha256": "119ca75910fb29b8d6f5b8adbf4c03ffbb98fca45de3d0f51ec33ed20116f75e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-card-back.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/390x844-card-back.png",
+      "sha256": "fcb296ef5e3e253efad8caf98dabc25636a2017ce6b27d114509e69bb5c692ac",
+      "baselineSha256": "bedd4627127ccae59ac3c5b8f6d82d9367aefae83dbc5c85eb66791c418f4816",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/390x844-complete.png",
+      "sha256": "1d8acdb6880fd2e10e017ee06a15ff80861d404b178702e319d63b536645db94",
+      "baselineSha256": "4d44293fbb5c04a00f4f16364a19179204c328810d2fce8d4019b56da10f1db9",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-intro.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/390x844-intro.png",
+      "sha256": "5b25f9cc44091c72e263b9b2493f4d344c336af134d88f5af2cccc48d35cdd91",
+      "baselineSha256": "23db0add11fb5d24d3c468bd60e570126898d389f9dafd18fb005758da9a7166",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/390x844-question.png",
+      "sha256": "6146487405ab0ea8ef9133280b6645776d9b48fc3cd4400e8f4cc3525c171124",
+      "baselineSha256": "5ae556b01b1663712c2167e3fdabb652256fa78629d1b4298d2ee8e19f9cb01a",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/390x844-wrong-feedback.png",
+      "sha256": "6eac78b2853abc807ab49fb1f753f10548e065c2e52f0cfc26ce311213e79ae6",
+      "baselineSha256": "efe586697b0757565342f013ff3bad79356023c0d11e98efa7aec404b63ebedc",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "currentCopy": "docs/phase072-dark/regression/phase03/screenshots/offline-browser-reopened.png",
+      "sha256": "e3f9cc1a99ac13a6f854c1524b031c1fbce32794b05bd71b9d50170072ea1d12",
+      "baselineSha256": "1e82ed1b241c212c3bca681e3c7bde56be7d36336e0d4c271b21ea373077e8d6",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-graded.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-graded.png",
+      "sha256": "cab8328757eb44988aaa7d81ab0102543be3709ec7058c256bda4101fc30aa4b",
+      "baselineSha256": "51c427366747a4027e74d88bb9ac6aeada49a8f3198eccef0d7d18f2949b4caf",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-plan.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-plan.png",
+      "sha256": "5b077e00fdd17d23ebcc583b39e1b146f1b2b8c8d53a00fae5fbae4211e815dc",
+      "baselineSha256": "3518cf8828aaff7162add1ec1e6b156a89e91587cd849581d2f7a7c0e8a6478c",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-rating.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-rating.png",
+      "sha256": "0c117585357d936132f52ec1075322010e12084ce3cf3316f555e36e89e647b7",
+      "baselineSha256": "c021b0b00f1d971cbc537ef16f93f9812939375055b888df612401895c25a6e2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-recall.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-recall.png",
+      "sha256": "21f282b5286774e7edb9a47ec09537668f35a139abee89020529d99acf9dde10",
+      "baselineSha256": "b80d985a0694ed939b923c7ae271a6a0be640e1b5ba3ca2943488e7977c7a775",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-review-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-review-complete.png",
+      "sha256": "d2f6c08e7b8e7960ed3558eb702a520f0f83f94bbd6367bb3147e834fd86aa54",
+      "baselineSha256": "a02efe5e73110814a641bc5b6564a31a72cc591e85f42b489197ea041d37f73e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-weak-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-weak-complete.png",
+      "sha256": "878d23afb69995c3919bed992c1c7dbe7d365fb44116fc3b008d5cf5fd07351c",
+      "baselineSha256": "f92e4470951bc0c96685f55aec93e73f63f93129d293929b04cdfddb2f1bfd64",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-weak-feedback.png",
+      "sha256": "ab47dcd2797ce62fcca5d8f2fb5f15681480df2261d7752935ae0ca5fb281324",
+      "baselineSha256": "42960bded86c19d402efd9dacc60e06ba2f731d8b32377f1ded66e43e9ac22d0",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-weak-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1280x720-weak-question.png",
+      "sha256": "799a5bf401ceddd1da767a3f6aa9ad4a0af34a421e2a4f546d2aa3a026d3d421",
+      "baselineSha256": "46f5ed9ea85b01d24eedf8e220c0bf10b99bd07565714ac56b84ca2fa9357170",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-graded.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-graded.png",
+      "sha256": "dd712555d32360bf64b03272fb101f65e9102fb19641a07305dfb271b9cb625c",
+      "baselineSha256": "10eebc84d7143f2ef321cfaa83647195105d63dd7ca223619b2749eaada72fe4",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-plan.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-plan.png",
+      "sha256": "0cb032e1fe38178763363ba9831d64a8c983871a284b327ca0dcbab39df15122",
+      "baselineSha256": "7b940849d69dd570d9361a8894aee533bab9644fe5542f7a7b0fefe9f181c0f3",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-rating.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-rating.png",
+      "sha256": "bc7504d5a4ee6ce6bd48144c2b0389ae71ef0b4280f5932a56959b66bd376c14",
+      "baselineSha256": "821aafcfbd2b6beec8553ff5eb028b75286861153c754d64e4b6f2fdf21d5653",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-recall.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-recall.png",
+      "sha256": "79727bae760b1084ca0029111c17fe452a2f75f4663bdc6554d174471f8f4882",
+      "baselineSha256": "22d88c822c834290563d9108ca0f710764dc56d5301c04b76032d23416e3940e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-review-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-review-complete.png",
+      "sha256": "3ad2a6b1c3dd4fbb0842febf9309dab2d9ab62e06aae9e5a48e473222fb360e6",
+      "baselineSha256": "13ac3453735bb826af0a61811693601c60447a8a351f0cbca1931a4d90641768",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-weak-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-weak-complete.png",
+      "sha256": "eac0eb21578660e4bd87d69d29adf80497da385a3bdcfc1cee7ce03a152a61e4",
+      "baselineSha256": "42d3645d87d6483ae8e5c290052dfd12a7baa8520db6c2eabc1302661573293f",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-weak-feedback.png",
+      "sha256": "4378d08053052ed7842ea3678766b62629b4ff2823d2578f4451fef4fee5cdc8",
+      "baselineSha256": "52addc0453eb0017687336fab4f40f430e16d7e7ee4479a3063cafa036edff22",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-weak-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1366x768-weak-question.png",
+      "sha256": "594a1ffbaa2500ae00eecd209ad82adb6dbbc557c47982742b9bbc9cc8be5a23",
+      "baselineSha256": "8c6d805135dcf56d14984678166636aeaab680aad9d68cf02500c8257457d5b5",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-graded.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-graded.png",
+      "sha256": "444ccda467e1b235ad6735fc9648f15bf17f13ca75f9fd369ef0da6ba5782750",
+      "baselineSha256": "db3e4b19203bf62397f8334572f514df8825cf25fb620f247194fda1a7c8b4ab",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-plan.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-plan.png",
+      "sha256": "b34e17335ff347cf329f3ffd3c8234938319edb5680faa4841e9dd4634b4f865",
+      "baselineSha256": "0ad94df9160e00758baa8fafd6a7775fb045e029c837b35a3b766f21df4b9e90",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-rating.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-rating.png",
+      "sha256": "f9a7027815503b4259014d060d9970e330adc7a1985e2e5dff376fd21f3a4532",
+      "baselineSha256": "57a739a07bdfb3d99b8edb02102c937f1f7bb1ff516220ec285056cd90a24beb",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-recall.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-recall.png",
+      "sha256": "9407cb193f497d48267b05e9b6ade10b90d62563b0527ef0fd28b24f74c0ed42",
+      "baselineSha256": "2b6ab7dca64768a689cbd515d34c159a30fd564ce1f4353c9e2bb9638c213735",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-review-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-review-complete.png",
+      "sha256": "ec91dcce0f2cb8fbbb2d1908a8a308e1d6cf57654d2f057f9586c7454267396e",
+      "baselineSha256": "dfeee045176486bce9e84752f73b9dba352afcd09900f08ef11879e8d7b36c6a",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-weak-complete.png",
+      "sha256": "fee3f7c2686700a28e1ac01d73cec8005644747666c9327214fa801bbed27649",
+      "baselineSha256": "416ff164b77044aa52854bb58d8467134ea014132ad0a69773b6746dce38e621",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-weak-feedback.png",
+      "sha256": "12c6811d74ce70be296ff3d833cee2bc34fb5ef4b40b867896107d7dd163d1c3",
+      "baselineSha256": "43d02cb45c1c8ea3529cf469f938df26c2f92dbc204b4c15440da062cd1a3e81",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-weak-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/1920x1080-weak-question.png",
+      "sha256": "258dfda31751aeeba7eeb2ab2cb16cd5155ba6d325906bbec642ad9194746159",
+      "baselineSha256": "88bd17c2b9ad40fed758acf7cc03cf5726f48a6c05aae7dd21e8b0995de9ab1e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-graded.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-graded.png",
+      "sha256": "3dc4c1e259154534363447ae8895ac918971a1d51bd0fec9deb15cbd33275007",
+      "baselineSha256": "c92a0bfa4d9909b3226066a3c0c3d56037820a5a739fab26a98b5b2e679b0fff",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-plan.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-plan.png",
+      "sha256": "8eed92229c03fc152b7bea52d9eb4a35721e1ecf7fbfdf5ab5281cdcd384f5af",
+      "baselineSha256": "628542e5b05bb8ee7579434f1b5b46b5f00bd948c32754df3dee2c2ca83983e2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-rating.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-rating.png",
+      "sha256": "9fff8864acc85406da5fc7a737ca13f47662c64b839a4d6a8da557876e67d572",
+      "baselineSha256": "944bbbed472970892645fd1c8501d8bb8a7f760f244f8c08d016619982319f1e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-recall.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-recall.png",
+      "sha256": "381cce9e273084486888474749843a5f8ca656a11405ac8dbf7fb802f7b1b703",
+      "baselineSha256": "89ed15e34ecc4bc4faf76c6578382228f74361faada31a751b0ea7f44c9f56f3",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-review-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-review-complete.png",
+      "sha256": "22775598f554ca0b9269b54a4f4619486b1af2bdbb2cca428e249a29fd3ddf2e",
+      "baselineSha256": "afa99b6b7e61af097da12a0dee0e5ec8c85bcc790141751f4c47a1f36db03402",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-weak-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-weak-complete.png",
+      "sha256": "80cd3df5a1f6d05193de2aaf3bdba0377ae6e685e62dbb0ad3b61f7a49efda65",
+      "baselineSha256": "16fd4204c1577c676fdbb5ddb1728bd8a79c73f360ad95f487ec4b6e278e9642",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-weak-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-weak-feedback.png",
+      "sha256": "3ee5bb023993ff1f84a4a9dd584830b16dfceea7c06e1221b46e2ab488c57321",
+      "baselineSha256": "9969df5e3e6209d3544df196b0fe982f04514b63e71b86a25c0623ae3819a1fb",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-weak-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/320x844-weak-question.png",
+      "sha256": "411e402a1d3713d43699629c2f96885747aef456e882cfd519d24ac19115eed9",
+      "baselineSha256": "e5cd5d938aa2297eb2a41ca9d9f96feab90f5a5d1d99fcae67f571ccfcf73756",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-graded.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-graded.png",
+      "sha256": "f78ea0bd24bdd65c25e95adfe5e40b4101ed70afce9bb807a9e65da7def2cfdf",
+      "baselineSha256": "b2f58203d809b62ed1a912e49048f47c512fc4ec55a7814d95770bb891a97dc3",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-plan.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-plan.png",
+      "sha256": "4b2b46fb4b035cde6d155f9ba9c5caf655f91f868291831114c1df66a9485b23",
+      "baselineSha256": "cfdf72af4357c3cbc95ad8f933ff0932c1e045c9f0debba5f693e539e984a878",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-rating.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-rating.png",
+      "sha256": "b50c6d84f4a5c0f29d7d033cf95252484ff6ee925786a8642194cd3ed7969f1f",
+      "baselineSha256": "9919237a21869edca2ce3d95a124f1e0b94b384023462588c5edf28647dd684a",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-recall.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-recall.png",
+      "sha256": "c124c277c068e2fd452eecef1fea8ff4cbfbecdbcb1e06087b96121ef35d430c",
+      "baselineSha256": "cbd73c7300d9cb1ba653cf15088c675932c1ec15626b84d6fdd1d13abb747e4f",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-review-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-review-complete.png",
+      "sha256": "f2546608aa3a4d976a9695554753ed3ca32e1d1ea2f7bf12cf867dab6754231a",
+      "baselineSha256": "d3efe24954dbe4a6b8551396b0860f666b9413b259d67ce1d6309b467fbd5b99",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-weak-complete.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-weak-complete.png",
+      "sha256": "1c8f2cda737865f1e9a348c8dbe0da5080dbe987547c37353dfaf1215a602167",
+      "baselineSha256": "42a27b0fc76fc976f1a50bba7d77b1073472e2c20e4d908a187a21d0526847e1",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-weak-feedback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-weak-feedback.png",
+      "sha256": "00f32d1718b7e2b9bac951b3bd643af1957446f6213443209d62b90c0c2f23c9",
+      "baselineSha256": "1f2e170115ba246bf09e6c3aed7db3e98fd22b065f4832f12a22a7e2a48d8c80",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-weak-question.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/390x844-weak-question.png",
+      "sha256": "1ee72db838f91a1f21bb5dcf28fa71ff2276cb9b8f3da702b1a9733b13302195",
+      "baselineSha256": "3d4f2af091589c69bd6b6cb32f6bd90ace968fdf3b2d096fec65504887b269c1",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase04/screenshots/offline-review-restored.png",
+      "currentCopy": "docs/phase072-dark/regression/phase04/screenshots/offline-review-restored.png",
+      "sha256": "72b2966e27994b7844b78d0dbcf91130f4c10224c9a2c4fd28c8921ca4b4c671",
+      "baselineSha256": "6d32ab4c3de64078284eb27aa81e408b81c0ac4ccb8777826ea8ba0a124a346d",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-gern.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/1366-gern.png",
+      "sha256": "ba0c1f3d33f3f716f86859df3c404351ba2dff2be1fadf2fc92c28aa4d4b0920",
+      "baselineSha256": "6323d54523b2f16b8eafe579c71142f68c569d9bf1381927eb1d353cee125d58",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-greetings.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/1366-greetings.png",
+      "sha256": "182d89f1c73372c61f8dbdeaa3279b841a767317dd1dfb2f7a4619b76f028cf2",
+      "baselineSha256": "7c2b7e2ad8f728b89c17deaf1cd8200bc494bc92280b0766a9c052375e6e008e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-milk-pending.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/1366-milk-pending.png",
+      "sha256": "ae010304b5e1bcd4502ec157777dbc1e94748c0cbd8e49d0656075f9e50a3432",
+      "baselineSha256": "7ffe78e7ed14da7711d2a0c6169df64a1b9aa3a91d7eec1643afa5308a2b1a6c",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-sein.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/1366-sein.png",
+      "sha256": "dcd97ace0b252785e90ae937022819e0bde9c5fae8487a797abbf01d3c2d2c27",
+      "baselineSha256": "d5188423458eb9dc1f52fb49ca579fc62d47eeeced61a143aee4d69829e5b09e",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-gern.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/320-gern.png",
+      "sha256": "0b3f3a5054e03da00f41bf7d245777f67ad983b0459dc0c623f61219786778cc",
+      "baselineSha256": "0ee90124bd13a0d18c8e31e3b999a8e5338e56c12cfa04247206fc190a6de40b",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-greetings.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/320-greetings.png",
+      "sha256": "ccaf34709681d48c901e56d7d59ae72bbc2ba509f1ab644f32a259ca2c102cd5",
+      "baselineSha256": "565ad4fbb896dc8768a7d05fd2d3c9268767e2c70b9cb8b9a0c144f0bff9ac20",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-milk-pending.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/320-milk-pending.png",
+      "sha256": "bf9906944efcfa571538c6708708f1537fc98bf05dbf4b05743d8522588a3781",
+      "baselineSha256": "4b63dea0b6b4c285695894c195be6f0c9d992e38fd00f1aec81d55ead198d60a",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-sein.png",
+      "currentCopy": "docs/phase072-dark/regression/phase05/screenshots/320-sein.png",
+      "sha256": "5f128a36002e4b147db1685137462b62b579b17590bda08ac2f90b4dc8b9e9e5",
+      "baselineSha256": "71c75d9b281d7a40bfe78588c1d1845b125d50e2387823e168300e877686e865",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "sha256": "131e9491a74a5e226cf065dfc77efd026b2a2daffa35d50f91895a3c51b9b15c",
+      "baselineSha256": "f6f0e9e366f596be58200e397fade64e60a24891982d02674d3163faaefd8f69",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "sha256": "b8bae8c108355af3577c9562b9b721ab524963d00f92fada920ee9cfaa07de67",
+      "baselineSha256": "4463708945b807c2e3666cfb1d730ca454f99dc9fb2019588e7f635e688b29b2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/320-restore-preview.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/320-restore-preview.png",
+      "sha256": "846d536a538610eac87f5c4166a2f371b7533082653862255efe1beec158e803",
+      "baselineSha256": "c67b138f6f7e553c502ba1dff9de2464cf554b967c7843c063f95313e9779ce0",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/390-restore-preview.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/390-restore-preview.png",
+      "sha256": "59128ca7345a31c00939f5e293a26e509f6a3c03ebb89efa8a634fe6777f1d08",
+      "baselineSha256": "f22d8a8d6ddcce2f0887609c44b120baac7f937669bc9011dab888284ed97cf1",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/offline-restored-records.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/offline-restored-records.png",
+      "sha256": "2cde99a1b97d5722a67d25d4b16291098cf58f92250c6dd700f896a3d8fe344c",
+      "baselineSha256": "e37e58354b8a53e3b0fc9c49126ff525cfae9c49a27675b50574cc73b71272b4",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/restore-failure-rollback.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/restore-failure-rollback.png",
+      "sha256": "e7a82d9aed827c0ccde9803ba7ecaead278cc4a255ac9942b0046e5af35df2c0",
+      "baselineSha256": "0c59a98b58cb26d7536a6fcccb9237791c7e36880d8e342f575016ff96e33575",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/updated-records.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/screenshots/updated-records.png",
+      "sha256": "bd8e0c796014a17797b7c45b3194df979c3b16a87d22c2a7c44b1ecbc11b7eae",
+      "baselineSha256": "3ed9cc9533ae39163bf271dc590819727c7db92869a03d8caf4fc053aa081af4",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/tts-fix/screenshots/1366-wasser.png",
+      "sha256": "9285202c2c87d5861f7d4a9e3b47c7a9f4e2244bceb2be660b671bc825eeac72",
+      "baselineSha256": "40ba17fb61f71abd8ae31b234a512790b6d83a842a2c388f2eeaa4d0f117fc02",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/tts-fix/screenshots/320-wasser.png",
+      "sha256": "ba0b5a6478eabcfbad14826e48b71812d40da671c21bf2e7b5c3e1da439d4a4b",
+      "baselineSha256": "2e40e3c58627ae4909206031589b63c7222c72d3750085cff2344d76bddf4272",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "currentCopy": "docs/phase072-dark/regression/phase06/tts-fix/screenshots/390-wasser.png",
+      "sha256": "35b6d1121c547b52889cebf0957c41c12e46fa477ee3cb92fe058ab538d37132",
+      "baselineSha256": "d13682f1e389c3702dc2fef996d7c0edef4951f2f925b848be785c17781fe48a",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase072-flip3d/screenshots/320-grammar.png",
+      "currentCopy": "docs/phase072-dark/regression/phase072-flip3d/screenshots/320-grammar.png",
+      "sha256": "a96f7250db9987637d6d2d2c178f050a7d83cc550ae47f4d7809c28387fc1eec",
+      "baselineSha256": "a592481e6ade4d9a7da1952a9bffda172ae00d2bbbc432bd3c835670558f8493",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase072-flip3d/screenshots/390-grammar.png",
+      "currentCopy": "docs/phase072-dark/regression/phase072-flip3d/screenshots/390-grammar.png",
+      "sha256": "7a24e24a8ee21f54afb1437d52dea7ba035f864658c3277e1bea8c1778d5cfa5",
+      "baselineSha256": "1596ad7ad3253c8328f041cc7cca323a581afbebde503bfc0ae1632acaf7aa40",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "currentCopy": "docs/phase072-dark/regression/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "sha256": "a0a3930142fa6117b76b5e64d68a40c295f170ea12100ccbc5522dc30dd8dc81",
+      "baselineSha256": "c39365718d9ec598779e17e9b3d00f47f9f802380438e88f483b29b455b2018c",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase072/after/1366-speech-preparing.png",
+      "currentCopy": "docs/phase072-dark/regression/phase072/after/1366-speech-preparing.png",
+      "sha256": "577ae5efda9fd5ba90b2a3a9aba15ac61d2d9b99042cce638262e449308a15b8",
+      "baselineSha256": "2affdd501566340e7517887ca886de974173f82a8e43457bdfb83348c18da238",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase072/after/320-speech-preparing.png",
+      "currentCopy": "docs/phase072-dark/regression/phase072/after/320-speech-preparing.png",
+      "sha256": "cbd4f3b58497f0adf9d435710f66999d3d94200214f58dc9b44bb472aa588d07",
+      "baselineSha256": "bbe0fae6180407ec3b5507dcf8dac60066bdc5477c231b0a06a49a28bc7873f2",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase072/after/390-speech-preparing.png",
+      "currentCopy": "docs/phase072-dark/regression/phase072/after/390-speech-preparing.png",
+      "sha256": "e753ff731311c97993f6c6e9e70b93195a29700ea80b03f708ac9925154b6100",
+      "baselineSha256": "fcd004b48e7368c5b94345564f8c08e3e6cec56e6fc64a1136454a68bc94f882",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "currentCopy": "docs/phase072-dark/regression/ui-optimization/after/1366x500-font100-home.png",
+      "sha256": "9c580a0881c6792b6348d63d290613710130896ee73a61a6516e81938310b754",
+      "baselineSha256": "42ec2b9d7c9746df8fcf3456dc47e55f4f4276eeba3e94f204f439f713dcd544",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "currentCopy": "docs/phase072-dark/regression/ui-optimization/after/1366x500-font100-records.png",
+      "sha256": "7a63a4486a3d916be5cc74bdf7a8a49445a9cde3214f7db0a4c756d047bb5a34",
+      "baselineSha256": "a8e5d37a3657770d2f0b9ac45721b66e230e112df3b8f619d407c4e01b25a179",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "currentCopy": "docs/phase072-dark/regression/ui-optimization/after/1366x768-font150-home.png",
+      "sha256": "9ee0d0758f8e1658ae655bfa735ac46fb37bebe55990ad925fc97c4cd826150d",
+      "baselineSha256": "70c9ca8c8667fd10ac622847371934c8d63b5d1a4c6052f14d3a8a49aaec94eb",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "currentCopy": "docs/phase072-dark/regression/ui-optimization/after/1366x768-font150-records.png",
+      "sha256": "069c2c10942a019ba01e73b9dc98812b4229e0dec80c194af8550b97c68b88e5",
+      "baselineSha256": "66b76ba57e92d74475bec07f71bb931274ba59129500ac00a6efbea33e2ff792",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/683x384-font100-home.png",
+      "currentCopy": "docs/phase072-dark/regression/ui-optimization/after/683x384-font100-home.png",
+      "sha256": "0c990ecd13018e77652a3f0230739a216c6625bd7ca89bce3c19721fb2388f05",
+      "baselineSha256": "d4e6c7726141fe38f91b336f6a1fd86a9372f370f0468ad40179d5c4ba2bce15",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/ui-optimization/after/683x384-font100-records.png",
+      "currentCopy": "docs/phase072-dark/regression/ui-optimization/after/683x384-font100-records.png",
+      "sha256": "da794fc559776da54cca89fb4d32b0f7259295135e6359b4ec7fa1c99cbe85dc",
+      "baselineSha256": "f159162cd2465cab6bb6e620458e214063cc2a8b58e23b66a5742ada08fcc8f9",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-family.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/1366x768-family.png",
+      "sha256": "15d7cca2f5c7f69932ad3e1073c0fe23120d1aaa24877975a7ff008a75fc176d",
+      "method": "move new current output"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-family.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/320x844-family.png",
+      "sha256": "9653d209accd7344e5305ba006bef1a19cf3dd2d6d18fa572fa9b5db50531986",
+      "method": "move new current output"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-family.png",
+      "currentCopy": "docs/phase072-dark/regression/phase02/screenshots/390x844-family.png",
+      "sha256": "bb18cc2766e9c4c7c05699d6d618497320c3c896f82378614747c6ff4345331b",
+      "method": "move new current output"
+    }
+  ]
+}
