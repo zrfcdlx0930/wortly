@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "phase073",
+  "capturedAt": "2026-10-23T12:26:20.093Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天官方read_thread本轮用户与助手可见文字；非完整导出",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "6ca0df6476c7e3a5127da13df7051c0f5ec5587fac6635c183ed33d455108e05",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a168b1-48f4-73a1-b5e5-b7c0f2008be9",
+      "sourceTurnStartedAt": null,
+      "text": "开始 Wortly 阶段07.3：跨设备测试与PWA安装分发准备。\n\n已确认：\n\n- 阶段07.2人工验收通过。\n- 浅色、深色、跟随系统切换及主题持久化正常。\n- 深色3D卡片正常。\n- 正式入口和比赛演示入口隔离正常。\n- 80词仍全部为draft，语言与授权审核尚未完成。\n\n本阶段目标：准备一个可供两位朋友在各自电脑上体验的Wortly测试版本，并验证PWA安装、离线与更新能力。\n\n请完成以下工作：\n\n1. 检查生产构建、PWA Manifest、Service Worker、图标、应用名称、缓存策略及更新机制，修复真实问题。\n2. 检查Windows Chrome和Edge的PWA安装兼容性，并整理浏览器安装、卸载、更新的简明操作说明。\n3. 为朋友测试准备清楚标识的演示入口，使其能够体验完整学习、测验、FSRS评分和3D卡片流程。演示数据必须与正式数据隔离。\n4. 不要把80个draft词条擅自发布到正式词库，也不要伪造词条审核状态。\n5. 准备可部署到HTTPS静态托管平台的生产版本，检查刷新、直接访问路由、资源路径及离线回退是否正常。\n6. 提供一个尽量简单的测试反馈模板，方便两位朋友报告浏览器、操作问题、视觉体验和改进建议。\n7. 运行必要的自动化测试，记录真实测试结果、失败和修复过程，按现有比赛规范分模块提交Git。\n8. 不修改核心学习逻辑、FSRS、数据库结构或正式与演示数据隔离方式。\n\n重要限制：\n\n- 本轮先完成部署准备与本地验证。\n- 不要未经我确认就公开部署网站、推送远程仓库或公开源代码。\n- 如果需要选择部署平台、登录账户或授权操作，请明确告诉我，由我确认。\n- 不要自动进入下一阶段。\n\n最终请简洁报告：\n\n- 是否已具备分享给朋友的条件；\n- 推荐的部署方式；\n- PWA安装与更新测试结果；\n- 需要我执行的操作；\n- 自动化测试结果及Git提交记录。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_05a96e086720917d016adb503bd69081919ac584413788e580",
+      "sourceTurnStartedAt": null,
+      "text": "我会沿用现有 Windows 环境，先检查生产构建、PWA配置、浏览器工具和归档状态，再准备朋友测试入口与安装说明。本轮只做本地验证和部署准备，不公开部署或推送。\n",
+      "textRedacted": false
+    }
+  ]
+}

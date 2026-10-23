@@ -1712,6 +1712,26 @@ select {
   font-size: 0.8125rem;
   color: var(--color-brand-deep);
 }
+.competition-guide {
+  display: grid;
+  gap: 1rem;
+  margin-block: 1.25rem;
+}
+.competition-guide .offline-info {
+  margin: 0;
+}
+.competition-guide ol {
+  padding-left: 1.4rem;
+}
+.competition-guide li + li {
+  margin-top: 0.5rem;
+}
+@media (min-width: 960px) {
+  .competition-guide {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
+  }
+}
 .legacy-demo-link {
   font-size: 0.75rem;
   color: var(--color-muted);

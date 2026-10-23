@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：07.2；当前归档任务：phase072-dark。
+当前阶段：07.3；当前归档任务：phase073。
 
-索引覆盖的内容提交：36b8cfdeb13c2065c1e6074bd16bda8f2b9941a3。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：edb45cfd5b273d1f4e49a04ee0d13c596589406a。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -36,6 +36,7 @@
 - **UI视觉与交互体验统一优化**： [Prompt](prompt-history/phase072-ui-polish/original-prompt.txt) · [工作摘要](prompt-history/phase072-ui-polish/work-summary.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-05-00-459Z.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-22-10-996Z.md) · 待手动导出
 - **德语词卡3D翻转交互**： [Prompt](prompt-history/phase072-flip3d/original-prompt.txt) · [工作摘要](prompt-history/phase072-flip3d/work-summary.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-22T12-02-31-305Z.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-23T02-07-13-364Z.md) · 待手动导出
 - **深色模式与正式产品界面收尾**： [Prompt](prompt-history/phase072-dark/original-prompt.txt) · [工作摘要](prompt-history/phase072-dark/work-summary.md) · [可见消息](prompt-history/phase072-dark/visible-messages-2026-10-23T02-51-34-259Z.md) · [可见消息](prompt-history/phase072-dark/visible-messages-2026-10-23T11-53-51-030Z.md) · 待手动导出
+- **跨设备测试与PWA安装分发准备**： [Prompt](prompt-history/phase073/original-prompt.txt) · [工作摘要](prompt-history/phase073/work-summary.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-23T12-26-20-093Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -258,6 +259,9 @@
 - [lint](test-results/2026-10-23T11-51-59-586Z-lint.json)：退出码 0，2026-10-23T11:51:59.586Z，8697ms；[原始输出](test-results/2026-10-23T11-51-59-586Z-lint.log)
 - [format](test-results/2026-10-23T11-55-03-960Z-format.json)：退出码 0，2026-10-23T11:55:03.960Z，11063ms；[原始输出](test-results/2026-10-23T11-55-03-960Z-format.log)
 - [lint](test-results/2026-10-23T11-55-41-122Z-lint.json)：退出码 0，2026-10-23T11:55:41.122Z，8772ms；[原始输出](test-results/2026-10-23T11-55-41-122Z-lint.log)
+- [unit](test-results/2026-10-23T12-32-25-161Z-unit.json)：退出码 0，2026-10-23T12:32:25.161Z，38179ms；[原始输出](test-results/2026-10-23T12-32-25-161Z-unit.log)
+- [typecheck](test-results/2026-10-23T12-36-56-325Z-typecheck.json)：退出码 0，2026-10-23T12:36:56.325Z，10829ms；[原始输出](test-results/2026-10-23T12-36-56-325Z-typecheck.log)
+- [lint](test-results/2026-10-23T12-39-51-336Z-lint.json)：退出码 0，2026-10-23T12:39:51.336Z，12260ms；[原始输出](test-results/2026-10-23T12-39-51-336Z-lint.log)
 
 ## 快速入口
 

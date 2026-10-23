@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "07.2",
-  "currentStage": "phase072-dark",
+  "currentPhase": "07.3",
+  "currentStage": "phase073",
   "stages": [
     {
       "id": "foundation",
@@ -774,6 +774,55 @@
         "docs/phase072-dark/regression-preservation.json",
         "docs/competition/test-results/2026-10-23T11-55-03-960Z-format.json",
         "docs/competition/test-results/2026-10-23T11-55-41-122Z-lint.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase073",
+      "phase": "07.3",
+      "title": "跨设备测试与PWA安装分发准备",
+      "module": "PWA分发与朋友测试",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/pages/CompetitionPage.tsx",
+        "src/styles/app.css",
+        "src/components/PwaNotice.tsx",
+        "src/components/PwaNotice.test.tsx",
+        "src/features/pwa/",
+        "src/app/App.tsx",
+        "vite.config.ts",
+        "public/_headers",
+        "public/test-guide.txt",
+        "scripts/prepare-distribution.mjs",
+        "scripts/prepare-distribution.test.mjs",
+        "tests/distribution.test.mjs",
+        "e2e/distribution.spec.ts",
+        "playwright.distribution.config.ts",
+        "package.json",
+        "docs/phase073/",
+        "docs/competition/",
+        "README.md",
+        "PRODUCT.md",
+        "src/main.tsx",
+        "src/components/InstallInfo.tsx",
+        "src/components/InstallInfo.test.tsx",
+        "scripts/competition-evidence.mjs",
+        "eslint.config.js",
+        "playwright.config.ts",
+        "tsconfig.node.json",
+        "e2e/pwa-native.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase073/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-23T12-32-25-161Z-unit.json",
+        "docs/competition/test-results/2026-10-23T12-36-56-325Z-typecheck.json",
+        "docs/competition/test-results/2026-10-23T12-39-51-336Z-lint.json",
+        "docs/phase073/decisions.md",
+        "docs/phase073/human-feedback.md",
+        "docs/phase073/distribution-guide.md"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
