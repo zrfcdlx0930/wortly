@@ -16,6 +16,7 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(
     page
       .getByRole('article', { name: '候选词卡：Apfel' })
+      .getByRole('group', { name: '词卡正面' })
       .getByText('draft · 待正式确认', { exact: true }),
   ).toBeVisible()
   const flip = page.getByRole('button', { name: '翻卡查看释义' })

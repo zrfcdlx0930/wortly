@@ -1,0 +1,90 @@
+{
+  "verifiedAt": "2026-10-23T02:09:07.415Z",
+  "baseline": "4009865",
+  "guardedDirectoriesAndFiles": [
+    "src/domain",
+    "src/storage",
+    "src/content",
+    "src/features/learning",
+    "src/features/review",
+    "src/app",
+    "package.json",
+    "package-lock.json",
+    "src/styles/app.css"
+  ],
+  "guardedDiff": [],
+  "sources": [
+    {
+      "file": "e2e/experience.spec.ts",
+      "report": "docs/competition/test-results/2026-10-22T12-21-15-159Z-e2e.json",
+      "currentSha256": "7fdbb1ab0b2bb28b85d0768d7152e09ba778fbc5440cd2429844b01185bbb00b",
+      "testedSha256": "7fdbb1ab0b2bb28b85d0768d7152e09ba778fbc5440cd2429844b01185bbb00b",
+      "matches": true
+    },
+    {
+      "file": "e2e/lexicon.spec.ts",
+      "report": "docs/competition/test-results/2026-10-22T12-21-15-159Z-e2e.json",
+      "currentSha256": "9cceaba2c14c8caeec6d3dedb1487f3845be5e95f8c3c62d8e4e02517fc92e37",
+      "testedSha256": "9cceaba2c14c8caeec6d3dedb1487f3845be5e95f8c3c62d8e4e02517fc92e37",
+      "matches": true
+    },
+    {
+      "file": "src/components/FlipCardSurface.test.tsx",
+      "report": "docs/competition/test-results/2026-10-22T12-03-53-995Z-unit.json",
+      "currentSha256": "261ddb29a940cf1ac8b6d1f0de511ca9cdcf839afe7fa7ecb0d621dfe02b5a22",
+      "testedSha256": "261ddb29a940cf1ac8b6d1f0de511ca9cdcf839afe7fa7ecb0d621dfe02b5a22",
+      "matches": true
+    },
+    {
+      "file": "src/components/FlipCardSurface.tsx",
+      "report": "docs/competition/test-results/2026-10-22T12-15-58-585Z-build.json",
+      "currentSha256": "3393fca214e221afb3203a8dd990e6bf1505cd23596667585505934088fa2f6a",
+      "testedSha256": "3393fca214e221afb3203a8dd990e6bf1505cd23596667585505934088fa2f6a",
+      "matches": true
+    },
+    {
+      "file": "src/features/lexicon/WordCard.test.tsx",
+      "report": "docs/competition/test-results/2026-10-22T12-03-53-995Z-unit.json",
+      "currentSha256": "cb74e16d74e9d0abefb5bc27006ba4a9147e33d497a00b280cf1485336b674fa",
+      "testedSha256": "cb74e16d74e9d0abefb5bc27006ba4a9147e33d497a00b280cf1485336b674fa",
+      "matches": true
+    },
+    {
+      "file": "src/features/lexicon/WordCard.tsx",
+      "report": "docs/competition/test-results/2026-10-22T12-15-58-585Z-build.json",
+      "currentSha256": "f2a215ccec3a575be267a3f52f806852adfa53bca005d02a1c5bd9c4a9292a50",
+      "testedSha256": "f2a215ccec3a575be267a3f52f806852adfa53bca005d02a1c5bd9c4a9292a50",
+      "matches": true
+    },
+    {
+      "file": "src/styles/flip-card.css",
+      "report": "docs/competition/test-results/2026-10-22T12-15-58-585Z-build.json",
+      "currentSha256": "b0686090ecdd59ff24c64647306228f59591fbff61f38f3d21ec2f06fdaedd30",
+      "testedSha256": "b0686090ecdd59ff24c64647306228f59591fbff61f38f3d21ec2f06fdaedd30",
+      "matches": true
+    },
+    {
+      "file": "e2e/flip-card.spec.ts",
+      "report": "docs/competition/test-results/2026-10-22T12-21-15-159Z-e2e.json",
+      "currentSha256": "3e6fc9aee0de7b219bac36ff3b688fa272f219d0b33d2bc4c71606d2def47d12",
+      "testedSha256": "3e6fc9aee0de7b219bac36ff3b688fa272f219d0b33d2bc4c71606d2def47d12",
+      "matches": true
+    }
+  ],
+  "originalMessageSha256": "10f37e9959604dc1be641417911e3a404e9d4c8383f1c0980b126fa01f5e0388",
+  "originalMessageMatchesOfficialSnapshot": true,
+  "publicPromptIsRedacted": true,
+  "referenceSha256": "b0b108077141b9bef8cb5ec19169bbf870eb6e7e6262e575889264e037632197",
+  "words": 80,
+  "statuses": { "draft": 80, "reviewed": 0, "published": 0 },
+  "realApprovals": 0,
+  "reports": {
+    "typecheck": "docs/competition/test-results/2026-10-23T02-05-26-653Z-typecheck.json",
+    "lint": "docs/competition/test-results/2026-10-23T02-03-53-454Z-lint.json",
+    "unit": "docs/competition/test-results/2026-10-22T12-03-53-995Z-unit.json",
+    "build": "docs/competition/test-results/2026-10-22T12-15-58-585Z-build.json",
+    "e2e": "docs/competition/test-results/2026-10-22T12-21-15-159Z-e2e.json",
+    "format": "docs/competition/test-results/2026-10-23T02-07-55-552Z-format.json"
+  },
+  "completeOriginalConversation": false
+}

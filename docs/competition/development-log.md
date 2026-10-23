@@ -144,7 +144,7 @@
 - [实际工作摘要](prompt-history/phase072-flip3d/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-flip3d/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：d7f9ab1。
 
 ## 本地归档事件
 
@@ -418,3 +418,12 @@
 - 2026-10-22T12:06:31.758Z · test_recorded · phase072-flip3d
 - 2026-10-22T12:08:35.802Z · test_recorded · phase072-flip3d
 - 2026-10-22T12:10:26.059Z · test_recorded · phase072-flip3d
+- 2026-10-22T12:13:40.190Z · git_commit · phase072-flip3d · d7f9ab13f593f84da550e35f67ae55f2546843d5
+- 2026-10-22T12:16:18.173Z · test_recorded · phase072-flip3d
+- 2026-10-22T12:19:45.496Z · test_recorded · phase072-flip3d
+- 2026-10-22T12:23:31.566Z · test_recorded · phase072-flip3d
+- 2026-10-23T02:04:08.180Z · test_recorded · phase072-flip3d
+- 2026-10-23T02:05:40.394Z · test_recorded · phase072-flip3d
+- 2026-10-23T02:06:16.535Z · followup_captured · phase072-flip3d
+- 2026-10-23T02:07:13.373Z · visible_messages_captured · phase072-flip3d
+- 2026-10-23T02:08:11.903Z · test_recorded · phase072-flip3d

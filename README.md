@@ -6,6 +6,8 @@
 
 ## 环境与启动
 
+共享德语词卡现支持3D翻转、轻微鼠标倾斜和光泽；打开`/#/words/wl-0001`直接预览，`/#/learn/demo`查看隔离学习中的效果。系统减少动效时直接切换。[使用方法、截图与测试](docs/phase072-flip3d/report.md)。本轮没有新增依赖，也不发布任何draft词条。
+
 本项目要求 Node.js 24 或以上，配套 npm；本轮实际验证 24.20.0。词库命令行直接复用 TypeScript Schema，依靠 Node 内置类型剥离；旧版 Node 不在本阶段支持范围。当前在 Windows 原生环境开发与验证，不需要 WSL。
 
 在 PowerShell 中进入项目目录：

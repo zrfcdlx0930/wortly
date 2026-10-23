@@ -221,9 +221,13 @@ test('短时反馈、按下状态、键盘焦点及减少动效', async ({ page 
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   const back = page.locator('.card-back')
   await expect(back).toBeVisible()
-  expect(
-    await back.evaluate((e) => getComputedStyle(e).animationDuration),
-  ).toBe('0.22s')
+  expect(await back.evaluate((e) => getComputedStyle(e).animationName)).toBe(
+    'none',
+  )
+  await expect(page.locator('.flip3d-rotor')).toHaveCSS(
+    'transform-style',
+    'preserve-3d',
+  )
   await page.getByRole('button', { name: '开始基础测验' }).click()
   const choice = page.locator('[data-choice-key]').first()
   await choice.waitFor()

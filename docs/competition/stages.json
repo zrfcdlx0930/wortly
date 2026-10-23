@@ -701,13 +701,26 @@
         "README.md"
       ],
       "prompts": [
-        "docs/competition/prompt-history/phase072-flip3d/original-prompt.txt"
+        "docs/competition/prompt-history/phase072-flip3d/original-prompt.txt",
+        "docs/competition/prompt-history/phase072-flip3d/follow-up-2026-10-23T02-06-16-523Z.txt"
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-10-22T12-03-53-995Z-unit.json",
         "docs/competition/test-results/2026-10-22T12-06-18-077Z-lint.json",
         "docs/competition/test-results/2026-10-22T12-08-23-049Z-typecheck.json",
-        "docs/competition/test-results/2026-10-22T12-10-15-890Z-typecheck.json"
+        "docs/competition/test-results/2026-10-22T12-10-15-890Z-typecheck.json",
+        "docs/competition/test-results/2026-10-22T12-15-58-585Z-build.json",
+        "docs/competition/test-results/2026-10-22T12-17-30-148Z-e2e.json",
+        "docs/competition/test-results/2026-10-22T12-21-15-159Z-e2e.json",
+        "docs/competition/test-results/2026-10-23T02-03-53-454Z-lint.json",
+        "docs/competition/test-results/2026-10-23T02-05-26-653Z-typecheck.json",
+        "docs/phase072-flip3d/report.md",
+        "docs/phase072-flip3d/decisions.md",
+        "docs/phase072-flip3d/scope-verification.json",
+        "docs/phase072-flip3d/test-results.md",
+        "docs/phase072-flip3d/reference-integrity.json",
+        "docs/phase072-flip3d/regression-preservation.json",
+        "docs/competition/test-results/2026-10-23T02-07-55-552Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

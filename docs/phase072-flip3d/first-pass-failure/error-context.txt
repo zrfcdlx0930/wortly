@@ -1,0 +1,204 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: lexicon.spec.ts >> 真实主题筛选、词性信息与浏览统计隔离
+- Location: e2e\lexicon.spec.ts:4:1
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByRole('article', { name: '候选词卡：Apfel' }).getByText('draft · 待正式确认', { exact: true })
+Expected: visible
+Error: strict mode violation: getByRole('article', { name: '候选词卡：Apfel' }).getByText('draft · 待正式确认', { exact: true }) resolved to 2 elements:
+    1) <span class="draft-badge">draft · 待正式确认</span> aka getByRole('group', { name: '词卡正面' }).getByText('draft · 待正式确认')
+    2) <span class="draft-badge">draft · 待正式确认</span> aka getByLabel('词卡背面').getByText('draft · 待正式确认')
+
+Call log:
+  - Expect "toBeVisible" getByRole('article', { name: '候选词卡：Apfel' }).getByText('draft · 待正式确认', { exact: true }) with timeout 5000ms
+  - waiting for getByRole('article', { name: '候选词卡：Apfel' }).getByText('draft · 待正式确认', { exact: true })
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - link "跳到主要内容" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=e4]:
+    - link "Wortly 学习首页" [ref=e5] [cursor=pointer]:
+      - /url: "#/"
+      - generic [ref=e6]: Wortly.
+    - generic [ref=e7]:
+      - generic [ref=e8]: 德语 A1
+      - link "设置" [ref=e9] [cursor=pointer]:
+        - /url: "#/settings"
+  - main [active] [ref=e12]:
+    - complementary "应用缓存提示" [ref=e13]:
+      - status [ref=e14]: 页面已缓存，现在可以离线打开。
+      - button "知道了" [ref=e16] [cursor=pointer]
+    - generic [ref=e17]:
+      - link "返回吃点什么" [ref=e18] [cursor=pointer]:
+        - /url: "#/library/food"
+      - generic [ref=e22]:
+        - heading "候选词卡" [level=1] [ref=e23]
+        - paragraph [ref=e24]: 吃点什么 · 浏览位置 1 / 10
+      - paragraph [ref=e25]:
+        - generic [ref=e26]: 内容预览模式
+        - text: 未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。
+      - generic [ref=e27]:
+        - article "候选词卡：Apfel" [ref=e28]:
+          - group "词卡正面" [ref=e31]:
+            - generic [ref=e32]:
+              - generic [ref=e33]: 名词 · A1候选
+              - generic [ref=e34]: draft · 待正式确认
+            - generic [ref=e35]:
+              - generic [ref=e36]: der
+              - generic [ref=e37]:
+                - heading "Apfel" [level=2] [ref=e38]
+                - button "朗读德语：der Apfel" [ref=e40] [cursor=pointer]:
+                  - generic [ref=e43]: 朗读
+            - generic [ref=e45]:
+              - paragraph [ref=e46]: 先认识词形，再展开候选内容。
+              - generic [ref=e47]: 这是内容预览，不计入学习记录。
+          - button "翻卡查看释义" [ref=e48] [cursor=pointer]
+          - group [ref=e51]:
+            - generic "来源与审核说明" [ref=e52] [cursor=pointer]
+        - navigation "候选词浏览" [ref=e53]:
+          - button "上一个词" [disabled] [ref=e54]
+          - link "下一个词" [ref=e55] [cursor=pointer]:
+            - /url: "#/words/wl-0004?theme=food"
+```
+
+# Test source
+
+```ts
+  1   | import { expect, test } from '@playwright/test'
+  2   | import AxeBuilder from '@axe-core/playwright'
+  3   | 
+  4   | test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) => {
+  5   |   await page.goto('/#/library')
+  6   |   await page.getByRole('link', { name: '浏览吃点什么主题' }).click()
+  7   |   await expect(
+  8   |     page
+  9   |       .getByRole('navigation', { name: '主导航' })
+  10  |       .getByRole('link', { name: '主题词库' }),
+  11  |   ).toHaveAttribute('aria-current', 'page')
+  12  |   await expect(page.locator('.entry-list li')).toHaveCount(10)
+  13  |   await page.getByRole('link', { name: /der Apfel/ }).click()
+  14  |   await expect(page).toHaveURL(/#\/words\/wl-0001\?theme=food$/)
+  15  |   await expect(page.getByText('内容预览模式', { exact: true })).toBeVisible()
+  16  |   await expect(
+  17  |     page
+  18  |       .getByRole('article', { name: '候选词卡：Apfel' })
+  19  |       .getByText('draft · 待正式确认', { exact: true }),
+> 20  |   ).toBeVisible()
+      |     ^ Error: expect(locator).toBeVisible() failed
+  21  |   const flip = page.getByRole('button', { name: '翻卡查看释义' })
+  22  |   await flip.focus()
+  23  |   await page.keyboard.press('Enter')
+  24  |   await expect(page.getByText('die Äpfel')).toBeVisible()
+  25  |   await expect(page.getByText('苹果在桌子上。', { exact: true })).toBeVisible()
+  26  |   const grammar = page.getByText('看看基础语法')
+  27  |   await grammar.focus()
+  28  |   await page.keyboard.press('Space')
+  29  |   await expect(page.locator('.grammar')).toHaveAttribute('open', '')
+  30  |   await page.keyboard.press('Space')
+  31  |   await expect(page.locator('.grammar')).not.toHaveAttribute('open', '')
+  32  |   await page.getByRole('link', { name: '下一个词', exact: true }).click()
+  33  |   await expect(page.getByRole('heading', { name: 'Wasser' })).toBeVisible()
+  34  |   await expect(
+  35  |     page.getByRole('link', { name: '下一个词', exact: true }),
+  36  |   ).toBeVisible()
+  37  |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  38  |   await expect(page.getByText('日常表示『水』时通常不用复数')).toBeVisible()
+  39  |   await expect(page.locator('.field-candidate')).not.toBeVisible()
+  40  |   const pluralDetails = page.getByText('复数候选与待核说明')
+  41  |   await pluralDetails.focus()
+  42  |   await page.keyboard.press('Space')
+  43  |   await expect(page.getByText('待核实', { exact: true })).toBeVisible()
+  44  |   await expect(page.locator('.field-candidate')).toContainText(
+  45  |     'Wässer（特定义项/专业语境）',
+  46  |   )
+  47  |   await page.keyboard.press('Space')
+  48  |   await expect(page.locator('.field-candidate')).not.toBeVisible()
+  49  |   await page.getByRole('link', { name: '上一个词', exact: true }).click()
+  50  |   await expect(page.getByRole('button', { name: '翻卡查看释义' })).toBeVisible()
+  51  | 
+  52  |   await page.goto('/#/words/wl-0005')
+  53  |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  54  |   await page.getByText('看看基础语法').click()
+  55  |   await expect(page.locator('.conjugation-grid dd')).toHaveText([
+  56  |     'lerne',
+  57  |     'lernst',
+  58  |     'lernt',
+  59  |     'lernen',
+  60  |     'lernt',
+  61  |     'lernen',
+  62  |   ])
+  63  |   await expect(page.getByText('复数', { exact: true })).toHaveCount(0)
+  64  |   await page.goto('/#/words/wl-0010')
+  65  |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  66  |   await expect(page.locator('.word-facts')).toContainText(
+  67  |     '第三格（Dativ） / 第四格（Akkusativ）',
+  68  |   )
+  69  |   await expect(page.getByText('我把书放进包里。')).toBeVisible()
+  70  |   await page.goto('/#/words/unknown')
+  71  |   await expect(
+  72  |     page.getByRole('heading', { name: '没有找到这个词条' }),
+  73  |   ).toBeVisible()
+  74  |   await page.goto('/#/library/unknown')
+  75  |   await expect(
+  76  |     page.getByRole('heading', { name: '没有这个主题' }),
+  77  |   ).toBeVisible()
+  78  | 
+  79  |   await page.goto('/#/records')
+  80  |   await page.reload()
+  81  |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  82  |   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
+  83  |   await page.goto('/')
+  84  |   await expect(page.locator('.daily-count strong')).toHaveText('0')
+  85  |   await expect(page.locator('.review-card strong')).toHaveText('0')
+  86  |   await expect(page.locator('.streak-title strong')).toHaveText('0')
+  87  | })
+  88  | 
+  89  | for (const [width, height] of [
+  90  |   [1366, 768],
+  91  |   [320, 844],
+  92  |   [390, 844],
+  93  | ] as const) {
+  94  |   test(`${width}x${height} 候选预览截图、键盘名称与可访问性`, async ({
+  95  |     page,
+  96  |   }) => {
+  97  |     test.setTimeout(90000)
+  98  |     await page.setViewportSize({ width, height })
+  99  |     await page.emulateMedia({ reducedMotion: 'reduce' })
+  100 |     const states = [
+  101 |       { route: '/library', name: 'library' },
+  102 |       { route: '/library/food', name: 'food' },
+  103 |       { route: '/library/family', name: 'family' },
+  104 |       { route: '/words/wl-0001', name: 'noun-front' },
+  105 |       { route: '/words/wl-0001', name: 'noun-back', back: true, grammar: true },
+  106 |       { route: '/words/wl-0005', name: 'verb', back: true, grammar: true },
+  107 |       { route: '/words/wl-0007', name: 'adjective', back: true, grammar: true },
+  108 |       {
+  109 |         route: '/words/wl-0010',
+  110 |         name: 'preposition',
+  111 |         back: true,
+  112 |         grammar: true,
+  113 |       },
+  114 |       { route: '/words/wl-0004', name: 'pending-field', back: true },
+  115 |       {
+  116 |         route: '/words/wl-0004',
+  117 |         name: 'pending-details',
+  118 |         back: true,
+  119 |         pluralDetails: true,
+  120 |       },
+```
