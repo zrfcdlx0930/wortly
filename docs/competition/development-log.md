@@ -152,7 +152,7 @@
 - [实际工作摘要](prompt-history/phase072-dark/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-dark/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：5e0252e。
+- 已关联提交：5e0252e、36b8cfd。
 
 ## 本地归档事件
 
@@ -456,3 +456,4 @@
 - 2026-10-23T11:53:51.034Z · visible_messages_captured · phase072-dark
 - 2026-10-23T11:55:15.028Z · test_recorded · phase072-dark
 - 2026-10-23T11:55:49.902Z · test_recorded · phase072-dark
+- 2026-10-23T11:57:26.836Z · git_commit · phase072-dark · 36b8cfdeb13c2065c1e6074bd16bda8f2b9941a3
