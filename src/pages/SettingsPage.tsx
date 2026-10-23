@@ -3,6 +3,7 @@ import { BackLink, PageHeading } from '../components/ui'
 import { BackupPanel } from '../features/backup/BackupPanel'
 import { SpeechSettings } from '../features/speech/SpeechSettings'
 import { InstallInfo } from '../components/InstallInfo'
+import { AppearanceSettings } from '../features/appearance/AppearanceSettings'
 import { useLearning } from '../features/learning/context'
 import {
   GoalSelector,
@@ -27,6 +28,7 @@ export function SettingsPage() {
         </p>
       )}
       <div className="settings-list">
+        <AppearanceSettings />
         <section className="setting-section">
           <Flag size={26} aria-hidden="true" />
           <div>

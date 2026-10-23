@@ -144,7 +144,15 @@
 - [实际工作摘要](prompt-history/phase072-flip3d/work-summary.md)
 - [原始 Prompt](prompt-history/phase072-flip3d/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：d7f9ab1、deab235。
+- 已关联提交：d7f9ab1、deab235、6e0f72c。
+
+## phase072-dark · 深色模式与正式产品界面收尾
+
+- 阶段：07.2；模块：外观主题及产品入口。
+- [实际工作摘要](prompt-history/phase072-dark/work-summary.md)
+- [原始 Prompt](prompt-history/phase072-dark/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -428,3 +436,9 @@
 - 2026-10-23T02:07:13.373Z · visible_messages_captured · phase072-flip3d
 - 2026-10-23T02:08:11.903Z · test_recorded · phase072-flip3d
 - 2026-10-23T02:19:40.529Z · git_commit · phase072-flip3d · deab2355935e0c5b969958320b724f17e5822a10
+- 2026-10-23T02:48:35.671Z · stage_started · phase072-dark
+- 2026-10-23T02:51:34.269Z · visible_messages_captured · phase072-dark
+- 2026-10-23T02:54:10.283Z · test_recorded · phase072-dark
+- 2026-10-23T02:56:32.959Z · test_recorded · phase072-dark
+- 2026-10-23T02:58:30.230Z · test_recorded · phase072-dark
+- 2026-10-23T03:01:42.539Z · test_recorded · phase072-dark

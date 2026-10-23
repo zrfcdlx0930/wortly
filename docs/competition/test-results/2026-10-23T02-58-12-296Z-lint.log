@@ -1,0 +1,15 @@
+
+> wortly@0.1.0 lint
+> eslint . --max-warnings 0
+
+
+[PROJECT_ROOT]/.competition-local\inbox\dark-normalize.mjs
+  16:67  error  Spaces are hard to count. Use {12}  no-regex-spaces
+  18:73  error  Spaces are hard to count. Use {6}   no-regex-spaces
+  20:84  error  Spaces are hard to count. Use {10}  no-regex-spaces
+  22:81  error  Spaces are hard to count. Use {12}  no-regex-spaces
+  24:79  error  Spaces are hard to count. Use {6}   no-regex-spaces
+
+✖ 5 problems (5 errors, 0 warnings)
+  5 errors and 0 warnings potentially fixable with the `--fix` option.
+

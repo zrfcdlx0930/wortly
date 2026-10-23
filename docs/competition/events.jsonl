@@ -278,3 +278,9 @@
 {"recordedAt":"2026-10-23T02:07:13.373Z","type":"visible_messages_captured","stageId":"phase072-flip3d"}
 {"recordedAt":"2026-10-23T02:08:11.903Z","type":"test_recorded","stageId":"phase072-flip3d","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-23T02:19:40.529Z","type":"git_commit","hash":"deab2355935e0c5b969958320b724f17e5822a10","stageId":"phase072-flip3d"}
+{"recordedAt":"2026-10-23T02:48:35.671Z","type":"stage_started","stageId":"phase072-dark","startHead":"6e0f72cfc68c1797a1372922e50a55e433104f6e"}
+{"recordedAt":"2026-10-23T02:51:34.269Z","type":"visible_messages_captured","stageId":"phase072-dark"}
+{"recordedAt":"2026-10-23T02:54:10.283Z","type":"test_recorded","stageId":"phase072-dark","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-23T02:56:32.959Z","type":"test_recorded","stageId":"phase072-dark","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-23T02:58:30.230Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":1}
+{"recordedAt":"2026-10-23T03:01:42.539Z","type":"test_recorded","stageId":"phase072-dark","profile":"lint","exitCode":0}

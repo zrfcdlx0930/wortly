@@ -43,7 +43,7 @@
   border-radius: inherit;
   background: radial-gradient(
     ellipse at var(--shine-x, 50%) var(--shine-y, 50%),
-    rgb(229 245 236 / 45%),
+    var(--card-glare),
     transparent 65%
   );
   opacity: var(--shine, 0);

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "07.2",
-  "currentStage": "phase072-flip3d",
+  "currentStage": "phase072-dark",
   "stages": [
     {
       "id": "foundation",
@@ -721,6 +721,42 @@
         "docs/phase072-flip3d/reference-integrity.json",
         "docs/phase072-flip3d/regression-preservation.json",
         "docs/competition/test-results/2026-10-23T02-07-55-552Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase072-dark",
+      "phase": "07.2",
+      "title": "深色模式与正式产品界面收尾",
+      "module": "外观主题及产品入口",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/features/appearance/",
+        "src/pages/",
+        "src/styles/",
+        "src/app/App.tsx",
+        "src/main.tsx",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "src/features/review/StudyPage.tsx",
+        "public/appearance-init.js",
+        "index.html",
+        "e2e/",
+        "docs/phase072-dark/",
+        "docs/competition/",
+        "README.md",
+        "DESIGN.md",
+        "PRODUCT.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase072-dark/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-23T02-53-27-272Z-unit.json",
+        "docs/competition/test-results/2026-10-23T02-56-16-798Z-typecheck.json",
+        "docs/competition/test-results/2026-10-23T02-58-12-296Z-lint.json",
+        "docs/competition/test-results/2026-10-23T03-01-25-941Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

@@ -1,0 +1,73 @@
+/* 两种外观共享同一组语义色，业务和数据库不参与主题切换。 */
+:root {
+  --action-ink: #25362f;
+  --brand-hover: #43c491;
+  --reward-ink: #69501d;
+  --disabled-ink: #66716a;
+  --progress-track: #d3e4d9;
+  --reward-track: #f0e5ce;
+  --surface-hover: #eef6ed;
+  --control-border: #829489;
+  --scroll-thumb: #a6b6aa;
+  --selection: #c6ebd8;
+  --card-glare: rgb(229 245 236 / 45%);
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-canvas: #141a17;
+  --color-surface: #1d2722;
+  --color-ink: #e8f1eb;
+  --color-muted: #b0c0b5;
+  --color-brand: #64d6a4;
+  --color-brand-deep: #7ee2b7;
+  --color-brand-soft: #20392e;
+  --color-secondary: #29362f;
+  --color-secondary-hover: #34493c;
+  --color-disabled: #29332d;
+  --color-reward: #f3c66d;
+  --color-reward-soft: #383020;
+  --color-error: #ffb3a3;
+  --color-error-soft: #412923;
+  --border: #41584a;
+  --focus: #8aebc0;
+  --action-ink: #10291e;
+  --brand-hover: #86e5bc;
+  --reward-ink: #f3d18b;
+  --disabled-ink: #a4b3a9;
+  --progress-track: #3b5848;
+  --reward-track: #51452f;
+  --surface-hover: #283d31;
+  --control-border: #819b89;
+  --scroll-thumb: #587360;
+  --selection: #315f49;
+  --card-glare: rgb(126 226 183 / 10%);
+  --shadow-card: 0 6px 24px rgb(0 0 0 / 20%);
+  --shadow-action: 0 3px 9px rgb(0 0 0 / 18%);
+}
+.appearance-section select {
+  width: 100%;
+  min-height: 48px;
+}
+.setting-section select {
+  border-color: var(--control-border);
+}
+dialog {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+dialog::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+:root[data-theme='dark'] .theme-card:hover,
+:root[data-theme='dark'] .review-card:hover,
+:root[data-theme='dark'] .bottom-nav {
+  box-shadow: 0 8px 28px rgb(0 0 0 / 25%);
+}
+@media (min-width: 1024px) {
+  .settings-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
