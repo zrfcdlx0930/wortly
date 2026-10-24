@@ -23,7 +23,7 @@ ZIP逐文件与生产目录哈希一致：[包验证](package-verification.json)
 
 最终类型、ESLint、格式、归档机制检查结果及原始记录统一见[test-results.md](test-results.md)。保留最初端口启动失败、10通过/6失败、12通过/4失败的真实报告和修复链，未删断言或降低对比度标准。
 
-本机4173/4183监听EACCES，按实际探测使用43173/43183，不修改系统网络或停止其他程序。专项配置可复现；完整回归设置WORTLY_TEST_PORT=43173。130份回归产物保存到本阶段regression/，历史截图恢复原字节，映射见regression-preservation.json。
+本机4173/4183监听EACCES，按实际探测使用43173/43183，不修改系统网络或停止其他程序。专项配置可复现；完整回归设置WORTLY_TEST_PORT=43173。130份回归产物保存到本阶段regression/，末次专项的5份产物另存final-desktop-regression/，历史截图恢复原字节，对应映射分别保留，不覆盖真实证据。
 
 实际浏览器版本来自browsers/中的JSON：Chrome155.0.8059.85、Edge155.0.4283.62。早期检查Edge为154，保留真实前后记录，不编造变化原因。
 
@@ -40,4 +40,4 @@ ZIP逐文件与生产目录哈希一致：[包验证](package-verification.json)
 
 ## Git与证据
 
-安装体验提交4055659；分发与验证提交、最终纯文档检查点按真实Git历史关联。Prompt见docs/competition/prompt-history/phase073，测试原始输出见docs/competition/test-results，完整索引见docs/competition/evidence-index.md。阶段结束只用文档检查点冻结派生索引，不追逐自引用、不重写历史；最后工作区状态以实际git status为准。
+实际功能提交4055659（安装体验与朋友指南）、cbfb03b（生产包、分发校验及完整浏览器验证）。Prompt见docs/competition/prompt-history/phase073，测试原始输出见docs/competition/test-results，完整索引见docs/competition/evidence-index.md。阶段结束只用纯文档检查点冻结派生索引，检查点自身哈希由真实Git历史保存，不追逐自引用、不重写历史；最后工作区状态以实际git status为准。未推送或部署。

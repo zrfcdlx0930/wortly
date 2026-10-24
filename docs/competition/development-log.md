@@ -160,7 +160,7 @@
 - [实际工作摘要](prompt-history/phase073/work-summary.md)
 - [原始 Prompt](prompt-history/phase073/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：4055659。
+- 已关联提交：4055659、cbfb03b。
 
 ## 本地归档事件
 
@@ -487,3 +487,4 @@
 - 2026-10-24T04:47:21.953Z · visible_messages_captured · phase073
 - 2026-10-24T04:48:03.281Z · test_recorded · phase073
 - 2026-10-24T05:06:32.678Z · followup_captured · phase073
+- 2026-10-24T05:07:54.414Z · git_commit · phase073 · cbfb03b8482621fc5fe1294d3151f782509862f3
