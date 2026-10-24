@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:41:45.058Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/heiszen_mit_Namen",
+      "observedAt": "2026-10-24T11:41:43.644Z",
+      "status": "failed",
+      "toolCitation": "turn153view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "rror () citeturn153view0 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/konjugation/heiszen_mit_Namen\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/konjugation/heiszen_mit_Namen is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/haben_Vollverb",
+      "observedAt": "2026-10-24T11:41:43.644Z",
+      "status": "read-facts",
+      "toolCitation": "turn153view1",
+      "facts": {
+        "present.ich": "habe",
+        "present.du": "hast",
+        "present.erSieEs": "hat",
+        "present.wir": "haben",
+        "present.ihr": "habt",
+        "present.sieSie": "haben",
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 80
+        },
+        {
+          "field": "present.du",
+          "line": 81
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 82
+        },
+        {
+          "field": "present.wir",
+          "line": 83
+        },
+        {
+          "field": "present.ihr",
+          "line": 84
+        },
+        {
+          "field": "present.sieSie",
+          "line": 85
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0052",
+      "lemma": "links",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/links_seitwaerts",
+      "observedAt": "2026-10-24T11:41:43.644Z",
+      "status": "read-facts",
+      "toolCitation": "turn153view2",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 77
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/frueh_juengst",
+      "observedAt": "2026-10-24T11:41:43.644Z",
+      "status": "read-facts",
+      "toolCitation": "turn153view3",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

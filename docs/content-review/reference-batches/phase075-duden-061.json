@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:31:31.931Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0061",
+      "lemma": "jetzt",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/jetzt",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "failed",
+      "toolCitation": "turn127view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn127view0 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/jetzt\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/jetzt is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/frueh",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "failed",
+      "toolCitation": "turn127view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn127view1 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/frueh\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/frueh is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0063",
+      "lemma": "spät",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/spaet",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-facts",
+      "toolCitation": "turn127view2",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0064",
+      "lemma": "arbeiten",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/arbeiten",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-facts",
+      "toolCitation": "turn127view3",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0065",
+      "lemma": "machen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/machen",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-facts",
+      "toolCitation": "turn127view4",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0066",
+      "lemma": "kaufen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/kaufen",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-partial",
+      "toolCitation": "turn127view5",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0067",
+      "lemma": "brauchen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/brauchen",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-facts",
+      "toolCitation": "turn127view6",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0068",
+      "lemma": "schreiben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/schreiben",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-partial",
+      "toolCitation": "turn127view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0069",
+      "lemma": "lesen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/lesen",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "failed",
+      "toolCitation": "turn127view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn127view8 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/lesen\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/lesen is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0070",
+      "lemma": "fragen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/fragen",
+      "observedAt": "2026-10-24T11:31:30.709Z",
+      "status": "read-partial",
+      "toolCitation": "turn127view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

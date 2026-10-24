@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:30:45.040Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0041",
+      "lemma": "Zimmer",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Zimmer",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-facts",
+      "toolCitation": "turn125view0",
+      "facts": {
+        "gender": "neuter",
+        "article": "das",
+        "plural": "die Zimmer"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        },
+        {
+          "field": "plural",
+          "line": 147
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0042",
+      "lemma": "Tür",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tuer",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-partial",
+      "toolCitation": "turn125view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0043",
+      "lemma": "Fenster",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Fenster",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-facts",
+      "toolCitation": "turn125view2",
+      "facts": {
+        "plural": "die Fenster"
+      },
+      "locations": [
+        {
+          "field": "plural",
+          "line": 166
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0044",
+      "lemma": "Bett",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bett",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-facts",
+      "toolCitation": "turn125view3",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Lampe",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "failed",
+      "toolCitation": "turn125view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn125view4 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/Lampe\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/Lampe is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0046",
+      "lemma": "Küche",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Kueche",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-facts",
+      "toolCitation": "turn125view5",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Küchen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 78
+        },
+        {
+          "field": "article",
+          "line": 55
+        },
+        {
+          "field": "plural",
+          "line": 156
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0047",
+      "lemma": "Bahnhof",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bahnhof",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-facts",
+      "toolCitation": "turn125view6",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Bahnhöfe"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 78
+        },
+        {
+          "field": "article",
+          "line": 55
+        },
+        {
+          "field": "plural",
+          "line": 142
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0048",
+      "lemma": "Bus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bus",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-facts",
+      "toolCitation": "turn125view7",
+      "facts": {
+        "plural": "die Busse"
+      },
+      "locations": [
+        {
+          "field": "plural",
+          "line": 142
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0049",
+      "lemma": "Zug",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Zug",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "failed",
+      "toolCitation": "turn125view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn125view8 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/Zug\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/Zug is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0050",
+      "lemma": "Straße",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Strasze",
+      "observedAt": "2026-10-24T11:30:43.837Z",
+      "status": "read-partial",
+      "toolCitation": "turn125view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

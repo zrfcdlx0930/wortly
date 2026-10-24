@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:36:28.950Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0042",
+      "lemma": "Tür",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Tuer",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "read-facts",
+      "toolCitation": "turn134view0",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Türen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0043",
+      "lemma": "Fenster",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Fenster",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "read-facts",
+      "toolCitation": "turn134view1",
+      "facts": {
+        "gender": "neuter",
+        "article": "das",
+        "plural": "die Fenster"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0044",
+      "lemma": "Bett",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Bett",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "read-facts",
+      "toolCitation": "turn134view2",
+      "facts": {
+        "gender": "neuter",
+        "article": "das",
+        "plural": "die Betten"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Lampe",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "failed",
+      "toolCitation": "turn134view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "rror () citeturn134view3 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Lampe\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Lampe is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0046",
+      "lemma": "Küche",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Kueche",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "read-facts",
+      "toolCitation": "turn134view4",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Küchen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 78
+        },
+        {
+          "field": "article",
+          "line": 98
+        },
+        {
+          "field": "gender",
+          "line": 98
+        },
+        {
+          "field": "plural",
+          "line": 110
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0047",
+      "lemma": "Bahnhof",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Bahnhof",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "read-facts",
+      "toolCitation": "turn134view5",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Bahnhöfe"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0048",
+      "lemma": "Bus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Bus",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "read-facts",
+      "toolCitation": "turn134view6",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Busse"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0049",
+      "lemma": "Zug",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Zug",
+      "observedAt": "2026-10-24T11:36:27.591Z",
+      "status": "failed",
+      "toolCitation": "turn134view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "al Error () citeturn134view7 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Zug\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Zug is not accessible via this tool."
+    }
+  ]
+}

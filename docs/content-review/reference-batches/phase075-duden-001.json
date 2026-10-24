@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:28:00.100Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0001",
+      "lemma": "Apfel",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Apfel",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-facts",
+      "toolCitation": "turn121view0",
+      "facts": {
+        "plural": "die Äpfel"
+      },
+      "locations": [
+        {
+          "field": "plural",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0002",
+      "lemma": "Buch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Buch",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0003",
+      "lemma": "Haus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Haus",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Wasser",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0005",
+      "lemma": "lernen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/lernen",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-facts",
+      "toolCitation": "turn121view4",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0006",
+      "lemma": "gehen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gehen",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view5",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0007",
+      "lemma": "gut",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gut",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view6",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0008",
+      "lemma": "klein",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/klein",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0009",
+      "lemma": "mit",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/mit_inklusive_auch_mitsamt",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-partial",
+      "toolCitation": "turn121view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0010",
+      "lemma": "in",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/in_innen",
+      "observedAt": "2026-10-24T11:27:45.912Z",
+      "status": "read-facts",
+      "toolCitation": "turn121view9",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative", "accusative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        },
+        {
+          "field": "governs",
+          "line": 109
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

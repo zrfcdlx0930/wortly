@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "07.3",
-  "currentStage": "phase073",
+  "currentPhase": "07.5",
+  "currentStage": "phase075",
   "stages": [
     {
       "id": "foundation",
@@ -850,6 +850,39 @@
         "docs/phase073/browsers/msedge-native.json",
         "docs/phase073/browsers/chrome-compatibility.json",
         "docs/phase073/browsers/msedge-compatibility.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase075",
+      "phase": "07.5",
+      "title": "80词语言质量审核与正式发布准备",
+      "module": "词库质量与人工终审准备",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/content/lexicon/candidates.json",
+        "src/domain/lexicon/release-audit.ts",
+        "scripts/audit-lexicon.mjs",
+        "scripts/generate-review-register.mjs",
+        "scripts/extract-reference-observations.mjs",
+        "tests/release-audit.test.ts",
+        "tests/reference-extract.test.mjs",
+        "tests/lexicon.test.ts",
+        "docs/content-review/",
+        "docs/phase075/",
+        "docs/competition/",
+        "README.md",
+        "PRODUCT.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase075/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-24T11-44-56-539Z-unit.json",
+        "docs/competition/test-results/2026-10-24T11-48-23-729Z-lint.json",
+        "docs/competition/test-results/2026-10-24T11-50-18-981Z-lint.json",
+        "docs/competition/test-results/2026-10-24T11-51-03-808Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:36:07.958Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0034",
+      "lemma": "Freund",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Freund",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view0",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Freunde"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 81
+        },
+        {
+          "field": "gender",
+          "line": 81
+        },
+        {
+          "field": "plural",
+          "line": 93
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0035",
+      "lemma": "Freundin",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Freundin",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view1",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Freundinnen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0036",
+      "lemma": "Familie",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Familie",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view2",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Familien"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 71
+        },
+        {
+          "field": "article",
+          "line": 92
+        },
+        {
+          "field": "gender",
+          "line": 92
+        },
+        {
+          "field": "plural",
+          "line": 104
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0037",
+      "lemma": "Mann",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Mann",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "failed",
+      "toolCitation": "turn132view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": " Error () citeturn132view3 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Mann\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Mann is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0038",
+      "lemma": "Frau",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Frau",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view4",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Frauen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 81
+        },
+        {
+          "field": "gender",
+          "line": 81
+        },
+        {
+          "field": "plural",
+          "line": 93
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0039",
+      "lemma": "Tisch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Tisch",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view5",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Tische"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0040",
+      "lemma": "Stuhl",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Stuhl",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view6",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Stühle"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0041",
+      "lemma": "Zimmer",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Zimmer",
+      "observedAt": "2026-10-24T11:36:06.750Z",
+      "status": "read-facts",
+      "toolCitation": "turn132view7",
+      "facts": {
+        "gender": "neuter",
+        "article": "das",
+        "plural": "die Zimmer"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

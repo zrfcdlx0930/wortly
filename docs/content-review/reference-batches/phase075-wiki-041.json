@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:38:33.564Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0051",
+      "lemma": "Auto",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Auto",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "read-facts",
+      "toolCitation": "turn142view0",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Autos"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 167
+        },
+        {
+          "field": "gender",
+          "line": 167
+        },
+        {
+          "field": "plural",
+          "line": 167
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0052",
+      "lemma": "links",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/links",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "failed",
+      "toolCitation": "turn142view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "nary.org/wiki/links) citeturn142view1 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/links\",\"pattern\":\"Wortart\"}); Total lines: 443 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0053",
+      "lemma": "rechts",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/rechts",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "failed",
+      "toolCitation": "turn142view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "ry.org/wiki/rechts) citeturn142view2 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/rechts\",\"pattern\":\"Wortart\"}); Total lines: 359 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0054",
+      "lemma": "Tag",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Tag",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "read-facts",
+      "toolCitation": "turn142view3",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Tage"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 190
+        },
+        {
+          "field": "gender",
+          "line": 190
+        },
+        {
+          "field": "plural",
+          "line": 190
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0055",
+      "lemma": "Woche",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Woche",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "read-facts",
+      "toolCitation": "turn142view4",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Wochen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 163
+        },
+        {
+          "field": "gender",
+          "line": 163
+        },
+        {
+          "field": "plural",
+          "line": 163
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0056",
+      "lemma": "Monat",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Monat",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "read-facts",
+      "toolCitation": "turn142view5",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Monate"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 162
+        },
+        {
+          "field": "gender",
+          "line": 162
+        },
+        {
+          "field": "plural",
+          "line": 162
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0057",
+      "lemma": "Jahr",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Jahr",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "read-facts",
+      "toolCitation": "turn142view6",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Jahre"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 179
+        },
+        {
+          "field": "gender",
+          "line": 179
+        },
+        {
+          "field": "plural",
+          "line": 179
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0058",
+      "lemma": "Uhr",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Uhr",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "read-facts",
+      "toolCitation": "turn142view7",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Uhren"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 156
+        },
+        {
+          "field": "gender",
+          "line": 156
+        },
+        {
+          "field": "plural",
+          "line": 156
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0059",
+      "lemma": "heute",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/heute",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "failed",
+      "toolCitation": "turn142view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "nary.org/wiki/heute) citeturn142view8 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/heute\",\"pattern\":\"Wortart\"}); Total lines: 507 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0060",
+      "lemma": "morgen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/morgen",
+      "observedAt": "2026-10-24T11:38:24.066Z",
+      "status": "failed",
+      "toolCitation": "turn142view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "ry.org/wiki/morgen) citeturn142view9 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/morgen\",\"pattern\":\"Wortart\"}); Total lines: 709 No matching text found for \"Wortart\""
+    }
+  ]
+}

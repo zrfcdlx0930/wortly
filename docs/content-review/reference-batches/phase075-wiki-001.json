@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:38:27.496Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0001",
+      "lemma": "Apfel",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Apfel",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view0",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Äpfel"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 179
+        },
+        {
+          "field": "gender",
+          "line": 179
+        },
+        {
+          "field": "plural",
+          "line": 179
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0002",
+      "lemma": "Buch",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Buch",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view1",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Bücher"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 184
+        },
+        {
+          "field": "gender",
+          "line": 184
+        },
+        {
+          "field": "plural",
+          "line": 184
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0003",
+      "lemma": "Haus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Haus",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view2",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Häuser"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 191
+        },
+        {
+          "field": "gender",
+          "line": 191
+        },
+        {
+          "field": "plural",
+          "line": 191
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Wasser",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view3",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Wasser / die Wässer"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 202
+        },
+        {
+          "field": "gender",
+          "line": 202
+        },
+        {
+          "field": "plural",
+          "line": 202
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0007",
+      "lemma": "gut",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/gut",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "failed",
+      "toolCitation": "turn141view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "iktionary.org/wiki/gut) citeturn141view4 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/gut\",\"pattern\":\"Wortart\"}); Total lines: 621 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0008",
+      "lemma": "klein",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/klein",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "failed",
+      "toolCitation": "turn141view5",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "nary.org/wiki/klein) citeturn141view5 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/klein\",\"pattern\":\"Wortart\"}); Total lines: 624 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0009",
+      "lemma": "mit",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/mit",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view6",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 171
+        },
+        {
+          "field": "governs",
+          "line": 187
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0010",
+      "lemma": "in",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/in",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view7",
+      "facts": {
+        "partOfSpeechLabel": "Präposition"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 499
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0011",
+      "lemma": "Name",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Name",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "read-facts",
+      "toolCitation": "turn141view8",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Namen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 167
+        },
+        {
+          "field": "gender",
+          "line": 167
+        },
+        {
+          "field": "plural",
+          "line": 167
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0018",
+      "lemma": "freundlich",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/freundlich",
+      "observedAt": "2026-10-24T11:38:24.458Z",
+      "status": "failed",
+      "toolCitation": "turn141view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "iki/freundlich) citeturn141view9 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/freundlich\",\"pattern\":\"Wortart\"}); Total lines: 353 No matching text found for \"Wortart\""
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:38:32.059Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0041",
+      "lemma": "Zimmer",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Zimmer",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view0",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Zimmer"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 160
+        },
+        {
+          "field": "gender",
+          "line": 160
+        },
+        {
+          "field": "plural",
+          "line": 160
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0042",
+      "lemma": "Tür",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/T%C3%BCr",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view1",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Türen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 162
+        },
+        {
+          "field": "gender",
+          "line": 162
+        },
+        {
+          "field": "plural",
+          "line": 162
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0043",
+      "lemma": "Fenster",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Fenster",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view2",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Fenster"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 162
+        },
+        {
+          "field": "gender",
+          "line": 162
+        },
+        {
+          "field": "plural",
+          "line": 162
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0044",
+      "lemma": "Bett",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bett",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view3",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Betten"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 166
+        },
+        {
+          "field": "gender",
+          "line": 166
+        },
+        {
+          "field": "plural",
+          "line": 166
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Lampe",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view4",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Lampen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 149
+        },
+        {
+          "field": "gender",
+          "line": 149
+        },
+        {
+          "field": "plural",
+          "line": 149
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0046",
+      "lemma": "Küche",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/K%C3%BCche",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view5",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Küchen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 149
+        },
+        {
+          "field": "gender",
+          "line": 149
+        },
+        {
+          "field": "plural",
+          "line": 149
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0047",
+      "lemma": "Bahnhof",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bahnhof",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view6",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Bahnhöfe"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 146
+        },
+        {
+          "field": "gender",
+          "line": 146
+        },
+        {
+          "field": "plural",
+          "line": 146
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0048",
+      "lemma": "Bus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Bus",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view7",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Busse"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 155
+        },
+        {
+          "field": "gender",
+          "line": 155
+        },
+        {
+          "field": "plural",
+          "line": 155
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0049",
+      "lemma": "Zug",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Zug",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view8",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Züge"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 151
+        },
+        {
+          "field": "gender",
+          "line": 151
+        },
+        {
+          "field": "plural",
+          "line": 151
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0050",
+      "lemma": "Straße",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Stra%C3%9Fe",
+      "observedAt": "2026-10-24T11:38:23.101Z",
+      "status": "read-facts",
+      "toolCitation": "turn140view9",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Straßen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 155
+        },
+        {
+          "field": "gender",
+          "line": 155
+        },
+        {
+          "field": "plural",
+          "line": 155
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

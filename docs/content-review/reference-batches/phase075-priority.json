@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:27:02.051Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Wasser",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view0",
+      "facts": {
+        "plural": "die Wasser"
+      },
+      "locations": [
+        {
+          "field": "plural",
+          "line": 277
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "duden",
+      "observedAt": null,
+      "status": "read-partial",
+      "toolCitation": "turn118view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "source": "duden",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view2",
+      "facts": {
+        "plural": "die Musiken"
+      },
+      "locations": [
+        {
+          "field": "plural",
+          "line": 173
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "source": "duden",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view3",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Wasser",
+      "observedAt": null,
+      "status": "failed",
+      "toolCitation": "turn118view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn118view4 [wordlim: 200] Source: find({\"ref_id\":\"turn117view4\",\"pattern\":\"Wässer\"}); Total lines: 1 No matching text found for \"Wässer\""
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Milch",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view5",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Milche / die Milchen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 175
+        },
+        {
+          "field": "gender",
+          "line": 175
+        },
+        {
+          "field": "plural",
+          "line": 175
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Musik",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view6",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Musiken"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 160
+        },
+        {
+          "field": "gender",
+          "line": 160
+        },
+        {
+          "field": "plural",
+          "line": 160
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Sport",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view7",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Sporte"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 149
+        },
+        {
+          "field": "gender",
+          "line": 149
+        },
+        {
+          "field": "plural",
+          "line": 149
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

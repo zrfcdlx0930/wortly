@@ -1,0 +1,11 @@
+
+> wortly@0.1.0 lint
+> eslint . --max-warnings 0
+
+
+[PROJECT_ROOT]/scripts\extract-reference-observations.mjs
+  123:50  error  Unnecessary escape character: \[  no-useless-escape
+  127:54  error  Unnecessary escape character: \[  no-useless-escape
+
+✖ 2 problems (2 errors, 0 warnings)
+

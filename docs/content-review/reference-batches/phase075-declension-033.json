@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:36:30.136Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0050",
+      "lemma": "Straße",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Strasze",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "read-facts",
+      "toolCitation": "turn135view0",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Straßen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0051",
+      "lemma": "Auto",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Auto",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "failed",
+      "toolCitation": "turn135view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": " Error () citeturn135view1 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Auto\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Auto is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0054",
+      "lemma": "Tag",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Tag",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "failed",
+      "toolCitation": "turn135view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "al Error () citeturn135view2 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Tag\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Tag is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0055",
+      "lemma": "Woche",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Woche",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "read-facts",
+      "toolCitation": "turn135view3",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Wochen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0056",
+      "lemma": "Monat",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Monat",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "read-facts",
+      "toolCitation": "turn135view4",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Monate"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 75
+        },
+        {
+          "field": "article",
+          "line": 96
+        },
+        {
+          "field": "gender",
+          "line": 96
+        },
+        {
+          "field": "plural",
+          "line": 108
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0057",
+      "lemma": "Jahr",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Jahr",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "read-facts",
+      "toolCitation": "turn135view5",
+      "facts": {
+        "gender": "neuter",
+        "article": "das",
+        "plural": "die Jahre"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0058",
+      "lemma": "Uhr",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Uhr",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "read-facts",
+      "toolCitation": "turn135view6",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Uhren"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 71
+        },
+        {
+          "field": "article",
+          "line": 92
+        },
+        {
+          "field": "gender",
+          "line": 92
+        },
+        {
+          "field": "plural",
+          "line": 104
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Musik",
+      "observedAt": "2026-10-24T11:36:27.870Z",
+      "status": "read-facts",
+      "toolCitation": "turn135view7",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Musiken"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

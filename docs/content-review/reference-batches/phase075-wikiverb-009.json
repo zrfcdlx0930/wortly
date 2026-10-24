@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:39:06.571Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0025",
+      "lemma": "essen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:essen",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view0",
+      "facts": {
+        "present.ich": ["esse"],
+        "present.du": ["isst"],
+        "present.erSieEs": ["isst"],
+        "present.wir": ["essen"],
+        "present.ihr": ["esst"],
+        "present.sieSie": ["essen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 155
+        },
+        {
+          "field": "present.du",
+          "line": 156
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 157
+        },
+        {
+          "field": "present.wir",
+          "line": 158
+        },
+        {
+          "field": "present.ihr",
+          "line": 159
+        },
+        {
+          "field": "present.sieSie",
+          "line": 160
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0026",
+      "lemma": "trinken",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:trinken",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view1",
+      "facts": {
+        "present.ich": ["trinke"],
+        "present.du": ["trinkst"],
+        "present.erSieEs": ["trinkt"],
+        "present.wir": ["trinken"],
+        "present.ihr": ["trinkt"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 155
+        },
+        {
+          "field": "present.du",
+          "line": 156
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 157
+        },
+        {
+          "field": "present.wir",
+          "line": 158
+        },
+        {
+          "field": "present.ihr",
+          "line": 159
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0064",
+      "lemma": "arbeiten",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:arbeiten",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view2",
+      "facts": {
+        "present.ich": ["arbeite"],
+        "present.du": ["arbeitest"],
+        "present.erSieEs": ["arbeitet"],
+        "present.wir": ["arbeiten"],
+        "present.ihr": ["arbeitet"],
+        "present.sieSie": ["arbeiten"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 147
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 148
+        },
+        {
+          "field": "present.wir",
+          "line": 149
+        },
+        {
+          "field": "present.ihr",
+          "line": 150
+        },
+        {
+          "field": "present.sieSie",
+          "line": 151
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0065",
+      "lemma": "machen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:machen",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view3",
+      "facts": {
+        "present.ich": ["mache"],
+        "present.du": ["machst"],
+        "present.erSieEs": ["macht"],
+        "present.wir": ["machen"],
+        "present.ihr": ["macht"],
+        "present.sieSie": ["machen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 149
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 152
+        },
+        {
+          "field": "present.wir",
+          "line": 154
+        },
+        {
+          "field": "present.ihr",
+          "line": 155
+        },
+        {
+          "field": "present.sieSie",
+          "line": 157
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0066",
+      "lemma": "kaufen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:kaufen",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view4",
+      "facts": {
+        "present.ich": ["kaufe"],
+        "present.du": ["kaufst"],
+        "present.erSieEs": ["kauft"],
+        "present.wir": ["kaufen"],
+        "present.ihr": ["kauft"],
+        "present.sieSie": ["kaufen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 148
+        },
+        {
+          "field": "present.du",
+          "line": 149
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 151
+        },
+        {
+          "field": "present.wir",
+          "line": 152
+        },
+        {
+          "field": "present.ihr",
+          "line": 153
+        },
+        {
+          "field": "present.sieSie",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0067",
+      "lemma": "brauchen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:brauchen",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view5",
+      "facts": {
+        "present.ich": ["brauche"],
+        "present.du": ["brauchst"],
+        "present.erSieEs": ["braucht"],
+        "present.wir": ["brauchen"],
+        "present.ihr": ["braucht"],
+        "present.sieSie": ["brauchen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 152
+        },
+        {
+          "field": "present.du",
+          "line": 153
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 155
+        },
+        {
+          "field": "present.wir",
+          "line": 156
+        },
+        {
+          "field": "present.ihr",
+          "line": 157
+        },
+        {
+          "field": "present.sieSie",
+          "line": 158
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0068",
+      "lemma": "schreiben",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:schreiben",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view6",
+      "facts": {
+        "present.ich": ["schreibe"],
+        "present.du": ["schreibst"],
+        "present.erSieEs": ["schreibt"],
+        "present.wir": ["schreiben"],
+        "present.ihr": ["schreibt"],
+        "present.sieSie": ["schreiben"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 149
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 151
+        },
+        {
+          "field": "present.wir",
+          "line": 152
+        },
+        {
+          "field": "present.ihr",
+          "line": 153
+        },
+        {
+          "field": "present.sieSie",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0069",
+      "lemma": "lesen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:lesen",
+      "observedAt": "2026-10-24T11:39:02.164Z",
+      "status": "read-facts",
+      "toolCitation": "turn148view7",
+      "facts": {
+        "present.ich": ["lese"],
+        "present.du": ["liest"],
+        "present.erSieEs": ["liest"],
+        "present.wir": ["lesen"],
+        "present.ihr": ["lest"],
+        "present.sieSie": ["lesen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 143
+        },
+        {
+          "field": "present.du",
+          "line": 144
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 145
+        },
+        {
+          "field": "present.wir",
+          "line": 146
+        },
+        {
+          "field": "present.ihr",
+          "line": 147
+        },
+        {
+          "field": "present.sieSie",
+          "line": 148
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:39:08.092Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0070",
+      "lemma": "fragen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:fragen",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view0",
+      "facts": {
+        "present.ich": ["frage"],
+        "present.du": ["fragst"],
+        "present.erSieEs": ["fragt"],
+        "present.wir": ["fragen"],
+        "present.ihr": ["fragt"],
+        "present.sieSie": ["fragen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 152
+        },
+        {
+          "field": "present.du",
+          "line": 153
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 156
+        },
+        {
+          "field": "present.wir",
+          "line": 158
+        },
+        {
+          "field": "present.ihr",
+          "line": 159
+        },
+        {
+          "field": "present.sieSie",
+          "line": 161
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0071",
+      "lemma": "antworten",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:antworten",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view1",
+      "facts": {
+        "present.ich": ["antworte"],
+        "present.du": ["antwortest"],
+        "present.erSieEs": ["antwortet"],
+        "present.wir": ["antworten"],
+        "present.ihr": ["antwortet"],
+        "present.sieSie": ["antworten"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 147
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 148
+        },
+        {
+          "field": "present.wir",
+          "line": 149
+        },
+        {
+          "field": "present.ihr",
+          "line": 150
+        },
+        {
+          "field": "present.sieSie",
+          "line": 151
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0072",
+      "lemma": "spielen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:spielen",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view2",
+      "facts": {
+        "present.ich": ["spiele"],
+        "present.du": ["spielst"],
+        "present.erSieEs": ["spielt"],
+        "present.wir": ["spielen"],
+        "present.ihr": ["spielt"],
+        "present.sieSie": ["spielen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 149
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 152
+        },
+        {
+          "field": "present.wir",
+          "line": 154
+        },
+        {
+          "field": "present.ihr",
+          "line": 155
+        },
+        {
+          "field": "present.sieSie",
+          "line": 157
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0073",
+      "lemma": "hören",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:h%C3%B6ren",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view3",
+      "facts": {
+        "present.ich": ["höre"],
+        "present.du": ["hörst"],
+        "present.erSieEs": ["hört"],
+        "present.wir": ["hören"],
+        "present.ihr": ["hört"],
+        "present.sieSie": ["hören"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 152
+        },
+        {
+          "field": "present.du",
+          "line": 153
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 155
+        },
+        {
+          "field": "present.wir",
+          "line": 156
+        },
+        {
+          "field": "present.ihr",
+          "line": 157
+        },
+        {
+          "field": "present.sieSie",
+          "line": 158
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0074",
+      "lemma": "sehen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:sehen",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view4",
+      "facts": {
+        "present.ich": ["sehe"],
+        "present.du": ["siehst"],
+        "present.erSieEs": ["sieht"],
+        "present.wir": ["sehen"],
+        "present.ihr": ["seht"],
+        "present.sieSie": ["sehen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 148
+        },
+        {
+          "field": "present.du",
+          "line": 149
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 151
+        },
+        {
+          "field": "present.wir",
+          "line": 152
+        },
+        {
+          "field": "present.ihr",
+          "line": 153
+        },
+        {
+          "field": "present.sieSie",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0075",
+      "lemma": "schwimmen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:schwimmen",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view5",
+      "facts": {
+        "present.ich": ["schwimme"],
+        "present.du": ["schwimmst"],
+        "present.erSieEs": ["schwimmt"],
+        "present.wir": ["schwimmen"],
+        "present.ihr": ["schwimmt"],
+        "present.sieSie": ["schwimmen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 151
+        },
+        {
+          "field": "present.du",
+          "line": 152
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 153
+        },
+        {
+          "field": "present.wir",
+          "line": 154
+        },
+        {
+          "field": "present.ihr",
+          "line": 155
+        },
+        {
+          "field": "present.sieSie",
+          "line": 156
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0076",
+      "lemma": "kochen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:kochen",
+      "observedAt": "2026-10-24T11:39:00.952Z",
+      "status": "read-facts",
+      "toolCitation": "turn147view6",
+      "facts": {
+        "present.ich": ["koche"],
+        "present.du": ["kochst"],
+        "present.erSieEs": ["kocht"],
+        "present.wir": ["kochen"],
+        "present.ihr": ["kocht"],
+        "present.sieSie": ["kochen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 148
+        },
+        {
+          "field": "present.du",
+          "line": 149
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 150
+        },
+        {
+          "field": "present.wir",
+          "line": 151
+        },
+        {
+          "field": "present.ihr",
+          "line": 152
+        },
+        {
+          "field": "present.sieSie",
+          "line": 153
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

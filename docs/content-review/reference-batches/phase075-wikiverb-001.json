@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:39:05.020Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0005",
+      "lemma": "lernen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:lernen",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view0",
+      "facts": {
+        "present.ich": ["lern", "lerne"],
+        "present.du": ["lernst"],
+        "present.erSieEs": ["lernt"],
+        "present.wir": ["lernen"],
+        "present.ihr": ["lernt"],
+        "present.sieSie": ["lernen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 148
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 151
+        },
+        {
+          "field": "present.wir",
+          "line": 152
+        },
+        {
+          "field": "present.ihr",
+          "line": 153
+        },
+        {
+          "field": "present.sieSie",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0006",
+      "lemma": "gehen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:gehen",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view1",
+      "facts": {
+        "present.ich": ["gehe"],
+        "present.du": ["gehst"],
+        "present.erSieEs": ["geht"],
+        "present.wir": ["gehen"],
+        "present.ihr": ["geht"],
+        "present.sieSie": ["gehen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 153
+        },
+        {
+          "field": "present.du",
+          "line": 154
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 155
+        },
+        {
+          "field": "present.wir",
+          "line": 156
+        },
+        {
+          "field": "present.ihr",
+          "line": 157
+        },
+        {
+          "field": "present.sieSie",
+          "line": 158
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:hei%C3%9Fen",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view2",
+      "facts": {
+        "present.ich": ["heiße"],
+        "present.du": ["heißt"],
+        "present.erSieEs": ["heißt"],
+        "present.wir": ["heißen"],
+        "present.ihr": ["heißt"],
+        "present.sieSie": ["heißen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 147
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 149
+        },
+        {
+          "field": "present.wir",
+          "line": 150
+        },
+        {
+          "field": "present.ihr",
+          "line": 151
+        },
+        {
+          "field": "present.sieSie",
+          "line": 152
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0013",
+      "lemma": "kommen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:kommen",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view3",
+      "facts": {
+        "present.ich": ["komme"],
+        "present.du": ["kommst"],
+        "present.erSieEs": ["kommt"],
+        "present.wir": ["kommen"],
+        "present.ihr": ["kommt"],
+        "present.sieSie": ["kommen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 151
+        },
+        {
+          "field": "present.du",
+          "line": 152
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 153
+        },
+        {
+          "field": "present.wir",
+          "line": 154
+        },
+        {
+          "field": "present.ihr",
+          "line": 155
+        },
+        {
+          "field": "present.sieSie",
+          "line": 156
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0014",
+      "lemma": "wohnen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:wohnen",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view4",
+      "facts": {
+        "present.ich": ["wohn", "wohne"],
+        "present.du": ["wohnst"],
+        "present.erSieEs": ["wohnt"],
+        "present.wir": ["wohnen"],
+        "present.ihr": ["wohnt"],
+        "present.sieSie": ["wohnen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 146
+        },
+        {
+          "field": "present.du",
+          "line": 148
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 149
+        },
+        {
+          "field": "present.wir",
+          "line": 150
+        },
+        {
+          "field": "present.ihr",
+          "line": 151
+        },
+        {
+          "field": "present.sieSie",
+          "line": 152
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0015",
+      "lemma": "sprechen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:sprechen",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view5",
+      "facts": {
+        "present.ich": ["spreche"],
+        "present.du": ["sprichst"],
+        "present.erSieEs": ["spricht"],
+        "present.wir": ["sprechen"],
+        "present.ihr": ["sprecht"],
+        "present.sieSie": ["sprechen"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 149
+        },
+        {
+          "field": "present.du",
+          "line": 150
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 151
+        },
+        {
+          "field": "present.wir",
+          "line": 152
+        },
+        {
+          "field": "present.ihr",
+          "line": 153
+        },
+        {
+          "field": "present.sieSie",
+          "line": 154
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0016",
+      "lemma": "sein",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:sein",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view6",
+      "facts": {
+        "present.ich": ["bin"],
+        "present.du": ["bist"],
+        "present.erSieEs": ["ist"],
+        "present.wir": ["sind"],
+        "present.ihr": ["seid"],
+        "present.sieSie": ["sind"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 151
+        },
+        {
+          "field": "present.du",
+          "line": 152
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 154
+        },
+        {
+          "field": "present.wir",
+          "line": 155
+        },
+        {
+          "field": "present.ihr",
+          "line": 156
+        },
+        {
+          "field": "present.sieSie",
+          "line": 157
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Flexion:haben",
+      "observedAt": "2026-10-24T11:38:59.874Z",
+      "status": "read-facts",
+      "toolCitation": "turn145view7",
+      "facts": {
+        "present.ich": ["habe"],
+        "present.du": ["hast"],
+        "present.erSieEs": ["hat"],
+        "present.wir": ["haben"],
+        "present.ihr": ["habt"],
+        "present.sieSie": ["haben"]
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 156
+        },
+        {
+          "field": "present.du",
+          "line": 157
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 158
+        },
+        {
+          "field": "present.wir",
+          "line": 159
+        },
+        {
+          "field": "present.ihr",
+          "line": 160
+        },
+        {
+          "field": "present.sieSie",
+          "line": 161
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

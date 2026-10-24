@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:41:11.721Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0011",
+      "lemma": "Name",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Name_Ruf_Benennung_Bezeichnung",
+      "observedAt": "2026-10-24T11:41:10.298Z",
+      "status": "read-facts",
+      "toolCitation": "turn151view0",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/heiszen_mit_Namen",
+      "observedAt": "2026-10-24T11:41:10.298Z",
+      "status": "read-facts",
+      "toolCitation": "turn151view1",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/haben_Vollverb",
+      "observedAt": "2026-10-24T11:41:10.298Z",
+      "status": "read-facts",
+      "toolCitation": "turn151view2",
+      "facts": {
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tee_Getraenk",
+      "observedAt": "2026-10-24T11:41:10.298Z",
+      "status": "read-facts",
+      "toolCitation": "turn151view3",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Mutter_Frau",
+      "observedAt": "2026-10-24T11:41:10.298Z",
+      "status": "read-facts",
+      "toolCitation": "turn151view4",
+      "facts": {
+        "gender": "feminine",
+        "article": "die"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0037",
+      "lemma": "Mann",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Mann_Person",
+      "observedAt": "2026-10-24T11:41:10.298Z",
+      "status": "read-facts",
+      "toolCitation": "turn151view5",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

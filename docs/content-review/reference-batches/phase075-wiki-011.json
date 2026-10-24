@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:38:29.006Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0019",
+      "lemma": "neu",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/neu",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "failed",
+      "toolCitation": "turn144view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "ktionary.org/wiki/neu) citeturn144view0 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/neu\",\"pattern\":\"Wortart\"}); Total lines: 553 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/aus",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view1",
+      "facts": {
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "governs",
+          "line": 168
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0021",
+      "lemma": "Brot",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Brot",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view2",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Brote"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 181
+        },
+        {
+          "field": "gender",
+          "line": 181
+        },
+        {
+          "field": "plural",
+          "line": 181
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Milch",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view3",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Milche / die Milchen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 175
+        },
+        {
+          "field": "gender",
+          "line": 175
+        },
+        {
+          "field": "plural",
+          "line": 175
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0023",
+      "lemma": "Kaffee",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Kaffee",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view4",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Kaffees"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 153
+        },
+        {
+          "field": "gender",
+          "line": 153
+        },
+        {
+          "field": "plural",
+          "line": 153
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Tee",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view5",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Tees"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 161
+        },
+        {
+          "field": "gender",
+          "line": 161
+        },
+        {
+          "field": "plural",
+          "line": 161
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0027",
+      "lemma": "Banane",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Banane",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view6",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Bananen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 164
+        },
+        {
+          "field": "gender",
+          "line": 164
+        },
+        {
+          "field": "plural",
+          "line": 164
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0028",
+      "lemma": "Ei",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Ei",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view7",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Eier"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 179
+        },
+        {
+          "field": "gender",
+          "line": 179
+        },
+        {
+          "field": "plural",
+          "line": 179
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Mutter",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view8",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Mütter"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 178
+        },
+        {
+          "field": "gender",
+          "line": 178
+        },
+        {
+          "field": "plural",
+          "line": 178
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0030",
+      "lemma": "Vater",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/Vater",
+      "observedAt": "2026-10-24T11:38:26.078Z",
+      "status": "read-facts",
+      "toolCitation": "turn144view9",
+      "facts": {
+        "article": "der",
+        "gender": "masculine",
+        "plural": "die Väter"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 177
+        },
+        {
+          "field": "gender",
+          "line": 177
+        },
+        {
+          "field": "plural",
+          "line": 177
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

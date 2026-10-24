@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:29:47.740Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0021",
+      "lemma": "Brot",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Brot",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-facts",
+      "toolCitation": "turn123view0",
+      "facts": {
+        "gender": "neuter",
+        "article": "das"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Milch",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-partial",
+      "toolCitation": "turn123view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0023",
+      "lemma": "Kaffee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Kaffee",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-facts",
+      "toolCitation": "turn123view2",
+      "facts": {
+        "gender": "masculine",
+        "article": "der"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tee",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "failed",
+      "toolCitation": "turn123view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn123view3 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/Tee\",\"lineno\":120}); Total lines: 1 L0: Failed to fetch https://www.duden.de/rechtschreibung/Tee: (404) Not Found"
+    },
+    {
+      "entryId": "wl-0025",
+      "lemma": "essen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/essen",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-partial",
+      "toolCitation": "turn123view4",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0026",
+      "lemma": "trinken",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/trinken",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-partial",
+      "toolCitation": "turn123view5",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0027",
+      "lemma": "Banane",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Banane",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-facts",
+      "toolCitation": "turn123view6",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Bananen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 76
+        },
+        {
+          "field": "article",
+          "line": 53
+        },
+        {
+          "field": "plural",
+          "line": 138
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0028",
+      "lemma": "Ei",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Ei",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-partial",
+      "toolCitation": "turn123view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Mutter",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "failed",
+      "toolCitation": "turn123view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn123view8 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/Mutter\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/Mutter is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0030",
+      "lemma": "Vater",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Vater",
+      "observedAt": "2026-10-24T11:29:46.513Z",
+      "status": "read-facts",
+      "toolCitation": "turn123view9",
+      "facts": {
+        "plural": "die Väter"
+      },
+      "locations": [
+        {
+          "field": "plural",
+          "line": 168
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

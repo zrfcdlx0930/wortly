@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:36:31.331Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Sport",
+      "observedAt": "2026-10-24T11:36:26.931Z",
+      "status": "read-facts",
+      "toolCitation": "turn133view0",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Sporte"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 86
+        },
+        {
+          "field": "gender",
+          "line": 86
+        },
+        {
+          "field": "plural",
+          "line": 98
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0079",
+      "lemma": "Film",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Film",
+      "observedAt": "2026-10-24T11:36:26.931Z",
+      "status": "read-facts",
+      "toolCitation": "turn133view1",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Filme"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:41:41.055Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0011",
+      "lemma": "Name",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Name_Ruf_Benennung_Bezeichnung",
+      "observedAt": "2026-10-24T11:41:39.703Z",
+      "status": "read-facts",
+      "toolCitation": "turn152view0",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Namen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Tee_Getraenk",
+      "observedAt": "2026-10-24T11:41:39.703Z",
+      "status": "read-facts",
+      "toolCitation": "turn152view1",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Tees"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 89
+        },
+        {
+          "field": "gender",
+          "line": 89
+        },
+        {
+          "field": "plural",
+          "line": 101
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Mutter_Frau",
+      "observedAt": "2026-10-24T11:41:39.703Z",
+      "status": "read-facts",
+      "toolCitation": "turn152view2",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Mütter"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 80
+        },
+        {
+          "field": "gender",
+          "line": 80
+        },
+        {
+          "field": "plural",
+          "line": 92
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0037",
+      "lemma": "Mann",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Mann_Person",
+      "observedAt": "2026-10-24T11:41:39.703Z",
+      "status": "failed",
+      "toolCitation": "turn152view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "eturn152view3 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Mann_Person\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Mann_Person is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0051",
+      "lemma": "Auto",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Auto_Fahrzeug",
+      "observedAt": "2026-10-24T11:41:39.703Z",
+      "status": "read-facts",
+      "toolCitation": "turn152view4",
+      "facts": {
+        "gender": "neuter",
+        "article": "das",
+        "plural": "die Autos"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0054",
+      "lemma": "Tag",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Tag_Zeiteinheit",
+      "observedAt": "2026-10-24T11:41:39.703Z",
+      "status": "read-facts",
+      "toolCitation": "turn152view5",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Tage"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        },
+        {
+          "field": "article",
+          "line": 84
+        },
+        {
+          "field": "gender",
+          "line": 84
+        },
+        {
+          "field": "plural",
+          "line": 96
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

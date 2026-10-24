@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:42:55.710Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0007",
+      "lemma": "gut",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gut",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view0",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 81
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0008",
+      "lemma": "klein",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/klein",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view1",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0009",
+      "lemma": "mit",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/mit_inklusive_auch_mitsamt",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view2",
+      "facts": {
+        "partOfSpeechLabel": "Präposition"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0010",
+      "lemma": "in",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/in_innen",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view3",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        },
+        {
+          "field": "governs",
+          "line": 109
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0018",
+      "lemma": "freundlich",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/freundlich",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view4",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0019",
+      "lemma": "neu",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/neu",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view5",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/aus",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "failed",
+      "toolCitation": "turn156view6",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn156view6 [wordlim: 200] Source: find({\"ref_id\":\"https://www.duden.de/rechtschreibung/aus\",\"pattern\":\"Wortart\"}); Total lines: 1 No matching text found for \"Wortart\""
+    },
+    {
+      "entryId": "wl-0052",
+      "lemma": "links",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/links_seitwaerts",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view7",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 77
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0053",
+      "lemma": "rechts",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/rechts_rechtsseitig_rechterseits",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view8",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 77
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0059",
+      "lemma": "heute",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/heute",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view9",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 77
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0060",
+      "lemma": "morgen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/morgen",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view10",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 77
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0061",
+      "lemma": "jetzt",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/jetzt_nun_heute_inzwischen",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view11",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 77
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/frueh_juengst",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view12",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0063",
+      "lemma": "spät",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/spaet",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view13",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0080",
+      "lemma": "gern",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/gern",
+      "observedAt": "2026-10-24T11:42:53.702Z",
+      "status": "read-facts",
+      "toolCitation": "turn156view14",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

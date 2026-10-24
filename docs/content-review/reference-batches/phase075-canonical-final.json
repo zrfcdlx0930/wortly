@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:48:20.827Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0069",
+      "lemma": "lesen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/lesen_dozieren",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn163view0",
+      "facts": {
+        "present.ich": "lese",
+        "present.du": "liest",
+        "present.erSieEs": "liest",
+        "present.wir": "lesen",
+        "present.ihr": "lest",
+        "present.sieSie": "lesen",
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 86
+        },
+        {
+          "field": "present.du",
+          "line": 87
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 88
+        },
+        {
+          "field": "present.wir",
+          "line": 89
+        },
+        {
+          "field": "present.ihr",
+          "line": 90
+        },
+        {
+          "field": "present.sieSie",
+          "line": 91
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Lampe",
+      "observedAt": null,
+      "status": "failed",
+      "toolCitation": "turn163view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "rror () citeturn163view1 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Lampe\",\"lineno\":75}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Lampe is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0049",
+      "lemma": "Zug",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Zug_Kolonne",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn163view2",
+      "facts": {
+        "gender": "masculine",
+        "article": "der",
+        "plural": "die Züge"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        },
+        {
+          "field": "article",
+          "line": 87
+        },
+        {
+          "field": "gender",
+          "line": 87
+        },
+        {
+          "field": "plural",
+          "line": 99
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/aus_Praeposition",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn163view3",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        },
+        {
+          "field": "governs",
+          "line": 176
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

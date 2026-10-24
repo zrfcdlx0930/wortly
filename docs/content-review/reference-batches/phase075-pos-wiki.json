@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:42:57.206Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0007",
+      "lemma": "gut",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/gut",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view0",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 176
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0008",
+      "lemma": "klein",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/klein",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-partial",
+      "toolCitation": "turn157view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0009",
+      "lemma": "mit",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/mit",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view2",
+      "facts": {
+        "partOfSpeechLabel": "Präposition",
+        "governs": ["dative"]
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 171
+        },
+        {
+          "field": "governs",
+          "line": 187
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0010",
+      "lemma": "in",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/in",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "failed",
+      "toolCitation": "turn157view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn157view3 [wordlim: 200] Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/in\",\"pattern\":\"Präposition\"}); Total lines: 1 No matching text found for \"Präposition\""
+    },
+    {
+      "entryId": "wl-0018",
+      "lemma": "freundlich",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/freundlich",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view4",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 131
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0019",
+      "lemma": "neu",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/neu",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view5",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 173
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/aus",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view6",
+      "facts": {
+        "partOfSpeechLabel": "Präposition"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 153
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0052",
+      "lemma": "links",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/links",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-partial",
+      "toolCitation": "turn157view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0053",
+      "lemma": "rechts",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/rechts",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-partial",
+      "toolCitation": "turn157view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": ["Duden"],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0059",
+      "lemma": "heute",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/heute",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "failed",
+      "toolCitation": "turn157view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": ".wiktionary.org/wiki/heute) citeturn157view9 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"https://de.wiktionary.org/wiki/heute\",\"pattern\":\"Adverb\"}); Total lines: 507 No matching text found for \"Adverb\""
+    },
+    {
+      "entryId": "wl-0060",
+      "lemma": "morgen",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/morgen",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view10",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 165
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0061",
+      "lemma": "jetzt",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/jetzt",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view11",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 147
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/fr%C3%BCh",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view12",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 140
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0063",
+      "lemma": "spät",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/sp%C3%A4t",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view13",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 139
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0080",
+      "lemma": "gern",
+      "source": "wiktionary",
+      "requestedUrl": "https://de.wiktionary.org/wiki/gern",
+      "observedAt": "2026-10-24T11:42:54.318Z",
+      "status": "read-facts",
+      "toolCitation": "turn157view14",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 124
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

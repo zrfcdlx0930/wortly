@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:37:32.654Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0005",
+      "lemma": "lernen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/lernen",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "read-facts",
+      "toolCitation": "turn136view0",
+      "facts": {
+        "present.ich": "lerne",
+        "present.du": "lernst",
+        "present.erSieEs": "lernt",
+        "present.wir": "lernen",
+        "present.ihr": "lernt",
+        "present.sieSie": "lernen",
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 86
+        },
+        {
+          "field": "present.du",
+          "line": 87
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 88
+        },
+        {
+          "field": "present.wir",
+          "line": 89
+        },
+        {
+          "field": "present.ihr",
+          "line": 90
+        },
+        {
+          "field": "present.sieSie",
+          "line": 91
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0006",
+      "lemma": "gehen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/gehen",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "read-facts",
+      "toolCitation": "turn136view1",
+      "facts": {
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/heiszen",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "failed",
+      "toolCitation": "turn136view2",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn136view2 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/konjugation/heiszen\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/konjugation/heiszen is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0013",
+      "lemma": "kommen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/kommen",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "read-facts",
+      "toolCitation": "turn136view3",
+      "facts": {
+        "present.ich": "komme",
+        "present.du": "kommst",
+        "present.erSieEs": "kommt",
+        "present.wir": "kommen",
+        "present.ihr": "kommt",
+        "present.sieSie": "kommen",
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 80
+        },
+        {
+          "field": "present.du",
+          "line": 81
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 82
+        },
+        {
+          "field": "present.wir",
+          "line": 83
+        },
+        {
+          "field": "present.ihr",
+          "line": 84
+        },
+        {
+          "field": "present.sieSie",
+          "line": 85
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0014",
+      "lemma": "wohnen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/wohnen",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "read-facts",
+      "toolCitation": "turn136view4",
+      "facts": {
+        "present.ich": "wohne",
+        "present.du": "wohnst",
+        "present.erSieEs": "wohnt",
+        "present.wir": "wohnen",
+        "present.ihr": "wohnt",
+        "present.sieSie": "wohnen",
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 86
+        },
+        {
+          "field": "present.du",
+          "line": 87
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 88
+        },
+        {
+          "field": "present.wir",
+          "line": 89
+        },
+        {
+          "field": "present.ihr",
+          "line": 90
+        },
+        {
+          "field": "present.sieSie",
+          "line": 91
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0015",
+      "lemma": "sprechen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/sprechen",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "read-facts",
+      "toolCitation": "turn136view5",
+      "facts": {
+        "present.ich": "spreche",
+        "present.du": "sprichst",
+        "present.erSieEs": "spricht",
+        "present.wir": "sprechen",
+        "present.ihr": "sprecht",
+        "present.sieSie": "sprechen",
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 86
+        },
+        {
+          "field": "present.du",
+          "line": 87
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 88
+        },
+        {
+          "field": "present.wir",
+          "line": 89
+        },
+        {
+          "field": "present.ihr",
+          "line": 90
+        },
+        {
+          "field": "present.sieSie",
+          "line": 91
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0016",
+      "lemma": "sein",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/sein_Verb_Vollverb",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "read-facts",
+      "toolCitation": "turn136view6",
+      "facts": {
+        "present.ich": "bin",
+        "present.du": "bist",
+        "present.erSieEs": "ist",
+        "present.wir": "sind",
+        "present.ihr": "seid",
+        "present.sieSie": "sind",
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "present.ich",
+          "line": 86
+        },
+        {
+          "field": "present.du",
+          "line": 87
+        },
+        {
+          "field": "present.erSieEs",
+          "line": 88
+        },
+        {
+          "field": "present.wir",
+          "line": 89
+        },
+        {
+          "field": "present.ihr",
+          "line": 90
+        },
+        {
+          "field": "present.sieSie",
+          "line": 91
+        },
+        {
+          "field": "partOfSpeechLabel",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/konjugation/haben",
+      "observedAt": "2026-10-24T11:37:30.537Z",
+      "status": "failed",
+      "toolCitation": "turn136view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn136view7 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/konjugation/haben\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/konjugation/haben is not accessible via this tool."
+    }
+  ]
+}

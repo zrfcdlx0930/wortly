@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:29:17.418Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0011",
+      "lemma": "Name",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Name",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "failed",
+      "toolCitation": "turn122view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn122view0 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/Name\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/Name is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0012",
+      "lemma": "heißen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/heiszen",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "failed",
+      "toolCitation": "turn122view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn122view1 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/heiszen\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/heiszen is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0013",
+      "lemma": "kommen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/kommen",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "read-facts",
+      "toolCitation": "turn122view2",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 80
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0014",
+      "lemma": "wohnen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/wohnen",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "read-facts",
+      "toolCitation": "turn122view3",
+      "facts": {
+        "partOfSpeechLabel": "schwaches Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0015",
+      "lemma": "sprechen",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/sprechen",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "read-facts",
+      "toolCitation": "turn122view4",
+      "facts": {
+        "partOfSpeechLabel": "starkes Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0016",
+      "lemma": "sein",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/sein_Verb_Vollverb",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "read-facts",
+      "toolCitation": "turn122view5",
+      "facts": {
+        "partOfSpeechLabel": "unregelmäßiges Verb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0017",
+      "lemma": "haben",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/haben",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "failed",
+      "toolCitation": "turn122view6",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn122view6 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/haben\",\"lineno\":120}); Total lines: 1 L0: Failed to fetch https://www.duden.de/rechtschreibung/haben: (404) Not Found"
+    },
+    {
+      "entryId": "wl-0018",
+      "lemma": "freundlich",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/freundlich",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "read-facts",
+      "toolCitation": "turn122view7",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 78
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0019",
+      "lemma": "neu",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/neu",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "read-facts",
+      "toolCitation": "turn122view8",
+      "facts": {
+        "partOfSpeechLabel": "Adjektiv"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 79
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0020",
+      "lemma": "aus",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/aus",
+      "observedAt": "2026-10-24T11:29:16.166Z",
+      "status": "failed",
+      "toolCitation": "turn122view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn122view9 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/aus\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/aus is not accessible via this tool."
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:30:07.810Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0031",
+      "lemma": "Kind",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Kind",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-partial",
+      "toolCitation": "turn124view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0032",
+      "lemma": "Bruder",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Bruder",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-partial",
+      "toolCitation": "turn124view1",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0033",
+      "lemma": "Schwester",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Schwester",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-facts",
+      "toolCitation": "turn124view2",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Schwestern"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 80
+        },
+        {
+          "field": "article",
+          "line": 57
+        },
+        {
+          "field": "plural",
+          "line": 173
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0034",
+      "lemma": "Freund",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Freund",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-partial",
+      "toolCitation": "turn124view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0035",
+      "lemma": "Freundin",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Freundin",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-facts",
+      "toolCitation": "turn124view4",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Freundinnen"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        },
+        {
+          "field": "plural",
+          "line": 169
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0036",
+      "lemma": "Familie",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Familie",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-facts",
+      "toolCitation": "turn124view5",
+      "facts": {
+        "gender": "feminine",
+        "article": "die",
+        "plural": "die Familien"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 79
+        },
+        {
+          "field": "article",
+          "line": 56
+        },
+        {
+          "field": "plural",
+          "line": 159
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0037",
+      "lemma": "Mann",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Mann",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "failed",
+      "toolCitation": "turn124view6",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "Internal Error () citeturn124view6 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/rechtschreibung/Mann\",\"lineno\":120}); Total lines: 1 L0: URL https://www.duden.de/rechtschreibung/Mann is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0038",
+      "lemma": "Frau",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Frau",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-partial",
+      "toolCitation": "turn124view7",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0039",
+      "lemma": "Tisch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Tisch",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-partial",
+      "toolCitation": "turn124view8",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0040",
+      "lemma": "Stuhl",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Stuhl",
+      "observedAt": "2026-10-24T11:30:06.550Z",
+      "status": "read-partial",
+      "toolCitation": "turn124view9",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

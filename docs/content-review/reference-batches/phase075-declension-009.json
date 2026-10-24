@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T11:35:29.337Z",
+  "scope": "实际Web返回的原子事实、定位与失败；不是人工审核或许可批准，不复制完整词典释义/例句",
+  "records": [
+    {
+      "entryId": "wl-0024",
+      "lemma": "Tee",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Tee",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "failed",
+      "toolCitation": "turn131view0",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "al Error () citeturn131view0 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Tee\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Tee is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0027",
+      "lemma": "Banane",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Banane",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "read-facts",
+      "toolCitation": "turn131view1",
+      "facts": {
+        "gender": "feminine"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 71
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0028",
+      "lemma": "Ei",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Ei",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "read-facts",
+      "toolCitation": "turn131view2",
+      "facts": {
+        "gender": "neuter"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0029",
+      "lemma": "Mutter",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Mutter",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "failed",
+      "toolCitation": "turn131view3",
+      "facts": {},
+      "locations": [],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": "or () citeturn131view3 [wordlim: 200] Source: open({\"ref_id\":\"https://www.duden.de/deklination/substantive/Mutter\",\"lineno\":80}); Total lines: 1 L0: URL https://www.duden.de/deklination/substantive/Mutter is not accessible via this tool."
+    },
+    {
+      "entryId": "wl-0030",
+      "lemma": "Vater",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Vater",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "read-facts",
+      "toolCitation": "turn131view4",
+      "facts": {
+        "gender": "masculine"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0031",
+      "lemma": "Kind",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Kind",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "read-facts",
+      "toolCitation": "turn131view5",
+      "facts": {
+        "gender": "neuter"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 63
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0032",
+      "lemma": "Bruder",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Bruder",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "read-facts",
+      "toolCitation": "turn131view6",
+      "facts": {
+        "gender": "masculine"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    },
+    {
+      "entryId": "wl-0033",
+      "lemma": "Schwester",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/deklination/substantive/Schwester",
+      "observedAt": "2026-10-24T11:35:28.100Z",
+      "status": "read-facts",
+      "toolCitation": "turn131view7",
+      "facts": {
+        "gender": "feminine"
+      },
+      "locations": [
+        {
+          "field": "gender",
+          "line": 66
+        }
+      ],
+      "independenceConfirmed": false,
+      "crossReferencesVisible": [],
+      "error": null,
+      "entryIdentity": true
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 export function extractObservations(raw, intended, observedAt) {
   const clean = (text) =>
     text
+      .replace(/【\d+†([^】]*)】/g, (_, value) => value.split('†')[0])
       .replace(/cite[^†]+†([^]*)/g, (_, value) => value.split('†')[0])
       .replace(/[\u00ad\u200b]/g, '')
       .replace(/\s+/g, ' ')
@@ -21,23 +22,29 @@ export function extractObservations(raw, intended, observedAt) {
       const target = intended.find(
         (item) =>
           decodeURIComponent(item.url) ===
-          decodeURIComponent(args.ref_id ?? ''),
+            decodeURIComponent(args.ref_id ?? '') ||
+          item.toolReferences?.includes(args.ref_id),
       )
       if (!target) return null
-      const lines = [...part.matchAll(/L(\d+):([\s\S]*?)(?=L\d+:|$)/g)].map(
-        (match) => ({ line: Number(match[1]), text: clean(match[2]) }),
-      )
+      const lines = [...part.matchAll(/L(\d+):([\s\S]*?)(?=L\d+:|$)/g)]
+        .map((match) => ({ line: Number(match[1]), text: clean(match[2]) }))
+        .filter((line) => line.text)
       const failed =
         /Failed to fetch|not accessible via this tool|is not safe to open/.test(
           part,
-        ) || !lines.some((line) => line.line > 5)
+        )
+      const noExcerpt = !lines.some((line) => line.line > 5)
       const record = {
         entryId: target.id,
         lemma: target.lemma,
         source: target.source,
         requestedUrl: target.url,
         observedAt,
-        status: failed ? 'failed' : 'read-partial',
+        status: failed
+          ? 'failed'
+          : noExcerpt
+            ? 'no-matching-excerpt'
+            : 'read-partial',
         toolCitation: part.match(/cite(turn\w+)/)?.[1] ?? null,
         facts: {},
         locations: [],
@@ -46,9 +53,9 @@ export function extractObservations(raw, intended, observedAt) {
           target.source === 'wiktionary' && part.includes('Duden')
             ? ['Duden']
             : [],
-        error: failed ? clean(part).slice(-240) : null,
+        error: failed || noExcerpt ? clean(part).slice(-240) : null,
       }
-      if (failed) return record
+      if (failed || noExcerpt) return record
       const title = clean(part.trim().split('\n')[0].split(' (http')[0])
       const escaped = target.lemma.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
       record.entryIdentity = new RegExp(
@@ -112,9 +119,99 @@ export function extractObservations(raw, intended, observedAt) {
               header.text.match(/,\s*(der|die|das)$/)[1],
               header.line,
             )
+          const plural = lines.find((line) =>
+            /Plural:\s*die\s+[\p{L}ß-]+(?=[\s,;]|$)/u.test(line.text),
+          )
+          if (plural) {
+            const form = plural.text.match(
+              /Plural:\s*die\s+([\p{L}ß-]+)(?=[\s,;]|$)/u,
+            )[1]
+            add('plural', 'die ' + form, plural.line)
+          }
         }
       }
+      if (
+        target.pos === 'noun' &&
+        lines.some((line) => line.text === '### Deklination')
+      ) {
+        const column = (label) => {
+          const at = lines.findIndex((line) => line.text === '* ' + label)
+          const cases = lines
+            .slice(Math.max(0, at - 4), at)
+            .map((line) => line.text.replace(/^\* /, ''))
+          return at >= 4 &&
+            cases.join('|') === 'Nominativ|Akkusativ|Dativ|Genitiv'
+            ? lines[at + 1]
+            : undefined
+        }
+        const singular = column('Singular'),
+          plural = column('Plural')
+        const article = singular?.text.match(/^\* (der|die|das)\s+/)?.[1]
+        if (article) {
+          add('article', article, singular.line)
+          add(
+            'gender',
+            { der: 'masculine', die: 'feminine', das: 'neuter' }[article],
+            singular.line,
+          )
+        }
+        if (
+          plural &&
+          /^\* die\s+[\p{L}ß-]+(?:\s+(?:und|oder)\s+[\p{L}ß-]+)?$/u.test(
+            plural.text,
+          )
+        )
+          add('plural', plural.text.slice(2), plural.line)
+      }
       if (target.pos === 'verb') {
+        // Duden把六人称表头和直陈式现在时值按项目列表返回；必须同时验证顺序。
+        const indicative = lines.findIndex(
+          (line) => line.text === '### Indikativ',
+        )
+        const indicativeEnd = lines.findIndex(
+          (line, index) =>
+            index > indicative &&
+            /^### (Konjunktiv|Imperativ|Infinite)/.test(line.text),
+        )
+        if (indicative >= 0) {
+          const table = lines.slice(
+            indicative + 1,
+            indicativeEnd < 0 ? undefined : indicativeEnd,
+          )
+          const start = table.findIndex((line) => line.text === '* Präsens')
+          const labels = table
+            .slice(Math.max(0, start - 6), start)
+            .map((line) => line.text.replace(/^\* /, ''))
+          const values = table
+            .slice(start + 1, start + 7)
+            .map((line) => ({
+              ...line,
+              text: line.text.replace(
+                /\s+\((?:mich|dich|sich|uns|euch|mir|dir)(?:\/(?:mich|dich|sich|uns|euch|mir|dir))?\)(?:\^\{\d+\})?$/,
+                '',
+              ),
+            }))
+          if (
+            start >= 6 &&
+            labels.join('|') === 'ich|du|er/sie/es|wir|ihr|sie' &&
+            values.length === 6 &&
+            values.every((line) => /^\* [\p{L}ß-]+$/u.test(line.text))
+          ) {
+            for (const [index, key] of [
+              'ich',
+              'du',
+              'erSieEs',
+              'wir',
+              'ihr',
+              'sieSie',
+            ].entries())
+              add(
+                'present.' + key,
+                values[index].text.slice(2),
+                values[index].line,
+              )
+          }
+        }
         // 必须定位独立的现在时标题，不能把不定式/命令式/过去时混入。
         const start = lines.findIndex((line) => line.text === 'Präsens')
         if (start >= 0) {
@@ -173,9 +270,20 @@ export function extractObservations(raw, intended, observedAt) {
         const values = []
         if (rows.some((line) => /mit Dativ/.test(line.text)))
           values.push('dative')
-        if (rows.some((line) => /mit Akkusativ/.test(line.text)))
+        if (
+          rows.some((line) =>
+            /mit (?:Dativ (?:und|oder) )?Akkusativ/.test(line.text),
+          )
+        )
           values.push('accusative')
-        if (values.length) add('governs', values, rows[0].line)
+        if (values.length)
+          add(
+            target.lemma === 'in' && values.length === 1
+              ? 'governs.observedCases'
+              : 'governs',
+            values,
+            rows[0].line,
+          )
       }
       if (Object.keys(record.facts).length) record.status = 'read-facts'
       return record
