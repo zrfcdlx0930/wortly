@@ -1,0 +1,440 @@
+
+> wortly@0.1.0 evidence:test
+> node --test scripts/competition-evidence.test.mjs
+
+✔ 敏感 token、邮箱与私人路径脱敏，项目路径转为占位符 (1.4599ms)
+✖ 原始 Prompt 被改动时检查失败 (266.9043ms)
+✖ 未提交和未跟踪的代码也有实际内容哈希，不把 HEAD 冒充被测代码 (247.7772ms)
+✖ 新阶段保存原文和起始 HEAD，拒绝覆盖或路径穿越 (233.8803ms)
+✖ 追问另存且不更改原始 Prompt (251.1531ms)
+✖ 含敏感信息的原始任务拒绝写入归档 (233.8187ms)
+✖ 可见消息导入只接受当前项目和用户/助手角色 (232.8719ms)
+✖ 索引使用真实 Git 哈希和提交时间，不导出作者邮箱 (234.5641ms)
+✖ 提交后重复同步幂等，且不生成任何额外提交 (250.2952ms)
+✖ 已有钩子配置不会被覆盖 (235.6738ms)
+✖ 本地收件目录的敏感待审材料不会被自动复制或扫描 (233.5091ms)
+✖ 继承的全局钩子配置也不会被本项目覆盖 (249.0068ms)
+✖ 测试执行器拒绝任意未允许的命令配置 (234.614ms)
+✖ 测试结束追加报告时保留运行期间新增的阶段范围 (233.0239ms)
+✖ 当前阶段不允许的应用文件不能借旧任务提交 (253.5794ms)
+✖ 真实 Git 钩子在隔离仓库内生效：提交前拦截、提交后归档 (235.7316ms)
+✖ 阶段文档检查点纳入证据后保持干净，不生成递归提交 (237.8455ms)
+✖ 代码未提交时拒绝生成文档检查点 (234.0527ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 1
+ℹ fail 17
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4234.3738
+
+✖ failing tests:
+
+test at scripts\competition-evidence.test.mjs:122:1
+✖ 原始 Prompt 被改动时检查失败 (266.9043ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 43400,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:132:1
+✖ 未提交和未跟踪的代码也有实际内容哈希，不把 HEAD 冒充被测代码 (247.7772ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 28420,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:148:1
+✖ 新阶段保存原文和起始 HEAD，拒绝覆盖或路径穿越 (233.8803ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 16388,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:180:1
+✖ 追问另存且不更改原始 Prompt (251.1531ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 9652,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:201:1
+✖ 含敏感信息的原始任务拒绝写入归档 (233.8187ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 52500,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:220:1
+✖ 可见消息导入只接受当前项目和用户/助手角色 (232.8719ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 32864,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:252:1
+✖ 索引使用真实 Git 哈希和提交时间，不导出作者邮箱 (234.5641ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 21416,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:268:1
+✖ 提交后重复同步幂等，且不生成任何额外提交 (250.2952ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 24072,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:279:1
+✖ 已有钩子配置不会被覆盖 (235.6738ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 26620,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:289:1
+✖ 本地收件目录的敏感待审材料不会被自动复制或扫描 (233.5091ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 43272,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:299:1
+✖ 继承的全局钩子配置也不会被本项目覆盖 (249.0068ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 18552,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:323:1
+✖ 测试执行器拒绝任意未允许的命令配置 (234.614ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 16028,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:328:1
+✖ 测试结束追加报告时保留运行期间新增的阶段范围 (233.0239ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 32504,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:354:1
+✖ 当前阶段不允许的应用文件不能借旧任务提交 (253.5794ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 50440,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:365:1
+✖ 真实 Git 钩子在隔离仓库内生效：提交前拦截、提交后归档 (235.7316ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 1852,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:406:1
+✖ 阶段文档检查点纳入证据后保持干净，不生成递归提交 (237.8455ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 33936,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }
+
+test at scripts\competition-evidence.test.mjs:433:1
+✖ 代码未提交时拒绝生成文档检查点 (234.0527ms)
+  Error: Command failed: git init -q
+  error: could not write config file [PRIVATE_PATH] Permission denied
+  fatal: could not set 'core.repositoryformatversion' to '0'
+  
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:942:11)
+      at execFileSync (node:child_process:978:15)
+      at command (file:///[PRIVATE_PATH])
+      at fixture (file:///[PRIVATE_PATH])
+      at TestContext.<anonymous> (file:///[PRIVATE_PATH])
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18) {
+    status: 128,
+    signal: null,
+    output: [ null, '', "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n" ],
+    pid: 46704,
+    stdout: '',
+    stderr: "error: could not write config file [PRIVATE_PATH] Permission denied\nfatal: could not set 'core.repositoryformatversion' to '0'\n"
+  }

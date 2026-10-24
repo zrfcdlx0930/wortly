@@ -4,7 +4,7 @@
 
 当前阶段：07.3；当前归档任务：phase073。
 
-索引覆盖的内容提交：edb45cfd5b273d1f4e49a04ee0d13c596589406a。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：40556592c127fb6adf6a1f415cb0a9ba9991f6c6。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -36,7 +36,7 @@
 - **UI视觉与交互体验统一优化**： [Prompt](prompt-history/phase072-ui-polish/original-prompt.txt) · [工作摘要](prompt-history/phase072-ui-polish/work-summary.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-05-00-459Z.md) · [可见消息](prompt-history/phase072-ui-polish/visible-messages-2026-10-22T05-22-10-996Z.md) · 待手动导出
 - **德语词卡3D翻转交互**： [Prompt](prompt-history/phase072-flip3d/original-prompt.txt) · [工作摘要](prompt-history/phase072-flip3d/work-summary.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-22T12-02-31-305Z.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-23T02-07-13-364Z.md) · 待手动导出
 - **深色模式与正式产品界面收尾**： [Prompt](prompt-history/phase072-dark/original-prompt.txt) · [工作摘要](prompt-history/phase072-dark/work-summary.md) · [可见消息](prompt-history/phase072-dark/visible-messages-2026-10-23T02-51-34-259Z.md) · [可见消息](prompt-history/phase072-dark/visible-messages-2026-10-23T11-53-51-030Z.md) · 待手动导出
-- **跨设备测试与PWA安装分发准备**： [Prompt](prompt-history/phase073/original-prompt.txt) · [工作摘要](prompt-history/phase073/work-summary.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-23T12-26-20-093Z.md) · 待手动导出
+- **跨设备测试与PWA安装分发准备**： [Prompt](prompt-history/phase073/original-prompt.txt) · [工作摘要](prompt-history/phase073/work-summary.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-23T12-26-20-093Z.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-24T04-47-21-947Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -262,6 +262,20 @@
 - [unit](test-results/2026-10-23T12-32-25-161Z-unit.json)：退出码 0，2026-10-23T12:32:25.161Z，38179ms；[原始输出](test-results/2026-10-23T12-32-25-161Z-unit.log)
 - [typecheck](test-results/2026-10-23T12-36-56-325Z-typecheck.json)：退出码 0，2026-10-23T12:36:56.325Z，10829ms；[原始输出](test-results/2026-10-23T12-36-56-325Z-typecheck.log)
 - [lint](test-results/2026-10-23T12-39-51-336Z-lint.json)：退出码 0，2026-10-23T12:39:51.336Z，12260ms；[原始输出](test-results/2026-10-23T12-39-51-336Z-lint.log)
+- [build](test-results/2026-10-23T12-42-59-314Z-build.json)：退出码 0，2026-10-23T12:42:59.314Z，21237ms；[原始输出](test-results/2026-10-23T12-42-59-314Z-build.log)
+- [friends](test-results/2026-10-23T12-44-08-944Z-friends.json)：退出码 0，2026-10-23T12:44:08.944Z，21641ms；[原始输出](test-results/2026-10-23T12-44-08-944Z-friends.log)
+- [desktop](test-results/2026-10-24T03-38-28-961Z-desktop.json)：退出码 1，2026-10-24T03:38:28.961Z，1961ms；[原始输出](test-results/2026-10-24T03-38-28-961Z-desktop.log)
+- [desktop](test-results/2026-10-24T03-50-52-953Z-desktop.json)：退出码 1，2026-10-24T03:50:52.953Z，254329ms；[原始输出](test-results/2026-10-24T03-50-52-953Z-desktop.log)
+- [desktop](test-results/2026-10-24T04-12-42-656Z-desktop.json)：退出码 1，2026-10-24T04:12:42.656Z，183163ms；[原始输出](test-results/2026-10-24T04-12-42-656Z-desktop.log)
+- [desktop](test-results/2026-10-24T04-32-36-273Z-desktop.json)：退出码 0，2026-10-24T04:32:36.273Z，78355ms；[原始输出](test-results/2026-10-24T04-32-36-273Z-desktop.log)
+- [e2e](test-results/2026-10-24T04-35-09-172Z-e2e.json)：退出码 0，2026-10-24T04:35:09.172Z，110235ms；[原始输出](test-results/2026-10-24T04-35-09-172Z-e2e.log)
+- [typecheck](test-results/2026-10-24T04-38-00-679Z-typecheck.json)：退出码 0，2026-10-24T04:38:00.679Z，8249ms；[原始输出](test-results/2026-10-24T04-38-00-679Z-typecheck.log)
+- [lint](test-results/2026-10-24T04-38-44-548Z-lint.json)：退出码 0，2026-10-24T04:38:44.548Z，9891ms；[原始输出](test-results/2026-10-24T04-38-44-548Z-lint.log)
+- [archive](test-results/2026-10-24T04-40-13-152Z-archive.json)：退出码 1，2026-10-24T04:40:13.152Z，5295ms；[原始输出](test-results/2026-10-24T04-40-13-152Z-archive.log)
+- [archive](test-results/2026-10-24T04-41-06-062Z-archive.json)：退出码 0，2026-10-24T04:41:06.062Z，24101ms；[原始输出](test-results/2026-10-24T04-41-06-062Z-archive.log)
+- [format](test-results/2026-10-24T04-42-33-549Z-format.json)：退出码 1，2026-10-24T04:42:33.549Z，12770ms；[原始输出](test-results/2026-10-24T04-42-33-549Z-format.log)
+- [desktop](test-results/2026-10-24T04-45-21-815Z-desktop.json)：退出码 0，2026-10-24T04:45:21.815Z，75733ms；[原始输出](test-results/2026-10-24T04-45-21-815Z-desktop.log)
+- [format](test-results/2026-10-24T04-47-52-048Z-format.json)：退出码 0，2026-10-24T04:47:52.048Z，11227ms；[原始输出](test-results/2026-10-24T04-47-52-048Z-format.log)
 
 ## 快速入口
 

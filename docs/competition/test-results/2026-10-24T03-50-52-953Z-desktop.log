@@ -1,0 +1,271 @@
+
+> wortly@0.1.0 test:desktop
+> playwright test --config playwright.distribution.config.ts
+
+[WebServer] (node:51812) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:41952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 16 tests using 1 worker
+
+(node:49412) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   1 [chrome] › e2e\distribution.spec.ts:66:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (1.1s)
+(node:53032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   2 [chrome] › e2e\distribution.spec.ts:166:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (1.5m)
+(node:39060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 [chrome] › e2e\distribution.spec.ts:223:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (3.2s)
+  ok  4 [chrome] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (7.7s)
+  ok  5 [chrome] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (1.4s)
+  ok  6 [chrome] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认 (1.6s)
+  ok  7 [chrome] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认 (1.5s)
+  x   8 [chrome] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 (6.4s)
+(node:52312) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   9 [msedge] › e2e\distribution.spec.ts:66:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (1.4s)
+(node:37252) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  10 [msedge] › e2e\distribution.spec.ts:166:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (1.5m)
+(node:42636) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 11 [msedge] › e2e\distribution.spec.ts:223:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (3.6s)
+  ok 12 [msedge] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (5.7s)
+  ok 13 [msedge] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (1.5s)
+  ok 14 [msedge] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认 (1.8s)
+  ok 15 [msedge] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认 (1.7s)
+  x  16 [msedge] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 (8.5s)
+
+
+  1) [chrome] › e2e\distribution.spec.ts:66:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ──────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "errorArguments": Array [],
+    +     "errorId": "in-incognito",
+    +   },
+    + ]
+
+       95 |     expect(
+       96 |       (await cdp.send('Page.getInstallabilityErrors')).installabilityErrors,
+    >  97 |     ).toEqual([])
+          |       ^
+       98 |     await cdp.detach()
+       99 |     await context.setOffline(true)
+      100 |     await page.goto(url + '#/words/wl-0001')
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:97:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chrome\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chrome] › e2e\distribution.spec.ts:166:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ───────────────
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for getByLabel('每日新词', { exact: true })
+
+
+      173 |   const formalBefore = await snapshot(page, 'wortly-learning-v1')
+      174 |   await page.goto(origin + '/#/settings/demo')
+    > 175 |   await page.getByLabel('每日新词', { exact: true }).selectOption('5')
+          |                                                  ^
+      176 |   await expect(page.getByLabel('每日新词', { exact: true })).toBeEnabled()
+      177 |   await page.evaluate(async () => {
+      178 |     await navigator.serviceWorker.ready
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:175:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chrome] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 ─────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      58 |       return undefined
+      59 |     }
+    > 60 |     await expect.poll(async () => Boolean(await standalone())).toBe(true)
+         |                                                                ^
+      61 |     const app = (await standalone())!
+      62 |     await expect(
+      63 |       app.getByRole('heading', { name: '比赛与开发演示' }),
+        at [PROJECT_ROOT]/e2e\pwa-native.spec.ts:60:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [msedge] › e2e\distribution.spec.ts:66:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ──────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 6
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "errorArguments": Array [],
+    +     "errorId": "in-incognito",
+    +   },
+    + ]
+
+       95 |     expect(
+       96 |       (await cdp.send('Page.getInstallabilityErrors')).installabilityErrors,
+    >  97 |     ).toEqual([])
+          |       ^
+       98 |     await cdp.detach()
+       99 |     await context.setOffline(true)
+      100 |     await page.goto(url + '#/words/wl-0001')
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:97:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [msedge] › e2e\distribution.spec.ts:166:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ───────────────
+
+    Test timeout of 90000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 90000ms exceeded.
+    Call log:
+      - waiting for getByLabel('每日新词', { exact: true })
+
+
+      173 |   const formalBefore = await snapshot(page, 'wortly-learning-v1')
+      174 |   await page.goto(origin + '/#/settings/demo')
+    > 175 |   await page.getByLabel('每日新词', { exact: true }).selectOption('5')
+          |                                                  ^
+      176 |   await expect(page.getByLabel('每日新词', { exact: true })).toBeEnabled()
+      177 |   await page.evaluate(async () => {
+      178 |     await navigator.serviceWorker.ready
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:175:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [msedge] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 ─────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      58 |       return undefined
+      59 |     }
+    > 60 |     await expect.poll(async () => Boolean(await standalone())).toBe(true)
+         |                                                                ^
+      61 |     const app = (await standalone())!
+      62 |     await expect(
+      63 |       app.getByRole('heading', { name: '比赛与开发演示' }),
+        at [PROJECT_ROOT]/e2e\pwa-native.spec.ts:60:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-msedge\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-msedge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    [chrome] › e2e\distribution.spec.ts:66:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ───────────────────
+    [chrome] › e2e\distribution.spec.ts:166:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ────────────────
+    [chrome] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 ──────────────────
+    [msedge] › e2e\distribution.spec.ts:66:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ───────────────────
+    [msedge] › e2e\distribution.spec.ts:166:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ────────────────
+    [msedge] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 ──────────────────
+  10 passed (4.2m)

@@ -9,6 +9,9 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "npm run lexicon:validate && npm run typecheck && vite build",
+    "build:friends": "node scripts/prepare-distribution.mjs",
+    "distribution:check": "node scripts/prepare-distribution.mjs --check",
+    "test:desktop": "playwright test --config playwright.distribution.config.ts",
     "preview": "vite preview --host 127.0.0.1",
     "typecheck": "tsc -b",
     "lint": "eslint . --max-warnings 0",

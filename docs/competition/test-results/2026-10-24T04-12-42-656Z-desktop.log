@@ -1,0 +1,217 @@
+
+> wortly@0.1.0 test:desktop
+> playwright test --config playwright.distribution.config.ts
+
+[WebServer] (node:15092) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:40328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 16 tests using 1 worker
+
+(node:40156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chrome] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (2.5s)
+  x   2 [chrome] › e2e\distribution.spec.ts:181:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (6.1s)
+(node:41160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   3 [chrome] › e2e\distribution.spec.ts:240:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (2.6s)
+(node:40728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  4 [chrome] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (6.5s)
+  ok  5 [chrome] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (1.1s)
+  ok  6 [chrome] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认 (1.3s)
+  ok  7 [chrome] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认 (1.3s)
+  ok  8 [chrome] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 (2.8s)
+(node:52712) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   9 [msedge] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (30.0s)
+(node:29728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  10 [msedge] › e2e\distribution.spec.ts:181:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (6.2s)
+(node:45052) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 11 [msedge] › e2e\distribution.spec.ts:240:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (2.6s)
+  ok 12 [msedge] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (5.0s)
+  ok 13 [msedge] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (1.2s)
+  ok 14 [msedge] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认 (1.4s)
+  ok 15 [msedge] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认 (1.4s)
+  ok 16 [msedge] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 (34.6s)
+
+
+  1) [chrome] › e2e\distribution.spec.ts:181:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ───────────────
+
+    TypeError: Cannot read properties of undefined (reading 'progress')
+
+      233 |   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+      234 |   const formalAfter = await snapshot(page, 'wortly-learning-v1')
+    > 235 |   expect(formalAfter.progress).toEqual(formalBefore.progress)
+          |                      ^
+      236 |   expect(formalAfter.reviewLogs).toEqual(formalBefore.reviewLogs)
+      237 |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+      238 | })
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:235:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chrome] › e2e\distribution.spec.ts:240:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 ────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 58
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+    +     "help": "Elements must meet minimum color contrast ratio thresholds",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    +     "id": "color-contrast",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": Object {
+    +               "bgColor": "#9eb1a7",
+    +               "contrastRatio": 2.9,
+    +               "expectedContrastRatio": "4.5:1",
+    +               "fgColor": "#176a4c",
+    +               "fontSize": "11.3pt (15px)",
+    +               "fontWeight": "bold",
+    +               "messageKey": null,
+    +             },
+    +             "id": "color-contrast",
+    +             "impact": "serious",
+    +             "message": "Element has insufficient color contrast of 2.9 (foreground color: #176a4c, background color: #9eb1a7, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1",
+    +             "relatedNodes": Array [
+    +               Object {
+    +                 "html": "<a class=\"button button-quiet\" href=\"#/demo\" data-discover=\"true\">早期词卡样板</a>",
+    +                 "target": Array [
+    +                   "a[href$=\"#/demo\"]",
+    +                 ],
+    +               },
+    +             ],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Element has insufficient color contrast of 2.9 (foreground color: #176a4c, background color: #9eb1a7, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1",
+    +         "html": "<a class=\"button button-quiet\" href=\"#/demo\" data-discover=\"true\">早期词卡样板</a>",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           "a[href$=\"#/demo\"]",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.color",
+    +       "wcag2aa",
+    +       "wcag143",
+    +       "TTv5",
+    +       "TT13.c",
+    +       "EN-301-549",
+    +       "EN-9.1.4.3",
+    +       "ACT",
+    +       "RGAAv4",
+    +       "RGAA-3.2.1",
+    +     ],
+    +   },
+    + ]
+
+      270 |       ),
+      271 |     ).toBe(true)
+    > 272 |     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+          |                                                                   ^
+      273 |     await mkdir('docs/phase073/screenshots', { recursive: true })
+      274 |     await page.screenshot({
+      275 |       path: `docs/phase073/screenshots/${info.project.name}-${width}-guide.png`,
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:272:67
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式-chrome\error-context.md
+
+    Error Context: test-results\desktop\distribution-首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [msedge] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ──────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [msedge] › e2e\distribution.spec.ts:181:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ───────────────
+
+    TypeError: Cannot read properties of undefined (reading 'progress')
+
+      233 |   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+      234 |   const formalAfter = await snapshot(page, 'wortly-learning-v1')
+    > 235 |   expect(formalAfter.progress).toEqual(formalBefore.progress)
+          |                      ^
+      236 |   expect(formalAfter.reviewLogs).toEqual(formalBefore.reviewLogs)
+      237 |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+      238 | })
+        at [PROJECT_ROOT]/e2e\distribution.spec.ts:235:22
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\error-context.md
+
+    Error Context: test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\desktop\distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chrome] › e2e\distribution.spec.ts:181:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ────────────────
+    [chrome] › e2e\distribution.spec.ts:240:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 ─────────────────────
+    [msedge] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ───────────────────
+    [msedge] › e2e\distribution.spec.ts:181:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 ────────────────
+  12 passed (3.0m)

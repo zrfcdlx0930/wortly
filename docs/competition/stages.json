@@ -814,7 +814,8 @@
         "e2e/pwa-native.spec.ts"
       ],
       "prompts": [
-        "docs/competition/prompt-history/phase073/original-prompt.txt"
+        "docs/competition/prompt-history/phase073/original-prompt.txt",
+        "docs/competition/prompt-history/phase073/follow-up-2026-10-24T05-06-32-669Z.txt"
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-10-23T12-32-25-161Z-unit.json",
@@ -822,7 +823,33 @@
         "docs/competition/test-results/2026-10-23T12-39-51-336Z-lint.json",
         "docs/phase073/decisions.md",
         "docs/phase073/human-feedback.md",
-        "docs/phase073/distribution-guide.md"
+        "docs/phase073/distribution-guide.md",
+        "docs/competition/test-results/2026-10-23T12-42-59-314Z-build.json",
+        "docs/competition/test-results/2026-10-23T12-44-08-944Z-friends.json",
+        "docs/competition/test-results/2026-10-24T03-38-28-961Z-desktop.json",
+        "docs/competition/test-results/2026-10-24T03-50-52-953Z-desktop.json",
+        "docs/competition/test-results/2026-10-24T04-12-42-656Z-desktop.json",
+        "docs/competition/test-results/2026-10-24T04-32-36-273Z-desktop.json",
+        "docs/competition/test-results/2026-10-24T04-35-09-172Z-e2e.json",
+        "docs/competition/test-results/2026-10-24T04-38-00-679Z-typecheck.json",
+        "docs/competition/test-results/2026-10-24T04-38-44-548Z-lint.json",
+        "docs/competition/test-results/2026-10-24T04-40-13-152Z-archive.json",
+        "docs/competition/test-results/2026-10-24T04-41-06-062Z-archive.json",
+        "docs/phase073/report.md",
+        "docs/phase073/test-results.md",
+        "docs/phase073/scope-verification.json",
+        "docs/phase073/package-verification.json",
+        "docs/phase073/distribution-check.json",
+        "docs/phase073/regression-preservation.json",
+        "docs/phase073/source-notes.md",
+        "docs/competition/test-results/2026-10-24T04-42-33-549Z-format.json",
+        "docs/competition/test-results/2026-10-24T04-45-21-815Z-desktop.json",
+        "docs/competition/test-results/2026-10-24T04-47-52-048Z-format.json",
+        "docs/phase073/final-desktop-regression-preservation.json",
+        "docs/phase073/browsers/chrome-native.json",
+        "docs/phase073/browsers/msedge-native.json",
+        "docs/phase073/browsers/chrome-compatibility.json",
+        "docs/phase073/browsers/msedge-compatibility.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

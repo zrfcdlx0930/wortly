@@ -1,0 +1,136 @@
+{
+  "edition": "friends",
+  "buildId": "friends-4055659-ce8ea3a336",
+  "builtAt": "2026-10-23T12:44:30.312Z",
+  "baseCommit": "40556592c127fb6adf6a1f415cb0a9ba9991f6c6",
+  "sourceDigest": "ce8ea3a3362e5251b583f6ea2223d9e7b7eeb61c50e0c54a2a10a7693478a955",
+  "words": "80draft；未获语言和授权批准",
+  "files": [
+    {
+      "file": "_headers",
+      "bytes": 148,
+      "sha256": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741"
+    },
+    {
+      "file": "appearance-init.js",
+      "bytes": 675,
+      "sha256": "6599fb8f145475c96c0d62f03f7f381085e92f11b2abade749c6cb525a8489d7"
+    },
+    {
+      "file": "assets/LearningPage-Bu2LUoZ_.js",
+      "bytes": 10073,
+      "sha256": "b50de31bd039462e36f1982949a64f46f6a6710a97d411ec044d5f156c588c7a"
+    },
+    {
+      "file": "assets/ReviewPage-nguuRQGw.js",
+      "bytes": 8673,
+      "sha256": "ece99fe3a8e84a3b448a6527dbf79eb29cfc8a4a36e3632e001aa89404b3b6b7"
+    },
+    {
+      "file": "assets/StudyPage-CzlB-5fD.js",
+      "bytes": 3557,
+      "sha256": "c532570ab81f7c0414f496cbad9703becfa7c74575d2ff1a412c4a314acddc01"
+    },
+    {
+      "file": "assets/XCircle.es-B0kwzlFS.js",
+      "bytes": 2451,
+      "sha256": "ba5dd51b005e1ebf7ebdc754e03202d848fab42f325fb19ea3f34deefb74fd16"
+    },
+    {
+      "file": "assets/index-D3TrlJAZ.js",
+      "bytes": 654356,
+      "sha256": "fb902275293b758efd426714e3ba5c47d7a36d5f72e2b13e5d3bf897392e3b45"
+    },
+    {
+      "file": "assets/index-D4u0YaYR.css",
+      "bytes": 53709,
+      "sha256": "107788f3295f1c3ddebcc740de9ca1b766be32962b75d3be557ea0c56d0d5d4a"
+    },
+    {
+      "file": "assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2",
+      "bytes": 27908,
+      "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e"
+    },
+    {
+      "file": "assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+      "bytes": 31076,
+      "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d"
+    },
+    {
+      "file": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "bytes": 5653,
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9"
+    },
+    {
+      "file": "icons/apple-touch-icon.png",
+      "bytes": 4589,
+      "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611"
+    },
+    {
+      "file": "icons/icon-192.png",
+      "bytes": 4845,
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+    },
+    {
+      "file": "icons/icon-512.png",
+      "bytes": 16540,
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+    },
+    {
+      "file": "icons/maskable-512.png",
+      "bytes": 13625,
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+    },
+    {
+      "file": "icons/wortly.svg",
+      "bytes": 407,
+      "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7"
+    },
+    {
+      "file": "index.html",
+      "bytes": 878,
+      "sha256": "d01a7fc9f8b3706fc6585eab04a09ac4631a51c33fedddead9a4e6b2b619ada7"
+    },
+    {
+      "file": "licenses/Nunito-Sans-OFL.txt",
+      "bytes": 4526,
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "licenses/Phosphor-MIT.txt",
+      "bytes": 1071,
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "licenses/THIRD-PARTY-NOTICES.txt",
+      "bytes": 33915,
+      "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4"
+    },
+    {
+      "file": "manifest.webmanifest",
+      "bytes": 521,
+      "sha256": "a06e9f6eacdbb253966e28f9d504e804ea84f720c8e40e1c18bd7bfced57f7b4"
+    },
+    {
+      "file": "release-info.json",
+      "bytes": 309,
+      "sha256": "b195bc098c5048740eada2760a9e3a05874f90e4c199f707734d0558ecd9716c"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 2642,
+      "sha256": "dfe3b7e307f403080e6fa5dbfaa7f69672cfe33f5b298b6651a3c81cf026ba65"
+    },
+    {
+      "file": "test-guide.txt",
+      "bytes": 2792,
+      "sha256": "a3e22f8461de579308b3fb2a882103a724d72b4429e4539627b6c12b1f6e42f8"
+    },
+    {
+      "file": "workbox-9c191d2f.js",
+      "bytes": 15112,
+      "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37"
+    }
+  ],
+  "deployed": false
+}

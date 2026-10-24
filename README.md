@@ -2,7 +2,11 @@
 
 面向中文母语德语初学者的词汇学习 PWA。移动端优先，免费、无需注册、本地优先。
 
-当前版本是 **V1.0 阶段07.2：UI与交互统一优化**。保留80个A1候选、8主题各10词，全部仍为draft、真实审批0条，正式学习和复习只接受published。可在独立演示验证新词、FSRS、薄弱点、备份和恢复；不把演示或候选预览计入正式记录。本轮统一卡片、按钮、进度与朗读等待反馈，不改变学习/存储逻辑，不进入07.3。[80词检查与发布阻塞](docs/phase071/report.md) · [07.2视觉方案与验收](docs/phase072/report.md)。
+当前版本是 **V1.0 阶段07.3：跨设备测试与PWA安装分发准备**。80个A1候选、8主题各10词全部仍为draft、真实审批0条；正式学习和复习只接受published。朋友在独立演示体验新词、FSRS、3D词卡、备份与恢复，不计入正式记录。本轮只做本地验证与生产包准备，没有部署、推送或收集朋友反馈。[朋友测试与部署说明](docs/phase073/distribution-guide.md) · [80词发布阻塞](docs/phase071/report.md) · [07.2视觉验收](docs/phase072/report.md)。
+
+准备朋友测试包：运行`npm run build:friends`，输出`.competition-local/releases/friends-site/`；可再运行`npm run distribution:check`检查资源。该构建有“Wortly · 朋友测试版”安装身份，安装后从`/#/competition`启动；普通`npm run build`仍输出`dist/`并从正式首页启动。两者不改变现有数据库隔离，不代表候选词发布通过。不能双击index.html测试PWA，必须通过HTTP本机服务或经用户确认的HTTPS托管访问。
+
+浏览器兼容验证：`npm run evidence:run -- --profile desktop`使用本机Chrome和Edge及独立测试资料；原生安装测试会短暂打开测试专用窗口、安装后卸载测试应用，不连接个人浏览器资料。先构建标准包和朋友包。Chromium全量回归仍使用`npm run evidence:run -- --profile e2e`。详见[实际报告](docs/phase073/test-results.md)，不把本机自动化冒充朋友跨电脑验收。
 
 ## 环境与启动
 

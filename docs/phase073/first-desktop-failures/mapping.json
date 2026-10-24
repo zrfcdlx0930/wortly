@@ -1,0 +1,32 @@
+[
+  {
+    "original": "distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chrome",
+    "archived": "docs/phase073/first-desktop-failures/case-1",
+    "textRedacted": false
+  },
+  {
+    "original": "distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-msedge",
+    "archived": "docs/phase073/first-desktop-failures/case-2",
+    "textRedacted": false
+  },
+  {
+    "original": "distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-chrome",
+    "archived": "docs/phase073/first-desktop-failures/case-3",
+    "textRedacted": false
+  },
+  {
+    "original": "distribution-朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响-msedge",
+    "archived": "docs/phase073/first-desktop-failures/case-4",
+    "textRedacted": false
+  },
+  {
+    "original": "pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-chrome",
+    "archived": "docs/phase073/first-desktop-failures/case-5",
+    "textRedacted": false
+  },
+  {
+    "original": "pwa-native-Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载-msedge",
+    "archived": "docs/phase073/first-desktop-failures/case-6",
+    "textRedacted": false
+  }
+]

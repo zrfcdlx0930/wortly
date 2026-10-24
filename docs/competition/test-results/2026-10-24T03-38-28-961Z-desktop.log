@@ -1,0 +1,20 @@
+
+> wortly@0.1.0 test:desktop
+> playwright test --config playwright.distribution.config.ts
+
+[WebServer] (node:30880) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] error when starting preview server:
+[WebServer] Error: listen EACCES: permission denied 127.0.0.1:4173
+[WebServer]     at Server.setupListenHandle [as _listen2] (node:net:2302:21)
+[WebServer]     at listenInCluster (node:net:2433:12)
+[WebServer]     at node:net:2662:7
+[WebServer]     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+[WebServer]   code: 'EACCES',
+[WebServer]   errno: -4092,
+[WebServer]   syscall: 'listen',
+[WebServer]   address: '127.0.0.1',
+[WebServer]   port: 4173
+[WebServer] }
+Error: Process from config.webServer was not able to start. Exit code: 1
+

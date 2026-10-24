@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
+// 朋友测试包有独立安装身份与启动入口，词库和数据库隔离规则不变。
+const friends = process.env.WORTLY_FRIENDS_BUILD === '1'
 export default defineConfig({
   base: './',
   plugins: [
@@ -10,17 +12,22 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'prompt',
-      includeAssets: ['icons/*.png', 'icons/*.svg', 'licenses/*.txt'],
+      includeAssets: [
+        'icons/*.png',
+        'icons/*.svg',
+        'licenses/*.txt',
+        'test-guide.txt',
+      ],
       manifest: {
-        id: './',
-        name: 'Wortly · 德语词汇学习',
-        short_name: 'Wortly',
+        id: friends ? './?edition=friends' : './',
+        name: friends ? 'Wortly · 朋友测试版' : 'Wortly · 德语词汇学习',
+        short_name: friends ? 'Wortly 体验' : 'Wortly',
         description: '每天一点德语，从一个单词开始。',
         lang: 'zh-CN',
         theme_color: '#F7F9F5',
         background_color: '#F7F9F5',
         display: 'standalone',
-        start_url: './',
+        start_url: friends ? './#/competition' : './',
         scope: './',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },

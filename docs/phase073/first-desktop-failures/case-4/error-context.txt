@@ -1,0 +1,221 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: distribution.spec.ts >> 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响
+- Location: e2e\distribution.spec.ts:166:1
+
+# Error details
+
+```
+Test timeout of 90000ms exceeded.
+```
+
+```
+Error: locator.selectOption: Test timeout of 90000ms exceeded.
+Call log:
+  - waiting for getByLabel('每日新词', { exact: true })
+
+```
+
+# Test source
+
+```ts
+  75  |     await page.goto(url + '#/competition')
+  76  |     await expect(
+  77  |       page.getByRole('heading', { name: '比赛与开发演示' }),
+  78  |     ).toBeVisible()
+  79  |     await page.evaluate(async () => {
+  80  |       await navigator.serviceWorker.ready
+  81  |     })
+  82  |     await page.reload()
+  83  |     await page.waitForFunction(() =>
+  84  |       Boolean(navigator.serviceWorker.controller),
+  85  |     )
+  86  |     const cdp = await context.newCDPSession(page)
+  87  |     const manifest = await cdp.send('Page.getAppManifest')
+  88  |     expect(manifest.errors).toEqual([])
+  89  |     expect(JSON.parse(manifest.data!)).toMatchObject({
+  90  |       name: 'Wortly · 朋友测试版',
+  91  |       id: './?edition=friends',
+  92  |       start_url: './#/competition',
+  93  |       scope: './',
+  94  |     })
+  95  |     expect(
+  96  |       (await cdp.send('Page.getInstallabilityErrors')).installabilityErrors,
+  97  |     ).toEqual([])
+  98  |     await cdp.detach()
+  99  |     await context.setOffline(true)
+  100 |     await page.goto(url + '#/words/wl-0001')
+  101 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  102 |     await expect(page.getByText('苹果', { exact: true })).toBeVisible()
+  103 |     // APIRequest不经过SW；离线缓存由浏览器fetch验证。
+  104 |     expect(
+  105 |       await page.evaluate(
+  106 |         async (href) => (await fetch(href)).text(),
+  107 |         url + 'test-guide.txt',
+  108 |       ),
+  109 |     ).toContain('测试者代号')
+  110 |     await page.goto(url + 'offline-fallback')
+  111 |     await expect(page.locator('main')).toBeVisible()
+  112 |     await context.setOffline(false)
+  113 |     await page.goto(url + '#/learn')
+  114 |     await expect(
+  115 |       page.getByRole('heading', { name: '还没有已发布词条' }),
+  116 |     ).toBeVisible()
+  117 |     await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)
+  118 |   }
+  119 |   expect(errors).toEqual([])
+  120 |   await mkdir('docs/phase073/browsers', { recursive: true })
+  121 |   await writeFile(
+  122 |     `docs/phase073/browsers/${info.project.name}-compatibility.json`,
+  123 |     JSON.stringify(
+  124 |       {
+  125 |         browser: info.project.name,
+  126 |         version: browser.version(),
+  127 |         checkedAt: new Date().toISOString(),
+  128 |         rootAndSubpath: true,
+  129 |         offline: true,
+  130 |         installabilityErrors: [],
+  131 |         actualHttpsHostVerified: false,
+  132 |         nativeMenuInstallVerified: false,
+  133 |       },
+  134 |       null,
+  135 |       2,
+  136 |     ) + '\n',
+  137 |   )
+  138 | })
+  139 | 
+  140 | async function snapshot(
+  141 |   page: Page,
+  142 |   database = 'wortly-learning-demo-v1',
+  143 | ): Promise<LearningState> {
+  144 |   return page.evaluate(
+  145 |     (name) =>
+  146 |       new Promise((resolve, reject) => {
+  147 |         const open = indexedDB.open(name)
+  148 |         open.onerror = () => reject(open.error)
+  149 |         open.onsuccess = () => {
+  150 |           const db = open.result,
+  151 |             tx = db.transaction('state'),
+  152 |             request = tx.objectStore('state').get('root')
+  153 |           tx.oncomplete = () => {
+  154 |             db.close()
+  155 |             resolve(request.result)
+  156 |           }
+  157 |           tx.onabort = () => {
+  158 |             db.close()
+  159 |             reject(tx.error)
+  160 |           }
+  161 |         }
+  162 |       }),
+  163 |     database,
+  164 |   )
+  165 | }
+  166 | test('朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响', async ({
+  167 |   page,
+  168 |   context,
+  169 | }) => {
+  170 |   test.setTimeout(90000)
+  171 |   await page.goto(origin + '/#/competition')
+  172 |   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  173 |   const formalBefore = await snapshot(page, 'wortly-learning-v1')
+  174 |   await page.goto(origin + '/#/settings/demo')
+> 175 |   await page.getByLabel('每日新词', { exact: true }).selectOption('5')
+      |                                                  ^ Error: locator.selectOption: Test timeout of 90000ms exceeded.
+  176 |   await expect(page.getByLabel('每日新词', { exact: true })).toBeEnabled()
+  177 |   await page.evaluate(async () => {
+  178 |     await navigator.serviceWorker.ready
+  179 |   })
+  180 |   await page.reload()
+  181 |   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
+  182 |   await context.setOffline(true)
+  183 |   await page.goto(origin + '/#/learn/demo')
+  184 |   await page.getByRole('button', { name: '开始本组学习', exact: true }).click()
+  185 |   let refreshed = false
+  186 |   for (let guard = 0; guard < 100; guard++) {
+  187 |     const current = await snapshot(page),
+  188 |       session = current.session!
+  189 |     if (session.phase === 'complete') break
+  190 |     if (session.phase === 'introduce') {
+  191 |       await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  192 |       await page.getByRole('button', { name: '开始基础测验' }).click()
+  193 |     } else if (session.phase === 'question') {
+  194 |       if (!refreshed) {
+  195 |         await page.reload()
+  196 |         await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  197 |         refreshed = true
+  198 |       }
+  199 |       await page
+  200 |         .locator(`[data-choice-key="${session.question!.correctKey}"]`)
+  201 |         .click()
+  202 |     } else await page.getByRole('button', { name: '继续', exact: true }).click()
+  203 |     await expect
+  204 |       .poll(async () => (await snapshot(page)).revision)
+  205 |       .toBeGreaterThan(current.revision)
+  206 |   }
+  207 |   expect((await snapshot(page)).session!.phase).toBe('complete')
+  208 |   expect(Object.keys((await snapshot(page)).progress)).toHaveLength(5)
+  209 |   await page.goto(origin + '/#/review/demo')
+  210 |   await page.getByRole('button', { name: '开始到期复习', exact: true }).click()
+  211 |   await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  212 |   await page.getByRole('button', { name: /Good/ }).click()
+  213 |   await expect(page.getByText('已记录Good', { exact: false })).toBeVisible()
+  214 |   expect((await snapshot(page)).reviewLogs).toHaveLength(1)
+  215 |   await page.goto(origin + '/#/records')
+  216 |   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  217 |   const formalAfter = await snapshot(page, 'wortly-learning-v1')
+  218 |   expect(formalAfter.progress).toEqual(formalBefore.progress)
+  219 |   expect(formalAfter.reviewLogs).toEqual(formalBefore.reviewLogs)
+  220 |   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  221 | })
+  222 | 
+  223 | test('首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式', async ({
+  224 |   page,
+  225 | }, info) => {
+  226 |   await page.goto(origin + '/#/')
+  227 |   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  228 |   await page.evaluate(() => {
+  229 |     const event = Object.assign(
+  230 |       new Event('beforeinstallprompt', { cancelable: true }),
+  231 |       {
+  232 |         prompt: async () => undefined,
+  233 |         userChoice: Promise.resolve({ outcome: 'dismissed' }),
+  234 |       },
+  235 |     )
+  236 |     window.dispatchEvent(event)
+  237 |   })
+  238 |   await page.getByRole('link', { name: '设置', exact: true }).click()
+  239 |   await page.getByRole('button', { name: '安装Wortly' }).click()
+  240 |   await expect(
+  241 |     page.getByRole('status').filter({ hasText: '已取消安装' }),
+  242 |   ).toBeVisible()
+  243 |   for (const width of [1366, 390, 320]) {
+  244 |     await page.setViewportSize({ width, height: width > 400 ? 768 : 844 })
+  245 |     await page.goto(origin + '/#/competition')
+  246 |     await page.emulateMedia({ colorScheme: width === 390 ? 'dark' : 'light' })
+  247 |     await expect(
+  248 |       page.getByRole('link', { name: '隔离学习演示', exact: true }),
+  249 |     ).toBeVisible()
+  250 |     expect(
+  251 |       await page.evaluate(
+  252 |         () => document.documentElement.scrollWidth <= innerWidth,
+  253 |       ),
+  254 |     ).toBe(true)
+  255 |     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+  256 |     await mkdir('docs/phase073/screenshots', { recursive: true })
+  257 |     await page.screenshot({
+  258 |       path: `docs/phase073/screenshots/${info.project.name}-${width}-guide.png`,
+  259 |       fullPage: true,
+  260 |     })
+  261 |   }
+  262 |   const download = page.waitForEvent('download')
+  263 |   await page.getByRole('link', { name: '下载测试说明与反馈模板' }).click()
+  264 |   expect((await download).suggestedFilename()).toBe('test-guide.txt')
+  265 | })
+  266 | 
+```

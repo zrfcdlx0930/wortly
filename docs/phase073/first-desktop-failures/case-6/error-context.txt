@@ -1,0 +1,131 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: pwa-native.spec.ts >> Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载
+- Location: e2e\pwa-native.spec.ts:5:1
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: true
+Received: false
+
+Call Log:
+- Timeout 5000ms exceeded while waiting on the predicate
+```
+
+# Test source
+
+```ts
+  1   | import { chromium, expect, test } from '@playwright/test'
+  2   | import { mkdir, mkdtemp, writeFile } from 'node:fs/promises'
+  3   | import path from 'node:path'
+  4   | 
+  5   | test('Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载', async ({
+  6   |   browserName,
+  7   | }, info) => {
+  8   |   expect(browserName).toBe('chromium')
+  9   |   test.skip(process.platform !== 'win32', '本项只验证Windows安装')
+  10  |   test.setTimeout(120000)
+  11  |   const parent = path.resolve('.competition-local/pwa-profiles')
+  12  |   await mkdir(parent, { recursive: true })
+  13  |   const profile = await mkdtemp(path.join(parent, info.project.name + '-'))
+  14  |   const context = await chromium.launchPersistentContext(profile, {
+  15  |     channel: info.project.name,
+  16  |     headless: false,
+  17  |   })
+  18  |   const browser = context.browser()!
+  19  |   const cdp = await browser.newBrowserCDPSession()
+  20  |   const url = `http://127.0.0.1:${process.env.WORTLY_FRIENDS_PORT ?? 43183}/`
+  21  |   const manifestId = url + '?edition=friends'
+  22  |   let installed = false
+  23  |   const result: Record<string, unknown> = {
+  24  |     browser: info.project.name,
+  25  |     version: browser.version(),
+  26  |     origin: url,
+  27  |     checkedAt: new Date().toISOString(),
+  28  |     method: '独立临时资料 + CDP PWA.install/launch/uninstall；非菜单人工点击',
+  29  |     httpsHostVerified: false,
+  30  |   }
+  31  |   try {
+  32  |     const page = context.pages()[0] ?? (await context.newPage())
+  33  |     await page.goto(url + '#/competition')
+  34  |     await expect(
+  35  |       page.getByRole('heading', { name: '比赛与开发演示' }),
+  36  |     ).toBeVisible()
+  37  |     await page.evaluate(async () => {
+  38  |       await navigator.serviceWorker.ready
+  39  |     })
+  40  |     await page.reload()
+  41  |     await page.waitForFunction(() =>
+  42  |       Boolean(navigator.serviceWorker.controller),
+  43  |     )
+  44  |     await cdp.send('PWA.install', { manifestId, installUrlOrBundleUrl: url })
+  45  |     installed = true
+  46  |     result.osState = await cdp.send('PWA.getOsAppState', { manifestId })
+  47  |     await cdp.send('PWA.launch', { manifestId })
+  48  |     async function standalone() {
+  49  |       for (const item of context.pages()) {
+  50  |         if (
+  51  |           !item.isClosed() &&
+  52  |           (await item
+  53  |             .evaluate(() => matchMedia('(display-mode: standalone)').matches)
+  54  |             .catch(() => false))
+  55  |         )
+  56  |           return item
+  57  |       }
+  58  |       return undefined
+  59  |     }
+> 60  |     await expect.poll(async () => Boolean(await standalone())).toBe(true)
+      |                                                                ^ Error: expect(received).toBe(expected) // Object.is equality
+  61  |     const app = (await standalone())!
+  62  |     await expect(
+  63  |       app.getByRole('heading', { name: '比赛与开发演示' }),
+  64  |     ).toBeVisible()
+  65  |     result.installedAndStandalone = true
+  66  |     await context.setOffline(true)
+  67  |     await app.close()
+  68  |     await cdp.send('PWA.launch', { manifestId })
+  69  |     await expect.poll(async () => Boolean(await standalone())).toBe(true)
+  70  |     const reopened = (await standalone())!
+  71  |     await expect(
+  72  |       reopened.getByRole('heading', { name: '比赛与开发演示' }),
+  73  |     ).toBeVisible()
+  74  |     await reopened.goto(url + '#/words/wl-0001')
+  75  |     await reopened.getByRole('button', { name: '翻卡查看释义' }).click()
+  76  |     await expect(reopened.getByText('苹果', { exact: true })).toBeVisible()
+  77  |     result.offlineReopened = true
+  78  |     await mkdir('docs/phase073/screenshots', { recursive: true })
+  79  |     await reopened.screenshot({
+  80  |       path: `docs/phase073/screenshots/${info.project.name}-installed-offline.png`,
+  81  |       fullPage: true,
+  82  |     })
+  83  |     await cdp.send('PWA.uninstall', { manifestId })
+  84  |     installed = false
+  85  |     await expect(cdp.send('PWA.launch', { manifestId })).rejects.toThrow()
+  86  |     result.uninstalled = true
+  87  |   } finally {
+  88  |     try {
+  89  |       if (installed) {
+  90  |         await cdp.send('PWA.uninstall', { manifestId })
+  91  |         result.cleanedUpAfterFailure = true
+  92  |       }
+  93  |       await mkdir('docs/phase073/browsers', { recursive: true })
+  94  |       await writeFile(
+  95  |         `docs/phase073/browsers/${info.project.name}-native.json`,
+  96  |         JSON.stringify(result, null, 2) + '\n',
+  97  |       )
+  98  |     } finally {
+  99  |       await context.close()
+  100 |     }
+  101 |   }
+  102 | })
+  103 | 
+```

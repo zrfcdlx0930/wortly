@@ -1,0 +1,13 @@
+{
+  "browser": "chrome",
+  "version": "155.0.8059.85",
+  "origin": "http://127.0.0.1:43183/",
+  "checkedAt": "2026-10-24T03:52:54.202Z",
+  "method": "独立临时资料 + CDP PWA.install/launch/uninstall；非菜单人工点击",
+  "httpsHostVerified": false,
+  "osState": {
+    "badgeCount": 0,
+    "fileHandlers": []
+  },
+  "cleanedUpAfterFailure": true
+}

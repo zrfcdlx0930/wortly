@@ -1,0 +1,22 @@
+{
+  "browser": "chrome",
+  "version": "155.0.8059.85",
+  "origin": "http://127.0.0.1:43183/",
+  "checkedAt": "2026-10-24T04:45:55.738Z",
+  "method": "独立临时资料 + CDP安装、选择独立窗口、启动与卸载；非菜单人工点击",
+  "httpsHostVerified": false,
+  "osState": {
+    "badgeCount": 0,
+    "fileHandlers": []
+  },
+  "explicitWindowPreference": "standalone",
+  "installedAndStandalone": true,
+  "offlineReopened": true,
+  "uninstalled": true,
+  "observedPages": [
+    {
+      "url": "http://127.0.0.1:43183/#/competition",
+      "standalone": false
+    }
+  ]
+}

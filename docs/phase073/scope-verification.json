@@ -1,0 +1,182 @@
+{
+  "verifiedAt": "2026-10-24T05:05:49.738Z",
+  "baseline": "edb45cf",
+  "guarded": [
+    "src/domain",
+    "src/storage",
+    "src/content",
+    "src/features/learning",
+    "src/features/review",
+    "src/features/lexicon",
+    "src/features/appearance",
+    "src/components/FlipCardSurface.tsx",
+    "src/styles/flip-card.css",
+    "src/app/App.tsx",
+    "public/icons",
+    "package-lock.json"
+  ],
+  "protectedFilesUnchanged": true,
+  "sourceDigest": "ce8ea3a3362e5251b583f6ea2223d9e7b7eeb61c50e0c54a2a10a7693478a955",
+  "testedBuildId": "friends-4055659-ce8ea3a336",
+  "currentRuntimeMatchesTestedBuild": true,
+  "hashes": [
+    {
+      "file": "eslint.config.js",
+      "profile": "lint",
+      "current": "88a13592c59a6eb4307da32c0999373802515f05d89ba623d26c338cfadb1ab7",
+      "tested": "88a13592c59a6eb4307da32c0999373802515f05d89ba623d26c338cfadb1ab7",
+      "matches": true
+    },
+    {
+      "file": "package.json",
+      "profile": "lint",
+      "current": "427362cab40c8c3e911e84ce566ceff203b64c9bad5182cc1eb2217a96dc42ec",
+      "tested": "427362cab40c8c3e911e84ce566ceff203b64c9bad5182cc1eb2217a96dc42ec",
+      "matches": true
+    },
+    {
+      "file": "playwright.config.ts",
+      "profile": "desktop",
+      "current": "0a7d9986e5d04cebf8c2a8b3029af409a7a5631c0d3b0501c86226d0cb2a88be",
+      "tested": "0a7d9986e5d04cebf8c2a8b3029af409a7a5631c0d3b0501c86226d0cb2a88be",
+      "matches": true
+    },
+    {
+      "file": "public/test-guide.txt",
+      "profile": "lint",
+      "current": "a3e22f8461de579308b3fb2a882103a724d72b4429e4539627b6c12b1f6e42f8",
+      "tested": "a3e22f8461de579308b3fb2a882103a724d72b4429e4539627b6c12b1f6e42f8",
+      "matches": true
+    },
+    {
+      "file": "scripts/competition-evidence.mjs",
+      "profile": "lint",
+      "current": "126be3309c9766b81dcc3f2d884baf2fc5108bd3b6acfdf337e9d355fde2492e",
+      "tested": "126be3309c9766b81dcc3f2d884baf2fc5108bd3b6acfdf337e9d355fde2492e",
+      "matches": true
+    },
+    {
+      "file": "src/components/InstallInfo.test.tsx",
+      "profile": "unit",
+      "current": "5f1bc235efdc6aa1e4b0a0807d7860058fd40e3416990f02539a9c1b58cb7be0",
+      "tested": "5f1bc235efdc6aa1e4b0a0807d7860058fd40e3416990f02539a9c1b58cb7be0",
+      "matches": true
+    },
+    {
+      "file": "src/components/InstallInfo.tsx",
+      "profile": "lint",
+      "current": "2884d50fd032b58196fb2371b869f0c0a5a7cfb2069dc6d18ba1654e9eb8f5bd",
+      "tested": "2884d50fd032b58196fb2371b869f0c0a5a7cfb2069dc6d18ba1654e9eb8f5bd",
+      "matches": true
+    },
+    {
+      "file": "src/features/pwa/install.ts",
+      "profile": "lint",
+      "current": "ec15198c94c29c429ad785b250a2dfd0550fdcb3615d6420c4addf01e7eed5a4",
+      "tested": "ec15198c94c29c429ad785b250a2dfd0550fdcb3615d6420c4addf01e7eed5a4",
+      "matches": true
+    },
+    {
+      "file": "src/main.tsx",
+      "profile": "lint",
+      "current": "bee1cd793d26e1616d7dda1d0eb4876ca5de74da7f245e5d233c5fea95a1302a",
+      "tested": "bee1cd793d26e1616d7dda1d0eb4876ca5de74da7f245e5d233c5fea95a1302a",
+      "matches": true
+    },
+    {
+      "file": "src/pages/CompetitionPage.tsx",
+      "profile": "lint",
+      "current": "8e777b5ebf36ef836074cf1bc719e871815bdef9c4893db5f50784101a45984d",
+      "tested": "8e777b5ebf36ef836074cf1bc719e871815bdef9c4893db5f50784101a45984d",
+      "matches": true
+    },
+    {
+      "file": "src/styles/app.css",
+      "profile": "lint",
+      "current": "ed5bea022e42316bc910f4d2dd04fbb8f8ef4cf06d1ddb88eff7429b91e2ac11",
+      "tested": "ed5bea022e42316bc910f4d2dd04fbb8f8ef4cf06d1ddb88eff7429b91e2ac11",
+      "matches": true
+    },
+    {
+      "file": "tsconfig.node.json",
+      "profile": "lint",
+      "current": "51f7b2a0a02d78dd89c88a3e9e5beeae5b4d4e1b0ae4f9f10447cefd2d629b7b",
+      "tested": null,
+      "matches": null
+    },
+    {
+      "file": "vite.config.ts",
+      "profile": "lint",
+      "current": "d54316ee042f011551cc92400256c0d99ce8b671a3f1f29a3109521b025ec26c",
+      "tested": "d54316ee042f011551cc92400256c0d99ce8b671a3f1f29a3109521b025ec26c",
+      "matches": true
+    },
+    {
+      "file": "e2e/distribution.spec.ts",
+      "profile": "desktop",
+      "current": "85369fb5abdce67dd65fc408706859f6c2d17b9fd0cab6c3114171187c704e7a",
+      "tested": "85369fb5abdce67dd65fc408706859f6c2d17b9fd0cab6c3114171187c704e7a",
+      "matches": true
+    },
+    {
+      "file": "e2e/pwa-native.spec.ts",
+      "profile": "desktop",
+      "current": "19dcdc13f6bfca7522f9d7fbdcb2f4d8e4ca6b51212a1ba9bd69cee2447ffdc3",
+      "tested": "19dcdc13f6bfca7522f9d7fbdcb2f4d8e4ca6b51212a1ba9bd69cee2447ffdc3",
+      "matches": true
+    },
+    {
+      "file": "playwright.distribution.config.ts",
+      "profile": "desktop",
+      "current": "c55a3f4d4b74a8d923b1b54b80c0a3dae7f586e7b796ecf6f8a070c8fff30f6c",
+      "tested": "c55a3f4d4b74a8d923b1b54b80c0a3dae7f586e7b796ecf6f8a070c8fff30f6c",
+      "matches": true
+    },
+    {
+      "file": "public/_headers",
+      "profile": "lint",
+      "current": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741",
+      "tested": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741",
+      "matches": true
+    },
+    {
+      "file": "scripts/prepare-distribution.mjs",
+      "profile": "lint",
+      "current": "d24d13ceeecf24b849d882f24638f470ce8775675470767642a99928ed0c4967",
+      "tested": "d24d13ceeecf24b849d882f24638f470ce8775675470767642a99928ed0c4967",
+      "matches": true
+    },
+    {
+      "file": "tests/distribution.test.mjs",
+      "profile": "unit",
+      "current": "34d80ef4211760355dc2dfe4bbf2187f945ba7554406973c213988835da6c709",
+      "tested": "34d80ef4211760355dc2dfe4bbf2187f945ba7554406973c213988835da6c709",
+      "matches": true
+    }
+  ],
+  "uncapturedHashPaths": ["tsconfig.node.json"],
+  "snapshotNote": "既有报告规则未捕获tsconfig.node.json；只记录当前哈希和实际typecheck，不冒称其历史字节匹配。Git保留配置差异。",
+  "originalPromptMatchesOfficialSnapshot": true,
+  "originalPromptTextMatchesExceptTerminalNewline": true,
+  "draft": 80,
+  "published": 0,
+  "approvals": 0,
+  "standardFiles": 24,
+  "friendsFiles": 25,
+  "zipHashMatches": true,
+  "reports": {
+    "unit": "docs/competition/test-results/2026-10-23T12-32-25-161Z-unit.json",
+    "typecheck": "docs/competition/test-results/2026-10-24T04-38-00-679Z-typecheck.json",
+    "lint": "docs/competition/test-results/2026-10-24T04-38-44-548Z-lint.json",
+    "build": "docs/competition/test-results/2026-10-23T12-42-59-314Z-build.json",
+    "friends": "docs/competition/test-results/2026-10-23T12-44-08-944Z-friends.json",
+    "desktop": "docs/competition/test-results/2026-10-24T04-45-21-815Z-desktop.json",
+    "e2e": "docs/competition/test-results/2026-10-24T04-35-09-172Z-e2e.json",
+    "archive": "docs/competition/test-results/2026-10-24T04-41-06-062Z-archive.json",
+    "format": "docs/competition/test-results/2026-10-24T04-47-52-048Z-format.json"
+  },
+  "recovered": [],
+  "deployed": false,
+  "realFriendsVerified": false,
+  "completeOriginalConversation": false
+}

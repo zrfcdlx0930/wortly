@@ -1,0 +1,230 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: distribution.spec.ts >> 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件
+- Location: e2e\distribution.spec.ts:66:1
+
+# Error details
+
+```
+Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 6
+
+- Array []
++ Array [
++   Object {
++     "errorArguments": Array [],
++     "errorId": "in-incognito",
++   },
++ ]
+```
+
+# Test source
+
+```ts
+  1   | import { test, expect } from '@playwright/test'
+  2   | import { createServer } from 'node:http'
+  3   | import type { Server } from 'node:http'
+  4   | import { readFile, mkdir, writeFile } from 'node:fs/promises'
+  5   | import path from 'node:path'
+  6   | import AxeBuilder from '@axe-core/playwright'
+  7   | import type { Page } from '@playwright/test'
+  8   | import type { LearningState } from '../src/domain/learning/model'
+  9   | 
+  10  | let server: Server, origin: string
+  11  | test.beforeAll(async () => {
+  12  |   const root = path.resolve('.competition-local/releases/friends-site')
+  13  |   server = createServer(async (request, response) => {
+  14  |     try {
+  15  |       const pathname = decodeURIComponent(
+  16  |         new URL(request.url ?? '/', 'http://localhost').pathname,
+  17  |       )
+  18  |       const relative = pathname.startsWith('/wortly/')
+  19  |         ? pathname.slice('/wortly'.length)
+  20  |         : pathname
+  21  |       const file = path.resolve(
+  22  |         root,
+  23  |         '.' + (relative === '/' ? '/index.html' : relative),
+  24  |       )
+  25  |       if (!file.startsWith(root + path.sep)) {
+  26  |         response.writeHead(403).end()
+  27  |         return
+  28  |       }
+  29  |       const mime: Record<string, string> = {
+  30  |         '.html': 'text/html; charset=utf-8',
+  31  |         '.js': 'application/javascript',
+  32  |         '.css': 'text/css',
+  33  |         '.json': 'application/json',
+  34  |         '.webmanifest': 'application/manifest+json',
+  35  |         '.png': 'image/png',
+  36  |         '.svg': 'image/svg+xml',
+  37  |         '.woff2': 'font/woff2',
+  38  |         '.txt': 'text/plain; charset=utf-8',
+  39  |       }
+  40  |       response
+  41  |         .writeHead(200, {
+  42  |           'Content-Type':
+  43  |             mime[path.extname(file)] ?? 'application/octet-stream',
+  44  |           'Cache-Control': 'no-cache',
+  45  |           'X-Content-Type-Options': 'nosniff',
+  46  |           'X-Robots-Tag': 'noindex, nofollow',
+  47  |         })
+  48  |         .end(await readFile(file))
+  49  |     } catch {
+  50  |       response.writeHead(404).end()
+  51  |     }
+  52  |   })
+  53  |   await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve))
+  54  |   const address = server.address()
+  55  |   if (!address || typeof address === 'string') throw Error('本地端口不可用')
+  56  |   origin = `http://127.0.0.1:${address.port}`
+  57  | })
+  58  | test.afterAll(async () => {
+  59  |   if (server)
+  60  |     await new Promise<void>((resolve) => {
+  61  |       server.closeIdleConnections()
+  62  |       server.close(() => resolve())
+  63  |     })
+  64  | })
+  65  | 
+  66  | test('朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件', async ({
+  67  |   page,
+  68  |   context,
+  69  |   browser,
+  70  | }, info) => {
+  71  |   const errors: string[] = []
+  72  |   page.on('pageerror', (error) => errors.push(error.message))
+  73  |   for (const prefix of ['/', '/wortly/']) {
+  74  |     const url = origin + prefix
+  75  |     await page.goto(url + '#/competition')
+  76  |     await expect(
+  77  |       page.getByRole('heading', { name: '比赛与开发演示' }),
+  78  |     ).toBeVisible()
+  79  |     await page.evaluate(async () => {
+  80  |       await navigator.serviceWorker.ready
+  81  |     })
+  82  |     await page.reload()
+  83  |     await page.waitForFunction(() =>
+  84  |       Boolean(navigator.serviceWorker.controller),
+  85  |     )
+  86  |     const cdp = await context.newCDPSession(page)
+  87  |     const manifest = await cdp.send('Page.getAppManifest')
+  88  |     expect(manifest.errors).toEqual([])
+  89  |     expect(JSON.parse(manifest.data!)).toMatchObject({
+  90  |       name: 'Wortly · 朋友测试版',
+  91  |       id: './?edition=friends',
+  92  |       start_url: './#/competition',
+  93  |       scope: './',
+  94  |     })
+  95  |     expect(
+  96  |       (await cdp.send('Page.getInstallabilityErrors')).installabilityErrors,
+> 97  |     ).toEqual([])
+      |       ^ Error: expect(received).toEqual(expected) // deep equality
+  98  |     await cdp.detach()
+  99  |     await context.setOffline(true)
+  100 |     await page.goto(url + '#/words/wl-0001')
+  101 |     await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  102 |     await expect(page.getByText('苹果', { exact: true })).toBeVisible()
+  103 |     // APIRequest不经过SW；离线缓存由浏览器fetch验证。
+  104 |     expect(
+  105 |       await page.evaluate(
+  106 |         async (href) => (await fetch(href)).text(),
+  107 |         url + 'test-guide.txt',
+  108 |       ),
+  109 |     ).toContain('测试者代号')
+  110 |     await page.goto(url + 'offline-fallback')
+  111 |     await expect(page.locator('main')).toBeVisible()
+  112 |     await context.setOffline(false)
+  113 |     await page.goto(url + '#/learn')
+  114 |     await expect(
+  115 |       page.getByRole('heading', { name: '还没有已发布词条' }),
+  116 |     ).toBeVisible()
+  117 |     await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)
+  118 |   }
+  119 |   expect(errors).toEqual([])
+  120 |   await mkdir('docs/phase073/browsers', { recursive: true })
+  121 |   await writeFile(
+  122 |     `docs/phase073/browsers/${info.project.name}-compatibility.json`,
+  123 |     JSON.stringify(
+  124 |       {
+  125 |         browser: info.project.name,
+  126 |         version: browser.version(),
+  127 |         checkedAt: new Date().toISOString(),
+  128 |         rootAndSubpath: true,
+  129 |         offline: true,
+  130 |         installabilityErrors: [],
+  131 |         actualHttpsHostVerified: false,
+  132 |         nativeMenuInstallVerified: false,
+  133 |       },
+  134 |       null,
+  135 |       2,
+  136 |     ) + '\n',
+  137 |   )
+  138 | })
+  139 | 
+  140 | async function snapshot(
+  141 |   page: Page,
+  142 |   database = 'wortly-learning-demo-v1',
+  143 | ): Promise<LearningState> {
+  144 |   return page.evaluate(
+  145 |     (name) =>
+  146 |       new Promise((resolve, reject) => {
+  147 |         const open = indexedDB.open(name)
+  148 |         open.onerror = () => reject(open.error)
+  149 |         open.onsuccess = () => {
+  150 |           const db = open.result,
+  151 |             tx = db.transaction('state'),
+  152 |             request = tx.objectStore('state').get('root')
+  153 |           tx.oncomplete = () => {
+  154 |             db.close()
+  155 |             resolve(request.result)
+  156 |           }
+  157 |           tx.onabort = () => {
+  158 |             db.close()
+  159 |             reject(tx.error)
+  160 |           }
+  161 |         }
+  162 |       }),
+  163 |     database,
+  164 |   )
+  165 | }
+  166 | test('朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响', async ({
+  167 |   page,
+  168 |   context,
+  169 | }) => {
+  170 |   test.setTimeout(90000)
+  171 |   await page.goto(origin + '/#/competition')
+  172 |   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  173 |   const formalBefore = await snapshot(page, 'wortly-learning-v1')
+  174 |   await page.goto(origin + '/#/settings/demo')
+  175 |   await page.getByLabel('每日新词', { exact: true }).selectOption('5')
+  176 |   await expect(page.getByLabel('每日新词', { exact: true })).toBeEnabled()
+  177 |   await page.evaluate(async () => {
+  178 |     await navigator.serviceWorker.ready
+  179 |   })
+  180 |   await page.reload()
+  181 |   await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller))
+  182 |   await context.setOffline(true)
+  183 |   await page.goto(origin + '/#/learn/demo')
+  184 |   await page.getByRole('button', { name: '开始本组学习', exact: true }).click()
+  185 |   let refreshed = false
+  186 |   for (let guard = 0; guard < 100; guard++) {
+  187 |     const current = await snapshot(page),
+  188 |       session = current.session!
+  189 |     if (session.phase === 'complete') break
+  190 |     if (session.phase === 'introduce') {
+  191 |       await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  192 |       await page.getByRole('button', { name: '开始基础测验' }).click()
+  193 |     } else if (session.phase === 'question') {
+  194 |       if (!refreshed) {
+  195 |         await page.reload()
+  196 |         await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
+  197 |         refreshed = true
+```

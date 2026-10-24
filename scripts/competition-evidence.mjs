@@ -26,6 +26,8 @@ export const profiles = {
   format: ['run', 'format:check'],
   lexicon: ['run', 'lexicon:validate'],
   licenses: ['run', 'licenses:check'],
+  friends: ['run', 'build:friends'],
+  desktop: ['run', 'test:desktop'],
 }
 const read = (file) => readFileSync(file, 'utf8')
 const json = (file) => JSON.parse(read(file))

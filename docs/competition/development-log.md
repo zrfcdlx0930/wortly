@@ -160,7 +160,7 @@
 - [实际工作摘要](prompt-history/phase073/work-summary.md)
 - [原始 Prompt](prompt-history/phase073/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：4055659。
 
 ## 本地归档事件
 
@@ -470,3 +470,20 @@
 - 2026-10-23T12:33:03.349Z · test_recorded · phase073
 - 2026-10-23T12:37:07.164Z · test_recorded · phase073
 - 2026-10-23T12:40:03.605Z · test_recorded · phase073
+- 2026-10-23T12:42:19.885Z · git_commit · phase073 · 40556592c127fb6adf6a1f415cb0a9ba9991f6c6
+- 2026-10-23T12:43:20.560Z · test_recorded · phase073
+- 2026-10-23T12:44:30.595Z · test_recorded · phase073
+- 2026-10-24T03:38:30.927Z · test_recorded · phase073
+- 2026-10-24T03:55:07.287Z · test_recorded · phase073
+- 2026-10-24T04:15:45.823Z · test_recorded · phase073
+- 2026-10-24T04:33:54.633Z · test_recorded · phase073
+- 2026-10-24T04:36:59.411Z · test_recorded · phase073
+- 2026-10-24T04:38:08.935Z · test_recorded · phase073
+- 2026-10-24T04:38:54.447Z · test_recorded · phase073
+- 2026-10-24T04:40:18.457Z · test_recorded · phase073
+- 2026-10-24T04:41:30.168Z · test_recorded · phase073
+- 2026-10-24T04:42:46.326Z · test_recorded · phase073
+- 2026-10-24T04:46:37.553Z · test_recorded · phase073
+- 2026-10-24T04:47:21.953Z · visible_messages_captured · phase073
+- 2026-10-24T04:48:03.281Z · test_recorded · phase073
+- 2026-10-24T05:06:32.678Z · followup_captured · phase073

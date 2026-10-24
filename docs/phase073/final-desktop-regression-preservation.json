@@ -1,0 +1,41 @@
+{
+  "baseline": "edb45cf",
+  "capturedAt": "2026-10-24T04:47:20.820Z",
+  "entries": [
+    {
+      "original": "docs/phase06/screenshots/320-restore-preview.png",
+      "currentCopy": "docs/phase073/final-desktop-regression/phase06/screenshots/320-restore-preview.png",
+      "sha256": "b8edc44d1bf5f7cb1140a7b612fc4e16d004b90565da0f0cb0315c43de252ecc",
+      "baselineSha256": "c67b138f6f7e553c502ba1dff9de2464cf554b967c7843c063f95313e9779ce0",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/390-restore-preview.png",
+      "currentCopy": "docs/phase073/final-desktop-regression/phase06/screenshots/390-restore-preview.png",
+      "sha256": "870b2b60c840ceb8b0fa8225f45e00bfe849038aa3baa8377b5b2f889a2dadca",
+      "baselineSha256": "f22d8a8d6ddcce2f0887609c44b120baac7f937669bc9011dab888284ed97cf1",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/offline-restored-records.png",
+      "currentCopy": "docs/phase073/final-desktop-regression/phase06/screenshots/offline-restored-records.png",
+      "sha256": "5fbd9fb172aafe0f355706e013b7620779dcb2e74bcb6db2fb814f1ea1fc87e7",
+      "baselineSha256": "e37e58354b8a53e3b0fc9c49126ff525cfae9c49a27675b50574cc73b71272b4",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/restore-failure-rollback.png",
+      "currentCopy": "docs/phase073/final-desktop-regression/phase06/screenshots/restore-failure-rollback.png",
+      "sha256": "503748ad6c411b0b8623cc6642bd962285f9bdd948dae66bdb6ff5fd3b92a59a",
+      "baselineSha256": "0c59a98b58cb26d7536a6fcccb9237791c7e36880d8e342f575016ff96e33575",
+      "method": "copy actual output then restore historical bytes"
+    },
+    {
+      "original": "docs/phase06/screenshots/updated-records.png",
+      "currentCopy": "docs/phase073/final-desktop-regression/phase06/screenshots/updated-records.png",
+      "sha256": "a7be49c76858d2138c40e53ac58d85ad73241ca8bec38c11fa30569849830024",
+      "baselineSha256": "3ed9cc9533ae39163bf271dc590819727c7db92869a03d8caf4fc053aa081af4",
+      "method": "copy actual output then restore historical bytes"
+    }
+  ]
+}

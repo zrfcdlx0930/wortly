@@ -1,0 +1,16 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: distribution.spec.ts >> 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件
+- Location: e2e\distribution.spec.ts:67:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```

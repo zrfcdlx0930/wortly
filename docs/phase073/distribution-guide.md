@@ -11,10 +11,10 @@ npm ci
 npm run build
 npm run build:friends
 npm run distribution:check
-npm run preview -- --outDir .competition-local/releases/friends-site --port 4183 --strictPort
+npm run preview -- --outDir .competition-local/releases/friends-site --port 43183 --strictPort
 ```
 
-本机打开`http://127.0.0.1:4183/#/competition`。已安装依赖时不必重装。生产包在`.competition-local/releases/friends-site/`，审计在相邻distribution-check.json；test-guide.txt是可发给朋友的说明与反馈模板。构建标识包含当时HEAD和源码指纹；有未提交源码时不能把HEAD说成包的完整源码，核对源码指纹及本阶段实际测试报告。不要把自动化生成的test-results/phase06-isolated-builds用于分发，其中是虚构发布状态的结构夹具。
+本机打开`http://127.0.0.1:43183/#/competition`。已安装依赖时不必重装。生产包在`.competition-local/releases/friends-site/`，审计在相邻distribution-check.json；test-guide.txt是可发给朋友的说明与反馈模板。构建标识包含当时HEAD和源码指纹；有未提交源码时不能把HEAD说成包的完整源码，核对源码指纹及本阶段实际测试报告。不要把自动化生成的test-results/phase06-isolated-builds用于分发，其中是虚构发布状态的结构夹具。
 
 标准`npm run build`仍输出dist，保持原Wortly安装名称和正式首页。朋友包使用独立manifest id“?edition=friends”，安装名“Wortly · 朋友测试版”，从演示指南启动；不更改原数据库。两个安装身份在同一来源共用站点存储，正式与演示仍是原来两个数据库；浏览器、电脑和不同域名之间不自动同步。
 
