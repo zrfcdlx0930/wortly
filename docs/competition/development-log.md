@@ -168,7 +168,7 @@
 - [实际工作摘要](prompt-history/phase075/work-summary.md)
 - [原始 Prompt](prompt-history/phase075/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：d26c45d。
+- 已关联提交：d26c45d、876e5db。
 
 ## 本地归档事件
 
@@ -514,3 +514,4 @@
 - 2026-10-24T17:29:22.557Z · test_recorded · phase075
 - 2026-10-24T17:30:51.096Z · test_recorded · phase075
 - 2026-10-24T17:31:39.902Z · test_recorded · phase075
+- 2026-10-25T01:50:43.199Z · git_commit · phase075 · 876e5dba29f2073dd2162933e4847c91a843d82e

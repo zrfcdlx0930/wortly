@@ -41,3 +41,5 @@
 实际Windows环境测试及报告见[test-results.md](test-results.md)。1366/320特殊复数实际截图在[screenshots](screenshots/)，另保存133份旧路径回归输出并恢复历史字节；浏览器兼容报告另作本轮副本。原03/04/05/06/07.2人工结论仅沿用原记录，不扩大为语言或授权批准。
 
 原始任务见[Prompt](../competition/prompt-history/phase075/original-prompt.txt)，决策、真实失败/修复见[工作摘要](../competition/prompt-history/phase075/work-summary.md)和[本轮决策](decisions.md)。Git真实提交及最终检查点以本阶段[证据索引](../competition/evidence-index.md)和Git历史为准；不重写历史、不推送、不部署。完整原始对话待导出。本轮结束等待用户确认，不进入下一阶段。
+
+真实内容提交：`d26c45d1fead6227a13ac4b587f733ad3b0ed911`（访问证据与语法提取修正）、`876e5dba29f2073dd2162933e4847c91a843d82e`（4词说明、集中表、只读核验与回归证据）。最后文档检查点使用`Evidence-Checkpoint: phase075`，自身哈希只由Git历史保存，不递归更新自身索引。

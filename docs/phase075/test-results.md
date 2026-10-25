@@ -11,7 +11,7 @@ Windows、Node24.20.0、npm11.19.0，沿用锁定依赖。以下报告是本阶�
 | 审计与快照 | 80词/8×10，结构0错误，744次问题构造/答案字段检查，81例句配对。74准备、6专项、0单列缺证；全部draft。正文/审计/AI初核快照匹配。[范围核对](scope-verification.json)。                    |
 | 无审批拒绝 | 3条只读预检均实际返回1，符合预期；输入哈希未变。[记录与原始输出](cli-preflight.json)。                                                                                                |
 
-最终ESLint通过：[报告](../competition/test-results/2026-10-24T17-28-29-289Z-lint.json)。格式检查结果在收尾实际运行后追加。
+最终ESLint通过：[报告](../competition/test-results/2026-10-24T17-28-29-289Z-lint.json)。最终全项目格式检查通过：[报告](../competition/test-results/2026-10-24T17-31-27-018Z-format.json)。收尾只更新文档的真实结果与提交引用，再单独检查这些文档格式。
 
 格式检查首次发现提取脚本链式调用排版不符，已仅修正排版；原失败[报告](../competition/test-results/2026-10-24T17-29-08-857Z-format.json)保留。重新读取33批原始输入，哈希一致、283条解析结果逐字不变，登记前一快照及新解析脚本哈希。定向Vitest最终10项通过：[实际输出](focused-parser-test.json)；此前误用Node测试运行器导致Vitest环境错误也在该记录如实列出，不是应用Bug。
 
