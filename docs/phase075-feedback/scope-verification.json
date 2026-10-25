@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-10-25T14:44:32.989Z",
+  "baseline": "f3a97fd",
+  "head": "f3a97fdc3bab6b61ca6e40b0de7e01abbe259df3",
+  "changedEntryIds": [
+    "wl-0004",
+    "wl-0022",
+    "wl-0032",
+    "wl-0033",
+    "wl-0034",
+    "wl-0035",
+    "wl-0060",
+    "wl-0062",
+    "wl-0063",
+    "wl-0071",
+    "wl-0077",
+    "wl-0078",
+    "wl-0080"
+  ],
+  "unchangedEntries": 67,
+  "allGermanExamplesUnchanged": true,
+  "reviewsAndSourcesAndOriginUnchanged": true,
+  "protectedPaths": [
+    "src/domain/learning",
+    "src/domain/review",
+    "src/domain/backup",
+    "src/storage",
+    "src/features/learning",
+    "src/features/review",
+    "src/components/FlipCardSurface.tsx",
+    "src/styles/flip-card.css",
+    "src/domain/themes.ts",
+    "src/content/lexicon/human-reviews.json",
+    "docs/content-review/reference-batches"
+  ],
+  "protectedDiff": "",
+  "preservedSpecificEntries": true,
+  "statuses": {
+    "draft": 80,
+    "published": 0,
+    "humanApprovals": 0
+  },
+  "snapshotsMatch": true,
+  "previousAuditRetained": true,
+  "previousAiNotesRetained": true,
+  "note": "真实用户教学/文本反馈，不是独立语言核验、许可或发布批准；外证沿用历史，本轮未抓取。"
+}

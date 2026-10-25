@@ -168,7 +168,13 @@ const adjective = z
   .object({
     ...base,
     partOfSpeech: z.literal('adjective'),
-    grammar: z.object({ usage: fieldSchema(text) }).strict(),
+    grammar: z
+      .object({
+        usage: fieldSchema(text),
+        // 词类与本例句法功能分开，不能因作状语就改称副词。
+        syntacticUse: z.literal('adverbial').optional(),
+      })
+      .strict(),
   })
   .strict()
 const adverb = z

@@ -4,7 +4,7 @@ import { ArrowClockwise } from '@phosphor-icons/react'
 import { Button } from '../../components/ui'
 import { FlipCardSurface } from '../../components/FlipCardSurface'
 import type { ContentField, LexiconEntry } from '../../domain/lexicon/schema'
-import { partOfSpeechNames } from './labels'
+import { partOfSpeechLabel } from './labels'
 import { SpeechButton } from '../speech/Speech'
 
 const genderNames = {
@@ -134,7 +134,7 @@ export function WordCard({
     <>
       <div className="word-card-meta">
         <span>
-          {partOfSpeechNames[entry.partOfSpeech]} · {entry.cefr}
+          {partOfSpeechLabel(entry)} · {entry.cefr}
           {usage === 'learning'
             ? ''
             : usage === 'learning-demo'
@@ -199,7 +199,7 @@ export function WordCard({
                       <>
                         <p>{entry.grammar.pluralDisplayNote}</p>
                         <details className="entry-sources">
-                          <summary>复数候选与待核说明</summary>
+                          <summary>复数教学范围与待核说明</summary>
                           <FieldValue
                             field={entry.grammar.plural}
                             render={german}

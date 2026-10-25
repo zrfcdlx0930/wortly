@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-24T12:09:29.048Z",
+  "generatedAt": "2026-10-25T14:27:55.271Z",
   "phase": "07.5",
   "evidenceFiles": [
     "docs/content-review/reference-batches/phase071-duden-001.json",
@@ -41,7 +41,7 @@
     "docs/content-review/reference-batches/phase075-reprocessed.json",
     "docs/content-review/reference-batches/phase075-scope-observations.json"
   ],
-  "catalogVersion": "0.2.1",
+  "catalogVersion": "0.2.2",
   "structuralErrors": [],
   "questionCount": 744,
   "questionPairs": [
@@ -978,8 +978,8 @@
   ],
   "examplePairs": 81,
   "categories": {
-    "ready-for-human": 74,
-    "needs-changes": 6,
+    "ready-for-human": 76,
+    "needs-changes": 4,
     "missing-evidence": 0
   },
   "publicationBlocked": 80,
@@ -1157,7 +1157,7 @@
     {
       "id": "wl-0004",
       "lemma": "Wasser",
-      "contentVersion": "0.1.1",
+      "contentVersion": "0.1.2",
       "category": "needs-changes",
       "fields": [
         {
@@ -1202,7 +1202,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "ccc739f011440a24c793935e82f69c17a747152fa9efe9f065bcca4b768770dd"
+      "contentSha256": "595460c72c0f2efcc164c82e137d54bfb674e0b5980a54fb6993226efa835872"
     },
     {
       "id": "wl-0005",
@@ -2279,7 +2279,7 @@
     {
       "id": "wl-0022",
       "lemma": "Milch",
-      "contentVersion": "0.1.1",
+      "contentVersion": "0.1.2",
       "category": "needs-changes",
       "fields": [
         {
@@ -2324,7 +2324,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "a798139c81aa950efa2f857ef230fb4dbc8d2f46217673ea164448e9e11be186"
+      "contentSha256": "fb4f5c014030c8db9e9fece027c780b9b1f4046b4d811b7589350939b7bfbc67"
     },
     {
       "id": "wl-0023",
@@ -2911,7 +2911,7 @@
     {
       "id": "wl-0032",
       "lemma": "Bruder",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -2963,12 +2963,12 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "1bccbf917b30634c1a1a724dd43e034463adaf0b967375c3ba1cce0dee2efa12"
+      "contentSha256": "53850b4e94438ab1614a77207680bde25ddd2230cb796e329a17f82580ee3e97"
     },
     {
       "id": "wl-0033",
       "lemma": "Schwester",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -3021,12 +3021,12 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "55ca62d4bbc05ef44224e6bc26c40a174902b3cbdc7a4c611810823b3d5f6ac9"
+      "contentSha256": "cdfbbe9ee6577b341b13f830c16667468e9196c32ba17abdf4934c74157fafd2"
     },
     {
       "id": "wl-0034",
       "lemma": "Freund",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -3076,12 +3076,12 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "a1be823488134eb317517501fe5fd950999dd5e75bcb92a70783c2545bc06f72"
+      "contentSha256": "6c0d1a2bf1ef119182218cf809445cd170408d0818fd3896393627618b7ae548"
     },
     {
       "id": "wl-0035",
       "lemma": "Freundin",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -3134,7 +3134,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "be403cd10b19179fb1b66b4c2ab3dca7270c01f28162a4c31c61f81c4375ee78"
+      "contentSha256": "5e24bbcefb0c0214c2cb021203478a94dfdea04e6203c97ef5e898f6b4e8a883"
     },
     {
       "id": "wl-0036",
@@ -4429,7 +4429,7 @@
     {
       "id": "wl-0060",
       "lemma": "morgen",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -4459,7 +4459,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "8bdae55b4607f09ce12d4c2446361b2f3192838284e730e9bb9b9c2929badc1a"
+      "contentSha256": "f806281f2e87317cb4a132b0702842acae9e4c7175adc61fd5260b3bda9686c9"
     },
     {
       "id": "wl-0061",
@@ -4499,24 +4499,24 @@
     {
       "id": "wl-0062",
       "lemma": "früh",
-      "contentVersion": "0.1.0",
-      "category": "needs-changes",
+      "contentVersion": "0.1.1",
+      "category": "ready-for-human",
       "fields": [
         {
           "field": "partOfSpeechLabel",
-          "expected": "Adverb",
+          "expected": "Adjektiv",
           "status": "matched-excerpt",
-          "urls": ["https://de.wiktionary.org/wiki/fr%C3%BCh"],
+          "urls": [
+            "https://www.duden.de/rechtschreibung/frueh_juengst",
+            "https://de.wiktionary.org/wiki/fr%C3%BCh"
+          ],
           "conflictingUrls": []
         }
       ],
       "missing": [],
       "conflicts": [],
       "sourceGroups": ["de.wiktionary.org", "www.duden.de"],
-      "notes": [
-        "核对副词义项与同形名词/形容词区别",
-        "词典词性与本例副词用法需终审统一说明，不自动判为词性错误"
-      ],
+      "notes": [],
       "examplePairs": 1,
       "exampleTargetFormPresent": true,
       "manualPending": [
@@ -4529,29 +4529,29 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "d408a246097b90d119ac0623b57ac6f657a64bbc525eded383cc43ffa5e53ed4"
+      "contentSha256": "acbc6e2f00998a1066809a79fc52b4f4e51d1bb2f678c259256101eb74e3b948"
     },
     {
       "id": "wl-0063",
       "lemma": "spät",
-      "contentVersion": "0.1.0",
-      "category": "needs-changes",
+      "contentVersion": "0.1.1",
+      "category": "ready-for-human",
       "fields": [
         {
           "field": "partOfSpeechLabel",
-          "expected": "Adverb",
-          "status": "unverified",
-          "urls": [],
+          "expected": "Adjektiv",
+          "status": "matched-excerpt",
+          "urls": [
+            "https://www.duden.de/rechtschreibung/spaet",
+            "https://de.wiktionary.org/wiki/sp%C3%A4t"
+          ],
           "conflictingUrls": []
         }
       ],
-      "missing": ["partOfSpeechLabel"],
+      "missing": [],
       "conflicts": [],
       "sourceGroups": ["www.duden.de", "de.wiktionary.org"],
-      "notes": [
-        "核对副词义项与同形名词/形容词区别",
-        "词典词性与本例副词用法需终审统一说明，不自动判为词性错误"
-      ],
+      "notes": [],
       "examplePairs": 1,
       "exampleTargetFormPresent": true,
       "manualPending": [
@@ -4564,7 +4564,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "d95926e121d6fdfd73dd38a4e438e6bd7360dbd467ef0daacedf48eb31d68bd0"
+      "contentSha256": "4b477c840281923e4946e764bb856be3665877ce9cf3798f9cd6bf2f65c3b66c"
     },
     {
       "id": "wl-0064",
@@ -5206,7 +5206,7 @@
     {
       "id": "wl-0071",
       "lemma": "antworten",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -5292,7 +5292,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "2a275f184fb24a4c3495ac3e398983a0e978bfd31f70f5b14926569a99ab6968"
+      "contentSha256": "7e8216913e474fdf82d292488050112843e7ebff7a7d4569c28ffa62924404e9"
     },
     {
       "id": "wl-0072",
@@ -5752,7 +5752,7 @@
     {
       "id": "wl-0077",
       "lemma": "Musik",
-      "contentVersion": "0.1.1",
+      "contentVersion": "0.1.2",
       "category": "needs-changes",
       "fields": [
         {
@@ -5797,12 +5797,12 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "f4468f30b8fd6fc831b902698ae70a741a422596864b67e4929388857602e3ae"
+      "contentSha256": "5636c055889a23912ef38f14f23796ff34c39aa23bf20530a0ca4d593ce6ba5c"
     },
     {
       "id": "wl-0078",
       "lemma": "Sport",
-      "contentVersion": "0.1.1",
+      "contentVersion": "0.1.2",
       "category": "needs-changes",
       "fields": [
         {
@@ -5847,7 +5847,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "b80d69031472492ed597bf2a6a0a95753a6eadaaf218286d9d85a6ad0934496f"
+      "contentSha256": "50c3b206fe80cb83a3854a1fd843954fead52d8b6c82d25fdc5d813eace4ad34"
     },
     {
       "id": "wl-0079",
@@ -5907,7 +5907,7 @@
     {
       "id": "wl-0080",
       "lemma": "gern",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "category": "ready-for-human",
       "fields": [
         {
@@ -5937,7 +5937,7 @@
       ],
       "publicationBlocked": true,
       "reviewStatus": "draft",
-      "contentSha256": "381bc0359787993663f6791c1d4d8e392d024bd1b2cb486d7c1eb72f3711f9fb"
+      "contentSha256": "476af0f9145c4e63b91cade9f279b591a62983761f7d3745233488e2c23a8a0d"
     }
   ]
 }

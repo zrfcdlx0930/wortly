@@ -8,7 +8,7 @@ import {
 } from '../../domain/lexicon/catalog'
 import { themes } from '../../domain/themes'
 import { ContentPreviewNotice } from './PreviewPage'
-import { partOfSpeechNames } from './labels'
+import { partOfSpeechLabel } from './labels'
 
 export function ThemePage() {
   const { themeId } = useParams()
@@ -60,8 +60,7 @@ export function ThemePage() {
                     {entry.lemma}
                   </h2>
                   <p>
-                    {partOfSpeechNames[entry.partOfSpeech]} ·{' '}
-                    {entry.meaningsZh.join('；')}
+                    {partOfSpeechLabel(entry)} · {entry.meaningsZh.join('；')}
                   </p>
                 </div>
                 <div className="entry-row-meta">

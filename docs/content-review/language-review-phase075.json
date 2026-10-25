@@ -4,7 +4,7 @@
   "kind": "AI-assisted-preliminary-content-review",
   "humanReview": false,
   "publicationPermission": false,
-  "scope": "逐条读取80词及81组例句/译文，核对现有拼写、词性适用、意义与译文对应、基础语法和目标范围；不是独立人工语言批准。未发现需要改写原例句/中文释义的明确错误；外证覆盖与待判项另列。",
+  "scope": "原07.5逐条AI初核见language-review-phase075-before-feedback.json；本次按用户教学范围和文本反馈修改13词，新正文逐词标为用户指导编辑、等待独立核验。没有重新执行80词外部语言核验或将本次反馈当成人工/许可/发布批准。",
   "provenance": "依据候选JSON的AI制作记录、既有Prompt与Git；不能据此证明全网原创或保证无版权风险。保留原自拟句，不将本轮词典例句替换进词库。",
   "originalityScope": "仅比较reference-batches/phase075-reprocessed.json所列33个原始返回批次的词典片段；不覆盖本轮所有网页，也不是全网查重。中文释义/译文未作全网查重，制作记录与使用权仍待负责人确认。歌德词表仅作范围参考，不复制其例句。",
   "sentenceCoincidences": [],
@@ -35,11 +35,11 @@
     },
     {
       "id": "wl-0004",
-      "contentVersion": "0.1.1",
-      "contentSha256": "ccc739f011440a24c793935e82f69c17a747152fa9efe9f065bcca4b768770dd",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.2",
+      "contentSha256": "595460c72c0f2efcc164c82e137d54bfb674e0b5980a54fb6993226efa835872",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+      "issue": "日常义范围已由用户选择；特殊复数保留内部证据，不设普通A1复数题；独立语言及使用权审核仍待完成。"
     },
     {
       "id": "wl-0005",
@@ -179,11 +179,11 @@
     },
     {
       "id": "wl-0022",
-      "contentVersion": "0.1.1",
-      "contentSha256": "a798139c81aa950efa2f857ef230fb4dbc8d2f46217673ea164448e9e11be186",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.2",
+      "contentSha256": "fb4f5c014030c8db9e9fece027c780b9b1f4046b4d811b7589350939b7bfbc67",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+      "issue": "日常义范围已由用户选择；特殊复数保留内部证据，不设普通A1复数题；独立语言及使用权审核仍待完成。"
     },
     {
       "id": "wl-0023",
@@ -259,35 +259,35 @@
     },
     {
       "id": "wl-0032",
-      "contentVersion": "0.1.0",
-      "contentSha256": "1bccbf917b30634c1a1a724dd43e034463adaf0b967375c3ba1cce0dee2efa12",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "53850b4e94438ab1614a77207680bde25ddd2230cb796e329a17f82580ee3e97",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0033",
-      "contentVersion": "0.1.0",
-      "contentSha256": "55ca62d4bbc05ef44224e6bc26c40a174902b3cbdc7a4c611810823b3d5f6ac9",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "cdfbbe9ee6577b341b13f830c16667468e9196c32ba17abdf4934c74157fafd2",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0034",
-      "contentVersion": "0.1.0",
-      "contentSha256": "a1be823488134eb317517501fe5fd950999dd5e75bcb92a70783c2545bc06f72",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "6c0d1a2bf1ef119182218cf809445cd170408d0818fd3896393627618b7ae548",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0035",
-      "contentVersion": "0.1.0",
-      "contentSha256": "be403cd10b19179fb1b66b4c2ab3dca7270c01f28162a4c31c61f81c4375ee78",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "5e24bbcefb0c0214c2cb021203478a94dfdea04e6203c97ef5e898f6b4e8a883",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0036",
@@ -483,11 +483,11 @@
     },
     {
       "id": "wl-0060",
-      "contentVersion": "0.1.0",
-      "contentSha256": "8bdae55b4607f09ce12d4c2446361b2f3192838284e730e9bb9b9c2929badc1a",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "f806281f2e87317cb4a132b0702842acae9e4c7175adc61fd5260b3bda9686c9",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0061",
@@ -499,19 +499,19 @@
     },
     {
       "id": "wl-0062",
-      "contentVersion": "0.1.0",
-      "contentSha256": "d408a246097b90d119ac0623b57ac6f657a64bbc525eded383cc43ffa5e53ed4",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "acbc6e2f00998a1066809a79fc52b4f4e51d1bb2f678c259256101eb74e3b948",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": "词典词类Adjektiv与项目按副词用法标注的口径待人工决定。"
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0063",
-      "contentVersion": "0.1.0",
-      "contentSha256": "d95926e121d6fdfd73dd38a4e438e6bd7360dbd467ef0daacedf48eb31d68bd0",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "4b477c840281923e4946e764bb856be3665877ce9cf3798f9cd6bf2f65c3b66c",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": "词典词类Adjektiv与项目按副词用法标注的口径待人工决定。"
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0064",
@@ -571,11 +571,11 @@
     },
     {
       "id": "wl-0071",
-      "contentVersion": "0.1.0",
-      "contentSha256": "2a275f184fb24a4c3495ac3e398983a0e978bfd31f70f5b14926569a99ab6968",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "7e8216913e474fdf82d292488050112843e7ebff7a7d4569c28ffa62924404e9",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     },
     {
       "id": "wl-0072",
@@ -619,19 +619,19 @@
     },
     {
       "id": "wl-0077",
-      "contentVersion": "0.1.1",
-      "contentSha256": "f4468f30b8fd6fc831b902698ae70a741a422596864b67e4929388857602e3ae",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.2",
+      "contentSha256": "5636c055889a23912ef38f14f23796ff34c39aa23bf20530a0ca4d593ce6ba5c",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+      "issue": "日常义范围已由用户选择；特殊复数保留内部证据，不设普通A1复数题；独立语言及使用权审核仍待完成。"
     },
     {
       "id": "wl-0078",
-      "contentVersion": "0.1.1",
-      "contentSha256": "b80d69031472492ed597bf2a6a0a95753a6eadaaf218286d9d85a6ad0934496f",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.2",
+      "contentSha256": "50c3b206fe80cb83a3854a1fd843954fead52d8b6c82d25fdc5d813eace4ad34",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+      "issue": "日常义范围已由用户选择；特殊复数保留内部证据，不设普通A1复数题；独立语言及使用权审核仍待完成。"
     },
     {
       "id": "wl-0079",
@@ -643,11 +643,17 @@
     },
     {
       "id": "wl-0080",
-      "contentVersion": "0.1.0",
-      "contentSha256": "381bc0359787993663f6791c1d4d8e392d024bd1b2cb486d7c1eb72f3711f9fb",
-      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "contentVersion": "0.1.1",
+      "contentSha256": "476af0f9145c4e63b91cade9f279b591a62983761f7d3745233488e2c23a8a0d",
+      "aiMeaningAndTranslationCheck": "user-directed-text-edit-awaiting-independent-review",
       "humanApproval": false,
-      "issue": null
+      "issue": "用户已明确教学范围/文本优化意见；不是独立语言核验或发布批准。"
     }
-  ]
+  ],
+  "followup": {
+    "recordedAt": "2026-10-25T14:26:00.892Z",
+    "kind": "用户教学范围与文本反馈，非独立语言/许可/发布批准",
+    "evidence": "changes-phase075-feedback.json",
+    "previousSnapshot": "language-review-phase075-before-feedback.json"
+  }
 }

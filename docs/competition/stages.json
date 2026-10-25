@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "07.5",
-  "currentStage": "phase075",
+  "currentStage": "phase075-feedback",
   "stages": [
     {
       "id": "foundation",
@@ -908,6 +908,54 @@
         "docs/content-review/a1-reference-phase075.json",
         "docs/content-review/phase075-rights-and-method.md",
         "docs/competition/test-results/2026-10-24T17-31-27-018Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase075-feedback",
+      "phase": "07.5",
+      "title": "用户教学范围确认与必要文本修订",
+      "module": "候选内容与展示",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/content/lexicon/candidates.json",
+        "src/domain/lexicon/schema.ts",
+        "src/features/lexicon/labels.ts",
+        "src/features/lexicon/WordCard.tsx",
+        "src/features/lexicon/ThemePage.tsx",
+        "scripts/generate-review-register.mjs",
+        "tests/release-audit.test.ts",
+        "tests/content-feedback.test.ts",
+        "tests/WordCard.test.tsx",
+        "e2e/lexicon.spec.ts",
+        "docs/content-review/",
+        "docs/phase075-feedback/",
+        "docs/competition/",
+        "README.md",
+        "PRODUCT.md",
+        "src/features/lexicon/WordCard.test.tsx",
+        "src/domain/lexicon/catalog.test.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase075-feedback/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-25T14-28-22-028Z-unit.json",
+        "docs/competition/test-results/2026-10-25T14-29-32-753Z-typecheck.json",
+        "docs/competition/test-results/2026-10-25T14-31-37-246Z-typecheck.json",
+        "docs/competition/test-results/2026-10-25T14-35-24-987Z-unit.json",
+        "docs/competition/test-results/2026-10-25T14-37-19-604Z-lint.json",
+        "docs/competition/test-results/2026-10-25T14-38-54-585Z-build.json",
+        "docs/competition/test-results/2026-10-25T14-40-57-452Z-e2e.json",
+        "docs/phase075-feedback/report.md",
+        "docs/phase075-feedback/scope-verification.json",
+        "docs/phase075-feedback/regression-preservation.json",
+        "docs/phase075-feedback/browser-report-preservation.json",
+        "docs/content-review/changes-phase075-feedback.json",
+        "docs/content-review/entry-register.md",
+        "docs/content-review/audit-phase075.json",
+        "docs/competition/test-results/2026-10-25T14-45-28-068Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

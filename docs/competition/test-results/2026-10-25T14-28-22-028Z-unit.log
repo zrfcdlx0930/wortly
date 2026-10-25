@@ -1,0 +1,46 @@
+
+> wortly@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/domain/lexicon/catalog.test.ts (5 tests | 1 failed) 38ms
+   ❯ 阶段05真实候选集合 (5)
+     × 初审修订只改变指定译文和展示，Wasser原始待核复数保留 18ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/domain/lexicon/catalog.test.ts > 阶段05真实候选集合 > 初审修订只改变指定译文和展示，Wasser原始待核复数保留
+AssertionError: expected { state: 'pending-verification', …(1) } to deeply equal { state: 'pending-verification', …(2) }
+
+- Expected
++ Received
+
+  {
+-   "candidate": "Wässer（特定义项/专业语境）",
+-   "reason": "日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。",
++   "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。",
+    "state": "pending-verification",
+  }
+
+ ❯ src/domain/lexicon/catalog.test.ts:63:34
+     61|     if (water.partOfSpeech !== 'noun') throw new Error('Wasser应为名词')
+     62|     expect(water.grammar.pluralDisplayNote).toBe('日常表示『水』时通常不用复数')
+     63|     expect(water.grammar.plural).toEqual({
+       |                                  ^
+     64|       state: 'pending-verification',
+     65|       candidate: 'Wässer（特定义项/专业语境）',
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 25 passed (26)
+      Tests  1 failed | 173 passed (174)
+   Start at  22:28:23
+   Duration  39.55s (import 59%, environment 27%, tests 8%, setup 6%, transform 1%)
+
+Environment  jsdom was created 26 times · 128.71s total, 27% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+

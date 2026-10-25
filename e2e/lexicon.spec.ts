@@ -23,21 +23,50 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
           .getByText('draft · 待正式确认', { exact: true }),
       ).toBeVisible()
       await expect(page.getByText(note, { exact: false })).toBeVisible()
-      await page.getByText('复数候选与待核说明').click()
+      await page.getByText('复数教学范围与待核说明').click()
       await expect(page.getByText('待核实', { exact: true })).toBeVisible()
-      if (lemma === 'Sport')
-        await expect(page.locator('.field-candidate')).toHaveCount(0)
+      await expect(page.locator('.field-candidate')).toHaveCount(0)
+      await expect(card).not.toContainText(
+        /Wässer|Milche|Milchen|Musiken|Sporte/,
+      )
       expect(
         await page.evaluate(
           () => document.documentElement.scrollWidth <= innerWidth,
         ),
       ).toBe(true)
-      await mkdir('docs/phase075/screenshots', { recursive: true })
+      await mkdir('docs/phase075-feedback/screenshots', { recursive: true })
       await page.screenshot({
-        path: `docs/phase075/screenshots/${width}-${lemma}.png`,
+        path: `docs/phase075-feedback/screenshots/${width}-${lemma}.png`,
         fullPage: true,
       })
     }
+    for (const [id, sentence] of [
+      ['wl-0062', 'Ich komme früh.'],
+      ['wl-0063', 'Der Bus kommt spät.'],
+    ]) {
+      await page.goto('/#/words/' + id)
+      await expect(page.getByRole('group', { name: '词卡正面' })).toContainText(
+        '形容词（本例作状语）',
+      )
+      await page.getByRole('button', { name: '翻卡查看释义' }).click()
+      await expect(page.getByText(sentence, { exact: true })).toBeVisible()
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true)
+      await page.screenshot({
+        path: `docs/phase075-feedback/screenshots/${width}-${id}.png`,
+        fullPage: true,
+      })
+    }
+    await page.goto('/#/library/time')
+    await expect(page.getByRole('link', { name: /früh/ })).toContainText(
+      '形容词（本例作状语）',
+    )
+    await expect(page.getByRole('link', { name: /spät/ })).toContainText(
+      '形容词（本例作状语）',
+    )
     await page.goto('/#/words/wl-0073')
     await page.getByRole('button', { name: '翻卡查看释义' }).click()
     await page.getByText('看看基础语法').click()
@@ -90,13 +119,11 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await expect(page.getByText('日常表示『水』时通常不用复数')).toBeVisible()
   await expect(page.locator('.field-candidate')).not.toBeVisible()
-  const pluralDetails = page.getByText('复数候选与待核说明')
+  const pluralDetails = page.getByText('复数教学范围与待核说明')
   await pluralDetails.focus()
   await page.keyboard.press('Space')
   await expect(page.getByText('待核实', { exact: true })).toBeVisible()
-  await expect(page.locator('.field-candidate')).toContainText(
-    'Wässer（特定义项/专业语境）',
-  )
+  await expect(page.locator('.field-candidate')).toHaveCount(0)
   await page.keyboard.press('Space')
   await expect(page.locator('.field-candidate')).not.toBeVisible()
   await page.getByRole('link', { name: '上一个词', exact: true }).click()
@@ -188,7 +215,7 @@ for (const [width, height] of [
         await page.getByRole('button', { name: '翻卡查看释义' }).click()
       if (state.grammar) await page.getByText('看看基础语法').click()
       if (state.pluralDetails)
-        await page.getByText('复数候选与待核说明').click()
+        await page.getByText('复数教学范围与待核说明').click()
       const bounds = await page.evaluate(() => ({
         documentWidth: document.documentElement.scrollWidth,
         available: document.documentElement.clientWidth,

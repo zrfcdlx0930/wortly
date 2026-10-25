@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "phase075-feedback",
+  "capturedAt": "2026-10-25T14:33:24.335Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天官方read_thread本轮用户与助手可见文字；非完整导出，不含工具或内部推理",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "38f8129f43386fc277004851b9ac0bf7c9a695c4c2a7a4d4db95bbae50e7b690",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a1736f-6dc4-7ab1-bde2-9cf14b9cbb6f",
+      "sourceTurnStartedAt": 1792938039,
+      "text": "Wortly阶段07.5人工审核反馈：\n\n我已阅读80词集中审核表，并确定以下处理原则，请按真实用户反馈修改候选词库及审核资料。\n\n**一、6个疑难词采用方案A**\n\n- Wasser、Milch、Musik、Sport：A1卡片优先展示日常义，说明日常义通常不用复数；特殊复数保留在内部审核证据中，不作为普通A1复数测验的正确答案。\n- früh、spät：词性展示调整为“形容词（本例作状语）”，保持现有例句。\n\n**二、其余74词的文本审阅意见**\n\n- Bruder、Schwester、morgen涉及兄弟姐妹的例句：优化中文译文自然度，保留德语词汇不区分长幼的说明。\n- Freund、Freundin：优化中文表达，保留普通朋友与男女朋友的语境歧义提示。\n- antworten：可以补充“auf eine Frage antworten”用法，但不要破坏当前第三格教学重点。\n- gern：主要释义优先采用“喜欢（做某事）”，保留gerne常见变体。\n- 保留in的第三格/第四格双例句、Name的变格范围限制、fragen和antworten的格支配区别。\n- 其他词条没有提出必须修改的明显语言问题，不要为了改动而改动。\n\n**三、审核状态与安全约束**\n\n- 这是用户对教学范围和文本优化的明确反馈，但不代表已完成80词的独立外部语言核验、来源授权核验或最终发布批准。\n- 保留真实来源证据、未核实事项和审批记录，不伪造人工签字或审批时间。\n- 所有80词继续保持draft，published必须为0。\n- 不改动FSRS、学习记录、数据库结构或现有学习流程。\n- 修改后运行相关测试，并给我一份简短的“修改完成 / 仍需确认”报告。\n- 不部署、不推送、不发布。\n\n请优先完成必要的文本修订，不要重复运行无意义的大规模网页抓取。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade10a57a548191bbde1999d34b3444",
+      "sourceTurnStartedAt": 1792938039,
+      "text": "我会沿用 Windows 环境，先核对当前词条和审核规则，再按你的反馈做必要修订。80词继续保持draft；本轮不重复抓取网页，也不改动学习、FSRS或存储逻辑。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade112f30ec8191aba310606bf69ee1",
+      "sourceTurnStartedAt": 1792938039,
+      "text": "我会把4词的特殊复数从学习卡数据移到审核证据中，保留原值和待核状态；现有测验生成规则会继续排除这些复数。früh、spät会改为形容词，并显示“本例作状语”，例句保持不变。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade113f24208191a13d1e2ea5fcc9d4",
+      "sourceTurnStartedAt": 1792938039,
+      "text": "本轮会复用现有组件，并按 `vercel:react-best-practices` 检查词卡和词库列表的展示改动，确保键盘操作和翻卡行为保持不变。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade118bea60819180eca008969b3d01",
+      "sourceTurnStartedAt": 1792938039,
+      "text": "已完成13词的定点修订：4词特殊复数转存审核证据，früh、spät的词类与句中用法分开标注，另外优化了相关译文、gern释义顺序和antworten说明。词卡与词库列表共用同一词性标签，避免显示不一致；审核和许可待办均保留。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade12a0a1f48191ba76fe936312d6b2",
+      "sourceTurnStartedAt": 1792938039,
+      "text": "测试发现一条旧断言仍要求Wasser的特殊复数保存在词卡数据中，与本次方案A冲突。我会将它更新为同时检查“卡片数据不含特殊形式”和“原值仍保存在审核证据中”，保留原测试失败记录。\n",
+      "textRedacted": false
+    }
+  ]
+}

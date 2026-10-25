@@ -341,3 +341,13 @@
 {"recordedAt":"2026-10-24T17:30:51.096Z","type":"test_recorded","stageId":"phase075","profile":"format","exitCode":1}
 {"recordedAt":"2026-10-24T17:31:39.902Z","type":"test_recorded","stageId":"phase075","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-25T01:50:43.199Z","type":"git_commit","hash":"876e5dba29f2073dd2162933e4847c91a843d82e","stageId":"phase075"}
+{"recordedAt":"2026-10-25T14:24:24.959Z","type":"stage_started","stageId":"phase075-feedback","startHead":"f3a97fdc3bab6b61ca6e40b0de7e01abbe259df3"}
+{"recordedAt":"2026-10-25T14:29:03.679Z","type":"test_recorded","stageId":"phase075-feedback","profile":"unit","exitCode":1}
+{"recordedAt":"2026-10-25T14:29:45.392Z","type":"test_recorded","stageId":"phase075-feedback","profile":"typecheck","exitCode":2}
+{"recordedAt":"2026-10-25T14:31:46.330Z","type":"test_recorded","stageId":"phase075-feedback","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-25T14:33:24.341Z","type":"visible_messages_captured","stageId":"phase075-feedback"}
+{"recordedAt":"2026-10-25T14:36:00.392Z","type":"test_recorded","stageId":"phase075-feedback","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-25T14:37:33.831Z","type":"test_recorded","stageId":"phase075-feedback","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-25T14:39:18.434Z","type":"test_recorded","stageId":"phase075-feedback","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-25T14:42:57.072Z","type":"test_recorded","stageId":"phase075-feedback","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-25T14:45:53.156Z","type":"test_recorded","stageId":"phase075-feedback","profile":"format","exitCode":0}

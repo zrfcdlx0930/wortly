@@ -1,0 +1,6 @@
+
+> wortly@0.1.0 typecheck
+> tsc -b
+
+tests/release-audit.test.ts(42,43): error TS2339: Property 'usage' does not exist on type '{ article: { state: "provided"; value: "der" | "die" | "das"; } | { state: "pending-verification"; reason: string; candidate?: "der" | "die" | "das" | undefined; }; gender: { state: "provided"; value: "masculine" | ... 1 more ... | "neuter"; } | { ...; }; plural: { ...; } | ... 3 more ... | { ...; }; pluralDisplayNo...'.
+  Property 'usage' does not exist on type '{ article: { state: "provided"; value: "der" | "die" | "das"; } | { state: "pending-verification"; reason: string; candidate?: "der" | "die" | "das" | undefined; }; gender: { state: "provided"; value: "masculine" | ... 1 more ... | "neuter"; } | { ...; }; plural: { ...; } | ... 3 more ... | { ...; }; pluralDisplayNo...'.

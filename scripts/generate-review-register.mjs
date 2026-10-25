@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { entrySnapshot } from '../src/domain/lexicon/approval-policy.ts'
 import { validateLexicon } from '../src/domain/lexicon/schema.ts'
 import { themes } from '../src/domain/themes.ts'
+import { partOfSpeechLabel } from '../src/features/lexicon/labels.ts'
 import { format } from 'prettier'
 
 const read = (file) => JSON.parse(readFileSync(file, 'utf8'))
@@ -39,6 +40,9 @@ const a1 =
   existsSync('docs/content-review/a1-reference-phase075.json')
     ? read('docs/content-review/a1-reference-phase075.json').records
     : []
+const feedback =
+  phase === '075' &&
+  existsSync('docs/content-review/changes-phase075-feedback.json')
 for (const entry of result.entries) {
   const row = audit.entries.find((item) => item.id === entry.id)
   const note = language?.entries.find((item) => item.id === entry.id)
@@ -77,7 +81,7 @@ const labels = {
 }
 const categories = {
   'ready-for-human': '可集中终审',
-  'needs-changes': '需人工决定',
+  'needs-changes': feedback ? '待独立语法核验' : '需人工决定',
   'missing-evidence': '仍有证据缺口',
 }
 const cases = {
@@ -116,17 +120,23 @@ output +=
   '**四层结论必须分开：自动检查通过 ≠ 外部事实已定位 ≠ 等待人工终审 ≠ 已获人工批准。** 两个网站不自动证明独立，释义/例句/译文的AI初核不替代人工。'
 output += `当前状态：draft ${result.entries.filter((entry) => entry.review.status === 'draft').length}、reviewed ${result.entries.filter((entry) => entry.review.status === 'reviewed').length}、published ${result.entries.filter((entry) => entry.review.status === 'published').length}；真实审批${registry.records.length}条。本工具不产生审批或状态升级。\n\n`
 output += `结构错误${audit.structuralErrors.length}；${audit.examplePairs}组例句/译文结构配对；${audit.questionCount}次测验构造与答案字段一致。结构或字段比对不等于语义正确或A1认证。\n\n`
-output += '## 先看需要你决定的事项\n\n'
+output += feedback
+  ? '## 教学范围已落实，独立核验仍待完成\n\n'
+  : '## 先看需要你决定的事项\n\n'
 for (const [category, label] of Object.entries(categories))
   output += `- **${label}：${audit.categories[category]}词**。${audit.entries
     .filter((entry) => entry.category === category)
     .map((entry) => entry.id + ' ' + entry.lemma)
     .join('、')}。\n`
-output +=
-  '\n四个疑难词的特殊复数形式已有外部线索，但日常义项、特殊形式如何展示/是否考查仍待你决定；原pending及已有候选完整保留，Sport原未填写candidate仍保持未填写。früh/spät的词典词类与本项目用法标签口径待决定。不得靠清空待核项或批量改true发布。\n\n'
-if (language)
+output += feedback
+  ? '\n用户已选择方案A：4词卡片采用日常义且通常不用复数，特殊形式仅保留[内部原值与证据](changes-phase075-feedback.json)，不进入普通A1复数题；原pending未升级。früh/spät已按形容词（本例作状语）展示。教学范围与文本反馈已落实，不代表独立语言、来源使用权或发布批准；4个pending字段仍等待独立核验。\n\n'
+  : '\n四个疑难词的特殊复数形式已有外部线索，但日常义项、特殊形式如何展示/是否考查仍待你决定；原pending及已有候选完整保留，Sport原未填写candidate仍保持未填写。früh/spät的词典词类与本项目用法标签口径待决定。不得靠清空待核项或批量改true发布。\n\n'
+if (language && !feedback)
   output +=
     '本轮逐条AI初核未发现必须改写原81组例句、译文或中文释义的明确错误；仅作4处用法说明澄清，原例句不变。[制作方式与局部同句检查](language-review-phase075.json)。原稿记录为Codex/AI辅助起草，Apfel译文与Wasser提示含既有用户初审修订；这不是原创性或使用权保证。当前未复制词典完整释义、例句、图片、音频或整份词表。\n\n'
+if (feedback)
+  output +=
+    '本次按用户明确反馈修订13词：5处中文例句译文、gern释义顺序、antworten用法及6词展示范围；全部德语例句保持不变。修改是用户指导下的文本编辑，不是独立语言或使用权批准。旧AI初核和旧审计快照保留为before-feedback文件；外部访问证据原样沿用，本轮没有重复抓取。[反馈原文](../competition/prompt-history/phase075-feedback/original-prompt.txt) · [变更及原值](changes-phase075-feedback.json)。\n\n'
 if (a1.length)
   output += `歌德官方A1词表本轮返回片段中有${a1.filter((record) => record.page).length}/80词的原形出现线索，其中${a1.filter((record) => record.result === 'headed-line-found').length}条为自动识别的行首词条线索；其余可能只是主题/例句出现。未定位：${a1
     .filter((record) => !record.page)
@@ -146,7 +156,7 @@ for (const theme of themes) {
     const readiness = audit.entries.find((item) => item.id === entry.id),
       note = language?.entries.find((item) => item.id === entry.id)
     output += row([
-      `${entry.id} · ${entry.lemma}（${labels[entry.partOfSpeech]}）· v${entry.contentVersion}`,
+      `${entry.id} · ${entry.lemma}（${entry.partOfSpeech === 'adjective' ? partOfSpeechLabel(entry) : labels[entry.partOfSpeech]}）· v${entry.contentVersion}`,
       entry.meaningsZh.join('；'),
       grammar(entry),
       entry.examples.map((example) => example.de).join(' / '),
@@ -213,7 +223,7 @@ for (const theme of themes) {
   output += '\n</details>\n\n'
 }
 output +=
-  '## 如何集中审核，避免80次命令\n\n先按主题读上面的80行，重点看6个需决定项、仍缺外证项和5个A1未定位项。你或实际语言审核者可以一次反馈“同意终审准备组中的哪些ID/主题，保留哪些问题”，同时提供真实审核别名和实际完成时刻；使用权和发布批准另行明确，不能用此前浏览反馈代替。\n\n现有命令一次为整组生成空审批模板：\n\n```powershell\nnpm run lexicon:audit -- --write\nnpm run lexicon:register-table\nnpm run lexicon:review -- template --ids-file docs/content-review/review-ready-ids.json --output .competition-local/inbox/phase075-language-batch.json\n```\n\nreview-ready-ids仅是准备组，不是批准组。模板中的人工通过、独立来源、使用权及实际人/时刻必须来自真实确认，不能自动填。未经确认不运行transition --apply。全80词目前仍被正式发布门槛阻断，正式学习为空属于预期；朋友正式模式测试要等真实审核、发布批准并重建以后。\n'
+  '## 如何集中审核，避免80次命令\n\n教学范围选择与文本编辑不代替独立语言核验。请按本表实际待核项及5个A1未定位项集中审核；实际审核人、时刻、来源独立性和使用权仍须真实提供。发布批准另行明确，不能用本次文本反馈代替。\n\n现有命令一次为整组生成空审批模板：\n\n```powershell\nnpm run lexicon:audit -- --write\nnpm run lexicon:register-table\nnpm run lexicon:review -- template --ids-file docs/content-review/review-ready-ids.json --output .competition-local/inbox/phase075-feedback-batch.json\n```\n\nreview-ready-ids仅是准备组，不是批准组。正文版本已经变化，旧模板不得沿用；模板中的人工通过、独立来源、使用权及实际人/时刻必须来自真实确认，不能自动填。未经确认不运行transition --apply。全80词目前仍被正式发布门槛阻断，正式学习为空属于预期；朋友正式模式测试要等真实审核、发布批准并重建以后。\n'
 writeFileSync(
   'docs/content-review/entry-register.md',
   await format(output, { parser: 'markdown' }),

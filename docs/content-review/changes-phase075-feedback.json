@@ -1,0 +1,1811 @@
+{
+  "recordedAt": "2026-10-25T14:26:00.885Z",
+  "kind": "user-directed-teaching-scope-and-text-edit",
+  "prompt": "../competition/prompt-history/phase075-feedback/original-prompt.txt",
+  "independentLanguageApproval": false,
+  "rightsApproval": false,
+  "publicationApproval": false,
+  "originalCatalogVersion": "0.2.1",
+  "catalogVersion": "0.2.2",
+  "internalPluralEvidence": [
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "originalContentVersion": "0.1.1",
+      "originalGrammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "candidate": "Wässer（特定义项/专业语境）",
+          "reason": "日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。"
+        },
+        "pluralDisplayNote": "日常表示『水』时通常不用复数",
+        "formNote": {
+          "state": "provided",
+          "value": "本候选只讨论日常饮用水。词形信息保留待核实标记。"
+        }
+      },
+      "sourceRefs": [
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / Wasser（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/Wasser",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "existingScopeEvidence": "reference-batches/phase075-scope-observations.json",
+      "note": "保留旧候选与未核实义项，不进入学习卡JSON或普通A1复数题；Sport原无candidate，未补造。"
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "originalContentVersion": "0.1.1",
+      "originalGrammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "candidate": "Milche / Milchen（专业语境）",
+          "reason": "日常饮用奶通常不用复数，专业义项与两种候选词形需人工核实。"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "仅讨论日常饮用奶；特殊复数不作为A1客观题答案。"
+        },
+        "pluralDisplayNote": "日常表示饮用奶时通常不用复数；专业语境的 Milche / Milchen 仍待人工确认教学范围。"
+      },
+      "sourceRefs": [
+        {
+          "type": "dictionary-reference",
+          "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Milch",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://de.wiktionary.org/wiki/Milch",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        }
+      ],
+      "existingScopeEvidence": "reference-batches/phase075-scope-observations.json",
+      "note": "保留旧候选与未核实义项，不进入学习卡JSON或普通A1复数题；Sport原无candidate，未补造。"
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "originalContentVersion": "0.1.1",
+      "originalGrammar": {
+        "article": {
+          "state": "provided",
+          "value": "die"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "feminine"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "candidate": "Musiken（特定义项）",
+          "reason": "日常音乐义通常不用复数；少见复数的义项与初学者展示范围待核实。"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本候选只讨论一般音乐，不将特殊复数当作常用形式。"
+        },
+        "pluralDisplayNote": "泛指音乐内容时通常不用复数；特定义项的 Musiken 仍待人工确认教学范围。"
+      },
+      "sourceRefs": [
+        {
+          "type": "dictionary-reference",
+          "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Musik",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://de.wiktionary.org/wiki/Musik",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        }
+      ],
+      "existingScopeEvidence": "reference-batches/phase075-scope-observations.json",
+      "note": "保留旧候选与未核实义项，不进入学习卡JSON或普通A1复数题；Sport原无candidate，未补造。"
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "originalContentVersion": "0.1.1",
+      "originalGrammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "reason": "一般体育活动义通常不用复数；特殊用法需人工确认，不自行造复数。"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "做运动用Sport machen；本例不用冠词。"
+        },
+        "pluralDisplayNote": "表示体育活动时通常不用复数；少用类别义的 Sporte 仍待人工确认教学范围。"
+      },
+      "sourceRefs": [
+        {
+          "type": "dictionary-reference",
+          "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Sport",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://de.wiktionary.org/wiki/Sport",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        }
+      ],
+      "existingScopeEvidence": "reference-batches/phase075-scope-observations.json",
+      "note": "保留旧候选与未核实义项，不进入学习卡JSON或普通A1复数题；Sport原无candidate，未补造。"
+    }
+  ],
+  "changes": [
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "before": {
+        "id": "wl-0004",
+        "lemma": "Wasser",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["水"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-18T14:27:13.957Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1等级与词义/例句范围需人工语言审核",
+            "中文释义、例句翻译与语法说明需人工核对",
+            "发布授权与来源使用边界需项目负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Duden / Wasser（本阶段实际访问，仅作参考，不是人工审核）",
+            "url": "https://www.duden.de/rechtschreibung/Wasser",
+            "recordedAt": "2026-10-18T14:27:13.957Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich trinke heute Wasser.",
+            "zh": "我今天喝水。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "candidate": "Wässer（特定义项/专业语境）",
+            "reason": "日常物质义通常不用复数，但不能据此宣称完全无复数；义项范围及 Wässer 的展示方式待人工确认。"
+          },
+          "pluralDisplayNote": "日常表示『水』时通常不用复数",
+          "formNote": {
+            "state": "provided",
+            "value": "本候选只讨论日常饮用水。词形信息保留待核实标记。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0004",
+        "lemma": "Wasser",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["水"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.2",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-18T14:27:13.957Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1等级与词义/例句范围需人工语言审核",
+            "中文释义、例句翻译与语法说明需人工核对",
+            "发布授权与来源使用边界需项目负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Duden / Wasser（本阶段实际访问，仅作参考，不是人工审核）",
+            "url": "https://www.duden.de/rechtschreibung/Wasser",
+            "recordedAt": "2026-10-18T14:27:13.957Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich trinke heute Wasser.",
+            "zh": "我今天喝水。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          },
+          "pluralDisplayNote": "日常表示『水』时通常不用复数",
+          "formNote": {
+            "state": "provided",
+            "value": "本候选只讨论日常饮用水。词形信息保留待核实标记。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "before": {
+        "id": "wl-0022",
+        "lemma": "Milch",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["奶；牛奶"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://www.duden.de/rechtschreibung/Milch",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://de.wiktionary.org/wiki/Milch",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Milch ist kalt.",
+            "zh": "牛奶是凉的。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "candidate": "Milche / Milchen（专业语境）",
+            "reason": "日常饮用奶通常不用复数，专业义项与两种候选词形需人工核实。"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "仅讨论日常饮用奶；特殊复数不作为A1客观题答案。"
+          },
+          "pluralDisplayNote": "日常表示饮用奶时通常不用复数；专业语境的 Milche / Milchen 仍待人工确认教学范围。"
+        }
+      },
+      "after": {
+        "id": "wl-0022",
+        "lemma": "Milch",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["奶；牛奶"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.2",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://www.duden.de/rechtschreibung/Milch",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://de.wiktionary.org/wiki/Milch",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Milch ist kalt.",
+            "zh": "牛奶是凉的。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "仅讨论日常饮用奶；特殊复数不作为A1客观题答案。"
+          },
+          "pluralDisplayNote": "日常表示饮用奶时通常不用复数"
+        }
+      }
+    },
+    {
+      "entryId": "wl-0032",
+      "lemma": "Bruder",
+      "before": {
+        "id": "wl-0032",
+        "lemma": "Bruder",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["兄弟；哥哥或弟弟"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mein Bruder wohnt in Bonn.",
+            "zh": "我的兄弟住在波恩。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Brüder"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "德语本词不区分哥哥和弟弟；复数Brüder。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0032",
+        "lemma": "Bruder",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["兄弟；哥哥或弟弟"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mein Bruder wohnt in Bonn.",
+            "zh": "我哥哥（或弟弟）住在波恩。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Brüder"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "德语本词不区分哥哥和弟弟；复数Brüder。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0033",
+      "lemma": "Schwester",
+      "before": {
+        "id": "wl-0033",
+        "lemma": "Schwester",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["姐妹；姐姐或妹妹"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Meine Schwester lernt Deutsch.",
+            "zh": "我的姐妹在学德语。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Schwestern"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "本词不区分姐姐和妹妹；复数Schwestern。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0033",
+        "lemma": "Schwester",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["姐妹；姐姐或妹妹"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Meine Schwester lernt Deutsch.",
+            "zh": "我姐姐（或妹妹）正在学德语。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Schwestern"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "本词不区分姐姐和妹妹；复数Schwestern。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0034",
+      "lemma": "Freund",
+      "before": {
+        "id": "wl-0034",
+        "lemma": "Freund",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["朋友（男性）"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mein Freund kommt morgen.",
+            "zh": "我的男性朋友明天来。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Freunde"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "也可能指男朋友，需看语境；本候选采用普通朋友义。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0034",
+        "lemma": "Freund",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["朋友（男性）"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mein Freund kommt morgen.",
+            "zh": "我的朋友明天来。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Freunde"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "也可能指男朋友，需看语境；本候选采用普通朋友义。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0035",
+      "lemma": "Freundin",
+      "before": {
+        "id": "wl-0035",
+        "lemma": "Freundin",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["朋友（女性）"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Meine Freundin heißt Anna.",
+            "zh": "我的女性朋友叫安娜。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Freundinnen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "也可能指女朋友；复数Freundinnen有双n。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0035",
+        "lemma": "Freundin",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["朋友（女性）"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Meine Freundin heißt Anna.",
+            "zh": "我的朋友叫安娜。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Freundinnen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "也可能指女朋友；复数Freundinnen有双n。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0060",
+      "lemma": "morgen",
+      "before": {
+        "id": "wl-0060",
+        "lemma": "morgen",
+        "partOfSpeech": "adverb",
+        "meaningsZh": ["明天"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Morgen kommt mein Bruder.",
+            "zh": "我的兄弟明天来。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "小写morgen表示明天，区别于名词der Morgen（早晨）。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0060",
+        "lemma": "morgen",
+        "partOfSpeech": "adverb",
+        "meaningsZh": ["明天"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Morgen kommt mein Bruder.",
+            "zh": "我哥哥（或弟弟）明天来。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "小写morgen表示明天，区别于名词der Morgen（早晨）。 本例Bruder不区分哥哥或弟弟。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0062",
+      "lemma": "früh",
+      "before": {
+        "id": "wl-0062",
+        "lemma": "früh",
+        "partOfSpeech": "adverb",
+        "meaningsZh": ["早；较早地"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich komme früh.",
+            "zh": "我很早来。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "本例为副词用法；不与名词Frühstück混淆。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0062",
+        "lemma": "früh",
+        "partOfSpeech": "adjective",
+        "meaningsZh": ["早；较早地"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich komme früh.",
+            "zh": "我很早来。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "本例作状语，说明动作发生得早；词类仍为形容词。不与名词Frühstück混淆。"
+          },
+          "syntacticUse": "adverbial"
+        }
+      }
+    },
+    {
+      "entryId": "wl-0063",
+      "lemma": "spät",
+      "before": {
+        "id": "wl-0063",
+        "lemma": "spät",
+        "partOfSpeech": "adverb",
+        "meaningsZh": ["晚；较晚地"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Bus kommt spät.",
+            "zh": "公交车来得晚。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "本例修饰动作，不展示形容词定语词尾。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0063",
+        "lemma": "spät",
+        "partOfSpeech": "adjective",
+        "meaningsZh": ["晚；较晚地"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Bus kommt spät.",
+            "zh": "公交车来得晚。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "本例作状语，说明动作发生得晚；词类仍为形容词，不展示定语词尾。"
+          },
+          "syntacticUse": "adverbial"
+        }
+      }
+    },
+    {
+      "entryId": "wl-0071",
+      "lemma": "antworten",
+      "before": {
+        "id": "wl-0071",
+        "lemma": "antworten",
+        "partOfSpeech": "verb",
+        "meaningsZh": ["回答"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich antworte dem Lehrer.",
+            "zh": "我回答那位男老师。"
+          }
+        ],
+        "grammar": {
+          "infinitive": "antworten",
+          "present": {
+            "state": "provided",
+            "value": {
+              "ich": "antworte",
+              "du": "antwortest",
+              "erSieEs": "antwortet",
+              "wir": "antworten",
+              "ihr": "antwortet",
+              "sieSie": "antworten"
+            }
+          },
+          "usage": {
+            "state": "provided",
+            "value": "回答某人可用antworten加第三格；区别于fragen的格。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0071",
+        "lemma": "antworten",
+        "partOfSpeech": "verb",
+        "meaningsZh": ["回答"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich antworte dem Lehrer.",
+            "zh": "我回答那位男老师。"
+          }
+        ],
+        "grammar": {
+          "infinitive": "antworten",
+          "present": {
+            "state": "provided",
+            "value": {
+              "ich": "antworte",
+              "du": "antwortest",
+              "erSieEs": "antwortet",
+              "wir": "antworten",
+              "ihr": "antwortet",
+              "sieSie": "antworten"
+            }
+          },
+          "usage": {
+            "state": "provided",
+            "value": "回答某人用antworten加第三格，本例dem Lehrer为第三格；回答问题也可用auf eine Frage antworten（auf＋第四格）。区别于fragen直接接第四格的人。"
+          }
+        }
+      }
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "before": {
+        "id": "wl-0077",
+        "lemma": "Musik",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["音乐"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://www.duden.de/rechtschreibung/Musik",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://de.wiktionary.org/wiki/Musik",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Musik ist schön.",
+            "zh": "音乐很好听。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "candidate": "Musiken（特定义项）",
+            "reason": "日常音乐义通常不用复数；少见复数的义项与初学者展示范围待核实。"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "本候选只讨论一般音乐，不将特殊复数当作常用形式。"
+          },
+          "pluralDisplayNote": "泛指音乐内容时通常不用复数；特定义项的 Musiken 仍待人工确认教学范围。"
+        }
+      },
+      "after": {
+        "id": "wl-0077",
+        "lemma": "Musik",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["音乐"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.2",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://www.duden.de/rechtschreibung/Musik",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://de.wiktionary.org/wiki/Musik",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Musik ist schön.",
+            "zh": "音乐很好听。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "本候选只讨论一般音乐，不将特殊复数当作常用形式。"
+          },
+          "pluralDisplayNote": "泛指音乐内容时通常不用复数"
+        }
+      }
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "before": {
+        "id": "wl-0078",
+        "lemma": "Sport",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["体育运动"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://www.duden.de/rechtschreibung/Sport",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://de.wiktionary.org/wiki/Sport",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich mache gern Sport.",
+            "zh": "我喜欢运动。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "reason": "一般体育活动义通常不用复数；特殊用法需人工确认，不自行造复数。"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "做运动用Sport machen；本例不用冠词。"
+          },
+          "pluralDisplayNote": "表示体育活动时通常不用复数；少用类别义的 Sporte 仍待人工确认教学范围。"
+        }
+      },
+      "after": {
+        "id": "wl-0078",
+        "lemma": "Sport",
+        "partOfSpeech": "noun",
+        "meaningsZh": ["体育运动"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.2",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://www.duden.de/rechtschreibung/Sport",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+            "url": "https://de.wiktionary.org/wiki/Sport",
+            "recordedAt": "2026-10-24T11:57:51.148Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich mache gern Sport.",
+            "zh": "我喜欢运动。"
+          }
+        ],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "pending-verification",
+            "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "做运动用Sport machen；本例不用冠词。"
+          },
+          "pluralDisplayNote": "表示体育活动时通常不用复数"
+        }
+      }
+    },
+    {
+      "entryId": "wl-0080",
+      "lemma": "gern",
+      "before": {
+        "id": "wl-0080",
+        "lemma": "gern",
+        "partOfSpeech": "adverb",
+        "meaningsZh": ["乐意地；喜欢（做某事）"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich spiele gern Fußball.",
+            "zh": "我喜欢踢足球。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "本例gern修饰动词，表达喜欢做某事；gerne为常见变体，待人工核对展示范围。"
+          }
+        }
+      },
+      "after": {
+        "id": "wl-0080",
+        "lemma": "gern",
+        "partOfSpeech": "adverb",
+        "meaningsZh": ["喜欢（做某事）", "乐意地"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.1",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-10-20T05:24:14.230Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "A1目标义项、中文释义及例句译文需人工语言核验",
+            "冠词/词形/变位/支配格及简短语法需按词性人工核对",
+            "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich spiele gern Fußball.",
+            "zh": "我喜欢踢足球。"
+          }
+        ],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "本例gern修饰动词，表达喜欢做某事；gerne为常见变体，待人工核对展示范围。"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -34,20 +34,28 @@ describe('发布准备只读检查', () => {
       reviewStatus: 'draft',
     })
     const early = entries.find((entry) => entry.lemma === 'früh')!
+    if (early.partOfSpeech !== 'adjective') throw Error('früh应为形容词')
     expect(
-      auditEntry(early, [
+      auditEntry(
         {
-          entryId: early.id,
-          lemma: early.lemma,
-          source: '合成夹具',
-          requestedUrl: 'https://www.duden.de/rechtschreibung/frueh_juengst',
-          observedAt: null,
-          status: 'read-facts',
-          facts: { partOfSpeechLabel: 'Adjektiv' },
-          locations: [{ field: 'partOfSpeechLabel', line: 100 }],
-          toolCitation: '合成测试',
+          ...early,
+          partOfSpeech: 'adverb',
+          grammar: { usage: early.grammar.usage },
         },
-      ]),
+        [
+          {
+            entryId: early.id,
+            lemma: early.lemma,
+            source: '合成夹具',
+            requestedUrl: 'https://www.duden.de/rechtschreibung/frueh_juengst',
+            observedAt: null,
+            status: 'read-facts',
+            facts: { partOfSpeechLabel: 'Adjektiv' },
+            locations: [{ field: 'partOfSpeechLabel', line: 100 }],
+            toolCitation: '合成测试',
+          },
+        ],
+      ),
     ).toMatchObject({ category: 'needs-changes', reviewStatus: 'draft' })
   })
   it('80词Schema/主题分布/测验答案可检查，但不代替人工语义核验', () => {
