@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "07.5",
-  "currentStage": "phase075-feedback",
+  "currentPhase": "07.6",
+  "currentStage": "phase076",
   "stages": [
     {
       "id": "foundation",
@@ -956,6 +956,35 @@
         "docs/content-review/entry-register.md",
         "docs/content-review/audit-phase075.json",
         "docs/competition/test-results/2026-10-25T14-45-28-068Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase076",
+      "phase": "07.6",
+      "title": "词库最终审核准备",
+      "module": "审批证据与缺口整理",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/content-review/final-checklist.md",
+        "docs/content-review/final-approval-phase076.json",
+        "docs/content-review/README.md",
+        "docs/phase076/",
+        "docs/competition/",
+        "README.md",
+        "PRODUCT.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase076/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-25T15-03-14-866Z-lexicon.json",
+        "docs/phase076/report.md",
+        "docs/phase076/artifact-validation.json",
+        "docs/content-review/final-checklist.md",
+        "docs/content-review/final-approval-phase076.json",
+        "docs/competition/test-results/2026-10-25T15-09-51-399Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

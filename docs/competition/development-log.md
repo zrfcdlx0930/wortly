@@ -176,7 +176,15 @@
 - [实际工作摘要](prompt-history/phase075-feedback/work-summary.md)
 - [原始 Prompt](prompt-history/phase075-feedback/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：af4a8ce。
+- 已关联提交：af4a8ce、b7ccce0。
+
+## phase076 · 词库最终审核准备
+
+- 阶段：07.6；模块：审批证据与缺口整理。
+- [实际工作摘要](prompt-history/phase076/work-summary.md)
+- [原始 Prompt](prompt-history/phase076/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -534,3 +542,7 @@
 - 2026-10-25T14:42:57.072Z · test_recorded · phase075-feedback
 - 2026-10-25T14:45:53.156Z · test_recorded · phase075-feedback
 - 2026-10-25T14:48:45.001Z · git_commit · phase075-feedback · af4a8cef65ddd9a7964bcd1547ceaa66efd82799
+- 2026-10-25T14:56:33.629Z · stage_started · phase076
+- 2026-10-25T15:03:16.119Z · test_recorded · phase076
+- 2026-10-25T15:05:45.035Z · visible_messages_captured · phase076
+- 2026-10-25T15:10:17.220Z · test_recorded · phase076

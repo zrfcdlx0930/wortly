@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "phase076",
+  "capturedAt": "2026-10-25T15:05:45.027Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天官方read_thread本轮用户/助手可见文字；不是完整原始导出，排除工具、推理、系统和其他会话",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "be97fe9027ab1576227564e50c309702a41726d8e5386fe9cd64d6fc3eeb5352",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a1738e-9fd8-71b3-9243-646b754dcfc6",
+      "sourceTurnStartedAt": 1792940089,
+      "text": "开始Wortly阶段07.6：词库最终审核准备。\n\n阶段07.5已完成13词修订，80词仍为draft。现在不要重复大规模网页抓取，也不要扩展功能。\n\n请基于现有80词审核表、词典来源记录和修订历史：\n\n1. 汇总每个词条的语言审核状态、外部依据、来源与使用权情况。\n2. 对于已有充分依据的内容，整理清楚证据；对于证据不足的内容，集中列出缺口，不得虚构核验结果。\n3. 重点检查例句、中文翻译和语法说明是否为项目原创内容或具有明确使用许可，不能把公开可访问等同于允许复制。\n4. 生成一份简洁的最终审批清单，明确哪些词条可以建议发布、哪些仍需补证、哪些需要修改，并说明理由。\n5. 不要自行将任何词条改成published，不要替我签署最终人工批准。\n6. 保持学习逻辑、FSRS和数据库结构不变。运行必要测试，保留真实Git提交。\n\n完成后向我报告：建议发布数量、待补证数量、需要修改数量，以及需要我亲自决定的事项。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade184c38f08191ae0393f8c613c33d",
+      "sourceTurnStartedAt": 1792940089,
+      "text": "我会沿用 Windows 环境，核对现有审核表、来源记录和修订历史，整理最终审批清单。本轮只使用已有证据，不重复抓取网页；词条继续保持draft，学习、FSRS和数据库逻辑不变。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade1893c4788191a2790e1aabbcdcf0",
+      "sourceTurnStartedAt": 1792940089,
+      "text": "现有记录显示，76词是“可优先送终审”，但80词都还缺正式语言审核和使用权批准。我会据此单独统计发布建议，并将特殊复数、来源覆盖、A1范围和原创性证据的缺口集中列出，避免把准备分类当成发布结论。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ade19e955f88191bfc9c0b5581fd567",
+      "sourceTurnStartedAt": 1792940089,
+      "text": "初步清单是：建议发布0词、待补证80词、已确认必须修改0词。主要缺口是正式语言核验和使用权批准；其中3词的部分字段缺第二提供方片段、4词仍有复数待核字段、5词的A1范围需确认。“0必须修改”仅表示本轮尚无充分依据要求新增正文修订，不代表语言审核已通过。\n",
+      "textRedacted": false
+    }
+  ]
+}

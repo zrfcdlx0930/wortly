@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：07.5；当前归档任务：phase075-feedback。
+当前阶段：07.6；当前归档任务：phase076。
 
-索引覆盖的内容提交：af4a8cef65ddd9a7964bcd1547ceaa66efd82799。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：b7ccce0a00a46bc1a63ed238c3e83bbed5950661。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -39,6 +39,7 @@
 - **跨设备测试与PWA安装分发准备**： [Prompt](prompt-history/phase073/original-prompt.txt) · [工作摘要](prompt-history/phase073/work-summary.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-23T12-26-20-093Z.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-24T04-47-21-947Z.md) · 待手动导出
 - **80词语言质量审核与正式发布准备**： [Prompt](prompt-history/phase075/original-prompt.txt) · [工作摘要](prompt-history/phase075/work-summary.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T06-08-12-039Z.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T17-26-58-559Z.md) · 待手动导出
 - **用户教学范围确认与必要文本修订**： [Prompt](prompt-history/phase075-feedback/original-prompt.txt) · [工作摘要](prompt-history/phase075-feedback/work-summary.md) · [可见消息](prompt-history/phase075-feedback/visible-messages-2026-10-25T14-33-24-335Z.md) · 待手动导出
+- **词库最终审核准备**： [Prompt](prompt-history/phase076/original-prompt.txt) · [工作摘要](prompt-history/phase076/work-summary.md) · [可见消息](prompt-history/phase076/visible-messages-2026-10-25T15-05-45-027Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -300,6 +301,8 @@
 - [build](test-results/2026-10-25T14-38-54-585Z-build.json)：退出码 0，2026-10-25T14:38:54.585Z，23839ms；[原始输出](test-results/2026-10-25T14-38-54-585Z-build.log)
 - [e2e](test-results/2026-10-25T14-40-57-452Z-e2e.json)：退出码 0，2026-10-25T14:40:57.452Z，119614ms；[原始输出](test-results/2026-10-25T14-40-57-452Z-e2e.log)
 - [format](test-results/2026-10-25T14-45-28-068Z-format.json)：退出码 0，2026-10-25T14:45:28.068Z，25065ms；[原始输出](test-results/2026-10-25T14-45-28-068Z-format.log)
+- [lexicon](test-results/2026-10-25T15-03-14-866Z-lexicon.json)：退出码 0，2026-10-25T15:03:14.866Z，1243ms；[原始输出](test-results/2026-10-25T15-03-14-866Z-lexicon.log)
+- [format](test-results/2026-10-25T15-09-51-399Z-format.json)：退出码 0，2026-10-25T15:09:51.399Z，25810ms；[原始输出](test-results/2026-10-25T15-09-51-399Z-format.log)
 
 ## 快速入口
 

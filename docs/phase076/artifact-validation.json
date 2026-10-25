@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-10-25T15:09:44.382Z",
+  "baseline": "b7ccce0",
+  "counts": {
+    "recommendRelease": 0,
+    "needsEvidence": 80,
+    "confirmedNeedsModification": 0
+  },
+  "inputCount": 44,
+  "protectedDiff": "",
+  "noNewNetworkRequests": true,
+  "sourceCatalogUnchanged": true,
+  "sourceRegistryUnchanged": true,
+  "published": 0,
+  "actualHumanApprovals": 0,
+  "note": "数据/证据一致性检查不等于语言或使用权审核。"
+}
