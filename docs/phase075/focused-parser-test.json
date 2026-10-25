@@ -1,0 +1,19 @@
+{
+  "previousInvocation": {
+    "command": ["node", "--test", "tests/reference-extract.test.mjs"],
+    "exitCode": 1,
+    "observedAt": null,
+    "error": "TypeError: Cannot read properties of undefined (reading 'config')",
+    "cause": "误用Node测试运行器调用Vitest用例；不是词库或提取逻辑失败。该记录摘自本轮实际工具输出，非重新执行。"
+  },
+  "command": [
+    "node",
+    "node_modules/vitest/vitest.mjs",
+    "run",
+    "tests/reference-extract.test.mjs"
+  ],
+  "startedAt": "2026-10-24T17:30:19.274Z",
+  "endedAt": "2026-10-24T17:30:21.811Z",
+  "exitCode": 0,
+  "output": "\n RUN  v5.0.5 [PRIVATE_PATH]\n\n\n Test Files  1 passed (1)\n      Tests  10 passed (10)\n   Start at  01:30:19\n   Duration  1.79s (environment 79%, setup 17%, transform 3%, tests 1%)\n\n"
+}

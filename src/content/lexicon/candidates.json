@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.2.0",
+  "contentVersion": "0.2.1",
   "entries": [
     {
       "id": "wl-0001",
@@ -1250,7 +1250,7 @@
       "meaningsZh": ["奶；牛奶"],
       "cefr": "A1",
       "themeId": "food",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
@@ -1272,6 +1272,28 @@
           "license": {
             "status": "pending",
             "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Milch",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Milch阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://de.wiktionary.org/wiki/Milch",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
           }
         }
       ],
@@ -1298,7 +1320,8 @@
         "formNote": {
           "state": "provided",
           "value": "仅讨论日常饮用奶；特殊复数不作为A1客观题答案。"
-        }
+        },
+        "pluralDisplayNote": "日常表示饮用奶时通常不用复数；专业语境的 Milche / Milchen 仍待人工确认教学范围。"
       }
     },
     {
@@ -4074,7 +4097,7 @@
       "meaningsZh": ["听"],
       "cefr": "A1",
       "themeId": "hobbies",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
@@ -4096,6 +4119,28 @@
           "license": {
             "status": "pending",
             "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "hören阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/hoeren",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "hören阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Musik",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
           }
         }
       ],
@@ -4120,7 +4165,7 @@
         },
         "usage": {
           "state": "provided",
-          "value": "听的内容作第四格宾语；本例Musik为物质/活动义。"
+          "value": "听的内容作第四格宾语；本例 Musik 泛指音乐，通常用单数。"
         }
       }
     },
@@ -4302,7 +4347,7 @@
       "meaningsZh": ["音乐"],
       "cefr": "A1",
       "themeId": "hobbies",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
@@ -4324,6 +4369,28 @@
           "license": {
             "status": "pending",
             "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Musik",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Musik阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://de.wiktionary.org/wiki/Musik",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
           }
         }
       ],
@@ -4350,7 +4417,8 @@
         "formNote": {
           "state": "provided",
           "value": "本候选只讨论一般音乐，不将特殊复数当作常用形式。"
-        }
+        },
+        "pluralDisplayNote": "泛指音乐内容时通常不用复数；特定义项的 Musiken 仍待人工确认教学范围。"
       }
     },
     {
@@ -4360,7 +4428,7 @@
       "meaningsZh": ["体育运动"],
       "cefr": "A1",
       "themeId": "hobbies",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
@@ -4382,6 +4450,28 @@
           "license": {
             "status": "pending",
             "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://www.duden.de/rechtschreibung/Sport",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Sport阶段07.5实际查阅的事实参考（非人工审批）",
+          "url": "https://de.wiktionary.org/wiki/Sport",
+          "recordedAt": "2026-10-24T11:57:51.148Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅核对语言事实，不复制完整词典释义或例句；可访问不代表获得转载许可。"
           }
         }
       ],
@@ -4407,7 +4497,8 @@
         "formNote": {
           "state": "provided",
           "value": "做运动用Sport machen；本例不用冠词。"
-        }
+        },
+        "pluralDisplayNote": "表示体育活动时通常不用复数；少用类别义的 Sporte 仍待人工确认教学范围。"
       }
     },
     {

@@ -873,7 +873,8 @@
         "docs/phase075/",
         "docs/competition/",
         "README.md",
-        "PRODUCT.md"
+        "PRODUCT.md",
+        "e2e/lexicon.spec.ts"
       ],
       "prompts": [
         "docs/competition/prompt-history/phase075/original-prompt.txt"
@@ -882,7 +883,31 @@
         "docs/competition/test-results/2026-10-24T11-44-56-539Z-unit.json",
         "docs/competition/test-results/2026-10-24T11-48-23-729Z-lint.json",
         "docs/competition/test-results/2026-10-24T11-50-18-981Z-lint.json",
-        "docs/competition/test-results/2026-10-24T11-51-03-808Z-lint.json"
+        "docs/competition/test-results/2026-10-24T11-51-03-808Z-lint.json",
+        "docs/competition/test-results/2026-10-24T12-04-44-893Z-unit.json",
+        "docs/competition/test-results/2026-10-24T12-09-32-723Z-typecheck.json",
+        "docs/competition/test-results/2026-10-24T12-13-44-389Z-lint.json",
+        "docs/competition/test-results/2026-10-24T12-15-40-333Z-build.json",
+        "docs/competition/test-results/2026-10-24T17-23-21-119Z-e2e.json",
+        "docs/competition/test-results/2026-10-24T17-26-02-705Z-unit.json",
+        "docs/competition/test-results/2026-10-24T17-28-29-289Z-lint.json",
+        "docs/competition/test-results/2026-10-24T17-29-08-857Z-format.json",
+        "docs/competition/test-results/2026-10-24T17-30-38-219Z-format.json",
+        "docs/phase075/report.md",
+        "docs/phase075/test-results.md",
+        "docs/phase075/decisions.md",
+        "docs/phase075/scope-verification.json",
+        "docs/phase075/cli-preflight.json",
+        "docs/phase075/focused-parser-test.json",
+        "docs/phase075/regression-preservation.json",
+        "docs/phase075/browser-report-preservation.json",
+        "docs/content-review/audit-phase075.json",
+        "docs/content-review/entry-register.md",
+        "docs/content-review/changes-phase075.json",
+        "docs/content-review/language-review-phase075.json",
+        "docs/content-review/a1-reference-phase075.json",
+        "docs/content-review/phase075-rights-and-method.md",
+        "docs/competition/test-results/2026-10-24T17-31-27-018Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

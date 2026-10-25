@@ -9,6 +9,47 @@ const valid = validateLexicon(catalog)
 if (!valid.ok) throw Error('测试前词库Schema应有效')
 const entries = valid.entries
 describe('发布准备只读检查', () => {
+  it('可记录Langenscheidt具体词条的事实但不批准，形容词/副词口径仍留人工', () => {
+    const word = entries.find((entry) => entry.lemma === 'Lampe')!
+    const records = [
+      'https://de.wiktionary.org/wiki/Lampe',
+      'https://de.langenscheidt.com/deutsch-englisch/lampe',
+    ].map((requestedUrl) => ({
+      entryId: word.id,
+      lemma: word.lemma,
+      source: '合成夹具',
+      requestedUrl,
+      observedAt: null,
+      status: 'read-facts',
+      facts: { article: 'die', gender: 'feminine', plural: 'die Lampen' },
+      locations: ['article', 'gender', 'plural'].map((field) => ({
+        field,
+        line: 100,
+      })),
+      toolCitation: '合成测试不是实际访问',
+    }))
+    expect(auditEntry(word, records)).toMatchObject({
+      category: 'ready-for-human',
+      publicationBlocked: true,
+      reviewStatus: 'draft',
+    })
+    const early = entries.find((entry) => entry.lemma === 'früh')!
+    expect(
+      auditEntry(early, [
+        {
+          entryId: early.id,
+          lemma: early.lemma,
+          source: '合成夹具',
+          requestedUrl: 'https://www.duden.de/rechtschreibung/frueh_juengst',
+          observedAt: null,
+          status: 'read-facts',
+          facts: { partOfSpeechLabel: 'Adjektiv' },
+          locations: [{ field: 'partOfSpeechLabel', line: 100 }],
+          toolCitation: '合成测试',
+        },
+      ]),
+    ).toMatchObject({ category: 'needs-changes', reviewStatus: 'draft' })
+  })
   it('80词Schema/主题分布/测验答案可检查，但不代替人工语义核验', () => {
     expect(entries).toHaveLength(80)
     const result = auditQuestions(entries)

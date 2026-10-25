@@ -1,0 +1,67 @@
+{
+  "verifiedAt": "2026-10-24T17:26:01.060Z",
+  "baseline": "8a7550c",
+  "head": "d26c45d1fead6227a13ac4b587f733ad3b0ed911",
+  "entryCount": 80,
+  "themeCounts": {
+    "food": 10,
+    "life": 10,
+    "home": 10,
+    "city": 10,
+    "hobbies": 10,
+    "greetings": 10,
+    "family": 10,
+    "time": 10
+  },
+  "changedEntryIds": ["wl-0022", "wl-0073", "wl-0077", "wl-0078"],
+  "protectedPaths": [
+    "src/domain/learning",
+    "src/domain/review",
+    "src/domain/backup",
+    "src/storage",
+    "src/features/learning",
+    "src/features/review",
+    "src/features/lexicon/WordCard.tsx",
+    "src/components/FlipCardSurface.tsx",
+    "src/styles/flip-card.css",
+    "src/domain/themes.ts",
+    "src/content/lexicon/human-reviews.json"
+  ],
+  "protectedDiff": "",
+  "fieldsUnchanged": true,
+  "pluralUnchanged": true,
+  "firstTenUnchanged": true,
+  "snapshotsMatch": true,
+  "approvals": {
+    "schemaVersion": 1,
+    "records": []
+  },
+  "classifications": {
+    "ready-for-human": 74,
+    "needs-changes": 6
+  },
+  "a1Results": {
+    "headed-line-found": 58,
+    "occurrence-only": 17,
+    "not-observed-in-returned-excerpt": 5
+  },
+  "sourceReprocessing": {
+    "batches": 33,
+    "records": 283,
+    "results": {
+      "read-facts": 199,
+      "failed": 30,
+      "read-partial": 35,
+      "no-matching-excerpt": 19
+    },
+    "parserHashMatches": true
+  },
+  "note": "快照与结构检查不是语言、独立来源、版权或发布批准。学习/FSRS/数据库/3D/主题保护范围按真实Git差异核对。",
+  "finalReprocessingVerifiedAt": "2026-10-24T17:30:07.324Z",
+  "finalReprocessingResultsUnchanged": true,
+  "reviewStatusCounts": {
+    "draft": 80,
+    "reviewed": 0,
+    "published": 0
+  }
+}

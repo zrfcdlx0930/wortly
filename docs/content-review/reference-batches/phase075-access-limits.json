@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "capturedAt": "2026-10-24T12:18:01.076Z",
+  "records": [
+    {
+      "requestedUrl": "https://www.dwds.de/wb/Wasser",
+      "observedAt": null,
+      "toolCitation": "turn129view0",
+      "status": "failed",
+      "error": "Failed to fetch https://www.dwds.de/wb/Wasser: Failed to fetch restricted URL",
+      "usedForLanguageFacts": false
+    },
+    {
+      "requestedUrl": "https://www.dwds.de/wb/Milch",
+      "observedAt": null,
+      "toolCitation": "turn129view1",
+      "status": "failed",
+      "error": "Failed to fetch https://www.dwds.de/wb/Milch: Error fetching https://www.dwds.de/wb/Milch",
+      "usedForLanguageFacts": false
+    },
+    {
+      "requestedUrl": "https://dictionary.cambridge.org/dictionary/german-english/name",
+      "observedAt": null,
+      "toolCitation": "turn149view0",
+      "status": "failed",
+      "error": "Failed to fetch https://dictionary.cambridge.org/dictionary/german-english/name: (403) Forbidden",
+      "usedForLanguageFacts": false
+    },
+    {
+      "requestedUrl": "https://dictionary.cambridge.org/dictionary/german-english/mutter",
+      "observedAt": null,
+      "toolCitation": "turn149view1",
+      "status": "failed",
+      "error": "Failed to fetch https://dictionary.cambridge.org/dictionary/german-english/mutter: (403) Forbidden",
+      "usedForLanguageFacts": false
+    },
+    {
+      "requestedUrl": "https://dictionary.cambridge.org/dictionary/german-english/auto",
+      "observedAt": null,
+      "toolCitation": "turn149view2",
+      "status": "failed",
+      "error": "Failed to fetch https://dictionary.cambridge.org/dictionary/german-english/auto: (403) Forbidden",
+      "usedForLanguageFacts": false
+    },
+    {
+      "requestedUrl": "https://de.pons.com/übersetzung/deutsch-englisch/Lampe",
+      "observedAt": null,
+      "toolCitation": "turn164view1",
+      "status": "failed",
+      "error": "Failed to fetch https://de.pons.com/%C3%BCbersetzung/deutsch-englisch/Lampe: Error fetching https://de.pons.com/%C3%BCbersetzung/deutsch-englisch/Lampe",
+      "usedForLanguageFacts": false
+    }
+  ],
+  "interruptedRequest": {
+    "status": "transport-failed-no-page-results",
+    "requests": [
+      "https://www.duden.de/konjugation/lernen",
+      "https://de.wiktionary.org/wiki/Flexion:lernen",
+      "https://www.dwds.de/wb/Milch",
+      "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+    ],
+    "httpStatus": null,
+    "note": "本轮早期该批调用连接中断，没有页面响应；不当作已核实，也不补造各站HTTP结果。"
+  }
+}

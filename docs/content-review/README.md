@@ -1,6 +1,6 @@
 # 词条语言核验与发布授权流程
 
-阶段07.1先运行`npm run lexicon:audit -- --write`更新准备分类，再生成集中表。`--ids-file`按JSON数组批量准备、预检、升级，仍须真实审批且整批失败不部分发布。[当前分类、逐词缺口、许可边界与批量步骤](../phase071/report.md)。旧阶段05访问仅为历史，07.1访问和中断请求轨迹分开标注。
+当前默认使用07.5实际证据；运行`npm run lexicon:audit -- --write`更新准备分类，再运行`npm run lexicon:register-table`生成唯一集中表。74词可集中终审，Wasser、Milch、Musik、Sport、früh、spät共6词需专项决定；所有词仍draft。逐字段双提供方覆盖不齐、来源独立性、A1范围与使用权仍须人工核对，不能把分类当成批准。[本轮方法与限制](phase075-rights-and-method.md) · [真实修改](changes-phase075.json)。历史07.1、05访问材料保留原阶段归属；失败和中断不算核实成功。
 
 阶段05沿用human-reviews.json唯一审批登记与candidates.json词库，没有第二套审批系统。当前80词均draft，正式审批0条。[80词集中表](entry-register.md)由实际JSON生成，不直接手改；实际结论进入审批批次后重新生成。旧10词表与清单保留在Git历史0953aab，阶段02初审及修订仍见[原记录](../phase02/content-review.md)。
 
@@ -15,6 +15,17 @@ New-Item -ItemType Directory -Force .competition-local/inbox | Out-Null
 npm run lexicon:review -- inspect --ids wl-0001,wl-0011
 npm run lexicon:review -- template --ids wl-0001,wl-0011 --output .competition-local/inbox/review-batch.json
 ```
+
+希望一次处理准备组时，可用下列命令代替逐词操作；只生成留空的人审模板，不会登记或发布。以后候选正文变化，必须先重跑审计，重新确认分组及版本。
+
+```powershell
+npm run lexicon:audit -- --write
+npm run lexicon:register-table
+npm run lexicon:review -- template --ids-file docs/content-review/review-ready-ids.json --output .competition-local/inbox/phase075-language-batch.json
+npm run lexicon:review -- check --ids-file docs/content-review/review-ready-ids.json --to reviewed
+```
+
+当前没有真实审批，最后一条命令应返回非零码。实际人工完成后，同一个`--ids-file`也可用于下方check/transition；不要把74个空模板字段整体改成true。früh/spät词类口径与4个特殊复数应先逐项作出决定，不混入准备组。
 
 模板含当前正文快照，但审核人、时间、实际来源和通过结论留空/false，不可直接登记。不要批量把false改成true冒充核验。人工完成后将实际批次与非空证据文件放在docs/content-review/approvals/等项目内明确位置；未实际审核时不生成80份空证据。
 

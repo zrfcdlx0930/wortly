@@ -4,7 +4,7 @@
 
 当前阶段：07.5；当前归档任务：phase075。
 
-索引覆盖的内容提交：8a7550ccfebd36a66f9d8b4fd97e5766e0e8dc5a。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：d26c45d1fead6227a13ac4b587f733ad3b0ed911。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -37,7 +37,7 @@
 - **德语词卡3D翻转交互**： [Prompt](prompt-history/phase072-flip3d/original-prompt.txt) · [工作摘要](prompt-history/phase072-flip3d/work-summary.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-22T12-02-31-305Z.md) · [可见消息](prompt-history/phase072-flip3d/visible-messages-2026-10-23T02-07-13-364Z.md) · 待手动导出
 - **深色模式与正式产品界面收尾**： [Prompt](prompt-history/phase072-dark/original-prompt.txt) · [工作摘要](prompt-history/phase072-dark/work-summary.md) · [可见消息](prompt-history/phase072-dark/visible-messages-2026-10-23T02-51-34-259Z.md) · [可见消息](prompt-history/phase072-dark/visible-messages-2026-10-23T11-53-51-030Z.md) · 待手动导出
 - **跨设备测试与PWA安装分发准备**： [Prompt](prompt-history/phase073/original-prompt.txt) · [工作摘要](prompt-history/phase073/work-summary.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-23T12-26-20-093Z.md) · [可见消息](prompt-history/phase073/visible-messages-2026-10-24T04-47-21-947Z.md) · 待手动导出
-- **80词语言质量审核与正式发布准备**： [Prompt](prompt-history/phase075/original-prompt.txt) · [工作摘要](prompt-history/phase075/work-summary.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T06-08-12-039Z.md) · 待手动导出
+- **80词语言质量审核与正式发布准备**： [Prompt](prompt-history/phase075/original-prompt.txt) · [工作摘要](prompt-history/phase075/work-summary.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T06-08-12-039Z.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T17-26-58-559Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -281,6 +281,16 @@
 - [lint](test-results/2026-10-24T11-48-23-729Z-lint.json)：退出码 1，2026-10-24T11:48:23.729Z，8315ms；[原始输出](test-results/2026-10-24T11-48-23-729Z-lint.log)
 - [lint](test-results/2026-10-24T11-50-18-981Z-lint.json)：退出码 1，2026-10-24T11:50:18.981Z，7882ms；[原始输出](test-results/2026-10-24T11-50-18-981Z-lint.log)
 - [lint](test-results/2026-10-24T11-51-03-808Z-lint.json)：退出码 0，2026-10-24T11:51:03.808Z，8662ms；[原始输出](test-results/2026-10-24T11-51-03-808Z-lint.log)
+- [unit](test-results/2026-10-24T12-04-44-893Z-unit.json)：退出码 0，2026-10-24T12:04:44.893Z，29574ms；[原始输出](test-results/2026-10-24T12-04-44-893Z-unit.log)
+- [typecheck](test-results/2026-10-24T12-09-32-723Z-typecheck.json)：退出码 0，2026-10-24T12:09:32.723Z，9285ms；[原始输出](test-results/2026-10-24T12-09-32-723Z-typecheck.log)
+- [lint](test-results/2026-10-24T12-13-44-389Z-lint.json)：退出码 0，2026-10-24T12:13:44.389Z，10819ms；[原始输出](test-results/2026-10-24T12-13-44-389Z-lint.log)
+- [build](test-results/2026-10-24T12-15-40-333Z-build.json)：退出码 0，2026-10-24T12:15:40.333Z，18290ms；[原始输出](test-results/2026-10-24T12-15-40-333Z-build.log)
+- [e2e](test-results/2026-10-24T17-23-21-119Z-e2e.json)：退出码 0，2026-10-24T17:23:21.119Z，120530ms；[原始输出](test-results/2026-10-24T17-23-21-119Z-e2e.log)
+- [unit](test-results/2026-10-24T17-26-02-705Z-unit.json)：退出码 0，2026-10-24T17:26:02.705Z，29561ms；[原始输出](test-results/2026-10-24T17-26-02-705Z-unit.log)
+- [lint](test-results/2026-10-24T17-28-29-289Z-lint.json)：退出码 0，2026-10-24T17:28:29.289Z，10746ms；[原始输出](test-results/2026-10-24T17-28-29-289Z-lint.log)
+- [format](test-results/2026-10-24T17-29-08-857Z-format.json)：退出码 1，2026-10-24T17:29:08.857Z，13693ms；[原始输出](test-results/2026-10-24T17-29-08-857Z-format.log)
+- [format](test-results/2026-10-24T17-30-38-219Z-format.json)：退出码 1，2026-10-24T17:30:38.219Z，12869ms；[原始输出](test-results/2026-10-24T17-30-38-219Z-format.log)
+- [format](test-results/2026-10-24T17-31-27-018Z-format.json)：退出码 0，2026-10-24T17:31:27.018Z，12876ms；[原始输出](test-results/2026-10-24T17-31-27-018Z-format.log)
 
 ## 快速入口
 

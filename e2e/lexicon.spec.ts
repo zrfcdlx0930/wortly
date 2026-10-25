@@ -1,5 +1,57 @@
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
+import { mkdir } from 'node:fs/promises'
+
+test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏可读', async ({
+  page,
+}) => {
+  for (const width of [1366, 320]) {
+    await page.setViewportSize({ width, height: 844 })
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    for (const [id, lemma, note] of [
+      ['wl-0004', 'Wasser', '日常表示『水』时通常不用复数'],
+      ['wl-0022', 'Milch', '日常表示饮用奶时通常不用复数'],
+      ['wl-0077', 'Musik', '泛指音乐内容时通常不用复数'],
+      ['wl-0078', 'Sport', '表示体育活动时通常不用复数'],
+    ]) {
+      await page.goto('/#/words/' + id)
+      const card = page.getByRole('article', { name: '候选词卡：' + lemma })
+      await page.getByRole('button', { name: '翻卡查看释义' }).click()
+      await expect(
+        card
+          .getByRole('group', { name: '词卡背面' })
+          .getByText('draft · 待正式确认', { exact: true }),
+      ).toBeVisible()
+      await expect(page.getByText(note, { exact: false })).toBeVisible()
+      await page.getByText('复数候选与待核说明').click()
+      await expect(page.getByText('待核实', { exact: true })).toBeVisible()
+      if (lemma === 'Sport')
+        await expect(page.locator('.field-candidate')).toHaveCount(0)
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true)
+      await mkdir('docs/phase075/screenshots', { recursive: true })
+      await page.screenshot({
+        path: `docs/phase075/screenshots/${width}-${lemma}.png`,
+        fullPage: true,
+      })
+    }
+    await page.goto('/#/words/wl-0073')
+    await page.getByRole('button', { name: '翻卡查看释义' }).click()
+    await page.getByText('看看基础语法').click()
+    await expect(
+      page.getByText('本例 Musik 泛指音乐', { exact: false }),
+    ).toBeVisible()
+    await page.goto('/#/learn')
+    await expect(
+      page.getByRole('heading', { name: '还没有已发布词条' }),
+    ).toBeVisible()
+    await page.goto('/#/records')
+    await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
+  }
+})
 
 test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) => {
   await page.goto('/#/library')

@@ -182,15 +182,13 @@ export function extractObservations(raw, intended, observedAt) {
           const labels = table
             .slice(Math.max(0, start - 6), start)
             .map((line) => line.text.replace(/^\* /, ''))
-          const values = table
-            .slice(start + 1, start + 7)
-            .map((line) => ({
-              ...line,
-              text: line.text.replace(
-                /\s+\((?:mich|dich|sich|uns|euch|mir|dir)(?:\/(?:mich|dich|sich|uns|euch|mir|dir))?\)(?:\^\{\d+\})?$/,
-                '',
-              ),
-            }))
+          const values = table.slice(start + 1, start + 7).map((line) => ({
+            ...line,
+            text: line.text.replace(
+              /\s+\((?:mich|dich|sich|uns|euch|mir|dir)(?:\/(?:mich|dich|sich|uns|euch|mir|dir))?\)(?:\^\{\d+\})?$/,
+              '',
+            ),
+          }))
           if (
             start >= 6 &&
             labels.join('|') === 'ich|du|er/sie/es|wir|ihr|sie' &&

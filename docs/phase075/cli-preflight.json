@@ -1,0 +1,50 @@
+{
+  "head": "d26c45d1fead6227a13ac4b587f733ad3b0ed911",
+  "runs": [
+    {
+      "command": ["node", "scripts/audit-lexicon.mjs", "--require-publishable"],
+      "startedAt": "2026-10-24T17:25:59.656Z",
+      "endedAt": "2026-10-24T17:26:00.074Z",
+      "exitCode": 1,
+      "expected": "拒绝无真实审批的发布或升级，非零退出码",
+      "output": "{\n  \"structuralErrors\": 0,\n  \"words\": 80,\n  \"questionCount\": 744,\n  \"examplePairs\": 81,\n  \"categories\": {\n    \"ready-for-human\": 74,\n    \"needs-changes\": 6,\n    \"missing-evidence\": 0\n  },\n  \"publicationBlocked\": 80,\n  \"humanApprovals\": 0\n}\n"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/lexicon-review.mjs",
+        "check",
+        "--ids-file",
+        "docs/content-review/review-ready-ids.json",
+        "--to",
+        "reviewed"
+      ],
+      "startedAt": "2026-10-24T17:26:00.074Z",
+      "endedAt": "2026-10-24T17:26:00.424Z",
+      "exitCode": 1,
+      "expected": "拒绝无真实审批的发布或升级，非零退出码",
+      "output": "审核/发布操作失败：批次全部拒绝，未写入：\nwl-0001：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0002：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0003：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0005：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0006：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0007：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0008：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0009：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0010：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0011：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0012：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0013：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0014：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0015：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0016：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0017：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0018：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0019：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0020：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0021：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0023：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0024：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0025：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0026：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0027：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0028：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0029：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0030：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0031：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0032：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0033：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0034：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0035：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0036：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0037：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0038：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0039：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0040：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0041：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0042：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0043：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0044：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0045：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0046：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0047：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0048：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0049：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0050：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0051：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0052：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0053：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0054：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0055：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0056：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0057：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0058：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0059：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0060：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0061：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0064：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0065：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0066：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0067：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0068：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0069：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0070：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0071：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0072：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0073：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0074：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0075：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0076：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0079：language-review缺失、版本/正文不符或匹配记录不唯一\nwl-0080：language-review缺失、版本/正文不符或匹配记录不唯一\n"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/lexicon-review.mjs",
+        "check",
+        "--ids-file",
+        "docs/content-review/review-ready-ids.json",
+        "--to",
+        "published"
+      ],
+      "startedAt": "2026-10-24T17:26:00.425Z",
+      "endedAt": "2026-10-24T17:26:00.757Z",
+      "exitCode": 1,
+      "expected": "拒绝无真实审批的发布或升级，非零退出码",
+      "output": "审核/发布操作失败：批次全部拒绝，未写入：\nwl-0001：只允许draft→reviewed→published逐步操作\nwl-0002：只允许draft→reviewed→published逐步操作\nwl-0003：只允许draft→reviewed→published逐步操作\nwl-0005：只允许draft→reviewed→published逐步操作\nwl-0006：只允许draft→reviewed→published逐步操作\nwl-0007：只允许draft→reviewed→published逐步操作\nwl-0008：只允许draft→reviewed→published逐步操作\nwl-0009：只允许draft→reviewed→published逐步操作\nwl-0010：只允许draft→reviewed→published逐步操作\nwl-0011：只允许draft→reviewed→published逐步操作\nwl-0012：只允许draft→reviewed→published逐步操作\nwl-0013：只允许draft→reviewed→published逐步操作\nwl-0014：只允许draft→reviewed→published逐步操作\nwl-0015：只允许draft→reviewed→published逐步操作\nwl-0016：只允许draft→reviewed→published逐步操作\nwl-0017：只允许draft→reviewed→published逐步操作\nwl-0018：只允许draft→reviewed→published逐步操作\nwl-0019：只允许draft→reviewed→published逐步操作\nwl-0020：只允许draft→reviewed→published逐步操作\nwl-0021：只允许draft→reviewed→published逐步操作\nwl-0023：只允许draft→reviewed→published逐步操作\nwl-0024：只允许draft→reviewed→published逐步操作\nwl-0025：只允许draft→reviewed→published逐步操作\nwl-0026：只允许draft→reviewed→published逐步操作\nwl-0027：只允许draft→reviewed→published逐步操作\nwl-0028：只允许draft→reviewed→published逐步操作\nwl-0029：只允许draft→reviewed→published逐步操作\nwl-0030：只允许draft→reviewed→published逐步操作\nwl-0031：只允许draft→reviewed→published逐步操作\nwl-0032：只允许draft→reviewed→published逐步操作\nwl-0033：只允许draft→reviewed→published逐步操作\nwl-0034：只允许draft→reviewed→published逐步操作\nwl-0035：只允许draft→reviewed→published逐步操作\nwl-0036：只允许draft→reviewed→published逐步操作\nwl-0037：只允许draft→reviewed→published逐步操作\nwl-0038：只允许draft→reviewed→published逐步操作\nwl-0039：只允许draft→reviewed→published逐步操作\nwl-0040：只允许draft→reviewed→published逐步操作\nwl-0041：只允许draft→reviewed→published逐步操作\nwl-0042：只允许draft→reviewed→published逐步操作\nwl-0043：只允许draft→reviewed→published逐步操作\nwl-0044：只允许draft→reviewed→published逐步操作\nwl-0045：只允许draft→reviewed→published逐步操作\nwl-0046：只允许draft→reviewed→published逐步操作\nwl-0047：只允许draft→reviewed→published逐步操作\nwl-0048：只允许draft→reviewed→published逐步操作\nwl-0049：只允许draft→reviewed→published逐步操作\nwl-0050：只允许draft→reviewed→published逐步操作\nwl-0051：只允许draft→reviewed→published逐步操作\nwl-0052：只允许draft→reviewed→published逐步操作\nwl-0053：只允许draft→reviewed→published逐步操作\nwl-0054：只允许draft→reviewed→published逐步操作\nwl-0055：只允许draft→reviewed→published逐步操作\nwl-0056：只允许draft→reviewed→published逐步操作\nwl-0057：只允许draft→reviewed→published逐步操作\nwl-0058：只允许draft→reviewed→published逐步操作\nwl-0059：只允许draft→reviewed→published逐步操作\nwl-0060：只允许draft→reviewed→published逐步操作\nwl-0061：只允许draft→reviewed→published逐步操作\nwl-0064：只允许draft→reviewed→published逐步操作\nwl-0065：只允许draft→reviewed→published逐步操作\nwl-0066：只允许draft→reviewed→published逐步操作\nwl-0067：只允许draft→reviewed→published逐步操作\nwl-0068：只允许draft→reviewed→published逐步操作\nwl-0069：只允许draft→reviewed→published逐步操作\nwl-0070：只允许draft→reviewed→published逐步操作\nwl-0071：只允许draft→reviewed→published逐步操作\nwl-0072：只允许draft→reviewed→published逐步操作\nwl-0073：只允许draft→reviewed→published逐步操作\nwl-0074：只允许draft→reviewed→published逐步操作\nwl-0075：只允许draft→reviewed→published逐步操作\nwl-0076：只允许draft→reviewed→published逐步操作\nwl-0079：只允许draft→reviewed→published逐步操作\nwl-0080：只允许draft→reviewed→published逐步操作\n"
+    }
+  ],
+  "unchangedInputs": true,
+  "inputSha256": {
+    "src/content/lexicon/candidates.json": "4d405d54a46d3ff8ae56c7dc9a8e828e5e7305ec2349ef1e94465ac6b65cea52",
+    "src/content/lexicon/human-reviews.json": "b2dd830d953c2c177431d07930416ca814b383d23b2ee1faf9cc7177fa726fe3"
+  }
+}

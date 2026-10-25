@@ -145,7 +145,7 @@ export function auditEntry(
       record.lemma === entry.lemma &&
       record.status === 'read-facts' &&
       record.toolCitation &&
-      /^https:\/\/(?:de\.wiktionary\.org|www\.duden\.de)\//.test(
+      /^https:\/\/(?:(?:de\.wiktionary\.org|www\.duden\.de)\/|de\.langenscheidt\.com\/deutsch-englisch\/)/.test(
         record.requestedUrl,
       ),
   )
@@ -189,12 +189,15 @@ export function auditEntry(
     .map((field) => field.field)
   if (sourceGroups.length < 2) missing.push('第二来源可用事实证据')
   const grammarPending = unresolvedGrammar(entry.grammar)
+  const usageLabelPending =
+    entry.partOfSpeech === 'adverb' &&
+    refs.some((record) => record.facts.partOfSpeechLabel === 'Adjektiv')
   const conflicts = fields
     .filter((field) => field.conflictingUrls.length)
     .map((field) => field.field)
   // 这只是人工终审准备分组，绝不写入reviewed/published或充当批准。
   const category =
-    grammarPending || conflicts.length
+    grammarPending || usageLabelPending || conflicts.length
       ? 'needs-changes'
       : missing.length
         ? 'missing-evidence'

@@ -1,0 +1,728 @@
+{
+  "phase": "07.5",
+  "humanReview": false,
+  "source": "Goethe-Zertifikat A1 Start Deutsch 1词表，29页；本轮80个查找请求的实际返回",
+  "note": "只记录项目既有词条ID与定位，不复制词表。行首识别为版式线索，不等于全义项或项目例句获认证；未定位不等于非A1。",
+  "records": [
+    {
+      "entryId": "wl-0001",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view0",
+      "result": "headed-line-found",
+      "page": 10,
+      "line": 453
+    },
+    {
+      "entryId": "wl-0002",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view1",
+      "result": "occurrence-only",
+      "page": 19,
+      "line": 933
+    },
+    {
+      "entryId": "wl-0003",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view2",
+      "result": "headed-line-found",
+      "page": 17,
+      "line": 812
+    },
+    {
+      "entryId": "wl-0004",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view3",
+      "result": "headed-line-found",
+      "page": 25,
+      "line": 1260
+    },
+    {
+      "entryId": "wl-0005",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view4",
+      "result": "occurrence-only",
+      "page": 4,
+      "line": 93
+    },
+    {
+      "entryId": "wl-0006",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view5",
+      "result": "headed-line-found",
+      "page": 15,
+      "line": 746
+    },
+    {
+      "entryId": "wl-0007",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view6",
+      "result": "headed-line-found",
+      "page": 16,
+      "line": 794
+    },
+    {
+      "entryId": "wl-0008",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view7",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 893
+    },
+    {
+      "entryId": "wl-0009",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view8",
+      "result": "headed-line-found",
+      "page": 20,
+      "line": 976
+    },
+    {
+      "entryId": "wl-0010",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view9",
+      "result": "headed-line-found",
+      "page": 17,
+      "line": 848
+    },
+    {
+      "entryId": "wl-0011",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view10",
+      "result": "headed-line-found",
+      "page": 20,
+      "line": 998
+    },
+    {
+      "entryId": "wl-0012",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view11",
+      "result": "headed-line-found",
+      "page": 17,
+      "line": 821
+    },
+    {
+      "entryId": "wl-0013",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view12",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 897
+    },
+    {
+      "entryId": "wl-0014",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view13",
+      "result": "occurrence-only",
+      "page": 4,
+      "line": 64
+    },
+    {
+      "entryId": "wl-0015",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view14",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1160
+    },
+    {
+      "entryId": "wl-0016",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view15",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1130
+    },
+    {
+      "entryId": "wl-0017",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view16",
+      "result": "occurrence-only",
+      "page": 16,
+      "line": 780
+    },
+    {
+      "entryId": "wl-0018",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view17",
+      "result": "not-observed-in-returned-excerpt",
+      "page": null,
+      "line": null
+    },
+    {
+      "entryId": "wl-0019",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view18",
+      "result": "headed-line-found",
+      "page": 20,
+      "line": 1004
+    },
+    {
+      "entryId": "wl-0020",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:56.478Z",
+      "toolCitation": "turn158view19",
+      "result": "headed-line-found",
+      "page": 10,
+      "line": 485
+    },
+    {
+      "entryId": "wl-0021",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view0",
+      "result": "headed-line-found",
+      "page": 12,
+      "line": 574
+    },
+    {
+      "entryId": "wl-0022",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view1",
+      "result": "headed-line-found",
+      "page": 20,
+      "line": 975
+    },
+    {
+      "entryId": "wl-0023",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view2",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 869
+    },
+    {
+      "entryId": "wl-0024",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view3",
+      "result": "headed-line-found",
+      "page": 24,
+      "line": 1180
+    },
+    {
+      "entryId": "wl-0025",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view4",
+      "result": "headed-line-found",
+      "page": 14,
+      "line": 673
+    },
+    {
+      "entryId": "wl-0026",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view5",
+      "result": "headed-line-found",
+      "page": 24,
+      "line": 1199
+    },
+    {
+      "entryId": "wl-0027",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view6",
+      "result": "headed-line-found",
+      "page": 11,
+      "line": 507
+    },
+    {
+      "entryId": "wl-0028",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view7",
+      "result": "headed-line-found",
+      "page": 13,
+      "line": 639
+    },
+    {
+      "entryId": "wl-0029",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view8",
+      "result": "headed-line-found",
+      "page": 20,
+      "line": 992
+    },
+    {
+      "entryId": "wl-0030",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view9",
+      "result": "headed-line-found",
+      "page": 25,
+      "line": 1225
+    },
+    {
+      "entryId": "wl-0031",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view10",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 883
+    },
+    {
+      "entryId": "wl-0032",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view11",
+      "result": "headed-line-found",
+      "page": 12,
+      "line": 577
+    },
+    {
+      "entryId": "wl-0033",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view12",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1120
+    },
+    {
+      "entryId": "wl-0034",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view13",
+      "result": "headed-line-found",
+      "page": 15,
+      "line": 722
+    },
+    {
+      "entryId": "wl-0035",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view14",
+      "result": "occurrence-only",
+      "page": 9,
+      "line": 435
+    },
+    {
+      "entryId": "wl-0036",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view15",
+      "result": "headed-line-found",
+      "page": 14,
+      "line": 682
+    },
+    {
+      "entryId": "wl-0037",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view16",
+      "result": "headed-line-found",
+      "page": 20,
+      "line": 965
+    },
+    {
+      "entryId": "wl-0038",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view17",
+      "result": "headed-line-found",
+      "page": 15,
+      "line": 715
+    },
+    {
+      "entryId": "wl-0039",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view18",
+      "result": "headed-line-found",
+      "page": 24,
+      "line": 1191
+    },
+    {
+      "entryId": "wl-0040",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:03.834Z",
+      "toolCitation": "turn161view19",
+      "result": "not-observed-in-returned-excerpt",
+      "page": null,
+      "line": null
+    },
+    {
+      "entryId": "wl-0041",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view0",
+      "result": "headed-line-found",
+      "page": 26,
+      "line": 1309
+    },
+    {
+      "entryId": "wl-0042",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view1",
+      "result": "occurrence-only",
+      "page": 22,
+      "line": 1099
+    },
+    {
+      "entryId": "wl-0043",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view2",
+      "result": "occurrence-only",
+      "page": 23,
+      "line": 1134
+    },
+    {
+      "entryId": "wl-0044",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view3",
+      "result": "occurrence-only",
+      "page": 19,
+      "line": 949
+    },
+    {
+      "entryId": "wl-0045",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view4",
+      "result": "not-observed-in-returned-excerpt",
+      "page": null,
+      "line": null
+    },
+    {
+      "entryId": "wl-0046",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view5",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 907
+    },
+    {
+      "entryId": "wl-0047",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view6",
+      "result": "headed-line-found",
+      "page": 11,
+      "line": 503
+    },
+    {
+      "entryId": "wl-0048",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view7",
+      "result": "headed-line-found",
+      "page": 12,
+      "line": 582
+    },
+    {
+      "entryId": "wl-0049",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view8",
+      "result": "headed-line-found",
+      "page": 27,
+      "line": 1320
+    },
+    {
+      "entryId": "wl-0050",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view9",
+      "result": "headed-line-found",
+      "page": 24,
+      "line": 1169
+    },
+    {
+      "entryId": "wl-0051",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view10",
+      "result": "occurrence-only",
+      "page": 25,
+      "line": 1230
+    },
+    {
+      "entryId": "wl-0052",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view11",
+      "result": "headed-line-found",
+      "page": 19,
+      "line": 951
+    },
+    {
+      "entryId": "wl-0053",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view12",
+      "result": "headed-line-found",
+      "page": 22,
+      "line": 1066
+    },
+    {
+      "entryId": "wl-0054",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view13",
+      "result": "occurrence-only",
+      "page": 7,
+      "line": 287
+    },
+    {
+      "entryId": "wl-0055",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view14",
+      "result": "occurrence-only",
+      "page": 7,
+      "line": 288
+    },
+    {
+      "entryId": "wl-0056",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view15",
+      "result": "occurrence-only",
+      "page": 25,
+      "line": 1227
+    },
+    {
+      "entryId": "wl-0057",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view16",
+      "result": "occurrence-only",
+      "page": 8,
+      "line": 329
+    },
+    {
+      "entryId": "wl-0058",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view17",
+      "result": "occurrence-only",
+      "page": 7,
+      "line": 268
+    },
+    {
+      "entryId": "wl-0059",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view18",
+      "result": "headed-line-found",
+      "page": 17,
+      "line": 828
+    },
+    {
+      "entryId": "wl-0060",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:46:02.370Z",
+      "toolCitation": "turn160view19",
+      "result": "occurrence-only",
+      "page": 12,
+      "line": 552
+    },
+    {
+      "entryId": "wl-0061",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view0",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 863
+    },
+    {
+      "entryId": "wl-0062",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view1",
+      "result": "not-observed-in-returned-excerpt",
+      "page": null,
+      "line": null
+    },
+    {
+      "entryId": "wl-0063",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view2",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1153
+    },
+    {
+      "entryId": "wl-0064",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view3",
+      "result": "headed-line-found",
+      "page": 10,
+      "line": 455
+    },
+    {
+      "entryId": "wl-0065",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view4",
+      "result": "headed-line-found",
+      "page": 19,
+      "line": 957
+    },
+    {
+      "entryId": "wl-0066",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view5",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 879
+    },
+    {
+      "entryId": "wl-0067",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view6",
+      "result": "headed-line-found",
+      "page": 12,
+      "line": 568
+    },
+    {
+      "entryId": "wl-0068",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view7",
+      "result": "occurrence-only",
+      "page": 12,
+      "line": 566
+    },
+    {
+      "entryId": "wl-0069",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view8",
+      "result": "headed-line-found",
+      "page": 19,
+      "line": 940
+    },
+    {
+      "entryId": "wl-0070",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view9",
+      "result": "headed-line-found",
+      "page": 15,
+      "line": 713
+    },
+    {
+      "entryId": "wl-0071",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view10",
+      "result": "headed-line-found",
+      "page": 10,
+      "line": 448
+    },
+    {
+      "entryId": "wl-0072",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view11",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1156
+    },
+    {
+      "entryId": "wl-0073",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view12",
+      "result": "headed-line-found",
+      "page": 17,
+      "line": 838
+    },
+    {
+      "entryId": "wl-0074",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view13",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1124
+    },
+    {
+      "entryId": "wl-0075",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view14",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1121
+    },
+    {
+      "entryId": "wl-0076",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view15",
+      "result": "headed-line-found",
+      "page": 18,
+      "line": 894
+    },
+    {
+      "entryId": "wl-0077",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view16",
+      "result": "not-observed-in-returned-excerpt",
+      "page": null,
+      "line": null
+    },
+    {
+      "entryId": "wl-0078",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view17",
+      "result": "headed-line-found",
+      "page": 23,
+      "line": 1158
+    },
+    {
+      "entryId": "wl-0079",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view18",
+      "result": "headed-line-found",
+      "page": 14,
+      "line": 698
+    },
+    {
+      "entryId": "wl-0080",
+      "sourceUrl": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "observedAt": "2026-10-24T11:45:57.224Z",
+      "toolCitation": "turn159view19",
+      "result": "occurrence-only",
+      "page": 14,
+      "line": 698
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "phase": "07.5",
+  "changedAt": "2026-10-24T11:57:51.148Z",
+  "agent": "Codex",
+  "humanApproval": false,
+  "beforeCatalogVersion": "0.2.0",
+  "afterCatalogVersion": "0.2.1",
+  "changes": [
+    {
+      "entryId": "wl-0022",
+      "fromVersion": "0.1.0",
+      "toVersion": "0.1.1",
+      "field": "grammar.pluralDisplayNote",
+      "before": null,
+      "after": "日常表示饮用奶时通常不用复数；专业语境的 Milche / Milchen 仍待人工确认教学范围。",
+      "unchangedPlural": {
+        "state": "pending-verification",
+        "candidate": "Milche / Milchen（专业语境）",
+        "reason": "日常饮用奶通常不用复数，专业义项与两种候选词形需人工核实。"
+      },
+      "reason": "Duden Milch语法159及Wiktionary Milch175/181-182：专业复数与日常饮用奶分开，不升级待核状态。",
+      "sources": [
+        "https://www.duden.de/rechtschreibung/Milch",
+        "https://de.wiktionary.org/wiki/Milch"
+      ],
+      "evidenceRefs": [
+        "reference-batches/phase075-priority.json",
+        "reference-batches/phase075-reprocessed.json"
+      ],
+      "humanApproval": false
+    },
+    {
+      "entryId": "wl-0073",
+      "fromVersion": "0.1.0",
+      "toVersion": "0.1.1",
+      "field": "grammar.usage",
+      "before": {
+        "state": "provided",
+        "value": "听的内容作第四格宾语；本例Musik为物质/活动义。"
+      },
+      "after": {
+        "state": "provided",
+        "value": "听的内容作第四格宾语；本例 Musik 泛指音乐，通常用单数。"
+      },
+      "unchangedPlural": null,
+      "reason": "Duden Musik119-122与hören词条；澄清原“物质/活动义”模糊分类，不改变例句或测验。",
+      "sources": [
+        "https://www.duden.de/rechtschreibung/hoeren",
+        "https://www.duden.de/rechtschreibung/Musik"
+      ],
+      "evidenceRefs": [
+        "reference-batches/phase075-priority.json",
+        "reference-batches/phase075-reprocessed.json"
+      ],
+      "humanApproval": false,
+      "wordingRefinement": {
+        "at": "2026-10-24T12:09:23.936Z",
+        "previousDraft": "听的内容作第四格宾语；本例 Musik 泛指音乐内容，不把它笼统称为物质或活动。",
+        "reason": "学习卡只解释当前用法，不向初学者讨论修订过程。"
+      }
+    },
+    {
+      "entryId": "wl-0077",
+      "fromVersion": "0.1.0",
+      "toVersion": "0.1.1",
+      "field": "grammar.pluralDisplayNote",
+      "before": null,
+      "after": "泛指音乐内容时通常不用复数；特定义项的 Musiken 仍待人工确认教学范围。",
+      "unchangedPlural": {
+        "state": "pending-verification",
+        "candidate": "Musiken（特定义项）",
+        "reason": "日常音乐义通常不用复数；少见复数的义项与初学者展示范围待核实。"
+      },
+      "reason": "Duden Musik121-122/173与Wiktionary Musik160：一般音乐内容与特定义项区分。",
+      "sources": [
+        "https://www.duden.de/rechtschreibung/Musik",
+        "https://de.wiktionary.org/wiki/Musik"
+      ],
+      "evidenceRefs": [
+        "reference-batches/phase075-priority.json",
+        "reference-batches/phase075-reprocessed.json"
+      ],
+      "humanApproval": false
+    },
+    {
+      "entryId": "wl-0078",
+      "fromVersion": "0.1.0",
+      "toVersion": "0.1.1",
+      "field": "grammar.pluralDisplayNote",
+      "before": null,
+      "after": "表示体育活动时通常不用复数；少用类别义的 Sporte 仍待人工确认教学范围。",
+      "unchangedPlural": {
+        "state": "pending-verification",
+        "reason": "一般体育活动义通常不用复数；特殊用法需人工确认，不自行造复数。"
+      },
+      "reason": "Duden Sport119-120/182与Wiktionary Sport149/157-159：活动义与少用类别义区分。",
+      "sources": [
+        "https://www.duden.de/rechtschreibung/Sport",
+        "https://de.wiktionary.org/wiki/Sport"
+      ],
+      "evidenceRefs": [
+        "reference-batches/phase075-priority.json",
+        "reference-batches/phase075-reprocessed.json"
+      ],
+      "humanApproval": false
+    }
+  ]
+}

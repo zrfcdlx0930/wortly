@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "实际读取Langenscheidt所选义项的原子事实，未采用同页其他义项或未经编辑核对的外部例句；访问时间未精确保存，不补造。",
+  "records": [
+    {
+      "entryId": "wl-0045",
+      "lemma": "Lampe",
+      "source": "langenscheidt",
+      "requestedUrl": "https://de.langenscheidt.com/deutsch-englisch/lampe",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn164view0",
+      "facts": {
+        "article": "die",
+        "gender": "feminine",
+        "plural": "die Lampen"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 88
+        },
+        {
+          "field": "gender",
+          "line": 65
+        },
+        {
+          "field": "plural",
+          "line": 65
+        }
+      ],
+      "independenceConfirmed": false,
+      "senseNote": "照明器具义；页内另有Meister Lampe专名阳性，不属于本词条。",
+      "licenseNote": "只用于语言事实核对，不复制词典释义、例句或声画。网页可访问不是转载授权。"
+    },
+    {
+      "entryId": "wl-0003",
+      "lemma": "Haus",
+      "source": "langenscheidt",
+      "requestedUrl": "https://de.langenscheidt.com/deutsch-englisch/haus",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn165view0",
+      "facts": {
+        "article": "das",
+        "gender": "neuter",
+        "plural": "die Häuser"
+      },
+      "locations": [
+        {
+          "field": "article",
+          "line": 97
+        },
+        {
+          "field": "gender",
+          "line": 65
+        },
+        {
+          "field": "plural",
+          "line": 65
+        }
+      ],
+      "independenceConfirmed": false,
+      "licenseNote": "只记录词形或词性；不复制释义/例句，不表示转载授权。"
+    },
+    {
+      "entryId": "wl-0052",
+      "lemma": "links",
+      "source": "langenscheidt",
+      "requestedUrl": "https://de.langenscheidt.com/deutsch-englisch/links",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn165view1",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 65
+        }
+      ],
+      "independenceConfirmed": false,
+      "licenseNote": "只记录词形或词性；不复制释义/例句，不表示转载授权。"
+    },
+    {
+      "entryId": "wl-0053",
+      "lemma": "rechts",
+      "source": "langenscheidt",
+      "requestedUrl": "https://de.langenscheidt.com/deutsch-englisch/rechts",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn165view2",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 65
+        }
+      ],
+      "independenceConfirmed": false,
+      "licenseNote": "只记录词形或词性；不复制释义/例句，不表示转载授权。"
+    },
+    {
+      "entryId": "wl-0059",
+      "lemma": "heute",
+      "source": "langenscheidt",
+      "requestedUrl": "https://de.langenscheidt.com/deutsch-englisch/heute",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn165view3",
+      "facts": {
+        "partOfSpeechLabel": "Adverb"
+      },
+      "locations": [
+        {
+          "field": "partOfSpeechLabel",
+          "line": 65
+        }
+      ],
+      "independenceConfirmed": false,
+      "licenseNote": "只记录词形或词性；不复制释义/例句，不表示转载授权。"
+    }
+  ]
+}

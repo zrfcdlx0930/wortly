@@ -2,7 +2,7 @@
 
 面向中文母语德语初学者的词汇学习 PWA。移动端优先，免费、无需注册、本地优先。
 
-当前版本是 **V1.0 阶段07.3：跨设备测试与PWA安装分发准备**。80个A1候选、8主题各10词全部仍为draft、真实审批0条；正式学习和复习只接受published。朋友在独立演示体验新词、FSRS、3D词卡、备份与恢复，不计入正式记录。本轮只做本地验证与生产包准备，没有部署、推送或收集朋友反馈。[朋友测试与部署说明](docs/phase073/distribution-guide.md) · [80词发布阻塞](docs/phase071/report.md) · [07.2视觉验收](docs/phase072/report.md)。
+当前版本是 **V1.0 阶段07.5：80词语言质量审核与正式发布准备**。80个A1候选、8主题各10词全部仍为draft、真实审批0条；正式学习和复习只接受published。本轮补充可定位的外部事实与A1范围线索，74词可集中终审，6词需专项决定，未自动批准或发布。[80词集中审核表](docs/content-review/entry-register.md) · [本轮报告](docs/phase075/report.md) · [来源与使用权边界](docs/content-review/phase075-rights-and-method.md)。朋友仍只能通过独立演示体验完整流程；既有[分发说明](docs/phase073/distribution-guide.md)保留，没有公开部署或推送。
 
 准备朋友测试包：运行`npm run build:friends`，输出`.competition-local/releases/friends-site/`；可再运行`npm run distribution:check`检查资源。该构建有“Wortly · 朋友测试版”安装身份，安装后从`/#/competition`启动；普通`npm run build`仍输出`dist/`并从正式首页启动。两者不改变现有数据库隔离，不代表候选词发布通过。不能双击index.html测试PWA，必须通过HTTP本机服务或经用户确认的HTTPS托管访问。
 
@@ -62,6 +62,7 @@ npm ci --registry=https://registry.npmmirror.com
 ```powershell
 npx playwright install chromium
 npm run build
+npm run build:friends
 npm run test:e2e
 ```
 
@@ -117,7 +118,7 @@ npm run test:e2e
 
 ## 词库审核与许可
 
-阶段07.1先运行`npm run lexicon:audit -- --write`，再运行`npm run lexicon:register-table`。前者只读检查并按显式--write更新准备报告/ID数组，后者更新唯一集中表；分类不是批准。可用`--ids-file`批量选择词条，所有真实人工、版本和使用权门槛保持，完整步骤见[发布准备报告](docs/phase071/report.md)。
+运行`npm run lexicon:audit -- --write`，再运行`npm run lexicon:register-table`。当前默认生成07.5报告和唯一集中表；历史07.1报告保留。前者仅在显式--write时更新准备报告/ID数组；分类不是批准。可用`--ids-file docs/content-review/review-ready-ids.json`一次准备74词空审批模板，所有真实人工、版本和使用权门槛保持，完整步骤见[审核流程](docs/content-review/README.md)。
 
 集中审核表：[80词登记表](docs/content-review/entry-register.md)。操作流程：[批量审核及发布](docs/content-review/README.md)。高风险字段与实际访问/未访问来源均明确标注；发布前必须实际人工核验，不能只清空待办。
 
@@ -133,7 +134,7 @@ npm run licenses:check
 
 ## 尚未实现
 
-80词的真实人工语言核验与发布批准仍未提供。没有自动云备份、合并恢复、通用损坏数据库修复、个性化FSRS训练或在线AI解释，没有聊天、登录、云数据库、排行、社交或支付。恢复前内部快照没有一键撤销界面；设备TTS依赖浏览器/系统，不等于内置离线语音包。未开展阶段07。
+80词的正式人工语言核验、使用权确认与发布批准仍未提供。没有自动云备份、合并恢复、通用损坏数据库修复、个性化FSRS训练或在线AI解释，没有聊天、登录、云数据库、排行、社交或支付。恢复前内部快照没有一键撤销界面；设备TTS依赖浏览器/系统，不等于内置离线语音包。本轮结束后等待人工确认，不自动进入下一阶段。
 
 ## PWA 离线边界
 

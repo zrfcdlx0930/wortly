@@ -1,0 +1,653 @@
+{
+  "phase": "07.5",
+  "preparedAt": "2026-10-24T11:57:52.963Z",
+  "kind": "AI-assisted-preliminary-content-review",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "逐条读取80词及81组例句/译文，核对现有拼写、词性适用、意义与译文对应、基础语法和目标范围；不是独立人工语言批准。未发现需要改写原例句/中文释义的明确错误；外证覆盖与待判项另列。",
+  "provenance": "依据候选JSON的AI制作记录、既有Prompt与Git；不能据此证明全网原创或保证无版权风险。保留原自拟句，不将本轮词典例句替换进词库。",
+  "originalityScope": "仅比较reference-batches/phase075-reprocessed.json所列33个原始返回批次的词典片段；不覆盖本轮所有网页，也不是全网查重。中文释义/译文未作全网查重，制作记录与使用权仍待负责人确认。歌德词表仅作范围参考，不复制其例句。",
+  "sentenceCoincidences": [],
+  "entries": [
+    {
+      "id": "wl-0001",
+      "contentVersion": "0.1.1",
+      "contentSha256": "1a739f08991a59822b72ed92b56cbd1b0cc3428a297341840a2de152f4780ec2",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0002",
+      "contentVersion": "0.1.0",
+      "contentSha256": "ebd974193bf93940835694c340ad8c870f0fe554f3324aa0d9be89adf919f69e",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0003",
+      "contentVersion": "0.1.0",
+      "contentSha256": "908e3d5b93da00cf6b3068da96feaab6d60bddaab263ae87eccdda13384ce828",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0004",
+      "contentVersion": "0.1.1",
+      "contentSha256": "ccc739f011440a24c793935e82f69c17a747152fa9efe9f065bcca4b768770dd",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+    },
+    {
+      "id": "wl-0005",
+      "contentVersion": "0.1.0",
+      "contentSha256": "611c61010cdcbb68ccd91fb60f033a9194e0f2b673ecd13fddb24f67e6eda9cd",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0006",
+      "contentVersion": "0.1.0",
+      "contentSha256": "11359978a704fa0337f0e9bd511235526338f0df8b75573b6bac0e49f13a6fce",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0007",
+      "contentVersion": "0.1.0",
+      "contentSha256": "0142e702476358c401125bef6181474b93c2e032af350809c44e3837972b58e5",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0008",
+      "contentVersion": "0.1.0",
+      "contentSha256": "589c4abc7dc907ae661fb6a71174bf64f82fb62344f2189c65b44fe45b1acc50",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0009",
+      "contentVersion": "0.1.0",
+      "contentSha256": "c815c90dd414c686a1bd1b36648046885ddbeaa72413f58a6bebc2877f224213",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0010",
+      "contentVersion": "0.1.0",
+      "contentSha256": "74bfe00e716b94fb72183ef909db946668b92b49ccd3523d9a592a0b5ed300a2",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0011",
+      "contentVersion": "0.1.0",
+      "contentSha256": "f70ed26df4cd1c4544b2242ce7cf5ef1490f487e1d9a2cb7d68b9a403fde0d36",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "单数其他格仍未展开；不要将本卡基本词形误当完整变格教学。"
+    },
+    {
+      "id": "wl-0012",
+      "contentVersion": "0.1.0",
+      "contentSha256": "b5fa93f2dd4420e49658a74218b77beaa0c8a0269e52976d6b82eb66e72465db",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0013",
+      "contentVersion": "0.1.0",
+      "contentSha256": "3df29406bad37144da10c5512ff3c7836a3d645e43f3fa950a21381d876fd2db",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0014",
+      "contentVersion": "0.1.0",
+      "contentSha256": "84ccc586152d2cf0db3290c8b32836f584215493ff1e15b7402b545a2887d4d8",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0015",
+      "contentVersion": "0.1.0",
+      "contentSha256": "d4f36133075a12b62ff164a0d0ca211e0e16be30e01ea7f2eee4bfffacfb4a05",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0016",
+      "contentVersion": "0.1.0",
+      "contentSha256": "40a4aaa6d17c3bdd19b16ca42c49e6350bc58d2225c04dffafcc8260aa7c15e9",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0017",
+      "contentVersion": "0.1.0",
+      "contentSha256": "c4cde55559c176bdbf8461e9d5271b89ce1c556488ae8f3f5be521c6dfc54efd",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0018",
+      "contentVersion": "0.1.0",
+      "contentSha256": "06eb8e02fdd97e24ba43fb9bb162daefef00b7cafb730526a669a8c4f6cff48f",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0019",
+      "contentVersion": "0.1.0",
+      "contentSha256": "54ca964236215de6c95fb8d108b22ba30346fa293f812e601c45b33837375fa1",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0020",
+      "contentVersion": "0.1.0",
+      "contentSha256": "3f6357a9f88d7e43624bc483c85b98f18158de0871a7d7c51f2ca63e7b6f8987",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0021",
+      "contentVersion": "0.1.0",
+      "contentSha256": "8f0ad1137e08a0188492fde9c60f8326530a9ebdeebbb6eae9369843acaa02aa",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0022",
+      "contentVersion": "0.1.1",
+      "contentSha256": "a798139c81aa950efa2f857ef230fb4dbc8d2f46217673ea164448e9e11be186",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+    },
+    {
+      "id": "wl-0023",
+      "contentVersion": "0.1.0",
+      "contentSha256": "97dd2069e4f98cfb626bbf5d861641b3928116b95d630fd768cc51df4eca2e5c",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0024",
+      "contentVersion": "0.1.0",
+      "contentSha256": "5f68a5ef1d556d568af2b01fd4f5a7f57b381708ffe7691e1f7756db429189df",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0025",
+      "contentVersion": "0.1.0",
+      "contentSha256": "a845ff5e9fc86923eea7a45d88302545b477b4634481709272c0e93f75d90332",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0026",
+      "contentVersion": "0.1.0",
+      "contentSha256": "5bc70b191381c110b3e3935d98cfe895b8b5adea3f0585fbdc80d4f67ae74052",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0027",
+      "contentVersion": "0.1.0",
+      "contentSha256": "9e907b4a063ca96dc0eeb648887afa3da55990321a3a713c67c30f0d7b4f4cff",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0028",
+      "contentVersion": "0.1.0",
+      "contentSha256": "9960e6505a5149ded2deb54082fca367659093041280b2f0cf7b9c58d2acf5eb",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0029",
+      "contentVersion": "0.1.0",
+      "contentSha256": "f8c1f37fa7811bb1246fe575f1668e9cbbad72b8dc86ee84fbe3425f3d29529f",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0030",
+      "contentVersion": "0.1.0",
+      "contentSha256": "5cb528e09af0963e01f3a5c7906e9751e3ae4f9ee37124e7042960de0b9155d9",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0031",
+      "contentVersion": "0.1.0",
+      "contentSha256": "59fe2a1d0dcbe6293b0f5df787fc266bd38c3a4279be071bfe10b0a789319237",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0032",
+      "contentVersion": "0.1.0",
+      "contentSha256": "1bccbf917b30634c1a1a724dd43e034463adaf0b967375c3ba1cce0dee2efa12",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0033",
+      "contentVersion": "0.1.0",
+      "contentSha256": "55ca62d4bbc05ef44224e6bc26c40a174902b3cbdc7a4c611810823b3d5f6ac9",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0034",
+      "contentVersion": "0.1.0",
+      "contentSha256": "a1be823488134eb317517501fe5fd950999dd5e75bcb92a70783c2545bc06f72",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0035",
+      "contentVersion": "0.1.0",
+      "contentSha256": "be403cd10b19179fb1b66b4c2ab3dca7270c01f28162a4c31c61f81c4375ee78",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0036",
+      "contentVersion": "0.1.0",
+      "contentSha256": "55e74ab937c7ed5d7a01d01a6d44b9b7d6c66c6d619e6ad6699885ebc7caa31e",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0037",
+      "contentVersion": "0.1.0",
+      "contentSha256": "6684a49e28204bc7896bacc0ddce143d08036655e45de0d4949cf961e69f962b",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0038",
+      "contentVersion": "0.1.0",
+      "contentSha256": "92fa7c511f5746076633418794a06e970a0a8923853456eeec2c977972c7b969",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0039",
+      "contentVersion": "0.1.0",
+      "contentSha256": "89c6f1718859935e4a5b184af52c92ab96354228fb70df28f293647f84f7d971",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0040",
+      "contentVersion": "0.1.0",
+      "contentSha256": "281fcfb4638eb986496676a99cc1afa7ac00614c05d4f000500635fd9aecd93c",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0041",
+      "contentVersion": "0.1.0",
+      "contentSha256": "e300c5f0d24f3c5666451659f78455759fe89b08badfa04914160556cea7d897",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0042",
+      "contentVersion": "0.1.0",
+      "contentSha256": "56fbd6dffac6cf80bb3945a1c3fbd7c42a2b409116bcfff1cf3b656bc795cf07",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0043",
+      "contentVersion": "0.1.0",
+      "contentSha256": "7f3e67bce875f620a57fce705ae84bef8a33cbb12926ba3c693b1a4212e5e99e",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0044",
+      "contentVersion": "0.1.0",
+      "contentSha256": "22dcabc25d1703cb7047b71beab87f272325d93f4975915492e19239b11d9da2",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0045",
+      "contentVersion": "0.1.0",
+      "contentSha256": "547d9ed4da4d753b509922212e21ddf2217b7a8a85e35ede5ba161dd618f0108",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0046",
+      "contentVersion": "0.1.0",
+      "contentSha256": "be4c502278b71dee9dd02d3b7d5428af50fe3a34cd6f054ebd05a07dad81abfe",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0047",
+      "contentVersion": "0.1.0",
+      "contentSha256": "a8c22f20406e904c92c4e54d7c5b4789d6a055e40982621fa2a517073c0b97fd",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0048",
+      "contentVersion": "0.1.0",
+      "contentSha256": "ff0b1cf4ceebadfb1964f331c340dd1e534b7b0d75eeb3f1601a4a8226753d23",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0049",
+      "contentVersion": "0.1.0",
+      "contentSha256": "def726c4067ce8f57befa30a81566cccaeeb771db433d9c808dbfac3b1750be2",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0050",
+      "contentVersion": "0.1.0",
+      "contentSha256": "19d52bb758394cfa211f2442c84e662f3e41bb9e6eb564952dc0d2e7ed5774a9",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0051",
+      "contentVersion": "0.1.0",
+      "contentSha256": "7bce9e3ddc0e7ae0b2d0c302f82b2f483eff28f578bfbf82522523033a5aedc8",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0052",
+      "contentVersion": "0.1.0",
+      "contentSha256": "a42c747487d5a95f9501a81b8fa2798b2495261e5e87958dd92c5281c79ea959",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0053",
+      "contentVersion": "0.1.0",
+      "contentSha256": "483680a17a0965141a2d54d131315236dd5c59349367c8e5dc3ab6ffc4457947",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0054",
+      "contentVersion": "0.1.0",
+      "contentSha256": "9cc3638550e312a15c90ee388cbbe3d6c914c0431d3930af9c982e7a8d62949d",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0055",
+      "contentVersion": "0.1.0",
+      "contentSha256": "50e2c4c65770c07bc411ea76148a18f5c4facc00bf4c9c3d5bfddec9dd667433",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0056",
+      "contentVersion": "0.1.0",
+      "contentSha256": "d9359f85d79275785f292f197103c8fde1f899041a6fb3a54c90a91039ad2a11",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0057",
+      "contentVersion": "0.1.0",
+      "contentSha256": "604ad7555f6699c0cf38bf081a823b312d6ced0d84d37e6aad9af0ce2c7eb338",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0058",
+      "contentVersion": "0.1.0",
+      "contentSha256": "1c6511c9a41b5db7c278d50541a03435e3de20083060e7a92ac87f2332b913f1",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0059",
+      "contentVersion": "0.1.0",
+      "contentSha256": "579009541e6a98414c17b31800359667082a09fb0e9a9a7259bd5a8dbf60c32c",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0060",
+      "contentVersion": "0.1.0",
+      "contentSha256": "8bdae55b4607f09ce12d4c2446361b2f3192838284e730e9bb9b9c2929badc1a",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0061",
+      "contentVersion": "0.1.0",
+      "contentSha256": "4f92582d49d5ecee5562cd4436d781702cb0a079677fb4fd91f779d98d0916b9",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0062",
+      "contentVersion": "0.1.0",
+      "contentSha256": "d408a246097b90d119ac0623b57ac6f657a64bbc525eded383cc43ffa5e53ed4",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "词典词类Adjektiv与项目按副词用法标注的口径待人工决定。"
+    },
+    {
+      "id": "wl-0063",
+      "contentVersion": "0.1.0",
+      "contentSha256": "d95926e121d6fdfd73dd38a4e438e6bd7360dbd467ef0daacedf48eb31d68bd0",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "词典词类Adjektiv与项目按副词用法标注的口径待人工决定。"
+    },
+    {
+      "id": "wl-0064",
+      "contentVersion": "0.1.0",
+      "contentSha256": "3e48416cf5f64172b2c3015e2d86832389f6b24f60143379c5784d4615410aef",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0065",
+      "contentVersion": "0.1.0",
+      "contentSha256": "74bdb5a75c87901a8ee13c555f0f3e38386e72d3bae9ae868da811555fa0c98c",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0066",
+      "contentVersion": "0.1.0",
+      "contentSha256": "673fc8d9ad6e1c92fa64794b5e8050800b4db8db83f671328495149e1eebf6f7",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0067",
+      "contentVersion": "0.1.0",
+      "contentSha256": "878a7ee7490d4b810081de41594d5d3943f2f27c78975b6b1ce38efd6c079ab9",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0068",
+      "contentVersion": "0.1.0",
+      "contentSha256": "56ac0008e374fb5ed62fd4d033ad9202b98a430017f81692d03517ee8b8281c7",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0069",
+      "contentVersion": "0.1.0",
+      "contentSha256": "eec873d7f1d2587c9a6a87df6a0896eb01be80c50b04265ccc6b4552bc88359c",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0070",
+      "contentVersion": "0.1.0",
+      "contentSha256": "216e17f27e3484772592a615f806e4e1627a478132c7df4086a2cd6f76245d09",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0071",
+      "contentVersion": "0.1.0",
+      "contentSha256": "2a275f184fb24a4c3495ac3e398983a0e978bfd31f70f5b14926569a99ab6968",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0072",
+      "contentVersion": "0.1.0",
+      "contentSha256": "42699c9cacae642af6ceab16b979bebb0fc85299dcbe3313c0f723ae081975c5",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0073",
+      "contentVersion": "0.1.1",
+      "contentSha256": "277f668e19224abbd96ed871d36ff122d0f2b4ccc7aa64a6240051ccd11ccb01",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0074",
+      "contentVersion": "0.1.0",
+      "contentSha256": "f9c2dd93fb39b6ea493380cd2a6f5ac97a61d6d95c397d76084994c7df22d0ee",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0075",
+      "contentVersion": "0.1.0",
+      "contentSha256": "f312e8a6af1740b586cd3e8b00d8ed32b46aba6cb99fd686a60b7d4e0da7a952",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0076",
+      "contentVersion": "0.1.0",
+      "contentSha256": "31f9d53b9624d62d3b88eda6d4032e972ef25c64c991658b408ac5388872a2bd",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0077",
+      "contentVersion": "0.1.1",
+      "contentSha256": "f4468f30b8fd6fc831b902698ae70a741a422596864b67e4929388857602e3ae",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+    },
+    {
+      "id": "wl-0078",
+      "contentVersion": "0.1.1",
+      "contentSha256": "b80d69031472492ed597bf2a6a0a95753a6eadaaf218286d9d85a6ad0934496f",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": "日常目标义项与特殊复数展示/考查范围待人工决定；原pending及候选不变。"
+    },
+    {
+      "id": "wl-0079",
+      "contentVersion": "0.1.0",
+      "contentSha256": "26318a24ee95d97f51c5495496c20229632dfdac020e6d1572146b890f632c6f",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    },
+    {
+      "id": "wl-0080",
+      "contentVersion": "0.1.0",
+      "contentSha256": "381bc0359787993663f6791c1d4d8e392d024bd1b2cb486d7c1eb72f3711f9fb",
+      "aiMeaningAndTranslationCheck": "no-obvious-error-found",
+      "humanApproval": false,
+      "issue": null
+    }
+  ]
+}

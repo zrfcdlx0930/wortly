@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "phase": "07.5",
+  "humanReview": false,
+  "publicationPermission": false,
+  "scope": "实际定位的特殊复数原子事实及AI义项解读；不决定A1教学范围，不升级原pending。",
+  "records": [
+    {
+      "entryId": "wl-0004",
+      "lemma": "Wasser",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Wasser",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn120view0",
+      "facts": { "plural.specialForms": ["Wasser", "Wässer"] },
+      "locations": [{ "field": "plural.specialForms", "line": 277 }],
+      "independenceConfirmed": false,
+      "scopeInterpretation": "Duden一般水义也列Wässer、较少见的Wasser（补充定位turn121view3第115行）；这里只将项目日常泛指饮用水的单数提示与全词条存在复数分开，完整义项范围待人工。",
+      "humanDecisionPending": "不能把整词改成绝对无复数；保留原Wässer候选和pending，由人工确认所收义项及是否考查。"
+    },
+    {
+      "entryId": "wl-0022",
+      "lemma": "Milch",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Milch",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view1",
+      "facts": { "plural.specialForms": ["Milche", "Milchen"] },
+      "locations": [{ "field": "plural.specialForms", "line": 159 }],
+      "independenceConfirmed": false,
+      "scopeInterpretation": "Duden用Milche[n]标专业复数；Wiktionary175和181-182明确两种形式及专业范围。日常饮用奶提示不等于整词无复数。",
+      "humanDecisionPending": "保持专业候选与pending，确认日常目标义项/展示和测验边界。"
+    },
+    {
+      "entryId": "wl-0077",
+      "lemma": "Musik",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Musik",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view2",
+      "facts": { "plural.specialForms": ["Musiken"] },
+      "locations": [{ "field": "plural.specialForms", "line": 173 }],
+      "independenceConfirmed": false,
+      "scopeInterpretation": "Duden121-122把一般音乐内容标为ohne Plural，整体词形又列Musiken；特定义项存在不等于日常泛指时使用复数。",
+      "humanDecisionPending": "确认本词卡仅一般音乐义还是扩及作品/乐队等义项，不自动决定。"
+    },
+    {
+      "entryId": "wl-0078",
+      "lemma": "Sport",
+      "source": "duden",
+      "requestedUrl": "https://www.duden.de/rechtschreibung/Sport",
+      "observedAt": null,
+      "status": "read-facts",
+      "toolCitation": "turn118view3",
+      "facts": { "plural.specialForms": ["Sporte"] },
+      "locations": [{ "field": "plural.specialForms", "line": 182 }],
+      "independenceConfirmed": false,
+      "scopeInterpretation": "Duden把体育活动等义标无复数，类别义列少用Sporte；Wiktionary157-159给出同一范围。Sportarten是另一个复合词，不把它写成Sport的形态复数。",
+      "humanDecisionPending": "确认是否只收日常体育活动义；原词库没有candidate字段，保持原pending及未填写candidate，不把外部查到的Sporte自动确认为词库候选。"
+    }
+  ]
+}
