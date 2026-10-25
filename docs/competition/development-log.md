@@ -176,7 +176,7 @@
 - [实际工作摘要](prompt-history/phase075-feedback/work-summary.md)
 - [原始 Prompt](prompt-history/phase075-feedback/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：af4a8ce。
 
 ## 本地归档事件
 
@@ -533,3 +533,4 @@
 - 2026-10-25T14:39:18.434Z · test_recorded · phase075-feedback
 - 2026-10-25T14:42:57.072Z · test_recorded · phase075-feedback
 - 2026-10-25T14:45:53.156Z · test_recorded · phase075-feedback
+- 2026-10-25T14:48:45.001Z · git_commit · phase075-feedback · af4a8cef65ddd9a7964bcd1547ceaa66efd82799
