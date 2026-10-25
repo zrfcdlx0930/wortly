@@ -184,7 +184,7 @@
 - [实际工作摘要](prompt-history/phase076/work-summary.md)
 - [原始 Prompt](prompt-history/phase076/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：952ea51。
 
 ## 本地归档事件
 
@@ -546,3 +546,4 @@
 - 2026-10-25T15:03:16.119Z · test_recorded · phase076
 - 2026-10-25T15:05:45.035Z · visible_messages_captured · phase076
 - 2026-10-25T15:10:17.220Z · test_recorded · phase076
+- 2026-10-25T15:14:13.711Z · git_commit · phase076 · 952ea51a3f593cc6d45dabb4a8474756bf5fe5b6
