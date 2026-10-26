@@ -1,13 +1,20 @@
 import { describe, it, expect } from 'vitest'
 import { readFileSync } from 'node:fs'
-import { validateLexicon } from '../src/domain/lexicon/schema'
+import { entrySchema, validateLexicon } from '../src/domain/lexicon/schema'
 import { auditEntry, auditQuestions } from '../src/domain/lexicon/release-audit'
 const catalog = JSON.parse(
   readFileSync('src/content/lexicon/candidates.json', 'utf8'),
 )
-const valid = validateLexicon(catalog)
+const valid = validateLexicon(
+  catalog,
+  JSON.parse(readFileSync('src/content/lexicon/human-reviews.json', 'utf8')),
+)
 if (!valid.ok) throw Error('测试前词库Schema应有效')
-const entries = valid.entries
+// 审计负向测试使用明确的草稿副本，与现已发布的正式集合分开。
+const entries = valid.entries.map((entry) => ({
+  ...entry,
+  review: { status: 'draft' as const, pendingChecks: ['合成审计夹具，未批准'] },
+}))
 describe('发布准备只读检查', () => {
   it('可记录Langenscheidt具体词条的事实但不批准，形容词/副词口径仍留人工', () => {
     const word = entries.find((entry) => entry.lemma === 'Lampe')!
@@ -66,11 +73,21 @@ describe('发布准备只读检查', () => {
     expect(entries.every((entry) => entry.review.status === 'draft')).toBe(true)
   })
   it('四个待核复数保持处理组，不能靠没有证据当作可发布', () => {
-    const pending = entries.filter(
-      (entry) =>
-        entry.partOfSpeech === 'noun' &&
-        entry.grammar.plural.state === 'pending-verification',
-    )
+    const pending = entries
+      .filter(
+        (entry) =>
+          entry.partOfSpeech === 'noun' &&
+          ['Wasser', 'Milch', 'Musik', 'Sport'].includes(entry.lemma),
+      )
+      .map((entry) =>
+        entrySchema.parse({
+          ...entry,
+          grammar: {
+            ...entry.grammar,
+            plural: { state: 'pending-verification', reason: '合成待核场景' },
+          },
+        }),
+      )
     expect(pending.map((entry) => entry.lemma)).toEqual([
       'Wasser',
       'Milch',

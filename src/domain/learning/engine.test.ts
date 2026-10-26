@@ -74,15 +74,20 @@ export function finishTestGroup(
   return state
 }
 describe('阶段03学习计划和纯领域状态机', () => {
-  it('正式入口拒绝现有draft和夹具，运行时published集合仍为空', () => {
-    expect(learningPool('real')).toEqual([])
-    expect(eligiblePool(previewEntries, 'real')).toEqual([])
+  it('正式入口加载80已发布词，仍拒绝草稿副本和演示夹具', () => {
+    const draftPool = previewEntries.map((entry) => ({
+      ...entry,
+      review: { status: 'draft' as const, pendingChecks: ['负向测试夹具'] },
+    }))
+    expect(learningPool('real')).toHaveLength(80)
+    expect(eligiblePool(previewEntries, 'real')).toHaveLength(80)
+    expect(eligiblePool(draftPool, 'real')).toEqual([])
     expect(eligiblePool(demoLearningFixtures, 'real')).toEqual([])
     expect(
       move(
         emptyLearningState('real'),
         { type: 'start', sessionId: 'empty' },
-        previewEntries,
+        draftPool,
       ).session,
     ).toBeNull()
     expect(

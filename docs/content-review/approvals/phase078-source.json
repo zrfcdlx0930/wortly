@@ -1,0 +1,12 @@
+{
+  "messageId": "01a175bf-0a68-7423-b2d1-92d3a5f9e5a5",
+  "sourceTurnStartedAt": 1792976801,
+  "statementRecordedAt": "2026-10-26T01:06:41.000Z",
+  "source": "当前聊天官方read_thread，本轮用户明确声明；不是独立核验完成时间",
+  "threadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "promptSha256": "22d00ac6d607876a9b8d9ea2c78dfbeb000163477076cd45f3b7311ddc56ab89",
+  "independentVerificationCompletionTime": null,
+  "thirdPartyExpertReportProvided": false,
+  "externalVisitLogProvided": false,
+  "statementKind": "project-owner-independent-verification-and-publication-decision"
+}

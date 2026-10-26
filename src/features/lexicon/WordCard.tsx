@@ -139,7 +139,9 @@ export function WordCard({
             ? ''
             : usage === 'learning-demo'
               ? '夹具'
-              : '候选'}
+              : entry.review.status === 'published'
+                ? ''
+                : '候选'}
         </span>
         <span className="draft-badge">
           {usage === 'learning-demo'
@@ -176,12 +178,12 @@ export function WordCard({
           <div className="card-front" key="front">
             <p>
               {usage === 'preview'
-                ? '先认识词形，再展开候选内容。'
+                ? '先认识词形，再展开释义和例句。'
                 : '先在心里回想中文，再翻卡核对。'}
             </p>
             <span>
               {usage === 'preview'
-                ? '这是内容预览，不计入学习记录。'
+                ? '浏览词卡不计入学习记录。'
                 : usage === 'learning-demo'
                   ? '进度只保存在独立演示库。'
                   : '核对后进入客观测验，进度保存在本机。'}
@@ -261,7 +263,7 @@ export function WordCard({
   return (
     <FlipCardSurface
       className={`word-card lexicon-word-card ${usage !== 'preview' ? 'learning-word-card' : ''}`}
-      label={`${usage === 'preview' ? '候选' : '学习'}词卡：${entry.lemma}`}
+      label={`${usage === 'preview' ? (entry.review.status === 'published' ? '' : '候选') : '学习'}词卡：${entry.lemma}`}
       contentId={contentId}
       front={face(false)}
       reverse={face(true)}
@@ -286,6 +288,8 @@ export function WordCard({
           <p>
             内容版本 {entry.contentVersion} · {entry.id}
             。自动校验不等于人工语言审核。
+            {entry.review.status === 'published' &&
+              '本版本依据项目负责人独立核验声明及发布决定；未登记第三方专家核验。'}
           </p>
           {entry.review.pendingChecks.length > 0 && (
             <ul>

@@ -39,10 +39,10 @@ export function ThemePage() {
         返回主题词库
       </Link>
       <PageHeading
-        title={theme?.name ?? '全部候选词'}
+        title={theme?.name ?? '全部词汇'}
         description={`${theme?.description ?? '本阶段内容预览'} · ${candidates}个候选 / ${published}个已发布`}
       />
-      <ContentPreviewNotice />
+      <ContentPreviewNotice published={candidates === 0 && words.length > 0} />
       {words.length ? (
         <ul className="entry-list">
           {words.map((entry) => (

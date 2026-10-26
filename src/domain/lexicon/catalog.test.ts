@@ -11,16 +11,16 @@ import { themeIds, themes } from '../themes'
 import { collectionProblems } from './quality'
 
 describe('阶段05真实候选集合', () => {
-  it('恰好80条A1候选且全为AI草稿，正式集合为空', () => {
+  it('80条已按负责人决定发布，AI制作来源仍保留', () => {
     expect(catalog.ok).toBe(true)
     expect(previewEntries).toHaveLength(80)
     expect(collectionProblems(previewEntries)).toEqual([])
     expect(
       previewEntries.every(
-        (entry) => entry.cefr === 'A1' && entry.review.status === 'draft',
+        (entry) => entry.cefr === 'A1' && entry.review.status === 'published',
       ),
     ).toBe(true)
-    expect(publishedLexicon).toEqual([])
+    expect(publishedLexicon).toHaveLength(80)
     expect(new Set(previewEntries.map((entry) => entry.partOfSpeech))).toEqual(
       new Set(['noun', 'verb', 'adjective', 'preposition', 'adverb']),
     )
@@ -33,9 +33,9 @@ describe('阶段05真实候选集合', () => {
         .map((entry) => entry.lemma),
     ).toEqual(['Apfel', 'Wasser'])
     for (const id of themeIds)
-      expect(countsForTheme(id)).toEqual({ candidates: 10, published: 0 })
+      expect(countsForTheme(id)).toEqual({ candidates: 0, published: 10 })
     expect(
-      themeIds.reduce((sum, id) => sum + countsForTheme(id).candidates, 0),
+      themeIds.reduce((sum, id) => sum + countsForTheme(id).published, 0),
     ).toBe(80)
   })
   it('按ID读取，未知ID返回未找到而非猜测替代', () => {
@@ -60,13 +60,13 @@ describe('阶段05真实候选集合', () => {
     expect(water.partOfSpeech).toBe('noun')
     if (water.partOfSpeech !== 'noun') throw new Error('Wasser应为名词')
     expect(water.grammar.pluralDisplayNote).toBe('日常表示『水』时通常不用复数')
-    expect(water.grammar.plural.state).toBe('pending-verification')
+    expect(water.grammar.plural.state).toBe('not-applicable')
     expect(water.grammar.plural).not.toHaveProperty('candidate')
     expect(findEntry('wl-0001')?.contentVersion).toBe('0.1.1')
-    expect(water.contentVersion).toBe('0.1.2')
+    expect(water.contentVersion).toBe('0.1.3')
     expect(
-      previewEntries.every((entry) => entry.review.status === 'draft'),
+      previewEntries.every((entry) => entry.review.status === 'published'),
     ).toBe(true)
-    expect(publishedLexicon).toEqual([])
+    expect(publishedLexicon).toHaveLength(80)
   })
 })

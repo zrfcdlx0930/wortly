@@ -1,7 +1,7 @@
 {
   "name": "wortly",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "engines": {
     "node": ">=24.0.0"
@@ -38,7 +38,8 @@
     "lexicon:review": "node scripts/lexicon-review.mjs",
     "lexicon:register-table": "node scripts/generate-review-register.mjs",
     "licenses:generate": "node scripts/license-inventory.mjs --write",
-    "licenses:check": "node scripts/license-inventory.mjs"
+    "licenses:check": "node scripts/license-inventory.mjs",
+    "build:release": "node scripts/prepare-release.mjs"
   },
   "dependencies": {
     "@fontsource-variable/nunito-sans": "5.3.0",

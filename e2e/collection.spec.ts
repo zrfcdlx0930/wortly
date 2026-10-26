@@ -58,7 +58,7 @@ test('八主题各10词，80个稳定ID不重复；预览不进入正式学习�
   ])
   await page.goto('/#/learn')
   await expect(
-    page.getByRole('heading', { name: '还没有已发布词条' }),
+    page.getByRole('button', { name: '开始本组学习', exact: true }),
   ).toBeVisible()
   await page.goto('/#/review')
   await expect(

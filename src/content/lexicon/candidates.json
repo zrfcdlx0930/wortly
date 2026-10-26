@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "0.2.2",
+  "contentVersion": "1.0.0",
   "entries": [
     {
       "id": "wl-0001",
       "lemma": "Apfel",
-      "partOfSpeech": "noun",
       "meaningsZh": ["苹果"],
       "cefr": "A1",
       "themeId": "food",
@@ -16,12 +15,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0001-language",
+        "publicationApprovalId": "owner-078-wl-0001-publication"
       },
       "sources": [
         {
@@ -29,8 +26,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -51,6 +49,7 @@
           "zh": "苹果在桌子上。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -73,7 +72,6 @@
     {
       "id": "wl-0002",
       "lemma": "Buch",
-      "partOfSpeech": "noun",
       "meaningsZh": ["书"],
       "cefr": "A1",
       "themeId": "life",
@@ -84,12 +82,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0002-language",
+        "publicationApprovalId": "owner-078-wl-0002-publication"
       },
       "sources": [
         {
@@ -97,8 +93,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -119,6 +116,7 @@
           "zh": "我的书在这里。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -141,7 +139,6 @@
     {
       "id": "wl-0003",
       "lemma": "Haus",
-      "partOfSpeech": "noun",
       "meaningsZh": ["房子；住宅"],
       "cefr": "A1",
       "themeId": "home",
@@ -152,12 +149,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0003-language",
+        "publicationApprovalId": "owner-078-wl-0003-publication"
       },
       "sources": [
         {
@@ -165,8 +160,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -187,6 +183,7 @@
           "zh": "这栋房子很小。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -209,23 +206,20 @@
     {
       "id": "wl-0004",
       "lemma": "Wasser",
-      "partOfSpeech": "noun",
       "meaningsZh": ["水"],
       "cefr": "A1",
       "themeId": "food",
-      "contentVersion": "0.1.2",
+      "contentVersion": "0.1.3",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0004-language",
+        "publicationApprovalId": "owner-078-wl-0004-publication"
       },
       "sources": [
         {
@@ -233,8 +227,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -255,6 +250,7 @@
           "zh": "我今天喝水。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -265,8 +261,8 @@
           "value": "neuter"
         },
         "plural": {
-          "state": "pending-verification",
-          "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          "state": "not-applicable",
+          "reason": "本A1条目仅收日常义，普通复数测验不适用；特殊用法保留内部审核记录，不宣称整词绝无复数。"
         },
         "pluralDisplayNote": "日常表示『水』时通常不用复数",
         "formNote": {
@@ -278,7 +274,6 @@
     {
       "id": "wl-0005",
       "lemma": "lernen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["学习"],
       "cefr": "A1",
       "themeId": "life",
@@ -289,12 +284,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0005-language",
+        "publicationApprovalId": "owner-078-wl-0005-publication"
       },
       "sources": [
         {
@@ -302,8 +295,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -324,6 +318,7 @@
           "zh": "我们一起学德语。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "lernen",
         "present": {
@@ -346,7 +341,6 @@
     {
       "id": "wl-0006",
       "lemma": "gehen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["去；走"],
       "cefr": "A1",
       "themeId": "city",
@@ -357,12 +351,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0006-language",
+        "publicationApprovalId": "owner-078-wl-0006-publication"
       },
       "sources": [
         {
@@ -370,8 +362,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -392,6 +385,7 @@
           "zh": "我今天去学校。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "gehen",
         "present": {
@@ -414,7 +408,6 @@
     {
       "id": "wl-0007",
       "lemma": "gut",
-      "partOfSpeech": "adjective",
       "meaningsZh": ["好的；不错的"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -425,12 +418,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0007-language",
+        "publicationApprovalId": "owner-078-wl-0007-publication"
       },
       "sources": [
         {
@@ -438,8 +429,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -460,6 +452,7 @@
           "zh": "这个游戏不错。"
         }
       ],
+      "partOfSpeech": "adjective",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -470,7 +463,6 @@
     {
       "id": "wl-0008",
       "lemma": "klein",
-      "partOfSpeech": "adjective",
       "meaningsZh": ["小的"],
       "cefr": "A1",
       "themeId": "home",
@@ -481,12 +473,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0008-language",
+        "publicationApprovalId": "owner-078-wl-0008-publication"
       },
       "sources": [
         {
@@ -494,8 +484,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -516,6 +507,7 @@
           "zh": "我的房间很小。"
         }
       ],
+      "partOfSpeech": "adjective",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -526,7 +518,6 @@
     {
       "id": "wl-0009",
       "lemma": "mit",
-      "partOfSpeech": "preposition",
       "meaningsZh": ["和……一起；用；乘坐"],
       "cefr": "A1",
       "themeId": "city",
@@ -537,12 +528,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0009-language",
+        "publicationApprovalId": "owner-078-wl-0009-publication"
       },
       "sources": [
         {
@@ -550,8 +539,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -572,6 +562,7 @@
           "zh": "我乘公交车。"
         }
       ],
+      "partOfSpeech": "preposition",
       "grammar": {
         "governs": {
           "state": "provided",
@@ -586,7 +577,6 @@
     {
       "id": "wl-0010",
       "lemma": "in",
-      "partOfSpeech": "preposition",
       "meaningsZh": ["在……里面；到……里面"],
       "cefr": "A1",
       "themeId": "city",
@@ -597,12 +587,10 @@
         "createdAt": "2026-10-18T14:27:13.957Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1等级与词义/例句范围需人工语言审核",
-          "中文释义、例句翻译与语法说明需人工核对",
-          "发布授权与来源使用边界需项目负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0010-language",
+        "publicationApprovalId": "owner-078-wl-0010-publication"
       },
       "sources": [
         {
@@ -610,8 +598,9 @@
           "title": "Codex 阶段02单独编写的候选释义、例句与说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -636,6 +625,7 @@
           "zh": "我把书放进包里。"
         }
       ],
+      "partOfSpeech": "preposition",
       "grammar": {
         "governs": {
           "state": "provided",
@@ -650,7 +640,6 @@
     {
       "id": "wl-0011",
       "lemma": "Name",
-      "partOfSpeech": "noun",
       "meaningsZh": ["名字"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -661,12 +650,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0011-language",
+        "publicationApprovalId": "owner-078-wl-0011-publication"
       },
       "sources": [
         {
@@ -674,8 +661,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -685,6 +673,7 @@
           "zh": "我的名字是林。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -707,7 +696,6 @@
     {
       "id": "wl-0012",
       "lemma": "heißen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["名叫"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -718,12 +706,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0012-language",
+        "publicationApprovalId": "owner-078-wl-0012-publication"
       },
       "sources": [
         {
@@ -731,8 +717,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -742,6 +729,7 @@
           "zh": "我叫梅。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "heißen",
         "present": {
@@ -764,7 +752,6 @@
     {
       "id": "wl-0013",
       "lemma": "kommen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["来"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -775,12 +762,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0013-language",
+        "publicationApprovalId": "owner-078-wl-0013-publication"
       },
       "sources": [
         {
@@ -788,8 +773,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -799,6 +785,7 @@
           "zh": "我来自中国。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "kommen",
         "present": {
@@ -821,7 +808,6 @@
     {
       "id": "wl-0014",
       "lemma": "wohnen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["居住"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -832,12 +818,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0014-language",
+        "publicationApprovalId": "owner-078-wl-0014-publication"
       },
       "sources": [
         {
@@ -845,8 +829,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -856,6 +841,7 @@
           "zh": "我们住在柏林。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "wohnen",
         "present": {
@@ -878,7 +864,6 @@
     {
       "id": "wl-0015",
       "lemma": "sprechen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["说（某种语言）"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -889,12 +874,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0015-language",
+        "publicationApprovalId": "owner-078-wl-0015-publication"
       },
       "sources": [
         {
@@ -902,8 +885,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -913,6 +897,7 @@
           "zh": "我说德语。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "sprechen",
         "present": {
@@ -935,7 +920,6 @@
     {
       "id": "wl-0016",
       "lemma": "sein",
-      "partOfSpeech": "verb",
       "meaningsZh": ["是；处于"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -946,12 +930,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0016-language",
+        "publicationApprovalId": "owner-078-wl-0016-publication"
       },
       "sources": [
         {
@@ -959,8 +941,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -970,6 +953,7 @@
           "zh": "我今天在这里。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "sein",
         "present": {
@@ -992,7 +976,6 @@
     {
       "id": "wl-0017",
       "lemma": "haben",
-      "partOfSpeech": "verb",
       "meaningsZh": ["有"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -1003,12 +986,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0017-language",
+        "publicationApprovalId": "owner-078-wl-0017-publication"
       },
       "sources": [
         {
@@ -1016,8 +997,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1027,6 +1009,7 @@
           "zh": "我有一个问题。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "haben",
         "present": {
@@ -1049,7 +1032,6 @@
     {
       "id": "wl-0018",
       "lemma": "freundlich",
-      "partOfSpeech": "adjective",
       "meaningsZh": ["友好的"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -1060,12 +1042,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0018-language",
+        "publicationApprovalId": "owner-078-wl-0018-publication"
       },
       "sources": [
         {
@@ -1073,8 +1053,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1084,6 +1065,7 @@
           "zh": "这位女士很友好。"
         }
       ],
+      "partOfSpeech": "adjective",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -1094,7 +1076,6 @@
     {
       "id": "wl-0019",
       "lemma": "neu",
-      "partOfSpeech": "adjective",
       "meaningsZh": ["新的"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -1105,12 +1086,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0019-language",
+        "publicationApprovalId": "owner-078-wl-0019-publication"
       },
       "sources": [
         {
@@ -1118,8 +1097,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1129,6 +1109,7 @@
           "zh": "我的手机是新的。"
         }
       ],
+      "partOfSpeech": "adjective",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -1139,7 +1120,6 @@
     {
       "id": "wl-0020",
       "lemma": "aus",
-      "partOfSpeech": "preposition",
       "meaningsZh": ["从……来（来源）"],
       "cefr": "A1",
       "themeId": "greetings",
@@ -1150,12 +1130,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0020-language",
+        "publicationApprovalId": "owner-078-wl-0020-publication"
       },
       "sources": [
         {
@@ -1163,8 +1141,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1174,6 +1153,7 @@
           "zh": "她来自瑞士。"
         }
       ],
+      "partOfSpeech": "preposition",
       "grammar": {
         "governs": {
           "state": "provided",
@@ -1188,7 +1168,6 @@
     {
       "id": "wl-0021",
       "lemma": "Brot",
-      "partOfSpeech": "noun",
       "meaningsZh": ["面包"],
       "cefr": "A1",
       "themeId": "food",
@@ -1199,12 +1178,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0021-language",
+        "publicationApprovalId": "owner-078-wl-0021-publication"
       },
       "sources": [
         {
@@ -1212,8 +1189,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1223,6 +1201,7 @@
           "zh": "我买一条面包。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1245,23 +1224,20 @@
     {
       "id": "wl-0022",
       "lemma": "Milch",
-      "partOfSpeech": "noun",
       "meaningsZh": ["奶；牛奶"],
       "cefr": "A1",
       "themeId": "food",
-      "contentVersion": "0.1.2",
+      "contentVersion": "0.1.3",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0022-language",
+        "publicationApprovalId": "owner-078-wl-0022-publication"
       },
       "sources": [
         {
@@ -1269,8 +1245,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -1302,6 +1279,7 @@
           "zh": "牛奶是凉的。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1312,20 +1290,19 @@
           "value": "feminine"
         },
         "plural": {
-          "state": "pending-verification",
-          "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          "state": "not-applicable",
+          "reason": "本A1条目仅收日常义，普通复数测验不适用；特殊用法保留内部审核记录，不宣称整词绝无复数。"
         },
+        "pluralDisplayNote": "日常表示饮用奶时通常不用复数",
         "formNote": {
           "state": "provided",
           "value": "仅讨论日常饮用奶；特殊复数不作为A1客观题答案。"
-        },
-        "pluralDisplayNote": "日常表示饮用奶时通常不用复数"
+        }
       }
     },
     {
       "id": "wl-0023",
       "lemma": "Kaffee",
-      "partOfSpeech": "noun",
       "meaningsZh": ["咖啡"],
       "cefr": "A1",
       "themeId": "food",
@@ -1336,12 +1313,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0023-language",
+        "publicationApprovalId": "owner-078-wl-0023-publication"
       },
       "sources": [
         {
@@ -1349,8 +1324,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1360,6 +1336,7 @@
           "zh": "我喝一杯咖啡。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1382,7 +1359,6 @@
     {
       "id": "wl-0024",
       "lemma": "Tee",
-      "partOfSpeech": "noun",
       "meaningsZh": ["茶"],
       "cefr": "A1",
       "themeId": "food",
@@ -1393,12 +1369,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0024-language",
+        "publicationApprovalId": "owner-078-wl-0024-publication"
       },
       "sources": [
         {
@@ -1406,8 +1380,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1417,6 +1392,7 @@
           "zh": "我想要一杯茶。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1439,7 +1415,6 @@
     {
       "id": "wl-0025",
       "lemma": "essen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["吃"],
       "cefr": "A1",
       "themeId": "food",
@@ -1450,12 +1425,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0025-language",
+        "publicationApprovalId": "owner-078-wl-0025-publication"
       },
       "sources": [
         {
@@ -1463,8 +1436,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1474,6 +1448,7 @@
           "zh": "我们今天吃米饭。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "essen",
         "present": {
@@ -1496,7 +1471,6 @@
     {
       "id": "wl-0026",
       "lemma": "trinken",
-      "partOfSpeech": "verb",
       "meaningsZh": ["喝"],
       "cefr": "A1",
       "themeId": "food",
@@ -1507,12 +1481,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0026-language",
+        "publicationApprovalId": "owner-078-wl-0026-publication"
       },
       "sources": [
         {
@@ -1520,8 +1492,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1531,6 +1504,7 @@
           "zh": "我喜欢喝水。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "trinken",
         "present": {
@@ -1553,7 +1527,6 @@
     {
       "id": "wl-0027",
       "lemma": "Banane",
-      "partOfSpeech": "noun",
       "meaningsZh": ["香蕉"],
       "cefr": "A1",
       "themeId": "food",
@@ -1564,12 +1537,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0027-language",
+        "publicationApprovalId": "owner-078-wl-0027-publication"
       },
       "sources": [
         {
@@ -1577,8 +1548,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1588,6 +1560,7 @@
           "zh": "香蕉是黄色的。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1610,7 +1583,6 @@
     {
       "id": "wl-0028",
       "lemma": "Ei",
-      "partOfSpeech": "noun",
       "meaningsZh": ["蛋；鸡蛋"],
       "cefr": "A1",
       "themeId": "food",
@@ -1621,12 +1593,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0028-language",
+        "publicationApprovalId": "owner-078-wl-0028-publication"
       },
       "sources": [
         {
@@ -1634,8 +1604,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1645,6 +1616,7 @@
           "zh": "我吃一个鸡蛋。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1667,7 +1639,6 @@
     {
       "id": "wl-0029",
       "lemma": "Mutter",
-      "partOfSpeech": "noun",
       "meaningsZh": ["母亲；妈妈"],
       "cefr": "A1",
       "themeId": "family",
@@ -1678,12 +1649,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0029-language",
+        "publicationApprovalId": "owner-078-wl-0029-publication"
       },
       "sources": [
         {
@@ -1691,8 +1660,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1702,6 +1672,7 @@
           "zh": "我的妈妈喝茶。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1724,7 +1695,6 @@
     {
       "id": "wl-0030",
       "lemma": "Vater",
-      "partOfSpeech": "noun",
       "meaningsZh": ["父亲；爸爸"],
       "cefr": "A1",
       "themeId": "family",
@@ -1735,12 +1705,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0030-language",
+        "publicationApprovalId": "owner-078-wl-0030-publication"
       },
       "sources": [
         {
@@ -1748,8 +1716,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1759,6 +1728,7 @@
           "zh": "我的爸爸今天做饭。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1781,7 +1751,6 @@
     {
       "id": "wl-0031",
       "lemma": "Kind",
-      "partOfSpeech": "noun",
       "meaningsZh": ["孩子"],
       "cefr": "A1",
       "themeId": "family",
@@ -1792,12 +1761,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0031-language",
+        "publicationApprovalId": "owner-078-wl-0031-publication"
       },
       "sources": [
         {
@@ -1805,8 +1772,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1816,6 +1784,7 @@
           "zh": "孩子在这里玩。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1838,7 +1807,6 @@
     {
       "id": "wl-0032",
       "lemma": "Bruder",
-      "partOfSpeech": "noun",
       "meaningsZh": ["兄弟；哥哥或弟弟"],
       "cefr": "A1",
       "themeId": "family",
@@ -1849,12 +1817,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0032-language",
+        "publicationApprovalId": "owner-078-wl-0032-publication"
       },
       "sources": [
         {
@@ -1862,8 +1828,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1873,6 +1840,7 @@
           "zh": "我哥哥（或弟弟）住在波恩。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1895,7 +1863,6 @@
     {
       "id": "wl-0033",
       "lemma": "Schwester",
-      "partOfSpeech": "noun",
       "meaningsZh": ["姐妹；姐姐或妹妹"],
       "cefr": "A1",
       "themeId": "family",
@@ -1906,12 +1873,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0033-language",
+        "publicationApprovalId": "owner-078-wl-0033-publication"
       },
       "sources": [
         {
@@ -1919,8 +1884,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1930,6 +1896,7 @@
           "zh": "我姐姐（或妹妹）正在学德语。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -1952,7 +1919,6 @@
     {
       "id": "wl-0034",
       "lemma": "Freund",
-      "partOfSpeech": "noun",
       "meaningsZh": ["朋友（男性）"],
       "cefr": "A1",
       "themeId": "family",
@@ -1963,12 +1929,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0034-language",
+        "publicationApprovalId": "owner-078-wl-0034-publication"
       },
       "sources": [
         {
@@ -1976,8 +1940,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -1987,6 +1952,7 @@
           "zh": "我的朋友明天来。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2009,7 +1975,6 @@
     {
       "id": "wl-0035",
       "lemma": "Freundin",
-      "partOfSpeech": "noun",
       "meaningsZh": ["朋友（女性）"],
       "cefr": "A1",
       "themeId": "family",
@@ -2020,12 +1985,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0035-language",
+        "publicationApprovalId": "owner-078-wl-0035-publication"
       },
       "sources": [
         {
@@ -2033,8 +1996,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2044,6 +2008,7 @@
           "zh": "我的朋友叫安娜。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2066,7 +2031,6 @@
     {
       "id": "wl-0036",
       "lemma": "Familie",
-      "partOfSpeech": "noun",
       "meaningsZh": ["家庭；家人"],
       "cefr": "A1",
       "themeId": "family",
@@ -2077,12 +2041,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0036-language",
+        "publicationApprovalId": "owner-078-wl-0036-publication"
       },
       "sources": [
         {
@@ -2090,8 +2052,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2101,6 +2064,7 @@
           "zh": "我的家人住在这里。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2123,7 +2087,6 @@
     {
       "id": "wl-0037",
       "lemma": "Mann",
-      "partOfSpeech": "noun",
       "meaningsZh": ["男人；成年男性"],
       "cefr": "A1",
       "themeId": "family",
@@ -2134,12 +2097,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0037-language",
+        "publicationApprovalId": "owner-078-wl-0037-publication"
       },
       "sources": [
         {
@@ -2147,8 +2108,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2158,6 +2120,7 @@
           "zh": "那个男人在读书。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2180,7 +2143,6 @@
     {
       "id": "wl-0038",
       "lemma": "Frau",
-      "partOfSpeech": "noun",
       "meaningsZh": ["女人；女士"],
       "cefr": "A1",
       "themeId": "family",
@@ -2191,12 +2153,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0038-language",
+        "publicationApprovalId": "owner-078-wl-0038-publication"
       },
       "sources": [
         {
@@ -2204,8 +2164,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2215,6 +2176,7 @@
           "zh": "那位女士在喝茶。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2237,7 +2199,6 @@
     {
       "id": "wl-0039",
       "lemma": "Tisch",
-      "partOfSpeech": "noun",
       "meaningsZh": ["桌子"],
       "cefr": "A1",
       "themeId": "home",
@@ -2248,12 +2209,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0039-language",
+        "publicationApprovalId": "owner-078-wl-0039-publication"
       },
       "sources": [
         {
@@ -2261,8 +2220,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2272,6 +2232,7 @@
           "zh": "桌子很小。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2294,7 +2255,6 @@
     {
       "id": "wl-0040",
       "lemma": "Stuhl",
-      "partOfSpeech": "noun",
       "meaningsZh": ["椅子"],
       "cefr": "A1",
       "themeId": "home",
@@ -2305,12 +2265,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0040-language",
+        "publicationApprovalId": "owner-078-wl-0040-publication"
       },
       "sources": [
         {
@@ -2318,8 +2276,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2329,6 +2288,7 @@
           "zh": "椅子在这里。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2351,7 +2311,6 @@
     {
       "id": "wl-0041",
       "lemma": "Zimmer",
-      "partOfSpeech": "noun",
       "meaningsZh": ["房间"],
       "cefr": "A1",
       "themeId": "home",
@@ -2362,12 +2321,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0041-language",
+        "publicationApprovalId": "owner-078-wl-0041-publication"
       },
       "sources": [
         {
@@ -2375,8 +2332,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2386,6 +2344,7 @@
           "zh": "我的房间很明亮。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2408,7 +2367,6 @@
     {
       "id": "wl-0042",
       "lemma": "Tür",
-      "partOfSpeech": "noun",
       "meaningsZh": ["门"],
       "cefr": "A1",
       "themeId": "home",
@@ -2419,12 +2377,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0042-language",
+        "publicationApprovalId": "owner-078-wl-0042-publication"
       },
       "sources": [
         {
@@ -2432,8 +2388,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2443,6 +2400,7 @@
           "zh": "门开着。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2465,7 +2423,6 @@
     {
       "id": "wl-0043",
       "lemma": "Fenster",
-      "partOfSpeech": "noun",
       "meaningsZh": ["窗户"],
       "cefr": "A1",
       "themeId": "home",
@@ -2476,12 +2433,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0043-language",
+        "publicationApprovalId": "owner-078-wl-0043-publication"
       },
       "sources": [
         {
@@ -2489,8 +2444,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2500,6 +2456,7 @@
           "zh": "窗户很大。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2522,7 +2479,6 @@
     {
       "id": "wl-0044",
       "lemma": "Bett",
-      "partOfSpeech": "noun",
       "meaningsZh": ["床"],
       "cefr": "A1",
       "themeId": "home",
@@ -2533,12 +2489,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0044-language",
+        "publicationApprovalId": "owner-078-wl-0044-publication"
       },
       "sources": [
         {
@@ -2546,8 +2500,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2557,6 +2512,7 @@
           "zh": "我的床是新的。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2579,7 +2535,6 @@
     {
       "id": "wl-0045",
       "lemma": "Lampe",
-      "partOfSpeech": "noun",
       "meaningsZh": ["灯"],
       "cefr": "A1",
       "themeId": "home",
@@ -2590,12 +2545,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0045-language",
+        "publicationApprovalId": "owner-078-wl-0045-publication"
       },
       "sources": [
         {
@@ -2603,8 +2556,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2614,6 +2568,7 @@
           "zh": "灯是白色的。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2636,7 +2591,6 @@
     {
       "id": "wl-0046",
       "lemma": "Küche",
-      "partOfSpeech": "noun",
       "meaningsZh": ["厨房"],
       "cefr": "A1",
       "themeId": "home",
@@ -2647,12 +2601,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0046-language",
+        "publicationApprovalId": "owner-078-wl-0046-publication"
       },
       "sources": [
         {
@@ -2660,8 +2612,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2671,6 +2624,7 @@
           "zh": "厨房很小。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2693,7 +2647,6 @@
     {
       "id": "wl-0047",
       "lemma": "Bahnhof",
-      "partOfSpeech": "noun",
       "meaningsZh": ["火车站"],
       "cefr": "A1",
       "themeId": "city",
@@ -2704,12 +2657,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0047-language",
+        "publicationApprovalId": "owner-078-wl-0047-publication"
       },
       "sources": [
         {
@@ -2717,8 +2668,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2728,6 +2680,7 @@
           "zh": "火车站在这里。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2750,7 +2703,6 @@
     {
       "id": "wl-0048",
       "lemma": "Bus",
-      "partOfSpeech": "noun",
       "meaningsZh": ["公共汽车"],
       "cefr": "A1",
       "themeId": "city",
@@ -2761,12 +2713,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0048-language",
+        "publicationApprovalId": "owner-078-wl-0048-publication"
       },
       "sources": [
         {
@@ -2774,8 +2724,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2785,6 +2736,7 @@
           "zh": "公交车现在来了。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2807,7 +2759,6 @@
     {
       "id": "wl-0049",
       "lemma": "Zug",
-      "partOfSpeech": "noun",
       "meaningsZh": ["火车"],
       "cefr": "A1",
       "themeId": "city",
@@ -2818,12 +2769,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0049-language",
+        "publicationApprovalId": "owner-078-wl-0049-publication"
       },
       "sources": [
         {
@@ -2831,8 +2780,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2842,6 +2792,7 @@
           "zh": "火车明天来。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2864,7 +2815,6 @@
     {
       "id": "wl-0050",
       "lemma": "Straße",
-      "partOfSpeech": "noun",
       "meaningsZh": ["街道"],
       "cefr": "A1",
       "themeId": "city",
@@ -2875,12 +2825,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0050-language",
+        "publicationApprovalId": "owner-078-wl-0050-publication"
       },
       "sources": [
         {
@@ -2888,8 +2836,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2899,6 +2848,7 @@
           "zh": "这条街很长。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2921,7 +2871,6 @@
     {
       "id": "wl-0051",
       "lemma": "Auto",
-      "partOfSpeech": "noun",
       "meaningsZh": ["汽车"],
       "cefr": "A1",
       "themeId": "city",
@@ -2932,12 +2881,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0051-language",
+        "publicationApprovalId": "owner-078-wl-0051-publication"
       },
       "sources": [
         {
@@ -2945,8 +2892,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -2956,6 +2904,7 @@
           "zh": "我的汽车是蓝色的。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -2978,7 +2927,6 @@
     {
       "id": "wl-0052",
       "lemma": "links",
-      "partOfSpeech": "adverb",
       "meaningsZh": ["在左边；向左"],
       "cefr": "A1",
       "themeId": "city",
@@ -2989,12 +2937,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0052-language",
+        "publicationApprovalId": "owner-078-wl-0052-publication"
       },
       "sources": [
         {
@@ -3002,8 +2948,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3013,6 +2960,7 @@
           "zh": "火车站在左边。"
         }
       ],
+      "partOfSpeech": "adverb",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3023,7 +2971,6 @@
     {
       "id": "wl-0053",
       "lemma": "rechts",
-      "partOfSpeech": "adverb",
       "meaningsZh": ["在右边；向右"],
       "cefr": "A1",
       "themeId": "city",
@@ -3034,12 +2981,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0053-language",
+        "publicationApprovalId": "owner-078-wl-0053-publication"
       },
       "sources": [
         {
@@ -3047,8 +2992,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3058,6 +3004,7 @@
           "zh": "学校在右边。"
         }
       ],
+      "partOfSpeech": "adverb",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3068,7 +3015,6 @@
     {
       "id": "wl-0054",
       "lemma": "Tag",
-      "partOfSpeech": "noun",
       "meaningsZh": ["天；日"],
       "cefr": "A1",
       "themeId": "time",
@@ -3079,12 +3025,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0054-language",
+        "publicationApprovalId": "owner-078-wl-0054-publication"
       },
       "sources": [
         {
@@ -3092,8 +3036,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3103,6 +3048,7 @@
           "zh": "今天是个好日子。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -3125,7 +3071,6 @@
     {
       "id": "wl-0055",
       "lemma": "Woche",
-      "partOfSpeech": "noun",
       "meaningsZh": ["星期；周"],
       "cefr": "A1",
       "themeId": "time",
@@ -3136,12 +3081,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0055-language",
+        "publicationApprovalId": "owner-078-wl-0055-publication"
       },
       "sources": [
         {
@@ -3149,8 +3092,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3160,6 +3104,7 @@
           "zh": "一个星期有七天。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -3182,7 +3127,6 @@
     {
       "id": "wl-0056",
       "lemma": "Monat",
-      "partOfSpeech": "noun",
       "meaningsZh": ["月（时间单位）"],
       "cefr": "A1",
       "themeId": "time",
@@ -3193,12 +3137,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0056-language",
+        "publicationApprovalId": "owner-078-wl-0056-publication"
       },
       "sources": [
         {
@@ -3206,8 +3148,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3217,6 +3160,7 @@
           "zh": "一年有十二个月。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -3239,7 +3183,6 @@
     {
       "id": "wl-0057",
       "lemma": "Jahr",
-      "partOfSpeech": "noun",
       "meaningsZh": ["年"],
       "cefr": "A1",
       "themeId": "time",
@@ -3250,12 +3193,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0057-language",
+        "publicationApprovalId": "owner-078-wl-0057-publication"
       },
       "sources": [
         {
@@ -3263,8 +3204,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3274,6 +3216,7 @@
           "zh": "一年有十二个月。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -3296,7 +3239,6 @@
     {
       "id": "wl-0058",
       "lemma": "Uhr",
-      "partOfSpeech": "noun",
       "meaningsZh": ["钟；表"],
       "cefr": "A1",
       "themeId": "time",
@@ -3307,12 +3249,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0058-language",
+        "publicationApprovalId": "owner-078-wl-0058-publication"
       },
       "sources": [
         {
@@ -3320,8 +3260,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3331,6 +3272,7 @@
           "zh": "我的表是新的。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -3353,7 +3295,6 @@
     {
       "id": "wl-0059",
       "lemma": "heute",
-      "partOfSpeech": "adverb",
       "meaningsZh": ["今天"],
       "cefr": "A1",
       "themeId": "time",
@@ -3364,12 +3305,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0059-language",
+        "publicationApprovalId": "owner-078-wl-0059-publication"
       },
       "sources": [
         {
@@ -3377,8 +3316,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3388,6 +3328,7 @@
           "zh": "我今天学德语。"
         }
       ],
+      "partOfSpeech": "adverb",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3398,7 +3339,6 @@
     {
       "id": "wl-0060",
       "lemma": "morgen",
-      "partOfSpeech": "adverb",
       "meaningsZh": ["明天"],
       "cefr": "A1",
       "themeId": "time",
@@ -3409,12 +3349,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0060-language",
+        "publicationApprovalId": "owner-078-wl-0060-publication"
       },
       "sources": [
         {
@@ -3422,8 +3360,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3433,6 +3372,7 @@
           "zh": "我哥哥（或弟弟）明天来。"
         }
       ],
+      "partOfSpeech": "adverb",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3443,7 +3383,6 @@
     {
       "id": "wl-0061",
       "lemma": "jetzt",
-      "partOfSpeech": "adverb",
       "meaningsZh": ["现在"],
       "cefr": "A1",
       "themeId": "time",
@@ -3454,12 +3393,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0061-language",
+        "publicationApprovalId": "owner-078-wl-0061-publication"
       },
       "sources": [
         {
@@ -3467,8 +3404,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3478,6 +3416,7 @@
           "zh": "我现在学习。"
         }
       ],
+      "partOfSpeech": "adverb",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3488,7 +3427,6 @@
     {
       "id": "wl-0062",
       "lemma": "früh",
-      "partOfSpeech": "adjective",
       "meaningsZh": ["早；较早地"],
       "cefr": "A1",
       "themeId": "time",
@@ -3499,12 +3437,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0062-language",
+        "publicationApprovalId": "owner-078-wl-0062-publication"
       },
       "sources": [
         {
@@ -3512,8 +3448,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3523,6 +3460,7 @@
           "zh": "我很早来。"
         }
       ],
+      "partOfSpeech": "adjective",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3534,7 +3472,6 @@
     {
       "id": "wl-0063",
       "lemma": "spät",
-      "partOfSpeech": "adjective",
       "meaningsZh": ["晚；较晚地"],
       "cefr": "A1",
       "themeId": "time",
@@ -3545,12 +3482,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0063-language",
+        "publicationApprovalId": "owner-078-wl-0063-publication"
       },
       "sources": [
         {
@@ -3558,8 +3493,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3569,6 +3505,7 @@
           "zh": "公交车来得晚。"
         }
       ],
+      "partOfSpeech": "adjective",
       "grammar": {
         "usage": {
           "state": "provided",
@@ -3580,7 +3517,6 @@
     {
       "id": "wl-0064",
       "lemma": "arbeiten",
-      "partOfSpeech": "verb",
       "meaningsZh": ["工作"],
       "cefr": "A1",
       "themeId": "life",
@@ -3591,12 +3527,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0064-language",
+        "publicationApprovalId": "owner-078-wl-0064-publication"
       },
       "sources": [
         {
@@ -3604,8 +3538,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3615,6 +3550,7 @@
           "zh": "我今天工作。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "arbeiten",
         "present": {
@@ -3637,7 +3573,6 @@
     {
       "id": "wl-0065",
       "lemma": "machen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["做"],
       "cefr": "A1",
       "themeId": "life",
@@ -3648,12 +3583,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0065-language",
+        "publicationApprovalId": "owner-078-wl-0065-publication"
       },
       "sources": [
         {
@@ -3661,8 +3594,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3672,6 +3606,7 @@
           "zh": "我做家庭作业。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "machen",
         "present": {
@@ -3694,7 +3629,6 @@
     {
       "id": "wl-0066",
       "lemma": "kaufen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["买"],
       "cefr": "A1",
       "themeId": "life",
@@ -3705,12 +3639,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0066-language",
+        "publicationApprovalId": "owner-078-wl-0066-publication"
       },
       "sources": [
         {
@@ -3718,8 +3650,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3729,6 +3662,7 @@
           "zh": "我们买一本书。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "kaufen",
         "present": {
@@ -3751,7 +3685,6 @@
     {
       "id": "wl-0067",
       "lemma": "brauchen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["需要"],
       "cefr": "A1",
       "themeId": "life",
@@ -3762,12 +3695,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0067-language",
+        "publicationApprovalId": "owner-078-wl-0067-publication"
       },
       "sources": [
         {
@@ -3775,8 +3706,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3786,6 +3718,7 @@
           "zh": "我需要一支笔。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "brauchen",
         "present": {
@@ -3808,7 +3741,6 @@
     {
       "id": "wl-0068",
       "lemma": "schreiben",
-      "partOfSpeech": "verb",
       "meaningsZh": ["写"],
       "cefr": "A1",
       "themeId": "life",
@@ -3819,12 +3751,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0068-language",
+        "publicationApprovalId": "owner-078-wl-0068-publication"
       },
       "sources": [
         {
@@ -3832,8 +3762,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3843,6 +3774,7 @@
           "zh": "她写一封电子邮件。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "schreiben",
         "present": {
@@ -3865,7 +3797,6 @@
     {
       "id": "wl-0069",
       "lemma": "lesen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["读；阅读"],
       "cefr": "A1",
       "themeId": "life",
@@ -3876,12 +3807,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0069-language",
+        "publicationApprovalId": "owner-078-wl-0069-publication"
       },
       "sources": [
         {
@@ -3889,8 +3818,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3900,6 +3830,7 @@
           "zh": "我读一本书。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "lesen",
         "present": {
@@ -3922,7 +3853,6 @@
     {
       "id": "wl-0070",
       "lemma": "fragen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["问；询问"],
       "cefr": "A1",
       "themeId": "life",
@@ -3933,12 +3863,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0070-language",
+        "publicationApprovalId": "owner-078-wl-0070-publication"
       },
       "sources": [
         {
@@ -3946,8 +3874,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -3957,6 +3886,7 @@
           "zh": "我问那位男老师。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "fragen",
         "present": {
@@ -3979,7 +3909,6 @@
     {
       "id": "wl-0071",
       "lemma": "antworten",
-      "partOfSpeech": "verb",
       "meaningsZh": ["回答"],
       "cefr": "A1",
       "themeId": "life",
@@ -3990,12 +3919,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0071-language",
+        "publicationApprovalId": "owner-078-wl-0071-publication"
       },
       "sources": [
         {
@@ -4003,8 +3930,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4014,6 +3942,7 @@
           "zh": "我回答那位男老师。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "antworten",
         "present": {
@@ -4036,7 +3965,6 @@
     {
       "id": "wl-0072",
       "lemma": "spielen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["玩；进行（游戏或运动）"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4047,12 +3975,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0072-language",
+        "publicationApprovalId": "owner-078-wl-0072-publication"
       },
       "sources": [
         {
@@ -4060,8 +3986,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4071,6 +3998,7 @@
           "zh": "我们踢足球。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "spielen",
         "present": {
@@ -4093,7 +4021,6 @@
     {
       "id": "wl-0073",
       "lemma": "hören",
-      "partOfSpeech": "verb",
       "meaningsZh": ["听"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4104,12 +4031,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0073-language",
+        "publicationApprovalId": "owner-078-wl-0073-publication"
       },
       "sources": [
         {
@@ -4117,8 +4042,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -4150,6 +4076,7 @@
           "zh": "我听音乐。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "hören",
         "present": {
@@ -4172,7 +4099,6 @@
     {
       "id": "wl-0074",
       "lemma": "sehen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["看见；看"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4183,12 +4109,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0074-language",
+        "publicationApprovalId": "owner-078-wl-0074-publication"
       },
       "sources": [
         {
@@ -4196,8 +4120,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4207,6 +4132,7 @@
           "zh": "我们看一部电影。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "sehen",
         "present": {
@@ -4229,7 +4155,6 @@
     {
       "id": "wl-0075",
       "lemma": "schwimmen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["游泳"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4240,12 +4165,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0075-language",
+        "publicationApprovalId": "owner-078-wl-0075-publication"
       },
       "sources": [
         {
@@ -4253,8 +4176,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4264,6 +4188,7 @@
           "zh": "我喜欢游泳。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "schwimmen",
         "present": {
@@ -4286,7 +4211,6 @@
     {
       "id": "wl-0076",
       "lemma": "kochen",
-      "partOfSpeech": "verb",
       "meaningsZh": ["做饭；烹饪"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4297,12 +4221,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0076-language",
+        "publicationApprovalId": "owner-078-wl-0076-publication"
       },
       "sources": [
         {
@@ -4310,8 +4232,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4321,6 +4244,7 @@
           "zh": "我的爸爸喜欢做饭。"
         }
       ],
+      "partOfSpeech": "verb",
       "grammar": {
         "infinitive": "kochen",
         "present": {
@@ -4343,23 +4267,20 @@
     {
       "id": "wl-0077",
       "lemma": "Musik",
-      "partOfSpeech": "noun",
       "meaningsZh": ["音乐"],
       "cefr": "A1",
       "themeId": "hobbies",
-      "contentVersion": "0.1.2",
+      "contentVersion": "0.1.3",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0077-language",
+        "publicationApprovalId": "owner-078-wl-0077-publication"
       },
       "sources": [
         {
@@ -4367,8 +4288,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -4400,6 +4322,7 @@
           "zh": "音乐很好听。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -4410,36 +4333,33 @@
           "value": "feminine"
         },
         "plural": {
-          "state": "pending-verification",
-          "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          "state": "not-applicable",
+          "reason": "本A1条目仅收日常义，普通复数测验不适用；特殊用法保留内部审核记录，不宣称整词绝无复数。"
         },
+        "pluralDisplayNote": "泛指音乐内容时通常不用复数",
         "formNote": {
           "state": "provided",
           "value": "本候选只讨论一般音乐，不将特殊复数当作常用形式。"
-        },
-        "pluralDisplayNote": "泛指音乐内容时通常不用复数"
+        }
       }
     },
     {
       "id": "wl-0078",
       "lemma": "Sport",
-      "partOfSpeech": "noun",
       "meaningsZh": ["体育运动"],
       "cefr": "A1",
       "themeId": "hobbies",
-      "contentVersion": "0.1.2",
+      "contentVersion": "0.1.3",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0078-language",
+        "publicationApprovalId": "owner-078-wl-0078-publication"
       },
       "sources": [
         {
@@ -4447,8 +4367,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         },
         {
@@ -4480,6 +4401,7 @@
           "zh": "我喜欢运动。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -4490,20 +4412,19 @@
           "value": "masculine"
         },
         "plural": {
-          "state": "pending-verification",
-          "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+          "state": "not-applicable",
+          "reason": "本A1条目仅收日常义，普通复数测验不适用；特殊用法保留内部审核记录，不宣称整词绝无复数。"
         },
+        "pluralDisplayNote": "表示体育活动时通常不用复数",
         "formNote": {
           "state": "provided",
           "value": "做运动用Sport machen；本例不用冠词。"
-        },
-        "pluralDisplayNote": "表示体育活动时通常不用复数"
+        }
       }
     },
     {
       "id": "wl-0079",
       "lemma": "Film",
-      "partOfSpeech": "noun",
       "meaningsZh": ["电影"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4514,12 +4435,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0079-language",
+        "publicationApprovalId": "owner-078-wl-0079-publication"
       },
       "sources": [
         {
@@ -4527,8 +4446,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4538,6 +4458,7 @@
           "zh": "这部电影很好。"
         }
       ],
+      "partOfSpeech": "noun",
       "grammar": {
         "article": {
           "state": "provided",
@@ -4560,7 +4481,6 @@
     {
       "id": "wl-0080",
       "lemma": "gern",
-      "partOfSpeech": "adverb",
       "meaningsZh": ["喜欢（做某事）", "乐意地"],
       "cefr": "A1",
       "themeId": "hobbies",
@@ -4571,12 +4491,10 @@
         "createdAt": "2026-10-20T05:24:14.230Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "A1目标义项、中文释义及例句译文需人工语言核验",
-          "冠词/词形/变位/支配格及简短语法需按词性人工核对",
-          "AI辅助独立起草，不等于独立语言审核或无版权风险；发布使用权待负责人确认"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-078-wl-0080-language",
+        "publicationApprovalId": "owner-078-wl-0080-publication"
       },
       "sources": [
         {
@@ -4584,8 +4502,9 @@
           "title": "Codex阶段05独立起草的释义、例句、译文及基础说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "没有复制第三方词典释义或例句；独立制作方式、相似性及项目发布使用权仍待人工确认。"
+            "status": "permission-recorded",
+            "note": "负责人本次确认项目释义、德语例句、中文译文、语法说明均为原创或AI辅助编写，未直接复制第三方受保护表达，并批准Wortly V1.0全部80词正式使用；不代表取得词典转载许可或第三方专家背书。",
+            "evidenceRef": "docs/content-review/approvals/phase078-owner-decision.md"
           }
         }
       ],
@@ -4595,6 +4514,7 @@
           "zh": "我喜欢踢足球。"
         }
       ],
+      "partOfSpeech": "adverb",
       "grammar": {
         "usage": {
           "state": "provided",

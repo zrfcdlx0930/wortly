@@ -1017,13 +1017,23 @@
         "docs/phase078/",
         "docs/competition/",
         "README.md",
-        "PRODUCT.md"
+        "PRODUCT.md",
+        "src/domain/learning/engine.test.ts",
+        "src/pages/CompetitionPage.tsx",
+        "public/test-guide.txt",
+        "src/components/PwaNotice.tsx"
       ],
       "prompts": [
         "docs/competition/prompt-history/phase078/original-prompt.txt"
       ],
       "reportRefs": [
-        "docs/competition/test-results/2026-10-26T01-13-25-572Z-unit.json"
+        "docs/competition/test-results/2026-10-26T01-13-25-572Z-unit.json",
+        "docs/competition/test-results/2026-10-26T01-25-47-243Z-unit.json",
+        "docs/competition/test-results/2026-10-26T01-29-28-780Z-typecheck.json",
+        "docs/competition/test-results/2026-10-26T01-32-18-531Z-unit.json",
+        "docs/competition/test-results/2026-10-26T01-37-16-264Z-typecheck.json",
+        "docs/competition/test-results/2026-10-26T01-42-48-860Z-typecheck.json",
+        "docs/competition/test-results/2026-10-26T01-44-08-797Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

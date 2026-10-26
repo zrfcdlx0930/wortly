@@ -29,6 +29,10 @@ function setup() {
     readFileSync('src/content/lexicon/candidates.json', 'utf8'),
   )
   const entry = entrySchema.parse(candidates.entries[0])
+  entry.review = {
+    status: 'draft',
+    pendingChecks: ['纯CLI结构夹具，非实际人审'],
+  }
   const catalog = path.join(folder, 'candidates.json'),
     registry = path.join(folder, 'human-reviews.json'),
     evidence = path.join(folder, 'evidence.md'),
@@ -103,6 +107,10 @@ describe('批量审核CLI与正式学习门槛（临时测试夹具）', () => {
     const second = JSON.parse(
       readFileSync('src/content/lexicon/candidates.json', 'utf8'),
     ).entries[1]
+    second.review = {
+      status: 'draft',
+      pendingChecks: ['第二词缺审批的合成夹具'],
+    }
     data.entries.push(second)
     writeFileSync(f.catalog, JSON.stringify(data))
     expect(f.run('register', '--file', f.batchFile, '--apply').status).toBe(0)

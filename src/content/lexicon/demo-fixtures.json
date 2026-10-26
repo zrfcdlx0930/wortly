@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "0.2.2",
+  "entries": [
+    {
+      "id": "wl-0001",
+      "lemma": "Apfel",
+      "partOfSpeech": "noun",
+      "meaningsZh": ["苹果"],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.1",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / Apfel（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/Apfel",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Der Apfel liegt auf dem Tisch.",
+          "zh": "苹果在桌子上。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "der"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "masculine"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Äpfel"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数候选形式有变音 ä；记忆时将冠词与名词一起看。"
+        }
+      }
+    },
+    {
+      "id": "wl-0002",
+      "lemma": "Buch",
+      "partOfSpeech": "noun",
+      "meaningsZh": ["书"],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / Buch（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/Buch",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Buch ist hier.",
+          "zh": "我的书在这里。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Bücher"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "复数候选形式有变音 ü 和词尾 -er。"
+        }
+      }
+    },
+    {
+      "id": "wl-0003",
+      "lemma": "Haus",
+      "partOfSpeech": "noun",
+      "meaningsZh": ["房子；住宅"],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / Haus（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/Haus",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das Haus ist klein.",
+          "zh": "这栋房子很小。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "provided",
+          "value": "die Häuser"
+        },
+        "formNote": {
+          "state": "provided",
+          "value": "本候选聚焦住宅义，复数有变音及 -er。"
+        }
+      }
+    },
+    {
+      "id": "wl-0004",
+      "lemma": "Wasser",
+      "partOfSpeech": "noun",
+      "meaningsZh": ["水"],
+      "cefr": "A1",
+      "themeId": "food",
+      "contentVersion": "0.1.2",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / Wasser（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/Wasser",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich trinke heute Wasser.",
+          "zh": "我今天喝水。"
+        }
+      ],
+      "grammar": {
+        "article": {
+          "state": "provided",
+          "value": "das"
+        },
+        "gender": {
+          "state": "provided",
+          "value": "neuter"
+        },
+        "plural": {
+          "state": "pending-verification",
+          "reason": "本卡采用日常义，通常不用复数，不设置普通A1复数题；特殊形式仅留内部审核资料，独立语言核验及使用权确认仍未完成。"
+        },
+        "pluralDisplayNote": "日常表示『水』时通常不用复数",
+        "formNote": {
+          "state": "provided",
+          "value": "本候选只讨论日常饮用水。词形信息保留待核实标记。"
+        }
+      }
+    },
+    {
+      "id": "wl-0005",
+      "lemma": "lernen",
+      "partOfSpeech": "verb",
+      "meaningsZh": ["学习"],
+      "cefr": "A1",
+      "themeId": "life",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / lernen（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/lernen",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Wir lernen zusammen Deutsch.",
+          "zh": "我们一起学德语。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "lernen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "lerne",
+            "du": "lernst",
+            "erSieEs": "lernt",
+            "wir": "lernen",
+            "ihr": "lernt",
+            "sieSie": "lernen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "可接学习的内容，例如 Deutsch lernen。这里列基础现在时，不包含完整时态系统。"
+        }
+      }
+    },
+    {
+      "id": "wl-0006",
+      "lemma": "gehen",
+      "partOfSpeech": "verb",
+      "meaningsZh": ["去；走"],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / gehen（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/gehen",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich gehe heute zur Schule.",
+          "zh": "我今天去学校。"
+        }
+      ],
+      "grammar": {
+        "infinitive": "gehen",
+        "present": {
+          "state": "provided",
+          "value": {
+            "ich": "gehe",
+            "du": "gehst",
+            "erSieEs": "geht",
+            "wir": "gehen",
+            "ihr": "geht",
+            "sieSie": "gehen"
+          }
+        },
+        "usage": {
+          "state": "provided",
+          "value": "此处聚焦去某处的日常用法。zur Schule gehen 中 zur 为 zu der 的缩合；其他搭配待后续人工审定。"
+        }
+      }
+    },
+    {
+      "id": "wl-0007",
+      "lemma": "gut",
+      "partOfSpeech": "adjective",
+      "meaningsZh": ["好的；不错的"],
+      "cefr": "A1",
+      "themeId": "hobbies",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / gut（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/gut",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das Spiel ist gut.",
+          "zh": "这个游戏不错。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "此处采用表语用法，放在 ist 后描述事物。不自动扩展形容词词尾变化或比较级。"
+        }
+      }
+    },
+    {
+      "id": "wl-0008",
+      "lemma": "klein",
+      "partOfSpeech": "adjective",
+      "meaningsZh": ["小的"],
+      "cefr": "A1",
+      "themeId": "home",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / klein（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/klein",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Mein Zimmer ist klein.",
+          "zh": "我的房间很小。"
+        }
+      ],
+      "grammar": {
+        "usage": {
+          "state": "provided",
+          "value": "本例为表语形容词。名词前作定语时的词尾变化不在这个候选的基础展示中。"
+        }
+      }
+    },
+    {
+      "id": "wl-0009",
+      "lemma": "mit",
+      "partOfSpeech": "preposition",
+      "meaningsZh": ["和……一起；用；乘坐"],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / mit（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/mit_inklusive_auch_mitsamt",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich fahre mit dem Bus.",
+          "zh": "我乘公交车。"
+        }
+      ],
+      "grammar": {
+        "governs": {
+          "state": "provided",
+          "value": ["dative"]
+        },
+        "usage": {
+          "state": "provided",
+          "value": "本候选聚焦交通工具或陪伴。介词 mit 后的名词短语使用第三格（Dativ）；完整语境和译法待人工确认。"
+        }
+      }
+    },
+    {
+      "id": "wl-0010",
+      "lemma": "in",
+      "partOfSpeech": "preposition",
+      "meaningsZh": ["在……里面；到……里面"],
+      "cefr": "A1",
+      "themeId": "city",
+      "contentVersion": "0.1.0",
+      "origin": {
+        "kind": "ai-generated",
+        "tool": "Codex",
+        "createdAt": "2026-10-18T14:27:13.957Z"
+      },
+      "review": {
+        "status": "draft",
+        "pendingChecks": [
+          "A1等级与词义/例句范围需人工语言审核",
+          "中文释义、例句翻译与语法说明需人工核对",
+          "发布授权与来源使用边界需项目负责人确认"
+        ]
+      },
+      "sources": [
+        {
+          "type": "ai-draft",
+          "title": "Codex 阶段02单独编写的候选释义、例句与说明",
+          "use": "original-draft",
+          "license": {
+            "status": "pending",
+            "note": "这是AI草稿，不是第三方许可证声明；对外发布授权由项目负责人确认。"
+          }
+        },
+        {
+          "type": "dictionary-reference",
+          "title": "Duden / in（本阶段实际访问，仅作参考，不是人工审核）",
+          "url": "https://www.duden.de/rechtschreibung/in_innen",
+          "recordedAt": "2026-10-18T14:27:13.957Z",
+          "use": "reference-only",
+          "license": {
+            "status": "not-assessed",
+            "note": "仅保存参考链接，不复制词典释义、例句或词表；未声明获得转载许可。"
+          }
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das Buch ist in der Tasche.",
+          "zh": "书在包里。"
+        },
+        {
+          "de": "Ich lege das Buch in die Tasche.",
+          "zh": "我把书放进包里。"
+        }
+      ],
+      "grammar": {
+        "governs": {
+          "state": "provided",
+          "value": ["dative", "accusative"]
+        },
+        "usage": {
+          "state": "provided",
+          "value": "空间位置（在哪里）常配第三格；进入某个空间的目标方向（到哪里）常配第四格。不能简单把所有移动动作都等同第四格，其他用法需结合语境。"
+        }
+      }
+    }
+  ]
+}

@@ -21,7 +21,7 @@ describe('07.5用户教学范围反馈不等于正式语言或发布批准', () 
       expect(entry.partOfSpeech).toBe('noun')
       if (entry.partOfSpeech !== 'noun') throw Error('测试要求名词')
       expect(entry.grammar.plural).toMatchObject({
-        state: 'pending-verification',
+        state: 'not-applicable',
       })
       expect(entry.grammar.plural).not.toHaveProperty('candidate')
       expect(entry.grammar.pluralDisplayNote).toContain('通常不用复数')
@@ -86,19 +86,19 @@ describe('07.5用户教学范围反馈不等于正式语言或发布批准', () 
     expect(byLemma('gern').meaningsZh[0]).toBe('喜欢（做某事）')
     expect(JSON.stringify(byLemma('gern').grammar)).toContain('gerne')
   })
-  it('全部80词仍draft，正式集合和真实人工审批仍为空', () => {
+  it('本次真实负责人决定使80词发布，未把07.5旧反馈当本次批准', () => {
     expect(previewEntries).toHaveLength(80)
     expect(
       previewEntries.every(
         (entry) =>
-          entry.review.status === 'draft' &&
-          entry.review.pendingChecks.length > 0,
+          entry.review.status === 'published' &&
+          entry.review.pendingChecks.length === 0,
       ),
     ).toBe(true)
-    expect(publishedLexicon).toEqual([])
+    expect(publishedLexicon).toHaveLength(80)
     expect(
       JSON.parse(readFileSync('src/content/lexicon/human-reviews.json', 'utf8'))
         .records,
-    ).toEqual([])
+    ).toHaveLength(160)
   })
 })

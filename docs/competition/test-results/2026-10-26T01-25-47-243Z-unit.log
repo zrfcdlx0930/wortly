@@ -1,0 +1,41 @@
+
+> wortly@1.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ tests/review-cli.test.ts (12 tests | 1 failed) 17861ms
+   ❯ 批量审核CLI与正式学习门槛（临时测试夹具） (12)
+     × 批量内任意一词缺证据时整批不升级，保留原始词库 665ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/review-cli.test.ts > 批量审核CLI与正式学习门槛（临时测试夹具） > 批量内任意一词缺证据时整批不升级，保留原始词库
+AssertionError: expected 1 to be +0 // Object.is equality
+
+- Expected
++ Received
+
+- 0
++ 1
+
+ ❯ tests/review-cli.test.ts:112:72
+    110|     data.entries.push(second)
+    111|     writeFileSync(f.catalog, JSON.stringify(data))
+    112|     expect(f.run('register', '--file', f.batchFile, '--apply').status)…
+       |                                                                        ^
+    113|     const before = readFileSync(f.catalog, 'utf8'),
+    114|       file = path.join(f.folder, 'ids.json')
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 26 passed (27)
+      Tests  1 failed | 176 passed (177)
+   Start at  09:25:48
+   Duration  28.33s (import 62%, environment 24%, tests 9%, setup 5%, transform 1%)
+
+    Isolate  27 workers spawned · ~3.57s startup each (spawn + environment, per file)
+             at least ~2.86s faster with isolate: false — reuses workers across files instead of one per file
+

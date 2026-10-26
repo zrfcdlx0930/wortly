@@ -31,11 +31,16 @@ export function LibraryPage() {
         description={`8 个日常主题 · ${previewEntries.filter((entry) => entry.review.status !== 'published').length} 个候选 / ${publishedLexicon.length} 个已发布`}
       >
         <Link className="button button-primary" to="/library/all">
-          查看全部候选
+          查看全部词汇
           <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </PageHeading>
-      <ContentPreviewNotice />
+      <ContentPreviewNotice
+        published={
+          publishedLexicon.length === previewEntries.length &&
+          previewEntries.length > 0
+        }
+      />
       <div className="library-grid">
         {themes.map((theme, i) => {
           const counts = countsForTheme(theme.id)
@@ -47,7 +52,11 @@ export function LibraryPage() {
                     <ThemeIcon name={theme.icon} />
                   </span>
                   <span className="muted text-sm">
-                    {counts.candidates ? '待正式确认' : '暂无候选'}
+                    {counts.published === 10
+                      ? '可以开始学习'
+                      : counts.candidates
+                        ? '待正式确认'
+                        : '暂无词条'}
                   </span>
                 </div>
                 <h2>{theme.name}</h2>
@@ -75,8 +84,8 @@ export function LibraryPage() {
       <section className="inline-callout">
         <BookOpen size={26} aria-hidden="true" />
         <div>
-          <h2>逐个核对候选词</h2>
-          <p>浏览全部 {previewEntries.length} 个候选内容，不改变学习记录。</p>
+          <h2>把词汇放进日常</h2>
+          <p>浏览全部 {previewEntries.length} 个词条，不改变学习记录。</p>
         </div>
       </section>
     </div>

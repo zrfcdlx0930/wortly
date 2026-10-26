@@ -10,7 +10,7 @@ export function CompetitionPage() {
       />
       <p className="demo-notice">
         <span className="demo-label">隔离演示</span>
-        80个候选仍为draft，本页不代表语言审核或发布通过。
+        本页使用独立演示夹具，不计入正式学习；正式80词的发布决定不改变演示数据隔离。
       </p>
       <div className="study-links">
         <Link className="button button-primary" to="/learn/demo">

@@ -10,11 +10,19 @@ import {
 import { themes } from '../../domain/themes'
 import { WordCard } from './WordCard'
 
-export function ContentPreviewNotice() {
+export function ContentPreviewNotice({
+  published = false,
+}: {
+  published?: boolean
+}) {
   return (
     <p className="content-preview-notice">
-      <span className="demo-label">内容预览模式</span>
-      未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。
+      <span className="demo-label">
+        {published ? '词库浏览' : '内容预览模式'}
+      </span>
+      {published
+        ? '已发布词条可进入正式学习；仅浏览不会增加学习记录。'
+        : '未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。'}
     </p>
   )
 }
@@ -52,13 +60,13 @@ export function PreviewPage() {
     <div className="content-preview-page">
       <Link className="back-link" to={`/library/${activeTheme?.id ?? 'all'}`}>
         <ArrowLeft size={20} aria-hidden="true" />
-        返回{activeTheme?.name ?? '候选词列表'}
+        返回{activeTheme?.name ?? '词汇列表'}
       </Link>
       <PageHeading
-        title="候选词卡"
-        description={`${activeTheme?.name ?? '全部候选'} · 浏览位置 ${index + 1} / ${words.length}`}
+        title={entry.review.status === 'published' ? '德语词卡' : '候选词卡'}
+        description={`${activeTheme?.name ?? '全部词汇'} · 浏览位置 ${index + 1} / ${words.length}`}
       />
-      <ContentPreviewNotice />
+      <ContentPreviewNotice published={entry.review.status === 'published'} />
       <div className="preview-layout">
         <WordCard key={entry.id} entry={entry} />
         <nav className="preview-controls" aria-label="候选词浏览">

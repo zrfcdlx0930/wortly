@@ -122,6 +122,7 @@ function prepare() {
     .flatMap((dir) => files(dir).map((name) => dir + '/' + name))
     .concat([
       'index.html',
+      'tailwind.css',
       'vite.config.ts',
       'package.json',
       'package-lock.json',
@@ -156,7 +157,12 @@ function prepare() {
     builtAt,
     baseCommit,
     sourceDigest,
-    words: '80draft；未获语言和授权批准',
+    words: JSON.parse(
+      fs.readFileSync('src/content/lexicon/candidates.json', 'utf8'),
+    ).entries.reduce((counts, entry) => {
+      counts[entry.review.status] = (counts[entry.review.status] ?? 0) + 1
+      return counts
+    }, {}),
   }
   fs.writeFileSync(
     path.join(output, 'release-info.json'),

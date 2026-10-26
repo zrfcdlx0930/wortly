@@ -29,7 +29,7 @@ describe('不同词性的分层词卡', () => {
     const user = userEvent.setup()
     render(<WordCard entry={findEntry('wl-0001')!} />)
     const front = within(screen.getByRole('group', { name: '词卡正面' }))
-    expect(front.getByText('draft · 待正式确认')).toBeVisible()
+    expect(front.getByText('published')).toBeVisible()
     expect(front.getByText('der')).toBeVisible()
     expect(screen.getByText('苹果')).not.toBeVisible()
     await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
@@ -68,20 +68,25 @@ describe('不同词性的分层词卡', () => {
     expect(screen.queryByText(/Wässer/)).not.toBeInTheDocument()
     const summary = screen.getByText('复数教学范围与待核说明')
     await user.click(summary)
-    expect(screen.getByText('待核实', { exact: true })).toBeVisible()
-    expect(screen.getByText(/特殊形式仅留内部审核资料/)).toBeVisible()
+    expect(screen.getByText('不适用', { exact: true })).toBeVisible()
+    expect(screen.getByText(/特殊用法保留内部审核记录/)).toBeVisible()
     expect(screen.queryByText(/Wässer/)).not.toBeInTheDocument()
     await user.click(summary)
-    expect(screen.getByText(/特殊形式仅留内部审核资料/)).not.toBeVisible()
+    expect(screen.getByText(/特殊用法保留内部审核记录/)).not.toBeVisible()
   })
   it('没有展示提示的待核字段仍使用原来的安全显示', async () => {
     const user = userEvent.setup()
     const entry = structuredClone(findEntry('wl-0004')!)
     if (entry.partOfSpeech !== 'noun') throw new Error('Wasser应为名词')
     delete entry.grammar.pluralDisplayNote
+    entry.grammar.plural = {
+      state: 'pending-verification',
+      reason: '合成待核字段，仅测试安全显示',
+    }
+    entry.review = { status: 'draft', pendingChecks: ['合成安全夹具'] }
     render(<WordCard entry={entry} />)
     await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
     expect(screen.getByText('待核实', { exact: true })).toBeVisible()
-    expect(screen.getByText(/特殊形式仅留内部审核资料/)).toBeVisible()
+    expect(screen.getByText(/合成待核字段/)).toBeVisible()
   })
 })

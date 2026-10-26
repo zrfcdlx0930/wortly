@@ -87,10 +87,10 @@ test('正式入口为空，目标切换真实持久化，演示目标不影响�
   await expect(goal).toHaveValue('15')
   await page.goto('/#/learn')
   await expect(
-    page.getByRole('heading', { name: '还没有已发布词条' }),
+    page.getByRole('button', { name: '开始本组学习', exact: true }),
   ).toBeVisible()
   await expect(page.getByRole('button', { name: '开始本组学习' })).toHaveCount(
-    0,
+    1,
   )
   await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)
   await page.goto('/#/competition')

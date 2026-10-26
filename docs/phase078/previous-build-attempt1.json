@@ -1,0 +1,18 @@
+{
+  "sourceCommit": "5aabca7",
+  "startedAt": "2026-10-26T01:34:48.330Z",
+  "endedAt": "2026-10-26T01:34:53.931Z",
+  "command": [
+    "node",
+    "node_modules/vite/bin/vite.js",
+    "build",
+    ".competition-local/releases/phase078-previous-source",
+    "--config",
+    ".competition-local/releases/phase078-previous-source/vite.config.ts",
+    "--outDir",
+    "[PROJECT_ROOT]/.competition-local\\releases\\phase078-previous-site"
+  ],
+  "exitCode": 1,
+  "output": "vite v8.3.4 building client environment for production...\ntransforming...\n\nPWA v2.0.0\nmode      generateSW\nprecache  10 entries (0.00 KiB)\nfiles generated\n  ../phase078-previous-site/sw.js\n  ../phase078-previous-site/workbox-9c191d2f.js\n<script src=\"./appearance-init.js\"> in \"/index.html\" can't be bundled without type=\"module\" attribute\n✗ Build failed in 44ms\nwarnings\n  One of the glob patterns doesn't match any files. Please remove or fix the following: {\n  \"globDirectory\": \"[PRIVATE_PATH]\",\n  \"globPattern\": \"**/*.{js,css,html,svg,png,woff2}\",\n  \"globIgnores\": [\n    \"**/node_modules/**/*\",\n    \"sw.js\",\n    \"workbox-*.js\"\n  ]\n}\n\nerror during build:\nBuild failed with 1 error:\n\n[plugin vite-plugin-pwa:build]\nError: Build failed with 1 error:\n\n\u001b[31m[UNRESOLVED_IMPORT] \u001b[0mCould not resolve '../tailwind.css' in .competition-local/releases/phase078-previous-source/src/main.tsx\n   \u001b[38;5;246m╭\u001b[0m\u001b[38;5;246m─\u001b[0m\u001b[38;5;246m[\u001b[0m .competition-local/releases/phase078-previous-source/src/main.tsx:5:8 \u001b[38;5;246m]\u001b[0m\n   \u001b[38;5;246m│\u001b[0m\n \u001b[38;5;246m5 │\u001b[0m \u001b[38;5;249mi\u001b[0m\u001b[38;5;249mm\u001b[0m\u001b[38;5;249mp\u001b[0m\u001b[38;5;249mo\u001b[0m\u001b[38;5;249mr\u001b[0m\u001b[38;5;249mt\u001b[0m\u001b[38;5;249m \u001b[0m\"../tailwind.css\"\u001b[38;5;249m;\u001b[0m\n \u001b[38;5;240m  │\u001b[0m        ────────┬────────  \n \u001b[38;5;240m  │\u001b[0m                ╰────────── Module not found.\n \u001b[38;5;240m  │\u001b[0m \n \u001b[38;5;240m  │\u001b[0m \u001b[38;5;115mHelp\u001b[0m: '.competition-local/releases/phase078-previous-source/src/main.tsx' is imported by the following path:\n \u001b[38;5;240m  │\u001b[0m         - .competition-local/releases/phase078-previous-source/src/main.tsx\n \u001b[38;5;240m  │\u001b[0m         - .competition-local/releases/phase078-previous-source/index.html\n\u001b[38;5;246m───╯\u001b[0m\n    at aggregateBindingErrorsIntoJsError (file:///[PRIVATE_PATH])\n    at plugin (file:///[PRIVATE_PATH])\n    at file:///[PRIVATE_PATH]\n    at plugin.<computed> (file:///[PRIVATE_PATH])\n    at aggregateBindingErrorsIntoJsError (file:///[PRIVATE_PATH])\n    at unwrapBindingResult (file:///[PRIVATE_PATH])\n    at #build (file:///[PRIVATE_PATH])\n    at async buildEnvironment (file:///[PRIVATE_PATH])\n    at async Object.build (file:///[PRIVATE_PATH])\n    at async Object.buildApp (file:///[PRIVATE_PATH])\n    at async CAC.<anonymous> (file:///[PRIVATE_PATH]) {\n  errors: [Getter/Setter]\n}\n",
+  "note": "真实历史标准版源码构建，仅用于本机SW升级测试，未部署。"
+}

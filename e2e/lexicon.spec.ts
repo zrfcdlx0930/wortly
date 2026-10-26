@@ -15,16 +15,16 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
       ['wl-0078', 'Sport', '表示体育活动时通常不用复数'],
     ]) {
       await page.goto('/#/words/' + id)
-      const card = page.getByRole('article', { name: '候选词卡：' + lemma })
+      const card = page.getByRole('article', { name: '词卡：' + lemma })
       await page.getByRole('button', { name: '翻卡查看释义' }).click()
       await expect(
         card
           .getByRole('group', { name: '词卡背面' })
-          .getByText('draft · 待正式确认', { exact: true }),
+          .getByText('published', { exact: true }),
       ).toBeVisible()
       await expect(page.getByText(note, { exact: false })).toBeVisible()
       await page.getByText('复数教学范围与待核说明').click()
-      await expect(page.getByText('待核实', { exact: true })).toBeVisible()
+      await expect(page.getByText('不适用', { exact: true })).toBeVisible()
       await expect(page.locator('.field-candidate')).toHaveCount(0)
       await expect(card).not.toContainText(
         /Wässer|Milche|Milchen|Musiken|Sporte/,
@@ -34,9 +34,9 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
           () => document.documentElement.scrollWidth <= innerWidth,
         ),
       ).toBe(true)
-      await mkdir('docs/phase075-feedback/screenshots', { recursive: true })
+      await mkdir('docs/phase078/screenshots', { recursive: true })
       await page.screenshot({
-        path: `docs/phase075-feedback/screenshots/${width}-${lemma}.png`,
+        path: `docs/phase078/screenshots/${width}-${lemma}.png`,
         fullPage: true,
       })
     }
@@ -56,7 +56,7 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
         ),
       ).toBe(true)
       await page.screenshot({
-        path: `docs/phase075-feedback/screenshots/${width}-${id}.png`,
+        path: `docs/phase078/screenshots/${width}-${id}.png`,
         fullPage: true,
       })
     }
@@ -75,7 +75,7 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
     ).toBeVisible()
     await page.goto('/#/learn')
     await expect(
-      page.getByRole('heading', { name: '还没有已发布词条' }),
+      page.getByRole('button', { name: '开始本组学习', exact: true }),
     ).toBeVisible()
     await page.goto('/#/records')
     await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
@@ -93,12 +93,12 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(page.locator('.entry-list li')).toHaveCount(10)
   await page.getByRole('link', { name: /der Apfel/ }).click()
   await expect(page).toHaveURL(/#\/words\/wl-0001\?theme=food$/)
-  await expect(page.getByText('内容预览模式', { exact: true })).toBeVisible()
+  await expect(page.getByText('词库浏览', { exact: true })).toBeVisible()
   await expect(
     page
-      .getByRole('article', { name: '候选词卡：Apfel' })
+      .getByRole('article', { name: '词卡：Apfel' })
       .getByRole('group', { name: '词卡正面' })
-      .getByText('draft · 待正式确认', { exact: true }),
+      .getByText('published', { exact: true }),
   ).toBeVisible()
   const flip = page.getByRole('button', { name: '翻卡查看释义' })
   await flip.focus()
@@ -122,7 +122,7 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   const pluralDetails = page.getByText('复数教学范围与待核说明')
   await pluralDetails.focus()
   await page.keyboard.press('Space')
-  await expect(page.getByText('待核实', { exact: true })).toBeVisible()
+  await expect(page.getByText('不适用', { exact: true })).toBeVisible()
   await expect(page.locator('.field-candidate')).toHaveCount(0)
   await page.keyboard.press('Space')
   await expect(page.locator('.field-candidate')).not.toBeVisible()

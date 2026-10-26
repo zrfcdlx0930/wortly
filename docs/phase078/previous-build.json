@@ -1,0 +1,18 @@
+{
+  "sourceCommit": "5aabca7",
+  "startedAt": "2026-10-26T01:35:34.477Z",
+  "endedAt": "2026-10-26T01:35:40.769Z",
+  "command": [
+    "node",
+    "node_modules/vite/bin/vite.js",
+    "build",
+    ".competition-local/releases/phase078-previous-source",
+    "--config",
+    ".competition-local/releases/phase078-previous-source/vite.config.ts",
+    "--outDir",
+    "[PROJECT_ROOT]/.competition-local\\releases\\phase078-previous-site"
+  ],
+  "exitCode": 0,
+  "output": "vite v8.3.4 building client environment for production...\ntransforming...\n✓ 4721 modules transformed.\nrendering chunks...\ncomputing gzip size...\n.competition-local/releases/phase078-previous-site/manifest.webmanifest                                       0.48 kB\n.competition-local/releases/phase078-previous-site/index.html                                                 0.87 kB │ gzip:   0.51 kB\n.competition-local/releases/phase078-previous-site/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2   27.90 kB\n.competition-local/releases/phase078-previous-site/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2       31.07 kB\n.competition-local/releases/phase078-previous-site/assets/index-gwqQnCPt.css                                 52.66 kB │ gzip:  11.37 kB\n.competition-local/releases/phase078-previous-site/assets/XCircle.es-DQrSsTTd.js                              2.45 kB │ gzip:   0.79 kB\n.competition-local/releases/phase078-previous-site/assets/StudyPage-DbcuEtPX.js                               3.55 kB │ gzip:   1.56 kB\n.competition-local/releases/phase078-previous-site/assets/workbox-window.prod.es5-Bd17z0YL.js                 5.65 kB │ gzip:   2.20 kB\n.competition-local/releases/phase078-previous-site/assets/ReviewPage-BVsNA5sE.js                              8.67 kB │ gzip:   3.57 kB\n.competition-local/releases/phase078-previous-site/assets/LearningPage-ChiZwzBE.js                           10.07 kB │ gzip:   3.74 kB\n.competition-local/releases/phase078-previous-site/assets/index-CgVIEHY4.js                                 657.94 kB │ gzip: 185.87 kB\n\n✓ built in 1.21s\n\nPWA v2.0.0\nmode      generateSW\nprecache  26 entries (821.83 KiB)\nfiles generated\n  ../phase078-previous-site/sw.js\n  ../phase078-previous-site/workbox-9c191d2f.js\n<script src=\"./appearance-init.js\"> in \"/index.html\" can't be bundled without type=\"module\" attribute\n\n(!) outDir [PROJECT_ROOT]/.competition-local\\releases\\phase078-previous-site is not inside project root and will not be emptied.\nUse --emptyOutDir to override.\n\n[plugin builtin:vite-reporter] \n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\n",
+  "note": "真实历史标准版源码构建，仅用于本机SW升级测试，未部署。"
+}
