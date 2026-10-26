@@ -12,6 +12,24 @@ const reference = z
 export const verificationSchema = z.discriminatedUnion('kind', [
   z
     .object({
+      kind: z.literal('owner-language'),
+      contentSnapshot: text,
+      humanConfirmed: z.boolean(),
+      passed: z.boolean(),
+      reviewerRole: z.literal('project-owner'),
+      independentlyVerifiedByOwner: z.boolean(),
+      thirdPartyExpertReview: z.literal(false),
+      // 负责人只声明已完成核验，不补造完成日期或逐页外部查阅日志。
+      verificationCompletedAt: z.null(),
+      externalVisitLogProvided: z.literal(false),
+      checkedFields: z.array(
+        z.enum(['meaning', 'grammar', 'examples', 'a1-scope']),
+      ),
+      productionNote: text,
+    })
+    .strict(),
+  z
+    .object({
       kind: z.literal('language'),
       contentSnapshot: text,
       humanConfirmed: z.boolean(),
@@ -103,6 +121,21 @@ export function approvalProblems(
   if (proof.contentSnapshot !== entrySnapshot(entry))
     problems.push('语言正文/来源快照不匹配，必须重新审核')
   if (kind === 'language-review') {
+    if (proof.kind === 'owner-language') {
+      if (!proof.passed || !proof.independentlyVerifiedByOwner)
+        problems.push('负责人尚未明确完成独立语言核验或通过')
+      for (const field of [
+        'meaning',
+        'grammar',
+        'examples',
+        'a1-scope',
+      ] as const)
+        if (!proof.checkedFields.includes(field))
+          problems.push(`未核验${field}`)
+      if (unresolvedGrammar(entry.grammar))
+        problems.push('仍有缺失或待核实语法字段，不能声明完整语言审核通过')
+      return problems
+    }
     if (proof.kind !== 'language') return [...problems, '需要语言核验声明']
     if (!proof.passed) problems.push('语言核验未通过')
     if (!proof.independentSourcesConfirmed)

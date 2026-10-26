@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "07.6",
-  "currentStage": "phase076",
+  "currentPhase": "07.8",
+  "currentStage": "phase078",
   "stages": [
     {
       "id": "foundation",
@@ -985,6 +985,45 @@
         "docs/content-review/final-checklist.md",
         "docs/content-review/final-approval-phase076.json",
         "docs/competition/test-results/2026-10-25T15-09-51-399Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "phase078",
+      "phase": "07.8",
+      "title": "80词正式发布与生产更新包",
+      "module": "负责人审批发布与全流程回归",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/domain/lexicon/",
+        "src/content/lexicon/",
+        "src/features/lexicon/",
+        "src/features/learning/catalog.ts",
+        "src/features/learning/LearningPage.test.tsx",
+        "src/features/review/ReviewPage.test.tsx",
+        "src/pages/LibraryPage.tsx",
+        "src/pages/initial-state.test.tsx",
+        "scripts/lexicon-review.mjs",
+        "scripts/prepare-distribution.mjs",
+        "scripts/prepare-release.mjs",
+        "tests/",
+        "e2e/",
+        "package.json",
+        "package-lock.json",
+        "vite.config.ts",
+        "public/_headers",
+        "docs/content-review/",
+        "docs/phase078/",
+        "docs/competition/",
+        "README.md",
+        "PRODUCT.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/phase078/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-26T01-13-25-572Z-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

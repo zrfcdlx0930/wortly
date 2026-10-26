@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：07.6；当前归档任务：phase076。
+当前阶段：07.8；当前归档任务：phase078。
 
-索引覆盖的内容提交：952ea51a3f593cc6d45dabb4a8474756bf5fe5b6。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：5aabca78878e3e3752a40fea9a3d250e61bac616。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -40,6 +40,7 @@
 - **80词语言质量审核与正式发布准备**： [Prompt](prompt-history/phase075/original-prompt.txt) · [工作摘要](prompt-history/phase075/work-summary.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T06-08-12-039Z.md) · [可见消息](prompt-history/phase075/visible-messages-2026-10-24T17-26-58-559Z.md) · 待手动导出
 - **用户教学范围确认与必要文本修订**： [Prompt](prompt-history/phase075-feedback/original-prompt.txt) · [工作摘要](prompt-history/phase075-feedback/work-summary.md) · [可见消息](prompt-history/phase075-feedback/visible-messages-2026-10-25T14-33-24-335Z.md) · 待手动导出
 - **词库最终审核准备**： [Prompt](prompt-history/phase076/original-prompt.txt) · [工作摘要](prompt-history/phase076/work-summary.md) · [可见消息](prompt-history/phase076/visible-messages-2026-10-25T15-05-45-027Z.md) · 待手动导出
+- **80词正式发布与生产更新包**： [Prompt](prompt-history/phase078/original-prompt.txt) · [工作摘要](prompt-history/phase078/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -303,6 +304,7 @@
 - [format](test-results/2026-10-25T14-45-28-068Z-format.json)：退出码 0，2026-10-25T14:45:28.068Z，25065ms；[原始输出](test-results/2026-10-25T14-45-28-068Z-format.log)
 - [lexicon](test-results/2026-10-25T15-03-14-866Z-lexicon.json)：退出码 0，2026-10-25T15:03:14.866Z，1243ms；[原始输出](test-results/2026-10-25T15-03-14-866Z-lexicon.log)
 - [format](test-results/2026-10-25T15-09-51-399Z-format.json)：退出码 0，2026-10-25T15:09:51.399Z，25810ms；[原始输出](test-results/2026-10-25T15-09-51-399Z-format.log)
+- [unit](test-results/2026-10-26T01-13-25-572Z-unit.json)：退出码 0，2026-10-26T01:13:25.572Z，33893ms；[原始输出](test-results/2026-10-26T01-13-25-572Z-unit.log)
 
 ## 快速入口
 

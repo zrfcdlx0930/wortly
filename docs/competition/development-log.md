@@ -184,7 +184,15 @@
 - [实际工作摘要](prompt-history/phase076/work-summary.md)
 - [原始 Prompt](prompt-history/phase076/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：952ea51。
+- 已关联提交：952ea51、5aabca7。
+
+## phase078 · 80词正式发布与生产更新包
+
+- 阶段：07.8；模块：负责人审批发布与全流程回归。
+- [实际工作摘要](prompt-history/phase078/work-summary.md)
+- [原始 Prompt](prompt-history/phase078/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -547,3 +555,5 @@
 - 2026-10-25T15:05:45.035Z · visible_messages_captured · phase076
 - 2026-10-25T15:10:17.220Z · test_recorded · phase076
 - 2026-10-25T15:14:13.711Z · git_commit · phase076 · 952ea51a3f593cc6d45dabb4a8474756bf5fe5b6
+- 2026-10-26T01:09:58.252Z · stage_started · phase078
+- 2026-10-26T01:13:59.472Z · test_recorded · phase078
