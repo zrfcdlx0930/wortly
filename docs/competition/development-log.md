@@ -192,7 +192,7 @@
 - [实际工作摘要](prompt-history/phase078/work-summary.md)
 - [原始 Prompt](prompt-history/phase078/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9447c6b。
+- 已关联提交：9447c6b、4aa1f4a。
 
 ## 本地归档事件
 
@@ -564,3 +564,12 @@
 - 2026-10-26T01:37:26.529Z · test_recorded · phase078
 - 2026-10-26T01:42:58.469Z · test_recorded · phase078
 - 2026-10-26T01:44:18.889Z · test_recorded · phase078
+- 2026-10-26T01:51:02.155Z · git_commit · phase078 · 4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad
+- 2026-10-26T01:51:56.306Z · test_recorded · phase078
+- 2026-10-26T04:18:36.635Z · test_recorded · phase078
+- 2026-10-26T04:24:27.455Z · test_recorded · phase078
+- 2026-10-26T13:15:20.718Z · test_recorded · phase078
+- 2026-10-26T13:18:09.294Z · test_recorded · phase078
+- 2026-10-26T13:23:19.601Z · visible_messages_captured · phase078
+- 2026-10-26T13:25:12.685Z · test_recorded · phase078
+- 2026-10-26T13:26:17.779Z · followup_captured · phase078

@@ -13,7 +13,7 @@ import type {
 const testNow = new Date('2026-10-20T10:00:00Z')
 const candidateData = JSON.parse(
   readFileSync(
-    new URL('../src/content/lexicon/candidates.json', import.meta.url),
+    new URL('../src/content/lexicon/demo-fixtures.json', import.meta.url),
     'utf8',
   ),
 ) as { entries: Array<{ id: string; contentVersion: string }> }

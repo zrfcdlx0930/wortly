@@ -2,7 +2,7 @@
 
 面向中文母语德语初学者的词汇学习 PWA。移动端优先，免费、无需注册、本地优先。
 
-当前版本是 **V1.0 阶段07.6：词库最终审核准备**。80个A1候选、8主题各10词全部仍为draft、真实审批0条；正式学习和复习只接受published。沿用07.5的13词修订及现有外证，本轮只整理最终审批资料：建议发布0、待补证80、已确认必须修改0；不是确认全部无语言问题，亦未批准或发布。[最终审批清单](docs/content-review/final-checklist.md)。[80词集中审核表](docs/content-review/entry-register.md) · [本轮报告](docs/phase076/report.md) · [来源与使用权边界](docs/content-review/phase075-rights-and-method.md)。朋友仍只能通过独立演示体验完整流程；既有[分发说明](docs/phase073/distribution-guide.md)保留，没有公开部署或推送。
+当前版本是 **V1.0 阶段07.8：80词正式发布版**。8主题各10词已全部published，正式学习、测验和FSRS入口已解锁。依据本次项目负责人独立核验声明、原创/AI辅助制作及发布决定登记，未冒称第三方专家核验。比赛演示保留独立入口与数据库，不混入正式统计。[发布报告](docs/phase078/report.md) · [手动更新Cloudflare](docs/phase078/cloudflare-update.md)。本轮未部署或推送。
 
 准备朋友测试包：运行`npm run build:friends`，输出`.competition-local/releases/friends-site/`；可再运行`npm run distribution:check`检查资源。该构建有“Wortly · 朋友测试版”安装身份，安装后从`/#/competition`启动；普通`npm run build`仍输出`dist/`并从正式首页启动。两者不改变现有数据库隔离，不代表候选词发布通过。不能双击index.html测试PWA，必须通过HTTP本机服务或经用户确认的HTTPS托管访问。
 
@@ -134,7 +134,7 @@ npm run licenses:check
 
 ## 尚未实现
 
-80词的正式人工语言核验、使用权确认与发布批准仍未提供。没有自动云备份、合并恢复、通用损坏数据库修复、个性化FSRS训练或在线AI解释，没有聊天、登录、云数据库、排行、社交或支付。恢复前内部快照没有一键撤销界面；设备TTS依赖浏览器/系统，不等于内置离线语音包。本轮结束后等待人工确认，不自动进入下一阶段。
+80词已按本次负责人声明及发布决定开放，未登记第三方专家核验；未提供的逐页查阅日志或核验完成时间没有补造。没有自动云备份、合并恢复、通用损坏数据库修复、个性化FSRS训练或在线AI解释，没有聊天、登录、云数据库、排行、社交或支付。恢复前内部快照没有一键撤销界面；设备TTS依赖浏览器/系统，不等于内置离线语音包。本轮完成到本地生产包，不自动更新线上站点或进入下一阶段。
 
 ## PWA 离线边界
 
@@ -185,3 +185,7 @@ npm run licenses:check
 直接依赖使用精确版本，间接依赖由 `package-lock.json` 锁定。修改依赖后应重新运行检查、构建和浏览器测试。不要将密钥、`.env`、账号配置或 `node_modules` 提交到 Git。
 
 本阶段代码与文档由 Codex 按用户任务书协作完成。Git 仅保留本地真实提交，没有伪造历史，也没有推送远程。
+
+## 正式生产包
+
+运行 `npm run build:release`，生成dist与忽略目录.competition-local/releases/中的正式目录、ZIP及哈希报告；ZIP根目录直接包含index.html，不包含仓库或学习备份。手动在原Cloudflare Pages项目创建生产部署上传ZIP，保持原域名/路径，先导出备份且不要清除站点数据。详见docs/phase078/cloudflare-update.md。

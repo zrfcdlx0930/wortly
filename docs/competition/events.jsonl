@@ -366,3 +366,12 @@
 {"recordedAt":"2026-10-26T01:37:26.529Z","type":"test_recorded","stageId":"phase078","profile":"typecheck","exitCode":2}
 {"recordedAt":"2026-10-26T01:42:58.469Z","type":"test_recorded","stageId":"phase078","profile":"typecheck","exitCode":0}
 {"recordedAt":"2026-10-26T01:44:18.889Z","type":"test_recorded","stageId":"phase078","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-26T01:51:02.155Z","type":"git_commit","hash":"4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad","stageId":"phase078"}
+{"recordedAt":"2026-10-26T01:51:56.306Z","type":"test_recorded","stageId":"phase078","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-26T04:18:36.635Z","type":"test_recorded","stageId":"phase078","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-26T04:24:27.455Z","type":"test_recorded","stageId":"phase078","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-26T13:15:20.718Z","type":"test_recorded","stageId":"phase078","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-26T13:18:09.294Z","type":"test_recorded","stageId":"phase078","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-26T13:23:19.601Z","type":"visible_messages_captured","stageId":"phase078"}
+{"recordedAt":"2026-10-26T13:25:12.685Z","type":"test_recorded","stageId":"phase078","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-26T13:26:17.779Z","type":"followup_captured","stageId":"phase078"}

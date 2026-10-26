@@ -34,6 +34,9 @@ test('八主题各10词，80个稳定ID不重复；预览不进入正式学习�
     await page.goto(`/#/library/${theme}`)
     await expect(page.locator('.entry-list li')).toHaveCount(10)
     await expect(page.locator('.draft-badge')).toHaveCount(10)
+    await expect(page.locator('.draft-badge')).toHaveText(
+      Array(10).fill('published'),
+    )
     for (const href of await page
       .locator('.entry-link')
       .evaluateAll((links) =>

@@ -1,0 +1,9 @@
+{
+  "capturedAt": "2026-10-26T13:15:09.194Z",
+  "baseline": "5aabca7",
+  "original": "docs/phase073/browsers/chromium-compatibility.json",
+  "currentCopy": "docs/phase078/regression/chromium-compatibility.json",
+  "sha256": "8ae31ab36cf65438ba38f9971746cab29cba992c7f90a54389435512570f458c",
+  "baselineSha256": "2f4078010a6612fe0ccba4bd0da530d96e4d7a2416be432c324c836b2216760f",
+  "method": "保存本轮真实兼容报告副本后恢复旧阶段字节；没有重测原生浏览器"
+}

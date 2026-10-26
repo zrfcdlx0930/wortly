@@ -1,5 +1,7 @@
 # 词条语言核验与发布授权流程
 
+**阶段07.8当前状态：80词已published。** 本次项目负责人自述完成独立德语核验、确认原创/AI辅助编写及使用范围并明确批准发布，真实决定见[负责人决定转录](approvals/phase078-owner-decision.md)及[原始Prompt](../competition/prompt-history/phase078/original-prompt.txt)。使用owner-language声明类型，未登记第三方专家报告，未补造此前核验完成时间/逐页日志。原两来源language核验规则继续保留。以下07.5/07.6材料属于发布前历史，不可当作当前词库仍未发布。
+
 阶段07.6新增最终审批准备摘要：[最终清单](final-checklist.md)。基于现有证据，建议发布0、待补证80、已确认必须修改0；不是仅因未签最终批准而计0，语言及使用权依据本身尚未齐全。原76/4只是终审准备分组，不等于发布建议。来源独立性、原创制作/使用权及逐词附加缺口在清单集中列出；80词继续draft，唯一审批登记为空。
 
 当前默认使用07.5实际证据；运行`npm run lexicon:audit -- --write`更新准备分类，再运行`npm run lexicon:register-table`生成唯一集中表。用户教学反馈已落实，76词可集中终审；Wasser、Milch、Musik、Sport保留待核字段，特殊形式仅存内部审核证据；所有词仍draft。逐字段双提供方覆盖不齐、来源独立性、A1范围与使用权仍须人工核对，不能把分类当成批准。[本轮方法与限制](phase075-rights-and-method.md) · [真实修改](changes-phase075.json)。历史07.1、05访问材料保留原阶段归属；失败和中断不算核实成功。

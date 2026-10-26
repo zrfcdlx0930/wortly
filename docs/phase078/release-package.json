@@ -1,0 +1,141 @@
+{
+  "edition": "standard",
+  "version": "1.0.0",
+  "buildId": "wortly-v1.0.0-ddf11c6052",
+  "builtAt": "2026-10-26T04:13:37.784Z",
+  "sourceCommit": "4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad",
+  "sourceDigest": "ddf11c605228835c76fe71a6d248024b05a2cae17cf0ac579597ccc257ecbb50",
+  "published": 80,
+  "topics": 8,
+  "deployed": false,
+  "directory": ".competition-local/releases/wortly-v1.0.0-ddf11c6052",
+  "zip": ".competition-local/releases/wortly-v1.0.0-ddf11c6052.zip",
+  "zipSha256": "d1c54bb840ebbd4c65208ebe623165aa81365d9ce95a70818a3b90609fcb9ef1",
+  "files": [
+    {
+      "file": "_headers",
+      "bytes": 148,
+      "sha256": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741"
+    },
+    {
+      "file": "appearance-init.js",
+      "bytes": 675,
+      "sha256": "6599fb8f145475c96c0d62f03f7f381085e92f11b2abade749c6cb525a8489d7"
+    },
+    {
+      "file": "assets/LearningPage-bZcXBV5D.js",
+      "bytes": 10073,
+      "sha256": "c4bc0734717ea7e4ce564be2acb90632112b967f3b845ccd12098d5beb1ce023"
+    },
+    {
+      "file": "assets/ReviewPage-SHHLiXsw.js",
+      "bytes": 8673,
+      "sha256": "1303e94439afab66df02ece511fab53298ef8279112af7ae5a66153ac75e6791"
+    },
+    {
+      "file": "assets/StudyPage-Bd7u_mZs.js",
+      "bytes": 3557,
+      "sha256": "f06b5243916f03283adca36873a8df869309f2c311011b899b39e6c8b3df4680"
+    },
+    {
+      "file": "assets/XCircle.es-C1NGVZIe.js",
+      "bytes": 2451,
+      "sha256": "174ac583f6b2907162788c1aa6bce04fd867e9238379dd65fc97bfcfb6dc8a8c"
+    },
+    {
+      "file": "assets/index-CzxCKEvG.js",
+      "bytes": 926004,
+      "sha256": "28c3c93cca3adbb62b393603d30b7efe567df87488fb8f32796b2c15ba8aab18"
+    },
+    {
+      "file": "assets/index-D4u0YaYR.css",
+      "bytes": 53709,
+      "sha256": "107788f3295f1c3ddebcc740de9ca1b766be32962b75d3be557ea0c56d0d5d4a"
+    },
+    {
+      "file": "assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2",
+      "bytes": 27908,
+      "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e"
+    },
+    {
+      "file": "assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+      "bytes": 31076,
+      "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d"
+    },
+    {
+      "file": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "bytes": 5653,
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9"
+    },
+    {
+      "file": "icons/apple-touch-icon.png",
+      "bytes": 4589,
+      "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611"
+    },
+    {
+      "file": "icons/icon-192.png",
+      "bytes": 4845,
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+    },
+    {
+      "file": "icons/icon-512.png",
+      "bytes": 16540,
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+    },
+    {
+      "file": "icons/maskable-512.png",
+      "bytes": 13625,
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+    },
+    {
+      "file": "icons/wortly.svg",
+      "bytes": 407,
+      "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7"
+    },
+    {
+      "file": "index.html",
+      "bytes": 878,
+      "sha256": "ef3bdb414ed70c204db22323a28c4dd93ae0e75e5eaaf7e99ce3f5493f0cc450"
+    },
+    {
+      "file": "licenses/Nunito-Sans-OFL.txt",
+      "bytes": 4526,
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "licenses/Phosphor-MIT.txt",
+      "bytes": 1071,
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "licenses/THIRD-PARTY-NOTICES.txt",
+      "bytes": 33915,
+      "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4"
+    },
+    {
+      "file": "manifest.webmanifest",
+      "bytes": 488,
+      "sha256": "7a0f846a28887328a51b24e36136b563740c081d792b533ae2557ecf9a131469"
+    },
+    {
+      "file": "release-info.json",
+      "bytes": 335,
+      "sha256": "830c1f83d7d36ef8e68e180c83aff33c966a87314a7a8a8e2ff75ec4ad7e74e7"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 2642,
+      "sha256": "e04e749a1de9eb9981d3146a5a66c47cec141241b02052d6f4243b3b5493b416"
+    },
+    {
+      "file": "test-guide.txt",
+      "bytes": 2906,
+      "sha256": "20c08848624c2baf8c0fc069df96b254fde825478de43daeb55a65a0a2c468af"
+    },
+    {
+      "file": "workbox-9c191d2f.js",
+      "bytes": 15112,
+      "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37"
+    }
+  ]
+}

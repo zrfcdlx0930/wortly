@@ -1,0 +1,10 @@
+{
+  "verifiedAt": "2026-10-26T04:15:54.137Z",
+  "zip": ".competition-local/releases/wortly-v1.0.0-ddf11c6052.zip",
+  "zipSha256": "d1c54bb840ebbd4c65208ebe623165aa81365d9ce95a70818a3b90609fcb9ef1",
+  "windowsNativeExtraction": true,
+  "files": 25,
+  "allResourceHashesMatch": true,
+  "indexAtRoot": true,
+  "deployed": false
+}

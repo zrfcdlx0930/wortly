@@ -302,13 +302,10 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
       await reg!.update()
     })
     await page.getByRole('button', { name: '更新', exact: true }).waitFor()
-    await page.getByRole('button', { name: '更新', exact: true }).click()
-    await page.waitForFunction(() =>
-      document
-        .querySelector('[data-app-build]')
-        ?.getAttribute('data-app-build')
-        ?.startsWith('wortly-v1.0.0'),
-    )
+    await Promise.all([
+      page.waitForEvent('load'),
+      page.getByRole('button', { name: '更新', exact: true }).click(),
+    ])
     await ready(page)
     const newDemo = await state(page, 'demo'),
       newReal = await state(page, 'real')
@@ -317,6 +314,11 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
     expect(newDemo.memoryCards).toEqual(oldDemo.memoryCards)
     expect(newDemo.weakness).toEqual(oldDemo.weakness)
     expect(newReal.goal).toBe(oldReal.goal)
+    // 更新提示可正常消失；用新版独有的真实80词状态验证已加载新代码。
+    await page.goto(origin + '/#/library')
+    await expect(page.locator('.published-count')).toHaveText(
+      Array(8).fill('10 个已发布'),
+    )
     await page.goto(origin + '/#/learn')
     await ready(page)
     await expect(
@@ -352,7 +354,7 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
       ) + '\n',
     )
   } finally {
-    await context.close()
+    await context.close().catch(() => {})
     await new Promise<void>((resolve, reject) =>
       server.close((error) => (error ? reject(error) : resolve())),
     )

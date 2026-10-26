@@ -1024,7 +1024,8 @@
         "src/components/PwaNotice.tsx"
       ],
       "prompts": [
-        "docs/competition/prompt-history/phase078/original-prompt.txt"
+        "docs/competition/prompt-history/phase078/original-prompt.txt",
+        "docs/competition/prompt-history/phase078/follow-up-2026-10-26T13-26-17-772Z.txt"
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-10-26T01-13-25-572Z-unit.json",
@@ -1033,7 +1034,27 @@
         "docs/competition/test-results/2026-10-26T01-32-18-531Z-unit.json",
         "docs/competition/test-results/2026-10-26T01-37-16-264Z-typecheck.json",
         "docs/competition/test-results/2026-10-26T01-42-48-860Z-typecheck.json",
-        "docs/competition/test-results/2026-10-26T01-44-08-797Z-lint.json"
+        "docs/competition/test-results/2026-10-26T01-44-08-797Z-lint.json",
+        "docs/competition/test-results/2026-10-26T01-51-38-665Z-build.json",
+        "docs/competition/test-results/2026-10-26T04-14-07-425Z-e2e.json",
+        "docs/competition/test-results/2026-10-26T04-21-37-533Z-e2e.json",
+        "docs/competition/test-results/2026-10-26T13-15-06-826Z-typecheck.json",
+        "docs/competition/test-results/2026-10-26T13-17-57-027Z-lint.json",
+        "docs/phase078/report.md",
+        "docs/phase078/decisions.md",
+        "docs/phase078/publication-execution.json",
+        "docs/phase078/previous-build.json",
+        "docs/phase078/previous-build-attempt1.json",
+        "docs/phase078/release-package.json",
+        "docs/phase078/zip-validation.json",
+        "docs/phase078/installability.json",
+        "docs/phase078/update-verification.json",
+        "docs/phase078/scope-verification.json",
+        "docs/phase078/regression-preservation.json",
+        "docs/phase078/browser-report-preservation.json",
+        "docs/phase078/cloudflare-update.md",
+        "docs/content-review/approvals/phase078-owner-decision.md",
+        "docs/competition/test-results/2026-10-26T13-24-50-845Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

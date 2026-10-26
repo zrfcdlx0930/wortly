@@ -1,5 +1,7 @@
 # 80词集中语言核验与来源授权登记表
 
+> 历史审阅表：以下保留07.5修订后的候选内容/准备分组。07.8已按负责人本次独立核验声明和发布决定发布80词，见[发布依据](approvals/phase078-owner-decision.md)。本轮不重新生成80词表；当前真实状态以candidates.json及human-reviews.json为准，不将本次决定倒填为旧阶段批准。
+
 阶段07.5；由现有lexicon:register-table按实际候选、审计和唯一human-reviews.json生成。不要手改自动表，也不要将本表当作批准记录。[审计](audit-phase075.json) · [审核流程](README.md) · [07.5修改原值与理由](changes-phase075.json)。
 
 **四层结论必须分开：自动检查通过 ≠ 外部事实已定位 ≠ 等待人工终审 ≠ 已获人工批准。** 两个网站不自动证明独立，释义/例句/译文的AI初核不替代人工。当前状态：draft 80、reviewed 0、published 0；真实审批0条。本工具不产生审批或状态升级。

@@ -1,0 +1,41 @@
+{
+  "verifiedAt": "2026-10-26T13:17:55.978Z",
+  "baseline": "5aabca7",
+  "head": "4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad",
+  "published": 80,
+  "topics": {
+    "food": 10,
+    "life": 10,
+    "home": 10,
+    "city": 10,
+    "hobbies": 10,
+    "greetings": 10,
+    "family": 10,
+    "time": 10
+  },
+  "ownerLanguageRecords": 80,
+  "publicationRecords": 80,
+  "thirdPartyExpertRecords": 0,
+  "allRecordedDecisionsAtActualStatement": true,
+  "unknownIndependentVerificationCompletionTimesRemainNull": true,
+  "wordsAndMeaningsAndExamplesUnchanged": true,
+  "grammarChanged": ["wl-0004", "wl-0022", "wl-0077", "wl-0078"],
+  "demoContentAndVersionsPinned": true,
+  "protectedPaths": [
+    "src/storage",
+    "src/domain/review",
+    "src/domain/learning/engine.ts",
+    "src/domain/learning/model.ts",
+    "src/domain/learning/questions.ts",
+    "src/domain/learning/catalog-policy.ts",
+    "src/domain/themes.ts",
+    "src/styles",
+    "src/components/FlipCardSurface.tsx",
+    "src/features/speech"
+  ],
+  "protectedDiff": "",
+  "allSnapshotsMatch": true,
+  "productionPackage": "wortly-v1.0.0-ddf11c6052",
+  "zipHashMatches": true,
+  "deployed": false
+}
