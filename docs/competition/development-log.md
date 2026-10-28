@@ -216,7 +216,7 @@
 - [实际工作摘要](prompt-history/ui-palette-restore/work-summary.md)
 - [原始 Prompt](prompt-history/ui-palette-restore/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：9727121。
 
 ## 本地归档事件
 
@@ -635,3 +635,4 @@
 - 2026-10-28T14:03:39.383Z · test_recorded · ui-palette-restore
 - 2026-10-28T14:08:38.722Z · visible_messages_captured · ui-palette-restore
 - 2026-10-28T14:10:34.039Z · test_recorded · ui-palette-restore
+- 2026-10-28T14:13:50.112Z · git_commit · ui-palette-restore · 97271218c1462835aa8648c8399b8fbe616f1b39
