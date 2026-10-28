@@ -208,7 +208,7 @@
 - [实际工作摘要](prompt-history/ui-structure-02/work-summary.md)
 - [原始 Prompt](prompt-history/ui-structure-02/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：b13a06b。
 
 ## 本地归档事件
 
@@ -617,3 +617,4 @@
 - 2026-10-28T13:19:39.831Z · test_recorded · ui-structure-02
 - 2026-10-28T13:22:48.160Z · visible_messages_captured · ui-structure-02
 - 2026-10-28T13:25:37.965Z · test_recorded · ui-structure-02
+- 2026-10-28T13:27:58.168Z · git_commit · ui-structure-02 · b13a06bc8601ae70a2d169e8d72af8ecaa4f35a8
