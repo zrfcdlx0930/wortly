@@ -1,0 +1,79 @@
+{
+  "verifiedAt": "2026-10-28T14:06:51.039Z",
+  "currentBase": "a33372b",
+  "layoutBase": "d70f413",
+  "protectedPaths": [
+    "src/content",
+    "src/domain",
+    "src/storage",
+    "src/features/learning",
+    "src/features/review",
+    "src/features/lexicon",
+    "src/features/backup",
+    "src/features/speech",
+    "src/features/pwa",
+    "src/features/appearance/AppearanceSettings.tsx",
+    "src/app",
+    "src/components",
+    "src/main.tsx",
+    "package.json",
+    "package-lock.json",
+    "public/_headers"
+  ],
+  "protectedDiff": "",
+  "styles": [
+    {
+      "file": "src/styles/tokens.css",
+      "layoutAndTypographyEqualTo": "d70f413",
+      "onlyColorDifferences": true,
+      "sha256": "47814a9a5b3e5e0e6c5aebe7a6a3b2ffae574d38c9bc446ba8df66c0c276761a"
+    },
+    {
+      "file": "src/styles/theme.css",
+      "layoutAndTypographyEqualTo": "d70f413",
+      "onlyColorDifferences": true,
+      "sha256": "d21185deb83f722f15fd902e909cf80425385c71885bc49974a3f283acd1117e"
+    },
+    {
+      "file": "src/styles/app.css",
+      "layoutAndTypographyEqualTo": "d70f413",
+      "onlyColorDifferences": true,
+      "sha256": "e5966fcbdb154ef0db912ed5a4429fac20d212b9e230721c86ebdf557fc6eb5f"
+    },
+    {
+      "file": "src/styles/flip-card.css",
+      "layoutAndTypographyEqualTo": "d70f413",
+      "onlyColorDifferences": true,
+      "sha256": "4151f0c0e21690f144e024995760692a3797333f2dd588f03db4985f7fb0c53f"
+    }
+  ],
+  "pagesMatchOriginalExceptThemeShortcut": true,
+  "themeAndPwaChangesAreColorsOnly": true,
+  "originalPromptExact": true,
+  "icons": [
+    {
+      "file": "public/icons/icon-192.png",
+      "size": 192,
+      "rgbaMatchesSvg": true,
+      "sha256": "a1ef89d8f4d733183415c60f1d576fa561358595e91de9ca9cbeda2ca39e5686"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "size": 512,
+      "rgbaMatchesSvg": true,
+      "sha256": "0e0f59121911fcd027efc0ddec6e8f70e4d3ebbaff93b81aad345420bf0083d5"
+    },
+    {
+      "file": "public/icons/apple-touch-icon.png",
+      "size": 180,
+      "rgbaMatchesSvg": true,
+      "sha256": "72a7b2c46eaed2778e7f6094e03f40e3ca03f87d0bbe50f5a67e6f5207fd111d"
+    }
+  ],
+  "maskableMatches": true,
+  "reference": {
+    "name": "Screenshot_20261028_175450.jpg",
+    "sha256": "82caa404f46f3171cc71587fb3e72b1d79a13aa75a29bf398202e1c31fbd5a9b",
+    "palette": ["#292C2F", "#ECE8DF", "#CE774B"]
+  }
+}

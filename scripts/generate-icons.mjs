@@ -16,7 +16,7 @@ const mark = await sharp('public/icons/wortly.svg')
   .png()
   .toBuffer()
 await sharp({
-  create: { width: 512, height: 512, channels: 4, background: '#043253' },
+  create: { width: 512, height: 512, channels: 4, background: '#292C2F' },
 })
   .composite([{ input: mark, gravity: 'center' }])
   .png()

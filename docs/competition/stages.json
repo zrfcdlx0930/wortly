@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "UI改造02",
-  "currentStage": "ui-structure-02",
+  "currentPhase": "UI回退换色",
+  "currentStage": "ui-palette-restore",
   "stages": [
     {
       "id": "foundation",
@@ -1151,6 +1151,49 @@
         "docs/ui-structure/scope-verification.json",
         "docs/ui-structure/regression-preservation.json",
         "docs/competition/test-results/2026-10-28T13-25-00-504Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "ui-palette-restore",
+      "phase": "UI回退换色",
+      "title": "恢复原布局并采用炭墨霜瓷赤陶配色",
+      "module": "布局恢复与颜色映射",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/pages/HomePage.tsx",
+        "src/pages/LibraryPage.tsx",
+        "src/pages/initial-state.test.tsx",
+        "src/pages/home-navigation.test.tsx",
+        "src/styles/",
+        "src/features/appearance/theme.ts",
+        "public/appearance-init.js",
+        "public/icons/",
+        "scripts/generate-icons.mjs",
+        "index.html",
+        "vite.config.ts",
+        "e2e/",
+        "DESIGN.md",
+        "PRODUCT.md",
+        "docs/ui-palette/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/ui-palette-restore/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-28T13-45-27-679Z-unit.json",
+        "docs/competition/test-results/2026-10-28T13-49-06-384Z-typecheck.json",
+        "docs/competition/test-results/2026-10-28T13-51-04-446Z-lint.json",
+        "docs/competition/test-results/2026-10-28T13-53-02-228Z-build.json",
+        "docs/competition/test-results/2026-10-28T13-55-07-088Z-e2e.json",
+        "docs/competition/test-results/2026-10-28T14-01-00-964Z-e2e.json",
+        "docs/ui-palette/report.md",
+        "docs/ui-palette/decisions.md",
+        "docs/ui-palette/scope-verification.json",
+        "docs/ui-palette/regression-preservation.json",
+        "docs/competition/test-results/2026-10-28T14-10-14-543Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

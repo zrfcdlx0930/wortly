@@ -91,7 +91,7 @@ for (const [width, height] of [
       await top(page)
       if (width >= 1024 && core) await withinViewport(page, core)
       if (width >= 1024 && name === 'library') {
-        const lastTheme = page.locator('.theme-directory-link').last()
+        const lastTheme = page.locator('.theme-browse').last()
         await withinViewport(page, lastTheme)
         const main = await page.locator('main').boundingBox()
         const last = await lastTheme.boundingBox()
@@ -133,7 +133,7 @@ for (const [width, height] of [
       })
     }
     for (const [route, name, selector] of [
-      ['/', 'home', '.home-actions .button'],
+      ['/', 'home', '.daily-card .button'],
       ['/library', 'library', '.library-page > .page-heading .button'],
       ['/records', 'records', '.record-empty .button'],
       ['/settings', 'settings', '#daily-goal'],

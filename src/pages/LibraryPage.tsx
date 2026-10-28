@@ -1,6 +1,7 @@
-import { ArrowRight } from '@phosphor-icons/react'
+import { ArrowRight, BookOpen } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { PageHeading } from '../components/ui'
+import { ThemeIcon } from '../components/ThemeIcon'
 import { themes } from '../domain/themes'
 import {
   catalog,
@@ -8,6 +9,7 @@ import {
   previewEntries,
   publishedLexicon,
 } from '../domain/lexicon/catalog'
+import { ContentPreviewNotice } from '../features/lexicon/PreviewPage'
 
 export function LibraryPage() {
   if (!catalog.ok)
@@ -22,61 +24,70 @@ export function LibraryPage() {
         </Link>
       </section>
     )
-  const pending = previewEntries.filter(
-    (entry) => entry.review.status !== 'published',
-  ).length
   return (
     <div className="library-page">
       <PageHeading
-        title="主题词库"
-        description={`${themes.length} 个主题 · ${publishedLexicon.length} 个已发布词条${pending ? ` · ${pending} 个待审核` : ''}`}
+        title="把德语，放进生活。"
+        description={`8 个日常主题 · ${previewEntries.filter((entry) => entry.review.status !== 'published').length} 个候选 / ${publishedLexicon.length} 个已发布`}
       >
-        <Link className="button button-quiet" to="/library/all">
+        <Link className="button button-primary" to="/library/all">
           查看全部词汇
           <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </PageHeading>
-      <ol className="theme-directory" aria-label="主题目录">
-        {themes.map((theme, index) => {
+      <ContentPreviewNotice
+        published={
+          publishedLexicon.length === previewEntries.length &&
+          previewEntries.length > 0
+        }
+      />
+      <div className="library-grid">
+        {themes.map((theme, i) => {
           const counts = countsForTheme(theme.id)
           return (
-            <li key={theme.id}>
-              <Link
-                className="theme-directory-link"
-                to={`/library/${theme.id}`}
-              >
-                <span className="theme-number" aria-hidden="true">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <span className="theme-directory-names">
-                  <span className="theme-name-zh">{theme.name}</span>
-                  <span className="theme-name-de" lang="de">
-                    {theme.german}
+            <article className="theme-card" key={theme.id}>
+              <Link className="theme-content-link" to={`/library/${theme.id}`}>
+                <div className="theme-card-top">
+                  <span className={`theme-icon theme-tone-${i % 3}`}>
+                    <ThemeIcon name={theme.icon} />
                   </span>
-                </span>
-                <span className="theme-directory-count">
-                  <span
-                    className="theme-word-count"
-                    aria-label={`${counts.published} 个已发布词条`}
-                  >
-                    {counts.published} 词
+                  <span className="muted text-sm">
+                    {counts.published === 10
+                      ? '可以开始学习'
+                      : counts.candidates
+                        ? '待正式确认'
+                        : '暂无词条'}
                   </span>
-                  {counts.candidates > 0 && (
-                    <span className="theme-pending-count">
-                      {counts.candidates} 个待审核
-                    </span>
-                  )}
+                </div>
+                <h2>{theme.name}</h2>
+                <p className="theme-german" lang="de">
+                  {theme.german}
+                </p>
+                <p className="theme-description">{theme.description}</p>
+                <div className="theme-counts">
+                  <span>
+                    <strong>{counts.candidates}</strong> 个候选
+                  </span>
+                  <span className="published-count">
+                    <strong>{counts.published}</strong> 个已发布
+                  </span>
+                </div>
+                <span className="theme-browse">
+                  浏览主题
+                  <ArrowRight size={16} aria-hidden="true" />
                 </span>
-                <ArrowRight size={18} aria-hidden="true" />
               </Link>
-            </li>
+            </article>
           )
         })}
-      </ol>
-      <p className="library-footnote">
-        浏览词条不改变学习记录
-        {pending ? '；未审核内容仅供预览，不进入正式学习' : ''}。
-      </p>
+      </div>
+      <section className="inline-callout">
+        <BookOpen size={26} aria-hidden="true" />
+        <div>
+          <h2>把词汇放进日常</h2>
+          <p>浏览全部 {previewEntries.length} 个词条，不改变学习记录。</p>
+        </div>
+      </section>
     </div>
   )
 }

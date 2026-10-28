@@ -6,9 +6,11 @@ test('三个主导航、设置与返回', async ({ page }) => {
   const errors: string[] = []
   page.on('pageerror', (error) => errors.push(error.message))
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: '今日学习' })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { name: 'Hallo，今天也见面了。' }),
+  ).toBeVisible()
   await page.getByRole('link', { name: '主题词库', exact: true }).click()
-  await expect(page.locator('.theme-directory > li')).toHaveCount(8)
+  await expect(page.getByRole('article')).toHaveCount(8)
   await expect(
     page.getByRole('link', { name: '主题词库', exact: true }),
   ).toHaveAttribute('aria-current', 'page')

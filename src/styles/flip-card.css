@@ -41,8 +41,11 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  /* 本阶段保留翻转交互，仅移除装饰性光泽渐变。 */
-  background: none;
+  background: radial-gradient(
+    ellipse at var(--shine-x, 50%) var(--shine-y, 50%),
+    var(--card-glare),
+    transparent 65%
+  );
   opacity: var(--shine, 0);
   pointer-events: none;
   transition: opacity 180ms ease;

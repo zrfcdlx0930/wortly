@@ -50,15 +50,15 @@ describe('阶段 01 默认未开始状态', () => {
       </MemoryRouter>,
     )
     expect(screen.getByText(/今日尚未开始/)).toBeVisible()
-    expect(screen.getByLabelText('连续学习未开始')).toHaveTextContent(
-      '连续 0 天',
-    )
+    expect(
+      screen.getByRole('region', { name: '连续学习未开始' }),
+    ).toHaveTextContent('连续 0 天')
     expect(container.querySelectorAll('.day-dot.done')).toHaveLength(0)
     expect(
       screen.queryByRole('link', { name: '体验词卡演示' }),
     ).not.toBeInTheDocument()
     expect(container.querySelector('a[href$="/demo"]')).toBeNull()
-    expect(container.querySelector('.home-review strong')).toHaveTextContent(
+    expect(container.querySelector('.review-card strong')).toHaveTextContent(
       '0',
     )
   })
@@ -68,15 +68,11 @@ describe('阶段 01 默认未开始状态', () => {
         <LibraryPage />
       </MemoryRouter>,
     )
-    expect(
-      within(screen.getByRole('list', { name: '主题目录' })).getAllByRole(
-        'listitem',
-      ),
-    ).toHaveLength(8)
+    expect(screen.getAllByRole('article')).toHaveLength(8)
     const food = screen.getByRole('link', { name: /吃点什么/ })
     expect(food).toHaveAttribute('href', '/library/food')
-    expect(food).toHaveTextContent('10 词')
-    expect(within(food).getByLabelText('10 个已发布词条')).toBeVisible()
+    expect(food).toHaveTextContent('0 个候选')
+    expect(food).toHaveTextContent('10 个已发布')
     expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
   })
 })

@@ -1,35 +1,48 @@
 /* 两种外观共享同一组语义色，业务和数据库不参与主题切换。 */
+:root {
+  --action-ink: #1b1d1f;
+  --brand-hover: #da885e;
+  --reward-ink: #705035;
+  --disabled-ink: #64635d;
+  --progress-track: #d7c9bb;
+  --reward-track: #d9cabb;
+  --surface-hover: #efe5da;
+  --control-border: #7f7c75;
+  --scroll-thumb: #9c958a;
+  --selection: #e4c2ab;
+  --card-glare: rgb(236 232 223 / 45%);
+}
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --color-canvas: #101923;
-  --color-surface: #172431;
-  --color-ink: #e6edf3;
-  --color-muted: #aebbc7;
-  --color-brand: #9bc6e6;
-  --color-brand-deep: #9bc6e6;
-  --color-brand-soft: #203647;
-  --color-secondary: #233544;
-  --color-secondary-hover: #304959;
-  --color-disabled: #263747;
-  --color-reward: #d5c391;
-  --color-reward-soft: #272c30;
-  --color-error: #f3aaa3;
-  --color-error-soft: #362525;
-  --color-success: #a2d3b5;
-  --color-success-soft: #1b3028;
-  --border: #3b5061;
-  --focus: #b0d7f2;
-  --action-ink: #102234;
-  --brand-hover: #b3d7ef;
-  --reward-ink: #d5c391;
-  --disabled-ink: #aebbc7;
-  --progress-track: #354f63;
-  --reward-track: #484b43;
-  --surface-hover: #213746;
-  --control-border: #8298a9;
-  --scroll-thumb: #668092;
-  --selection: #355b75;
-  --shadow-overlay: 0 8px 24px rgb(0 0 0 / 24%);
+  --color-canvas: #292c2f;
+  --color-surface: #323639;
+  --color-ink: #ece8df;
+  --color-muted: #c7c2b8;
+  --color-brand: #ce774b;
+  --color-brand-deep: #eaa37a;
+  --color-brand-soft: #493a32;
+  --color-secondary: #3c3e3f;
+  --color-secondary-hover: #484845;
+  --color-disabled: #3c3e3f;
+  --color-reward: #eaa37a;
+  --color-reward-soft: #493d33;
+  --color-error: #f3b09d;
+  --color-error-soft: #49332f;
+  --border: #5b5b56;
+  --focus: #eaa37a;
+  --action-ink: #1b1d1f;
+  --brand-hover: #da885e;
+  --reward-ink: #eaa37a;
+  --disabled-ink: #bcb8af;
+  --progress-track: #665248;
+  --reward-track: #665248;
+  --surface-hover: #403c37;
+  --control-border: #aaa295;
+  --scroll-thumb: #8c8177;
+  --selection: #735141;
+  --card-glare: rgb(236 232 223 / 10%);
+  --shadow-card: 0 6px 24px rgb(0 0 0 / 20%);
+  --shadow-action: 0 3px 9px rgb(0 0 0 / 18%);
 }
 .appearance-section select {
   width: 100%;
@@ -38,6 +51,7 @@
 .setting-section select {
   border-color: var(--control-border);
 }
+.word-card.feedback-correct,
 .record-stats section:first-child {
   --color-muted: var(--color-brand-deep);
 }
@@ -54,12 +68,12 @@ dialog {
   border-radius: var(--radius-card);
 }
 dialog::backdrop {
-  background: var(--backdrop);
+  background: rgb(0 0 0 / 55%);
 }
 :root[data-theme='dark'] .theme-card:hover,
 :root[data-theme='dark'] .review-card:hover,
 :root[data-theme='dark'] .bottom-nav {
-  box-shadow: none;
+  box-shadow: 0 8px 28px rgb(0 0 0 / 25%);
 }
 @media (min-width: 1024px) {
   .settings-list {

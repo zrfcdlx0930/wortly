@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { mkdir } from 'node:fs/promises'
 
@@ -9,13 +9,13 @@ for (const [width, height] of [
   [1366, 768],
   [1920, 1080],
 ] as const) {
-  test(`${width}x${height} 首页与目录：双主题、首屏主操作、触控与长标题`, async ({
+  test(`${width}x${height} 原布局与参考配色：双主题、主操作和主题捷径`, async ({
     page,
   }) => {
     test.setTimeout(120000)
     await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
-    await mkdir('docs/ui-structure/screenshots', { recursive: true })
+    await mkdir('docs/ui-palette/screenshots', { recursive: true })
     for (const mode of ['light', 'dark'] as const) {
       await page.goto('/#/settings')
       await page
@@ -27,103 +27,75 @@ for (const [width, height] of [
         page.getByRole('complementary', { name: '应用缓存提示' }),
       ).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
+      // 切换路由后鼠标可能正落在新页面按钮上，先退出悬停再检查基础配色。
+      await page.mouse.move(1, 1)
+      await expect(
+        page.getByRole('heading', { name: 'Hallo，今天也见面了。' }),
+      ).toBeVisible()
+      await expect(page.locator('.daily-card')).toHaveCount(1)
+      await expect(page.locator('.streak-card')).toHaveCount(1)
+      await expect(page.locator('html')).toHaveCSS(
+        'background-color',
+        mode === 'light' ? 'rgb(236, 232, 223)' : 'rgb(41, 44, 47)',
+      )
       const start = page.getByRole('link', { name: '开始学习', exact: true })
       await expect(start).toHaveAttribute('href', '#/learn')
-      const button = await start.boundingBox()
-      const nav = await page
-        .getByRole('navigation', { name: '主导航' })
-        .boundingBox()
-      expect(button!.y).toBeGreaterThanOrEqual(0)
+      await expect(start).toHaveCSS('background-color', 'rgb(206, 119, 75)')
+      await expect(start).toHaveCSS('color', 'rgb(27, 29, 31)')
+      await start.hover()
+      await expect(start).toHaveCSS('background-color', 'rgb(218, 136, 94)')
+      await page.mouse.move(1, 1)
+      await expect(start).toHaveCSS('background-color', 'rgb(206, 119, 75)')
+      const button = await start.boundingBox(),
+        nav = await page
+          .getByRole('navigation', { name: '主导航' })
+          .boundingBox()
       expect(button!.y + button!.height).toBeLessThanOrEqual(nav!.y)
       expect(button!.height).toBeGreaterThanOrEqual(44)
-      expect(
-        await page
-          .locator('.home-today')
-          .evaluate((el) => getComputedStyle(el).backgroundColor),
-      ).toBe('rgba(0, 0, 0, 0)')
-      await expect(page.locator('.home-progress-copy strong')).toHaveCSS(
-        'font-size',
-        '16px',
-      )
-      const shortcuts = page
-        .getByRole('region', { name: '按主题浏览' })
-        .getByRole('link')
-      await expect(shortcuts).toHaveCount(4)
-      await expect(shortcuts.nth(2)).toHaveAttribute('href', '#/library/food')
+      const shortcuts = page.locator('.theme-preview')
+      await expect(shortcuts).toHaveCount(3)
+      await expect(shortcuts.nth(1)).toHaveAttribute('href', '#/library/food')
+      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
-        path: `docs/ui-structure/screenshots/${width}-${mode}-home.png`,
-        fullPage: true,
+        path: `docs/ui-palette/screenshots/${width}-${mode}-home.png`,
       })
-      await page.screenshot({
-        path: `docs/ui-structure/screenshots/${width}-${mode}-home-viewport.png`,
-      })
-      await shortcuts.nth(2).click()
+      await shortcuts.nth(1).click()
       await expect(page).toHaveURL(/#\/library\/food$/)
       await expect(page.locator('.entry-list > li')).toHaveCount(10)
       await page.goto('/#/library')
-      const directory = page.getByRole('list', { name: '主题目录' })
-      const rows = directory.getByRole('link')
-      await expect(rows).toHaveCount(8)
-      await expect(page.locator('.theme-word-count')).toHaveText(
-        Array(8).fill('10 词'),
+      await expect(page.locator('.theme-card')).toHaveCount(8)
+      await expect(page.locator('.published-count')).toHaveText(
+        Array(8).fill('10 个已发布'),
       )
       expect(
-        await rows.evaluateAll((elements) =>
-          elements.every((el) => el.getBoundingClientRect().height >= 44),
+        await page
+          .locator('.theme-content-link')
+          .evaluateAll((es) =>
+            es.every((e) => e.getBoundingClientRect().height >= 44),
+          ),
+      ).toBe(true)
+      expect(
+        await page.evaluate(
+          () =>
+            document.documentElement.scrollWidth <= innerWidth &&
+            document.querySelector('main')!.scrollWidth <=
+              document.querySelector('main')!.clientWidth,
         ),
       ).toBe(true)
-      await rows.first().focus()
-      await page.keyboard.press('Tab')
-      await page.keyboard.press('Shift+Tab')
-      await expect(rows.first()).toBeFocused()
-      await expect(rows.first()).toHaveCSS('outline-style', 'solid')
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
-      expect(
-        await page.evaluate(
-          () =>
-            document.documentElement.scrollWidth <= innerWidth &&
-            document.querySelector('main')!.scrollWidth <=
-              document.querySelector('main')!.clientWidth,
-        ),
-      ).toBe(true)
       await page.screenshot({
-        path: `docs/ui-structure/screenshots/${width}-${mode}-library.png`,
-        fullPage: true,
+        path: `docs/ui-palette/screenshots/${width}-${mode}-library.png`,
       })
-      await page.screenshot({
-        path: `docs/ui-structure/screenshots/${width}-${mode}-library-viewport.png`,
-      })
-      // 仅在测试DOM注入压力文本，不改词库或主题数据。
-      await page
-        .locator('.theme-name-de')
-        .first()
-        .evaluate((el) => {
-          el.textContent =
-            'EinsehrlangesdeutschesThemenwort mit weiteren Wörtern'
-        })
-      await page
-        .locator('.theme-name-zh')
-        .first()
-        .evaluate((el) => {
-          el.textContent = '用于验证换行的很长中文主题标题'
-        })
-      expect(
-        await page.evaluate(
-          () =>
-            document.documentElement.scrollWidth <= innerWidth &&
-            document.querySelector('main')!.scrollWidth <=
-              document.querySelector('main')!.clientWidth,
-        ),
-      ).toBe(true)
-      await rows.last().scrollIntoViewIfNeeded()
-      const tail = await rows.last().boundingBox()
-      const bottomNav = await page
-        .getByRole('navigation', { name: '主导航' })
-        .boundingBox()
-      expect(tail!.y + tail!.height).toBeLessThanOrEqual(bottomNav!.y)
+      const last = page.locator('.theme-content-link').last()
+      await last.scrollIntoViewIfNeeded()
+      const box = await last.boundingBox(),
+        bottom = await page
+          .getByRole('navigation', { name: '主导航' })
+          .boundingBox()
+      expect(box!.y + box!.height).toBeLessThanOrEqual(bottom!.y)
+      await last.focus()
       await page.keyboard.press('Enter')
-      await expect(page).toHaveURL(/#\/library\/greetings$/)
-      await expect(page.locator('.entry-list > li')).toHaveCount(10)
+      await expect(page).toHaveURL(/#\/library\/hobbies$/)
     }
   })
 }

@@ -78,13 +78,15 @@ describe('首页入口保留原调度及只读行为', () => {
       'href',
       '/learn',
     )
-    expect(screen.getByRole('link', { name: '查看复习' })).toHaveAttribute(
-      'href',
-      '/review',
-    )
-    expect(screen.getByText('正式学习')).toBeVisible()
+    expect(
+      screen.getByRole('link', { name: /温故，才能知新/ }),
+    ).toHaveAttribute('href', '/review')
     expect(screen.queryByRole('link', { name: /演示/ })).not.toBeInTheDocument()
-    const shortcuts = within(screen.getByRole('region', { name: '按主题浏览' }))
+    const shortcuts = within(
+      screen
+        .getByRole('heading', { name: '从生活里，认识德语' })
+        .closest('section')!,
+    )
       .getAllByRole('link')
       .slice(1)
     expect(shortcuts.map((link) => link.getAttribute('href'))).toEqual([
@@ -107,9 +109,9 @@ describe('首页入口保留原调度及只读行为', () => {
     expect(
       screen.getByRole('link', { name: '跳过积压，继续新词' }),
     ).toHaveAttribute('href', '/learn')
-    expect(screen.getByRole('region', { name: '到期复习' })).toHaveTextContent(
-      '待复习 3 个词',
-    )
+    expect(
+      screen.getByRole('link', { name: /温故，才能知新/ }),
+    ).toHaveTextContent('待复习 3 个词')
     expect(screen.getByText(/下一次：/)).toBeVisible()
   })
   it.each([
@@ -144,7 +146,9 @@ describe('首页入口保留原调度及只读行为', () => {
   })
   it('无发布词条仍清楚提示空状态，不凭空生成学习记录', () => {
     const value = open(emptyLearningState('real'), { pool: [] })
-    expect(screen.getByText('暂无已发布词条，正式学习暂不可用。')).toBeVisible()
+    expect(
+      screen.getByText('暂无已发布词条，正式入口显示空状态。'),
+    ).toBeVisible()
     expect(screen.getByRole('progressbar')).toHaveAttribute(
       'aria-valuenow',
       '0',

@@ -208,7 +208,15 @@
 - [实际工作摘要](prompt-history/ui-structure-02/work-summary.md)
 - [原始 Prompt](prompt-history/ui-structure-02/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b13a06b。
+- 已关联提交：b13a06b、a33372b。
+
+## ui-palette-restore · 恢复原布局并采用炭墨霜瓷赤陶配色
+
+- 阶段：UI回退换色；模块：布局恢复与颜色映射。
+- [实际工作摘要](prompt-history/ui-palette-restore/work-summary.md)
+- [原始 Prompt](prompt-history/ui-palette-restore/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -618,3 +626,12 @@
 - 2026-10-28T13:22:48.160Z · visible_messages_captured · ui-structure-02
 - 2026-10-28T13:25:37.965Z · test_recorded · ui-structure-02
 - 2026-10-28T13:27:58.168Z · git_commit · ui-structure-02 · b13a06bc8601ae70a2d169e8d72af8ecaa4f35a8
+- 2026-10-28T13:40:51.931Z · stage_started · ui-palette-restore
+- 2026-10-28T13:46:08.545Z · test_recorded · ui-palette-restore
+- 2026-10-28T13:49:22.915Z · test_recorded · ui-palette-restore
+- 2026-10-28T13:51:18.109Z · test_recorded · ui-palette-restore
+- 2026-10-28T13:53:21.827Z · test_recorded · ui-palette-restore
+- 2026-10-28T13:58:33.621Z · test_recorded · ui-palette-restore
+- 2026-10-28T14:03:39.383Z · test_recorded · ui-palette-restore
+- 2026-10-28T14:08:38.722Z · visible_messages_captured · ui-palette-restore
+- 2026-10-28T14:10:34.039Z · test_recorded · ui-palette-restore

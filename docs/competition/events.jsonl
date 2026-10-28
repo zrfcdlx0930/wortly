@@ -404,3 +404,12 @@
 {"recordedAt":"2026-10-28T13:22:48.160Z","type":"visible_messages_captured","stageId":"ui-structure-02"}
 {"recordedAt":"2026-10-28T13:25:37.965Z","type":"test_recorded","stageId":"ui-structure-02","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-28T13:27:58.168Z","type":"git_commit","hash":"b13a06bc8601ae70a2d169e8d72af8ecaa4f35a8","stageId":"ui-structure-02"}
+{"recordedAt":"2026-10-28T13:40:51.931Z","type":"stage_started","stageId":"ui-palette-restore","startHead":"a33372b8015392902adaa22a61ad83704c3df96d"}
+{"recordedAt":"2026-10-28T13:46:08.545Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-28T13:49:22.915Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-28T13:51:18.109Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-28T13:53:21.827Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"build","exitCode":0}
+{"recordedAt":"2026-10-28T13:58:33.621Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-10-28T14:03:39.383Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-28T14:08:38.722Z","type":"visible_messages_captured","stageId":"ui-palette-restore"}
+{"recordedAt":"2026-10-28T14:10:34.039Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"format","exitCode":0}

@@ -25,7 +25,7 @@ test('主应用加载前正确应用浅色默认与既有选择，非法值回�
       await expect(page.locator('html')).toHaveAttribute('data-theme', expected)
       await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
         'content',
-        expected === 'dark' ? '#101923' : '#F5F6F4',
+        expected === 'dark' ? '#292C2F' : '#ECE8DF',
       )
     } finally {
       await context.close()
@@ -83,7 +83,7 @@ test('首次浅色、主动跟随系统、手动优先、刷新/新页持久化�
   await expect(select).toHaveValue('dark')
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',
-    '#101923',
+    '#292C2F',
   )
   const other = await context.newPage()
   await other.emulateMedia({ colorScheme: 'light' })
@@ -192,7 +192,7 @@ for (const width of [1366, 320, 390])
     expect(issues).toEqual([])
   })
 
-test('深色3D保留旋转但无装饰光泽渐变，安装资源与应用身份一致', async ({
+test('深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致', async ({
   page,
   request,
 }) => {
@@ -210,7 +210,7 @@ test('深色3D保留旋转但无装饰光泽渐变，安装资源与应用身份
       .locator('.flip3d-face')
       .first()
       .evaluate((e) => getComputedStyle(e, '::after').backgroundImage),
-  ).toBe('none')
+  ).toContain('radial-gradient')
   const card = page.locator('.flip3d-card'),
     box = await card.boundingBox()
   await page.mouse.move(box!.x + box!.width - 30, box!.y + 30)

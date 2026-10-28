@@ -1,0 +1,1524 @@
+{
+  "baseline": "a33372b",
+  "capturedAt": "2026-10-28T14:06:49.527Z",
+  "entries": [
+    {
+      "original": "docs/phase02/screenshots/1366x768-adjective.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-adjective.png",
+      "rawSha256": "897ba60497a5ad16e1c41f874fe7528c44ce45f67d030ae0fd41c12f85312fe4",
+      "sha256": "897ba60497a5ad16e1c41f874fe7528c44ce45f67d030ae0fd41c12f85312fe4",
+      "textRedacted": false,
+      "baselineSha256": "b489ffb9f47927bf897475bb71a61cc2fba2a7a57c0e1d2f59d99881750b9b69",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-food.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-food.png",
+      "rawSha256": "56eae6539bb7043c8a4e619bab53bf5fb2fd1f69186a3c253fe92388807281e1",
+      "sha256": "56eae6539bb7043c8a4e619bab53bf5fb2fd1f69186a3c253fe92388807281e1",
+      "textRedacted": false,
+      "baselineSha256": "6ef647d7af46fec81c98481ee106911d1e5f395414ff202a3429905fec4e4fdd",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-library.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-library.png",
+      "rawSha256": "579a793544ab244c89ab44fc9adcd08bd579ef9fb855d1524d9f3cc0fd57e1d2",
+      "sha256": "579a793544ab244c89ab44fc9adcd08bd579ef9fb855d1524d9f3cc0fd57e1d2",
+      "textRedacted": false,
+      "baselineSha256": "7c7edf24078d0619b49fce9b705d7a625439e355e26f333041ba1ef0b7632fd2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-noun-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-noun-back.png",
+      "rawSha256": "2905789b0b0cc37a25ac1f95e83b6e9dd5c0f3afe10278216df766aa8f6941c2",
+      "sha256": "2905789b0b0cc37a25ac1f95e83b6e9dd5c0f3afe10278216df766aa8f6941c2",
+      "textRedacted": false,
+      "baselineSha256": "1fcea125f3e2bb9dc404f0a07e15c1d5a79f814415590bb17110039564817608",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-noun-front.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-noun-front.png",
+      "rawSha256": "838f90402da29b5f7ac8360aec42a80f9e159a2278bead6f31b54fff1ed80700",
+      "sha256": "838f90402da29b5f7ac8360aec42a80f9e159a2278bead6f31b54fff1ed80700",
+      "textRedacted": false,
+      "baselineSha256": "d2958fdc3a5b25a802eae5a603925c8c4e2f51c41afb1cf57400802b859e06a6",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-pending-details.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-pending-details.png",
+      "rawSha256": "008df3a5caabb2d6dea7a0a79fd2bda931ab13d52cf2034c9a732e2a5e3de89a",
+      "sha256": "008df3a5caabb2d6dea7a0a79fd2bda931ab13d52cf2034c9a732e2a5e3de89a",
+      "textRedacted": false,
+      "baselineSha256": "14647586735027fa5e3f59657b044ba33ed78d4cd7075bff10d29d4853dafb08",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-pending-field.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-pending-field.png",
+      "rawSha256": "37dfcf8ea0d235fac24ad3c1f57aec58ccefa55574d58d09bb2fb9aa31ff7bce",
+      "sha256": "37dfcf8ea0d235fac24ad3c1f57aec58ccefa55574d58d09bb2fb9aa31ff7bce",
+      "textRedacted": false,
+      "baselineSha256": "3c1542bd82de898f453a596168bb57491948f8714b1d81e7c7c93d7d27cbecbc",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-preposition.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-preposition.png",
+      "rawSha256": "f523a4913c820fd424b7199d3396bee25c85019f3d27acaf3340b425238526f6",
+      "sha256": "f523a4913c820fd424b7199d3396bee25c85019f3d27acaf3340b425238526f6",
+      "textRedacted": false,
+      "baselineSha256": "483d08e88a6cb88be0bb2d44289f3d21fba4421dbcbef90a538df90b1c7a0318",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-verb-grammar.png",
+      "rawSha256": "37aec270861edc9451bc7aee06bdd90010f2d381ccb2c086864b9335fccce8be",
+      "sha256": "37aec270861edc9451bc7aee06bdd90010f2d381ccb2c086864b9335fccce8be",
+      "textRedacted": false,
+      "baselineSha256": "2325950ace68dfcf7ae89496f698ee903f178d57a96b0583ea52e9cb757152b7",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-verb.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-verb.png",
+      "rawSha256": "37aec270861edc9451bc7aee06bdd90010f2d381ccb2c086864b9335fccce8be",
+      "sha256": "37aec270861edc9451bc7aee06bdd90010f2d381ccb2c086864b9335fccce8be",
+      "textRedacted": false,
+      "baselineSha256": "2325950ace68dfcf7ae89496f698ee903f178d57a96b0583ea52e9cb757152b7",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-adjective.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-adjective.png",
+      "rawSha256": "ccf75d490699b6b85540b4f0a308d5e7716ff6f0bfc5aabad3daaae239fad930",
+      "sha256": "ccf75d490699b6b85540b4f0a308d5e7716ff6f0bfc5aabad3daaae239fad930",
+      "textRedacted": false,
+      "baselineSha256": "b4fa184e4c85e10cf2d9b2509dba402159806df9fe73d7d01d434ec1d581cbe2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-food.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-food.png",
+      "rawSha256": "88b46565c23b2158be503282bebcc87bfe94d5b29c7ad469abcfbdca680503e6",
+      "sha256": "88b46565c23b2158be503282bebcc87bfe94d5b29c7ad469abcfbdca680503e6",
+      "textRedacted": false,
+      "baselineSha256": "727f6525b9d69478d4336bae2a6973ff0f8e2caf214502e2d73a65b218ec12ac",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-library.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-library.png",
+      "rawSha256": "e493a715e6bc3137eef1b5961042603112082557c85981940a4031d0c5bf666c",
+      "sha256": "e493a715e6bc3137eef1b5961042603112082557c85981940a4031d0c5bf666c",
+      "textRedacted": false,
+      "baselineSha256": "4e8e500f5037154aa2280adb46091cb0082510d994964e333b975de229a5e3f3",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-noun-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-noun-back.png",
+      "rawSha256": "64bdfdf06de35bb37f9dc0be143a5f058d1555a0eb6cc2d191661ba12b5a767c",
+      "sha256": "64bdfdf06de35bb37f9dc0be143a5f058d1555a0eb6cc2d191661ba12b5a767c",
+      "textRedacted": false,
+      "baselineSha256": "2b4950da78b49e098f4e270c17e3aad4873b14df620a513ea0500fe531ebda21",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-noun-front.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-noun-front.png",
+      "rawSha256": "6281514770d3d6cbca0ec8f248cde7a198b2c8dce8a2618a7537e1aa65cb4683",
+      "sha256": "6281514770d3d6cbca0ec8f248cde7a198b2c8dce8a2618a7537e1aa65cb4683",
+      "textRedacted": false,
+      "baselineSha256": "776106c9edac5de4b444aaf3ee128a6d04f7e858fabe1bcc70b43750deef3b7e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-pending-details.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-pending-details.png",
+      "rawSha256": "4c2c61a1ce27d645be70d19676da7d85bf1ed740cad141579b583927582454f4",
+      "sha256": "4c2c61a1ce27d645be70d19676da7d85bf1ed740cad141579b583927582454f4",
+      "textRedacted": false,
+      "baselineSha256": "448cb33aa761628e9e21d1581be879e1eec5f0a24465be9be4fc3f74c0b15835",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-pending-field.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-pending-field.png",
+      "rawSha256": "286dce9ba577a2bfeec3f189b83f76819124843bb71d64c43256f9609d65b2b6",
+      "sha256": "286dce9ba577a2bfeec3f189b83f76819124843bb71d64c43256f9609d65b2b6",
+      "textRedacted": false,
+      "baselineSha256": "1d42ebafc41d7ec4380c05eda5863112b8a76125a969459d1afaa6af9a960f69",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-preposition.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-preposition.png",
+      "rawSha256": "c7ea0e5ba9bf720e4be55385c9554d698d95033b73a3238a5a303d2a378373d8",
+      "sha256": "c7ea0e5ba9bf720e4be55385c9554d698d95033b73a3238a5a303d2a378373d8",
+      "textRedacted": false,
+      "baselineSha256": "6ee46e1ab8feeae1e6c6095d936bd2217c8f05e3ee6e37e3adae752e20e2ff91",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-verb.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-verb.png",
+      "rawSha256": "0f72c14e659f1550fa9628fb27cec178b9c168727ed90fed4cddfdae13cd3cf4",
+      "sha256": "0f72c14e659f1550fa9628fb27cec178b9c168727ed90fed4cddfdae13cd3cf4",
+      "textRedacted": false,
+      "baselineSha256": "40073256be2684d23aa37804eb52e74b51668abda8c73fd88952f1f0c17f477e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-adjective.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-adjective.png",
+      "rawSha256": "5c240f45b07dd61dd6985183176ec15b468155ca26915d54482118a06e548368",
+      "sha256": "5c240f45b07dd61dd6985183176ec15b468155ca26915d54482118a06e548368",
+      "textRedacted": false,
+      "baselineSha256": "63b34c302b08e20da09d4ea879dbcfbb07e18c60905227ad5265cd26fb7a9b1a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-food.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-food.png",
+      "rawSha256": "4e0d2941011b147122a9dfc8d09ca52a4585045edbc06048ba3ca9145e047d67",
+      "sha256": "4e0d2941011b147122a9dfc8d09ca52a4585045edbc06048ba3ca9145e047d67",
+      "textRedacted": false,
+      "baselineSha256": "99de251ea9cb02ffd438431454e45de72ed104b230b3ad4ac43194df74b44937",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-library.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-library.png",
+      "rawSha256": "bf857ce9e8828bc0385d4038feb98c9d682bde9d750b40b62d464dec0adff673",
+      "sha256": "bf857ce9e8828bc0385d4038feb98c9d682bde9d750b40b62d464dec0adff673",
+      "textRedacted": false,
+      "baselineSha256": "c3d000342e34fe56d08ca601a1649e9afab99812c290b7c8623ef0daea503301",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-noun-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-noun-back.png",
+      "rawSha256": "46960cc500d0fff8191d6b929021a8ae0972d71a9414984b8af5a3901d38f086",
+      "sha256": "46960cc500d0fff8191d6b929021a8ae0972d71a9414984b8af5a3901d38f086",
+      "textRedacted": false,
+      "baselineSha256": "4e43443ee38883582daf6bddc8c731d4232ce8de24449dadb5649752a34c3088",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-noun-front.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-noun-front.png",
+      "rawSha256": "5c91ed3e7c1bff4eac434eb35510c958fe6b8da8d148a27aaafed0bbcaadfa6b",
+      "sha256": "5c91ed3e7c1bff4eac434eb35510c958fe6b8da8d148a27aaafed0bbcaadfa6b",
+      "textRedacted": false,
+      "baselineSha256": "bc0e385b81997e4c9039d26dab5111b4c0c820b248a296a6ff001db233c2990b",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-pending-details.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-pending-details.png",
+      "rawSha256": "8a31157dc6271534a74f071e754f775de09cec42ca3856f14cd9d81d4e090ff8",
+      "sha256": "8a31157dc6271534a74f071e754f775de09cec42ca3856f14cd9d81d4e090ff8",
+      "textRedacted": false,
+      "baselineSha256": "5a0fb209bd3e5cae8e008e1cf4b9c1c768086cc19e86c984288a29c602157791",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-pending-field.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-pending-field.png",
+      "rawSha256": "882fe9692bb3acde790f407e8751e9686189e4696de2820b523c15cb929d4f56",
+      "sha256": "882fe9692bb3acde790f407e8751e9686189e4696de2820b523c15cb929d4f56",
+      "textRedacted": false,
+      "baselineSha256": "0eb7e8bcca1b9cd4bd7650e47ecb3ec51864915b4a5c5906949fafcfcdad5007",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-preposition.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-preposition.png",
+      "rawSha256": "b024c138928c005926d8f724d0aa288860f3c173db1ef93d9dc72737863ed113",
+      "sha256": "b024c138928c005926d8f724d0aa288860f3c173db1ef93d9dc72737863ed113",
+      "textRedacted": false,
+      "baselineSha256": "81d11742a0ea9c1ef8bab9ee44258ec395dbeb5ad77f367d9713813d419d399f",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-verb.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-verb.png",
+      "rawSha256": "85a6aaffe41a287cc0dbb727a9a7646db4424ac290ef0302cc5787762f2aa7f7",
+      "sha256": "85a6aaffe41a287cc0dbb727a9a7646db4424ac290ef0302cc5787762f2aa7f7",
+      "textRedacted": false,
+      "baselineSha256": "a2888dd7484009109f133cbd524139e5d84ca5ca6577006244addb107819ac83",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/offline-verb.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/offline-verb.png",
+      "rawSha256": "c4b232287c1d8c08feadf4baff8e67283dbbf9fd463d8d20dcacf577fbba98f5",
+      "sha256": "c4b232287c1d8c08feadf4baff8e67283dbbf9fd463d8d20dcacf577fbba98f5",
+      "textRedacted": false,
+      "baselineSha256": "ec776098dc6707218fe047c2b4af3938447a61c69477b323f5b2131d6867a1c2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-card-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/1366x768-card-back.png",
+      "rawSha256": "0323d8a1a7ddab1d7b1d0577eb28177742c79a4574cf4b7aab80d7d14ded9ffa",
+      "sha256": "0323d8a1a7ddab1d7b1d0577eb28177742c79a4574cf4b7aab80d7d14ded9ffa",
+      "textRedacted": false,
+      "baselineSha256": "9916922e53920089ad8cf126799a7747ec8cd861d5c618c92efd1ccb9a8b3452",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/1366x768-complete.png",
+      "rawSha256": "09edbe7edb88a4fbee7a4a75bcbbab49317986cf04e6bbb93e498258ec831407",
+      "sha256": "09edbe7edb88a4fbee7a4a75bcbbab49317986cf04e6bbb93e498258ec831407",
+      "textRedacted": false,
+      "baselineSha256": "a9847578563886d7cba4cd5399e1fec50776bc46321fa8fdffa58737e0ca5b63",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-intro.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/1366x768-intro.png",
+      "rawSha256": "e09425e82f42020ae91549c9b50539679fe5c7f472ceabfe0b1ee3cc64ea6279",
+      "sha256": "e09425e82f42020ae91549c9b50539679fe5c7f472ceabfe0b1ee3cc64ea6279",
+      "textRedacted": false,
+      "baselineSha256": "388add5417ebdf16eaeb2beb6128f004b048b72f5708054dde59b64dec173f08",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/1366x768-question.png",
+      "rawSha256": "7e319b0ca9fcb9a911eccea8660f2e1816ba773780f20e2f3375a67a2690b9bf",
+      "sha256": "7e319b0ca9fcb9a911eccea8660f2e1816ba773780f20e2f3375a67a2690b9bf",
+      "textRedacted": false,
+      "baselineSha256": "f1172dc1f7d1143175e778a4bbb0775ab5fd3e7634882ff855ee37653a78c740",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/1366x768-wrong-feedback.png",
+      "rawSha256": "1fc0c61585087e61cb555c327b34ac3695983b2e3ff8ee005f0422100fb48163",
+      "sha256": "1fc0c61585087e61cb555c327b34ac3695983b2e3ff8ee005f0422100fb48163",
+      "textRedacted": false,
+      "baselineSha256": "064bbfea1f4c0dd241c4825e3b5c9ca7a45b31967a67b15e5299fb36b12b37a5",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-card-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/320x844-card-back.png",
+      "rawSha256": "9828887b5ba09028c5d73e4ea2a62345cdf25d17add2cf9428bc72659a5d5fb2",
+      "sha256": "9828887b5ba09028c5d73e4ea2a62345cdf25d17add2cf9428bc72659a5d5fb2",
+      "textRedacted": false,
+      "baselineSha256": "947603ea8d5340d592c05916135b210b7ffbf0e7b639a4dee0eee426978e8ae5",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/320x844-complete.png",
+      "rawSha256": "e19d94ae2368f6384f3df90ddcba5b27c96f830fbe5b3cdf88c804f68e433664",
+      "sha256": "e19d94ae2368f6384f3df90ddcba5b27c96f830fbe5b3cdf88c804f68e433664",
+      "textRedacted": false,
+      "baselineSha256": "8c50ea82d85603756e98958d3fdca5b61e747fe9121820e2bb4e473a81bb78a2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-intro.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/320x844-intro.png",
+      "rawSha256": "7abe3695b583ddadd9a5be02d541ac6c9ea3562d01a77e00df856f375d6f37f3",
+      "sha256": "7abe3695b583ddadd9a5be02d541ac6c9ea3562d01a77e00df856f375d6f37f3",
+      "textRedacted": false,
+      "baselineSha256": "abd1d79a347b44aaa628fa6935e78bb0ad2438b212c8b060fb1e6864abb42468",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/320x844-question.png",
+      "rawSha256": "add51d55fba68aa1cd20c3896eeb5a6e0278f6742ff747d615710c2c39e5efbe",
+      "sha256": "add51d55fba68aa1cd20c3896eeb5a6e0278f6742ff747d615710c2c39e5efbe",
+      "textRedacted": false,
+      "baselineSha256": "56c90bab1ce9f35b169cf7c0f1c0f38969f989cbb39c433aff1e543c62f20648",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/320x844-wrong-feedback.png",
+      "rawSha256": "309887755b3921ff12a4dec5dd815845ef5ab2ffc0675c5ba456d6d196f9eea3",
+      "sha256": "309887755b3921ff12a4dec5dd815845ef5ab2ffc0675c5ba456d6d196f9eea3",
+      "textRedacted": false,
+      "baselineSha256": "119ca75910fb29b8d6f5b8adbf4c03ffbb98fca45de3d0f51ec33ed20116f75e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-card-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/390x844-card-back.png",
+      "rawSha256": "ad6084df10904eb7cd21d2f23b79af35c2190eee0ccec226659c976f47f10698",
+      "sha256": "ad6084df10904eb7cd21d2f23b79af35c2190eee0ccec226659c976f47f10698",
+      "textRedacted": false,
+      "baselineSha256": "bedd4627127ccae59ac3c5b8f6d82d9367aefae83dbc5c85eb66791c418f4816",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/390x844-complete.png",
+      "rawSha256": "70d6aac8f1dc9739f362a697ceebc1fd2b2b3a0895dbd2d5cd497f679782b9fd",
+      "sha256": "70d6aac8f1dc9739f362a697ceebc1fd2b2b3a0895dbd2d5cd497f679782b9fd",
+      "textRedacted": false,
+      "baselineSha256": "4d44293fbb5c04a00f4f16364a19179204c328810d2fce8d4019b56da10f1db9",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-intro.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/390x844-intro.png",
+      "rawSha256": "e6fa56b68f53bfb0edc817eb4094bcb475a6553eca148b7a5f738791e52682e4",
+      "sha256": "e6fa56b68f53bfb0edc817eb4094bcb475a6553eca148b7a5f738791e52682e4",
+      "textRedacted": false,
+      "baselineSha256": "23db0add11fb5d24d3c468bd60e570126898d389f9dafd18fb005758da9a7166",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/390x844-question.png",
+      "rawSha256": "eb39b8c6181d2a570f19f5d496f9ce8ebc82c4be729eeedda20b7c2dca60ff1f",
+      "sha256": "eb39b8c6181d2a570f19f5d496f9ce8ebc82c4be729eeedda20b7c2dca60ff1f",
+      "textRedacted": false,
+      "baselineSha256": "5ae556b01b1663712c2167e3fdabb652256fa78629d1b4298d2ee8e19f9cb01a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/390x844-wrong-feedback.png",
+      "rawSha256": "d5d7439bba291a6830d3e6e77e83d26f51157c48de792ebeb728f96cce3182d8",
+      "sha256": "d5d7439bba291a6830d3e6e77e83d26f51157c48de792ebeb728f96cce3182d8",
+      "textRedacted": false,
+      "baselineSha256": "efe586697b0757565342f013ff3bad79356023c0d11e98efa7aec404b63ebedc",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "currentCopy": "docs/ui-palette/regression/phase03/screenshots/offline-browser-reopened.png",
+      "rawSha256": "f72431a2fd98afbfc70738bc87f8f0e44229c5794dfd597d864690560ed5db33",
+      "sha256": "f72431a2fd98afbfc70738bc87f8f0e44229c5794dfd597d864690560ed5db33",
+      "textRedacted": false,
+      "baselineSha256": "1e82ed1b241c212c3bca681e3c7bde56be7d36336e0d4c271b21ea373077e8d6",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-graded.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-graded.png",
+      "rawSha256": "47b5613487b95d587370827590c8aaf831a9db145b3c4426d4354af4d23e0147",
+      "sha256": "47b5613487b95d587370827590c8aaf831a9db145b3c4426d4354af4d23e0147",
+      "textRedacted": false,
+      "baselineSha256": "51c427366747a4027e74d88bb9ac6aeada49a8f3198eccef0d7d18f2949b4caf",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-plan.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-plan.png",
+      "rawSha256": "4d68ca3f3d0e00b536bef13313ebc763708f91aadc37ead5180472b415668fdf",
+      "sha256": "4d68ca3f3d0e00b536bef13313ebc763708f91aadc37ead5180472b415668fdf",
+      "textRedacted": false,
+      "baselineSha256": "3518cf8828aaff7162add1ec1e6b156a89e91587cd849581d2f7a7c0e8a6478c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-rating.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-rating.png",
+      "rawSha256": "91d7b5239a08a62470f848f7dbe9db4b166b20965df4cf3f2a4645c8230488e5",
+      "sha256": "91d7b5239a08a62470f848f7dbe9db4b166b20965df4cf3f2a4645c8230488e5",
+      "textRedacted": false,
+      "baselineSha256": "c021b0b00f1d971cbc537ef16f93f9812939375055b888df612401895c25a6e2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-recall.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-recall.png",
+      "rawSha256": "ba3dd3aacad1bf361582e3187436c22302c47cad9c2419e03f9575eaf97c0fa2",
+      "sha256": "ba3dd3aacad1bf361582e3187436c22302c47cad9c2419e03f9575eaf97c0fa2",
+      "textRedacted": false,
+      "baselineSha256": "b80d985a0694ed939b923c7ae271a6a0be640e1b5ba3ca2943488e7977c7a775",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-review-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-review-complete.png",
+      "rawSha256": "9be858c6e68fcce2d53d6e69c8c1d56752feedbda0e598d27b62a117d37670a6",
+      "sha256": "9be858c6e68fcce2d53d6e69c8c1d56752feedbda0e598d27b62a117d37670a6",
+      "textRedacted": false,
+      "baselineSha256": "a02efe5e73110814a641bc5b6564a31a72cc591e85f42b489197ea041d37f73e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-weak-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-weak-complete.png",
+      "rawSha256": "2613e16496c5eb4cdf743a114454ec4a4b6c1d1a9038458715d661d688c3b480",
+      "sha256": "2613e16496c5eb4cdf743a114454ec4a4b6c1d1a9038458715d661d688c3b480",
+      "textRedacted": false,
+      "baselineSha256": "f92e4470951bc0c96685f55aec93e73f63f93129d293929b04cdfddb2f1bfd64",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-weak-feedback.png",
+      "rawSha256": "bf84f1e9f4850a6eda73cbbb01cb553d11b5700aaa723eff857dc2e6fc8d703b",
+      "sha256": "bf84f1e9f4850a6eda73cbbb01cb553d11b5700aaa723eff857dc2e6fc8d703b",
+      "textRedacted": false,
+      "baselineSha256": "42960bded86c19d402efd9dacc60e06ba2f731d8b32377f1ded66e43e9ac22d0",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1280x720-weak-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1280x720-weak-question.png",
+      "rawSha256": "2b3dcdf9b1d8ff22a0c6eac02c117847bb0ba25957a0eab8aa26bfe4722c97cd",
+      "sha256": "2b3dcdf9b1d8ff22a0c6eac02c117847bb0ba25957a0eab8aa26bfe4722c97cd",
+      "textRedacted": false,
+      "baselineSha256": "46f5ed9ea85b01d24eedf8e220c0bf10b99bd07565714ac56b84ca2fa9357170",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-graded.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-graded.png",
+      "rawSha256": "6816bb1d78c597be8fc33928178a10ed21af68ab35429e2afd20a85ca6c3c2f1",
+      "sha256": "6816bb1d78c597be8fc33928178a10ed21af68ab35429e2afd20a85ca6c3c2f1",
+      "textRedacted": false,
+      "baselineSha256": "10eebc84d7143f2ef321cfaa83647195105d63dd7ca223619b2749eaada72fe4",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-plan.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-plan.png",
+      "rawSha256": "ecf46df0468b0135050482f9b693e9f8675c9dfcae718498de616b49f3b25d77",
+      "sha256": "ecf46df0468b0135050482f9b693e9f8675c9dfcae718498de616b49f3b25d77",
+      "textRedacted": false,
+      "baselineSha256": "7b940849d69dd570d9361a8894aee533bab9644fe5542f7a7b0fefe9f181c0f3",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-rating.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-rating.png",
+      "rawSha256": "5dd680851b5770835d1f32629e2741eae41a2aad195622ebde232770993522c5",
+      "sha256": "5dd680851b5770835d1f32629e2741eae41a2aad195622ebde232770993522c5",
+      "textRedacted": false,
+      "baselineSha256": "821aafcfbd2b6beec8553ff5eb028b75286861153c754d64e4b6f2fdf21d5653",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-recall.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-recall.png",
+      "rawSha256": "7a30a2aff05da1d94da3d952149ce8e3442e5c1c7febc37f1aa9ed855a4e75ca",
+      "sha256": "7a30a2aff05da1d94da3d952149ce8e3442e5c1c7febc37f1aa9ed855a4e75ca",
+      "textRedacted": false,
+      "baselineSha256": "22d88c822c834290563d9108ca0f710764dc56d5301c04b76032d23416e3940e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-review-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-review-complete.png",
+      "rawSha256": "29dbcba9abfebb834b12fb635139124ea2072d638d741f5606a2a9cb5ac2595e",
+      "sha256": "29dbcba9abfebb834b12fb635139124ea2072d638d741f5606a2a9cb5ac2595e",
+      "textRedacted": false,
+      "baselineSha256": "13ac3453735bb826af0a61811693601c60447a8a351f0cbca1931a4d90641768",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-weak-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-weak-complete.png",
+      "rawSha256": "3e03c0b92ca3563d1597c233f9ba7828ea2562153bf994e703359999d091f252",
+      "sha256": "3e03c0b92ca3563d1597c233f9ba7828ea2562153bf994e703359999d091f252",
+      "textRedacted": false,
+      "baselineSha256": "42d3645d87d6483ae8e5c290052dfd12a7baa8520db6c2eabc1302661573293f",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-weak-feedback.png",
+      "rawSha256": "d72cfa4528115b131bf5db5e21f37b179e7c682522f6c1873404881854ee02e0",
+      "sha256": "d72cfa4528115b131bf5db5e21f37b179e7c682522f6c1873404881854ee02e0",
+      "textRedacted": false,
+      "baselineSha256": "52addc0453eb0017687336fab4f40f430e16d7e7ee4479a3063cafa036edff22",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1366x768-weak-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1366x768-weak-question.png",
+      "rawSha256": "5d5ee3c67cc04054b3939df05ec5da39539b6641440295e9add04a59c74a1a4e",
+      "sha256": "5d5ee3c67cc04054b3939df05ec5da39539b6641440295e9add04a59c74a1a4e",
+      "textRedacted": false,
+      "baselineSha256": "8c6d805135dcf56d14984678166636aeaab680aad9d68cf02500c8257457d5b5",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-graded.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-graded.png",
+      "rawSha256": "993cf3ac36540dd9cb7f21a5ebffee4127df2564bb247b69c60db20a665709e1",
+      "sha256": "993cf3ac36540dd9cb7f21a5ebffee4127df2564bb247b69c60db20a665709e1",
+      "textRedacted": false,
+      "baselineSha256": "db3e4b19203bf62397f8334572f514df8825cf25fb620f247194fda1a7c8b4ab",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-plan.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-plan.png",
+      "rawSha256": "9a11ec2b19989e77a7aef341ccc448bc059e22ca7fd3b537d58580137e8f96af",
+      "sha256": "9a11ec2b19989e77a7aef341ccc448bc059e22ca7fd3b537d58580137e8f96af",
+      "textRedacted": false,
+      "baselineSha256": "0ad94df9160e00758baa8fafd6a7775fb045e029c837b35a3b766f21df4b9e90",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-rating.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-rating.png",
+      "rawSha256": "ccb8cb61bbb3bd4fdf23512799394a7c92a4b0a9b7973e52b9f46bf0f2e96c19",
+      "sha256": "ccb8cb61bbb3bd4fdf23512799394a7c92a4b0a9b7973e52b9f46bf0f2e96c19",
+      "textRedacted": false,
+      "baselineSha256": "57a739a07bdfb3d99b8edb02102c937f1f7bb1ff516220ec285056cd90a24beb",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-recall.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-recall.png",
+      "rawSha256": "b5a92132aaa058ee289c61bb39a71191a77e8014667f00aad31637e99657b328",
+      "sha256": "b5a92132aaa058ee289c61bb39a71191a77e8014667f00aad31637e99657b328",
+      "textRedacted": false,
+      "baselineSha256": "2b6ab7dca64768a689cbd515d34c159a30fd564ce1f4353c9e2bb9638c213735",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-review-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-review-complete.png",
+      "rawSha256": "f57afc9ba9c6e7deb2dad6aa0680ce4dc9a1519d6810517fcfde8b9c7a2a2edb",
+      "sha256": "f57afc9ba9c6e7deb2dad6aa0680ce4dc9a1519d6810517fcfde8b9c7a2a2edb",
+      "textRedacted": false,
+      "baselineSha256": "dfeee045176486bce9e84752f73b9dba352afcd09900f08ef11879e8d7b36c6a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-weak-complete.png",
+      "rawSha256": "1ed93707ecb077babf41eb7b2611f030826fac821697bda81621e9f20c4b3c90",
+      "sha256": "1ed93707ecb077babf41eb7b2611f030826fac821697bda81621e9f20c4b3c90",
+      "textRedacted": false,
+      "baselineSha256": "416ff164b77044aa52854bb58d8467134ea014132ad0a69773b6746dce38e621",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-weak-feedback.png",
+      "rawSha256": "8f6a4543ee9432ec1473131ff2aa8726c492e7e650c2367e756b63b79a63c3b4",
+      "sha256": "8f6a4543ee9432ec1473131ff2aa8726c492e7e650c2367e756b63b79a63c3b4",
+      "textRedacted": false,
+      "baselineSha256": "43d02cb45c1c8ea3529cf469f938df26c2f92dbc204b4c15440da062cd1a3e81",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/1920x1080-weak-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/1920x1080-weak-question.png",
+      "rawSha256": "049295171b5165f9f30dd3c80ebce459527befe1b0c4a9eaaccad065dbc69097",
+      "sha256": "049295171b5165f9f30dd3c80ebce459527befe1b0c4a9eaaccad065dbc69097",
+      "textRedacted": false,
+      "baselineSha256": "88bd17c2b9ad40fed758acf7cc03cf5726f48a6c05aae7dd21e8b0995de9ab1e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-graded.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-graded.png",
+      "rawSha256": "b1f2c758ecca922bf894c56b8f923de61ff88bb95af9182f948866e82daecd66",
+      "sha256": "b1f2c758ecca922bf894c56b8f923de61ff88bb95af9182f948866e82daecd66",
+      "textRedacted": false,
+      "baselineSha256": "c92a0bfa4d9909b3226066a3c0c3d56037820a5a739fab26a98b5b2e679b0fff",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-plan.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-plan.png",
+      "rawSha256": "1e00311922f2c7017a8f7dd21f6652ec637c2c3fc3dc4f9cab39b8c4497560b1",
+      "sha256": "1e00311922f2c7017a8f7dd21f6652ec637c2c3fc3dc4f9cab39b8c4497560b1",
+      "textRedacted": false,
+      "baselineSha256": "628542e5b05bb8ee7579434f1b5b46b5f00bd948c32754df3dee2c2ca83983e2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-rating.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-rating.png",
+      "rawSha256": "5956e46f0a432b144d905db25a43568bdc9fb2278b58a3f08bbc2c9ea6d3ce5c",
+      "sha256": "5956e46f0a432b144d905db25a43568bdc9fb2278b58a3f08bbc2c9ea6d3ce5c",
+      "textRedacted": false,
+      "baselineSha256": "944bbbed472970892645fd1c8501d8bb8a7f760f244f8c08d016619982319f1e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-recall.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-recall.png",
+      "rawSha256": "e0bde90d218a9a52dca9a283e00d6005fcb985a861c1fabe7902742575fbe4b2",
+      "sha256": "e0bde90d218a9a52dca9a283e00d6005fcb985a861c1fabe7902742575fbe4b2",
+      "textRedacted": false,
+      "baselineSha256": "89ed15e34ecc4bc4faf76c6578382228f74361faada31a751b0ea7f44c9f56f3",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-review-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-review-complete.png",
+      "rawSha256": "27ffd2d7ed6dac07f3e4d644a01239adb45f8f035af9707743c6ad3ad221e2e2",
+      "sha256": "27ffd2d7ed6dac07f3e4d644a01239adb45f8f035af9707743c6ad3ad221e2e2",
+      "textRedacted": false,
+      "baselineSha256": "afa99b6b7e61af097da12a0dee0e5ec8c85bcc790141751f4c47a1f36db03402",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-weak-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-weak-complete.png",
+      "rawSha256": "fd7bfb2e79ef049de3e8dffc3edd6f2fed36d6bae713ee604c0dab2f02bd1afd",
+      "sha256": "fd7bfb2e79ef049de3e8dffc3edd6f2fed36d6bae713ee604c0dab2f02bd1afd",
+      "textRedacted": false,
+      "baselineSha256": "16fd4204c1577c676fdbb5ddb1728bd8a79c73f360ad95f487ec4b6e278e9642",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-weak-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-weak-feedback.png",
+      "rawSha256": "54f6e3adace25f12942ebac10062d9675e1996e69ab1f3ee25620e17cba07d28",
+      "sha256": "54f6e3adace25f12942ebac10062d9675e1996e69ab1f3ee25620e17cba07d28",
+      "textRedacted": false,
+      "baselineSha256": "9969df5e3e6209d3544df196b0fe982f04514b63e71b86a25c0623ae3819a1fb",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/320x844-weak-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/320x844-weak-question.png",
+      "rawSha256": "65d06e757233c92ef5e459ecdfec380c936020578e72731ae33b5c1cf96a54c9",
+      "sha256": "65d06e757233c92ef5e459ecdfec380c936020578e72731ae33b5c1cf96a54c9",
+      "textRedacted": false,
+      "baselineSha256": "e5cd5d938aa2297eb2a41ca9d9f96feab90f5a5d1d99fcae67f571ccfcf73756",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-graded.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-graded.png",
+      "rawSha256": "418e6b57ab4e3b1baa359d3804c3ad495f3197e5066f48beab8371854d67c490",
+      "sha256": "418e6b57ab4e3b1baa359d3804c3ad495f3197e5066f48beab8371854d67c490",
+      "textRedacted": false,
+      "baselineSha256": "b2f58203d809b62ed1a912e49048f47c512fc4ec55a7814d95770bb891a97dc3",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-plan.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-plan.png",
+      "rawSha256": "c409a4dc1ded2eff35e3f7a5930c40559c4c0e609bc210edb3c6032cc85da56f",
+      "sha256": "c409a4dc1ded2eff35e3f7a5930c40559c4c0e609bc210edb3c6032cc85da56f",
+      "textRedacted": false,
+      "baselineSha256": "cfdf72af4357c3cbc95ad8f933ff0932c1e045c9f0debba5f693e539e984a878",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-rating.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-rating.png",
+      "rawSha256": "8f30ad9145525c5621467fadd5f9a060d28b9558aa7e4dae741b94c79d8b86c1",
+      "sha256": "8f30ad9145525c5621467fadd5f9a060d28b9558aa7e4dae741b94c79d8b86c1",
+      "textRedacted": false,
+      "baselineSha256": "9919237a21869edca2ce3d95a124f1e0b94b384023462588c5edf28647dd684a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-recall.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-recall.png",
+      "rawSha256": "449064be93bb390a2a144979082dc97749fca1d3c193a3d3bb050edd0819b8eb",
+      "sha256": "449064be93bb390a2a144979082dc97749fca1d3c193a3d3bb050edd0819b8eb",
+      "textRedacted": false,
+      "baselineSha256": "cbd73c7300d9cb1ba653cf15088c675932c1ec15626b84d6fdd1d13abb747e4f",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-review-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-review-complete.png",
+      "rawSha256": "9ea94a0db67adec25f140bd857c738bc26c32440a52231976045df05daf5122c",
+      "sha256": "9ea94a0db67adec25f140bd857c738bc26c32440a52231976045df05daf5122c",
+      "textRedacted": false,
+      "baselineSha256": "d3efe24954dbe4a6b8551396b0860f666b9413b259d67ce1d6309b467fbd5b99",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-weak-complete.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-weak-complete.png",
+      "rawSha256": "f372cceb1b85bea7f70886781ed75128551ebf28fb7d41b7c72ec295e3000687",
+      "sha256": "f372cceb1b85bea7f70886781ed75128551ebf28fb7d41b7c72ec295e3000687",
+      "textRedacted": false,
+      "baselineSha256": "42a27b0fc76fc976f1a50bba7d77b1073472e2c20e4d908a187a21d0526847e1",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-weak-feedback.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-weak-feedback.png",
+      "rawSha256": "80a15ba1972e0da43b626fd407734f8d87e0f2e18908d9dc2a5602de0579b8c1",
+      "sha256": "80a15ba1972e0da43b626fd407734f8d87e0f2e18908d9dc2a5602de0579b8c1",
+      "textRedacted": false,
+      "baselineSha256": "1f2e170115ba246bf09e6c3aed7db3e98fd22b065f4832f12a22a7e2a48d8c80",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/390x844-weak-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/390x844-weak-question.png",
+      "rawSha256": "1d8f03abffefca00bd6484f2372fc6ee789065a7751bb70645f8d94283ec4e95",
+      "sha256": "1d8f03abffefca00bd6484f2372fc6ee789065a7751bb70645f8d94283ec4e95",
+      "textRedacted": false,
+      "baselineSha256": "3d4f2af091589c69bd6b6cb32f6bd90ace968fdf3b2d096fec65504887b269c1",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase04/screenshots/offline-review-restored.png",
+      "currentCopy": "docs/ui-palette/regression/phase04/screenshots/offline-review-restored.png",
+      "rawSha256": "b98456ff7869793d9d85379a1f499f9a4a8f5a10615a516101a25311d3aceba5",
+      "sha256": "b98456ff7869793d9d85379a1f499f9a4a8f5a10615a516101a25311d3aceba5",
+      "textRedacted": false,
+      "baselineSha256": "6d32ab4c3de64078284eb27aa81e408b81c0ac4ccb8777826ea8ba0a124a346d",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-gern.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/1366-gern.png",
+      "rawSha256": "12de7c1a22b5b46f67b727709f5b4cf88af083b1597140991a9f8255344bf736",
+      "sha256": "12de7c1a22b5b46f67b727709f5b4cf88af083b1597140991a9f8255344bf736",
+      "textRedacted": false,
+      "baselineSha256": "6323d54523b2f16b8eafe579c71142f68c569d9bf1381927eb1d353cee125d58",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-greetings.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/1366-greetings.png",
+      "rawSha256": "c10b9686e7082036689306d6252075743580a6fe8ebdf29c60495ea937aa7147",
+      "sha256": "c10b9686e7082036689306d6252075743580a6fe8ebdf29c60495ea937aa7147",
+      "textRedacted": false,
+      "baselineSha256": "7c2b7e2ad8f728b89c17deaf1cd8200bc494bc92280b0766a9c052375e6e008e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-milk-pending.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/1366-milk-pending.png",
+      "rawSha256": "597f9fbd52211713e53a874007e54f77e46a3497bbb779d50c0f101af5309d40",
+      "sha256": "597f9fbd52211713e53a874007e54f77e46a3497bbb779d50c0f101af5309d40",
+      "textRedacted": false,
+      "baselineSha256": "7ffe78e7ed14da7711d2a0c6169df64a1b9aa3a91d7eec1643afa5308a2b1a6c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/1366-sein.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/1366-sein.png",
+      "rawSha256": "d1a5fcba89dd865197326919f1900607fb3df9da0d1e47cef3e00a432da883c6",
+      "sha256": "d1a5fcba89dd865197326919f1900607fb3df9da0d1e47cef3e00a432da883c6",
+      "textRedacted": false,
+      "baselineSha256": "d5188423458eb9dc1f52fb49ca579fc62d47eeeced61a143aee4d69829e5b09e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-gern.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/320-gern.png",
+      "rawSha256": "077bf88069719c74eaaa9ff363f73f56f805d196b4d9ac799871113ab8e2642c",
+      "sha256": "077bf88069719c74eaaa9ff363f73f56f805d196b4d9ac799871113ab8e2642c",
+      "textRedacted": false,
+      "baselineSha256": "0ee90124bd13a0d18c8e31e3b999a8e5338e56c12cfa04247206fc190a6de40b",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-greetings.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/320-greetings.png",
+      "rawSha256": "a2fb6e9f40fb10118e25ee05f333411a52da31c48cef10db767a7c47ece03348",
+      "sha256": "a2fb6e9f40fb10118e25ee05f333411a52da31c48cef10db767a7c47ece03348",
+      "textRedacted": false,
+      "baselineSha256": "565ad4fbb896dc8768a7d05fd2d3c9268767e2c70b9cb8b9a0c144f0bff9ac20",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-milk-pending.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/320-milk-pending.png",
+      "rawSha256": "1548ab5ba16a177a3124dd90f234f92fbd517b29f44ac0b7640fe4e1c6dc7bfa",
+      "sha256": "1548ab5ba16a177a3124dd90f234f92fbd517b29f44ac0b7640fe4e1c6dc7bfa",
+      "textRedacted": false,
+      "baselineSha256": "4b63dea0b6b4c285695894c195be6f0c9d992e38fd00f1aec81d55ead198d60a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase05/screenshots/320-sein.png",
+      "currentCopy": "docs/ui-palette/regression/phase05/screenshots/320-sein.png",
+      "rawSha256": "7ad0eb9c293cbc0a152cd526c44b4809285089f577127bfd532568b135ba240a",
+      "sha256": "7ad0eb9c293cbc0a152cd526c44b4809285089f577127bfd532568b135ba240a",
+      "textRedacted": false,
+      "baselineSha256": "71c75d9b281d7a40bfe78588c1d1845b125d50e2387823e168300e877686e865",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "rawSha256": "3c0ee626f1e7ea90c31d9451aa304953c6c00df53550c52e7ec47542d0419193",
+      "sha256": "3c0ee626f1e7ea90c31d9451aa304953c6c00df53550c52e7ec47542d0419193",
+      "textRedacted": false,
+      "baselineSha256": "f6f0e9e366f596be58200e397fade64e60a24891982d02674d3163faaefd8f69",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "rawSha256": "10e1a5a15d58766234dff7f8045635102a8b3d0b7473c07be5c3599bbb33ab73",
+      "sha256": "10e1a5a15d58766234dff7f8045635102a8b3d0b7473c07be5c3599bbb33ab73",
+      "textRedacted": false,
+      "baselineSha256": "4463708945b807c2e3666cfb1d730ca454f99dc9fb2019588e7f635e688b29b2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/320-restore-preview.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/320-restore-preview.png",
+      "rawSha256": "5ebaf66b7fe1bbaa34fc3ff3cae352a9adca494a64aed05d061829f98696c211",
+      "sha256": "5ebaf66b7fe1bbaa34fc3ff3cae352a9adca494a64aed05d061829f98696c211",
+      "textRedacted": false,
+      "baselineSha256": "c67b138f6f7e553c502ba1dff9de2464cf554b967c7843c063f95313e9779ce0",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/390-restore-preview.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/390-restore-preview.png",
+      "rawSha256": "0c3e411c539246b85e46d5c0c4f7e5fbfc169eaf7610acffc75ced19c7a4d161",
+      "sha256": "0c3e411c539246b85e46d5c0c4f7e5fbfc169eaf7610acffc75ced19c7a4d161",
+      "textRedacted": false,
+      "baselineSha256": "f22d8a8d6ddcce2f0887609c44b120baac7f937669bc9011dab888284ed97cf1",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/offline-restored-records.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/offline-restored-records.png",
+      "rawSha256": "350855de03a7ca53abdb54cde60a7abd9831f4a1b1ba7ed9df850cb98fbe41a1",
+      "sha256": "350855de03a7ca53abdb54cde60a7abd9831f4a1b1ba7ed9df850cb98fbe41a1",
+      "textRedacted": false,
+      "baselineSha256": "e37e58354b8a53e3b0fc9c49126ff525cfae9c49a27675b50574cc73b71272b4",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/restore-failure-rollback.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/restore-failure-rollback.png",
+      "rawSha256": "35d18110e69f64ec927a6fe68521458dc18b244b988dee9a6fabd66f98915545",
+      "sha256": "35d18110e69f64ec927a6fe68521458dc18b244b988dee9a6fabd66f98915545",
+      "textRedacted": false,
+      "baselineSha256": "0c59a98b58cb26d7536a6fcccb9237791c7e36880d8e342f575016ff96e33575",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/screenshots/updated-records.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/screenshots/updated-records.png",
+      "rawSha256": "d90508b45146cf80152ea347f8e47a98bb216494b880efa14a179246247b23e3",
+      "sha256": "d90508b45146cf80152ea347f8e47a98bb216494b880efa14a179246247b23e3",
+      "textRedacted": false,
+      "baselineSha256": "3ed9cc9533ae39163bf271dc590819727c7db92869a03d8caf4fc053aa081af4",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/tts-fix/screenshots/1366-wasser.png",
+      "rawSha256": "3c523befd4f415dbe0b38de3cad8ff9aef1923f571e457e3901265455afbcd27",
+      "sha256": "3c523befd4f415dbe0b38de3cad8ff9aef1923f571e457e3901265455afbcd27",
+      "textRedacted": false,
+      "baselineSha256": "40ba17fb61f71abd8ae31b234a512790b6d83a842a2c388f2eeaa4d0f117fc02",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/tts-fix/screenshots/320-wasser.png",
+      "rawSha256": "a99ae69f25b547a6244434878a946f3be3cf7348a58853cc63e7838ac1c3b9f8",
+      "sha256": "a99ae69f25b547a6244434878a946f3be3cf7348a58853cc63e7838ac1c3b9f8",
+      "textRedacted": false,
+      "baselineSha256": "2e40e3c58627ae4909206031589b63c7222c72d3750085cff2344d76bddf4272",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "currentCopy": "docs/ui-palette/regression/phase06/tts-fix/screenshots/390-wasser.png",
+      "rawSha256": "a76130d988ecaeb1eb2b05a0cb069c811c0136358e15bb2891c9a973cc31fdcd",
+      "sha256": "a76130d988ecaeb1eb2b05a0cb069c811c0136358e15bb2891c9a973cc31fdcd",
+      "textRedacted": false,
+      "baselineSha256": "d13682f1e389c3702dc2fef996d7c0edef4951f2f925b848be785c17781fe48a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-competition.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-competition.png",
+      "rawSha256": "ecd7dad43cef33543266e466d9dd5b9323b53f6a83ca03a1f1f8038a67d10840",
+      "sha256": "ecd7dad43cef33543266e466d9dd5b9323b53f6a83ca03a1f1f8038a67d10840",
+      "textRedacted": false,
+      "baselineSha256": "a992b5ae161457210a0d15f64bdc4baae0e039c3a59bd86c4828372f6b8ac29b",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-empty.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-empty.png",
+      "rawSha256": "22ec104a563e9e46e44fde476f53aff9c4ec35243380eb9c720c1a8945713d37",
+      "sha256": "22ec104a563e9e46e44fde476f53aff9c4ec35243380eb9c720c1a8945713d37",
+      "textRedacted": false,
+      "baselineSha256": "684df3d8bea57698e0b38afb91f40ae10f422efb237f4b2dfb331d6b496e4b60",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-home.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-home.png",
+      "rawSha256": "7071105eb1e7197327a30ad6fb65868df86792b77abff97d4ede219442a61197",
+      "sha256": "7071105eb1e7197327a30ad6fb65868df86792b77abff97d4ede219442a61197",
+      "textRedacted": false,
+      "baselineSha256": "22b1a3aa39f3cc66a30b76081e10900bcb896998514414bb5bac203074172b3c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-library.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-library.png",
+      "rawSha256": "2789abccae836da6fc3201225ed0a7a9f8a0cbfdd27fd7b7acc740397a896916",
+      "sha256": "2789abccae836da6fc3201225ed0a7a9f8a0cbfdd27fd7b7acc740397a896916",
+      "textRedacted": false,
+      "baselineSha256": "a6a8e105d058bd9f4528cc6e1557f455cd98392341208c3be00d7ba2a5c8fa26",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-question.png",
+      "rawSha256": "3d016bee0d4fb9354e857b89656238635240f6f42d70bf522ddd895fa01165f1",
+      "sha256": "3d016bee0d4fb9354e857b89656238635240f6f42d70bf522ddd895fa01165f1",
+      "textRedacted": false,
+      "baselineSha256": "3ce1024f6457b79e3542b2517eaf5b89820829d0a2deb83b0537582158e5614c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-records.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-records.png",
+      "rawSha256": "1c2fed394ba841cffcd232a7908708dcfa2a989e360d3a3e669671b33c46531c",
+      "sha256": "1c2fed394ba841cffcd232a7908708dcfa2a989e360d3a3e669671b33c46531c",
+      "textRedacted": false,
+      "baselineSha256": "66eb4f5a056e5164b02f8899727543570cffc55d2aed85ff0b5a33c927a23da6",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-restore-preview.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-restore-preview.png",
+      "rawSha256": "d86464c4639cf36dd757a291e064c2685fc7656399dc8b32bc0e90e42e710946",
+      "sha256": "d86464c4639cf36dd757a291e064c2685fc7656399dc8b32bc0e90e42e710946",
+      "textRedacted": false,
+      "baselineSha256": "9837713867603da41a0ae911baf80e17cd87dc3d72f0ab83f02d459ac854a9cd",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-review-empty.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-review-empty.png",
+      "rawSha256": "323e86e6a24a45d3639e387646c73184943cf6422a25b8ea154c7abf13d8bbdc",
+      "sha256": "323e86e6a24a45d3639e387646c73184943cf6422a25b8ea154c7abf13d8bbdc",
+      "textRedacted": false,
+      "baselineSha256": "e4bea53a575a8559626ca9e05364d534d3427d6c5ee0e891fd96c4205a2dbef7",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-settings.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-settings.png",
+      "rawSha256": "a9408432febbee2c62b829dd58a3f0f50e5139d25877e0229a940cc3d0d4f9db",
+      "sha256": "a9408432febbee2c62b829dd58a3f0f50e5139d25877e0229a940cc3d0d4f9db",
+      "textRedacted": false,
+      "baselineSha256": "b17d5419bfe8caa72ceb04aa62b586daf7f99e9a590216febdf2d1a93a20f866",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-study.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-study.png",
+      "rawSha256": "3e577334ed95a27fda3a86b5e0eabf35f154b6a0562571381d06418bdb8343c4",
+      "sha256": "3e577334ed95a27fda3a86b5e0eabf35f154b6a0562571381d06418bdb8343c4",
+      "textRedacted": false,
+      "baselineSha256": "82ae136c0e3ffb1f9135eef92aa8ca12c10f9c8929426327f085623992edc47e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/1366-word-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/1366-word-back.png",
+      "rawSha256": "e075c33ad1ea52fcf058a860b06705cf3969ea7f9ad780d30201459f8445932f",
+      "sha256": "e075c33ad1ea52fcf058a860b06705cf3969ea7f9ad780d30201459f8445932f",
+      "textRedacted": false,
+      "baselineSha256": "0332d9d9c86deedfa818c7d08133738f6ce6d671bf180689e06322396811ac67",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-competition.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-competition.png",
+      "rawSha256": "8bdcdbeedae501d54dc8cd4c1769eb7170dc748a939779b974eafc0d702d199e",
+      "sha256": "8bdcdbeedae501d54dc8cd4c1769eb7170dc748a939779b974eafc0d702d199e",
+      "textRedacted": false,
+      "baselineSha256": "11fa3a5ae825109f2ec072d1eab3ecde6ee05308695db05a5798fa55343deab8",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-empty.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-empty.png",
+      "rawSha256": "18f982442335ca8639bed0b7fa82c1850abba30a931ce99e5a1826402d7a9cc9",
+      "sha256": "18f982442335ca8639bed0b7fa82c1850abba30a931ce99e5a1826402d7a9cc9",
+      "textRedacted": false,
+      "baselineSha256": "a640ff760cf1f60447ad27a33674564348731e8665fb5eae1727a7f16bf604a8",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-home.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-home.png",
+      "rawSha256": "b9da005965c92e6e49e7c45167ebd3cb81557be44a1752bcaf66757318c0dffd",
+      "sha256": "b9da005965c92e6e49e7c45167ebd3cb81557be44a1752bcaf66757318c0dffd",
+      "textRedacted": false,
+      "baselineSha256": "e84ead0cbe545e330a4988215c062d5cf39fe19d0a6d4584dedf8123f05a014a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-library.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-library.png",
+      "rawSha256": "8c21f772029cb9ca2b9666c6d083321fa3320573026d19f7c700d48641240753",
+      "sha256": "8c21f772029cb9ca2b9666c6d083321fa3320573026d19f7c700d48641240753",
+      "textRedacted": false,
+      "baselineSha256": "e62fdf66131aacb8f3f0e5ba1f2958e58232c73ae2a9638ff49e3e5dc59f8657",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-question.png",
+      "rawSha256": "5f6f8ffe6bc4aa77c9c8940d9fa521dc0b02e396c8bdf6aebbc77d91923728d2",
+      "sha256": "5f6f8ffe6bc4aa77c9c8940d9fa521dc0b02e396c8bdf6aebbc77d91923728d2",
+      "textRedacted": false,
+      "baselineSha256": "2d9160b2564addbf205820d730f0871393fd1ac9bfbeb867788d8b7251910319",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-records.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-records.png",
+      "rawSha256": "47b389d18d4421eed4b06b9fed55313771e331bce00a2eb1152cafe36a554116",
+      "sha256": "47b389d18d4421eed4b06b9fed55313771e331bce00a2eb1152cafe36a554116",
+      "textRedacted": false,
+      "baselineSha256": "d7ec5e2de9a1ca58675021647aacd278a47e137164b3d8fa10515f95083b4595",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-restore-preview.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-restore-preview.png",
+      "rawSha256": "9a9f60b959de4364675271dce96dc7d377e826f6bf5152b112878d790bee861e",
+      "sha256": "9a9f60b959de4364675271dce96dc7d377e826f6bf5152b112878d790bee861e",
+      "textRedacted": false,
+      "baselineSha256": "cd16ecd046e9ce929a2c96f516e33715badc5937aa9bcdaf997e969503dc7a36",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-review-empty.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-review-empty.png",
+      "rawSha256": "089889ac68719d4880b7a4970960f811d09e5dc5f666f1c8c87c37de7c650454",
+      "sha256": "089889ac68719d4880b7a4970960f811d09e5dc5f666f1c8c87c37de7c650454",
+      "textRedacted": false,
+      "baselineSha256": "aa75be39f6690ed6e97737905ad8672e99938cab73e01ae351bd0db12f1f32ea",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-settings.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-settings.png",
+      "rawSha256": "e32830ca5f63ac8eda611371b406d15246c8061f1426e0e13b31628964c8f801",
+      "sha256": "e32830ca5f63ac8eda611371b406d15246c8061f1426e0e13b31628964c8f801",
+      "textRedacted": false,
+      "baselineSha256": "47bfed29cda30cb888c742d0d31aff4f5a70aa7040191fe0d7c33afcac3fb67e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-study.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-study.png",
+      "rawSha256": "7565deb09eada20e5295e8a5adf164383a7bb06e6a3b4d0f8be5bb54a26c639d",
+      "sha256": "7565deb09eada20e5295e8a5adf164383a7bb06e6a3b4d0f8be5bb54a26c639d",
+      "textRedacted": false,
+      "baselineSha256": "83c09352c544895cf055840c1c0d377bb7b2600c7a634b21774f60dde067f7ce",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/320-word-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/320-word-back.png",
+      "rawSha256": "1bd24cb0cc39f428a53f691462eb544c673c0dab7bdcecb4aadb1b6dc1802b67",
+      "sha256": "1bd24cb0cc39f428a53f691462eb544c673c0dab7bdcecb4aadb1b6dc1802b67",
+      "textRedacted": false,
+      "baselineSha256": "bf5c0e25164974575d6d5a6c15b8b55b52f2e1071ca65ddeab7b78f642fdd709",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-competition.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-competition.png",
+      "rawSha256": "73b32c8e9e124c531926bd10dc09f41cd80d63a2b8a906a9ebd210c05d4993ab",
+      "sha256": "73b32c8e9e124c531926bd10dc09f41cd80d63a2b8a906a9ebd210c05d4993ab",
+      "textRedacted": false,
+      "baselineSha256": "677ad1abf810946c521825fccfd66242b5acbd5f30ab87a6bfe2fc5b8232ab6d",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-empty.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-empty.png",
+      "rawSha256": "c8ce3231736a454ecb0fecf311e9692d278fb4787f7a287de292ebd2125c342f",
+      "sha256": "c8ce3231736a454ecb0fecf311e9692d278fb4787f7a287de292ebd2125c342f",
+      "textRedacted": false,
+      "baselineSha256": "13d0ad69f4c6bc3bfce1f4e82c39d9b3a423b1ef06af14d1fd43086bc186fd27",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-home.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-home.png",
+      "rawSha256": "10fda4be63f8511723bce8642945059a10beced24e91cdaef86c2922cb8cd656",
+      "sha256": "10fda4be63f8511723bce8642945059a10beced24e91cdaef86c2922cb8cd656",
+      "textRedacted": false,
+      "baselineSha256": "6266538ce0dd394b586cf8722afaf790cbde49da54786101e63ef1cc8555a9b3",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-library.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-library.png",
+      "rawSha256": "08c0149450e7e8c51c4b84d7f6697372dd37101200e40debabc76e4be96716c0",
+      "sha256": "08c0149450e7e8c51c4b84d7f6697372dd37101200e40debabc76e4be96716c0",
+      "textRedacted": false,
+      "baselineSha256": "26ce9d40efbcfb859f52f9c2e9253b4a1be305e623d7ce93392a81ae6b919abc",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-question.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-question.png",
+      "rawSha256": "9094759ad6e1eb5caeec2444ec6a5e55ddbbd6326189af56a6056d42d84c9411",
+      "sha256": "9094759ad6e1eb5caeec2444ec6a5e55ddbbd6326189af56a6056d42d84c9411",
+      "textRedacted": false,
+      "baselineSha256": "e1b5559b48c208c36ce311c5d0f29989e8a47d63d9168eb6a6bd847aff233b38",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-records.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-records.png",
+      "rawSha256": "574db42a135e30326c276b83883f3396dc6011938a7360f1640ec9f37e007b9a",
+      "sha256": "574db42a135e30326c276b83883f3396dc6011938a7360f1640ec9f37e007b9a",
+      "textRedacted": false,
+      "baselineSha256": "72864bd6bcdc291ba18fcfb79ce562e0609f7bf0e53a0f7ea4be523afb30a845",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-restore-preview.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-restore-preview.png",
+      "rawSha256": "654db6be505f9ff103ec34d526854cd7b5ae774e260b282994dc0a1cfcba489a",
+      "sha256": "654db6be505f9ff103ec34d526854cd7b5ae774e260b282994dc0a1cfcba489a",
+      "textRedacted": false,
+      "baselineSha256": "4b2d12b3043b23b69222e2cd9087654011d9a4aeee4f33e858b340723e2c08ea",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-review-empty.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-review-empty.png",
+      "rawSha256": "e10583d3052ac0901add2cd365d5f0f101faa579a183c2cf07fa32341201618c",
+      "sha256": "e10583d3052ac0901add2cd365d5f0f101faa579a183c2cf07fa32341201618c",
+      "textRedacted": false,
+      "baselineSha256": "d24870701ad6ee2c018d67c1315017e441fc4100799150cc2f4d5ce174a82af5",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-settings.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-settings.png",
+      "rawSha256": "cfe67d9f0e334c9e1fbc05e9455a26ad3ab768184da67e97f358c8c7955357cd",
+      "sha256": "cfe67d9f0e334c9e1fbc05e9455a26ad3ab768184da67e97f358c8c7955357cd",
+      "textRedacted": false,
+      "baselineSha256": "231b43a3668368c94cd69ada48db3ddbd48945d42e82e3c8bf3aa04b4fca662b",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-study.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-study.png",
+      "rawSha256": "fc95525d88c6e119d9648b66aefd3744af09e14d890ae40df3f32275b1a21f08",
+      "sha256": "fc95525d88c6e119d9648b66aefd3744af09e14d890ae40df3f32275b1a21f08",
+      "textRedacted": false,
+      "baselineSha256": "1fc6049bce30bf04c25a7d871c07991643f4a1c5f5b8f7127e985b03fde3e042",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/390-word-back.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/390-word-back.png",
+      "rawSha256": "f3dfc2b334dfa7d94eca0ea04dcc8f84fe0a7273db3d0c64f1537ef9b9387aac",
+      "sha256": "f3dfc2b334dfa7d94eca0ea04dcc8f84fe0a7273db3d0c64f1537ef9b9387aac",
+      "textRedacted": false,
+      "baselineSha256": "f32f06214c703bfe5e6851bf8c590f4600548a373232a85d5e8dec8a5501b50c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "rawSha256": "d345d78f30421cf45d458ee2725ec8c99b39776328d45df4630bc26754390695",
+      "sha256": "d345d78f30421cf45d458ee2725ec8c99b39776328d45df4630bc26754390695",
+      "textRedacted": false,
+      "baselineSha256": "5254a24761e57afb05a72b094b0ad35a659bc8d38ff9ba5d61f1ee196e5f0f8a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-flip3d/screenshots/320-grammar.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-flip3d/screenshots/320-grammar.png",
+      "rawSha256": "69437d22d380be916393cb1b8132ae03d520ab099996b66ed02279e87d3a817f",
+      "sha256": "69437d22d380be916393cb1b8132ae03d520ab099996b66ed02279e87d3a817f",
+      "textRedacted": false,
+      "baselineSha256": "a592481e6ade4d9a7da1952a9bffda172ae00d2bbbc432bd3c835670558f8493",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-flip3d/screenshots/390-grammar.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-flip3d/screenshots/390-grammar.png",
+      "rawSha256": "a1acadd7d4972a5edba53f5b2663f44094480dea9bf7ea4d74a1a66f97b2f98c",
+      "sha256": "a1acadd7d4972a5edba53f5b2663f44094480dea9bf7ea4d74a1a66f97b2f98c",
+      "textRedacted": false,
+      "baselineSha256": "1596ad7ad3253c8328f041cc7cca323a581afbebde503bfc0ae1632acaf7aa40",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "currentCopy": "docs/ui-palette/regression/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "rawSha256": "407960650a73a04d0634d91c5b1364509783d81e292eba1f997c9e097b21aa84",
+      "sha256": "407960650a73a04d0634d91c5b1364509783d81e292eba1f997c9e097b21aa84",
+      "textRedacted": false,
+      "baselineSha256": "c39365718d9ec598779e17e9b3d00f47f9f802380438e88f483b29b455b2018c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072/after/1366-speech-preparing.png",
+      "currentCopy": "docs/ui-palette/regression/phase072/after/1366-speech-preparing.png",
+      "rawSha256": "80c58dcba9fd27c44e66357c8557ee7d502dce51e9b53a4fa5e8802d16218082",
+      "sha256": "80c58dcba9fd27c44e66357c8557ee7d502dce51e9b53a4fa5e8802d16218082",
+      "textRedacted": false,
+      "baselineSha256": "2affdd501566340e7517887ca886de974173f82a8e43457bdfb83348c18da238",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072/after/320-speech-preparing.png",
+      "currentCopy": "docs/ui-palette/regression/phase072/after/320-speech-preparing.png",
+      "rawSha256": "641e12f1aee55044dc69fb61f7c06e6ee3db67c82cd336dd76407b38c9702682",
+      "sha256": "641e12f1aee55044dc69fb61f7c06e6ee3db67c82cd336dd76407b38c9702682",
+      "textRedacted": false,
+      "baselineSha256": "bbe0fae6180407ec3b5507dcf8dac60066bdc5477c231b0a06a49a28bc7873f2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase072/after/390-speech-preparing.png",
+      "currentCopy": "docs/ui-palette/regression/phase072/after/390-speech-preparing.png",
+      "rawSha256": "accd95fd78001eefaef6b675cb594541332675a45b1cf20e315ec0569ea67d05",
+      "sha256": "accd95fd78001eefaef6b675cb594541332675a45b1cf20e315ec0569ea67d05",
+      "textRedacted": false,
+      "baselineSha256": "fcd004b48e7368c5b94345564f8c08e3e6cec56e6fc64a1136454a68bc94f882",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase073/browsers/chromium-compatibility.json",
+      "currentCopy": "docs/ui-palette/regression/phase073/browsers/chromium-compatibility.json",
+      "rawSha256": "4bee3bda30f5fe246a57b2cdda6e84e44f011f1202717fabfefbe6cd87e93a73",
+      "sha256": "4bee3bda30f5fe246a57b2cdda6e84e44f011f1202717fabfefbe6cd87e93a73",
+      "textRedacted": false,
+      "baselineSha256": "2f4078010a6612fe0ccba4bd0da530d96e4d7a2416be432c324c836b2216760f",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/1366-Milch.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/1366-Milch.png",
+      "rawSha256": "7dd06e8a078e6c103e1efeb47b1393689630b813520b314b95a15d60565c683d",
+      "sha256": "7dd06e8a078e6c103e1efeb47b1393689630b813520b314b95a15d60565c683d",
+      "textRedacted": false,
+      "baselineSha256": "2d492b3a17b544a7e80f62f15ea188bd191592615b9c755f76361440a8d4c1c8",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/1366-Musik.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/1366-Musik.png",
+      "rawSha256": "3fb4a79583ceada75770f74eaa2505c00e6c2ab98af52230c53146467a29ddf8",
+      "sha256": "3fb4a79583ceada75770f74eaa2505c00e6c2ab98af52230c53146467a29ddf8",
+      "textRedacted": false,
+      "baselineSha256": "f81a812dafd589a5fd9e2491c6ae50e03dffe67a2e7d235b864165adb79aa37e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/1366-Sport.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/1366-Sport.png",
+      "rawSha256": "445dc6ea04a42f47cd08547df84d5b7e58e840c3a54f1c67fde3b7936e515296",
+      "sha256": "445dc6ea04a42f47cd08547df84d5b7e58e840c3a54f1c67fde3b7936e515296",
+      "textRedacted": false,
+      "baselineSha256": "8002d2ad468af16fc49415fc63ec55841f95621a1990aeb2a33ddc20b9f40e75",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/1366-Wasser.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/1366-Wasser.png",
+      "rawSha256": "9abc01079a05255c790b28c4e765d7d6a7325e27f3479f311895793de84ee8f7",
+      "sha256": "9abc01079a05255c790b28c4e765d7d6a7325e27f3479f311895793de84ee8f7",
+      "textRedacted": false,
+      "baselineSha256": "7bee624d5142716695698c2e3eab38c09edebb642bd76220052025274f807b5e",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/1366-wl-0062.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/1366-wl-0062.png",
+      "rawSha256": "1f9a0003fa0411949174741b194958928179e7c4cd3bae4de7bf772a31479e6c",
+      "sha256": "1f9a0003fa0411949174741b194958928179e7c4cd3bae4de7bf772a31479e6c",
+      "textRedacted": false,
+      "baselineSha256": "7e2683a5461541773bc2926cb60bd5007d9e3c7a1d08ad9bf4a89b2438de1fc2",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/1366-wl-0063.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/1366-wl-0063.png",
+      "rawSha256": "83787eac4b0b1e563286de08203b5b4ff7dc2ab32a15d6d61c56144bedefa8c2",
+      "sha256": "83787eac4b0b1e563286de08203b5b4ff7dc2ab32a15d6d61c56144bedefa8c2",
+      "textRedacted": false,
+      "baselineSha256": "dd06e67278ff6f94697da4cfe40cf5afa0f548017a8193c055b11c3409a47ab0",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/320-Milch.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/320-Milch.png",
+      "rawSha256": "ac84263d723323b0ba60d2eb3703b6cd3a564fd44c128daf29a9454f750d08fa",
+      "sha256": "ac84263d723323b0ba60d2eb3703b6cd3a564fd44c128daf29a9454f750d08fa",
+      "textRedacted": false,
+      "baselineSha256": "e8307b4b61d934ef31e4e5bbf369cf5dee598df316e1c976b465a0c29c2ceab5",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/320-Musik.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/320-Musik.png",
+      "rawSha256": "e3f295544626555efc97ef39c74ef1c81718c542726946f835029d0b41d96bb2",
+      "sha256": "e3f295544626555efc97ef39c74ef1c81718c542726946f835029d0b41d96bb2",
+      "textRedacted": false,
+      "baselineSha256": "c1b227fcb3fd0262d4bbb07f21c50e4b881e3cefd77991e1d6bd66442d5af7ab",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/320-Sport.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/320-Sport.png",
+      "rawSha256": "f79860d6e7bd51d5e44850ea4934ea1ebde6f86d7542866eb2b62d0fa11952a4",
+      "sha256": "f79860d6e7bd51d5e44850ea4934ea1ebde6f86d7542866eb2b62d0fa11952a4",
+      "textRedacted": false,
+      "baselineSha256": "9bbcdb724258c9c1de4c23deae67bd4bdcfe8572c3e4115c33babcad73b1d1d9",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/320-Wasser.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/320-Wasser.png",
+      "rawSha256": "15b006054b4bbc77d6920749cd304bb82bde53dcfd1f1e4180e7e6493f97ba18",
+      "sha256": "15b006054b4bbc77d6920749cd304bb82bde53dcfd1f1e4180e7e6493f97ba18",
+      "textRedacted": false,
+      "baselineSha256": "b3b878aa1b7a91fd44a3168ec0660f2bfbc10e84dacda70bb5c43fa81556f2a3",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/320-wl-0062.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/320-wl-0062.png",
+      "rawSha256": "686e6503105493dc3d7e81788c042f0c468633b773d802ea5d853da0c6131109",
+      "sha256": "686e6503105493dc3d7e81788c042f0c468633b773d802ea5d853da0c6131109",
+      "textRedacted": false,
+      "baselineSha256": "e8a6a1176d81de4c526364c97c5ad46c3808773064b8187a615921b5a37c8b6c",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/320-wl-0063.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/320-wl-0063.png",
+      "rawSha256": "aed385e1be10edf7002b9160036959935271fc52e194645421a3cf0882c44459",
+      "sha256": "aed385e1be10edf7002b9160036959935271fc52e194645421a3cf0882c44459",
+      "textRedacted": false,
+      "baselineSha256": "bd0c27b3bc87d46daa5d5b00750163ab085b4393b2b4598959423ff56e9253b6",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "rawSha256": "fb4d38193027d2a856b7f86771e4bc3f6343b669d0a5492455901c6978707646",
+      "sha256": "fb4d38193027d2a856b7f86771e4bc3f6343b669d0a5492455901c6978707646",
+      "textRedacted": false,
+      "baselineSha256": "4090585908f10765664b8f7ac025450d549d8110a617533e04b9e7c1c26eba23",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/screenshots/real-offline-records.png",
+      "currentCopy": "docs/ui-palette/regression/phase078/screenshots/real-offline-records.png",
+      "rawSha256": "88a7d3b1078b591153b64722b92cd143bde4f3ea18406acade47cd82638d9c0c",
+      "sha256": "88a7d3b1078b591153b64722b92cd143bde4f3ea18406acade47cd82638d9c0c",
+      "textRedacted": false,
+      "baselineSha256": "9e89310f2f431f8caf4cf68d4ff6779c974289082aaf18922b4f6bd01279e08a",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase078/update-verification.json",
+      "currentCopy": "docs/ui-palette/regression/phase078/update-verification.json",
+      "rawSha256": "12662451ba322bf499724d5df618e81ce46ceb63e24b10ab2352f725bca3de18",
+      "sha256": "12662451ba322bf499724d5df618e81ce46ceb63e24b10ab2352f725bca3de18",
+      "textRedacted": false,
+      "baselineSha256": "7813139a8eaa61c194a2619b0fea0af6cd328fa5f1cb692532334c9d3f5cf314",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "currentCopy": "docs/ui-palette/regression/ui-optimization/after/1366x500-font100-home.png",
+      "rawSha256": "c529d5bb8866e11190c4dce028dbccc37ce5020b5da06d324270c1f7712964f1",
+      "sha256": "c529d5bb8866e11190c4dce028dbccc37ce5020b5da06d324270c1f7712964f1",
+      "textRedacted": false,
+      "baselineSha256": "42ec2b9d7c9746df8fcf3456dc47e55f4f4276eeba3e94f204f439f713dcd544",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "currentCopy": "docs/ui-palette/regression/ui-optimization/after/1366x500-font100-records.png",
+      "rawSha256": "1764810f75e3228a5271a29d272ee004009b7b9f18bbf36b0a52913256d2a400",
+      "sha256": "1764810f75e3228a5271a29d272ee004009b7b9f18bbf36b0a52913256d2a400",
+      "textRedacted": false,
+      "baselineSha256": "a8e5d37a3657770d2f0b9ac45721b66e230e112df3b8f619d407c4e01b25a179",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "currentCopy": "docs/ui-palette/regression/ui-optimization/after/1366x768-font150-home.png",
+      "rawSha256": "92bf7552f50666e4dc1db0751b06382fcdc463897239342ef3b20dbd10408514",
+      "sha256": "92bf7552f50666e4dc1db0751b06382fcdc463897239342ef3b20dbd10408514",
+      "textRedacted": false,
+      "baselineSha256": "70c9ca8c8667fd10ac622847371934c8d63b5d1a4c6052f14d3a8a49aaec94eb",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "currentCopy": "docs/ui-palette/regression/ui-optimization/after/1366x768-font150-records.png",
+      "rawSha256": "7d91e20b833f8c966bea5da0d159f77d93d82443daab6c4a1555cb2aff82d7e2",
+      "sha256": "7d91e20b833f8c966bea5da0d159f77d93d82443daab6c4a1555cb2aff82d7e2",
+      "textRedacted": false,
+      "baselineSha256": "66b76ba57e92d74475bec07f71bb931274ba59129500ac00a6efbea33e2ff792",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/ui-optimization/after/683x384-font100-home.png",
+      "currentCopy": "docs/ui-palette/regression/ui-optimization/after/683x384-font100-home.png",
+      "rawSha256": "2962e8bf9e586ac9fbade1ba7d925eb827a1d44083eccb22f0a05fe38a0c05ff",
+      "sha256": "2962e8bf9e586ac9fbade1ba7d925eb827a1d44083eccb22f0a05fe38a0c05ff",
+      "textRedacted": false,
+      "baselineSha256": "d4e6c7726141fe38f91b336f6a1fd86a9372f370f0468ad40179d5c4ba2bce15",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/ui-optimization/after/683x384-font100-records.png",
+      "currentCopy": "docs/ui-palette/regression/ui-optimization/after/683x384-font100-records.png",
+      "rawSha256": "57674d812ac0a15a01d56061f02d7b38c0bf0cb8c8069edc01dcdc88598ffca3",
+      "sha256": "57674d812ac0a15a01d56061f02d7b38c0bf0cb8c8069edc01dcdc88598ffca3",
+      "textRedacted": false,
+      "baselineSha256": "f159162cd2465cab6bb6e620458e214063cc2a8b58e23b66a5742ada08fcc8f9",
+      "method": "保存本轮输出后恢复历史提交字节"
+    },
+    {
+      "original": "docs/phase02/screenshots/1366x768-family.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/1366x768-family.png",
+      "rawSha256": "f320e12ecbe754012293970271509b5d3dab0636ca5521f1e4beb94696fcaee8",
+      "sha256": "f320e12ecbe754012293970271509b5d3dab0636ca5521f1e4beb94696fcaee8",
+      "textRedacted": false,
+      "method": "保存本轮新输出后移出旧阶段目录"
+    },
+    {
+      "original": "docs/phase02/screenshots/320x844-family.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/320x844-family.png",
+      "rawSha256": "dd3e8bbb70a9a04dd212da47744c0b5a4b721b02d39b331f6f54e5c7dcd5f1c9",
+      "sha256": "dd3e8bbb70a9a04dd212da47744c0b5a4b721b02d39b331f6f54e5c7dcd5f1c9",
+      "textRedacted": false,
+      "method": "保存本轮新输出后移出旧阶段目录"
+    },
+    {
+      "original": "docs/phase02/screenshots/390x844-family.png",
+      "currentCopy": "docs/ui-palette/regression/phase02/screenshots/390x844-family.png",
+      "rawSha256": "9b4674d5357357590c0e91c4a515b6afe293fb047b6ce3f1911082160cff3655",
+      "sha256": "9b4674d5357357590c0e91c4a515b6afe293fb047b6ce3f1911082160cff3655",
+      "textRedacted": false,
+      "method": "保存本轮新输出后移出旧阶段目录"
+    }
+  ]
+}

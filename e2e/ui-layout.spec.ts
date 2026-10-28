@@ -10,18 +10,18 @@ test('完成演示并刷新后，正常页面仍是未开始状态', async ({ pa
       .click()
   }
   await page.getByRole('link', { name: '返回学习首页' }).first().click()
-  await expect(page.locator('.home-progress-copy strong')).toHaveText('0')
-  await expect(page.locator('.home-review strong')).toHaveText('0')
-  await expect(page.locator('.home-streak strong')).toHaveText('0')
+  await expect(page.locator('.daily-count strong')).toHaveText('0')
+  await expect(page.locator('.review-card strong')).toHaveText('0')
+  await expect(page.locator('.streak-title strong')).toHaveText('0')
   await page.getByRole('link', { name: '学习记录', exact: true }).click()
   await page.reload()
   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
   await expect(page.getByRole('progressbar')).toHaveCount(0)
   await page.getByRole('link', { name: '主题词库', exact: true }).click()
-  await expect(page.locator('.theme-word-count')).toHaveCount(8)
-  await expect(page.locator('.theme-word-count')).toHaveText(
-    Array(8).fill('10 词'),
+  await expect(page.locator('.published-count')).toHaveCount(8)
+  await expect(page.locator('.published-count')).toHaveText(
+    Array(8).fill('10 个已发布'),
   )
 })
 
@@ -42,6 +42,11 @@ for (const [width, height] of [
         page.getByRole('complementary', { name: '应用缓存提示' }),
       ).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
+      if (route === '/')
+        await expect(page.locator('.daily-card > div').first()).toHaveCSS(
+          'display',
+          'flex',
+        )
       const bounds = await page.evaluate(() => {
         const main = document.querySelector('main')!
         return {
@@ -106,7 +111,7 @@ test('低窗口、200% 等效视口与放大字体下保留完整可滚动内容
             : route === '/records'
               ? page.locator('.panel-footnote')
               : route === '/library'
-                ? page.locator('.library-footnote')
+                ? page.locator('.inline-callout')
                 : page.locator('.home-explore')
       await tail.scrollIntoViewIfNeeded()
       const bounds = await tail.boundingBox()

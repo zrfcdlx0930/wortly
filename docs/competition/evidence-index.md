@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：UI改造02；当前归档任务：ui-structure-02。
+当前阶段：UI回退换色；当前归档任务：ui-palette-restore。
 
-索引覆盖的内容提交：b13a06bc8601ae70a2d169e8d72af8ecaa4f35a8。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：a33372b8015392902adaa22a61ad83704c3df96d。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -43,6 +43,7 @@
 - **80词正式发布与生产更新包**： [Prompt](prompt-history/phase078/original-prompt.txt) · [工作摘要](prompt-history/phase078/work-summary.md) · [可见消息](prompt-history/phase078/visible-messages-2026-10-26T13-23-19-595Z.md) · 待手动导出
 - **统一阅读基础与普鲁士蓝品牌**： [Prompt](prompt-history/ui-foundation-01/original-prompt.txt) · [工作摘要](prompt-history/ui-foundation-01/work-summary.md) · [可见消息](prompt-history/ui-foundation-01/visible-messages-2026-10-28T04-49-26-100Z.md) · 待手动导出
 - **首页与主题词库结构重设计**： [Prompt](prompt-history/ui-structure-02/original-prompt.txt) · [工作摘要](prompt-history/ui-structure-02/work-summary.md) · [可见消息](prompt-history/ui-structure-02/visible-messages-2026-10-28T13-22-48-153Z.md) · 待手动导出
+- **恢复原布局并采用炭墨霜瓷赤陶配色**： [Prompt](prompt-history/ui-palette-restore/original-prompt.txt) · [工作摘要](prompt-history/ui-palette-restore/work-summary.md) · [可见消息](prompt-history/ui-palette-restore/visible-messages-2026-10-28T14-08-38-717Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -341,6 +342,13 @@
 - [e2e](test-results/2026-10-28T07-48-23-849Z-e2e.json)：退出码 1，2026-10-28T07:48:23.849Z，213641ms；[原始输出](test-results/2026-10-28T07-48-23-849Z-e2e.log)
 - [e2e](test-results/2026-10-28T13-16-01-784Z-e2e.json)：退出码 0，2026-10-28T13:16:01.784Z，218036ms；[原始输出](test-results/2026-10-28T13-16-01-784Z-e2e.log)
 - [format](test-results/2026-10-28T13-25-00-504Z-format.json)：退出码 0，2026-10-28T13:25:00.504Z，37454ms；[原始输出](test-results/2026-10-28T13-25-00-504Z-format.log)
+- [unit](test-results/2026-10-28T13-45-27-679Z-unit.json)：退出码 0，2026-10-28T13:45:27.679Z，40858ms；[原始输出](test-results/2026-10-28T13-45-27-679Z-unit.log)
+- [typecheck](test-results/2026-10-28T13-49-06-384Z-typecheck.json)：退出码 0，2026-10-28T13:49:06.384Z，16523ms；[原始输出](test-results/2026-10-28T13-49-06-384Z-typecheck.log)
+- [lint](test-results/2026-10-28T13-51-04-446Z-lint.json)：退出码 0，2026-10-28T13:51:04.446Z，13652ms；[原始输出](test-results/2026-10-28T13-51-04-446Z-lint.log)
+- [build](test-results/2026-10-28T13-53-02-228Z-build.json)：退出码 0，2026-10-28T13:53:02.228Z，19588ms；[原始输出](test-results/2026-10-28T13-53-02-228Z-build.log)
+- [e2e](test-results/2026-10-28T13-55-07-088Z-e2e.json)：退出码 1，2026-10-28T13:55:07.088Z，206525ms；[原始输出](test-results/2026-10-28T13-55-07-088Z-e2e.log)
+- [e2e](test-results/2026-10-28T14-01-00-964Z-e2e.json)：退出码 0，2026-10-28T14:01:00.964Z，158412ms；[原始输出](test-results/2026-10-28T14-01-00-964Z-e2e.log)
+- [format](test-results/2026-10-28T14-10-14-543Z-format.json)：退出码 0，2026-10-28T14:10:14.543Z，19489ms；[原始输出](test-results/2026-10-28T14-10-14-543Z-format.log)
 
 ## 快速入口
 
