@@ -161,9 +161,9 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
   await page.goto('/')
-  await expect(page.locator('.daily-count strong')).toHaveText('0')
-  await expect(page.locator('.review-card strong')).toHaveText('0')
-  await expect(page.locator('.streak-title strong')).toHaveText('0')
+  await expect(page.locator('.home-progress-copy strong')).toHaveText('0')
+  await expect(page.locator('.home-review strong')).toHaveText('0')
+  await expect(page.locator('.home-streak strong')).toHaveText('0')
 })
 
 for (const [width, height] of [

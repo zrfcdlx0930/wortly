@@ -1,0 +1,106 @@
+[
+  {
+    "name": "home",
+    "documentScroll": 923,
+    "viewport": 844,
+    "mainScroll": 843,
+    "mainClient": 843,
+    "horizontal": false
+  },
+  {
+    "name": "library",
+    "documentScroll": 1089,
+    "viewport": 844,
+    "mainScroll": 1009,
+    "mainClient": 1009,
+    "horizontal": false
+  },
+  {
+    "name": "records",
+    "documentScroll": 1700,
+    "viewport": 844,
+    "mainScroll": 1620,
+    "mainClient": 1620,
+    "horizontal": false
+  },
+  {
+    "name": "settings",
+    "documentScroll": 2209,
+    "viewport": 844,
+    "mainScroll": 2129,
+    "mainClient": 2129,
+    "horizontal": false
+  },
+  {
+    "name": "legacy-demo",
+    "documentScroll": 847,
+    "viewport": 844,
+    "mainScroll": 767,
+    "mainClient": 767,
+    "horizontal": false
+  },
+  {
+    "name": "word-front",
+    "documentScroll": 852,
+    "viewport": 844,
+    "mainScroll": 772,
+    "mainClient": 772,
+    "horizontal": false
+  },
+  {
+    "name": "word-back",
+    "documentScroll": 940,
+    "viewport": 844,
+    "mainScroll": 860,
+    "mainClient": 860,
+    "horizontal": false
+  },
+  {
+    "name": "learning-front",
+    "documentScroll": 1229,
+    "viewport": 844,
+    "mainScroll": 1149,
+    "mainClient": 1149,
+    "horizontal": false
+  },
+  {
+    "name": "learning-back",
+    "documentScroll": 1373,
+    "viewport": 844,
+    "mainScroll": 1293,
+    "mainClient": 1293,
+    "horizontal": false
+  },
+  {
+    "name": "question",
+    "documentScroll": 1196,
+    "viewport": 844,
+    "mainScroll": 1116,
+    "mainClient": 1116,
+    "horizontal": false
+  },
+  {
+    "name": "wrong-feedback",
+    "documentScroll": 1147,
+    "viewport": 844,
+    "mainScroll": 1067,
+    "mainClient": 1067,
+    "horizontal": false
+  },
+  {
+    "name": "complete",
+    "documentScroll": 1237,
+    "viewport": 844,
+    "mainScroll": 1157,
+    "mainClient": 1157,
+    "horizontal": false
+  },
+  {
+    "name": "complete-expanded",
+    "documentScroll": 1680,
+    "viewport": 844,
+    "mainScroll": 1600,
+    "mainClient": 1600,
+    "horizontal": false
+  }
+]

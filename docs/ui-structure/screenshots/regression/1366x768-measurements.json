@@ -1,0 +1,106 @@
+[
+  {
+    "name": "home",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 634,
+    "mainClient": 634,
+    "horizontal": false
+  },
+  {
+    "name": "library",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 634,
+    "mainClient": 634,
+    "horizontal": false
+  },
+  {
+    "name": "records",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 634,
+    "mainClient": 634,
+    "horizontal": false
+  },
+  {
+    "name": "settings",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 975,
+    "mainClient": 634,
+    "horizontal": false
+  },
+  {
+    "name": "legacy-demo",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "word-front",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "word-back",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "learning-front",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "learning-back",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "question",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "wrong-feedback",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "complete",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 712,
+    "mainClient": 712,
+    "horizontal": false
+  },
+  {
+    "name": "complete-expanded",
+    "documentScroll": 768,
+    "viewport": 768,
+    "mainScroll": 1119,
+    "mainClient": 712,
+    "horizontal": false
+  }
+]

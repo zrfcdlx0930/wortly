@@ -1,0 +1,45 @@
+
+> wortly@1.0.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@1.0.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：80 条；draft 0，reviewed 0，published 80。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+
+> wortly@1.0.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+<script src="./appearance-init.js"> in "/index.html" can't be bundled without type="module" attribute
+✓ 4721 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                       0.48 kB
+dist/index.html                                                 0.87 kB │ gzip:   0.51 kB
+dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2   27.90 kB
+dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2       31.07 kB
+dist/assets/index-BO9q9ELp.css                                 49.15 kB │ gzip:  10.68 kB
+dist/assets/XCircle.es-C0ANma2P.js                              2.45 kB │ gzip:   0.79 kB
+dist/assets/StudyPage-l2gIvNGn.js                               3.55 kB │ gzip:   1.56 kB
+dist/assets/workbox-window.prod.es5-Bd17z0YL.js                 5.65 kB │ gzip:   2.20 kB
+dist/assets/ReviewPage-CtPbBLce.js                              8.67 kB │ gzip:   3.57 kB
+dist/assets/LearningPage-ufhHJaLL.js                           10.07 kB │ gzip:   3.74 kB
+dist/assets/index-6eAib9vK.js                                 896.86 kB │ gzip: 195.82 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 947ms
+
+PWA v2.0.0
+mode      generateSW
+precache  26 entries (1050.01 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-9c191d2f.js

@@ -1,0 +1,106 @@
+[
+  {
+    "name": "home",
+    "documentScroll": 923,
+    "viewport": 844,
+    "mainScroll": 843,
+    "mainClient": 843,
+    "horizontal": false
+  },
+  {
+    "name": "library",
+    "documentScroll": 1039,
+    "viewport": 844,
+    "mainScroll": 959,
+    "mainClient": 959,
+    "horizontal": false
+  },
+  {
+    "name": "records",
+    "documentScroll": 1630,
+    "viewport": 844,
+    "mainScroll": 1550,
+    "mainClient": 1550,
+    "horizontal": false
+  },
+  {
+    "name": "settings",
+    "documentScroll": 2117,
+    "viewport": 844,
+    "mainScroll": 2037,
+    "mainClient": 2037,
+    "horizontal": false
+  },
+  {
+    "name": "legacy-demo",
+    "documentScroll": 847,
+    "viewport": 844,
+    "mainScroll": 767,
+    "mainClient": 767,
+    "horizontal": false
+  },
+  {
+    "name": "word-front",
+    "documentScroll": 852,
+    "viewport": 844,
+    "mainScroll": 772,
+    "mainClient": 772,
+    "horizontal": false
+  },
+  {
+    "name": "word-back",
+    "documentScroll": 940,
+    "viewport": 844,
+    "mainScroll": 860,
+    "mainClient": 860,
+    "horizontal": false
+  },
+  {
+    "name": "learning-front",
+    "documentScroll": 1221,
+    "viewport": 844,
+    "mainScroll": 1141,
+    "mainClient": 1141,
+    "horizontal": false
+  },
+  {
+    "name": "learning-back",
+    "documentScroll": 1373,
+    "viewport": 844,
+    "mainScroll": 1293,
+    "mainClient": 1293,
+    "horizontal": false
+  },
+  {
+    "name": "question",
+    "documentScroll": 1196,
+    "viewport": 844,
+    "mainScroll": 1116,
+    "mainClient": 1116,
+    "horizontal": false
+  },
+  {
+    "name": "wrong-feedback",
+    "documentScroll": 1122,
+    "viewport": 844,
+    "mainScroll": 1042,
+    "mainClient": 1042,
+    "horizontal": false
+  },
+  {
+    "name": "complete",
+    "documentScroll": 1163,
+    "viewport": 844,
+    "mainScroll": 1083,
+    "mainClient": 1083,
+    "horizontal": false
+  },
+  {
+    "name": "complete-expanded",
+    "documentScroll": 1606,
+    "viewport": 844,
+    "mainScroll": 1526,
+    "mainClient": 1526,
+    "horizontal": false
+  }
+]

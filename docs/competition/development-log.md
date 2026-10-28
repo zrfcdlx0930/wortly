@@ -200,7 +200,15 @@
 - [实际工作摘要](prompt-history/ui-foundation-01/work-summary.md)
 - [原始 Prompt](prompt-history/ui-foundation-01/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：72ecaee。
+- 已关联提交：72ecaee、0616c2a。
+
+## ui-structure-02 · 首页与主题词库结构重设计
+
+- 阶段：UI改造02；模块：首页与主题目录。
+- [实际工作摘要](prompt-history/ui-structure-02/work-summary.md)
+- [原始 Prompt](prompt-history/ui-structure-02/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -599,3 +607,13 @@
 - 2026-10-28T04:51:24.907Z · test_recorded · ui-foundation-01
 - 2026-10-28T04:53:28.259Z · test_recorded · ui-foundation-01
 - 2026-10-28T04:55:19.226Z · git_commit · ui-foundation-01 · 72ecaee0d8076d1ea992b77cb7a37a4386d419f5
+- 2026-10-28T05:02:57.628Z · stage_started · ui-structure-02
+- 2026-10-28T07:37:22.019Z · test_recorded · ui-structure-02
+- 2026-10-28T07:39:35.462Z · test_recorded · ui-structure-02
+- 2026-10-28T07:41:26.537Z · test_recorded · ui-structure-02
+- 2026-10-28T07:44:19.269Z · test_recorded · ui-structure-02
+- 2026-10-28T07:46:19.572Z · test_recorded · ui-structure-02
+- 2026-10-28T07:51:57.503Z · test_recorded · ui-structure-02
+- 2026-10-28T13:19:39.831Z · test_recorded · ui-structure-02
+- 2026-10-28T13:22:48.160Z · visible_messages_captured · ui-structure-02
+- 2026-10-28T13:25:37.965Z · test_recorded · ui-structure-02

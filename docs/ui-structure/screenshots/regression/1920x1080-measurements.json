@@ -1,0 +1,106 @@
+[
+  {
+    "name": "home",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 930,
+    "mainClient": 930,
+    "horizontal": false
+  },
+  {
+    "name": "library",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 930,
+    "mainClient": 930,
+    "horizontal": false
+  },
+  {
+    "name": "records",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 930,
+    "mainClient": 930,
+    "horizontal": false
+  },
+  {
+    "name": "settings",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 997,
+    "mainClient": 930,
+    "horizontal": false
+  },
+  {
+    "name": "legacy-demo",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "word-front",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "word-back",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "learning-front",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "learning-back",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "question",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "wrong-feedback",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "complete",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1016,
+    "mainClient": 1016,
+    "horizontal": false
+  },
+  {
+    "name": "complete-expanded",
+    "documentScroll": 1080,
+    "viewport": 1080,
+    "mainScroll": 1127,
+    "mainClient": 1016,
+    "horizontal": false
+  }
+]

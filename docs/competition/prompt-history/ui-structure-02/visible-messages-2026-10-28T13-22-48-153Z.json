@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "ui-structure-02",
+  "capturedAt": "2026-10-28T13:22:48.153Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天官方read_thread取得本阶段5轮用户与助手可见文本；不含工具、推理、附件和快照后的消息，非完整原始对话",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "f671b813dd5b699f4c5a889eb02312c07ccf60e727e406bea96c4c3c6b0e0485",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a180e2-ef74-7121-9f86-7efc12a23214",
+      "sourceTurnStartedAt": 1793163718,
+      "text": "继续 Wortly V1.0 UI 改造，开始第二阶段：**首页与主题词库结构重设计**。\n\n第一阶段已完成品牌配色、主题初始化和基础视觉规范。本阶段应直接沿用这些成果，不重新定义配色系统。\n\n### 核心目标\n\n真正减少当前 UI 的模板化、Dashboard 化和重复卡片结构。\n\nWortly 是德语学习工具，不是 SaaS 数据看板，也不是营销落地页。\n\n设计方向：现代语言教材的内容层级 + 手机学习工具的操作效率。\n\n### 一、首页\n\n调整为以下阅读顺序：\n\n1. 简洁品牌标识与设置入口。\n2. 今日学习标题及必要状态。\n3. 醒目的开始/继续学习操作。\n4. 待复习数量与复习入口。\n5. 少量主题学习入口。\n\n具体要求：\n\n- 首屏应能直接进入今日学习。\n- 主操作必须明显，但不要包在巨大的彩色卡片中。\n- 今日进度使用简洁的文字或细线进度，不使用巨大的“0”作为视觉主体。\n- 连续学习天数可以保留，但降低视觉权重，不再使用独立的大型彩色卡片。\n- 减少重复的欢迎语、鼓励文案和状态说明。\n- 只在确有交互意义时使用卡片或容器。\n- 不采用左侧宣传文字、右侧装饰插图的结构。\n- 现有到期复习优先、未完成学习继续、跳过积压等逻辑全部保留。\n- 主题入口应直达对应主题，而不是全部跳到主题词库总页。\n- 保留演示模式与正式模式的清晰标识，但不要让技术状态说明占据主视觉。\n\n### 二、主题词库\n\n将现有八个主题的大圆角卡片改为清晰的目录式布局。\n\n建议：\n\n- 使用序号、中文主题名称、德语名称、实际词条数量构建信息层级。\n- 用细线与留白分隔主题。\n- 不要为每个主题配置大型图标框和阴影。\n- 每个主题行应有足够的手机点击区域。\n- 主题内继续复用现有词条数据和列表功能。\n- 不增加新的词库筛选系统。\n- 不增加没有数据支持的掌握率或进度指标。\n\n### 三、视觉与排版\n\n- 使用现有普鲁士蓝 #043253 和柔和浅色背景。\n- 同时保证深色模式。\n- 强调德语内容，中文解释清晰。\n- 通过字号、字体粗细、留白、分隔线形成层级。\n- 不增加无意义的插画、渐变、阴影或动画。\n- 不要把所有内容塞进统一圆角矩形。\n- 不要为了追求极简而把重要操作藏到多层菜单。\n\n### 四、严格限制\n\n- 本阶段不改造学习词卡、例句和语法解释。\n- 不改动现有 80 个词条数据。\n- 不修改学习状态机、FSRS、IndexedDB、备份恢复或正式/演示隔离。\n- 不新增学习关卡。\n- 不修改 PWA 和部署配置。\n- 不重做已经完成的第一阶段视觉基础。\n\n### 五、验证与提交\n\n1. 实施首页和主题词库 UI 修改。\n2. 执行类型检查、Lint、格式检查、单元/组件测试、构建及 Chromium 浏览器测试。\n3. 重点检查 320px、390px 手机视口和桌面。\n4. 检查首屏按钮可见性、底部导航遮挡、长标题换行、主题点击区域、浅色和深色模式。\n5. 保留并验证所有原有学习入口及行为。\n6. 更新 DESIGN.md，记录本阶段结构变化。\n7. 创建一个真实 Git 提交。\n8. 不部署、不推送 GitHub。\n9. 输出修改文件、测试结果、提交哈希，以及首页和词库的手机端截图供人工验收。\n\n本阶段完成后停止，不自动进入第三阶段。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae181c8c7d48191befad7344a4bed1f",
+      "sourceTurnStartedAt": 1793163718,
+      "text": "我会沿用现有 Windows 环境和第一阶段视觉规范，先检查首页、主题词库及学习入口，再调整为更直接的学习首页和目录式词库。保留学习与复习逻辑，不改词卡、数据或 PWA 配置。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae181f9e3f481919964f37710d75107",
+      "sourceTurnStartedAt": 1793163718,
+      "text": "当前首页的学习、复习、连续天数和主题入口都用了独立卡片，三个主题捷径也确实都跳到词库总页。我会把首页改为“今日学习 → 主操作 → 复习行 → 主题捷径”，词库改为整行可点击的目录；到期优先、继续会话和跳过积压仍调用原有逻辑。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "user",
+      "sourceMessageId": "01a1816c-fd00-7690-8ced-8ac4d9e2f851",
+      "sourceTurnStartedAt": 1793172765,
+      "text": "继续\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a52393908191b93b36b07d80c2c5",
+      "sourceTurnStartedAt": 1793172765,
+      "text": "继续实施。方案已收敛：去掉首页的大数字、周历和独立连续天数卡片，保留一条低权重统计；八个主题改为细线目录，并修正首页主题捷径的目标地址。相关测试会同步改用新结构，保留原有行为断言。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a5e9e3248191ad8314a13fe2715d",
+      "sourceTurnStartedAt": 1793172765,
+      "text": "首页和词库结构已改好，旧卡片布局及对应样式也已移除，继续使用第一阶段的颜色和字体变量。现在补充入口行为测试，覆盖到期复习优先、三类未完成会话继续、跳过积压，以及浏览主题不写入学习事件。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a690354481918ec0b45f1b1dc908",
+      "sourceTurnStartedAt": 1793172765,
+      "text": "190项单元和组件测试已通过，新增的8项首页入口测试也全部通过。接下来进行类型、Lint和生产构建检查，再用 Chromium 验证手机首屏、目录点击区域及双主题效果；词卡、词库数据和存储代码均未改动。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a7674d648191b84223713cf061a3",
+      "sourceTurnStartedAt": 1793172765,
+      "text": "类型检查已通过。另已核对CSS清理范围：519项非首页、非主题目录的选择器，其声明和响应式上下文均与修改前一致；词库、学习、FSRS、数据库、主题初始化和PWA配置也没有差异。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a7af503881918a9936c8a3d06e68",
+      "sourceTurnStartedAt": 1793172765,
+      "text": "Lint发现三处实际问题：新增测试中有一个变量应声明为常量，另两处位于本轮临时编辑脚本。这些都不影响学习功能，我会逐项修正，保留失败报告，再复查Lint和构建。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a8959bec8191bf7fbd1847bc8be8",
+      "sourceTurnStartedAt": 1793173644,
+      "text": "我继续完成第二阶段验收。Lint修正后已通过，先核对中断前的构建和浏览器测试状态，再整理手机截图与本地提交，避免重复执行或覆盖已有证据。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a91865808191b2b961d3a19efddf",
+      "sourceTurnStartedAt": 1793173644,
+      "text": "生产构建已成功，正在运行完整的82项 Chromium 测试。新增检查会验证320px、390px及三种桌面视口，并保存浅色、深色的首页和词库截图；长标题测试只修改测试页面，不触碰真实主题数据。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1a9832ed48191b0c3cee9f3b7baeb",
+      "sourceTurnStartedAt": 1793173644,
+      "text": "新增浏览器测试发现一处测试写法错误：它把组件测试中的普通路径 `/learn` 用到了实际采用哈希路由的页面，实际地址是 `#/learn`。我会修正这两条地址断言，保持应用路由和导航行为不变。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "user",
+      "sourceMessageId": "01a182a5-1338-7173-93a3-05b089b93cfe",
+      "sourceTurnStartedAt": 1793193211,
+      "text": "继续\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1f58192188191824ef1d7e40e3f12",
+      "sourceTurnStartedAt": 1793193211,
+      "text": "继续完成收尾。现有77项浏览器回归已通过；新增测试的哈希地址断言已修正。我会确认重测结果、保存手机截图，然后完成本地提交和归档。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0bf05866b1c06c74016ae1f633710c8191b99588bbe45ba9bf",
+      "sourceTurnStartedAt": 1793193211,
+      "text": "重测已走通主题点击、键盘和长标题检查，当前未出现新的失败。已查看的手机截图中，开始学习按钮在首屏清晰可见；词库已呈现为细线目录，八个主题在手机上允许自然滚动。\n",
+      "textRedacted": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "verifiedAt": "2026-10-28T13:23:00.726Z",
+  "baseline": "0616c2a",
+  "protectedPaths": [
+    "src/content",
+    "src/domain",
+    "src/storage",
+    "src/features",
+    "src/app",
+    "src/components",
+    "src/main.tsx",
+    "src/styles/tokens.css",
+    "src/styles/theme.css",
+    "src/styles/fonts.css",
+    "src/styles/flip-card.css",
+    "public",
+    "scripts",
+    "vite.config.ts",
+    "package.json",
+    "package-lock.json",
+    "playwright.config.ts"
+  ],
+  "protectedDiff": "",
+  "unrelatedCssSelectorsVerified": 519,
+  "unrelatedCssSemanticsUnchanged": true,
+  "originalPromptExact": true,
+  "sourceFiles": [
+    {
+      "file": "src/pages/HomePage.tsx",
+      "sha256": "16d479b14d4f89ec04432b1142cfb44ad1267212d4b4b24ede72abde2cd35c29"
+    },
+    {
+      "file": "src/pages/LibraryPage.tsx",
+      "sha256": "6db8f2da608d678f7885d20f24e6e6c55092e1a3197482dd538423c1b561f68c"
+    },
+    {
+      "file": "src/styles/app.css",
+      "sha256": "0e0e544b131f97aaaf3ba03a2ba50d6e84708e5da8210be4ec4c58c2ac7f5ec6"
+    },
+    {
+      "file": "src/pages/home-navigation.test.tsx",
+      "sha256": "50ac76f64c3b43f550d4b54be1bce6e58ffa81b1db05d7a41115184d449617f3"
+    },
+    {
+      "file": "src/pages/initial-state.test.tsx",
+      "sha256": "ee825495c9444891f6cf04187e8aacd936718a0530324b66c77a786afc74a8cb"
+    },
+    {
+      "file": "e2e/home-library.spec.ts",
+      "sha256": "4e6bc920aa737f7b1b7bc2b8f1a23df5ce587fffb626fdda1b8a6e5b57cb89ad"
+    }
+  ]
+}

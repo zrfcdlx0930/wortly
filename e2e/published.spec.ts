@@ -316,8 +316,8 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
     expect(newReal.goal).toBe(oldReal.goal)
     // 更新提示可正常消失；用新版独有的真实80词状态验证已加载新代码。
     await page.goto(origin + '/#/library')
-    await expect(page.locator('.published-count')).toHaveText(
-      Array(8).fill('10 个已发布'),
+    await expect(page.locator('.theme-word-count')).toHaveText(
+      Array(8).fill('10 词'),
     )
     await page.goto(origin + '/#/learn')
     await ready(page)

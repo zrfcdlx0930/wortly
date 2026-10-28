@@ -1,0 +1,17 @@
+
+> wortly@1.0.0 lint
+> eslint . --max-warnings 0
+
+
+[PROJECT_ROOT]/.competition-local\inbox\update-ui-structure-tests.mjs
+  4:13  error  Spaces are hard to count. Use {6}  no-regex-spaces
+
+[PROJECT_ROOT]/.competition-local\inbox\write-ui-structure.mjs
+  2:8  error  'postcss' is defined but never used  @typescript-eslint/no-unused-vars
+
+[PROJECT_ROOT]/src\pages\home-navigation.test.tsx
+  51:16  error  'pool' is never reassigned. Use 'const' instead  prefer-const
+
+✖ 3 problems (3 errors, 0 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+
