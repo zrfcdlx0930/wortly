@@ -200,7 +200,7 @@
 - [实际工作摘要](prompt-history/ui-foundation-01/work-summary.md)
 - [原始 Prompt](prompt-history/ui-foundation-01/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：72ecaee。
 
 ## 本地归档事件
 
@@ -598,3 +598,4 @@
 - 2026-10-28T04:49:26.107Z · visible_messages_captured · ui-foundation-01
 - 2026-10-28T04:51:24.907Z · test_recorded · ui-foundation-01
 - 2026-10-28T04:53:28.259Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:55:19.226Z · git_commit · ui-foundation-01 · 72ecaee0d8076d1ea992b77cb7a37a4386d419f5
