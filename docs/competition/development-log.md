@@ -192,7 +192,15 @@
 - [实际工作摘要](prompt-history/phase078/work-summary.md)
 - [原始 Prompt](prompt-history/phase078/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9447c6b、4aa1f4a、4d962a3。
+- 已关联提交：9447c6b、4aa1f4a、4d962a3、d70f413。
+
+## ui-foundation-01 · 统一阅读基础与普鲁士蓝品牌
+
+- 阶段：UI改造01；模块：视觉令牌与外观初始化。
+- [实际工作摘要](prompt-history/ui-foundation-01/work-summary.md)
+- [原始 Prompt](prompt-history/ui-foundation-01/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -574,3 +582,19 @@
 - 2026-10-26T13:25:12.685Z · test_recorded · phase078
 - 2026-10-26T13:26:17.779Z · followup_captured · phase078
 - 2026-10-26T13:29:14.572Z · git_commit · phase078 · 4d962a3382033f968fda5f19261db082fc764d55
+- 2026-10-27T23:29:02.237Z · stage_started · ui-foundation-01
+- 2026-10-27T23:34:29.951Z · test_recorded · ui-foundation-01
+- 2026-10-27T23:37:32.591Z · test_recorded · ui-foundation-01
+- 2026-10-27T23:39:46.451Z · test_recorded · ui-foundation-01
+- 2026-10-27T23:40:56.984Z · test_recorded · ui-foundation-01
+- 2026-10-27T23:44:44.219Z · test_recorded · ui-foundation-01
+- 2026-10-27T23:48:29.449Z · test_recorded · ui-foundation-01
+- 2026-10-27T23:53:13.124Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:32:45.707Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:37:47.042Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:42:25.036Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:45:09.484Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:47:47.313Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:49:26.107Z · visible_messages_captured · ui-foundation-01
+- 2026-10-28T04:51:24.907Z · test_recorded · ui-foundation-01
+- 2026-10-28T04:53:28.259Z · test_recorded · ui-foundation-01

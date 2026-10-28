@@ -1,0 +1,90 @@
+{
+  "computedAt": "2026-10-28T04:40:17.177Z",
+  "method": "sRGB静态色对比；实际DOM另由Chromium axe检查",
+  "pairs": [
+    {
+      "state": "light-body",
+      "foreground": "#172B3A",
+      "background": "#F5F6F4",
+      "ratio": 13.42,
+      "textPass": true
+    },
+    {
+      "state": "light-muted",
+      "foreground": "#52616D",
+      "background": "#F5F6F4",
+      "ratio": 5.89,
+      "textPass": true
+    },
+    {
+      "state": "light-action",
+      "foreground": "#FFFFFF",
+      "background": "#043253",
+      "ratio": 13.24,
+      "textPass": true
+    },
+    {
+      "state": "light-disabled",
+      "foreground": "#52616D",
+      "background": "#E2E7EA",
+      "ratio": 5.12,
+      "textPass": true
+    },
+    {
+      "state": "light-success",
+      "foreground": "#285F45",
+      "background": "#EDF4EF",
+      "ratio": 6.68,
+      "textPass": true
+    },
+    {
+      "state": "light-error",
+      "foreground": "#A23B36",
+      "background": "#FBEFED",
+      "ratio": 5.81,
+      "textPass": true
+    },
+    {
+      "state": "dark-body",
+      "foreground": "#E6EDF3",
+      "background": "#101923",
+      "ratio": 14.99,
+      "textPass": true
+    },
+    {
+      "state": "dark-muted",
+      "foreground": "#AEBBC7",
+      "background": "#101923",
+      "ratio": 9.05,
+      "textPass": true
+    },
+    {
+      "state": "dark-action",
+      "foreground": "#102234",
+      "background": "#9BC6E6",
+      "ratio": 8.93,
+      "textPass": true
+    },
+    {
+      "state": "dark-disabled",
+      "foreground": "#AEBBC7",
+      "background": "#263747",
+      "ratio": 6.24,
+      "textPass": true
+    },
+    {
+      "state": "dark-success",
+      "foreground": "#A2D3B5",
+      "background": "#1B3028",
+      "ratio": 8.35,
+      "textPass": true
+    },
+    {
+      "state": "dark-error",
+      "foreground": "#F3AAA3",
+      "background": "#362525",
+      "ratio": 7.66,
+      "textPass": true
+    }
+  ]
+}

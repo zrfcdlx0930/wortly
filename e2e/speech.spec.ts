@@ -83,6 +83,13 @@ for (const width of [1366, 320, 390]) {
       .click()
     const button = page.getByRole('button', { name: /^朗读德语/ })
     await expect(button).toBeVisible()
+    // 缓存提示会异步占位，先稳定页面再比较朗读反馈前后的控件位置。
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready
+    })
+    await expect(
+      page.getByRole('complementary', { name: '应用缓存提示' }),
+    ).toBeVisible()
     const before = await snapshot(page)
     const size = await button.boundingBox()
     await button.focus()

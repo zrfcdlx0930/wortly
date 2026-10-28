@@ -1,0 +1,62 @@
+{
+  "verifiedAt": "2026-10-28T04:44:07.625Z",
+  "baseline": "d70f413",
+  "protectedPaths": [
+    "src/content/lexicon",
+    "src/domain",
+    "src/storage",
+    "src/features/learning",
+    "src/features/review",
+    "src/features/lexicon",
+    "src/features/backup",
+    "src/features/speech",
+    "src/app",
+    "src/pages",
+    "src/components",
+    "src/styles/fonts.css",
+    "package.json",
+    "package-lock.json"
+  ],
+  "protectedDiff": "",
+  "pwaOnlyColorValuesChanged": true,
+  "themeStorageKeyUnchanged": true,
+  "sourceFiles": {
+    "src/styles/tokens.css": "0480c66698d3cab054836b0923eb826cd35b9fccb90e1e118245a6721a87725e",
+    "src/styles/theme.css": "069d031cef82da9a4dacf6d5aa4bc289075e4351b825ecc83d17635d8fc170fd",
+    "src/styles/app.css": "ca36a08fd7116a1ba0e67dec1ce8d0b7986a6af0eeae0286ff2893e73f59c213",
+    "src/styles/flip-card.css": "07cf94f690639a2d70bf99414ad8f6820460168349c6fb0e19244b21345bd203",
+    "src/features/appearance/theme.ts": "6c196fe4a873812f4f5731f90f6d9bd551cd28abf1d441e2c0b7d1bf940be518",
+    "public/appearance-init.js": "6121030c0c2a2599bca9a0b112b228a81d761cb28d356759394b6875f31687d2",
+    "index.html": "a49e52345dc89ab7b1ad7883837d5283c4a80730ffe069f72f68e51519189c66",
+    "vite.config.ts": "4e14e6b1a967ba357658dcb1ccf6e42136eaa4bfc77ef6df6d937e4684b9c9e9",
+    "public/icons/wortly.svg": "59ec07e12878cd56a498d79f057e73d47c3a680685f47bc3ec59ba8d031ab868",
+    "scripts/generate-icons.mjs": "1a0eb8ce5a578355c5fd4f2b525f45f04998850669ab50b00236b6fb32e093ef"
+  },
+  "icons": [
+    {
+      "file": "public/icons/icon-192.png",
+      "size": 192,
+      "rgbaMatchesSvg": true,
+      "sha256": "50d5eb771690f7eb5ab665fd929e1b68061be6ff35be4572cc84721d4877b5d0"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "size": 512,
+      "rgbaMatchesSvg": true,
+      "sha256": "cc3ac20674df62dad67129cda2d5f31c4d44b09e2f5b28b98cb105111d71c573"
+    },
+    {
+      "file": "public/icons/apple-touch-icon.png",
+      "size": 180,
+      "rgbaMatchesSvg": true,
+      "sha256": "d321e9bc2b3664f12f4a04f54324a6a4b8b151464e5397466c6708baec118528"
+    },
+    {
+      "file": "public/icons/maskable-512.png",
+      "size": 512,
+      "cornerRgba": [4, 50, 83, 255],
+      "sha256": "39052b2957fd5da9124404aa1a36a6970e741626028439c551139bd93f29391c"
+    }
+  ],
+  "note": "只验证视觉资源和Git保护范围，不将测试浏览器数据当作人工验收。未修改学习/FSRS/数据库、80词数据、导航、依赖或部署架构。"
+}

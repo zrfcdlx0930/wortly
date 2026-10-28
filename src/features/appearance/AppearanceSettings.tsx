@@ -11,7 +11,7 @@ export function AppearanceSettings() {
   const choice = useSyncExternalStore(
     subscribeTheme,
     themeSnapshot,
-    () => 'system',
+    () => 'light',
   )
   const message = useSyncExternalStore(subscribeTheme, themeMessage, () => '')
   return (
@@ -19,7 +19,7 @@ export function AppearanceSettings() {
       <MoonStars size={26} aria-hidden="true" />
       <div>
         <h2>外观主题</h2>
-        <p>选择舒适的阅读外观，默认随系统切换。</p>
+        <p>首次使用默认浅色，也可选择深色或跟随系统。</p>
         <label className="field-label" htmlFor="appearance-theme">
           主题
         </label>

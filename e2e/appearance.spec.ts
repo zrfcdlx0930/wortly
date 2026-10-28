@@ -3,15 +3,16 @@ import { mkdtemp, mkdir } from 'node:fs/promises'
 import path from 'node:path'
 import AxeBuilder from '@axe-core/playwright'
 
-test('主应用加载前已应用主题，非法旧值安全跟随系统', async ({
+test('主应用加载前正确应用浅色默认与既有选择，非法值回退浅色', async ({
   browser,
   baseURL,
 }) => {
   for (const [saved, expected] of [
-    [null, 'dark'],
+    [null, 'light'],
     ['light', 'light'],
     ['dark', 'dark'],
-    ['invalid', 'dark'],
+    ['system', 'dark'],
+    ['invalid', 'light'],
   ] as const) {
     const context = await browser.newContext({ baseURL, colorScheme: 'dark' })
     try {
@@ -24,7 +25,7 @@ test('主应用加载前已应用主题，非法旧值安全跟随系统', async
       await expect(page.locator('html')).toHaveAttribute('data-theme', expected)
       await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
         'content',
-        expected === 'dark' ? '#141a17' : '#f7f9f5',
+        expected === 'dark' ? '#101923' : '#F5F6F4',
       )
     } finally {
       await context.close()
@@ -61,14 +62,19 @@ test('关闭Chromium再打开仍保持主题选择', async ({ baseURL }) => {
   }
 })
 
-test('外观默认跟随系统、手动优先、刷新/新页持久化和离线', async ({
+test('首次浅色、主动跟随系统、手动优先、刷新/新页持久化和离线', async ({
   page,
   context,
 }) => {
   await page.emulateMedia({ colorScheme: 'dark' })
   await page.goto('/#/settings')
   const select = page.getByRole('combobox', { name: '主题', exact: true })
-  await expect(select).toHaveValue('system')
+  await expect(select).toHaveValue('light')
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
+  expect(
+    await page.evaluate(() => localStorage.getItem('wortly-appearance-v1')),
+  ).toBeNull()
+  await select.selectOption('system')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await page.emulateMedia({ colorScheme: 'light' })
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
@@ -77,7 +83,7 @@ test('外观默认跟随系统、手动优先、刷新/新页持久化和离线'
   await expect(select).toHaveValue('dark')
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',
-    '#141a17',
+    '#101923',
   )
   const other = await context.newPage()
   await other.emulateMedia({ colorScheme: 'light' })
@@ -91,6 +97,9 @@ test('外观默认跟随系统、手动优先、刷新/新页持久化和离线'
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready
   })
+  // ready表示已有活动注册，不保证此前打开的文档已经受控；先由活动SW加载文档再断网。
+  await page.reload()
+  await expect(select).toHaveValue('dark')
   await expect
     .poll(() => page.evaluate(() => !!navigator.serviceWorker.controller))
     .toBe(true)
@@ -106,6 +115,9 @@ for (const width of [1366, 320, 390])
   test(`${width}px 深色全站对比度、3D及正式入口`, async ({ page }) => {
     test.setTimeout(120000)
     await page.setViewportSize({ width, height: width === 1366 ? 768 : 844 })
+    await page.addInitScript(() =>
+      localStorage.setItem('wortly-appearance-v1', 'dark'),
+    )
     await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' })
     const issues: { page: string; id: string; targets: unknown[] }[] = []
     const scan = async (name: string) => {
@@ -180,7 +192,7 @@ for (const width of [1366, 320, 390])
     expect(issues).toEqual([])
   })
 
-test('深色3D仍有旋转和光泽，安装资源与应用身份一致', async ({
+test('深色3D保留旋转但无装饰光泽渐变，安装资源与应用身份一致', async ({
   page,
   request,
 }) => {
@@ -188,7 +200,17 @@ test('深色3D仍有旋转和光泽，安装资源与应用身份一致', async 
     colorScheme: 'dark',
     reducedMotion: 'no-preference',
   })
+  await page.addInitScript(() =>
+    localStorage.setItem('wortly-appearance-v1', 'dark'),
+  )
   await page.goto('/#/words/wl-0001')
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  expect(
+    await page
+      .locator('.flip3d-face')
+      .first()
+      .evaluate((e) => getComputedStyle(e, '::after').backgroundImage),
+  ).toBe('none')
   const card = page.locator('.flip3d-card'),
     box = await card.boundingBox()
   await page.mouse.move(box!.x + box!.width - 30, box!.y + 30)

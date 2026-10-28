@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "07.8",
-  "currentStage": "phase078",
+  "currentPhase": "UI改造01",
+  "currentStage": "ui-foundation-01",
   "stages": [
     {
       "id": "foundation",
@@ -1055,6 +1055,64 @@
         "docs/phase078/cloudflare-update.md",
         "docs/content-review/approvals/phase078-owner-decision.md",
         "docs/competition/test-results/2026-10-26T13-24-50-845Z-format.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "ui-foundation-01",
+      "phase": "UI改造01",
+      "title": "统一阅读基础与普鲁士蓝品牌",
+      "module": "视觉令牌与外观初始化",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/styles/tokens.css",
+        "src/styles/theme.css",
+        "src/styles/app.css",
+        "src/styles/flip-card.css",
+        "src/features/appearance/theme.ts",
+        "src/features/appearance/theme.test.ts",
+        "src/features/appearance/AppearanceSettings.tsx",
+        "public/appearance-init.js",
+        "public/icons/",
+        "scripts/generate-icons.mjs",
+        "index.html",
+        "vite.config.ts",
+        "e2e/appearance.spec.ts",
+        "e2e/visual-foundation.spec.ts",
+        "DESIGN.md",
+        "PRODUCT.md",
+        "README.md",
+        "docs/ui-foundation/",
+        "docs/competition/",
+        "e2e/speech.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/ui-foundation-01/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-27T23-34-03-532Z-unit.json",
+        "docs/competition/test-results/2026-10-27T23-37-20-557Z-typecheck.json",
+        "docs/competition/test-results/2026-10-27T23-39-37-858Z-lint.json",
+        "docs/competition/test-results/2026-10-27T23-40-46-227Z-build.json",
+        "docs/competition/test-results/2026-10-27T23-42-22-459Z-e2e.json",
+        "docs/competition/test-results/2026-10-27T23-48-14-294Z-build.json",
+        "docs/competition/test-results/2026-10-27T23-50-35-818Z-e2e.json",
+        "docs/competition/test-results/2026-10-28T04-32-22-637Z-build.json",
+        "docs/competition/test-results/2026-10-28T04-34-48-931Z-e2e.json",
+        "docs/competition/test-results/2026-10-28T04-39-29-422Z-e2e.json",
+        "docs/competition/test-results/2026-10-28T04-45-00-109Z-typecheck.json",
+        "docs/competition/test-results/2026-10-28T04-47-31-115Z-lint.json",
+        "docs/ui-foundation/report.md",
+        "docs/ui-foundation/decisions.md",
+        "docs/ui-foundation/scope-verification.json",
+        "docs/ui-foundation/contrast.json",
+        "docs/ui-foundation/regression-preservation.json",
+        "docs/ui-foundation/browser-report-preservation.json",
+        "docs/ui-foundation/update-report-preservation.json",
+        "docs/ui-foundation/update-verification.json",
+        "docs/competition/test-results/2026-10-28T04-51-04-434Z-format.json",
+        "docs/competition/test-results/2026-10-28T04-53-11-990Z-format.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

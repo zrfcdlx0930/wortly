@@ -30,9 +30,12 @@ async function open(dark = false) {
   }
 }
 describe('独立外观偏好', () => {
-  it('默认跟随系统，系统变化实时生效，显式选择优先', async () => {
+  it('无保存偏好时默认浅色，不擅自写入；主动选择系统才跟随', async () => {
     const { theme, system } = await open(true)
-    expect(theme.themeSnapshot()).toBe('system')
+    expect(theme.themeSnapshot()).toBe('light')
+    expect(document.documentElement.dataset.theme).toBe('light')
+    expect(localStorage.getItem(theme.themeKey)).toBeNull()
+    theme.setTheme('system')
     expect(document.documentElement.dataset.theme).toBe('dark')
     system(false)
     expect(document.documentElement.dataset.theme).toBe('light')
@@ -41,12 +44,12 @@ describe('独立外观偏好', () => {
     expect(document.documentElement.dataset.theme).toBe('dark')
     expect(localStorage.getItem(theme.themeKey)).toBe('dark')
   })
-  it('持久偏好重载保留，未知值安全回退系统', async () => {
+  it('持久偏好重载保留，未知值安全回退浅色', async () => {
     localStorage.setItem('wortly-appearance-v1', 'light')
     const { theme } = await open(true)
     expect(theme.themeSnapshot()).toBe('light')
     expect(document.documentElement.dataset.theme).toBe('light')
-    expect(theme.parseTheme('wrong')).toBe('system')
+    expect(theme.parseTheme('wrong')).toBe('light')
   })
   it('跨标签页同步及清除恢复默认', async () => {
     const { theme } = await open(true)
@@ -55,8 +58,8 @@ describe('独立外观偏好', () => {
     expect(document.documentElement.dataset.theme).toBe('light')
     localStorage.clear()
     window.dispatchEvent(new StorageEvent('storage', { key: null }))
-    expect(theme.themeSnapshot()).toBe('system')
-    expect(document.documentElement.dataset.theme).toBe('dark')
+    expect(theme.themeSnapshot()).toBe('light')
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
   it('保存失败仍可切换，并如实提示不能持久保存', async () => {
     const { theme } = await open()
@@ -69,5 +72,27 @@ describe('独立外观偏好', () => {
     expect(theme.themeMessage()).toContain('无法保存')
     expect(theme.themeMessage()).toContain('上次成功')
     expect(localStorage.getItem(theme.themeKey)).toBe('light')
+  })
+  it.each(['light', 'dark', 'system'] as const)(
+    '初始化保留已保存的%s，不覆盖原选择',
+    async (saved) => {
+      localStorage.setItem('wortly-appearance-v1', saved)
+      const writes = vi.spyOn(Storage.prototype, 'setItem')
+      const { theme } = await open(true)
+      expect(theme.themeSnapshot()).toBe(saved)
+      expect(document.documentElement.dataset.theme).toBe(
+        saved === 'light' ? 'light' : 'dark',
+      )
+      expect(writes).not.toHaveBeenCalled()
+      expect(localStorage.getItem(theme.themeKey)).toBe(saved)
+    },
+  )
+  it('读取偏好失败时也默认浅色，不借机写入或修改学习数据', async () => {
+    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
+      throw Error('模拟存储受限')
+    })
+    const { theme } = await open(true)
+    expect(theme.themeSnapshot()).toBe('light')
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
 })

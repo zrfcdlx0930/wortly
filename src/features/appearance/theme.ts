@@ -2,13 +2,13 @@ export type ThemeChoice = 'light' | 'dark' | 'system'
 export const themeKey = 'wortly-appearance-v1'
 const listeners = new Set<() => void>()
 export function parseTheme(value: string | null): ThemeChoice {
-  return value === 'light' || value === 'dark' ? value : 'system'
+  return value === 'dark' || value === 'system' ? value : 'light'
 }
 function read(): ThemeChoice {
   try {
     return parseTheme(localStorage.getItem(themeKey))
   } catch {
-    return 'system'
+    return 'light'
   }
 }
 let choice: ThemeChoice = read()
@@ -20,7 +20,7 @@ function apply() {
   document.documentElement.dataset.theme = dark ? 'dark' : 'light'
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute('content', dark ? '#141a17' : '#f7f9f5')
+    ?.setAttribute('content', dark ? '#101923' : '#F5F6F4')
 }
 function notify() {
   apply()
@@ -33,7 +33,7 @@ export function setTheme(value: ThemeChoice) {
     message = ''
   } catch {
     message =
-      '外观已在当前页面生效，但浏览器无法保存。刷新后使用上次成功保存的选择，未保存时跟随系统。'
+      '外观已在当前页面生效，但浏览器无法保存。刷新后使用上次成功保存的选择，未保存时默认浅色。'
   }
   notify()
 }
