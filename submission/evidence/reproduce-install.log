@@ -1,0 +1,7 @@
+
+> wortly@1.0.0 prepare
+> node scripts/competition-evidence.mjs install
+
+{"installed":false,"reason":"不是仓库根目录，跳过钩子安装"}
+
+added 546 packages in 40s

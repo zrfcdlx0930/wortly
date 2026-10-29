@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "UI回退换色",
-  "currentStage": "ui-palette-restore",
+  "currentPhase": "省赛预指导材料",
+  "currentStage": "pre-guidance-20261031",
   "stages": [
     {
       "id": "foundation",
@@ -1195,6 +1195,24 @@
         "docs/ui-palette/regression-preservation.json",
         "docs/competition/test-results/2026-10-28T14-10-14-543Z-format.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "pre-guidance-20261031",
+      "phase": "省赛预指导材料",
+      "title": "整理真实证据并制作作品介绍技术PDF和源码包",
+      "module": "参赛文档与复现材料",
+      "coreIteration": false,
+      "allowedPaths": [
+        "README.md",
+        "docs/competition/",
+        "submission/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/pre-guidance-20261031/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

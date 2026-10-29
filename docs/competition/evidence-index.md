@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：UI回退换色；当前归档任务：ui-palette-restore。
+当前阶段：省赛预指导材料；当前归档任务：pre-guidance-20261031。
 
-索引覆盖的内容提交：97271218c1462835aa8648c8399b8fbe616f1b39。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：4343db6b9101c23945042d897a8c515acd917639。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -44,6 +44,7 @@
 - **统一阅读基础与普鲁士蓝品牌**： [Prompt](prompt-history/ui-foundation-01/original-prompt.txt) · [工作摘要](prompt-history/ui-foundation-01/work-summary.md) · [可见消息](prompt-history/ui-foundation-01/visible-messages-2026-10-28T04-49-26-100Z.md) · 待手动导出
 - **首页与主题词库结构重设计**： [Prompt](prompt-history/ui-structure-02/original-prompt.txt) · [工作摘要](prompt-history/ui-structure-02/work-summary.md) · [可见消息](prompt-history/ui-structure-02/visible-messages-2026-10-28T13-22-48-153Z.md) · 待手动导出
 - **恢复原布局并采用炭墨霜瓷赤陶配色**： [Prompt](prompt-history/ui-palette-restore/original-prompt.txt) · [工作摘要](prompt-history/ui-palette-restore/work-summary.md) · [可见消息](prompt-history/ui-palette-restore/visible-messages-2026-10-28T14-08-38-717Z.md) · 待手动导出
+- **整理真实证据并制作作品介绍技术PDF和源码包**： [Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt) · [工作摘要](prompt-history/pre-guidance-20261031/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

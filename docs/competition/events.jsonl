@@ -414,3 +414,4 @@
 {"recordedAt":"2026-10-28T14:08:38.722Z","type":"visible_messages_captured","stageId":"ui-palette-restore"}
 {"recordedAt":"2026-10-28T14:10:34.039Z","type":"test_recorded","stageId":"ui-palette-restore","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-28T14:13:50.112Z","type":"git_commit","hash":"97271218c1462835aa8648c8399b8fbe616f1b39","stageId":"ui-palette-restore"}
+{"recordedAt":"2026-10-29T00:38:46.049Z","type":"stage_started","stageId":"pre-guidance-20261031","startHead":"4343db6b9101c23945042d897a8c515acd917639"}

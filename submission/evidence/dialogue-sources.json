@@ -1,0 +1,44 @@
+[
+  {
+    "copy": "evidence/ai-dialogues/phase03-learning-original-prompt.txt",
+    "source": "docs/competition/prompt-history/phase03-learning/original-prompt.txt",
+    "sha256": "b529c3c112d77126832599c229f230ecedf40f183a716b68de1b1fc704c1c444",
+    "kind": "raw-task",
+    "completeOriginalConversation": false
+  },
+  {
+    "copy": "evidence/ai-dialogues/phase03-learning-visible-snapshot.json.txt",
+    "source": "docs/competition/prompt-history/phase03-learning/visible-messages-2026-10-19T11-09-11-996Z.json",
+    "sha256": "7961d83315aec6deaee38a78d4590d5ff09a30b4109027ea17c366bf9f6d31eb",
+    "kind": "bounded-visible-messages",
+    "completeOriginalConversation": false
+  },
+  {
+    "copy": "evidence/ai-dialogues/phase04-fsrs-original-prompt.txt",
+    "source": "docs/competition/prompt-history/phase04-fsrs/original-prompt.txt",
+    "sha256": "5d5b1b4f8e19fdc3eeb3f805ba2511dbad6ff505d6271e04d7675dc778f8d142",
+    "kind": "raw-task",
+    "completeOriginalConversation": false
+  },
+  {
+    "copy": "evidence/ai-dialogues/phase04-fsrs-visible-snapshot.json.txt",
+    "source": "docs/competition/prompt-history/phase04-fsrs/visible-messages-2026-10-20T00-23-57-831Z.json",
+    "sha256": "b6548408ec88b5c4b1d140408b4ba39df1832d430ec251070ef477623282b193",
+    "kind": "bounded-visible-messages",
+    "completeOriginalConversation": false
+  },
+  {
+    "copy": "evidence/ai-dialogues/phase06-integration-original-prompt.txt",
+    "source": "docs/competition/prompt-history/phase06-integration/original-prompt.txt",
+    "sha256": "259db0077a7c026c08737762ed1fc4319214dbafac62ecac0af3186387020d4c",
+    "kind": "raw-task",
+    "completeOriginalConversation": false
+  },
+  {
+    "copy": "evidence/ai-dialogues/phase06-integration-visible-snapshot.json.txt",
+    "source": "docs/competition/prompt-history/phase06-integration/visible-messages-2026-10-21T02-16-01-425Z.json",
+    "sha256": "3c56ded016b02b7e57d2311cb5768d2053f6f6a43e836909e200a521cb6947a5",
+    "kind": "bounded-visible-messages",
+    "completeOriginalConversation": false
+  }
+]

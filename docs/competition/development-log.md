@@ -216,7 +216,15 @@
 - [实际工作摘要](prompt-history/ui-palette-restore/work-summary.md)
 - [原始 Prompt](prompt-history/ui-palette-restore/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9727121。
+- 已关联提交：9727121、4343db6。
+
+## pre-guidance-20261031 · 整理真实证据并制作作品介绍技术PDF和源码包
+
+- 阶段：省赛预指导材料；模块：参赛文档与复现材料。
+- [实际工作摘要](prompt-history/pre-guidance-20261031/work-summary.md)
+- [原始 Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -636,3 +644,4 @@
 - 2026-10-28T14:08:38.722Z · visible_messages_captured · ui-palette-restore
 - 2026-10-28T14:10:34.039Z · test_recorded · ui-palette-restore
 - 2026-10-28T14:13:50.112Z · git_commit · ui-palette-restore · 97271218c1462835aa8648c8399b8fbe616f1b39
+- 2026-10-29T00:38:46.049Z · stage_started · pre-guidance-20261031

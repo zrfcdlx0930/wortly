@@ -2,6 +2,63 @@
 
 面向中文母语德语初学者的词汇学习 PWA。移动端优先，免费、无需注册、本地优先。
 
+## 省赛预指导与当前稳定版本（2026-10-29）
+
+本轮只整理参赛材料，业务快照为`4343db6`。当前界面是恢复后的原卡片布局，采用炭墨黑、霜瓷白和赤陶橙；已经回退的目录式UI不属于最终版本。80个词条均published，8主题各10词。项目运行时不调用大模型API，不需要账号、服务器或必填环境变量。
+
+负责人提供的[线上体验网址](https://wortly.pages.dev/)本轮经独立Chromium核验首页HTTP200；Manifest仍为旧配色，未确认其具体Git版本。当前暖色源码包与线上显示可能不同，本轮没有更新网站。完整检查见submission/evidence/online-access.json。
+
+- [作品介绍与技术PDF、材料清单](submission/MANIFEST.md)
+- [真实Git演进](submission/evidence/git-evolution.md)
+- [AI协作证据及完整性缺口](submission/evidence/ai-collaboration-index.md)
+- [预指导提交检查表](submission/CHECKLIST.md)
+
+预指导材料标为“非最终完整版”：视频待负责人录制，完整原始对话待补齐；不把本地源码包当成公开仓库或网盘分享链接。以下原有阶段段落保留为工程演进说明，当前状态以本节与提交检查表为准。
+
+### 实际技术与架构
+
+React19.3.1 / TypeScript6.0.3 / Vite8.3.4 / React Router7.18.4 / Tailwind4.3.3 / Zod4.6.7 / ts-fsrs5.4.2；Vitest5.0.5、Playwright1.64.1用于验证。具体版本以package.json和package-lock.json为准，不使用浮动依赖。
+
+`src/pages`与`src/features`负责界面，`src/domain`负责纯学习、词库、复习和备份逻辑，`src/storage/learning-repository.ts`通过**原生IndexedDB**事务保存数据（没有Dexie依赖）。正式库与演示库独立；一词一张FSRS卡，错误维度另存。PWA插件生成静态预缓存，首次成功联网缓存后才具备离线启动条件。语法说明来自词库本地字段，TTS来自浏览器设备声音，均不是在线AI生成。
+
+### 10分钟快速复现
+
+前提：已安装Node.js24以上及npm，解压源码，网络可以取得锁定依赖。下面是可操作流程，不保证所有冷网络或新机器都能在相同时间完成；本轮实际干净目录验证另见submission/evidence/reproduction.json。
+
+1. 进入解压包中的`project`目录，确认版本并安装：
+
+```powershell
+node --version
+npm ci --no-audit --no-fund
+npm run dev
+```
+
+2. 打开终端的Local地址。正式首页进入学习；`/#/library`浏览80词，`/#/competition`提供独立演示指南。停止开发服务用Ctrl+C。
+3. 检查生产版本：
+
+```powershell
+npm run build
+npm run preview -- --port 4173 --strictPort
+```
+
+4. 打开`http://127.0.0.1:4173`，等待缓存成功；浏览器开发者工具切换Offline后刷新，验证缓存后的启动。浏览器模拟离线不是第一次断网访问保证，也不能保证设备有本地德语声音。恢复联网后再退出预览服务。
+
+源码导出目录没有.git时，npm ci的prepare会明确跳过Git钩子安装，不影响应用运行。如需核对完整历史或继续比赛归档，从包内真实Git bundle恢复到新目录（在project目录执行）：
+
+```powershell
+git clone ../history/wortly-history.bundle ../Wortly-history
+```
+
+完整历史不通过重新初始化或改写提交制造。克隆后可在新目录执行npm ci与npm run evidence:doctor；不要在已有修改的目录强行覆盖。
+
+### 环境变量、隐私与测试边界
+
+**无需.env，也没有API Key或必需外部服务。** `WORTLY_FRIENDS_BUILD`由朋友包脚本控制；`WORTLY_TEST_PORT`、`WORTLY_UI_CAPTURE_DIR`仅为自动化测试的可选端口/截图覆盖，不是运行应用的前置配置。
+
+业务进度保存在当前来源的浏览器IndexedDB中，无云同步。换浏览器、端口或清除站点数据会影响可见记录，请先从设置导出JSON备份；恢复需预览并确认完整覆盖，不静默合并。外观偏好独立保存在LocalStorage，不在学习JSON备份内。浏览器本地存储不等于已加密保险箱，备份文件请自行妥善保管。
+
+本轮材料引用2026-10-28真实测试：190项单元/组件、82项Chromium通过；报告及源代码哈希匹配核对见submission/evidence/project-audit.json，不冒充本轮重新执行全部测试。Safari、Firefox、真实手机及朋友跨设备验收没有扩展认证。语言内容按负责人真实声明与审批发布，未宣称第三方专家或机构认证。
+
 当前版本是 **V1.0 阶段07.8：80词正式发布版**。8主题各10词已全部published，正式学习、测验和FSRS入口已解锁。依据本次项目负责人独立核验声明、原创/AI辅助制作及发布决定登记，未冒称第三方专家核验。比赛演示保留独立入口与数据库，不混入正式统计。[发布报告](docs/phase078/report.md) · [手动更新Cloudflare](docs/phase078/cloudflare-update.md)。本轮未部署或推送。
 
 准备朋友测试包：运行`npm run build:friends`，输出`.competition-local/releases/friends-site/`；可再运行`npm run distribution:check`检查资源。该构建有“Wortly · 朋友测试版”安装身份，安装后从`/#/competition`启动；普通`npm run build`仍输出`dist/`并从正式首页启动。两者不改变现有数据库隔离，不代表候选词发布通过。不能双击index.html测试PWA，必须通过HTTP本机服务或经用户确认的HTTPS托管访问。
@@ -19,7 +76,7 @@
 在 PowerShell 中进入项目目录：
 
 ```powershell
-cd "C:\Users\lzr13\Documents\ChatGPT\传智杯比赛"
+cd .\project
 npm ci
 npm run dev
 ```

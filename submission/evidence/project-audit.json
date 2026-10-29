@@ -1,0 +1,181 @@
+{
+  "auditedAt": "2026-10-29T00:54:39.868819+00:00",
+  "businessHead": "4343db6b9101c23945042d897a8c515acd917639",
+  "branch": "master",
+  "initialCommitCount": 77,
+  "remoteConfigured": false,
+  "ui": "d70f413原卡片布局 + #292C2F/#ECE8DF/#CE774B；目录UI已回退",
+  "entryCount": 80,
+  "publishedCount": 80,
+  "themes": {
+    "food": 10,
+    "life": 10,
+    "home": 10,
+    "city": 10,
+    "hobbies": 10,
+    "greetings": 10,
+    "family": 10,
+    "time": 10
+  },
+  "package": {
+    "name": "wortly",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "engines": {
+      "node": ">=24.0.0"
+    },
+    "scripts": {
+      "dev": "vite --host 127.0.0.1",
+      "build": "npm run lexicon:validate && npm run typecheck && vite build",
+      "build:friends": "node scripts/prepare-distribution.mjs",
+      "distribution:check": "node scripts/prepare-distribution.mjs --check",
+      "test:desktop": "playwright test --config playwright.distribution.config.ts",
+      "preview": "vite preview --host 127.0.0.1",
+      "typecheck": "tsc -b",
+      "lint": "eslint . --max-warnings 0",
+      "format": "prettier --write .",
+      "format:check": "prettier --check .",
+      "test": "vitest run",
+      "lexicon:validate": "node scripts/validate-lexicon.mjs",
+      "lexicon:audit": "node scripts/audit-lexicon.mjs",
+      "test:watch": "vitest",
+      "test:e2e": "playwright test",
+      "check": "npm run typecheck && npm run lint && npm run format:check && npm test",
+      "icons": "node scripts/generate-icons.mjs",
+      "prepare": "node scripts/competition-evidence.mjs install",
+      "evidence:status": "node scripts/competition-evidence.mjs status",
+      "evidence:begin": "node scripts/competition-evidence.mjs begin",
+      "evidence:followup": "node scripts/competition-evidence.mjs followup",
+      "evidence:messages": "node scripts/competition-evidence.mjs messages",
+      "evidence:sync": "node scripts/competition-evidence.mjs sync",
+      "evidence:checkpoint": "node scripts/competition-evidence.mjs checkpoint",
+      "evidence:doctor": "node scripts/competition-evidence.mjs doctor",
+      "evidence:install": "node scripts/competition-evidence.mjs install",
+      "evidence:run": "node scripts/competition-evidence.mjs run",
+      "evidence:test": "node --test scripts/competition-evidence.test.mjs",
+      "lexicon:review": "node scripts/lexicon-review.mjs",
+      "lexicon:register-table": "node scripts/generate-review-register.mjs",
+      "licenses:generate": "node scripts/license-inventory.mjs --write",
+      "licenses:check": "node scripts/license-inventory.mjs",
+      "build:release": "node scripts/prepare-release.mjs"
+    },
+    "dependencies": {
+      "@fontsource-variable/nunito-sans": "5.3.0",
+      "@phosphor-icons/react": "2.1.10",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "react-router-dom": "7.18.4",
+      "ts-fsrs": "5.4.2",
+      "zod": "4.6.7"
+    },
+    "devDependencies": {
+      "@axe-core/playwright": "4.14.0",
+      "@eslint/js": "9.39.5",
+      "@playwright/test": "1.64.1",
+      "@tailwindcss/vite": "4.3.3",
+      "@testing-library/jest-dom": "7.0.1",
+      "@testing-library/react": "16.3.3",
+      "@testing-library/user-event": "14.6.8",
+      "@types/node": "26.6.5",
+      "@types/react": "19.3.0",
+      "@types/react-dom": "19.3.0",
+      "@vitejs/plugin-react": "6.1.2",
+      "eslint": "9.39.4",
+      "eslint-plugin-react-hooks": "7.1.1",
+      "eslint-plugin-react-refresh": "0.5.7",
+      "fake-indexeddb": "6.2.6",
+      "globals": "17.13.0",
+      "jsdom": "30.1.3",
+      "prettier": "3.9.10",
+      "sharp": "0.35.5",
+      "tailwindcss": "4.3.3",
+      "typescript": "6.0.3",
+      "typescript-eslint": "8.71.2",
+      "vite": "8.3.4",
+      "vite-plugin-pwa": "2.0.0",
+      "vitest": "5.0.5"
+    }
+  },
+  "storage": "原生IndexedDB，数据库版本3；无Dexie依赖",
+  "runtimeAI": false,
+  "requiredEnv": [],
+  "businessProtectedPaths": [
+    "src",
+    "public",
+    "scripts",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts",
+    "tsconfig.json",
+    "tsconfig.app.json",
+    "tsconfig.node.json",
+    "playwright.config.ts"
+  ],
+  "businessDiff": "",
+  "historicalReports": [
+    {
+      "file": "docs/competition/test-results/2026-10-28T13-45-27-679Z-unit.json",
+      "profile": "unit",
+      "exitCode": 0,
+      "startedAt": "2026-10-28T13:45:27.679Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-28T13-49-06-384Z-typecheck.json",
+      "profile": "typecheck",
+      "exitCode": 0,
+      "startedAt": "2026-10-28T13:49:06.384Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-28T13-51-04-446Z-lint.json",
+      "profile": "lint",
+      "exitCode": 0,
+      "startedAt": "2026-10-28T13:51:04.446Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-28T13-53-02-228Z-build.json",
+      "profile": "build",
+      "exitCode": 0,
+      "startedAt": "2026-10-28T13:53:02.228Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-28T14-01-00-964Z-e2e.json",
+      "profile": "e2e",
+      "exitCode": 0,
+      "startedAt": "2026-10-28T14:01:00.964Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-28T14-10-14-543Z-format.json",
+      "profile": "format",
+      "exitCode": 0,
+      "startedAt": "2026-10-28T14:10:14.543Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    }
+  ],
+  "participant": {
+    "mode": "个人赛",
+    "school": "广东理工学院",
+    "supervisor": "暂无",
+    "name": "未提供，不推测"
+  },
+  "publicUrl": "https://wortly.pages.dev/",
+  "publicUrlSource": "2026-10-29负责人提供；访问结果另记",
+  "thirdPartyExpertCertification": false,
+  "notes": [
+    "80词由负责人声明与批准发布，不等于第三方机构认证",
+    "正式/演示/测试记录不混用",
+    "历史测试引用不冒充本轮重跑",
+    "本轮不部署、不推送、不提交表单"
+  ]
+}

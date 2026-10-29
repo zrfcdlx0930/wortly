@@ -1,0 +1,42 @@
+{
+  "url": "https://wortly.pages.dev/",
+  "checkedAt": "2026-10-29T00:46:57.577Z",
+  "source": "2026-10-29负责人提供",
+  "webTool": "直接读取未成功，改用独立Chromium核验",
+  "httpStatus": 200,
+  "title": "学习 · Wortly",
+  "firstHeading": "Hallo，今天也见面了。",
+  "manifest": {
+    "name": "Wortly · 德语词汇学习",
+    "short_name": "Wortly",
+    "description": "每天一点德语，从一个单词开始。",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#F7F9F5",
+    "theme_color": "#F7F9F5",
+    "lang": "zh-CN",
+    "scope": "./",
+    "id": "./",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      },
+      {
+        "src": "icons/maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+    ]
+  },
+  "reachable": true,
+  "localPaletteMatches": false,
+  "version": "未取得线上Git提交标识，不推测具体提交"
+}
