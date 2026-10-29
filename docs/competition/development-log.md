@@ -224,7 +224,7 @@
 - [实际工作摘要](prompt-history/pre-guidance-20261031/work-summary.md)
 - [原始 Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：be7fb37。
+- 已关联提交：be7fb37、2c1e939、b86123a、9b2f688。
 
 ## 本地归档事件
 
@@ -648,3 +648,6 @@
 - 2026-10-29T01:05:17.381Z · git_commit · pre-guidance-20261031 · be7fb371b4de9b88b00721b561107d55c3fa89b6
 - 2026-10-29T01:07:26.604Z · test_recorded · pre-guidance-20261031
 - 2026-10-29T01:08:51.896Z · visible_messages_captured · pre-guidance-20261031
+- 2026-10-29T01:14:08.632Z · git_commit · pre-guidance-20261031 · 2c1e939297ad0016bb099461ff70ae4857b8e1cc
+- 2026-10-29T01:17:06.018Z · git_commit · pre-guidance-20261031 · b86123a38a52cbf92e8017545f69e7d0f9c8c0fc
+- 2026-10-29T06:14:15.923Z · git_commit · pre-guidance-20261031 · 9b2f68801ec79c682b8e0e37f2386ae586273210

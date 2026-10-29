@@ -8,7 +8,7 @@
 | ------------------------------------------------------- | --------------------------------------------------------------------------- |
 | Wortly-作品介绍.pdf                                     | 8页，专供预指导第6项，严格覆盖七项，含当前截图                              |
 | Wortly-技术文档.pdf                                     | 16页，说明意图控制、架构、测试与复现性，不含虚构AI运行时能力                |
-| materials-source.json                                   | 两PDF唯一可编辑内容源，生成器不是历史对话                                   |
+| materials-source.json                                   | 两PDF主要内容源，排版由生成器控制；它不是历史对话                           |
 | tools/generate_materials.py                             | 使用本机ReportLab和Windows中文字体生成PDF，字体子集嵌入，不分发原始字体文件 |
 | Wortly-演示视频脚本.md                                  | 约7分钟拍摄计划，140秒协作段；尚无视频成品                                  |
 | evidence/git-evolution.md / git-log.txt                 | 从实际Git日志提取，含真实哈希和代码位置                                     |
@@ -36,6 +36,8 @@ VALIDATION.json          # 文件清单与生成时验证口径
 便捷导出排除node_modules、dist、测试缓存、私有收件目录和历史文档PNG重复副本；应用图标/字体许可/运行所需内容与当前截图保留。完整历史截图和源码可从bundle克隆恢复，不把导出目录误称完整Git工作树。project中的README说明安装、启动和恢复历史。
 
 ZIP自身最终SHA写在旁边校验文件与验证报告里，不把自身哈希递归放进自身。封包与解压工具不上传、不配置远程、不读取个人浏览器或凭据。第三方依赖许可原文保留；包内不含API Key、Token、Cookie、账号配置或整个Codex聊天存储。
+
+工具的--final只表示“本轮定版封包”，不是赛事最终作品；包名和内部状态仍为非最终完整版，videoPresent和completePromptChainsConfirmed继续为false。封包原生解压采用本轮已验证的PowerShell7，未自动安装系统工具。
 
 ## 本轮验证与仍缺材料
 

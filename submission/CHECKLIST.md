@@ -13,7 +13,7 @@
 - [x] 作品介绍PDF按表单七项编排，8页；技术PDF16页，不超过30页。
 - [x] 两PDF全部24页已渲染，已查看联系表与重点单页，字体/分页/布局检查通过（Codex检查，非用户人工验收；见evidence/pdf-validation.json）。
 - [x] 视频脚本含计划140秒真实AI协作段，录屏与隐私清单已写。
-- [ ] ZIP解压、文件哈希、Git bundle与源码保护验证完成（以包根VALIDATION.json和旁边报告为准）。
+- [x] 候选ZIP已通过原生PowerShell7解压、1406文件哈希与CRC、完整Git bundle及原始Prompt恢复核对；最终定版在文档检查点后重新封包，详情见包根VALIDATION.json和旁边报告。
 
 ## 本人仍需操作或确认
 

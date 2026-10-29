@@ -119,7 +119,13 @@ extract=RELEASE/f'verify-extract-{label}-{stamp}'
 if not str(extract.resolve()).startswith(str(RELEASE.resolve())+os.sep):raise RuntimeError('解压路径越界')
 ps=lambda s:"'"+str(s).replace("'","''")+"'"
 command='Expand-Archive -LiteralPath '+ps(archive)+' -DestinationPath '+ps(extract)
-subprocess.run(['powershell.exe','-NoProfile','-NonInteractive','-WindowStyle','Hidden','-Command',command],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+pwsh=shutil.which('pwsh')
+if not pwsh:
+    bundled=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe'
+    if bundled.exists():pwsh=str(bundled)
+if not pwsh:raise RuntimeError('需要本轮已验证的PowerShell7原生Expand-Archive；未自动安装')
+extraction=subprocess.run([pwsh,'-NoProfile','-NonInteractive','-Command',command],stdout=subprocess.PIPE,stderr=subprocess.PIPE,encoding='utf-8',errors='replace',creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+if extraction.returncode:raise RuntimeError('PowerShell7解压失败：'+safe_text(extraction.stderr))
 for item in items:
     actual=extract/item['file']
     if not actual.is_file() or sha(actual.read_bytes())!=item['sha256']:raise RuntimeError('解压哈希不符：'+item['file'])

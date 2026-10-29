@@ -17,3 +17,7 @@
 第一笔材料证据提交be7fb37已完成。提交时看到上传原Prompt的CRLF会被Git规范为LF，存在跨平台字节哈希不一致风险；新增仅针对本轮原始Prompt、原样对话副本和安装/构建日志的.gitattributes保真规则，不转换正文，不对全仓库重新规范换行。仅扩充本阶段该元数据文件的允许路径，不改变业务。
 
 成品提交前另发现PDF未显式标二进制，被Git当文本检查空白；已补*.pdf binary并仅重新加入两PDF，逐字节核对Git索引与已渲染成品一致。中文文件名默认转义造成现有路径前缀检查误判，改本仓库core.quotepath=false后按真实UTF-8路径检查，不跳过钩子、不改作者或历史。失败提交未产生新提交；不将其当应用学习Bug。
+
+第二笔PDF/脚本提交2c1e939完成；b86123a补导出所需审批引用核对，9b2f688修正封包状态读取不应strip掉首行缩进（代码检查发现，不伪造先失败运行）。PDF字节读取的默认1MB输出缓冲不足，改16MB后两PDF与Git索引SHA完全相同。
+
+候选包实际生成123028555字节，Git bundle恢复81条提交，当前原始Prompt及6个原样对话副本哈希一致。旧powershell.exe子进程退出4294967295，未冒称原生解压通过；同ZIP在当前PowerShell7中实际Expand-Archive成功，随后逐一核对1406文件SHA和CRC通过。修正封包工具使用已验证PowerShell7，不安装新工具，候选保留作为真实过程证据。候选报告在docs/competition/test-results/2026-10-29-submission-package-candidate.json；最终包在文档冻结后另行生成，不把候选SHA当最终SHA。
