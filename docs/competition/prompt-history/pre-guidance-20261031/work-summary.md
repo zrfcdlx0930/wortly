@@ -23,3 +23,5 @@
 候选包实际生成123028555字节，Git bundle恢复81条提交，当前原始Prompt及6个原样对话副本哈希一致。旧powershell.exe子进程退出4294967295，未冒称原生解压通过；同ZIP在当前PowerShell7中实际Expand-Archive成功，随后逐一核对1406文件SHA和CRC通过。修正封包工具使用已验证PowerShell7，不安装新工具，候选保留作为真实过程证据。候选报告在docs/competition/test-results/2026-10-29-submission-package-candidate.json；最终包在文档冻结后另行生成，不把候选SHA当最终SHA。
 
 1310e06提交后，派生索引把手动候选验证JSON误当成标准evidence:run结果，缺少log字段导致replace异常；提交本身成功，首次检查点未生成。将该JSON原字节移到docs/competition/submission-package-candidate.json并更新引用，避免伪造标准命令耗时或原始stdout，不删除报告、不改归档程序或业务。随后重新同步检查点，真实失败记录保留。
+
+93fb1ab检查点后第一次定版包完成CRC、1408文件和84条主线提交恢复，但最终Git bundle头检查发现--all还包含refs/codex自动快照引用。没有读取快照内容，也没有上传；为最小化导出范围，修正为仅正式refs/heads和refs/tags加HEAD，保留正式完整历史，排除内部工具引用。旧定版ZIP/报告/校验值留在本地备份，不作为交付包。修正后重新冻结文档并生成定版，最终哈希由旁边报告保存，避免自引用。

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "stageId": "pre-guidance-20261031",
-  "capturedAt": "2026-10-29T06:34:18.009Z",
-  "contentHead": "5141e70e018c9c5b85015c60ec53e14c626a3b11",
+  "capturedAt": "2026-10-29T06:41:33.056Z",
+  "contentHead": "8092e06da67f72d744e5a9220b856f9e12d5edd4",
   "evidenceFiles": [
     {
       "file": "docs/competition/acceptance.md",
@@ -21,23 +21,23 @@
     },
     {
       "file": "docs/competition/development-log.md",
-      "sha256": "b8e9b14612c326bf298ccd57a62c4212d615085ca723e93525cd23b30e54fb3c",
-      "gitBlobOid": "a6e089bffdc68d6a30eb3314650ba29d6451d2c0"
+      "sha256": "afd9588baa692365336107b686c7a60125358984468853dbdd125dce8f95d92d",
+      "gitBlobOid": "a7785c2d8ec6e164abc1d0c7f3e992e6c70481f8"
     },
     {
       "file": "docs/competition/events.jsonl",
-      "sha256": "5b06cc8c7fe64b3f882e2701d9bf90528006efdd784aaa890b351fc895292566",
-      "gitBlobOid": "78fe7ec7a59831278db9b7bb9af6ce5e68abe01d"
+      "sha256": "9beb28c89494e22c1fae54a64d2bba66a7ae5ba731928da5b85ef959f8fc2d41",
+      "gitBlobOid": "a94397a70a0f3fee38c8dd7aba8bbbf94f79f0b0"
     },
     {
       "file": "docs/competition/evidence-index.md",
-      "sha256": "e6f2ce161da5b3cdd589b3874db1ee5edcdaba2b40ee039ef3ac3d3d33c36ad5",
-      "gitBlobOid": "dc4faa282604d9774a169f8b0ec7efcfbb02f89b"
+      "sha256": "f1557658f1857c5a3415921949158a74b46fe23d65f96ceb88d444ee73e04532",
+      "gitBlobOid": "ebe1c68e635829eb6416f217eac779371c3f6505"
     },
     {
       "file": "docs/competition/git-milestones.md",
-      "sha256": "de561c394fcfc977e9e87cdbfbebd5483880b250d78b5a3bc32611d408538f83",
-      "gitBlobOid": "d33cf7a5d7655032ea877602432858cf170be43d"
+      "sha256": "025da8f363f097b31d02d10d01368b99c899728a4d9789c2d03806582b77640d",
+      "gitBlobOid": "1570259898b614d05e1b8881630ca71b2fdb4ca4"
     },
     {
       "file": "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.integrity.json",
@@ -886,8 +886,8 @@
     },
     {
       "file": "docs/competition/prompt-history/pre-guidance-20261031/work-summary.md",
-      "sha256": "f9bbd9b6ff8ecbe4d46d92087d95dd1b4fbbd5694deec2f9a097e25cd01ac7f1",
-      "gitBlobOid": "662092328b3ffa9298f4c43da21119df63e63951"
+      "sha256": "da72224f95c4752d2f066052fc0d61dc17eba2a56bf85063cf452059e21f9170",
+      "gitBlobOid": "11259ca2e2eaf2297d6d113275c79b0d71c20aa4"
     },
     {
       "file": "docs/competition/prompt-history/ui-foundation-01/integrity.json",
