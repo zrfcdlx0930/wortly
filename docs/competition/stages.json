@@ -1207,12 +1207,25 @@
       "allowedPaths": [
         "README.md",
         "docs/competition/",
-        "submission/"
+        "submission/",
+        ".gitattributes"
       ],
       "prompts": [
         "docs/competition/prompt-history/pre-guidance-20261031/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "submission/evidence/project-audit.json",
+        "submission/evidence/reproduction.json",
+        "submission/evidence/pdf-validation.json",
+        "submission/evidence/screenshots.json",
+        "submission/evidence/online-access.json",
+        "docs/competition/test-results/2026-10-29T01-06-54-198Z-format.json",
+        "submission/evidence/pdf-structure-check.json",
+        "submission/evidence/git-evolution.md",
+        "submission/evidence/ai-collaboration-index.md",
+        "submission/MANIFEST.md",
+        "submission/CHECKLIST.md"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

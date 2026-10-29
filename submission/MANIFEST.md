@@ -1,0 +1,44 @@
+# Wortly预指导材料说明
+
+状态：**非最终完整版，待补视频与完整原始对话证据**。个人参赛，广东理工学院，指导老师暂无；姓名由本人填表，不推测。
+
+业务基线为4343db6b9101c23945042d897a8c515acd917639。当前UI恢复d70f413原布局，只换炭墨黑/霜瓷白/赤陶橙；80词、学习、FSRS、IndexedDB与PWA业务未在材料任务中改动。材料文档的新提交在Git中单独保留。
+
+| 文件/目录                                               | 用途与真实来源                                                              |
+| ------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Wortly-作品介绍.pdf                                     | 8页，专供预指导第6项，严格覆盖七项，含当前截图                              |
+| Wortly-技术文档.pdf                                     | 16页，说明意图控制、架构、测试与复现性，不含虚构AI运行时能力                |
+| materials-source.json                                   | 两PDF唯一可编辑内容源，生成器不是历史对话                                   |
+| tools/generate_materials.py                             | 使用本机ReportLab和Windows中文字体生成PDF，字体子集嵌入，不分发原始字体文件 |
+| Wortly-演示视频脚本.md                                  | 约7分钟拍摄计划，140秒协作段；尚无视频成品                                  |
+| evidence/git-evolution.md / git-log.txt                 | 从实际Git日志提取，含真实哈希和代码位置                                     |
+| evidence/ai-collaboration-index.md                      | 三个核心候选的来源和缺口，未称完整链已达标                                  |
+| evidence/ai-dialogues/                                  | 仅已有原始任务与有限消息快照的原样副本，来源/SHA见dialogue-sources.json     |
+| evidence/screenshots/ / screenshots.json                | 14张当前干净构建实际截图、路由和哈希；统计来自隔离临时测试浏览器            |
+| evidence/architecture.svg                               | 依据代码分层绘制的架构图，不是应用截图或外部素材                            |
+| evidence/project-audit.json                             | 实际栈、词库数量、版本、源哈希与历史测试匹配核查                            |
+| evidence/reproduction.json / reproduce-*.log            | 本轮干净目录npm安装/构建的时间、输出和退出码                                |
+| evidence/online-access.json                             | 负责人提供的网址经独立浏览器核验200；线上仍旧配色，具体Git版本未知          |
+| evidence/pdf-structure-check.json / pdf-validation.json | 页数/章节/字体/文字与渲染检查，结构检查不能替代视觉检查                     |
+| CHECKLIST.md                                            | 已完成、待补充及本人提交动作                                                |
+
+## ZIP交付结构与使用
+
+最终ZIP保存在仓库忽略目录`.competition-local/releases/`，命名含“预指导-非最终完整版”。不把ZIP提交进自身Git历史，避免递归打包。包内结构为：
+
+```text
+开始阅读.md
+project/                 # 便捷源码导出，含submission材料与业务运行资源
+history/wortly-history.bundle  # 完整真实Git对象与提交，可克隆恢复完整仓库
+VALIDATION.json          # 文件清单与生成时验证口径
+```
+
+便捷导出排除node_modules、dist、测试缓存、私有收件目录和历史文档PNG重复副本；应用图标/字体许可/运行所需内容与当前截图保留。完整历史截图和源码可从bundle克隆恢复，不把导出目录误称完整Git工作树。project中的README说明安装、启动和恢复历史。
+
+ZIP自身最终SHA写在旁边校验文件与验证报告里，不把自身哈希递归放进自身。封包与解压工具不上传、不配置远程、不读取个人浏览器或凭据。第三方依赖许可原文保留；包内不含API Key、Token、Cookie、账号配置或整个Codex聊天存储。
+
+## 本轮验证与仍缺材料
+
+历史190/82测试标注为2026-10-28引用，并核对65个业务源文件哈希，不冒充本轮重跑。新执行干净复现及截图流程，业务未改。表单链接由任务书提供，本环境网页读取未成功，七项按任务书转录；本人提交前核对动态表单。
+
+待补：5-8分钟MP4、至少两分钟真实AI协作素材、三个完整原始对话链、远程仓库评审权限、网盘链接及本人提交回执。本轮PDF/ZIP不代表最终省赛已交付，也不代签人工语言审核或使用权保证。

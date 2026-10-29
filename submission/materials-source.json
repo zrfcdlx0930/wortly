@@ -1,0 +1,420 @@
+{
+  "metadata": {
+    "date": "2026-10-29",
+    "school": "广东理工学院",
+    "mode": "个人赛",
+    "teacher": "暂无",
+    "businessHead": "4343db6",
+    "status": "省赛预指导材料 / 非最终完整版",
+    "url": "https://wortly.pages.dev/"
+  },
+  "intro": [
+    {
+      "title": "Wortly V1.0｜作品介绍",
+      "subtitle": "第九届传智杯（2026）AI创新应用挑战赛 B组 Vibe Coding赛道",
+      "p": [
+        "省赛预指导材料，按负责人提供的表单七项要求编排。预指导不等于省赛最终提交。",
+        "参赛形式：个人赛；学校：广东理工学院；指导教师：暂无。参赛者姓名由本人在赛事表单填写，本材料不从账号或Git信息推测。",
+        "Wortly面向中文母语德语A1初学者，以背词为主线，把双语例句与基础语法自然放进词卡。免费、无需注册，本地保存进度。",
+        "当前源码包含80个已发布词条、8个主题，支持新词测验、FSRS长期复习、薄弱维度强化、备份恢复与缓存后的离线使用。"
+      ],
+      "image": "home-desktop",
+      "caption": "当前稳定版真实首页。原卡片布局已恢复，采用炭墨黑、霜瓷白与赤陶橙。",
+      "source": "业务快照4343db6；材料整理于2026-10-29。赛道与表单要求按用户任务书，表单动态内容未独立读取。"
+    },
+    {
+      "title": "一、项目详情及使用方式",
+      "p": [
+        "目标用户是在中文环境中开始学习德语、需要反复记忆冠词和词形的A1初学者。项目不提供大型语法课程，不要求为了一个单词额外通过多个关卡。",
+        "使用顺序：进入首页并开始今日学习，每组最多5词；查看词卡、主动回忆并翻面；完成按词性生成的客观测验；核对错误反馈；完成后再按到期情况进入FSRS复习。",
+        "默认每日10个新词，可在设置中选5/10/15/20。到期复习优先，也允许跳过积压继续新词。浏览词库、展开语法或朗读不会增加答题或评分记录。"
+      ],
+      "table": [
+        ["入口", "用法"],
+        [
+          "线上体验",
+          "https://wortly.pages.dev/（本次首页HTTP200，线上Git版本未确认）"
+        ],
+        ["正式学习", "/#/learn；仅使用published词条"],
+        ["比赛/开发演示", "/#/competition；独立演示路由与数据库"],
+        ["本地运行", "Node.js24+，npm ci --no-audit --no-fund；npm run dev"]
+      ],
+      "note": "线上Manifest仍为旧配色，本轮未更新网站。材料截图来自当前本地干净构建，不将线上可访问扩展为线上全功能已验收。",
+      "source": "src/pages/HomePage.tsx；src/features/learning；submission/evidence/online-access.json"
+    },
+    {
+      "title": "二、项目亮点",
+      "p": [
+        "德中双语与入门范围：80词分为8个日常主题，提供德语例句、中文翻译及适用的冠词、复数、现在时或支配格。",
+        "词汇与语法同处一张词卡：只在已有数据中展开基础说明，不强制跳到独立课程，不增加额外学习关卡。",
+        "长期与短期分开：一词一张FSRS卡；意义、性别、复数等错误维度独立记录，短期强化不重复提交长期评分。",
+        "离线优先和本地隐私：缓存后的静态应用可离线启动；学习数据保存在浏览器，可导出版本化JSON。正式、演示和测试数据有清晰边界。"
+      ],
+      "image": "word-apfel",
+      "caption": "真实词条预览区域：der Apfel、中文释义、词形、双语例句与原位语法。浏览不记学习进度。",
+      "imageHeight": 260,
+      "source": "src/features/lexicon/WordCard.tsx；src/domain/learning；src/domain/review"
+    },
+    {
+      "title": "三、AI测试技术落地使用情况",
+      "p": [
+        "本节沿用表单“AI测试技术”的原始用语，指AI参与开发与测试工程的过程，不代表应用运行时接入大模型。"
+      ],
+      "table": [
+        ["环节", "实际使用方式与边界"],
+        [
+          "需求与约束",
+          "人定义阶段目标、禁止项、验收要求；AI据此提出方案和修改建议"
+        ],
+        [
+          "工程实现",
+          "Codex辅助编写TypeScript、组件、存储和测试；修改通过真实Git提交保存"
+        ],
+        [
+          "测试与修复",
+          "AI辅助设计用例、分析失败输出；Vitest和Playwright实际执行，人审查结果"
+        ],
+        [
+          "人工引导",
+          "用户报告朗读入口缺失、否决UI方案并要求回退；这些真实反馈改变实现"
+        ],
+        [
+          "应用运行时",
+          "不调用大模型API；语法说明来自本地词库，朗读使用浏览器SpeechSynthesis"
+        ]
+      ],
+      "p2": [
+        "最近匹配业务源码的历史验证为190项单元/组件、82项Chromium通过。材料制作本轮另在干净目录实际安装和构建，合计63.3秒，条件为本机缓存可用。",
+        "三条核心迭代的原始任务、有限消息、代码与测试已索引；完整原始对话仍待本人补充，不能称已满足三个完整Prompt链要求。"
+      ],
+      "source": "evidence/project-audit.json；evidence/ai-collaboration-index.md；evidence/reproduction.json"
+    },
+    {
+      "title": "四、项目涉及的关键技术",
+      "diagram": "architecture",
+      "table": [
+        ["技术", "承担的职责"],
+        ["React19.3.1 / Router7.18.4", "页面、分层词卡和学习/复习入口"],
+        ["TypeScript6.0.3 / Zod4.6.7", "严格类型、词库与备份结构校验"],
+        ["ts-fsrs5.4.2", "真正的间隔重复调度；Again/Hard/Good"],
+        ["原生IndexedDB v3", "事务、唯一事件、恢复及正式/演示分库；无Dexie"],
+        [
+          "Vite8.3.4 / Vite PWA2.0.0",
+          "生产资源、Manifest、Service Worker预缓存"
+        ],
+        ["Vitest5.0.5 / Playwright1.64.1", "单元/组件与生产浏览器验证"]
+      ],
+      "source": "package.json / package-lock.json；src/domain；src/storage；vite.config.ts"
+    },
+    {
+      "title": "五、项目相关图片或照片",
+      "p": [
+        "以下为当前源码的真实生产构建截图。学习和评分数字来自独立临时浏览器中的自动化操作，不代表真人学习成果；没有改图伪造功能。"
+      ],
+      "images": [
+        ["quiz", "基础客观测验：题目来自词条结构化字段。"],
+        [
+          "review-rating",
+          "长期复习：主动回忆并翻面后，才显示Again/Hard/Good评分。"
+        ]
+      ],
+      "source": "evidence/screenshots.json记录来源、路由、采集时间及每张图SHA256；业务快照4343db6。"
+    },
+    {
+      "title": "六、此前发表或获奖情况",
+      "p": [
+        "负责人已提供公开体验站点https://wortly.pages.dev/，本轮独立浏览器核验首页HTTP200；具体首次上线时间和首发平台未提供，不推测。",
+        "截至本次材料整理，仓库及负责人本轮信息中暂无可核实的论文发表或赛事获奖记录。公开体验站点与学术发表、赛事获奖分别披露，不互相等同；提交前请本人核对是否有新增记录。"
+      ],
+      "subheading": "七、基于其他项目优化情况",
+      "p2": [
+        "仓库从真实初始化提交22cf57f开始逐阶段开发，未发现基于其他完整成品项目fork后优化的记录。项目使用React、ts-fsrs等第三方开源依赖，不声称这些基础技术为原创。",
+        "3D词卡曾参考用户提供的FlipCard效果思路，现有记录说明采用TypeScript/CSS及原生Web Animations重新实现，未复制参考源码，也未安装其motion依赖。参考附件未附许可，不能把该附件描述为已获上游授权组件。",
+        "词库释义、例句、译文和语法说明按负责人声明为原创或AI辅助编写，并据此批准发布；负责人声明不是第三方专家报告，不宣称专业语言机构认证。开源依赖许可原文随源码保留。"
+      ],
+      "source": "git-log.txt；docs/phase072-flip3d/decisions.md；docs/content-review/approvals/phase078-owner-decision.md"
+    },
+    {
+      "title": "附录｜预指导提交与复现",
+      "table": [
+        ["材料/动作", "当前状态"],
+        ["作品介绍PDF / 技术PDF", "本轮生成；页数、字体和渲染另有实际验证"],
+        [
+          "源码与完整Git历史",
+          "源码导出 + history/wortly-history.bundle；不重写历史"
+        ],
+        ["完整作品网盘链接", "ZIP生成后由本人上传主流网盘并取得链接/提取码"],
+        ["5-8分钟演示视频", "本人稍后录制，至少2分钟真实AI协同过程"],
+        ["三个完整原始Prompt链", "待补完整原始对话；已有真实片段与索引"],
+        ["GitHub/Gitee评审权限", "尚未配置远程；由本人决定公开或授权"],
+        ["赛事表单提交", "由本人核对七项和大小限制后提交，本轮不代填"]
+      ],
+      "p": [
+        "Node.js24+与npm已就绪后，在project目录运行安装和开发命令；本机干净目录安装40.2秒、构建23.0秒，不能保证所有冷网络或新电脑相同。首次成功联网缓存后才保证可尝试离线；设备无本地德语声音时不保证离线朗读。",
+        "本材料按2026年10月29日任务书准备10月31日前预指导；非最终完整版，视频及原始对话补齐后仍需正式赛道最终封包。"
+      ],
+      "source": "CHECKLIST.md；MANIFEST.md；evidence/reproduction.json；演示视频脚本"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Wortly V1.0｜技术文档",
+      "subtitle": "意图控制、架构设计与可复现性",
+      "p": [
+        "面向中文母语德语A1初学者的词汇与基础语法学习PWA。主线是背词：词卡、主动回忆、基础测验、长期复习；语法在词条和例句附近按需展开。",
+        "个人赛；学校：广东理工学院；指导教师：暂无。业务快照4343db6，原卡片布局与炭墨黑/霜瓷白/赤陶橙配色。",
+        "当前80个published词条、8个主题。运行时没有大模型API，没有账号和云数据库。AI主要用于开发、测试设计与问题分析，人保留需求、审核与决策责任。"
+      ],
+      "image": "home-desktop",
+      "caption": "当前稳定界面，来自本轮干净源码构建；不是已回退的目录式UI。",
+      "note": "省赛预指导 / 非最终完整版。原始对话、视频和远程评审权限仍待补齐。",
+      "source": "材料编制日期2026-10-29；规范来源为用户提供的预指导任务书。"
+    },
+    {
+      "title": "1. 问题背景与产品边界",
+      "p": [
+        "德语初学者不仅记词义，还需要反复理解冠词、复数和用法。项目以中文解释降低入门成本，把这些信息与词条绑定，避免将基础词汇学习拆成庞大课程。",
+        "默认每天10个新词，可选5/10/15/20；每组最多5词。用户可直接继续背词，语法说明不是通关条件。",
+        "项目定位为小规模、低成本、可离线的学习工具，不宣称替代教师、专业词典或CEFR官方考试训练。当前80词是项目选择的A1基础范围，不等于完整A1词表。"
+      ],
+      "table": [
+        ["已经实现", "本版本不提供"],
+        ["词卡、测验、FSRS、弱项强化", "大型独立语法课、AI自动出题"],
+        ["IndexedDB、JSON完整恢复", "账号、云同步、多人共享进度"],
+        ["设备TTS、静态离线缓存", "保证所有设备语音离线可用"],
+        ["正式/演示独立数据", "排行榜、社交、付费服务"]
+      ],
+      "source": "README.md；PRODUCT.md；src/domain/learning/model.ts；src/features/lexicon"
+    },
+    {
+      "title": "2. 功能范围与正式/演示入口",
+      "table": [
+        ["页面/路由", "职责与边界"],
+        ["/#/ 与 /#/library", "真实统计入口；8主题、80已发布词条"],
+        ["/#/learn", "每日新词与基础测验，仅使用published"],
+        ["/#/review", "到期复习，回忆后翻面，再自评"],
+        ["/#/reinforce", "有限的分维度强化，不重复评分FSRS"],
+        ["/#/records 与 /#/settings", "真实持久化统计、目标、主题、语音与备份"],
+        ["/#/competition", "比赛/开发演示指南，首页不恢复演示跳转"],
+        [".../demo 与 /#/demo", "独立持久化演示及早期三词内存样板，不能混称"]
+      ],
+      "p": [
+        "主题预览不增加学习进度。正式池从经过Schema和审批关联检查的publishedLexicon加载；演示使用固定fixture内容和独立数据库。测试又使用隔离IDBFactory或临时浏览器上下文。",
+        "材料截图中的正式学习流程也在临时浏览器完成，记录为自动化测试数据，不是用户成果或人工语言审核。"
+      ],
+      "source": "src/app/App.tsx；src/features/learning/catalog.ts；src/domain/learning/catalog-policy.ts"
+    },
+    {
+      "title": "3. 系统架构与依赖分工",
+      "diagram": "architecture",
+      "p": [
+        "页面和Feature组件通过LearningProvider读取快照并发送意图。纯领域模块不依赖React或浏览器存储，便于注入时间、构造测试状态和验证转换。",
+        "Repository在原生IndexedDB事务中校验命令、更新状态并保存唯一事件。业务组件等待事务确认后展示保存完成；失败不会被渲染成已经学习成功。",
+        "只读JSON词库经Zod Schema校验后进入领域层。Vite PWA缓存应用静态资源；浏览器SpeechSynthesis属于设备能力，不是AI服务或评分通道。"
+      ],
+      "source": "src/features/learning/LearningProvider.tsx；src/domain；src/storage/learning-repository.ts；vite.config.ts"
+    },
+    {
+      "title": "4. 新词流程与分维度客观测验",
+      "diagram": "learning",
+      "p": [
+        "顺序：生成当日计划 -> 初次词卡 -> 主动回忆/翻面 -> 基础测验 -> 解释反馈 -> 首次完成。首次正确或首次完成只表示完成初学，不表示长期掌握。",
+        "名词首次覆盖meaning与gender；复数先展示，完整可用时后续抽查。动词可测基础现在时，介词可测支配格，不强迫所有词性填写或测试不适用字段。",
+        "错误按meaning、gender、plural、present、case等维度分别记录。尽可能间隔至少两张不同的其他词卡后重练；每组额外卡上限2。不能满足间隔的错误保留，不无限循环。",
+        "历史曾发现可选复数抽查抢占错误重练额度；实际先加回归得到65通过2失败，再调整优先级，修正后67项通过。该过程来自真实阶段03记录，不把后写摘要冒充原始聊天。"
+      ],
+      "image": "wrong-feedback",
+      "imageHeight": 200,
+      "caption": "自动化故意答错后的真实反馈；正确答案和简短解释来自本地内容。",
+      "source": "src/domain/learning/engine.ts / questions.ts；docs/competition/prompt-history/phase03-learning/work-summary.md"
+    },
+    {
+      "title": "5. 词库Schema与语法信息",
+      "p": [
+        "词库按稳定ID、原形、词性、中文义、CEFR、主题、内容版本、审核状态、来源和许可建模；名词、动词、形容词/副词和介词使用判别联合，避免无意义空字段。",
+        "ContentField明确区分provided、pending、not-applicable和无该形式等状态；缺失与待核实不猜测补齐。Schema和集合检查验证ID/原形唯一、主题有效、专属语法与例句完整，但自动校验不等于语言事实审核。",
+        "80词现已published，来自项目负责人真实独立核验声明及发布决定；没有第三方语言专家身份、机构认证或完整逐页外部核验原件，不代为补造。特殊日常义复数方案及A1拓展范围沿用真实审批。"
+      ],
+      "image": "word-apfel",
+      "imageHeight": 270,
+      "caption": "本地词卡内展开语法。具体语言内容未因材料制作改写。",
+      "source": "src/domain/lexicon/schema.ts / approval-policy.ts；src/content/lexicon；docs/content-review/approvals"
+    },
+    {
+      "title": "6. FSRS与薄弱维度分离",
+      "diagram": "fsrs",
+      "p": [
+        "使用锁定的ts-fsrs5.4.2和库默认参数，关闭随机扰动以便复现；调用createEmptyCard和scheduler.next，不以固定天数模拟FSRS。",
+        "每个词条一份memoryCards状态，保存due、stability、difficulty、reps、lapses、state、learning_steps等该版本必要字段，日期显式序列化/恢复。首次学习完成只初始化New卡，不补造Good或历史评分。",
+        "只有主动回忆后翻面，用户才选择Again、Hard或Good。翻面、朗读、语法展开和客观强化均不提交长期评分。每次有效评分通过唯一事件/版本检查只更新一次。",
+        "weakness与累计错误维度独立于长期卡。同一弱项至少两个不同的后续会话成功才解除，同会话最多计一次；新错误重置恢复资格。短期强化有限次，不覆盖FSRS状态。"
+      ],
+      "source": "src/domain/review/fsrs.ts / model.ts / state.ts / queries.ts；src/domain/learning/engine.ts"
+    },
+    {
+      "title": "7. 本地事务、恢复与迁移",
+      "table": [
+        ["层次", "当前真实实现"],
+        ["数据库", "原生IndexedDB，版本3"],
+        ["正式库", "wortly-learning-v1"],
+        ["演示库", "wortly-learning-demo-v1"],
+        ["对象存储", "state、events、migration-backups、preferences"],
+        ["幂等保护", "事件ID + expectedRevision + 会话步骤 + 卡片版本"],
+        ["兼容演进", "保留v1转换，v2到v3增加preferences，不删库重建"]
+      ],
+      "p": [
+        "所有学习/复习意图统一进入Repository事务。状态和唯一事件一起提交，重复事件、旧revision或旧步骤被拒绝/识别，避免双击或刷新重复计分。",
+        "未完成会话保存到本地，刷新或关闭后可恢复。每日日期与due精确时间戳分开，使用可注入时钟测试跨日；系统时钟倒退时拒绝不可靠调度写入，保留原数据并提示。",
+        "同一来源和端口才能看到同一份浏览器存储；本机迁移快照不是外部备份，也不是云同步。真实磁盘损坏与所有时钟异常不在自动化保证范围内。"
+      ],
+      "source": "src/storage/learning-repository.ts / learning-migration.ts；src/domain/learning/model.ts；src/domain/review/queries.ts"
+    },
+    {
+      "title": "8. 备份、恢复与统计口径",
+      "p": [
+        "版本化JSON覆盖状态、唯一事件、完整FSRS、弱项、会话、每日计划、目标和设备语音偏好。正式导出不能混入演示记录；主题外观独立LocalStorage，不在学习JSON备份内。",
+        "导入前验证结构版本、ID、内容版本、日期、FSRS字段和引用关系。用户先看预览，再确认完整覆盖。事务内保存旧快照并替换；失败回滚，revision栅栏防止旧标签页覆盖恢复结果，不做静默丢弃或复杂合并。",
+        "统计来源于真实持久化事件与投影，区分首次学习、组内重练、独立强化和FSRS。翻面、浏览、设置、备份操作不计答题；旧日志字段不足时保留历史投影，不能补造过去会话。"
+      ],
+      "image": "settings",
+      "imageHeight": 250,
+      "caption": "当前设置页。恢复操作有预览和明确覆盖确认；不是云端备份。",
+      "source": "src/domain/backup/model.ts；src/domain/learning/records.ts；src/features/backup/BackupPanel.tsx"
+    },
+    {
+      "title": "9. PWA、离线与更新边界",
+      "diagram": "pwa",
+      "p": [
+        "Manifest及原创应用图标支持可安装入口；generateSW预缓存JS/CSS/HTML/图标/字体，已缓存词库嵌入应用资源。首次成功联网加载并缓存后，才可离线启动、学习和复习。",
+        "更新策略为prompt，skipWaiting=false、clientsClaim=true。新版本等待用户确认，界面在保存/恢复忙状态阻止更新；IndexedDB versionchange和未来版本拒写保护旧程序。",
+        "设备TTS优先选择德语声音；离线仅本地声音可用时尝试，缺声音或引擎异常友好降级，不使用中文声音冒充德语。不宣称首次断网即可使用、AI或所有语音离线。",
+        "既有生产测试真实构建A/B资源验证等待、激活、离线刷新及记录保留；开发服务器能打开不等于PWA离线通过。"
+      ],
+      "source": "vite.config.ts；src/components/PwaNotice.tsx；src/features/pwa/install.ts；src/features/speech；e2e/integration.spec.ts"
+    },
+    {
+      "title": "10. AI协同开发的真实方法",
+      "table": [
+        ["人负责", "AI/工具参与", "证据"],
+        ["产品目标与禁止项", "拆解实现方案与代码建议", "真实原始Prompt"],
+        ["审查学习语义与范围", "增量实现领域/界面/测试", "源码差异与提交"],
+        ["反馈与发布决定", "分析失败和提出修正", "用户原话、失败日志"],
+        ["人工验收与最终授权", "执行类型/Lint/测试/构建", "退出码与原始报告"]
+      ],
+      "p": [
+        "优先选取三个核心迭代：新词学习与测验、FSRS长期复习、备份恢复与离线集成。每项已关联原始任务、有限可见回复、工作摘要、代码和测试。",
+        "当前仓库的完整原始对话状态仍为待手动导出。可见快照不是完整聊天；工作摘要不是AI原始回复；测试命令输出不是录屏。三个候选不记作三个已达标完整Prompt链。",
+        "视频拟采用真实历史过程回顾：打开原始任务、代码差异与实际失败/通过报告，明确告知回顾，不假装实时AI问答，不生成虚构对话画面。"
+      ],
+      "source": "submission/evidence/ai-collaboration-index.md；docs/competition/conversation-export-status.md"
+    },
+    {
+      "title": "11. 意图控制与Prompt迭代",
+      "p": [
+        "阶段任务明确本轮目标、必须保留的数据、禁止事项及验收命令。例如阶段03禁止FSRS与AI API，阶段04限定真正的FSRS，词库发布前不允许自动把draft升级。",
+        "工程通过纯领域与UI/存储分离、Schema、显式模式、allowedPaths及提交钩子降低越界风险；自动校验和人类语言/发布批准承担不同职责。",
+        "每次开始检查Git和当前阶段，保存原始Prompt与哈希；适当功能节点提交，不改作者时间、不压缩或伪造历史。阶段结束用纯文档检查点冻结派生证据，避免提交自引用循环。",
+        "用户曾否决首页/目录UI重设计，随后明确要求恢复原布局，只更换参考色。真实结果由9727121恢复，当前图片不得使用已回退方案冒充稳定版。这体现人类反馈可以改变AI先前建议，而非AI全自动无需审查。"
+      ],
+      "table": [
+        ["控制点", "具体手段"],
+        ["需求边界", "原文、阶段、禁止项、验收条目"],
+        ["变更边界", "模块拆分、allowedPaths、业务保护差异"],
+        ["事实边界", "人工/自动/外部/缺口分别标记"],
+        ["归档闭环", "测试原始输出、Git哈希、证据检查点"]
+      ],
+      "source": "AGENTS.md；scripts/competition-evidence.mjs；docs/competition/prompt-history/ui-palette-restore"
+    },
+    {
+      "title": "12. 真实问题与验证闭环",
+      "table": [
+        ["真实问题", "原因与修正", "证据"],
+        [
+          "复数抽查占用重练额度",
+          "先出现65通过2失败，再延后可选抽查并保留错误优先",
+          "阶段03工作摘要及测试日志"
+        ],
+        [
+          "新词目标达到后仍推荐新词",
+          "代码检查发现推荐未尊重当日目标，修正后补用例",
+          "62bf0b9及阶段04记录"
+        ],
+        [
+          "学习卡没有朗读入口",
+          "用户在study/demo报告Wasser无按钮；接入共享朗读入口与安全选声",
+          "19d5e46 / e343d12"
+        ],
+        [
+          "缓存提示后桌面溢出",
+          "原测量早于提示出现；等待真实提示并收紧原多余留白",
+          "阶段06bugs与失败/通过报告"
+        ],
+        [
+          "UI用户不满意",
+          "保留真实否决，恢复原布局而非宣传旧目录UI",
+          "9727121与本轮当前截图"
+        ]
+      ],
+      "p": [
+        "上述问题来自现有历史，不为比赛制造Bug。用户阶段03四项、阶段04三项人工通过只覆盖原话列出的操作，不扩大为所有浏览器或语言许可确认。",
+        "本轮制作工具曾误把词库根对象当数组，修正为entries后继续；字体检查改用已有ReportLab，不新增依赖。这些是材料工具问题，不当作应用核心迭代凑数。"
+      ],
+      "source": "docs/phase03/human-acceptance.md；docs/phase04/human-acceptance.md；docs/phase06/tts-fix；对应原始Prompt"
+    },
+    {
+      "title": "13. 测试体系与实际结果",
+      "table": [
+        ["证据层", "实际结果/边界"],
+        ["历史单元/组件", "2026-10-28，29文件190项通过"],
+        ["历史Chromium", "2026-10-28，最终82项通过；中间80/82失败保留"],
+        ["历史静态与构建", "类型、Lint、格式与生产构建通过"],
+        ["当前源码核对", "历史报告中业务源文件哈希匹配；本轮业务差异为空"],
+        ["本轮干净复现", "npm ci40.2秒 + build23.0秒，合计63.3秒"],
+        ["本轮截图流程", "真实正式模式完成一组5词与一次FSRS评分；14张实际截图"],
+        ["线上只读核验", "首页HTTP200；Manifest旧配色，不推测线上Git版本"]
+      ],
+      "p": [
+        "历史结果明确标为引用，未称本轮重新执行190项或82项。材料制作又单独验证干净目录和当前生产截图，并保留命令、时长、退出码和采集来源。",
+        "浏览器测试覆盖离线、恢复、双击幂等、事务回滚、旧版本迁移、模式隔离、减少动效和多视口。Safari、Firefox、真实手机及所有操作系统安装环境仍未扩展认证。"
+      ],
+      "source": "evidence/project-audit.json；evidence/reproduction.json；evidence/screenshots.json；evidence/online-access.json"
+    },
+    {
+      "title": "14. 10分钟复现与版本识别",
+      "p": [
+        "前提：Node.js24+与npm已安装，依赖网络可达。解压后进入project目录，无需.env、登录或API Key。安装后启动，按终端实际端口访问；正式学习和比赛演示入口不同。"
+      ],
+      "code": [
+        "node --version",
+        "npm ci --no-audit --no-fund",
+        "npm run dev",
+        "npm run build",
+        "npm run preview -- --port 4173 --strictPort"
+      ],
+      "p2": [
+        "本机干净目录实际63.3秒完成安装与构建，沿用本机缓存；未计安装Node、浏览器下载或新机器冷网络，因此不保证所有人均为同一时长。",
+        "源码包附完整Git bundle，需核查历史可从project目录执行git clone ../history/wortly-history.bundle ../Wortly-history；不重新制造提交。无.git的便捷源码导出可运行应用，prepare明确跳过Git钩子。",
+        "线上https://wortly.pages.dev/可访问，但仍为旧Manifest配色；本次本地包是暖色版本，未自动部署。分享链接与仓库链接不是同一种材料，网盘链接需本人上传取得。"
+      ],
+      "source": "README.md；evidence/reproduction.json；最终MANIFEST及ZIP验证报告"
+    },
+    {
+      "title": "15. 局限、来源与交付索引",
+      "p": [
+        "当前80词规模有限，不能代表完整A1教学覆盖。负责人已声明核验和发布，但没有第三方专家/机构认证；第三方词典可访问不等于可复制表达。",
+        "数据本地保存，无云同步；清理站点或换来源会影响可见记录，应先导出备份。缓存后离线和设备德语TTS均有条件。当前未进行大规模真实学习成效研究，不报告虚构正确率或提升百分比。",
+        "3D效果参考思路后按记录重新实现；第三方开源依赖及字体原文随源码保留。PDF仅嵌入本机字体子集，不另行打包原始系统字体文件。",
+        "本包是省赛预指导非最终完整版。视频、三个完整原始Prompt链、远程评审访问、网盘分享链接及赛事表单仍需负责人操作或确认。未自动提交、推送或部署。"
+      ],
+      "table": [
+        ["需要核对", "文件"],
+        ["版本、源代码与测试", "evidence/project-audit.json；README.md"],
+        ["Git与AI证据", "evidence/git-evolution.md；ai-collaboration-index.md"],
+        ["当前截图与来源", "evidence/screenshots/；screenshots.json"],
+        ["复现与线上区别", "evidence/reproduction.json；online-access.json"],
+        ["视频与提交", "Wortly-演示视频脚本.md；CHECKLIST.md；MANIFEST.md"]
+      ],
+      "source": "本地完整历史随history/wortly-history.bundle交付；核查业务快照4343db6。"
+    }
+  ]
+}

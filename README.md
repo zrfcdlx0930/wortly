@@ -51,6 +51,8 @@ git clone ../history/wortly-history.bundle ../Wortly-history
 
 完整历史不通过重新初始化或改写提交制造。克隆后可在新目录执行npm ci与npm run evidence:doctor；不要在已有修改的目录强行覆盖。
 
+后续若提交含中文文件名的材料，可在克隆仓库中执行`git config --local core.quotepath false`，让现有归档路径检查读取UTF-8文件名；只改本仓库显示选项，不改作者、日期或历史。PDF按二进制保存，原始任务与证据副本不转换换行。
+
 ### 环境变量、隐私与测试边界
 
 **无需.env，也没有API Key或必需外部服务。** `WORTLY_FRIENDS_BUILD`由朋友包脚本控制；`WORTLY_TEST_PORT`、`WORTLY_UI_CAPTURE_DIR`仅为自动化测试的可选端口/截图覆盖，不是运行应用的前置配置。

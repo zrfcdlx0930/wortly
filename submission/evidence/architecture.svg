@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="499.27599999999995" height="224" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 224" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499.27599999999995" height="224"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-224)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="43" y="174" width="413.27599999999995" height="44" rx="5" ry="5" style="stroke: rgb(78%,74%,69%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(96%,95%,91%); fill-rule: evenodd;"/>
+			<text x="219.63799999999998" y="201" style="font-family: CNBold; font-size: 10px;fill: rgb(16%,17%,18%); stroke:none;" transform="translate(0,402) scale(1,-1)">界面与上下文</text>
+			<text x="181.91924999999998" y="185" style="font-family: CN; font-size: 8px;fill: rgb(36%,36%,33%); stroke:none;" transform="translate(0,370) scale(1,-1)">pages / features / LearningProvider</text>
+			<path d="M 249.638,174 L 249.638,163 Z" style="stroke: rgb(72%,36%,20%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="249.638 163, 246.638 168, 252.638 168" style="stroke: rgb(72%,36%,20%); stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,36%,20%); fill-rule: evenodd;"/>
+			<rect x="43" y="119" width="413.27599999999995" height="44" rx="5" ry="5" style="stroke: rgb(78%,74%,69%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(96%,95%,91%); fill-rule: evenodd;"/>
+			<text x="224.63799999999998" y="146" style="font-family: CNBold; font-size: 10px;fill: rgb(16%,17%,18%); stroke:none;" transform="translate(0,292) scale(1,-1)">纯领域规则</text>
+			<text x="181.98760937499998" y="130" style="font-family: CN; font-size: 8px;fill: rgb(36%,36%,33%); stroke:none;" transform="translate(0,260) scale(1,-1)">learning / review / backup / lexicon</text>
+			<path d="M 249.638,119 L 249.638,108 Z" style="stroke: rgb(72%,36%,20%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="249.638 108, 246.638 113, 252.638 113" style="stroke: rgb(72%,36%,20%); stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,36%,20%); fill-rule: evenodd;"/>
+			<rect x="43" y="64" width="413.27599999999995" height="44" rx="5" ry="5" style="stroke: rgb(78%,74%,69%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(96%,95%,91%); fill-rule: evenodd;"/>
+			<text x="219.63799999999998" y="91" style="font-family: CNBold; font-size: 10px;fill: rgb(16%,17%,18%); stroke:none;" transform="translate(0,182) scale(1,-1)">原子事务仓库</text>
+			<text x="197.12823437499998" y="75" style="font-family: CN; font-size: 8px;fill: rgb(36%,36%,33%); stroke:none;" transform="translate(0,150) scale(1,-1)">IndexedLearningRepository</text>
+			<path d="M 249.638,64 L 249.638,53 Z" style="stroke: rgb(72%,36%,20%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<polygon points="249.638 53, 246.638 58, 252.638 58" style="stroke: rgb(72%,36%,20%); stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,36%,20%); fill-rule: evenodd;"/>
+			<rect x="43" y="9" width="413.27599999999995" height="44" rx="5" ry="5" style="stroke: rgb(78%,74%,69%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(96%,95%,91%); fill-rule: evenodd;"/>
+			<text x="214.63799999999998" y="36" style="font-family: CNBold; font-size: 10px;fill: rgb(16%,17%,18%); stroke:none;" transform="translate(0,72) scale(1,-1)">浏览器本地存储</text>
+			<text x="191.05206249999998" y="20" style="font-family: CN; font-size: 8px;fill: rgb(36%,36%,33%); stroke:none;" transform="translate(0,40) scale(1,-1)">IndexedDB v3 / 正式库与演示库</text>
+		</g>
+	</g>
+</svg>
