@@ -15,5 +15,5 @@
       window.matchMedia('(prefers-color-scheme: dark)').matches)
   document.documentElement.dataset.theme = dark ? 'dark' : 'light'
   var meta = document.querySelector('meta[name="theme-color"]')
-  if (meta) meta.setAttribute('content', dark ? '#292C2F' : '#ECE8DF')
+  if (meta) meta.setAttribute('content', dark ? '#101923' : '#F5F6F4')
 })()

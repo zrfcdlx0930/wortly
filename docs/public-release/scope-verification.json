@@ -1,0 +1,62 @@
+{
+  "verifiedAt": "2026-10-29T16:03:27.510Z",
+  "base": "7093b707f4356fa7b803bf9a85ee257973f9eef1",
+  "styles": [
+    {
+      "file": "src/styles/tokens.css",
+      "nonColorDeclarationsIdentical": true
+    },
+    {
+      "file": "src/styles/theme.css",
+      "nonColorDeclarationsIdentical": true
+    },
+    {
+      "file": "src/styles/app.css",
+      "nonColorDeclarationsIdentical": true
+    },
+    {
+      "file": "src/styles/flip-card.css",
+      "nonColorDeclarationsIdentical": true
+    }
+  ],
+  "protectedPaths": [
+    "src/pages",
+    "src/components",
+    "src/app",
+    "src/content",
+    "src/domain",
+    "src/storage",
+    "src/features/learning",
+    "src/features/review",
+    "src/features/backup",
+    "src/features/lexicon",
+    "src/features/speech",
+    "src/features/pwa",
+    "src/features/appearance/AppearanceSettings.tsx",
+    "src/features/appearance/theme.test.ts",
+    "src/styles/fonts.css",
+    "package.json",
+    "package-lock.json"
+  ],
+  "protectedDiff": "",
+  "pageAndNavigationFilesUnchanged": true,
+  "themeAndPwaColorsOnly": true,
+  "svgGeometryUnchanged": true,
+  "icons": [
+    {
+      "file": "public/icons/icon-192.png",
+      "rgbaMatchesSvg": true,
+      "sha256": "21495d018ae680ef0409e7dea1eeb415bdecdeb9ed58c8bf27514f3db8d89c79"
+    },
+    {
+      "file": "public/icons/icon-512.png",
+      "rgbaMatchesSvg": true,
+      "sha256": "28af869fc6487e8627b6504ce9e099b0a7701ec9d4b13bde0f345b2f869a8d37"
+    },
+    {
+      "file": "public/icons/apple-touch-icon.png",
+      "rgbaMatchesSvg": true,
+      "sha256": "9edbe3ad543700c27e8e2179cc88951ecc92001eec9c89e2423c0f572bc84faf"
+    }
+  ]
+}

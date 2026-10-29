@@ -10,7 +10,9 @@ for (const width of [1366, 320, 390]) {
     test.setTimeout(120000)
     await page.setViewportSize({ width, height: width === 1366 ? 768 : 844 })
     await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' })
-    await mkdir('docs/ui-palette/screenshots/word-states', { recursive: true })
+    await mkdir('docs/public-release/screenshots/word-states', {
+      recursive: true,
+    })
     for (const mode of ['light', 'dark'] as const) {
       await page.goto('/#/settings')
       const choice = page.getByRole('combobox', { name: '主题', exact: true })
@@ -19,14 +21,14 @@ for (const width of [1366, 320, 390]) {
       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await expect(page.locator('html')).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(236, 232, 223)' : 'rgb(41, 44, 47)',
+        mode === 'light' ? 'rgb(245, 246, 244)' : 'rgb(16, 25, 35)',
       )
       await expect(page.locator('body')).toHaveCSS(
         'color',
-        mode === 'light' ? 'rgb(41, 44, 47)' : 'rgb(236, 232, 223)',
+        mode === 'light' ? 'rgb(23, 43, 58)' : 'rgb(230, 237, 243)',
       )
       await page.screenshot({
-        path: `docs/ui-palette/screenshots/word-states/${width}-${mode}-home.png`,
+        path: `docs/public-release/screenshots/word-states/${width}-${mode}-home.png`,
         fullPage: true,
       })
       await page.goto('/#/words/wl-0001')
@@ -44,7 +46,7 @@ for (const width of [1366, 320, 390]) {
         ),
       ).toBe(true)
       await page.screenshot({
-        path: `docs/ui-palette/screenshots/word-states/${width}-${mode}-word.png`,
+        path: `docs/public-release/screenshots/word-states/${width}-${mode}-word.png`,
         fullPage: true,
       })
     }
@@ -62,7 +64,7 @@ for (const width of [1366, 320, 390]) {
     await expect(flip).toHaveCSS('outline-style', 'solid')
     await expect(flip).toHaveCSS('outline-width', '3px')
     await page.screenshot({
-      path: `docs/ui-palette/screenshots/word-states/${width}-disabled-focus.png`,
+      path: `docs/public-release/screenshots/word-states/${width}-disabled-focus.png`,
       fullPage: true,
     })
     await page.keyboard.press('Enter')
@@ -101,7 +103,7 @@ for (const width of [1366, 320, 390]) {
       ).toBeVisible()
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
-        path: `docs/ui-palette/screenshots/word-states/${width}-${correct ? 'correct' : 'incorrect'}.png`,
+        path: `docs/public-release/screenshots/word-states/${width}-${correct ? 'correct' : 'incorrect'}.png`,
         fullPage: true,
       })
       if (!correct)
@@ -114,12 +116,12 @@ test('品牌SVG、派生PWA图标及浏览器栏颜色一致，安装身份不�
   request,
 }) => {
   const svg = await (await request.get('/icons/wortly.svg')).text()
-  expect(svg).toContain('#292C2F')
-  expect(svg).toContain('#ECE8DF')
+  expect(svg).toContain('#043253')
+  expect(svg).toContain('#FFFFFF')
   expect(svg).not.toContain('#31B985')
   const manifest = await (await request.get('/manifest.webmanifest')).json()
-  expect(manifest.theme_color).toBe('#ECE8DF')
-  expect(manifest.background_color).toBe('#ECE8DF')
+  expect(manifest.theme_color).toBe('#F5F6F4')
+  expect(manifest.background_color).toBe('#F5F6F4')
   expect(manifest.id).toBe('./')
   expect(manifest.start_url).toBe('./')
   expect(manifest.scope).toBe('./')
@@ -133,13 +135,13 @@ test('品牌SVG、派生PWA图标及浏览器栏颜色一致，安装身份不�
     .ensureAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true })
-  expect([...data.subarray(0, 4)]).toEqual([41, 44, 47, 255])
+  expect([...data.subarray(0, 4)]).toEqual([4, 50, 83, 255])
   await page.goto('/#/settings')
   await page
     .getByRole('combobox', { name: '主题', exact: true })
     .selectOption('dark')
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',
-    '#292C2F',
+    '#101923',
   )
 })

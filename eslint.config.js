@@ -11,7 +11,7 @@ export default tseslint.config(
       'node_modules',
       'playwright-report',
       'test-results',
-      '.competition-local/releases/**',
+      '.competition-local/**',
       '.impeccable',
     ],
   },

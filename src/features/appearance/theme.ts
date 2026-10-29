@@ -20,7 +20,7 @@ function apply() {
   document.documentElement.dataset.theme = dark ? 'dark' : 'light'
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute('content', dark ? '#292C2F' : '#ECE8DF')
+    ?.setAttribute('content', dark ? '#101923' : '#F5F6F4')
 }
 function notify() {
   apply()

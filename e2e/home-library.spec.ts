@@ -9,13 +9,13 @@ for (const [width, height] of [
   [1366, 768],
   [1920, 1080],
 ] as const) {
-  test(`${width}x${height} 原布局与参考配色：双主题、主操作和主题捷径`, async ({
+  test(`${width}x${height} 原布局与普鲁士蓝：双主题、主操作和主题捷径`, async ({
     page,
   }) => {
     test.setTimeout(120000)
     await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
-    await mkdir('docs/ui-palette/screenshots', { recursive: true })
+    await mkdir('docs/public-release/screenshots', { recursive: true })
     for (const mode of ['light', 'dark'] as const) {
       await page.goto('/#/settings')
       await page
@@ -36,16 +36,28 @@ for (const [width, height] of [
       await expect(page.locator('.streak-card')).toHaveCount(1)
       await expect(page.locator('html')).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(236, 232, 223)' : 'rgb(41, 44, 47)',
+        mode === 'light' ? 'rgb(245, 246, 244)' : 'rgb(16, 25, 35)',
       )
       const start = page.getByRole('link', { name: '开始学习', exact: true })
       await expect(start).toHaveAttribute('href', '#/learn')
-      await expect(start).toHaveCSS('background-color', 'rgb(206, 119, 75)')
-      await expect(start).toHaveCSS('color', 'rgb(27, 29, 31)')
+      await expect(start).toHaveCSS(
+        'background-color',
+        mode === 'light' ? 'rgb(4, 50, 83)' : 'rgb(155, 198, 230)',
+      )
+      await expect(start).toHaveCSS(
+        'color',
+        mode === 'light' ? 'rgb(255, 255, 255)' : 'rgb(16, 34, 52)',
+      )
       await start.hover()
-      await expect(start).toHaveCSS('background-color', 'rgb(218, 136, 94)')
+      await expect(start).toHaveCSS(
+        'background-color',
+        mode === 'light' ? 'rgb(11, 70, 110)' : 'rgb(179, 215, 239)',
+      )
       await page.mouse.move(1, 1)
-      await expect(start).toHaveCSS('background-color', 'rgb(206, 119, 75)')
+      await expect(start).toHaveCSS(
+        'background-color',
+        mode === 'light' ? 'rgb(4, 50, 83)' : 'rgb(155, 198, 230)',
+      )
       const button = await start.boundingBox(),
         nav = await page
           .getByRole('navigation', { name: '主导航' })
@@ -57,7 +69,7 @@ for (const [width, height] of [
       await expect(shortcuts.nth(1)).toHaveAttribute('href', '#/library/food')
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
-        path: `docs/ui-palette/screenshots/${width}-${mode}-home.png`,
+        path: `docs/public-release/screenshots/${width}-${mode}-home.png`,
       })
       await shortcuts.nth(1).click()
       await expect(page).toHaveURL(/#\/library\/food$/)
@@ -84,7 +96,7 @@ for (const [width, height] of [
       ).toBe(true)
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
-        path: `docs/ui-palette/screenshots/${width}-${mode}-library.png`,
+        path: `docs/public-release/screenshots/${width}-${mode}-library.png`,
       })
       const last = page.locator('.theme-content-link').last()
       await last.scrollIntoViewIfNeeded()

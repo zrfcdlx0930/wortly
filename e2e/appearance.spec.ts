@@ -25,7 +25,7 @@ test('主应用加载前正确应用浅色默认与既有选择，非法值回�
       await expect(page.locator('html')).toHaveAttribute('data-theme', expected)
       await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
         'content',
-        expected === 'dark' ? '#292C2F' : '#ECE8DF',
+        expected === 'dark' ? '#101923' : '#F5F6F4',
       )
     } finally {
       await context.close()
@@ -83,7 +83,7 @@ test('首次浅色、主动跟随系统、手动优先、刷新/新页持久化�
   await expect(select).toHaveValue('dark')
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',
-    '#292C2F',
+    '#101923',
   )
   const other = await context.newPage()
   await other.emulateMedia({ colorScheme: 'light' })

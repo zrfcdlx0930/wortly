@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "省赛预指导材料",
-  "currentStage": "pre-guidance-20261031",
+  "currentPhase": "GitHub与线上发布准备",
+  "currentStage": "public-release-prussian",
   "stages": [
     {
       "id": "foundation",
@@ -1226,6 +1226,47 @@
         "submission/MANIFEST.md",
         "submission/CHECKLIST.md",
         "docs/competition/submission-package-candidate.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "public-release-prussian",
+      "phase": "GitHub与线上发布准备",
+      "title": "原版布局普鲁士蓝配色及公开发布审查",
+      "module": "配色安全README材料与部署包",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/styles/tokens.css",
+        "src/styles/theme.css",
+        "src/styles/app.css",
+        "src/features/appearance/theme.ts",
+        "public/appearance-init.js",
+        "public/icons/",
+        "scripts/generate-icons.mjs",
+        "index.html",
+        "vite.config.ts",
+        "e2e/",
+        "README.md",
+        "DESIGN.md",
+        "PRODUCT.md",
+        ".gitignore",
+        "docs/competition/",
+        "docs/public-release/",
+        "submission/",
+        "docs/phase05/dependency-licenses.json",
+        "eslint.config.js"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/public-release-prussian/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-29T15-33-36-420Z-typecheck.json",
+        "docs/competition/test-results/2026-10-29T15-39-20-267Z-lint.json",
+        "docs/competition/test-results/2026-10-29T15-50-05-035Z-lint.json",
+        "docs/competition/test-results/2026-10-29T15-52-28-897Z-unit.json",
+        "docs/competition/test-results/2026-10-29T15-54-37-789Z-build.json",
+        "docs/competition/test-results/2026-10-29T15-56-19-789Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
