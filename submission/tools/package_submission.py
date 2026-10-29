@@ -44,6 +44,12 @@ for name in files:
     else:
         shutil.copyfile(ROOT/p,target)
     selected.append(name)
+vocab=json.loads((project/'src/content/lexicon/candidates.json').read_text('utf-8'))['entries']
+registry=json.loads((project/'src/content/lexicon/human-reviews.json').read_text('utf-8'))
+evidence_refs=[r['evidenceRef'] for r in registry['records']]
+evidence_refs += [s['license']['evidenceRef'] for w in vocab for s in w['sources'] if s['license']['status']=='permission-recorded']
+for ref in evidence_refs:
+    if not (project/ref).is_file():raise RuntimeError('便捷源码缺少运行所需审批证据：'+ref)
 bundle=history/'wortly-history.bundle'
 subprocess.run(['git','bundle','create',str(bundle),'--all'],cwd=ROOT,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 verify=subprocess.run(['git','bundle','verify',str(bundle)],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding='utf-8',errors='replace')
