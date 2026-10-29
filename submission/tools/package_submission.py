@@ -51,7 +51,10 @@ evidence_refs += [s['license']['evidenceRef'] for w in vocab for s in w['sources
 for ref in evidence_refs:
     if not (project/ref).is_file():raise RuntimeError('便捷源码缺少运行所需审批证据：'+ref)
 bundle=history/'wortly-history.bundle'
-subprocess.run(['git','bundle','create',str(bundle),'--all'],cwd=ROOT,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+export_refs=git('for-each-ref','--format=%(refname)','refs/heads/','refs/tags/').splitlines()
+if not export_refs:raise RuntimeError('没有正式分支可导出')
+# 仅导出正式分支/标签的全部历史，排除开发工具内部自动快照引用。
+subprocess.run(['git','bundle','create',str(bundle),*export_refs,'HEAD'],cwd=ROOT,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 verify=subprocess.run(['git','bundle','verify',str(bundle)],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding='utf-8',errors='replace')
 if verify.returncode:raise RuntimeError('Git bundle核验失败')
 cloned=RELEASE/f'verify-history-{label}-{stamp}'
@@ -130,7 +133,7 @@ for item in items:
     actual=extract/item['file']
     if not actual.is_file() or sha(actual.read_bytes())!=item['sha256']:raise RuntimeError('解压哈希不符：'+item['file'])
 if json.loads((extract/'VALIDATION.json').read_text('utf-8'))['materialsHead']!=head:raise RuntimeError('清单HEAD不符')
-result={**{k:v for k,v in manifest.items() if k!='files'},'archive':name,'archiveBytes':archive.stat().st_size,'archiveSha256':sha(archive.read_bytes()),'archiveEntries':len(names),'nativeWindowsExtraction':True,'extractedFilesHashVerified':len(items),'crcVerified':True,'bundleOutput':safe_text(verify.stdout),'businessCodeUnmodified':True}
+result={**{k:v for k,v in manifest.items() if k!='files'},'archive':name,'archiveBytes':archive.stat().st_size,'archiveSha256':sha(archive.read_bytes()),'archiveEntries':len(names),'nativeWindowsExtraction':True,'extractedFilesHashVerified':len(items),'crcVerified':True,'exportedGitRefs':export_refs,'internalToolRefsExcluded':True,'bundleOutput':safe_text(verify.stdout),'businessCodeUnmodified':True}
 report=RELEASE/('Wortly-封包验证-'+label+'.json');dump(report,result)
 (RELEASE/(name+'.sha256')).write_text(result['archiveSha256']+'  '+name+'\n',encoding='utf-8')
 print(json.dumps(result,ensure_ascii=False,indent=2))

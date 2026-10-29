@@ -35,6 +35,8 @@ VALIDATION.json          # 文件清单与生成时验证口径
 
 便捷导出排除node_modules、dist、测试缓存、私有收件目录和历史文档PNG重复副本；应用图标/字体许可/运行所需内容与当前截图保留。完整历史截图和源码可从bundle克隆恢复，不把导出目录误称完整Git工作树。project中的README说明安装、启动和恢复历史。
 
+Git bundle保留正式分支和标签的完整提交，排除开发工具内部自动快照引用；不读取内部快照内容，不把临时快照当作正式开发提交。没有改写原有Git历史。
+
 ZIP自身最终SHA写在旁边校验文件与验证报告里，不把自身哈希递归放进自身。封包与解压工具不上传、不配置远程、不读取个人浏览器或凭据。第三方依赖许可原文保留；包内不含API Key、Token、Cookie、账号配置或整个Codex聊天存储。
 
 工具的--final只表示“本轮定版封包”，不是赛事最终作品；包名和内部状态仍为非最终完整版，videoPresent和completePromptChainsConfirmed继续为false。封包原生解压采用本轮已验证的PowerShell7，未自动安装系统工具。
