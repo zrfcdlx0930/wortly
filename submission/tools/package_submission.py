@@ -23,7 +23,7 @@ def safe_text(s):
 head=git('rev-parse','HEAD')
 if git('diff','--name-only','4343db6','--','src','public','scripts','package.json','package-lock.json','vite.config.ts'):
     raise RuntimeError('业务保护范围有变化，不封包')
-pending=git('status','--porcelain','--untracked-files=all')
+pending=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],cwd=ROOT).decode('utf-8').rstrip('\r\n')
 derived={'docs/competition/development-log.md','docs/competition/events.jsonl','docs/competition/evidence-index.md','docs/competition/git-milestones.md'}
 pending_names=[line[3:] for line in pending.splitlines()]
 if pending and (final or any(name not in derived for name in pending_names)):
