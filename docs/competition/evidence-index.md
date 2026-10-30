@@ -4,7 +4,7 @@
 
 当前阶段：GitHub与线上发布准备；当前归档任务：public-release-prussian。
 
-索引覆盖的内容提交：7093b707f4356fa7b803bf9a85ee257973f9eef1。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：936b7642cf41e3949d8d3220d1b4954d1f6dc655。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -45,7 +45,7 @@
 - **首页与主题词库结构重设计**： [Prompt](prompt-history/ui-structure-02/original-prompt.txt) · [工作摘要](prompt-history/ui-structure-02/work-summary.md) · [可见消息](prompt-history/ui-structure-02/visible-messages-2026-10-28T13-22-48-153Z.md) · 待手动导出
 - **恢复原布局并采用炭墨霜瓷赤陶配色**： [Prompt](prompt-history/ui-palette-restore/original-prompt.txt) · [工作摘要](prompt-history/ui-palette-restore/work-summary.md) · [可见消息](prompt-history/ui-palette-restore/visible-messages-2026-10-28T14-08-38-717Z.md) · 待手动导出
 - **整理真实证据并制作作品介绍技术PDF和源码包**： [Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt) · [工作摘要](prompt-history/pre-guidance-20261031/work-summary.md) · [可见消息](prompt-history/pre-guidance-20261031/visible-messages-2026-10-29T01-08-51-885Z.md) · 待手动导出
-- **原版布局普鲁士蓝配色及公开发布审查**： [Prompt](prompt-history/public-release-prussian/original-prompt.txt) · [工作摘要](prompt-history/public-release-prussian/work-summary.md) · 可见消息待保存 · 待手动导出
+- **原版布局普鲁士蓝配色及公开发布审查**： [Prompt](prompt-history/public-release-prussian/original-prompt.txt) · [工作摘要](prompt-history/public-release-prussian/work-summary.md) · [可见消息](prompt-history/public-release-prussian/visible-messages-2026-10-30T00-22-52-916Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -358,6 +358,9 @@
 - [unit](test-results/2026-10-29T15-52-28-897Z-unit.json)：退出码 0，2026-10-29T15:52:28.897Z，31825ms；[原始输出](test-results/2026-10-29T15-52-28-897Z-unit.log)
 - [build](test-results/2026-10-29T15-54-37-789Z-build.json)：退出码 0，2026-10-29T15:54:37.789Z，17288ms；[原始输出](test-results/2026-10-29T15-54-37-789Z-build.log)
 - [e2e](test-results/2026-10-29T15-56-19-789Z-e2e.json)：退出码 0，2026-10-29T15:56:19.789Z，115563ms；[原始输出](test-results/2026-10-29T15-56-19-789Z-e2e.log)
+- [typecheck](test-results/2026-10-29T16-14-08-252Z-typecheck.json)：退出码 0，2026-10-29T16:14:08.252Z，6762ms；[原始输出](test-results/2026-10-29T16-14-08-252Z-typecheck.log)
+- [format](test-results/2026-10-30T00-17-44-750Z-format.json)：退出码 1，2026-10-30T00:17:44.750Z，31209ms；[原始输出](test-results/2026-10-30T00-17-44-750Z-format.log)
+- [format](test-results/2026-10-30T00-19-25-377Z-format.json)：退出码 0，2026-10-30T00:19:25.377Z，25485ms；[原始输出](test-results/2026-10-30T00-19-25-377Z-format.log)
 
 ## 快速入口
 

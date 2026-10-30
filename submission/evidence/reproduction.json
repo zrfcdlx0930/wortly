@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-10-29T00:44:56.822378+00:00",
-  "endedAt": "2026-10-29T00:46:00.032313+00:00",
-  "businessHead": "4343db6b9101c23945042d897a8c515acd917639",
+  "startedAt": "2026-10-29T16:09:51.903724+00:00",
+  "endedAt": "2026-10-29T16:10:27.249113+00:00",
+  "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
   "cleanSourceDirectory": true,
   "nodeVersion": "v24.20.0",
   "npmCache": "沿用本机缓存，不冒充新电脑冷网络",
@@ -10,23 +10,23 @@
     {
       "command": ["npm", "ci", "--no-audit", "--no-fund"],
       "execution": "当前Node执行其配套npm-cli.js",
-      "startedAt": "2026-10-29T00:44:56.822378+00:00",
-      "endedAt": "2026-10-29T00:45:37.033735+00:00",
-      "durationSeconds": 40.212,
+      "startedAt": "2026-10-29T16:09:51.903724+00:00",
+      "endedAt": "2026-10-29T16:10:15.673575+00:00",
+      "durationSeconds": 23.77,
       "exitCode": 0,
       "log": "reproduce-install.log"
     },
     {
       "command": ["npm", "run", "build"],
       "execution": "当前Node执行其配套npm-cli.js",
-      "startedAt": "2026-10-29T00:45:37.033735+00:00",
-      "endedAt": "2026-10-29T00:46:00.032313+00:00",
-      "durationSeconds": 23.0,
+      "startedAt": "2026-10-29T16:10:15.674576+00:00",
+      "endedAt": "2026-10-29T16:10:27.249113+00:00",
+      "durationSeconds": 11.575,
       "exitCode": 0,
       "log": "reproduce-build.log"
     }
   ],
-  "durationSeconds": 63.307,
+  "durationSeconds": 35.402,
   "passed": true,
   "limits": [
     "未计安装Node或下载浏览器的时间",

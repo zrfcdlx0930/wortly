@@ -4,9 +4,9 @@
 
 ## 已执行
 
-- 扫描1708个历史文本Blob及当前跟踪文本，规则包括常见模型Key、GitHub Token、AWS访问ID、JWT、私钥、字面密钥/密码和URL内嵌口令。当前与历史均未出现凭据候选；正则不代表绝对安全，最终范围还需人工确认。
+- 扫描1741个历史文本Blob及当前跟踪文本，规则包括常见模型Key、GitHub Token、AWS访问ID、JWT、私钥、字面密钥/密码和URL内嵌口令。当前与历史均未出现凭据候选；正则不代表绝对安全，最终范围还需人工确认。
 - 当前两处隐私规则命中经上下文分类：scripts/competition-evidence.test.mjs中的Somebody/example.invalid为合成测试；public/licenses/THIRD-PARTY-NOTICES.txt中的联系方式为第三方版权归属，必须保留，不作为项目负责人私人邮箱清除。
-- Git作者元数据存在一类非noreply邮箱（私下确认用掩码l***5@gmail.com）；历史README中保留过本人Windows目录。仅改最新版不会消除历史，未经确认不重写或替换作者记录。
+- Git作者元数据存在一类非noreply邮箱（私下确认用掩码l…5 [at] gmail.com）；历史README中保留过本人Windows目录。仅改最新版不会消除历史，未经确认不重写或替换作者记录。
 - 当前未跟踪.env，Cloudflare/GitHub环境令牌存在性检查为false，不输出环境值。补充忽略.wrangler与.dev.vars防止将来误提交；缓存、node_modules、私有收件目录继续忽略。
 - 用户已声明录制三组真实AI协作视频，本轮不修改、删除或覆盖任何视频。未登记其文件范围/时长不能认定已满足完整链或两分钟素材要求。
 - 第三方许可署名保留；参考3D效果的重新实现与许可边界仍如实说明。未擅自给整个项目套用MIT授权或宣称专业语言认证。

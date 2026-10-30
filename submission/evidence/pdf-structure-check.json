@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-10-29T00:54:47.606850+00:00",
+  "generatedAt": "2026-10-30T00:13:42.839417+00:00",
   "files": [
     {
       "file": "Wortly-作品介绍.pdf",
       "pages": 8,
-      "bytes": 889464,
-      "sha256": "9b2a3a5bbeea3c08af96fb9474e2e4d705856d46f8b2e845de09457f3c443bbc",
+      "bytes": 882549,
+      "sha256": "b7a512539e5b15b11c8e557655bf08e7fb577defaeae9ba0234898085aa58f6d",
       "chapterTitlesVerified": true,
       "replacementCharacters": 0
     },
     {
       "file": "Wortly-技术文档.pdf",
       "pages": 16,
-      "bytes": 1096134,
-      "sha256": "39d4840d90e3774e5bceafed97ab6c976f34468a74115a766eebd1a84713ee15",
+      "bytes": 1091535,
+      "sha256": "92cd2522e7c4371eafb2eb61aaa5e90bf5c0df505decc73966342cfe05308067",
       "chapterTitlesVerified": true,
       "replacementCharacters": 0
     }

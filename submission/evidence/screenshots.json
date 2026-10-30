@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-10-29T00:47:01.677Z",
-  "businessHead": "4343db6",
+  "capturedAt": "2026-10-29T16:12:43.462Z",
+  "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
   "productionBuild": "干净源码npm ci和npm run build后的dist",
   "browser": "独立Chromium上下文；未读取个人资料",
   "reducedMotion": true,
@@ -9,130 +9,130 @@
       "file": "evidence/screenshots/home-desktop.png",
       "route": "/",
       "caption": "当前稳定版首页；未开始状态",
-      "sha256": "f0d3c50e7b361d544d0cfd5a5628fe810742b1d3d8871201d588a363a1d252de",
+      "sha256": "8153d38a6de597d043388bfa6f58b3c13df96f683ea4972a4b411bb1d01acf5d",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/library-desktop.png",
       "route": "/library",
       "caption": "8主题卡片与80个已发布词条",
-      "sha256": "350b1f7f0c34e40b3b9b3eaffd51914b2f972a3e8cc387d3cab85978176c5978",
+      "sha256": "503d65ef6d20d8e1c0790b1c3bbe67c55e34351bc8b988112175d1848fd7de58",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/word-apfel.png",
       "route": "/words/wl-0001?theme=food",
       "caption": "der Apfel词条、双语例句与原位语法",
-      "sha256": "1924e4b48f4a182899d28ab85875d2152af225fb1291648335305ec80c145201",
+      "sha256": "e61c57ea57918ff9d6526686e37a006baa2e6df586f520ae4c49b0376782f900",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/learning-front.png",
       "route": "/learn",
       "caption": "正式学习词卡；测试浏览器，非个人学习记录",
-      "sha256": "eb8b0ec5ea16054eb165a07c727993bc652e38bfb86cb79e724eebf4b8a9d214",
+      "sha256": "2a6e918fd891f8e1735c1b18a1f76809d0f0d1dd104f25ed819389d249f5c797",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/quiz.png",
       "route": "/learn",
       "caption": "按词性数据构建的基础客观测验",
-      "sha256": "9627822be29213f63aab588ed2e622ee5df90e57f045ad7ddd6f4c047120c1d7",
+      "sha256": "e85bbd146e9773074b0035b707ec34d1a51e4baf2c6b1f599f5043a39b97b35e",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/wrong-feedback.png",
       "route": "/learn",
       "caption": "真实答错后的正确答案与本地解释；自动化测试数据",
-      "sha256": "9be79b9282579053bbd7bd396f7aa74038aeed961821d24880e76b5fb8ad8dc7",
+      "sha256": "4a5d47cc16a4b83822dee056d74a80b17ec495aa67a62ba2ea58efa8fb27aea4",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/learning-complete.png",
       "route": "/learn",
       "caption": "一组5词首次学习完成；不是长期掌握判定",
-      "sha256": "e7da09b75b1ec39dc01bfdf6230e5d1f2e83d06c33c79b5871107894aa653e71",
+      "sha256": "961a0c9207b5d141ab74a5e66f50e6c19256e00e7498ac61873e89955069dec2",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/review-recall.png",
       "route": "/review",
       "caption": "先主动回忆，翻面前没有提交FSRS评分",
-      "sha256": "13b59841dbc8700e974e6567088f8bd1faeaab2891fdb2bfbc9a952b11297276",
+      "sha256": "0c17a0437a2f50b015236e8f29025030f162d4295142a0063d57cd3c2145281c",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/review-rating.png",
       "route": "/review",
       "caption": "翻面核对后由用户选择Again、Hard或Good",
-      "sha256": "7ceb098e45d25d7cb5a78df4e6947be5d6c1954e47783bd8fdc7bd53528b76fd",
+      "sha256": "f811808e10f75ef7e38b9988c4aef6a55d96f45e19b2d1fd1c39edd0092f82d1",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/review-scheduled.png",
       "route": "/review",
       "caption": "真实评分后的下次复习时间；测试事件",
-      "sha256": "4ba19585eb3b791c1d49f051f85081c886a36c6e6832de96621ff970014845ff",
+      "sha256": "fd4d4c327b71a72f11334004d3ba6d7b8a68b6fdab0724b3a6a7847ce8c3ca04",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/records.png",
       "route": "/records",
       "caption": "来源于本测试会话的统计，不冒充真实用户成果",
-      "sha256": "f8b2cb9173b11b738d0af5b8969525ce875b2a0379b56d478e0d8d5ad54f6a17",
+      "sha256": "d67079ec3ea60fccc4501942937585fb5a224117f2fd72cd98ae2f9b2a3374d7",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/settings.png",
       "route": "/settings",
       "caption": "每日目标、外观、TTS及备份恢复入口",
-      "sha256": "32ff42017d28440f8a57768da9d0b0adef26e8ed3555307d5f20b63132113e9c",
+      "sha256": "ac173db437d18fdb8d12c15c85ed10093485de826c191b69c1ade0b0a1de4aa5",
       "source": "干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果",
-      "businessHead": "4343db6",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "deviceScaleFactor": 2
     },
     {
       "file": "evidence/screenshots/home-mobile-light.png",
       "route": "/",
       "caption": "390px独立空记录上下文，light外观",
-      "sha256": "9dd306cb8f6f3d6c91c31bd463c7dec5737c56aa42354d4c042e65ead7ae5727",
-      "businessHead": "4343db6",
+      "sha256": "a2c370bb238c04532d77e66a49b703294eef187050b01d20d3a5b7493e76f067",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "source": "实际生产版截图，非设计稿"
     },
     {
       "file": "evidence/screenshots/home-mobile-dark.png",
       "route": "/",
       "caption": "390px独立空记录上下文，dark外观",
-      "sha256": "2f0590b5dfd39a2869ceebf2c254a02110750399735ec4980a98acf13f644257",
-      "businessHead": "4343db6",
+      "sha256": "9d5fac5ea1475d9cc9ee5b00239f7192d4cee13456f0efe9031253058dbcdbd2",
+      "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
       "source": "实际生产版截图，非设计稿"
     }
   ],
   "actions": [
     {
-      "at": "2026-10-29T00:46:49.443Z",
+      "at": "2026-10-29T16:12:35.555Z",
       "action": "导航",
       "route": "/"
     },
@@ -140,32 +140,32 @@
       "action": "正常关闭一次性缓存提示"
     },
     {
-      "at": "2026-10-29T00:46:50.225Z",
+      "at": "2026-10-29T16:12:35.803Z",
       "action": "导航",
       "route": "/library"
     },
     {
-      "at": "2026-10-29T00:46:50.529Z",
+      "at": "2026-10-29T16:12:35.914Z",
       "action": "导航",
       "route": "/words/wl-0001?theme=food"
     },
     {
-      "at": "2026-10-29T00:46:51.025Z",
+      "at": "2026-10-29T16:12:36.093Z",
       "action": "导航",
       "route": "/learn"
     },
     {
-      "at": "2026-10-29T00:46:54.775Z",
+      "at": "2026-10-29T16:12:38.721Z",
       "action": "导航",
       "route": "/review"
     },
     {
-      "at": "2026-10-29T00:46:55.992Z",
+      "at": "2026-10-29T16:12:39.612Z",
       "action": "导航",
       "route": "/records"
     },
     {
-      "at": "2026-10-29T00:46:56.348Z",
+      "at": "2026-10-29T16:12:39.817Z",
       "action": "导航",
       "route": "/settings"
     }

@@ -1266,7 +1266,18 @@
         "docs/competition/test-results/2026-10-29T15-50-05-035Z-lint.json",
         "docs/competition/test-results/2026-10-29T15-52-28-897Z-unit.json",
         "docs/competition/test-results/2026-10-29T15-54-37-789Z-build.json",
-        "docs/competition/test-results/2026-10-29T15-56-19-789Z-e2e.json"
+        "docs/competition/test-results/2026-10-29T15-56-19-789Z-e2e.json",
+        "docs/competition/test-results/2026-10-29T16-14-08-252Z-typecheck.json",
+        "docs/competition/test-results/2026-10-30T00-17-44-750Z-format.json",
+        "docs/competition/test-results/2026-10-30T00-19-25-377Z-format.json",
+        "docs/public-release/verification.md",
+        "docs/public-release/scope-verification.json",
+        "docs/public-release/security-review.md",
+        "docs/public-release/release-plan.md",
+        "docs/public-release/cloudflare-upload.md",
+        "submission/evidence/pdf-validation.json",
+        "submission/evidence/project-audit.json",
+        "submission/evidence/reproduction.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

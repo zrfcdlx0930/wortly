@@ -4,12 +4,12 @@
 
 | 检查       | 本轮结果                             | 原始记录                                                            |
 | ---------- | ------------------------------------ | ------------------------------------------------------------------- |
-| TypeScript | 通过                                 | ../competition/test-results/2026-10-29T15-33-36-420Z-typecheck.json |
+| TypeScript | 通过                                 | ../competition/test-results/2026-10-29T16-14-08-252Z-typecheck.json |
 | ESLint     | 修正私有缓存扫描后通过               | ../competition/test-results/2026-10-29T15-50-05-035Z-lint.json      |
 | 单元/组件  | 29文件190项通过                      | ../competition/test-results/2026-10-29T15-52-28-897Z-unit.json      |
 | 生产构建   | 通过，26项预缓存                     | ../competition/test-results/2026-10-29T15-54-37-789Z-build.json     |
 | Chromium   | 82项通过，1.9分钟                    | ../competition/test-results/2026-10-29T15-56-19-789Z-e2e.json       |
-| 格式       | 收尾执行，按实际报告补充             | 本阶段索引                                                          |
+| 格式       | 修正两份派生文档排版后通过           | ../competition/test-results/2026-10-30T00-19-25-377Z-format.json    |
 | 许可       | 546个安装包，27份运行/SW许可核对通过 | npm run licenses:check；lockSha派生摘要更新                         |
 
 覆盖320/390手机，1280/1366/1920等桌面，浅/深/系统主题、偏好持久化、原版卡片布局、默认开始/继续入口、词卡/测验/FSRS、刷新恢复、备份/事务回滚、正式演示隔离、生产缓存后离线与SW旧版更新。没有把本机Chromium当Safari、Firefox、真实手机或线上设备已通过。

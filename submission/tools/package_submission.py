@@ -21,7 +21,9 @@ def safe_text(s):
         for v in [p,p.replace('\\','/'),p.replace('\\','\\\\')]:s=s.replace(v,'[本地目录]')
     return s
 head=git('rev-parse','HEAD')
-if git('diff','--name-only','4343db6','--','src','public','scripts','package.json','package-lock.json','vite.config.ts'):
+business_ref=json.loads((ROOT/'submission/materials-source.json').read_text('utf-8'))['metadata']['businessHead']
+package_suffix=os.environ.get('WORTLY_PACKAGE_SUFFIX','')
+if git('diff','--name-only',business_ref,'--','src','public','scripts','package.json','package-lock.json','vite.config.ts'):
     raise RuntimeError('业务保护范围有变化，不封包')
 pending=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],cwd=ROOT).decode('utf-8').rstrip('\r\n')
 derived={'docs/competition/development-log.md','docs/competition/events.jsonl','docs/competition/evidence-index.md','docs/competition/git-milestones.md'}
@@ -106,9 +108,10 @@ git clone ../history/wortly-history.bundle ../Wortly-history
 items=[]
 for f in sorted(stage.rglob('*')):
     if f.is_file():items.append({'file':f.relative_to(stage).as_posix(),'bytes':f.stat().st_size,'sha256':sha(f.read_bytes())})
-manifest={'generatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'status':'非最终完整版','packageKind':label,'businessHead':'4343db6b9101c23945042d897a8c515acd917639','materialsHead':head,'gitCommitCount':commits,'gitBundleVerified':True,'gitRestoredCommitCount':restored,'gitRestoredHeadMatches':True,'originalPromptByteHashRestored':True,'dialogueCopiesByteHashesRestored':True,'rawProjectFiles':len(selected),'excludedHistoricalPngAndToolFiles':len(excluded),'exclusionNote':'历史文档图片仍完整保存在真实Git bundle中；无业务资源缺失','credentialPatternHits':hits,'files':items,'videoPresent':False,'completePromptChainsConfirmed':False,'selfHashNote':'ZIP自身哈希在旁边校验文件，避免自引用；此清单不列自身。'}
+manifest={'generatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'status':'非最终完整版','packageKind':label,'businessHead':business_ref,'materialsHead':head,'gitCommitCount':commits,'gitBundleVerified':True,'gitRestoredCommitCount':restored,'gitRestoredHeadMatches':True,'originalPromptByteHashRestored':True,'dialogueCopiesByteHashesRestored':True,'rawProjectFiles':len(selected),'excludedHistoricalPngAndToolFiles':len(excluded),'exclusionNote':'历史文档图片仍完整保存在真实Git bundle中；无业务资源缺失','credentialPatternHits':hits,'files':items,'videoPresent':False,'completePromptChainsConfirmed':False,'selfHashNote':'ZIP自身哈希在旁边校验文件，避免自引用；此清单不列自身。'}
 dump(stage/'VALIDATION.json',manifest)
-name='Wortly-省赛预指导-非最终完整版-20261029'+('' if final else '-候选')+'.zip'
+package_date=json.loads((ROOT/'submission/materials-source.json').read_text('utf-8'))['metadata']['date'].replace('-','')
+name='Wortly-省赛预指导-非最终完整版-'+package_date+('' if final else '-候选')+package_suffix+'.zip'
 archive=RELEASE/name
 if archive.exists():raise RuntimeError('同名包已存在，未覆盖，请人工保留版本')
 with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
@@ -134,6 +137,6 @@ for item in items:
     if not actual.is_file() or sha(actual.read_bytes())!=item['sha256']:raise RuntimeError('解压哈希不符：'+item['file'])
 if json.loads((extract/'VALIDATION.json').read_text('utf-8'))['materialsHead']!=head:raise RuntimeError('清单HEAD不符')
 result={**{k:v for k,v in manifest.items() if k!='files'},'archive':name,'archiveBytes':archive.stat().st_size,'archiveSha256':sha(archive.read_bytes()),'archiveEntries':len(names),'nativeWindowsExtraction':True,'extractedFilesHashVerified':len(items),'crcVerified':True,'exportedGitRefs':export_refs,'internalToolRefsExcluded':True,'bundleOutput':safe_text(verify.stdout),'businessCodeUnmodified':True}
-report=RELEASE/('Wortly-封包验证-'+label+'.json');dump(report,result)
+report=RELEASE/('Wortly-封包验证-'+label+package_suffix+'.json');dump(report,result)
 (RELEASE/(name+'.sha256')).write_text(result['archiveSha256']+'  '+name+'\n',encoding='utf-8')
 print(json.dumps(result,ensure_ascii=False,indent=2))

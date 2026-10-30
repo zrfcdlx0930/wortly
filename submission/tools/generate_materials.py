@@ -19,7 +19,7 @@ DATA=json.loads((OUT/'materials-source.json').read_text('utf-8'))
 W,H=595.276,841.89
 M=48
 CW=W-2*M
-INK=colors.HexColor('#292C2F'); ACC=colors.HexColor('#B85E33'); PAPER=colors.HexColor('#ECE8DF'); MUTED=colors.HexColor('#5C5C56')
+INK=colors.HexColor('#172B3A'); ACC=colors.HexColor('#043253'); PAPER=colors.HexColor('#F5F6F4'); MUTED=colors.HexColor('#52616D')
 pdfmetrics.registerFont(TTFont('CN','C:/Windows/Fonts/msyh.ttc',subfontIndex=0))
 pdfmetrics.registerFont(TTFont('CNBold','C:/Windows/Fonts/msyhbd.ttc',subfontIndex=0))
 styles={
@@ -30,7 +30,7 @@ styles={
  'source':ParagraphStyle('Source',fontName='CN',fontSize=7.7,leading=12,textColor=MUTED,wordWrap='CJK',spaceBefore=10,spaceAfter=0),
  'cell':ParagraphStyle('Cell',fontName='CN',fontSize=9.1,leading=14.4,textColor=INK,wordWrap='CJK'),
  'th':ParagraphStyle('TH',fontName='CNBold',fontSize=9.1,leading=14.4,textColor=PAPER,wordWrap='CJK'),
- 'code':ParagraphStyle('Code',fontName='CN',fontSize=10,leading=17,textColor=INK,backColor=colors.HexColor('#F7F3EA'),borderPadding=8,spaceAfter=8,wordWrap='CJK'),
+ 'code':ParagraphStyle('Code',fontName='CN',fontSize=10,leading=17,textColor=INK,backColor=colors.HexColor('#FBFCFA'),borderPadding=8,spaceAfter=8,wordWrap='CJK'),
  'note':ParagraphStyle('Note',fontName='CN',fontSize=9.1,leading=15,textColor=ACC,wordWrap='CJK',spaceBefore=7,spaceAfter=10),
 }
 def norm(s): return str(s).replace('\u2011','-').replace('\u2013','-').replace('\u2014','-')
@@ -39,7 +39,7 @@ def table(rows):
     n=len(rows[0]); widths=([CW*.28,CW*.72] if n==2 else [CW*.24,CW*.46,CW*.30])
     cells=[[P(cell,'th' if i==0 else 'cell') for cell in row] for i,row in enumerate(rows)]
     t=Table(cells,colWidths=widths,hAlign='LEFT',repeatRows=1)
-    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),INK),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),9),('RIGHTPADDING',(0,0),(-1,-1),9),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),7),('LINEBELOW',(0,1),(-1,-1),.35,colors.HexColor('#D2CCC2')),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,colors.HexColor('#F8F5EE')])]))
+    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),INK),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),9),('RIGHTPADDING',(0,0),(-1,-1),9),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),7),('LINEBELOW',(0,1),(-1,-1),.35,colors.HexColor('#D5DEE4')),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,colors.HexColor('#F2F5F6')])]))
     return t
 def screenshot(name,max_h=245):
     file=OUT/'evidence/screenshots'/f'{name}.png'
@@ -51,7 +51,7 @@ def arrow(d,x,y1,y2):
     d.add(Line(x,y1,x,y2,strokeColor=ACC,strokeWidth=1.2))
     d.add(Polygon([x,y2,x-3,y2+5,x+3,y2+5],fillColor=ACC,strokeColor=ACC))
 def box(d,x,y,w,h,title,detail):
-    d.add(Rect(x,y,w,h,rx=5,ry=5,fillColor=colors.HexColor('#F7F3EA'),strokeColor=colors.HexColor('#C7BFB2'),strokeWidth=.6))
+    d.add(Rect(x,y,w,h,rx=5,ry=5,fillColor=colors.HexColor('#FBFCFA'),strokeColor=colors.HexColor('#D5DEE4'),strokeWidth=.6))
     d.add(String(x+w/2,y+h-17,title,fontName='CNBold',fontSize=10,textAnchor='middle',fillColor=INK))
     d.add(String(x+w/2,y+11,detail,fontName='CN',fontSize=8,textAnchor='middle',fillColor=MUTED))
 def diagram(kind):
@@ -96,7 +96,7 @@ class Document(BaseDocTemplate):
         c.saveState();c.setFillColor(INK);c.setFont('CNBold',8);c.drawString(M,H-30,'Wortly V1.0 / '+self.label)
         c.setFillColor(MUTED);c.setFont('CN',7.5);c.drawRightString(W-M,H-30,'省赛预指导 · 非最终完整版')
         c.setStrokeColor(ACC);c.setLineWidth(.8);c.line(M,H-40,W-M,H-40)
-        c.setFont('CN',7.3);c.setFillColor(MUTED);c.drawString(M,27,'广东理工学院 · 个人赛 · 2026-10-29 · 业务4343db6')
+        c.setFont('CN',7.3);c.setFillColor(MUTED);c.drawString(M,27,DATA['metadata']['school']+' · '+DATA['metadata']['mode']+' · '+DATA['metadata']['date']+' · 业务'+DATA['metadata']['businessHead'][:7])
         c.drawRightString(W-M,27,f'{doc.page} / {self.total}');c.restoreState()
 
 def make(kind,label,file):

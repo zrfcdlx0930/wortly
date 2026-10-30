@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-10-29T00:57:53.378368+00:00",
+  "checkedAt": "2026-10-30T00:13:53.486589+00:00",
   "files": [
     {
       "file": "Wortly-作品介绍.pdf",
       "pages": 8,
-      "bytes": 889464,
-      "sha256": "9b2a3a5bbeea3c08af96fb9474e2e4d705856d46f8b2e845de09457f3c443bbc",
+      "bytes": 882549,
+      "sha256": "b7a512539e5b15b11c8e557655bf08e7fb577defaeae9ba0234898085aa58f6d",
       "embeddedTrueTypeFonts": [
         "/AAAAAA+MicrosoftYaHei-0",
         "/AAAAAA+MicrosoftYaHei-Bold-0",
@@ -19,8 +19,8 @@
     {
       "file": "Wortly-技术文档.pdf",
       "pages": 16,
-      "bytes": 1096134,
-      "sha256": "39d4840d90e3774e5bceafed97ab6c976f34468a74115a766eebd1a84713ee15",
+      "bytes": 1091535,
+      "sha256": "92cd2522e7c4371eafb2eb61aaa5e90bf5c0df505decc73966342cfe05308067",
       "embeddedTrueTypeFonts": [
         "/AAAAAA+MicrosoftYaHei-0",
         "/AAAAAA+MicrosoftYaHei-Bold-0",
@@ -38,8 +38,8 @@
   "introductionSevenItemsPresent": true,
   "technicalUnder30Pages": true,
   "introductionUnder100MB": true,
-  "visualReview": "已查看全部24页联系表与重点单页（作品介绍第7页、技术第7/13页），未见裁切、重叠或乱码。",
-  "reviewer": "Codex渲染检查，不是用户人工验收",
+  "visualReview": "本轮已查看全部24页联系表及作品介绍第4页、技术第14页重点单页；未见裁切、重叠或乱码。",
+  "reviewer": "Codex渲染检查，非用户人工验收",
   "visuallyReviewedPages": 24,
-  "visualReviewedAt": "2026-10-29T01:01:35.870863+00:00"
+  "visualReviewedAt": "2026-10-30T00:16:31.467849+00:00"
 }

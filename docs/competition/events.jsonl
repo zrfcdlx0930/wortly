@@ -431,3 +431,8 @@
 {"recordedAt":"2026-10-29T15:53:00.729Z","type":"test_recorded","stageId":"public-release-prussian","profile":"unit","exitCode":0}
 {"recordedAt":"2026-10-29T15:54:55.087Z","type":"test_recorded","stageId":"public-release-prussian","profile":"build","exitCode":0}
 {"recordedAt":"2026-10-29T15:58:15.357Z","type":"test_recorded","stageId":"public-release-prussian","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-10-29T16:06:35.744Z","type":"git_commit","hash":"936b7642cf41e3949d8d3220d1b4954d1f6dc655","stageId":"public-release-prussian"}
+{"recordedAt":"2026-10-29T16:14:15.020Z","type":"test_recorded","stageId":"public-release-prussian","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-30T00:18:16.014Z","type":"test_recorded","stageId":"public-release-prussian","profile":"format","exitCode":1}
+{"recordedAt":"2026-10-30T00:19:50.912Z","type":"test_recorded","stageId":"public-release-prussian","profile":"format","exitCode":0}
+{"recordedAt":"2026-10-30T00:22:52.923Z","type":"visible_messages_captured","stageId":"public-release-prussian"}

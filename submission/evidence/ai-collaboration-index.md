@@ -41,3 +41,7 @@
 3. 视频、录屏隐私和公开仓库权限由负责人确认；本轮不上传或自动申请全账号导出。
 
 其他可引用的真实纠错：德语朗读缺入口见project/docs/competition/prompt-history/phase06-tts-fix/original-prompt.txt与19d5e46；UI否决与颜色恢复见project/docs/competition/prompt-history/ui-palette-restore/，不把被否决方案当最终产品。
+
+## 本轮已有录屏状态
+
+负责人已明确声明录制三组真实AI协作对话视频，本轮未覆盖。文件路径、时长和完整环节尚未登记核验，因此此处“待补”指可核查材料尚不齐，不是否认素材已录。若视频完整覆盖原Prompt、建议、用户引导及验证，可作为链证据，不要求重复录制；文字快照仍不冒充完整客户端导出。

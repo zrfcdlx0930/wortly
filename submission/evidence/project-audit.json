@@ -1,10 +1,10 @@
 {
-  "auditedAt": "2026-10-29T00:54:39.868819+00:00",
-  "businessHead": "4343db6b9101c23945042d897a8c515acd917639",
+  "auditedAt": "2026-10-30T00:13:34.939666+00:00",
+  "businessHead": "936b7642cf41e3949d8d3220d1b4954d1f6dc655",
   "branch": "master",
-  "initialCommitCount": 77,
+  "initialCommitCount": 87,
   "remoteConfigured": false,
-  "ui": "d70f413原卡片布局 + #292C2F/#ECE8DF/#CE774B；目录UI已回退",
+  "ui": "原卡片布局 + #F5F6F4/#043253/#172B3A/#52616D；目录UI保持回退",
   "entryCount": 80,
   "publishedCount": 80,
   "themes": {
@@ -115,50 +115,42 @@
   "businessDiff": "",
   "historicalReports": [
     {
-      "file": "docs/competition/test-results/2026-10-28T13-45-27-679Z-unit.json",
-      "profile": "unit",
-      "exitCode": 0,
-      "startedAt": "2026-10-28T13:45:27.679Z",
-      "appSourceHashesChecked": 65,
-      "appSourceHashesMatch": true
-    },
-    {
-      "file": "docs/competition/test-results/2026-10-28T13-49-06-384Z-typecheck.json",
+      "file": "docs/competition/test-results/2026-10-29T16-14-08-252Z-typecheck.json",
       "profile": "typecheck",
       "exitCode": 0,
-      "startedAt": "2026-10-28T13:49:06.384Z",
+      "startedAt": "2026-10-29T16:14:08.252Z",
       "appSourceHashesChecked": 65,
       "appSourceHashesMatch": true
     },
     {
-      "file": "docs/competition/test-results/2026-10-28T13-51-04-446Z-lint.json",
+      "file": "docs/competition/test-results/2026-10-29T15-50-05-035Z-lint.json",
       "profile": "lint",
       "exitCode": 0,
-      "startedAt": "2026-10-28T13:51:04.446Z",
+      "startedAt": "2026-10-29T15:50:05.035Z",
       "appSourceHashesChecked": 65,
       "appSourceHashesMatch": true
     },
     {
-      "file": "docs/competition/test-results/2026-10-28T13-53-02-228Z-build.json",
+      "file": "docs/competition/test-results/2026-10-29T15-52-28-897Z-unit.json",
+      "profile": "unit",
+      "exitCode": 0,
+      "startedAt": "2026-10-29T15:52:28.897Z",
+      "appSourceHashesChecked": 65,
+      "appSourceHashesMatch": true
+    },
+    {
+      "file": "docs/competition/test-results/2026-10-29T15-54-37-789Z-build.json",
       "profile": "build",
       "exitCode": 0,
-      "startedAt": "2026-10-28T13:53:02.228Z",
+      "startedAt": "2026-10-29T15:54:37.789Z",
       "appSourceHashesChecked": 65,
       "appSourceHashesMatch": true
     },
     {
-      "file": "docs/competition/test-results/2026-10-28T14-01-00-964Z-e2e.json",
+      "file": "docs/competition/test-results/2026-10-29T15-56-19-789Z-e2e.json",
       "profile": "e2e",
       "exitCode": 0,
-      "startedAt": "2026-10-28T14:01:00.964Z",
-      "appSourceHashesChecked": 65,
-      "appSourceHashesMatch": true
-    },
-    {
-      "file": "docs/competition/test-results/2026-10-28T14-10-14-543Z-format.json",
-      "profile": "format",
-      "exitCode": 0,
-      "startedAt": "2026-10-28T14:10:14.543Z",
+      "startedAt": "2026-10-29T15:56:19.789Z",
       "appSourceHashesChecked": 65,
       "appSourceHashesMatch": true
     }

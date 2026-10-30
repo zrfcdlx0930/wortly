@@ -5,12 +5,17 @@ import path from 'node:path'
 import { spawn, execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 
+const materialRef =
+  process.env.WORTLY_MATERIAL_REF ||
+  execFileSync('git', ['rev-parse', 'HEAD'], {
+    encoding: 'utf8',
+    windowsHide: true,
+  }).trim()
 const root = process.cwd(),
   out = path.join(root, 'submission/evidence/screenshots')
-const project = path.join(
-  root,
-  '.competition-local/inbox/pre-guidance-repro/project',
-)
+const project = process.env.WORTLY_CAPTURE_PROJECT
+  ? path.resolve(process.env.WORTLY_CAPTURE_PROJECT)
+  : path.join(root, '.competition-local/inbox/pre-guidance-repro/project')
 const npm = path.join(
   path.dirname(process.execPath),
   'node_modules/npm/bin/npm-cli.js',
@@ -70,7 +75,7 @@ try {
       caption,
       sha256: hash(fs.readFileSync(file)),
       source: '干净源码构建，独立临时Chromium自动化点击产生；非真人学习成果',
-      businessHead: '4343db6',
+      businessHead: materialRef,
       deviceScaleFactor: 2,
     })
   }
@@ -229,7 +234,7 @@ try {
       sha256: hash(
         fs.readFileSync(path.join(out, 'home-mobile-' + mode + '.png')),
       ),
-      businessHead: '4343db6',
+      businessHead: materialRef,
       source: '实际生产版截图，非设计稿',
     })
   }
@@ -264,7 +269,7 @@ try {
     )
     if (manifest.ok()) online.manifest = await manifest.json()
     online.reachable = true
-    online.localPaletteMatches = online.manifest?.theme_color === '#ECE8DF'
+    online.localPaletteMatches = online.manifest?.theme_color === '#F5F6F4'
     online.version = '未取得线上Git提交标识，不推测具体提交'
   } catch (e) {
     online.reachable = false
@@ -281,7 +286,7 @@ try {
     JSON.stringify(
       {
         capturedAt: new Date().toISOString(),
-        businessHead: '4343db6',
+        businessHead: materialRef,
         productionBuild: '干净源码npm ci和npm run build后的dist',
         browser: '独立Chromium上下文；未读取个人资料',
         reducedMotion: true,

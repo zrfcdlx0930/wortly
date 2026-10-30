@@ -232,7 +232,7 @@
 - [实际工作摘要](prompt-history/public-release-prussian/work-summary.md)
 - [原始 Prompt](prompt-history/public-release-prussian/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：936b764。
 
 ## 本地归档事件
 
@@ -669,3 +669,8 @@
 - 2026-10-29T15:53:00.729Z · test_recorded · public-release-prussian
 - 2026-10-29T15:54:55.087Z · test_recorded · public-release-prussian
 - 2026-10-29T15:58:15.357Z · test_recorded · public-release-prussian
+- 2026-10-29T16:06:35.744Z · git_commit · public-release-prussian · 936b7642cf41e3949d8d3220d1b4954d1f6dc655
+- 2026-10-29T16:14:15.020Z · test_recorded · public-release-prussian
+- 2026-10-30T00:18:16.014Z · test_recorded · public-release-prussian
+- 2026-10-30T00:19:50.912Z · test_recorded · public-release-prussian
+- 2026-10-30T00:22:52.923Z · visible_messages_captured · public-release-prussian
