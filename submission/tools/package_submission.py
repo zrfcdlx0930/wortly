@@ -79,8 +79,8 @@ for name in selected:
 if hits:raise RuntimeError('疑似密钥值，需核查文件：'+', '.join(hits))
 start='''# Wortly省赛预指导材料（非最终完整版）
 
-先查看project/submission/Wortly-作品介绍.pdf（8页），技术文档16页。
-个人赛；广东理工学院；指导教师暂无；姓名由参赛者本人填表。
+先查看project/submission/Wortly-作品介绍.pdf（3页），技术文档6页。
+个人赛；广东理工学院；指导教师刘莹；姓名由参赛者本人填表。
 
 ## 体验和复现
 

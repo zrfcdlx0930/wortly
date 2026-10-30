@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：GitHub与线上发布准备；当前归档任务：public-release-prussian。
+当前阶段：评委版材料改写；当前归档任务：judge-pdf-rewrite。
 
-索引覆盖的内容提交：67d5a001a2e47fd76df842893a14c0a1ec3bd92b。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：6b07c7b6efa873c3bd218429329b58d215c6b5be。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -46,6 +46,7 @@
 - **恢复原布局并采用炭墨霜瓷赤陶配色**： [Prompt](prompt-history/ui-palette-restore/original-prompt.txt) · [工作摘要](prompt-history/ui-palette-restore/work-summary.md) · [可见消息](prompt-history/ui-palette-restore/visible-messages-2026-10-28T14-08-38-717Z.md) · 待手动导出
 - **整理真实证据并制作作品介绍技术PDF和源码包**： [Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt) · [工作摘要](prompt-history/pre-guidance-20261031/work-summary.md) · [可见消息](prompt-history/pre-guidance-20261031/visible-messages-2026-10-29T01-08-51-885Z.md) · 待手动导出
 - **原版布局普鲁士蓝配色及公开发布审查**： [Prompt](prompt-history/public-release-prussian/original-prompt.txt) · [工作摘要](prompt-history/public-release-prussian/work-summary.md) · [可见消息](prompt-history/public-release-prussian/visible-messages-2026-10-30T00-22-52-916Z.md) · 待手动导出
+- **两份PDF整体改写与连续排版**： [Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt) · [工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md) · [可见消息](prompt-history/judge-pdf-rewrite/visible-messages-2026-10-30T00-47-01-991Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -361,6 +362,7 @@
 - [typecheck](test-results/2026-10-29T16-14-08-252Z-typecheck.json)：退出码 0，2026-10-29T16:14:08.252Z，6762ms；[原始输出](test-results/2026-10-29T16-14-08-252Z-typecheck.log)
 - [format](test-results/2026-10-30T00-17-44-750Z-format.json)：退出码 1，2026-10-30T00:17:44.750Z，31209ms；[原始输出](test-results/2026-10-30T00-17-44-750Z-format.log)
 - [format](test-results/2026-10-30T00-19-25-377Z-format.json)：退出码 0，2026-10-30T00:19:25.377Z，25485ms；[原始输出](test-results/2026-10-30T00-19-25-377Z-format.log)
+- [format](test-results/2026-10-30T00-51-57-485Z-format.json)：退出码 0，2026-10-30T00:51:57.485Z，26859ms；[原始输出](test-results/2026-10-30T00-51-57-485Z-format.log)
 
 ## 快速入口
 

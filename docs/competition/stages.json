@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "GitHub与线上发布准备",
-  "currentStage": "public-release-prussian",
+  "currentPhase": "评委版材料改写",
+  "currentStage": "judge-pdf-rewrite",
   "stages": [
     {
       "id": "foundation",
@@ -1278,6 +1278,30 @@
         "submission/evidence/pdf-validation.json",
         "submission/evidence/project-audit.json",
         "submission/evidence/reproduction.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "judge-pdf-rewrite",
+      "phase": "评委版材料改写",
+      "title": "两份PDF整体改写与连续排版",
+      "module": "参赛作品介绍与技术文档",
+      "coreIteration": false,
+      "allowedPaths": [
+        "submission/",
+        "docs/competition/",
+        "docs/public-release/",
+        "README.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/judge-pdf-rewrite/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-30T00-51-57-485Z-format.json",
+        "submission/evidence/pdf-structure-check.json",
+        "submission/evidence/pdf-validation.json",
+        "submission/evidence/judge-rewrite-check.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

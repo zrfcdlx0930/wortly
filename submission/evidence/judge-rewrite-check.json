@@ -1,0 +1,23 @@
+{
+  "scope": "只改参赛文档、排版生成器和验证器；无应用或词库修改",
+  "reviewedPdfs": {
+    "introPages": 3,
+    "techPages": 6,
+    "allPagesRenderedAndViewed": 9
+  },
+  "teacher": "刘莹",
+  "removed": [
+    "重复页眉页脚",
+    "内部版本号与日期脚注",
+    "未更新网站说明",
+    "待填姓名解释",
+    "强制每章节分页",
+    "交付状态清单"
+  ],
+  "verification": "报告见submission/evidence/pdf-validation.json；本次未重跑应用190/82回归，业务文件保持不变",
+  "priorApplicationTestRefs": [
+    "docs/competition/test-results/2026-10-29T15-52-28-897Z-unit.json",
+    "docs/competition/test-results/2026-10-29T15-56-19-789Z-e2e.json"
+  ],
+  "userDecision": "用户明确确认创建仓库；Cloudflare正式部署仍另行确认"
+}

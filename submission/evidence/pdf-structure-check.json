@@ -1,24 +1,30 @@
 {
-  "generatedAt": "2026-10-30T00:13:42.839417+00:00",
+  "generatedAt": "2026-10-30T00:49:57.760040+00:00",
   "files": [
     {
       "file": "Wortly-作品介绍.pdf",
-      "pages": 8,
-      "bytes": 882549,
-      "sha256": "b7a512539e5b15b11c8e557655bf08e7fb577defaeae9ba0234898085aa58f6d",
+      "pages": 3,
+      "bytes": 681749,
+      "sha256": "e92e9f5e54bf0b0e8f0df15e74e53d7f1310fb676757503eb1b7a942da0009d9",
       "chapterTitlesVerified": true,
-      "replacementCharacters": 0
+      "replacementCharacters": 0,
+      "continuousFlow": true,
+      "headers": false,
+      "footers": false
     },
     {
       "file": "Wortly-技术文档.pdf",
-      "pages": 16,
-      "bytes": 1091535,
-      "sha256": "92cd2522e7c4371eafb2eb61aaa5e90bf5c0df505decc73966342cfe05308067",
+      "pages": 6,
+      "bytes": 453996,
+      "sha256": "8e2448766aac3b67d83013ffb4e10d0f723e45d9fc2b76a445b3e4243bbad91f",
       "chapterTitlesVerified": true,
-      "replacementCharacters": 0
+      "replacementCharacters": 0,
+      "continuousFlow": true,
+      "headers": false,
+      "footers": false
     }
   ],
-  "font": "Microsoft YaHei / YaHei Bold，本机字体子集嵌入，不分发原始字体文件",
+  "font": "Microsoft YaHei / YaHei Bold 子集嵌入",
   "source": "materials-source.json",
-  "visualRenderReview": "另见pdf-validation.json，不能仅以文字抽取替代渲染检查"
+  "visualRenderReview": "另见pdf-validation.json"
 }

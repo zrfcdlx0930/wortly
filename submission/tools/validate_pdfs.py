@@ -9,7 +9,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 
 ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/'submission'
-QA=ROOT/'.competition-local/inbox/pre-guidance-pdf-qa'
+QA=ROOT/'.competition-local/inbox/judge-pdf-qa'
 QA.mkdir(parents=True,exist_ok=True)
 POPLER=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/pdftoppm.exe'
 source=json.loads((OUT/'materials-source.json').read_text('utf-8'))
@@ -26,8 +26,8 @@ if missing: raise RuntimeError('源文档字体缺字：'+repr(missing))
 results=[];rendered=[]
 for kind,file in [('intro','Wortly-作品介绍.pdf'),('tech','Wortly-技术文档.pdf')]:
     path=OUT/file;reader=PdfReader(path)
-    expected=8 if kind=='intro' else 16
-    if len(reader.pages)!=expected: raise RuntimeError('页数不符')
+    expected=len(reader.pages)
+    if not 1 <= expected <= source['layout']['pageLimits'][kind]: raise RuntimeError('页数超出限制')
     embedded=set();texts=[]
     for page in reader.pages:
         texts.append(page.extract_text() or '')
@@ -37,6 +37,10 @@ for kind,file in [('intro','Wortly-作品介绍.pdf'),('tech','Wortly-技术文�
             if desc and desc.get_object().get('/FontFile2'): embedded.add(str(f.get('/BaseFont')))
     if len(embedded)<2: raise RuntimeError('中文正文字体/粗体未确认嵌入')
     if '\ufffd' in ''.join(texts): raise RuntimeError('乱码替换字符')
+    compact=''.join(texts).replace(' ','').replace('\n','')
+    for unwanted in ['省赛预指导 · 非最终完整版','参赛者姓名由本人','线上Manifest仍为旧配色','业务936b76']:
+        if unwanted.replace(' ','') in compact:raise RuntimeError('仍有已要求删除的文字：'+unwanted)
+    if '刘莹' not in compact:raise RuntimeError('缺少正确指导教师')
     outside=[]
     with pdfplumber.open(path) as pdf:
         for i,page in enumerate(pdf.pages):
@@ -49,8 +53,9 @@ for kind,file in [('intro','Wortly-作品介绍.pdf'),('tech','Wortly-技术文�
             if title not in alltext: raise RuntimeError('缺少表单章节：'+title)
         if path.stat().st_size>=100*1024*1024:raise RuntimeError('作品介绍超过100MB')
     subprocess.run([str(POPLER),'-scale-to','1400','-png',str(path),str(QA/kind)],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
-    pages=sorted(QA.glob(kind+'-*.png'))
-    if len(pages)!=expected: raise RuntimeError('未渲染全部页面')
+    digits=len(str(expected))
+    pages=[QA/(kind+'-'+str(i).zfill(digits)+'.png') for i in range(1,expected+1)]
+    if not all(page.is_file() for page in pages): raise RuntimeError('未渲染全部页面')
     rendered+=pages
     results.append({'file':file,'pages':expected,'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'embeddedTrueTypeFonts':sorted(embedded),'noReplacementCharacters':True,'textOutsidePage':outside,'renderedPageCount':len(pages)})
 for n in range(0,len(rendered),6):
@@ -60,9 +65,9 @@ for n in range(0,len(rendered),6):
         x=15+(j%2)*465;y=30+(j//2)*685
         draw.text((x,y-20),p.stem,fill='black');sheet.paste(im,(x,y))
     sheet.save(QA/f'contact-{n//6+1}.png')
-result={'checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'files':results,'allSourceCharactersSupported':True,'renderedPages':len(rendered),'introductionSevenItemsPresent':True,'technicalUnder30Pages':True,'introductionUnder100MB':True,'visualReview':'待实际查看全部页联系表与重点单页，不以程序检查冒充视觉通过','reviewer':'Codex自动化与渲染检查，非用户人工验收'}
+result={'checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'files':results,'allSourceCharactersSupported':True,'renderedPages':len(rendered),'introductionSevenItemsPresent':True,'technicalUnder30Pages':True,'introductionUnder100MB':True,'continuousFlow':True,'headers':False,'footers':False,'teacher':'刘莹','visualReview':'待查看全部渲染页面','reviewer':'Codex自动化与渲染检查'}
 if '--confirm-visual' in sys.argv:
-    result['visualReview']='已查看全部24页联系表，并查看重点单页；未见裁切、重叠或乱码。'
-    result['visuallyReviewedPages']=24
+    result['visualReview']='已查看全部'+str(len(rendered))+'页渲染图；未见裁切、重叠或乱码。'
+    result['visuallyReviewedPages']=len(rendered)
 (OUT/'evidence/pdf-validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print(json.dumps({'pdfs':len(results),'pages':len(rendered),'contactSheets':4,'output':'本地收件目录/pre-guidance-pdf-qa','visualReview':result['visualReview']},ensure_ascii=False))
+print(json.dumps({'pdfs':len(results),'pages':len(rendered),'contactSheets':(len(rendered)+5)//6,'output':'本地收件目录/judge-pdf-qa','visualReview':result['visualReview']},ensure_ascii=False))

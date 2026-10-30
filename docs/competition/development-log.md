@@ -232,7 +232,15 @@
 - [实际工作摘要](prompt-history/public-release-prussian/work-summary.md)
 - [原始 Prompt](prompt-history/public-release-prussian/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：936b764、67d5a00。
+- 已关联提交：936b764、67d5a00、6b07c7b。
+
+## judge-pdf-rewrite · 两份PDF整体改写与连续排版
+
+- 阶段：评委版材料改写；模块：参赛作品介绍与技术文档。
+- [实际工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md)
+- [原始 Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -675,3 +683,6 @@
 - 2026-10-30T00:19:50.912Z · test_recorded · public-release-prussian
 - 2026-10-30T00:22:52.923Z · visible_messages_captured · public-release-prussian
 - 2026-10-30T00:25:22.997Z · git_commit · public-release-prussian · 67d5a001a2e47fd76df842893a14c0a1ec3bd92b
+- 2026-10-30T00:44:27.926Z · stage_started · judge-pdf-rewrite
+- 2026-10-30T00:47:01.999Z · visible_messages_captured · judge-pdf-rewrite
+- 2026-10-30T00:52:24.390Z · test_recorded · judge-pdf-rewrite
