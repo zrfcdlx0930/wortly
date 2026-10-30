@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-10-30T00:57:03.055493+00:00",
+  "account": "zrfcdlx0930",
+  "repository": "zrfcdlx0930/wortly",
+  "url": "https://github.com/zrfcdlx0930/wortly",
+  "visibility": "public",
+  "createdThisRun": true,
+  "remoteCreatedAt": "2026-10-30T00:56:56Z",
+  "defaultBranch": "master",
+  "userApproval": "当前Wortly聊天中用户确认创建仓库，原文已归档",
+  "pushed": true,
+  "verifiedPushedHead": "1f25f2ee7ca9a26d51a3dd909c1070513d8fcfa7",
+  "verifiedAt": "2026-10-30T00:59:01.410080+00:00",
+  "historyPreserved": true,
+  "note": "此记录对应首次成功推送；后续文档提交及检查点由Git历史和远程HEAD核对。"
+}

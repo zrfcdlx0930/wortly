@@ -240,7 +240,7 @@
 - [实际工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md)
 - [原始 Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：1f25f2e。
 
 ## 本地归档事件
 
@@ -686,3 +686,4 @@
 - 2026-10-30T00:44:27.926Z · stage_started · judge-pdf-rewrite
 - 2026-10-30T00:47:01.999Z · visible_messages_captured · judge-pdf-rewrite
 - 2026-10-30T00:52:24.390Z · test_recorded · judge-pdf-rewrite
+- 2026-10-30T00:55:04.499Z · git_commit · judge-pdf-rewrite · 1f25f2ee7ca9a26d51a3dd909c1070513d8fcfa7

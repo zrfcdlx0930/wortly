@@ -102,7 +102,7 @@ git clone ../history/wortly-history.bundle ../Wortly-history
 本包没有演示视频，三个完整原始聊天仍待补，只有真实任务/有限片段和索引。
 请本人录制5-8分钟MP4，至少2分钟真实AI协作；上传本ZIP至主流网盘取得有效链接/提取码，表单第5项填网盘链接、第6项上传作品介绍PDF。
 网站https://wortly.pages.dev/首页已核验200，但仍旧配色，线上Git版本未知，本轮未更新。
-远程仓库评审权限、隐私、发表/获奖声明及最终提交回执需本人核对。不要把预指导包当正式省赛最终完整版。
+源码仓库：https://github.com/zrfcdlx0930/wortly。发表/获奖声明及最终提交回执由本人核对。不要把预指导包当正式省赛最终完整版。
 '''
 (stage/'开始阅读.md').write_text(start,encoding='utf-8')
 items=[]

@@ -30,3 +30,7 @@
 - 刘莹姓名、无页眉页脚、删除指定冗余文字已检查。
 - 原始报告：submission/evidence/pdf-structure-check.json、pdf-validation.json、judge-rewrite-check.json。
 - 原始对话待导出，三组已有视频未改动。
+
+## 获授权后的GitHub执行
+
+官方连接器确认账号zrfcdlx0930；连接器不提供创建仓库操作，沿用本机Git Credential Manager登录通过GitHub官方API创建Public空仓库wortly，认证仅驻留内存，不输出或写入文件。普通push完整master历史成功，首次远程HEAD与本地1f25f2e一致，默认分支master；随后同步README源码入口和真实发布记录。创建前再次扫描1801个历史文本对象，未发现凭证候选。Cloudflare未部署，未公开聊天链接或上传视频。

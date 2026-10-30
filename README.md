@@ -2,9 +2,9 @@
 
 面向中文母语德语A1初学者的词汇与基础语法学习PWA。背词是主线，双语例句、冠词、词形和简短语法在词卡内按需展开。
 
-[在线体验](https://wortly.pages.dev/) · [作品介绍](submission/Wortly-作品介绍.pdf) · [技术文档](submission/Wortly-技术文档.pdf) · [AI协作证据](submission/evidence/ai-collaboration-index.md)
+[在线体验](https://wortly.pages.dev/) · [源码仓库](https://github.com/zrfcdlx0930/wortly) · [作品介绍](submission/Wortly-作品介绍.pdf) · [技术文档](submission/Wortly-技术文档.pdf) · [AI协作证据](submission/evidence/ai-collaboration-index.md)
 
-> 当前本地参赛版本保留原版卡片布局，采用普鲁士蓝。GitHub首次公开/push、Cloudflare正式更新均需负责人另行确认；在实际验证前不把本地准备完成说成已上线。线上目前可能仍为旧配色。
+当前版本保留原版卡片布局，采用普鲁士蓝，提供浅色、深色与跟随系统三种外观。作品介绍与技术文档已整理为连续排版的评委阅读版。
 
 ![当前原版布局与普鲁士蓝首页](docs/public-release/screenshots/1366-light-home.png)
 
