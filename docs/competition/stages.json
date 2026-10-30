@@ -1301,7 +1301,8 @@
         "docs/competition/test-results/2026-10-30T00-51-57-485Z-format.json",
         "submission/evidence/pdf-structure-check.json",
         "submission/evidence/pdf-validation.json",
-        "submission/evidence/judge-rewrite-check.json"
+        "submission/evidence/judge-rewrite-check.json",
+        "docs/public-release/github-publication.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
