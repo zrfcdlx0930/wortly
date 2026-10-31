@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "评委版材料改写",
-  "currentStage": "judge-pdf-rewrite",
+  "currentPhase": "V2.0首轮改进",
+  "currentStage": "v2-answer-retry",
   "stages": [
     {
       "id": "foundation",
@@ -1303,6 +1303,35 @@
         "submission/evidence/pdf-validation.json",
         "submission/evidence/judge-rewrite-check.json",
         "docs/public-release/github-publication.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-answer-retry",
+      "phase": "V2.0首轮改进",
+      "title": "答错后立即纠正且保留首次评分",
+      "module": "新词测验交互",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/features/learning/AnswerRetry.tsx",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/learning/LearningPage.test.tsx",
+        "src/styles/app.css",
+        "e2e/learning.spec.ts",
+        "docs/v2-answer-retry/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-answer-retry/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-10-31T13-36-02-258Z-typecheck.json",
+        "docs/competition/test-results/2026-10-31T13-38-30-571Z-typecheck.json",
+        "docs/competition/test-results/2026-10-31T13-40-12-824Z-lint.json",
+        "docs/competition/test-results/2026-10-31T13-41-57-499Z-unit.json",
+        "docs/competition/test-results/2026-10-31T13-44-34-056Z-build.json",
+        "docs/competition/test-results/2026-10-31T13-42-28-163Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

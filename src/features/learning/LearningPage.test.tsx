@@ -1,5 +1,12 @@
 import { StrictMode } from 'react'
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { IDBFactory } from 'fake-indexeddb'
@@ -15,6 +22,7 @@ import type {
   LearningIntent,
 } from '../../domain/learning/model'
 import { dimensionTotals } from '../../domain/learning/engine'
+import { recordSummary } from '../../domain/learning/records'
 
 // 固定时钟仅用于组件测试，不是实际学习或人工审核时间。
 const testClock = () => new Date('2026-10-20T09:00:00Z')
@@ -45,6 +53,97 @@ async function firstQuestion() {
   return user
 }
 describe('学习页面与存储解耦', () => {
+  it('首次答错后可立即纠正，继续后评分与首次学习记录保留原始结果', async () => {
+    const repository = new IndexedLearningRepository('demo', new IDBFactory())
+    openPage(repository)
+    const user = await firstQuestion()
+    const question = (await repository.load()).session!.question!
+    const wrong = question.choices.find((c) => c.key !== question.correctKey)!
+    const correct = question.choices.find((c) => c.key === question.correctKey)!
+    await user.click(await screen.findByRole('button', { name: wrong.label }))
+    await screen.findByRole('heading', { name: '再核对一遍。' })
+    const original = await repository.readSnapshot()
+    const execute = vi.spyOn(repository, 'execute')
+    const retry = within(screen.getByRole('group', { name: '立即再选一次' }))
+    await user.click(retry.getByRole('button', { name: wrong.label }))
+    expect(retry.getByRole('status')).toHaveTextContent('还没选对，再试一次。')
+    const correctButton = retry.getByRole('button', {
+      name: correct.label,
+    })
+    act(() => {
+      correctButton.click()
+      correctButton.click()
+    })
+    expect(retry.getByRole('status')).toHaveTextContent('这次答对了。')
+    expect(correctButton).toBeDisabled()
+    expect(screen.getByRole('heading', { name: '再核对一遍。' })).toBeVisible()
+    expect(await repository.readSnapshot()).toEqual(original)
+    expect(execute).not.toHaveBeenCalled()
+    expect(recordSummary(original)).toMatchObject({
+      attempts: 1,
+      correct: 0,
+      accuracy: 0,
+    })
+    await user.click(screen.getByRole('button', { name: '继续' }))
+    await waitFor(() =>
+      expect(
+        screen.queryByRole('group', { name: '立即再选一次' }),
+      ).not.toBeInTheDocument(),
+    )
+    await user.click(await screen.findByRole('button', { name: 'der（阳性）' }))
+    await screen.findByRole('heading', { name: '回答正确，继续核对。' })
+    await user.click(screen.getByRole('button', { name: '继续' }))
+    await screen.findByRole('button', { name: '翻卡查看释义' })
+    const saved = await repository.readSnapshot()
+    expect(recordSummary(saved)).toMatchObject({
+      attempts: 2,
+      correct: 1,
+      accuracy: 50,
+      learned: 1,
+      reviews: 0,
+    })
+    expect(dimensionTotals(saved.state).meaning).toMatchObject({
+      attempts: 1,
+      wrong: 1,
+      correct: 0,
+    })
+    expect(saved.state.memoryCards['fixture-wl-0001']!.card.reps).toBe(0)
+    expect(saved.state.reviewLogs).toEqual(original.state.reviewLogs)
+    expect(
+      saved.events.filter((event) => event.type === 'answer'),
+    ).toHaveLength(2)
+    repository.close()
+  })
+
+  it('刷新仍恢复首次错误，键盘可纠正，也可不纠正而直接继续', async () => {
+    const factory = new IDBFactory()
+    const repository = new IndexedLearningRepository('demo', factory)
+    const view = openPage(repository)
+    const user = await firstQuestion()
+    const question = (await repository.load()).session!.question!
+    const wrong = question.choices.find((c) => c.key !== question.correctKey)!
+    const correct = question.choices.find((c) => c.key === question.correctKey)!
+    await user.click(await screen.findByRole('button', { name: wrong.label }))
+    await screen.findByRole('group', { name: '立即再选一次' })
+    const retry = within(screen.getByRole('group', { name: '立即再选一次' }))
+    retry.getByRole('button', { name: correct.label }).focus()
+    await user.keyboard('{Enter}')
+    expect(retry.getByRole('status')).toHaveTextContent('这次答对了。')
+    const saved = await repository.readSnapshot()
+    view.unmount()
+    repository.close()
+    const reopened = new IndexedLearningRepository('demo', factory)
+    openPage(reopened)
+    await screen.findByRole('group', { name: '立即再选一次' })
+    expect(screen.queryByText(/这次答对了。/)).not.toBeInTheDocument()
+    expect(await reopened.readSnapshot()).toEqual(saved)
+    await user.click(screen.getByRole('button', { name: '继续' }))
+    expect(
+      await screen.findByRole('button', { name: 'der（阳性）' }),
+    ).toBeEnabled()
+    reopened.close()
+  })
+
   it('完成页默认折叠明细，展开收起不写学习事件，下一组仍保留已完成记录', async () => {
     const repository = new IndexedLearningRepository('demo', new IDBFactory())
     let sequence = 0
@@ -133,7 +232,7 @@ describe('学习页面与存储解耦', () => {
     const reopened = new IndexedLearningRepository('demo', factory)
     openPage(reopened)
     await screen.findByRole('heading', { name: '再核对一遍。' })
-    expect(screen.getByText('der（阳性）', { exact: true })).toBeVisible()
+    expect(screen.getByText(/正确答案：/)).toHaveTextContent('der（阳性）')
     expect(dimensionTotals(await reopened.load()).meaning.attempts).toBe(1)
     reopened.close()
   })

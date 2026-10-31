@@ -12,6 +12,7 @@ import {
   LearningStorageStatus,
 } from './LearningStatus'
 import { LearningCompletion } from './LearningCompletion'
+import { AnswerRetry } from './AnswerRetry'
 import { reviewSummary, activeFlow } from '../../domain/review/queries'
 
 export default function LearningPage() {
@@ -131,7 +132,7 @@ export default function LearningPage() {
                 <li>核对反馈，再进入下一词</li>
               </ol>
               <p>
-                名词首次覆盖词义与冠词性别，复数先展示、后续抽查。没有合适间隔的错误会保留，不立即反复出题。
+                名词首次覆盖词义与冠词性别，复数先展示、后续抽查。答错可立即纠正，间隔重练仍按原计划安排。
               </p>
             </section>
           )}
@@ -213,6 +214,9 @@ export default function LearningPage() {
                   </p>
                 )}
               </div>
+              {!session.feedback.correct && session.question && (
+                <AnswerRetry question={session.question} disabled={busy} />
+              )}
             </section>
           )}
         </div>

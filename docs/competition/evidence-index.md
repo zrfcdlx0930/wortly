@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：评委版材料改写；当前归档任务：judge-pdf-rewrite。
+当前阶段：V2.0首轮改进；当前归档任务：v2-answer-retry。
 
-索引覆盖的内容提交：383ab62c6685f388eef8744fd2fc92ecc0d3dd01。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：2f5dc468fbaf5a44a5b70005118543995ddf8518。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -47,6 +47,7 @@
 - **整理真实证据并制作作品介绍技术PDF和源码包**： [Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt) · [工作摘要](prompt-history/pre-guidance-20261031/work-summary.md) · [可见消息](prompt-history/pre-guidance-20261031/visible-messages-2026-10-29T01-08-51-885Z.md) · 待手动导出
 - **原版布局普鲁士蓝配色及公开发布审查**： [Prompt](prompt-history/public-release-prussian/original-prompt.txt) · [工作摘要](prompt-history/public-release-prussian/work-summary.md) · [可见消息](prompt-history/public-release-prussian/visible-messages-2026-10-30T00-22-52-916Z.md) · 待手动导出
 - **两份PDF整体改写与连续排版**： [Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt) · [工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md) · [可见消息](prompt-history/judge-pdf-rewrite/visible-messages-2026-10-30T00-47-01-991Z.md) · 待手动导出
+- **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -363,6 +364,12 @@
 - [format](test-results/2026-10-30T00-17-44-750Z-format.json)：退出码 1，2026-10-30T00:17:44.750Z，31209ms；[原始输出](test-results/2026-10-30T00-17-44-750Z-format.log)
 - [format](test-results/2026-10-30T00-19-25-377Z-format.json)：退出码 0，2026-10-30T00:19:25.377Z，25485ms；[原始输出](test-results/2026-10-30T00-19-25-377Z-format.log)
 - [format](test-results/2026-10-30T00-51-57-485Z-format.json)：退出码 0，2026-10-30T00:51:57.485Z，26859ms；[原始输出](test-results/2026-10-30T00-51-57-485Z-format.log)
+- [typecheck](test-results/2026-10-31T13-36-02-258Z-typecheck.json)：退出码 2，2026-10-31T13:36:02.258Z，8403ms；[原始输出](test-results/2026-10-31T13-36-02-258Z-typecheck.log)
+- [typecheck](test-results/2026-10-31T13-38-30-571Z-typecheck.json)：退出码 0，2026-10-31T13:38:30.571Z，8105ms；[原始输出](test-results/2026-10-31T13-38-30-571Z-typecheck.log)
+- [lint](test-results/2026-10-31T13-40-12-824Z-lint.json)：退出码 0，2026-10-31T13:40:12.824Z，9238ms；[原始输出](test-results/2026-10-31T13-40-12-824Z-lint.log)
+- [unit](test-results/2026-10-31T13-41-57-499Z-unit.json)：退出码 0，2026-10-31T13:41:57.499Z，21359ms；[原始输出](test-results/2026-10-31T13-41-57-499Z-unit.log)
+- [e2e](test-results/2026-10-31T13-42-28-163Z-e2e.json)：退出码 1，2026-10-31T13:42:28.163Z，153843ms；[原始输出](test-results/2026-10-31T13-42-28-163Z-e2e.log)
+- [build](test-results/2026-10-31T13-44-34-056Z-build.json)：退出码 0，2026-10-31T13:44:34.056Z，27084ms；[原始输出](test-results/2026-10-31T13-44-34-056Z-build.log)
 
 ## 快速入口
 

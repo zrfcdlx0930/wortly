@@ -442,3 +442,9 @@
 {"recordedAt":"2026-10-30T00:52:24.390Z","type":"test_recorded","stageId":"judge-pdf-rewrite","profile":"format","exitCode":0}
 {"recordedAt":"2026-10-30T00:55:04.499Z","type":"git_commit","hash":"1f25f2ee7ca9a26d51a3dd909c1070513d8fcfa7","stageId":"judge-pdf-rewrite"}
 {"recordedAt":"2026-10-30T00:59:28.309Z","type":"git_commit","hash":"383ab62c6685f388eef8744fd2fc92ecc0d3dd01","stageId":"judge-pdf-rewrite"}
+{"recordedAt":"2026-10-31T13:32:06.956Z","type":"stage_started","stageId":"v2-answer-retry","startHead":"2f5dc468fbaf5a44a5b70005118543995ddf8518"}
+{"recordedAt":"2026-10-31T13:36:10.668Z","type":"test_recorded","stageId":"v2-answer-retry","profile":"typecheck","exitCode":2}
+{"recordedAt":"2026-10-31T13:38:38.683Z","type":"test_recorded","stageId":"v2-answer-retry","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-10-31T13:40:22.068Z","type":"test_recorded","stageId":"v2-answer-retry","profile":"lint","exitCode":0}
+{"recordedAt":"2026-10-31T13:42:18.864Z","type":"test_recorded","stageId":"v2-answer-retry","profile":"unit","exitCode":0}
+{"recordedAt":"2026-10-31T13:45:01.149Z","type":"test_recorded","stageId":"v2-answer-retry","profile":"build","exitCode":0}

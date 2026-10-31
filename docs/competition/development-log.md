@@ -240,7 +240,15 @@
 - [实际工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md)
 - [原始 Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：1f25f2e、383ab62。
+- 已关联提交：1f25f2e、383ab62、2f5dc46。
+
+## v2-answer-retry · 答错后立即纠正且保留首次评分
+
+- 阶段：V2.0首轮改进；模块：新词测验交互。
+- [实际工作摘要](prompt-history/v2-answer-retry/work-summary.md)
+- [原始 Prompt](prompt-history/v2-answer-retry/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -688,3 +696,9 @@
 - 2026-10-30T00:52:24.390Z · test_recorded · judge-pdf-rewrite
 - 2026-10-30T00:55:04.499Z · git_commit · judge-pdf-rewrite · 1f25f2ee7ca9a26d51a3dd909c1070513d8fcfa7
 - 2026-10-30T00:59:28.309Z · git_commit · judge-pdf-rewrite · 383ab62c6685f388eef8744fd2fc92ecc0d3dd01
+- 2026-10-31T13:32:06.956Z · stage_started · v2-answer-retry
+- 2026-10-31T13:36:10.668Z · test_recorded · v2-answer-retry
+- 2026-10-31T13:38:38.683Z · test_recorded · v2-answer-retry
+- 2026-10-31T13:40:22.068Z · test_recorded · v2-answer-retry
+- 2026-10-31T13:42:18.864Z · test_recorded · v2-answer-retry
+- 2026-10-31T13:45:01.149Z · test_recorded · v2-answer-retry
