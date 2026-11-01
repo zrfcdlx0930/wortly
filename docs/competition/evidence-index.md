@@ -4,7 +4,7 @@
 
 当前阶段：V2.0首轮改进；当前归档任务：v2-answer-retry。
 
-索引覆盖的内容提交：77550c6efb17a3b6459c2e308ffb5a12a7046dba。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：b95662f43dc972be55eb1a82f5a85d3215bd95ae。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -370,6 +370,10 @@
 - [unit](test-results/2026-10-31T13-41-57-499Z-unit.json)：退出码 0，2026-10-31T13:41:57.499Z，21359ms；[原始输出](test-results/2026-10-31T13-41-57-499Z-unit.log)
 - [e2e](test-results/2026-10-31T13-42-28-163Z-e2e.json)：退出码 1，2026-10-31T13:42:28.163Z，153843ms；[原始输出](test-results/2026-10-31T13-42-28-163Z-e2e.log)
 - [build](test-results/2026-10-31T13-44-34-056Z-build.json)：退出码 0，2026-10-31T13:44:34.056Z，27084ms；[原始输出](test-results/2026-10-31T13-44-34-056Z-build.log)
+- [e2e](test-results/2026-10-31T13-47-29-984Z-e2e.json)：退出码 1，2026-10-31T13:47:29.984Z，129394ms；[原始输出](test-results/2026-10-31T13-47-29-984Z-e2e.log)
+- [e2e](test-results/2026-11-01T23-47-18-227Z-e2e.json)：退出码 0，2026-11-01T23:47:18.227Z，144775ms；[原始输出](test-results/2026-11-01T23-47-18-227Z-e2e.log)
+- [check](test-results/2026-11-01T23-50-53-329Z-check.json)：退出码 1，2026-11-01T23:50:53.329Z，464ms；[原始输出](test-results/2026-11-01T23-50-53-329Z-check.log)
+- [check](test-results/2026-11-01T23-51-03-750Z-check.json)：退出码 0，2026-11-01T23:51:03.750Z，70930ms；[原始输出](test-results/2026-11-01T23-51-03-750Z-check.log)
 
 ## 快速入口
 
