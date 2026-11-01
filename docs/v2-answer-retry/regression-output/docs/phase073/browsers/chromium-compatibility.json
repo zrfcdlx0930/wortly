@@ -1,0 +1,10 @@
+{
+  "browser": "chromium",
+  "version": "156.0.8078.4",
+  "checkedAt": "2026-11-01T23:47:45.877Z",
+  "rootAndSubpath": true,
+  "offline": true,
+  "installabilityErrors": [],
+  "actualHttpsHostVerified": false,
+  "nativeMenuInstallVerified": false
+}

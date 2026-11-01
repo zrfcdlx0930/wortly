@@ -1,0 +1,35 @@
+
+> wortly@1.0.0 check
+> npm run typecheck && npm run lint && npm run format:check && npm test
+
+
+> wortly@1.0.0 typecheck
+> tsc -b
+
+
+> wortly@1.0.0 lint
+> eslint . --max-warnings 0
+
+
+> wortly@1.0.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> wortly@1.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  29 passed (29)
+      Tests  192 passed (192)
+   Start at  07:51:52
+   Duration  21.88s (import 54%, environment 27%, tests 11%, setup 6%, transform 1%)
+
+Environment  jsdom was created 29 times · 74.82s total, 27% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+

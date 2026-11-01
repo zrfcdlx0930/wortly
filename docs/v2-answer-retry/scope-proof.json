@@ -1,0 +1,18 @@
+{
+  "capturedAt": "2026-11-01T23:53:54.530Z",
+  "baseline": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "protectedPaths": [
+    "src/domain",
+    "src/storage",
+    "src/content",
+    "public",
+    "submission",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts"
+  ],
+  "diff": "",
+  "branch": "codex/v2-answer-retry",
+  "deployed": false,
+  "pushed": false
+}

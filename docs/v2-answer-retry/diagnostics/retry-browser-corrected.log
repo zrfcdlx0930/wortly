@@ -1,0 +1,19 @@
+[WebServer] (node:15088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 4 workers
+
+(node:63228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:62892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:61208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:69136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [chromium] › e2e\learning.spec.ts:85:3 › real 1366px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (2.8s)
+  ok 2 [chromium] › e2e\learning.spec.ts:85:3 › demo 1366px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (4.5s)
+  ok 4 [chromium] › e2e\learning.spec.ts:85:3 › demo 320px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (4.5s)
+  ok 1 [chromium] › e2e\learning.spec.ts:85:3 › demo 390px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (4.8s)
+
+  4 passed (7.5s)

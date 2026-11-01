@@ -3,7 +3,8 @@
 在本分支工作目录执行：
 
 ```powershell
-npm run dev -- --port 4290 --strictPort
+npm run build
+npm run preview -- --port 4290 --strictPort
 ```
 
 打开http://127.0.0.1:4290/#/learn/demo，使用隔离演示验证，避免把验收操作写入自己的正式记录。

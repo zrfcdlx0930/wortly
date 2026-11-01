@@ -1,0 +1,87 @@
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+x·····
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/learning/LearningPage.test.tsx > 学习页面与存储解耦 > 首次答错后可立即纠正，继续后评分与首次学习记录保留原始结果
+Error: expect(element).not.toBeInTheDocument()
+
+expected document not to contain element, found <fieldset
+  class="answer-retry"
+  disabled=""
+>
+  <legend>
+    立即再选一次
+  </legend>
+  <p>
+    选择 Apfel 的中文释义
+  </p>
+  <div
+    class="learning-choices"
+  >
+    <button
+      aria-pressed="false"
+      class="button button-secondary "
+      type="button"
+    >
+      书
+    </button>
+    <button
+      aria-pressed="true"
+      class="button button-secondary "
+      type="button"
+    >
+      苹果
+    </button>
+    <button
+      aria-pressed="false"
+      class="button button-secondary "
+      type="button"
+    >
+      房子；住宅
+    </button>
+    <button
+      aria-pressed="false"
+      class="button button-secondary "
+      type="button"
+    >
+      水
+    </button>
+  </div>
+  <p
+    class="answer-retry-result correct"
+    role="status"
+  >
+    <svg
+      aria-hidden="true"
+      fill="currentColor"
+      height="22"
+      viewBox="0 0 256 256"
+      width="22"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"
+      />
+    </svg>
+    这次答对了。首次答错记录保留，可继续学习。
+  </p>
+</fieldset> instead
+ ❯ src/features/learning/LearningPage.test.tsx:95:11
+     93|     expect(
+     94|       screen.queryByRole('group', { name: '立即再选一次' }),
+     95|     ).not.toBeInTheDocument()
+       |           ^
+     96|     await user.click(
+     97|       await screen.findByRole('button', { name: 'der（阳性）', exact: true…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 5 passed (6)
+   Start at  21:36:12
+   Duration  8.23s (import 60%, tests 27%, environment 9%, transform 2%, setup 2%)
+

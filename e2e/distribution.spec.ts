@@ -126,7 +126,7 @@ test('朋友测试包：根目录与子路径直接访问、刷新、离线导�
       await context.setOffline(false)
       await page.goto(url + '#/learn')
       await expect(
-        page.getByRole('heading', { name: '还没有已发布词条' }),
+        page.getByRole('button', { name: '开始本组学习', exact: true }),
       ).toBeVisible()
       await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)
     }
@@ -271,6 +271,9 @@ test('首页先收到安装事件，切换设置后保留按钮；朋友入口�
   await expect(
     page.getByRole('status').filter({ hasText: '已取消安装' }),
   ).toBeVisible()
+  const theme = page.getByRole('combobox', { name: '主题', exact: true })
+  await expect(theme).toHaveValue('light')
+  await theme.selectOption('system')
   for (const width of [1366, 390, 320]) {
     await page.setViewportSize({ width, height: width > 400 ? 768 : 844 })
     await page.goto(origin + '/#/competition')

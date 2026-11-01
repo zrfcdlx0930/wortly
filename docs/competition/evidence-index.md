@@ -4,7 +4,7 @@
 
 当前阶段：V2.0首轮改进；当前归档任务：v2-answer-retry。
 
-索引覆盖的内容提交：2f5dc468fbaf5a44a5b70005118543995ddf8518。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：77550c6efb17a3b6459c2e308ffb5a12a7046dba。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -47,7 +47,7 @@
 - **整理真实证据并制作作品介绍技术PDF和源码包**： [Prompt](prompt-history/pre-guidance-20261031/original-prompt.txt) · [工作摘要](prompt-history/pre-guidance-20261031/work-summary.md) · [可见消息](prompt-history/pre-guidance-20261031/visible-messages-2026-10-29T01-08-51-885Z.md) · 待手动导出
 - **原版布局普鲁士蓝配色及公开发布审查**： [Prompt](prompt-history/public-release-prussian/original-prompt.txt) · [工作摘要](prompt-history/public-release-prussian/work-summary.md) · [可见消息](prompt-history/public-release-prussian/visible-messages-2026-10-30T00-22-52-916Z.md) · 待手动导出
 - **两份PDF整体改写与连续排版**： [Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt) · [工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md) · [可见消息](prompt-history/judge-pdf-rewrite/visible-messages-2026-10-30T00-47-01-991Z.md) · 待手动导出
-- **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · 可见消息待保存 · 待手动导出
+- **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · [可见消息](prompt-history/v2-answer-retry/visible-messages-2026-10-31T13-47-44-711Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

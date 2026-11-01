@@ -248,7 +248,7 @@
 - [实际工作摘要](prompt-history/v2-answer-retry/work-summary.md)
 - [原始 Prompt](prompt-history/v2-answer-retry/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：77550c6。
 
 ## 本地归档事件
 
@@ -702,3 +702,5 @@
 - 2026-10-31T13:40:22.068Z · test_recorded · v2-answer-retry
 - 2026-10-31T13:42:18.864Z · test_recorded · v2-answer-retry
 - 2026-10-31T13:45:01.149Z · test_recorded · v2-answer-retry
+- 2026-10-31T13:46:58.263Z · git_commit · v2-answer-retry · 77550c6efb17a3b6459c2e308ffb5a12a7046dba
+- 2026-10-31T13:47:44.722Z · visible_messages_captured · v2-answer-retry
