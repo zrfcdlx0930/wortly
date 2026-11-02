@@ -1,0 +1,34 @@
+
+> wortly@1.0.0 check
+> npm run typecheck && npm run lint && npm run format:check && npm test
+
+
+> wortly@1.0.0 typecheck
+> tsc -b
+
+
+> wortly@1.0.0 lint
+> eslint . --max-warnings 0
+
+
+> wortly@1.0.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> wortly@1.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  29 passed (29)
+      Tests  196 passed (196)
+   Start at  20:27:03
+   Duration  34.82s (import 62%, environment 21%, tests 11%, setup 6%, transform 1%)
+
+    Isolate  29 workers spawned · ~3.74s startup each (spawn + environment, per file)
+             at least ~3.49s faster with isolate: false — reuses workers across files instead of one per file
+

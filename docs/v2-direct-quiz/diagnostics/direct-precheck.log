@@ -1,0 +1,9 @@
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  2 passed (2)
+      Tests  21 passed (21)
+   Start at  09:24:23
+   Duration  13.78s (import 55%, tests 20%, environment 18%, setup 4%, transform 3%)
+

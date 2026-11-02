@@ -142,6 +142,7 @@ export default function LearningPage() {
               entry={word}
               usage={demo ? 'learning-demo' : 'learning'}
               flipped={session.back}
+              hideFrontAnswers={!session.hasRevealed}
               onFlip={() => {
                 void send({ type: 'flip' })
               }}
@@ -242,7 +243,7 @@ export default function LearningPage() {
           </h2>
           {active && session.phase === 'introduce' && (
             <>
-              <p>翻面后可以回到正面回想；核对过词卡，才进入基础测验。</p>
+              <p>翻面学习后开始基础测验，也可直接测试当前词汇。</p>
               <Button
                 disabled={busy || !session.hasRevealed}
                 onClick={() => {
@@ -251,6 +252,17 @@ export default function LearningPage() {
               >
                 开始基础测验
               </Button>
+              {!session.hasRevealed && (
+                <Button
+                  variant="quiet"
+                  disabled={busy}
+                  onClick={() => {
+                    void send({ type: 'quiz', direct: true })
+                  }}
+                >
+                  直接测试
+                </Button>
+              )}
             </>
           )}
           {active && session.phase === 'question' && (

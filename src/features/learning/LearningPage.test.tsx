@@ -53,6 +53,118 @@ async function firstQuestion() {
   return user
 }
 describe('学习页面与存储解耦', () => {
+  it('直接测试不泄露冠词或释义，双击只进入一次；错误纠正仍保留首次评分', async () => {
+    const repository = new IndexedLearningRepository('demo', new IDBFactory())
+    openPage(repository)
+    const user = userEvent.setup()
+    await user.click(
+      await screen.findByRole('button', { name: '开始本组学习' }),
+    )
+    const direct = await screen.findByRole('button', { name: '直接测试' })
+    await waitFor(() => expect(direct).toBeEnabled())
+    expect(screen.getByRole('button', { name: '开始基础测验' })).toBeDisabled()
+    expect(
+      screen.queryByRole('heading', { name: '苹果' }),
+    ).not.toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: '朗读德语：der Apfel' }),
+    ).not.toBeInTheDocument()
+    expect(
+      screen.getByRole('button', { name: '朗读德语：Apfel' }),
+    ).toBeVisible()
+    const execute = vi.spyOn(repository, 'execute')
+    act(() => {
+      direct.click()
+      direct.click()
+    })
+    await screen.findByRole('button', { name: '苹果' })
+    const beforeAnswer = await repository.readSnapshot()
+    expect(beforeAnswer.state.session!.hasRevealed).toBe(false)
+    expect(beforeAnswer.events.filter((e) => e.type === 'flip')).toHaveLength(0)
+    expect(execute.mock.calls.filter(([c]) => c.type === 'quiz')).toHaveLength(
+      1,
+    )
+    expect(beforeAnswer.state.memoryCards).toEqual({})
+    await user.click(screen.getByRole('button', { name: '书' }))
+    const group = within(
+      await screen.findByRole('group', { name: '立即再选一次' }),
+    )
+    const wrong = await repository.readSnapshot()
+    await user.click(group.getByRole('button', { name: '苹果' }))
+    expect(group.getByRole('status')).toHaveTextContent('这次答对了')
+    expect(await repository.readSnapshot()).toEqual(wrong)
+    expect(recordSummary(wrong)).toMatchObject({
+      attempts: 1,
+      correct: 0,
+      accuracy: 0,
+    })
+    repository.close()
+  })
+
+  it('未翻卡检测的题目与事件可备份恢复，旧的无direct标记记录也可继续', async () => {
+    const repository = new IndexedLearningRepository('demo', new IDBFactory())
+    openPage(repository)
+    const user = userEvent.setup()
+    await user.click(
+      await screen.findByRole('button', { name: '开始本组学习' }),
+    )
+    const button = await screen.findByRole('button', { name: '直接测试' })
+    await waitFor(() => expect(button).toBeEnabled())
+    await user.click(button)
+    await screen.findByRole('button', { name: '苹果' })
+    const before = await repository.readSnapshot()
+    const backup = await repository.exportBackup(
+      demoLearningFixtures,
+      testClock(),
+    )
+    const restored = new IndexedLearningRepository('demo', new IDBFactory())
+    const empty = await restored.load()
+    await restored.restoreBackup(backup, demoLearningFixtures, empty.revision)
+    expect((await restored.readSnapshot()).state.session).toEqual(
+      before.state.session,
+    )
+    const normal = new IndexedLearningRepository('demo', new IDBFactory())
+    for (const [i, intent] of [
+      { type: 'start', sessionId: 'normal-backup' },
+      { type: 'flip' },
+      { type: 'quiz' },
+    ].entries()) {
+      const state = await normal.load()
+      await normal.execute(
+        {
+          ...intent,
+          id: `normal-backup-${i}`,
+          scope: 'demo',
+          expectedRevision: state.revision,
+          at: testClock().toISOString(),
+          day: '2026-10-20',
+        } as LearningCommand,
+        demoLearningFixtures,
+      )
+    }
+    const oldBackup = await normal.exportBackup(
+      demoLearningFixtures,
+      testClock(),
+    )
+    const oldTarget = new IndexedLearningRepository('demo', new IDBFactory())
+    const oldEmpty = await oldTarget.load()
+    await oldTarget.restoreBackup(
+      oldBackup,
+      demoLearningFixtures,
+      oldEmpty.revision,
+    )
+    expect((await oldTarget.readSnapshot()).state.session).toEqual(
+      oldBackup.payload.state.session,
+    )
+    expect(
+      oldBackup.payload.events.find((e) => e.type === 'quiz')!.command,
+    ).not.toHaveProperty('direct')
+    repository.close()
+    restored.close()
+    oldTarget.close()
+    normal.close()
+  })
+
   it('首次答错后可立即纠正，继续后评分与首次学习记录保留原始结果', async () => {
     const repository = new IndexedLearningRepository('demo', new IDBFactory())
     openPage(repository)

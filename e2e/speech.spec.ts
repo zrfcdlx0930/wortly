@@ -206,7 +206,7 @@ for (const width of [1366, 320, 390]) {
         break
       await nextLearningStep(page)
     }
-    const button = page.getByRole('button', { name: '朗读德语：das Wasser' })
+    const button = page.getByRole('button', { name: '朗读德语：Wasser' })
     await expect(button).toBeVisible()
     const before = await snapshot(page)
     expect(before.preferences?.ttsEnabled ?? false).toBe(false)
@@ -216,9 +216,7 @@ for (const width of [1366, 320, 390]) {
     const calls = await page.evaluate(
       () => (window as unknown as { speechCalls: unknown[] }).speechCalls,
     )
-    expect(calls).toEqual([
-      { text: 'das Wasser', lang: 'de-DE', voice: 'de-DE' },
-    ])
+    expect(calls).toEqual([{ text: 'Wasser', lang: 'de-DE', voice: 'de-DE' }])
     expect(await snapshot(page)).toEqual(before)
     await expect(page.locator('.lexicon-word-card')).toHaveAttribute(
       'data-face',

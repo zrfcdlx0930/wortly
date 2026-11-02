@@ -1367,7 +1367,11 @@
       "reportRefs": [
         "docs/competition/test-results/2026-11-02T12-21-59-397Z-direct-e2e.json",
         "docs/competition/test-results/2026-11-02T12-22-34-863Z-friends-build.json",
-        "docs/competition/test-results/2026-11-02T12-22-53-667Z-build.json"
+        "docs/competition/test-results/2026-11-02T12-22-53-667Z-build.json",
+        "docs/competition/test-results/2026-11-02T12-23-32-214Z-e2e.json",
+        "docs/competition/test-results/2026-11-02T12-24-49-396Z-check.json",
+        "docs/v2-direct-quiz/verification.md",
+        "docs/v2-direct-quiz/scope-proof.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

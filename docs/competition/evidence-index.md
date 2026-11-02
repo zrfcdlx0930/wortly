@@ -4,7 +4,7 @@
 
 当前阶段：V2.0第二轮改进；当前归档任务：v2-direct-quiz。
 
-索引覆盖的内容提交：0d292681a471ed801f6d8ec9ed34ec6043a9bb1a。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：6d11480030640bf98e7e44d67d576eaa68fe5e69。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -378,6 +378,8 @@
 - [direct-e2e](test-results/2026-11-02T12-21-59-397Z-direct-e2e.json)：退出码 0，2026-11-02T12:21:59.397Z，15821ms；[原始输出](test-results/2026-11-02T12-21-59-397Z-direct-e2e.log)
 - [friends-build](test-results/2026-11-02T12-22-34-863Z-friends-build.json)：退出码 0，2026-11-02T12:22:34.863Z，18624ms；[原始输出](test-results/2026-11-02T12-22-34-863Z-friends-build.log)
 - [build](test-results/2026-11-02T12-22-53-667Z-build.json)：退出码 0，2026-11-02T12:22:53.667Z，20323ms；[原始输出](test-results/2026-11-02T12-22-53-667Z-build.log)
+- [e2e](test-results/2026-11-02T12-23-32-214Z-e2e.json)：退出码 0，2026-11-02T12:23:32.214Z，221455ms；[原始输出](test-results/2026-11-02T12-23-32-214Z-e2e.log)
+- [check](test-results/2026-11-02T12-24-49-396Z-check.json)：退出码 0，2026-11-02T12:24:49.396Z，168755ms；[原始输出](test-results/2026-11-02T12-24-49-396Z-check.log)
 
 ## 快速入口
 

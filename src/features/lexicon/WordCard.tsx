@@ -119,12 +119,14 @@ export function WordCard({
   flipped,
   onFlip,
   disabled = false,
+  hideFrontAnswers = false,
 }: {
   entry: LexiconEntry
   usage?: 'preview' | 'learning' | 'learning-demo'
   flipped?: boolean
   onFlip?: () => void
   disabled?: boolean
+  hideFrontAnswers?: boolean
 }) {
   const [localBack, setBack] = useState(false)
   const back = flipped ?? localBack
@@ -154,7 +156,7 @@ export function WordCard({
         </span>
       </div>
       <div className="word-identity">
-        {entry.partOfSpeech === 'noun' && (
+        {entry.partOfSpeech === 'noun' && (faceBack || !hideFrontAnswers) && (
           <span className="article">
             {entry.grammar.article.state === 'provided'
               ? german(entry.grammar.article.value)
@@ -166,6 +168,7 @@ export function WordCard({
           <SpeechButton
             text={
               entry.partOfSpeech === 'noun' &&
+              (faceBack || !hideFrontAnswers) &&
               entry.grammar.article.state === 'provided'
                 ? `${entry.grammar.article.value} ${entry.lemma}`
                 : entry.lemma
