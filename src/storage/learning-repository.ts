@@ -1,4 +1,6 @@
 import type { LexiconEntry } from '../domain/lexicon/schema'
+import { executeGenderTransaction, parseGender } from './gender-store'
+import type { GenderCommand } from '../domain/gender/model'
 import {
   createBackup,
   validateBackup,
@@ -34,6 +36,10 @@ export type LearningWriteResult = {
   state: LearningState
 }
 export interface LearningRepository {
+  executeGender?(
+    command: GenderCommand,
+    catalog: readonly LexiconEntry[],
+  ): ReturnType<typeof executeGenderTransaction>
   readSnapshot?(): Promise<LearningSnapshot>
   savePreferences?(
     preferences: Preferences,
@@ -47,6 +53,7 @@ export interface LearningRepository {
     backup: LearningBackup,
     catalog: readonly LexiconEntry[],
     expectedRevision: number,
+    expectedGenderRevision?: number,
   ): Promise<void>
   load(pool?: readonly LexiconEntry[]): Promise<LearningState>
   execute(
@@ -69,7 +76,7 @@ export class IndexedLearningRepository implements LearningRepository {
       )
     if (!this.database) {
       this.database = new Promise((resolve, reject) => {
-        const request = this.factory!.open(learningDatabaseNames[this.scope], 3)
+        const request = this.factory!.open(learningDatabaseNames[this.scope], 4)
         let rejected = false
         let migrationFailure: unknown
         request.onupgradeneeded = (event) => {
@@ -82,6 +89,8 @@ export class IndexedLearningRepository implements LearningRepository {
             db.createObjectStore('migration-backups')
           if (!db.objectStoreNames.contains('preferences'))
             db.createObjectStore('preferences')
+          if (!db.objectStoreNames.contains('gender'))
+            db.createObjectStore('gender')
           // v2状态无需改写；只新增设置存储。v1仍沿用原转换，不清空数据库。
           if (event.oldVersion === 0 || event.oldVersion >= 2) return
           const tx = request.transaction!
@@ -218,7 +227,12 @@ export class IndexedLearningRepository implements LearningRepository {
     const db = await this.open()
     return new Promise((resolve, reject) => {
       // 先读唯一事件，再读状态并计算，所有写入在同一个事务中原子提交。
-      const transaction = db.transaction(['state', 'events'], 'readwrite')
+      const transaction = db.transaction(
+        command.type === 'reset-demo'
+          ? ['state', 'events', 'gender']
+          : ['state', 'events'],
+        'readwrite',
+      )
       const states = transaction.objectStore('state')
       const events = transaction.objectStore('events')
       let result: LearningWriteResult | undefined
@@ -244,7 +258,10 @@ export class IndexedLearningRepository implements LearningRepository {
             }
             learningStateSchema.parse(next)
             states.put(next, 'root')
-            if (command.type === 'reset-demo') events.clear()
+            if (command.type === 'reset-demo') {
+              events.clear()
+              transaction.objectStore('gender').clear()
+            }
             const flow =
               command.type.startsWith('review-') ||
               command.type === 'start-review'
@@ -344,13 +361,18 @@ export class IndexedLearningRepository implements LearningRepository {
   async readSnapshot(): Promise<LearningSnapshot> {
     const db = await this.open()
     return new Promise((resolve, reject) => {
-      const tx = db.transaction(['state', 'events', 'preferences'], 'readonly')
+      const tx = db.transaction(
+        ['state', 'events', 'preferences', 'gender'],
+        'readonly',
+      )
       const state = tx.objectStore('state').get('root'),
         events = tx.objectStore('events').getAll(),
-        preferences = tx.objectStore('preferences').get('root')
+        preferences = tx.objectStore('preferences').get('root'),
+        gender = tx.objectStore('gender').get('root')
       tx.oncomplete = () => {
         try {
           resolve({
+            gender: parseGender(gender.result, this.scope),
             state: this.parseStored(state.result),
             events: events.result.map((event: unknown) =>
               storedEventSchema.parse(event),
@@ -410,16 +432,29 @@ export class IndexedLearningRepository implements LearningRepository {
     return createBackup(await this.readSnapshot(), catalog, at)
   }
 
+  async executeGender(
+    command: GenderCommand,
+    catalog: readonly LexiconEntry[],
+  ) {
+    return executeGenderTransaction(
+      await this.open(),
+      this.scope,
+      command,
+      catalog,
+    )
+  }
+
   async restoreBackup(
     input: LearningBackup,
     catalog: readonly LexiconEntry[],
     expectedRevision: number,
+    expectedGenderRevision = 0,
   ): Promise<void> {
     const { backup } = validateBackup(input, this.scope, catalog),
       db = await this.open()
     return new Promise((resolve, reject) => {
       const tx = db.transaction(
-        ['state', 'events', 'preferences', 'migration-backups'],
+        ['state', 'events', 'preferences', 'gender', 'migration-backups'],
         'readwrite',
       )
       const states = tx.objectStore('state'),
@@ -427,14 +462,19 @@ export class IndexedLearningRepository implements LearningRepository {
         preferences = tx.objectStore('preferences')
       const oldState = states.get('root'),
         oldEvents = events.getAll(),
-        oldPreferences = preferences.get('root')
+        oldPreferences = preferences.get('root'),
+        oldGender = tx.objectStore('gender').get('root')
       let ready = 0,
         failure: unknown
       const replace = () => {
-        if (++ready !== 3) return
+        if (++ready !== 4) return
         try {
           const previous = this.parseStored(oldState.result)
-          if (previous.revision !== expectedRevision)
+          const previousGender = parseGender(oldGender.result, this.scope)
+          if (
+            previous.revision !== expectedRevision ||
+            previousGender.revision !== expectedGenderRevision
+          )
             throw new Error(
               '预览后进度或设置已变化，请重新选择文件预览；没有覆盖。',
             )
@@ -446,6 +486,7 @@ export class IndexedLearningRepository implements LearningRepository {
               state: oldState.result ?? previous,
               events: oldEvents.result,
               preferences: oldPreferences.result ?? defaultPreferences(),
+              gender: previousGender,
             },
             `before-restore:${crypto.randomUUID()}`,
           )
@@ -456,6 +497,10 @@ export class IndexedLearningRepository implements LearningRepository {
           events.clear()
           for (const event of backup.payload.events) events.add(event)
           preferences.put(backup.payload.preferences, 'root')
+          const restoredGender = structuredClone(backup.payload.gender)
+          restoredGender.revision =
+            Math.max(previousGender.revision, restoredGender.revision) + 1
+          tx.objectStore('gender').put(restoredGender, 'root')
         } catch (error) {
           failure = error
           tx.abort()
@@ -464,6 +509,7 @@ export class IndexedLearningRepository implements LearningRepository {
       oldState.onsuccess = replace
       oldEvents.onsuccess = replace
       oldPreferences.onsuccess = replace
+      oldGender.onsuccess = replace
       tx.oncomplete = () => resolve()
       tx.onabort = () =>
         reject(

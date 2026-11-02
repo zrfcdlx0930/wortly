@@ -106,6 +106,7 @@ describe('备份完整覆盖与事务保护', () => {
     const restored = await repo.readSnapshot()
     expect(restored).toEqual({
       ...original,
+      gender: { ...original.gender!, revision: original.gender!.revision + 1 },
       state: { ...original.state, revision: before.revision + 1 },
     })
     expect(restored.state.reviewSession?.phase).toBe('rated')
@@ -214,7 +215,7 @@ describe('备份完整覆盖与事务保护', () => {
     ).toThrow('JSON')
     repo.close()
   })
-  it('v2升级到v3保留root和events；未来版本只拒绝、不删库', async () => {
+  it('v2升级到v4保留root和events；未来版本只拒绝、不删库', async () => {
     const factory = new IDBFactory()
     await new Promise<void>((resolve, reject) => {
       const r = factory.open(learningDatabaseNames.real, 2)
@@ -252,7 +253,7 @@ describe('备份完整覆盖与事务保护', () => {
     )
     repo.close()
     await new Promise<void>((resolve) => {
-      const r = factory.open(learningDatabaseNames.real, 4)
+      const r = factory.open(learningDatabaseNames.real, 5)
       r.onsuccess = () => {
         r.result.close()
         resolve()

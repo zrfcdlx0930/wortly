@@ -4,7 +4,7 @@
 
 当前阶段：V2.0第三阶段；当前归档任务：v2-gender-training。
 
-索引覆盖的内容提交：fff2f7c0042dc5c1527e65d3b8a21962d792caeb。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：765761627eaf62d626d44c275a1339db670c05ac。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -382,6 +382,12 @@
 - [e2e](test-results/2026-11-02T12-23-32-214Z-e2e.json)：退出码 0，2026-11-02T12:23:32.214Z，221455ms；[原始输出](test-results/2026-11-02T12-23-32-214Z-e2e.log)
 - [check](test-results/2026-11-02T12-24-49-396Z-check.json)：退出码 0，2026-11-02T12:24:49.396Z，168755ms；[原始输出](test-results/2026-11-02T12-24-49-396Z-check.log)
 - [build-final](test-results/2026-11-02T12-30-03-085Z-build-final.json)：退出码 0，2026-11-02T12:30:03.085Z，18318ms；[原始输出](test-results/2026-11-02T12-30-03-085Z-build-final.log)
+- [gender-unit-first](test-results/2026-11-02T13-01-34-530Z-gender-unit-first.json)：退出码 1，2026-11-02T13:01:34.530Z，2074ms；[原始输出](test-results/2026-11-02T13-01-34-530Z-gender-unit-first.log)
+- [model-unit](test-results/2026-11-02T13-02-13-900Z-model-unit.json)：退出码 0，2026-11-02T13:02:13.900Z，2223ms；[原始输出](test-results/2026-11-02T13-02-13-900Z-model-unit.log)
+- [typecheck-first](test-results/2026-11-02T13-02-37-930Z-typecheck-first.json)：退出码 2，2026-11-02T13:02:37.930Z，6175ms；[原始输出](test-results/2026-11-02T13-02-37-930Z-typecheck-first.log)
+- [typecheck-fixed](test-results/2026-11-02T13-02-53-254Z-typecheck-fixed.json)：退出码 0，2026-11-02T13:02:53.254Z，6750ms；[原始输出](test-results/2026-11-02T13-02-53-254Z-typecheck-fixed.log)
+- [lint-first](test-results/2026-11-02T13-04-49-149Z-lint-first.json)：退出码 1，2026-11-02T13:04:49.149Z，4507ms；[原始输出](test-results/2026-11-02T13-04-49-149Z-lint-first.log)
+- [storage-unit](test-results/2026-11-02T13-06-06-872Z-storage-unit.json)：退出码 0，2026-11-02T13:06:06.872Z，2619ms；[原始输出](test-results/2026-11-02T13-06-06-872Z-storage-unit.log)
 
 ## 快速入口
 

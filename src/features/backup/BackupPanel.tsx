@@ -15,7 +15,8 @@ function readFile(file: File): Promise<string> {
   })
 }
 export function BackupPanel() {
-  const { scope, data, pool, busy, ready, now, runStorage } = useLearning()
+  const { scope, data, pool, busy, ready, now, runStorage, snapshot } =
+    useLearning()
   const catalog =
     scope === 'demo'
       ? pool
@@ -27,6 +28,7 @@ export function BackupPanel() {
   const [proposal, setProposal] = useState<{
     backup: LearningBackup
     revision: number
+    genderRevision: number
     warnings: string[]
   } | null>(null)
   const [confirmed, setConfirmed] = useState(false),
@@ -77,7 +79,11 @@ export function BackupPanel() {
       if (file.size > maxBackupBytes)
         throw new Error('备份超过20MB，请保留原文件后联系开发者。')
       const parsed = parseBackup(await readFile(file), scope, catalog)
-      setProposal({ ...parsed, revision: data.revision })
+      setProposal({
+        ...parsed,
+        revision: data.revision,
+        genderRevision: snapshot?.gender?.revision ?? 0,
+      })
     } catch (cause) {
       setError(
         cause instanceof Error ? cause.message : '备份读取失败，原数据未改动。',
@@ -98,6 +104,7 @@ export function BackupPanel() {
           proposal.backup,
           catalog,
           proposal.revision,
+          proposal.genderRevision,
         )
       })
       setProposal(null)
@@ -150,7 +157,7 @@ export function BackupPanel() {
           <h3>恢复预览 · {scope === 'real' ? '正式模式' : '隔离演示'}</h3>
           <p>
             备份时间：{new Date(proposal.backup.exportedAt).toLocaleString()}
-            ；格式版本1。
+            ；格式版本{proposal.backup.formatVersion}。
           </p>
           <p>
             首次完成
@@ -160,9 +167,10 @@ export function BackupPanel() {
             }
             词；FSRS评分{state.reviewLogs.length}次；事件
             {proposal.backup.payload.events.length}条；每日目标{state.goal}词。
+            词性专项答题{proposal.backup.payload.gender.events.length}次。
           </p>
           <p>
-            未完成会话和完整FSRS到期时间、薄弱点、设置将一起恢复。当前模式原记录会被完整覆盖，不合并；覆盖前的本机快照在同一事务保留。
+            未完成会话和完整FSRS到期时间、薄弱点、词性训练、设置将一起恢复。当前模式原记录会被完整覆盖，不合并；覆盖前的本机快照在同一事务保留。
           </p>
           {proposal.warnings.map((warning) => (
             <p key={warning}>{warning}</p>

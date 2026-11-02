@@ -1,4 +1,10 @@
 import { z } from 'zod'
+import {
+  emptyGenderState,
+  genderPool,
+  genderStateSchema,
+} from '../gender/model'
+import type { GenderState } from '../gender/model'
 import { dayAtOffset } from '../review/queries'
 import {
   learningStateSchema,
@@ -66,8 +72,9 @@ export interface LearningSnapshot {
   state: LearningState
   events: StoredEvent[]
   preferences: Preferences
+  gender?: GenderState
 }
-export const backupSchema = z
+const backupBase = z
   .object({
     application: z.literal('Wortly'),
     formatVersion: z.literal(1),
@@ -93,6 +100,21 @@ export const backupSchema = z
       .strict(),
   })
   .strict()
+const currentBackupSchema = backupBase.extend({
+  formatVersion: z.literal(2),
+  storageVersion: z.literal(4),
+  payload: backupBase.shape.payload.extend({ gender: genderStateSchema }),
+})
+// 旧文件只在入口转换一次；保留原ID、时间和学习数据，词性记录安全初始化为空。
+export const backupSchema = z.union([
+  currentBackupSchema,
+  backupBase.transform((legacy) => ({
+    ...legacy,
+    formatVersion: 2 as const,
+    storageVersion: 4 as const,
+    payload: { ...legacy.payload, gender: emptyGenderState(legacy.scope) },
+  })),
+])
 export type LearningBackup = z.infer<typeof backupSchema>
 export const maxBackupBytes = 20 * 1024 * 1024
 export function activeEvents(events: readonly StoredEvent[]): StoredEvent[] {
@@ -138,6 +160,10 @@ function references(snapshot: LearningSnapshot): Set<string> {
       add([s.reinforcementSession.feedback.wordId])
   }
   add(s.reviewLogs.map((log) => log.wordId))
+  if (snapshot.gender) {
+    add(snapshot.gender.events.map((event) => event.wordId))
+    if (snapshot.gender.session) add(snapshot.gender.session.wordIds)
+  }
   for (const event of snapshot.events) {
     if (event.wordId) add([event.wordId])
     if (event.feedback?.wordId) add([event.feedback.wordId])
@@ -169,14 +195,44 @@ export function validateBackup(
     s = b.payload.state,
     problems: string[] = [],
     warnings: string[] = []
-  if (b.scope !== scope || s.scope !== scope)
-    problems.push('正式与演示模式不匹配，拒绝跨模式恢复')
-  if (scope === 'real' && s.demoOffsetMs !== 0)
-    problems.push('正式数据不能含演示时钟')
   const manifest = new Map(
       b.catalog.map((word) => [word.id, word.contentVersion]),
     ),
     ids = references(b.payload)
+  if ((input as { formatVersion?: number }).formatVersion === 1)
+    warnings.push('旧版备份已兼容转换，词性训练记录恢复为空。')
+  const gender = b.payload.gender
+  if (gender.scope !== scope) problems.push('词性训练模式不匹配')
+  const nouns = genderPool(catalog, scope)
+  for (const event of gender.events) {
+    const word = catalog.find((word) => word.id === event.wordId)
+    if (manifest.get(event.wordId) !== event.contentVersion)
+      problems.push('词性事件内容版本不匹配')
+    if (
+      purpose === 'restore' &&
+      (!word ||
+        word.partOfSpeech !== 'noun' ||
+        word.grammar.article.state !== 'provided' ||
+        word.grammar.article.value !== event.article)
+    )
+      problems.push('词性事件答案与词库不匹配')
+  }
+  if (gender.session) {
+    for (const id of gender.session.wordIds) {
+      if (manifest.get(id) !== gender.session.versions[id])
+        problems.push('词性会话版本不匹配')
+      if (
+        purpose === 'restore' &&
+        gender.session.phase !== 'complete' &&
+        !nouns.some((word) => word.id === id)
+      )
+        problems.push('未完成词性训练没有可用的名词内容')
+    }
+  }
+  if (b.scope !== scope || s.scope !== scope)
+    problems.push('正式与演示模式不匹配，拒绝跨模式恢复')
+  if (scope === 'real' && s.demoOffsetMs !== 0)
+    problems.push('正式数据不能含演示时钟')
   if (manifest.size !== b.catalog.length || manifest.size !== ids.size)
     problems.push('词条清单重复或与引用不完整对应')
   const allowed = (id: string) =>
@@ -431,19 +487,25 @@ export function createBackup(
       snapshot.state.session?.versions[id] ??
       snapshot.state.reviewSession?.versions[id] ??
       snapshot.state.reinforcementSession?.versions[id] ??
+      snapshot.gender?.session?.versions[id] ??
+      snapshot.gender?.events.find((event) => event.wordId === id)
+        ?.contentVersion ??
       catalog.find((entry) => entry.id === id)?.contentVersion ??
       'unknown',
   }))
   const backup = {
     application: 'Wortly',
-    formatVersion: 1,
-    storageVersion: 3,
+    formatVersion: 2,
+    storageVersion: 4,
     fsrsVersion: '5.4.2',
     id,
     exportedAt: at.toISOString(),
     scope: snapshot.state.scope,
     catalog: manifest,
-    payload: structuredClone(snapshot),
+    payload: structuredClone({
+      ...snapshot,
+      gender: snapshot.gender ?? emptyGenderState(snapshot.state.scope),
+    }),
   }
   const validated = validateBackup(
     backup,

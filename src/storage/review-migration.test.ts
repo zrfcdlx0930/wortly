@@ -158,7 +158,7 @@ describe('v1到v2真实IndexedDB事务迁移', () => {
     )
     expect(await repo.load(pool)).toEqual(migrated)
     const raw = await inspect(factory)
-    expect(raw.version).toBe(3)
+    expect(raw.version).toBe(4)
     expect(raw.events).toEqual([event])
     expect(raw.backups).toHaveLength(1)
     expect(raw.backups[0]).toMatchObject({
