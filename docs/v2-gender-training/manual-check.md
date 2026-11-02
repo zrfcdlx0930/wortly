@@ -32,7 +32,7 @@ gender独立对象存储保存版本1状态、会话、唯一首次答题事件�
 
 ## 本地启动与验收
 
-Windows项目工作目录执行npm run build，然后npm run preview -- --port 4290 --strictPort，打开http://127.0.0.1:4290/#/gender/demo。正式入口/#/gender。若4290预览已运行，直接访问即可；出现更新提示时完成当前保存后更新。
+Windows项目工作目录执行npm run build，然后npm run preview -- --port 4291 --strictPort，打开http://127.0.0.1:4291/#/gender/demo。正式入口/#/gender。本轮预览使用4291，与此前4290来源的数据分开，原数据不清除；在原来源更新时按v4迁移。若4291预览已运行，直接访问即可。
 
 1. 正式首页找到新次级入口，先做普通训练。确认只显示名词原形和中文，选择之前没有正确冠词提示。
 2. Apfel故意选das，检查显示正确der、记录首次das；反复点击不追加记录。刷新、返回首页重进，反馈保留。

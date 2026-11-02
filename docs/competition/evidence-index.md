@@ -4,11 +4,11 @@
 
 当前阶段：V2.0第三阶段；当前归档任务：v2-gender-training。
 
-索引覆盖的内容提交：3c34b110a5b9dd6a7369123557449ca13fa53564。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：431f7691d866c17b127d759b0c5ff04acc5b72bd。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
-- 核心功能迭代候选：8/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 核心功能迭代候选：9/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
 - 已确认完整原始 Prompt 链：0/至少 3 次。
 - Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
 - README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
@@ -398,6 +398,10 @@
 - [build](test-results/2026-11-02T13-12-56-596Z-build.json)：退出码 0，2026-11-02T13:12:56.596Z，9536ms；[原始输出](test-results/2026-11-02T13-12-56-596Z-build.log)
 - [friends-build](test-results/2026-11-02T13-13-41-885Z-friends-build.json)：退出码 0，2026-11-02T13:13:41.885Z，14101ms；[原始输出](test-results/2026-11-02T13-13-41-885Z-friends-build.log)
 - [gender-e2e](test-results/2026-11-02T13-13-41-927Z-gender-e2e.json)：退出码 0，2026-11-02T13:13:41.927Z，7747ms；[原始输出](test-results/2026-11-02T13-13-41-927Z-gender-e2e.log)
+- [build](test-results/2026-11-02T13-14-52-015Z-build.json)：退出码 0，2026-11-02T13:14:52.015Z，9474ms；[原始输出](test-results/2026-11-02T13-14-52-015Z-build.log)
+- [check-final](test-results/2026-11-02T13-16-53-297Z-check-final.json)：退出码 0，2026-11-02T13:16:53.297Z，47153ms；[原始输出](test-results/2026-11-02T13-16-53-297Z-check-final.log)
+- [friends-build-final](test-results/2026-11-02T13-17-30-152Z-friends-build-final.json)：退出码 0，2026-11-02T13:17:30.152Z，17428ms；[原始输出](test-results/2026-11-02T13-17-30-152Z-friends-build-final.log)
+- [e2e-full](test-results/2026-11-02T13-17-47-681Z-e2e-full.json)：退出码 0，2026-11-02T13:17:47.681Z，128276ms；[原始输出](test-results/2026-11-02T13-17-47-681Z-e2e-full.log)
 
 ## 快速入口
 
