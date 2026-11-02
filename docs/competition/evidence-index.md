@@ -4,7 +4,7 @@
 
 当前阶段：V2.0第三阶段；当前归档任务：v2-gender-training。
 
-索引覆盖的内容提交：765761627eaf62d626d44c275a1339db670c05ac。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：3c34b110a5b9dd6a7369123557449ca13fa53564。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -49,7 +49,7 @@
 - **两份PDF整体改写与连续排版**： [Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt) · [工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md) · [可见消息](prompt-history/judge-pdf-rewrite/visible-messages-2026-10-30T00-47-01-991Z.md) · 待手动导出
 - **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · [可见消息](prompt-history/v2-answer-retry/visible-messages-2026-10-31T13-47-44-711Z.md) · 待手动导出
 - **可选直接测试并复用原评分**： [Prompt](prompt-history/v2-direct-quiz/original-prompt.txt) · [工作摘要](prompt-history/v2-direct-quiz/work-summary.md) · [可见消息](prompt-history/v2-direct-quiz/visible-messages-2026-11-02T12-22-55-173Z.md) · 待手动导出
-- **德语名词词性专项训练**： [Prompt](prompt-history/v2-gender-training/original-prompt.txt) · [工作摘要](prompt-history/v2-gender-training/work-summary.md) · 可见消息待保存 · 待手动导出
+- **德语名词词性专项训练**： [Prompt](prompt-history/v2-gender-training/original-prompt.txt) · [工作摘要](prompt-history/v2-gender-training/work-summary.md) · [可见消息](prompt-history/v2-gender-training/visible-messages-2026-11-02T13-13-52-698Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -388,6 +388,16 @@
 - [typecheck-fixed](test-results/2026-11-02T13-02-53-254Z-typecheck-fixed.json)：退出码 0，2026-11-02T13:02:53.254Z，6750ms；[原始输出](test-results/2026-11-02T13-02-53-254Z-typecheck-fixed.log)
 - [lint-first](test-results/2026-11-02T13-04-49-149Z-lint-first.json)：退出码 1，2026-11-02T13:04:49.149Z，4507ms；[原始输出](test-results/2026-11-02T13-04-49-149Z-lint-first.log)
 - [storage-unit](test-results/2026-11-02T13-06-06-872Z-storage-unit.json)：退出码 0，2026-11-02T13:06:06.872Z，2619ms；[原始输出](test-results/2026-11-02T13-06-06-872Z-storage-unit.log)
+- [gender-components](test-results/2026-11-02T13-07-43-272Z-gender-components.json)：退出码 0，2026-11-02T13:07:43.272Z，7145ms；[原始输出](test-results/2026-11-02T13-07-43-272Z-gender-components.log)
+- [check](test-results/2026-11-02T13-07-50-518Z-check.json)：退出码 0，2026-11-02T13:07:50.518Z，45744ms；[原始输出](test-results/2026-11-02T13-07-50-518Z-check.log)
+- [build](test-results/2026-11-02T13-09-18-373Z-build.json)：退出码 0，2026-11-02T13:09:18.373Z，9512ms；[原始输出](test-results/2026-11-02T13-09-18-373Z-build.log)
+- [gender-e2e](test-results/2026-11-02T13-10-12-750Z-gender-e2e.json)：退出码 1，2026-11-02T13:10:12.750Z，2471ms；[原始输出](test-results/2026-11-02T13-10-12-750Z-gender-e2e.log)
+- [gender-e2e](test-results/2026-11-02T13-10-29-983Z-gender-e2e.json)：退出码 1，2026-11-02T13:10:29.983Z，11863ms；[原始输出](test-results/2026-11-02T13-10-29-983Z-gender-e2e.log)
+- [check](test-results/2026-11-02T13-10-41-962Z-check.json)：退出码 0，2026-11-02T13:10:41.962Z，47462ms；[原始输出](test-results/2026-11-02T13-10-41-962Z-check.log)
+- [concurrency-unit](test-results/2026-11-02T13-12-50-281Z-concurrency-unit.json)：退出码 0，2026-11-02T13:12:50.281Z，6219ms；[原始输出](test-results/2026-11-02T13-12-50-281Z-concurrency-unit.log)
+- [build](test-results/2026-11-02T13-12-56-596Z-build.json)：退出码 0，2026-11-02T13:12:56.596Z，9536ms；[原始输出](test-results/2026-11-02T13-12-56-596Z-build.log)
+- [friends-build](test-results/2026-11-02T13-13-41-885Z-friends-build.json)：退出码 0，2026-11-02T13:13:41.885Z，14101ms；[原始输出](test-results/2026-11-02T13-13-41-885Z-friends-build.log)
+- [gender-e2e](test-results/2026-11-02T13-13-41-927Z-gender-e2e.json)：退出码 0，2026-11-02T13:13:41.927Z，7747ms；[原始输出](test-results/2026-11-02T13-13-41-927Z-gender-e2e.log)
 
 ## 快速入口
 

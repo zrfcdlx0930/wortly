@@ -1,0 +1,25 @@
+{
+  "capturedAt": "2026-11-02T13:19:46.848Z",
+  "baseline": "fff2f7c",
+  "branch": "codex/v2-gender-training",
+  "master": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "phase1": "0d292681a471ed801f6d8ec9ed34ec6043a9bb1a",
+  "phase2": "fff2f7c0042dc5c1527e65d3b8a21962d792caeb",
+  "protectedPaths": [
+    "src/content",
+    "src/domain/learning",
+    "src/domain/review",
+    "src/domain/lexicon",
+    "src/features/lexicon",
+    "src/features/learning/LearningPage.tsx",
+    "src/features/learning/AnswerRetry.tsx",
+    "public",
+    "submission",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts"
+  ],
+  "diff": "",
+  "pushed": false,
+  "deployed": false
+}

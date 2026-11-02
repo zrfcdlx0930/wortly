@@ -1,6 +1,7 @@
 import type { LexiconEntry } from '../domain/lexicon/schema'
 import { executeGenderTransaction, parseGender } from './gender-store'
 import type { GenderCommand } from '../domain/gender/model'
+import { emptyGenderState } from '../domain/gender/model'
 import {
   createBackup,
   validateBackup,
@@ -235,6 +236,10 @@ export class IndexedLearningRepository implements LearningRepository {
       )
       const states = transaction.objectStore('state')
       const events = transaction.objectStore('events')
+      const resetGender =
+        command.type === 'reset-demo'
+          ? transaction.objectStore('gender').get('root')
+          : null
       let result: LearningWriteResult | undefined
       let failure: unknown
       const eventRequest = events.get(command.id)
@@ -260,7 +265,14 @@ export class IndexedLearningRepository implements LearningRepository {
             states.put(next, 'root')
             if (command.type === 'reset-demo') {
               events.clear()
-              transaction.objectStore('gender').clear()
+              transaction.objectStore('gender').put(
+                {
+                  ...emptyGenderState(this.scope),
+                  revision:
+                    parseGender(resetGender!.result, this.scope).revision + 1,
+                },
+                'root',
+              )
             }
             const flow =
               command.type.startsWith('review-') ||

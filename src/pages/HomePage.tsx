@@ -97,6 +97,7 @@ export function HomePage() {
           </span>
           <div className="home-learning-links">
             {reviews.due > 0 && <Link to="/learn">跳过积压，继续新词</Link>}
+            <Link to="/gender">Der / Die / Das 词性训练</Link>
           </div>
         </section>
         <div className="home-side">

@@ -1,0 +1,983 @@
+{
+  "note": "本轮测试产生的旧阶段输出另存并按HEAD恢复旧文件，保留历史证据，不覆盖旧阶段截图。",
+  "files": [
+    {
+      "file": "docs/phase02/screenshots/1366x768-adjective.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-adjective.png",
+      "sha256": "6553e4f4d8a4f1f4f4ef246205cc439029adfd42d15fb4f89adc1eafa07c4fdb"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-food.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-food.png",
+      "sha256": "785fdfa3ad7f7278042685121a9fb743e21a9760e12da558096b1fbd137c9c20"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-library.png",
+      "sha256": "c97745ae22cdb6352cb66f9432837b49ac230c5575dbf148bc6c85be5acef24a"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-noun-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-noun-back.png",
+      "sha256": "d59f8a01cf19a403065e6ad05d4df909f254c538ce299eea0b30139f031f84df"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-noun-front.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-noun-front.png",
+      "sha256": "ba7069d2cd0c110c8b9cc9e043fab925a9d088d4550585cb7829fcd3f370baf6"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-pending-details.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-pending-details.png",
+      "sha256": "ec508d0e16a95c0d2c0256cc3421662729139fee87bbd5a1052255b70723fdf4"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-pending-field.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-pending-field.png",
+      "sha256": "6a6ff4fb7e5e80603d3459056eb8bbd194da461de22192bcc313aea8c8edc0fb"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-preposition.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-preposition.png",
+      "sha256": "d78e50dd284fd614df062306aaf125143c01e9642f16d67412315f159c664a08"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "sha256": "d0bbcbd395293ec77e71a80879f18ad25837825aa428fb938918454c307f199a"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-verb.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-verb.png",
+      "sha256": "d0bbcbd395293ec77e71a80879f18ad25837825aa428fb938918454c307f199a"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-adjective.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-adjective.png",
+      "sha256": "31794f96b73da195f54bb2d218df0c775d0d8d0a4d73757cc9f8bc788596b3d5"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-food.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-food.png",
+      "sha256": "5cea28b481f9d5b1ab3bdb4950544db1953f4ea848084971c5318d11c392026e"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-library.png",
+      "sha256": "22a8c2e6737fa056368a7be8264a903add8d49667e20a5c578bb4a35354a95df"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-noun-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-noun-back.png",
+      "sha256": "eeec9638c11040355a9449796903f6deb4d6ee86870db3c14c617e3ee924c0ca"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-noun-front.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-noun-front.png",
+      "sha256": "515a1934886495ab85cecfd555d6dd4bf9d7d1930b38606609ddf5da85e277ad"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-pending-details.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-pending-details.png",
+      "sha256": "6c42b69bc832ca80b620a1778e6a4018c8697545e5c696f9e1e587dbfbf26d9a"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-pending-field.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-pending-field.png",
+      "sha256": "f49d3dec92a4c40f15ea4b34f717b0755132f885000a3df53f54311cab97bb80"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-preposition.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-preposition.png",
+      "sha256": "e74c1acb862ceec21a3c1aaf0fb9e226c2a2c2c983bae50ff81abf2f6b37d5b7"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-verb.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-verb.png",
+      "sha256": "70681fc90272eef54727a961a1f9cdaa2964d79e7272f99e878422664b5e9649"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-adjective.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-adjective.png",
+      "sha256": "3ab520067eecfa8e98cb34981f65a04d426347abe783e67876b56137d40bc547"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-food.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-food.png",
+      "sha256": "6d163f7c26f112502b6e74a4f09aa53b96c53b08df23011dd1800e3bdbd5c264"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-library.png",
+      "sha256": "b51c865516714c17b37bf1c0a167b67258f0ccf4c9b54325d065f91f25aa971f"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-noun-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-noun-back.png",
+      "sha256": "f9b79de8c735a66be7c33679aaf48bd204e8ced884edfcfc3ee1dc3fe2df2c1d"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-noun-front.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-noun-front.png",
+      "sha256": "35122ac371d47997a229fe2a85275586ae6db7c941e5c89a848660947a8595e1"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-pending-details.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-pending-details.png",
+      "sha256": "7d997d5f9bd18062085ca14e6a249e2eb20bbe57af01469f92fada652809e009"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-pending-field.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-pending-field.png",
+      "sha256": "a366363031287667ab300fc94a5a439a952a6b2aa5bd20a3cc31edecb89fecdc"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-preposition.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-preposition.png",
+      "sha256": "fb5ffbf5c4193282c9dd620c5a4e12daa23ef77d26b5b6b693401752173771d4"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-verb.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-verb.png",
+      "sha256": "b718878940fed4b9c10d450c6e1b25790854b377ccac6434803421697ce622f7"
+    },
+    {
+      "file": "docs/phase02/screenshots/offline-verb.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/offline-verb.png",
+      "sha256": "f55fd2901e9f5d8932731d2b71d06486de3e029f092422321b53bd104dbcfcf5"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-card-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/1366x768-card-back.png",
+      "sha256": "ea3a5d6dfa98a2eed4e9143ab7479a11f4d340d2757fafa8a4c58cea2b13e7e8"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/1366x768-complete.png",
+      "sha256": "b50d6eec15003e1541d299bb68b2ae47c2690b72944ee5869a19e72841697f90"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-intro.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/1366x768-intro.png",
+      "sha256": "b1e9405f223eb851a0ba228fd4f453bf6c3d2d535954914201f762ca564801d3"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/1366x768-question.png",
+      "sha256": "0862c6aa307e5825300fe6e701459cca17832176b68098f52d10571f8e255dd4"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "sha256": "56e89f706eb12483cb3acd933d093a6d6ec4e2e2cb21f295dd7f64039f79c4b2"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-card-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/320x844-card-back.png",
+      "sha256": "98684c2a4bdd8177bfd73ea9b622df66e175978c1ee085e39578f899f779eaf2"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/320x844-complete.png",
+      "sha256": "f64d57581ac92533e3c8dcd9345073399a79e69f1de7eb78f4d388957a0152d4"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-intro.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/320x844-intro.png",
+      "sha256": "35c325fc6714cd47b89cf1408200a93c42858e95c52722ff9ef83252dfeb41f7"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/320x844-question.png",
+      "sha256": "45bf722717b7acc494aa69c24da7452b02b11c452f772cfce4062647952e625e"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "sha256": "feea1916d3490a6a60d1616227c2a6d0eff8ea7a59a41d32b9b1d488462a941d"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-card-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/390x844-card-back.png",
+      "sha256": "de8d616811899fa1073a35aeca1a9470f3a37f7ac35f805c932068e2cac2fc59"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/390x844-complete.png",
+      "sha256": "2752950aa0adc41a30b985095d20198b3ea7463729415dc7cd0e3907b254c351"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-intro.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/390x844-intro.png",
+      "sha256": "c120cd15a7dc876a5e359190613861af6079d190e9030defb8a3185a806c03d5"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/390x844-question.png",
+      "sha256": "5e1028893e8c689f04d23ebee40d278433510c4559e661e577c2430f5423f0d2"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "sha256": "3aa12aaec8c526ae153e56c6706c790085e2215acbf4d8d4452354d0a8dc742d"
+    },
+    {
+      "file": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase03/screenshots/offline-browser-reopened.png",
+      "sha256": "355ba96e52f22cbb8ce960045c90aeeb4ceffff8e588c5768b0266ce3fbbc085"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-graded.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-graded.png",
+      "sha256": "31a08f7eaa9d732fce633151503751a7bdd634179896a2b2a23b1fa3e8d3ae84"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-plan.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-plan.png",
+      "sha256": "b954f9670af2b9a19d932304de9f68d66211f7258ebd915bc4b92f82f971ddb4"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-rating.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-rating.png",
+      "sha256": "8a6c3a82c785978424ee43149122e5daab2ca0fb44e869c0dbe16c04d73893e6"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-recall.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-recall.png",
+      "sha256": "297b07c7cb205cc1a1a1090bc8b960641ab90405ab389583f1cb56ffe9660c8c"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-review-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-review-complete.png",
+      "sha256": "6d2d7026838ab7a8966a501c4477a51aaac70d6e1f7c2116d3a2bed04c3e3900"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-weak-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-weak-complete.png",
+      "sha256": "44cebf424e5b1e4527cb98d38b2e4ef62c46661eda94838bb1dd53c688a6831d"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "sha256": "e5c65252dea8bec5f1e2f82427b69c0c656980b4de0979acddd8502f1daa0a04"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-weak-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1280x720-weak-question.png",
+      "sha256": "2edc7fcabbf0efbfcdc07a5612d0b519a5e5bc65bb9f18bb6e6a1caa75a1520f"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-graded.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-graded.png",
+      "sha256": "20ebee179dfca05c7d29b59fa34863890d56b02eaa105bd47b127ca08cafeaf5"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-plan.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-plan.png",
+      "sha256": "a803b4d24c3fda6fe95bd5766a2064bee744d590e2dfae9d8ec33a2502dbc674"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-rating.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-rating.png",
+      "sha256": "ffe9b9b1542c89f639430636985ca48cecf7d431ea71c53a9e5130518b06c619"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-recall.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-recall.png",
+      "sha256": "4ff5513bdab9f2fcce715d35224b42d22b12e9c4f63380c37f0940339620c457"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-review-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-review-complete.png",
+      "sha256": "0267595215647db62e5fb190018c6b8df8795fd33cdd1d076b0dd2cc34eaabb2"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-weak-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-weak-complete.png",
+      "sha256": "1d8b66be2147691b844e2c8139032bcb89ab193ae8c3724dea73b2cd0bf1fedc"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "sha256": "6fee034c0bb8d818f72e9b9a543f90695391a232494904cd857a85baa4c6d52f"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-weak-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1366x768-weak-question.png",
+      "sha256": "6b94c30787d978e648bf7a91d040c5294c85dd477d9a578d0c8ca383454e41ce"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-graded.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-graded.png",
+      "sha256": "29520ba398817103fbcd4320c2efb098298b794b1f3f25881a2b881c7d6a621b"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-plan.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-plan.png",
+      "sha256": "52d8c6291cb55ec1c9356ea3fba3abcfc6aebf4734aaf40650030b931270a7b7"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-rating.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-rating.png",
+      "sha256": "65227307e79266fe2fa8d2055ec8884066f82a8ae23ddc2f10477cc16fccefdd"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-recall.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-recall.png",
+      "sha256": "58069f521c27a1216b16f0663f748f25a729af96566fc8aa74d89185e8ebd489"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-review-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-review-complete.png",
+      "sha256": "9e26536604e31aae4282b85012a1065bf6c25e11725bd94feda9ce31626246c1"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "sha256": "95ac3ae97a411633569324aae00b0f8201dc494f500395a7757444f4124b36b7"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "sha256": "b550897d29ab8ecce41c65730c84535b102ee6c48ad41e0a400a2d7a0ba5610c"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-weak-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/1920x1080-weak-question.png",
+      "sha256": "eb61cde28bbb145ed8fb261e1d54083ca4588c5d6ff392095737ef0183705329"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-graded.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-graded.png",
+      "sha256": "362b0a5aebcc09e7dc305dab6e0ab5b27234dffb8c59426c837c8259925f67b8"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-plan.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-plan.png",
+      "sha256": "2f84ab5fcce6be45fd4d72133de1db4eb99f9fd4dbbc85957d6d9d3a2edf627a"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-rating.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-rating.png",
+      "sha256": "49892b9b4387bb9fda9ae8c5ecc76e59bf31e051d6acafc31c80670a13212dc3"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-recall.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-recall.png",
+      "sha256": "7bb5f8fa72cab382b0a8d13883e927a46fef603eaab457ac2b4d71f5af35cb61"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-review-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-review-complete.png",
+      "sha256": "cbe7d81bf5343cae50c3f2c8e5926831ff0d3b3aa9c2ef1c6299ebfac42db245"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-weak-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-weak-complete.png",
+      "sha256": "99a4241965370ace5d5b5e34696542bcd31e470bd08eb44f69cf134a91247d37"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-weak-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-weak-feedback.png",
+      "sha256": "037c63d8bbeb52f38e07758a555edd81a89850cd02af7dbfc31a58be3a94f00d"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-weak-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/320x844-weak-question.png",
+      "sha256": "53ded6e2f5d6c8c8bf7abd909eef9a9d4600571d3bd727f6930c803f0c0ed0c3"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-graded.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-graded.png",
+      "sha256": "aeaa8da42aaef4e8b3e1fa73911928f4aa7837f91b1c6e64ceff643e95db7cf3"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-plan.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-plan.png",
+      "sha256": "1e09b26cc85af5557e6671eef48a0df45dbbac11eb969689602650324707245e"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-rating.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-rating.png",
+      "sha256": "971ca87e28b33e7898f5d0085afd6ed0257684b88a864a3d113def531353798c"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-recall.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-recall.png",
+      "sha256": "67bc707871b9bb1f64bf92798a284e91f912dc651160dd4c7019340d3444bbb3"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-review-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-review-complete.png",
+      "sha256": "70b89150ca7d5a7d25c9d84cbb27068602fe70f640343d11b60e8a9cb8e2695f"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-weak-complete.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-weak-complete.png",
+      "sha256": "2512b9271ed03f31367b006431f978ff3f8b96372cf829f12a0aaca0cdfc0142"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-weak-feedback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-weak-feedback.png",
+      "sha256": "f67c230c9952251d05439bdb37e62cb315fbc4c8b129fdaa17ab8540c9f8989d"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-weak-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/390x844-weak-question.png",
+      "sha256": "1577e57eba507c3e316f23de8140d4bd963c12b47f7872cd8c38ee580b55244c"
+    },
+    {
+      "file": "docs/phase04/screenshots/offline-review-restored.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase04/screenshots/offline-review-restored.png",
+      "sha256": "a7220b19255742ff0bc942b3d7260527f6e14b7575ee56530bba5845b07c2f51"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-gern.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/1366-gern.png",
+      "sha256": "2720c50bc5663fb480b82cffc9aa0fc208e7487a12e2ea702b729a056bd703b8"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-greetings.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/1366-greetings.png",
+      "sha256": "d70035198faa09c61af4e67409869218b0769f02b494c6aedac2b9743f9f93d1"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-milk-pending.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/1366-milk-pending.png",
+      "sha256": "f1fd1c6ec4bfb84d6d82ed48c87142f561bb24dbb8908f4f0ac5a06b05ca1a47"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-sein.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/1366-sein.png",
+      "sha256": "3a0c3d42b0f3c48ab75b255b21ec6730ebf8b1216e0ab4a518c62c901b731cae"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-gern.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/320-gern.png",
+      "sha256": "a5eeb85bf8b6cde5c86ec102f148445e393f2c341e21d909943db92bacadec59"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-greetings.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/320-greetings.png",
+      "sha256": "4cf08641ba48f542f575018d1a533c6a3358ec572e1432ee30cba02b3f93ddcb"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-milk-pending.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/320-milk-pending.png",
+      "sha256": "d43ead1367caf884c7bd7d54f2e767759426f3c5c162800fb3bc57349dca7c00"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-sein.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase05/screenshots/320-sein.png",
+      "sha256": "9d7e3f43bfe42cf65e616d9f9d172862ee475894584c967085e8a7a29dd03e70"
+    },
+    {
+      "file": "docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "sha256": "1cb76804dd09afae084002a48475d7a2f5934b82c8cb8d3046752067ffd4cbaa"
+    },
+    {
+      "file": "docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "sha256": "610a4ed8dec6c6e72e14da55bd7addce0be7d82418cf293d01d476f2d2e62917"
+    },
+    {
+      "file": "docs/phase06/screenshots/320-restore-preview.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/320-restore-preview.png",
+      "sha256": "57bd350dd49d5b66b3a1623c3f0d78161454e35848ef0439e312f6fd22a93d0c"
+    },
+    {
+      "file": "docs/phase06/screenshots/390-restore-preview.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/390-restore-preview.png",
+      "sha256": "5fbada53f005e8bd3f891ad81d2c98d8d2fea894600abc0307bad38c438fba3c"
+    },
+    {
+      "file": "docs/phase06/screenshots/offline-restored-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/offline-restored-records.png",
+      "sha256": "6b9f3124ab0bdb5077c98fe95ca892ce34b70106ed3397a3df7a1657da1c75d8"
+    },
+    {
+      "file": "docs/phase06/screenshots/restore-failure-rollback.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/restore-failure-rollback.png",
+      "sha256": "f57c346357c6e9f797f26783a8f5938c0508ac67d2071741a7bc9d2e0d68d5b1"
+    },
+    {
+      "file": "docs/phase06/screenshots/updated-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/screenshots/updated-records.png",
+      "sha256": "008d23eb0b65e509e318a73af8245a08cb9558e4ce6d413fe4b5470be90feefd"
+    },
+    {
+      "file": "docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "sha256": "5ad145c5f39f4d4ad2f107caa909d0808c648e004d4801521d904f2b5c38c3c9"
+    },
+    {
+      "file": "docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "sha256": "834dc682412b7cda2cf143cdad84c6f1b40679264736cbdcb47581dc409d8bba"
+    },
+    {
+      "file": "docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "sha256": "86d1f9a49a1f2b95d7cc283c3ad1ad1293639f5477e6f6e95b5de515d6189bcc"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-competition.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-competition.png",
+      "sha256": "a642de59522bdc503983362cff21b91c5f851a0a355429abd57cb0ae7b7e5051"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-empty.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-empty.png",
+      "sha256": "18f5aca6955966cb91d2aa6267540937c843117c5ff25184f8e7fc8accb09c34"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-home.png",
+      "sha256": "d28ddac25e9618a2108fc48e4e99701978e8797a258a51b241aea5c29e9f1364"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-library.png",
+      "sha256": "3f62836ff7498aaa408ce5070db7d85e7c47dbd1702fcd397625d1db32e97111"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-question.png",
+      "sha256": "6435f4bb193ecc6915edf07863cbeb2cf2f63be5e5a79d6eca410c1420d7f1c6"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-records.png",
+      "sha256": "8144d4382bbbf9c75c3187ca0efd5f3c576e185b6bb574db3b622693745077cd"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-restore-preview.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-restore-preview.png",
+      "sha256": "14e8ccc757814612087f07f3128ef391463d5143e8f6272f4efd4baed7332de0"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-review-empty.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-review-empty.png",
+      "sha256": "1a3bb48558e2be9af485dd683b7ac0bf431a7dd402738211b207e74f94f83ed1"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-settings.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-settings.png",
+      "sha256": "e5d06ac9216f2769120adf958a930c7a05a6a8a7d51f9b178f4477f7f57f5a92"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-study.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-study.png",
+      "sha256": "85d16d481bccfd8b02f21b088a171bd8c5adc4dcac82612637fc17a528776845"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-word-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/1366-word-back.png",
+      "sha256": "ee8d8cecbddfa181806767c2f3dd580c1617303b16d0de8e20f0d61ceb64f057"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-competition.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-competition.png",
+      "sha256": "22dc876d5d59eb38a80a8846bf953680a9f7b58afd4fe1a0ba648efb983e8a66"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-empty.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-empty.png",
+      "sha256": "443afc34df5546416acd6bf2d64c533b4d450b5ffa519c051adf01f62a4decce"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-home.png",
+      "sha256": "98e268a460c5a04076a43a6ccb464df96fb2f7f0568fca3119f53b08f56301e7"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-library.png",
+      "sha256": "7dde23944740c68c57b7482c96430a085575bd7f7179f8aa27f7654ec19a440f"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-question.png",
+      "sha256": "5c25d60103fb20eb50d1694e49016958c46e67c6333ef3db04a6c7341b9f62e0"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-records.png",
+      "sha256": "b99d069129e0c9d912cfae6be8142ff353928452708f48cb03c0ed15a123e4d9"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-restore-preview.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-restore-preview.png",
+      "sha256": "0efa2ca1c99f2ae654c92d9935164bcdd36e3550704428b913f6d7b13f1e970b"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-review-empty.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-review-empty.png",
+      "sha256": "4746f561ffc1a46d5296989f03187db824f0453e9e47b3394e19ab892641be86"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-settings.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-settings.png",
+      "sha256": "3484b26021ee2c61aebc08db2b05c90f1db6c06a986021e5a9edd6255d593941"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-study.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-study.png",
+      "sha256": "351011cace083cf8875d730bdf6a0583a33dd0e58eb3c0d594c6bb2e003060da"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-word-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/320-word-back.png",
+      "sha256": "a0d4b2650846da7fee0c684e7792c66b4e541484d7168a85abf462df1c390258"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-competition.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-competition.png",
+      "sha256": "144872fc53f05ef0b13318de5fc9117e8488b15ca3908399e5e21da2d19fd933"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-empty.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-empty.png",
+      "sha256": "f0cbbcdc02e99eed165c4b93bc8d0dd3f76706df77234a72515bb63ed62d9e05"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-home.png",
+      "sha256": "7d2b226b5e842b006b43d9b240f25adb96cfaaa0e23b25895b7c398886f17142"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-library.png",
+      "sha256": "c88478aeb4a703bba66b646b3213c21b2c965aa6b3aea7d7c600323eaa4caa00"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-question.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-question.png",
+      "sha256": "2b9d910ceb9eab705b5e664d4f7e320eeaed4d36c81b6671bea74508a1da59ff"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-records.png",
+      "sha256": "531521255721b81bb460ff7b3c7d661e0bb0258b5e87734b69aea6cdddae1cb0"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-restore-preview.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-restore-preview.png",
+      "sha256": "65976c1af67fb2a3beb3a62b0bcf53e8093a299b4b810849e8e39bc8f3f792df"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-review-empty.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-review-empty.png",
+      "sha256": "3b2e5751335f23a086437e8630c91a53020d6653d187706ee2968ac76ab491bc"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-settings.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-settings.png",
+      "sha256": "a6e2aea0219c562345e1afc73e4b1fd196ac790fc00bd0adf9db41cb6a8307a5"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-study.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-study.png",
+      "sha256": "3d6a6aaadf49092ba2a1e6fb79bbb45ce9b6b8d159d558c31e4e3389b330bdac"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-word-back.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/390-word-back.png",
+      "sha256": "3ead359edac6dcc1605583e5455fb14aab3af2c83fad697989866e45d85ea11a"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "sha256": "91b5ca8979a10a98ffc38eadcba148a7e44aa84471bf9d0c42b27e4d532973da"
+    },
+    {
+      "file": "docs/phase072-flip3d/screenshots/320-grammar.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-flip3d/screenshots/320-grammar.png",
+      "sha256": "7daed45c5ba8d3b1902be338e19025ab874cdabc6bf3eadf26a288c95ca6df80"
+    },
+    {
+      "file": "docs/phase072-flip3d/screenshots/390-grammar.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-flip3d/screenshots/390-grammar.png",
+      "sha256": "9c1aecdc10af176283f66a052be5b687026f7265237c2fba74b762390ec39c4e"
+    },
+    {
+      "file": "docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "sha256": "769cd9432b071766c75f544fc7b2d011d77ce815661e21ce77384a4762fe932e"
+    },
+    {
+      "file": "docs/phase072/after/1366-speech-preparing.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072/after/1366-speech-preparing.png",
+      "sha256": "3c631a3cd6e67aa1ae9ea1aa1ff62872cd31a2913b00ad667d0c9cae1ee74bea"
+    },
+    {
+      "file": "docs/phase072/after/320-speech-preparing.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072/after/320-speech-preparing.png",
+      "sha256": "93818d0c460f2b83ebba85acb2bc5bf3e006dce9a485ddbe84afe3759d584f3f"
+    },
+    {
+      "file": "docs/phase072/after/390-speech-preparing.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase072/after/390-speech-preparing.png",
+      "sha256": "e73152b01a9d8ea9d546583f5ec85b025e2526108dc5f8ef8f51927d7852c7b9"
+    },
+    {
+      "file": "docs/phase073/browsers/chromium-compatibility.json",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase073/browsers/chromium-compatibility.json",
+      "sha256": "0483352be144efbe765c71debaba40ec88e43146f076eb97ce066a74a1ce7dd5"
+    },
+    {
+      "file": "docs/phase073/screenshots/chromium-1366-guide.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase073/screenshots/chromium-1366-guide.png",
+      "sha256": "b8ff3b0848886366248838b87df09a41517c73bd50012dbe34e1b30ae109364d"
+    },
+    {
+      "file": "docs/phase073/screenshots/chromium-320-guide.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase073/screenshots/chromium-320-guide.png",
+      "sha256": "de6d00f72fcb43bcd3395b21d8255f695667987c717cb3e67ed9429b51b8f880"
+    },
+    {
+      "file": "docs/phase073/screenshots/chromium-390-guide.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase073/screenshots/chromium-390-guide.png",
+      "sha256": "976a87ed67def7d55713ce8c229bbf836d22fdf6675eaee71a540942a28bc9bb"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Milch.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/1366-Milch.png",
+      "sha256": "b97984b6dbb653153cec086afdf04ffeafd09929a061843f77cc476c8a206f9a"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Musik.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/1366-Musik.png",
+      "sha256": "0e53030c9740cd204639a6d748072263f714ec3fe3e450e7af414ec05787b478"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Sport.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/1366-Sport.png",
+      "sha256": "a06f1b9ede528a86fa9fe2cf70bdb9c52d79c6dc01a367a0383a2a4c6e78c053"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Wasser.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/1366-Wasser.png",
+      "sha256": "b2e70ced87134fae6db0c3a7d882d85a2fd47d2abe6fe99fc7a0b27ad58999f1"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-wl-0062.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/1366-wl-0062.png",
+      "sha256": "fe9230a017faa2f8a0bb785b6b67c4a6ca81182d0274d6eae47b358c687b42c2"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-wl-0063.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/1366-wl-0063.png",
+      "sha256": "ef963d76368a61bd7687c714340e92c5d54aa54280b8029e4539288bca862aa1"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Milch.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/320-Milch.png",
+      "sha256": "504c9ca6d5649f70c4fd9a6f30c85cce3644f983ca518eb4279da0f71af38848"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Musik.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/320-Musik.png",
+      "sha256": "ca6f6fadc370df8a1d080427fc78342c93fbf328b46a8e35250a694a53e71076"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Sport.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/320-Sport.png",
+      "sha256": "8fc0e7bc5b163d89464759e50936a068853e08c7e7521d64f523956cafa08e82"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Wasser.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/320-Wasser.png",
+      "sha256": "5ffe00391323993ccb9e2054e8e7b03a6af0c933fccb884cee7b29bda67029ca"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-wl-0062.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/320-wl-0062.png",
+      "sha256": "2b5c0b0d11327770eb4456f0a3ddaf26b8f0394b600a5d3db596a17be99c2aa4"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-wl-0063.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/320-wl-0063.png",
+      "sha256": "4b2ef40529df92a76867b4663da368aeb08056a9bbb595b75f385b9a06440d6e"
+    },
+    {
+      "file": "docs/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "sha256": "95ac7a590a2601a574c43e01f0261833842a5aa0a0412b0aa9eaf16aabac9e9a"
+    },
+    {
+      "file": "docs/phase078/screenshots/real-offline-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/screenshots/real-offline-records.png",
+      "sha256": "e4e05f9d9ded83c37be67661675ec9ebe792dfe349aa73162af097396d8fe3e9"
+    },
+    {
+      "file": "docs/phase078/update-verification.json",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase078/update-verification.json",
+      "sha256": "04f804805fbf94b3704a89b0d9ae967576ade19eab08ccbd79026a766434741e"
+    },
+    {
+      "file": "docs/public-release/screenshots/1280-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1280-dark-home.png",
+      "sha256": "e85c93132cf456ff1d81f03062951d330aa80588982ded0b3fce5904571940cc"
+    },
+    {
+      "file": "docs/public-release/screenshots/1280-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1280-light-home.png",
+      "sha256": "13542ee2c49bdd2eb5c073cd62f93d53b08d3b1eda00ea4bc3a70c89e8574057"
+    },
+    {
+      "file": "docs/public-release/screenshots/1366-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1366-dark-home.png",
+      "sha256": "7cc93f215f415882455ef2fc3419c5c176a6b17f3803f15dac36086d32435855"
+    },
+    {
+      "file": "docs/public-release/screenshots/1366-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1366-light-home.png",
+      "sha256": "f84ff63ef747f2df0ba3ef30d7bac905443d15bfafcf174809e0b6736bb8bf8e"
+    },
+    {
+      "file": "docs/public-release/screenshots/1920-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1920-dark-home.png",
+      "sha256": "f6fbc5e95e2e8258447a27b8948b63ab574ba156fefbd3d81d9cf2c7e718c141"
+    },
+    {
+      "file": "docs/public-release/screenshots/1920-dark-library.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1920-dark-library.png",
+      "sha256": "96b6e343fb9dfb5fe3b2b68962e4697130210a0b271dc96c25efaee4f1ebe508"
+    },
+    {
+      "file": "docs/public-release/screenshots/1920-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/1920-light-home.png",
+      "sha256": "aa11efb05365447702458a7d53f4f4a420fd2a680b0f351b16a498f432629f46"
+    },
+    {
+      "file": "docs/public-release/screenshots/320-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/320-dark-home.png",
+      "sha256": "61ea300b450beca40c1d6c738a91ac66f9415222fb8888af52e7882c0279f13c"
+    },
+    {
+      "file": "docs/public-release/screenshots/320-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/320-light-home.png",
+      "sha256": "6f8695211bdaa14dc80e7601142104925c60fbb2180c8d47a040ff623874a640"
+    },
+    {
+      "file": "docs/public-release/screenshots/390-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/390-dark-home.png",
+      "sha256": "d3e6d8b9d59cdcf96f39945f48b8e65b177edacc6d0c70e0dec3711bc3ed93bb"
+    },
+    {
+      "file": "docs/public-release/screenshots/390-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/390-light-home.png",
+      "sha256": "5eb7e7e17568dd16a3383e59c050f9ce3e776270981e70de981e92a8d8b04520"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/1366-dark-home.png",
+      "sha256": "d28ddac25e9618a2108fc48e4e99701978e8797a258a51b241aea5c29e9f1364"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-disabled-focus.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/1366-disabled-focus.png",
+      "sha256": "4a9f4096a9248605bd5ebf339c1d9813f43b15ece015ea3f54b20e5918546e4f"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-incorrect.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/1366-incorrect.png",
+      "sha256": "a33e3509d801930cb03102419a95bb6edfcd7716c2e7dfbf4326f784710ed563"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/1366-light-home.png",
+      "sha256": "453fe0292d8640cd1a3bf10c8dcfa5c90ebaffa13346edf3fbc2e7a84cc48f7c"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/320-dark-home.png",
+      "sha256": "b97879c9028e2e6d4c6bc37f2f6107a8ea5637c5c6bd89b879e2e904f11dd58c"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-disabled-focus.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/320-disabled-focus.png",
+      "sha256": "0b3c3817317600bcb75afb4bc0ca53bbb52cbdbf6dae9056be3d9d2ba9e4481e"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-incorrect.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/320-incorrect.png",
+      "sha256": "4f47a1f29bab4b850cee5e6775ec21ab7c3ed21fc6f0b74a1ed78eac82041d84"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/320-light-home.png",
+      "sha256": "584ec61828d097c365df3ad94af72b8ad87f9c71259bfefd0aca39b057033053"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-dark-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/390-dark-home.png",
+      "sha256": "95da6b1fe479eec5991519507bcf1415f749232cc815a81da03ec2e50240a610"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-disabled-focus.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/390-disabled-focus.png",
+      "sha256": "2c3ed556c34e044fd4afbc9b3ace1f24ef9a626146c30001212cc1f154296058"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-incorrect.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/390-incorrect.png",
+      "sha256": "152625e68d231648e19543b01e729bcf9762fba8079bd2293181ff71bbc5f680"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-light-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/public-release/screenshots/word-states/390-light-home.png",
+      "sha256": "f8e2af73ece407116eb2fc9b3e33a0df294274a4c37ccd1f4dee29608e7997e9"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/ui-optimization/after/1366x500-font100-home.png",
+      "sha256": "e38a39e7684ac0189be705c06877a6deb188e7082505054fa3e73c3b7401fbe4"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/ui-optimization/after/1366x500-font100-records.png",
+      "sha256": "d51521c2052ddc4b47cea19ff35bff709c42d86151c94975cf08a505b5a70ed3"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/ui-optimization/after/1366x768-font150-home.png",
+      "sha256": "8d1801d184256fbf25c478ca7501b99bdd4f135d0ee0531f2b0812d3756789ef"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/ui-optimization/after/1366x768-font150-records.png",
+      "sha256": "1ef9be1a251e878f171fd921f48bbde60e98a451dce29436d50db5816c39927e"
+    },
+    {
+      "file": "docs/ui-optimization/after/683x384-font100-home.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/ui-optimization/after/683x384-font100-home.png",
+      "sha256": "e6d8755784397f02d81b08cb6c2c47eda712617a4e89632a4cc1c98e5124ceec"
+    },
+    {
+      "file": "docs/ui-optimization/after/683x384-font100-records.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/ui-optimization/after/683x384-font100-records.png",
+      "sha256": "2e7c5eb591f588f24855239732c90245ccb84e20fef1214f33a22d83b7420d34"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-family.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/1366x768-family.png",
+      "sha256": "2cd462d990d224ba23d085d6a382e9bc3a241c0f841d1a1f98185f836a4d50f8",
+      "newGeneratedOutput": true
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-family.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/320x844-family.png",
+      "sha256": "4d3cc1d5121152993ccb98daf05d7fa29adacf66982a4c6ae01e968cfdc16102",
+      "newGeneratedOutput": true
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-family.png",
+      "archivedAt": "docs/v2-gender-training/regression-output/docs/phase02/screenshots/390x844-family.png",
+      "sha256": "a39a5d327d965d94c88e8b7df8ba6a0e50b238ee1e9018fad08530cb881e4e1a",
+      "newGeneratedOutput": true
+    }
+  ]
+}

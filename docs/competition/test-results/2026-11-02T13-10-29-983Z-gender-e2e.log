@@ -1,0 +1,222 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/gender.spec.ts
+
+
+Running 5 tests using 4 workers
+
+  x  2 [chromium] › e2e\gender.spec.ts:62:3 › demo 390词性训练：首次答案、防重、恢复、弱项与数据隔离 (993ms)
+  x  1 [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 (1.0s)
+  x  3 [chromium] › e2e\gender.spec.ts:62:3 › real 390词性训练：首次答案、防重、恢复、弱项与数据隔离 (1.0s)
+  x  4 [chromium] › e2e\gender.spec.ts:62:3 › real 1366词性训练：首次答案、防重、恢复、弱项与数据隔离 (1.0s)
+  x  5 [chromium] › e2e\gender.spec.ts:230:1 › 真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示 (6.6s)
+
+
+  1) [chromium] › e2e\gender.spec.ts:62:3 › real 1366词性训练：首次答案、防重、恢复、弱项与数据隔离 ───────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('status')
+    Expected substring: "正确冠词：der Apfel"
+    Error: strict mode violation: getByRole('status') resolved to 2 elements:
+        1) <p role="status">页面已缓存，现在可以离线打开。</p> aka getByText('页面已缓存，现在可以离线打开。')
+        2) <p role="status">…</p> aka getByText('× 错误 · 正确冠词：der Apfel')
+
+    Call log:
+      - Expect "toContainText" getByRole('status') with timeout 5000ms
+      - waiting for getByRole('status')
+
+
+      109 |       page.getByRole('heading', { name: '这次选错了' }),
+      110 |     ).toBeVisible()
+    > 111 |     await expect(page.getByRole('status')).toContainText('正确冠词：der Apfel')
+          |                                            ^
+      112 |     const wrong = await raw(page, scope)
+      113 |     expect(wrong.gender.events).toHaveLength(1)
+      114 |     expect(wrong.gender.events[0]).toMatchObject({
+        at [PROJECT_ROOT]/e2e\gender.spec.ts:111:44
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\gender-real-1366词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\gender-real-1366词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\gender-real-1366词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\gender-real-1366词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 ────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('status')
+    Expected substring: "正确冠词：der Apfel"
+    Error: strict mode violation: getByRole('status') resolved to 2 elements:
+        1) <p role="status">页面已缓存，现在可以离线打开。</p> aka getByText('页面已缓存，现在可以离线打开。')
+        2) <p role="status">…</p> aka getByText('× 错误 · 正确冠词：der Apfel')
+
+    Call log:
+      - Expect "toContainText" getByRole('status') with timeout 5000ms
+      - waiting for getByRole('status')
+
+
+      109 |       page.getByRole('heading', { name: '这次选错了' }),
+      110 |     ).toBeVisible()
+    > 111 |     await expect(page.getByRole('status')).toContainText('正确冠词：der Apfel')
+          |                                            ^
+      112 |     const wrong = await raw(page, scope)
+      113 |     expect(wrong.gender.events).toHaveLength(1)
+      114 |     expect(wrong.gender.events[0]).toMatchObject({
+        at [PROJECT_ROOT]/e2e\gender.spec.ts:111:44
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\gender.spec.ts:62:3 › real 390词性训练：首次答案、防重、恢复、弱项与数据隔离 ────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('status')
+    Expected substring: "正确冠词：der Apfel"
+    Error: strict mode violation: getByRole('status') resolved to 2 elements:
+        1) <p role="status">页面已缓存，现在可以离线打开。</p> aka getByText('页面已缓存，现在可以离线打开。')
+        2) <p role="status">…</p> aka getByText('× 错误 · 正确冠词：der Apfel')
+
+    Call log:
+      - Expect "toContainText" getByRole('status') with timeout 5000ms
+      - waiting for getByRole('status')
+
+
+      109 |       page.getByRole('heading', { name: '这次选错了' }),
+      110 |     ).toBeVisible()
+    > 111 |     await expect(page.getByRole('status')).toContainText('正确冠词：der Apfel')
+          |                                            ^
+      112 |     const wrong = await raw(page, scope)
+      113 |     expect(wrong.gender.events).toHaveLength(1)
+      114 |     expect(wrong.gender.events[0]).toMatchObject({
+        at [PROJECT_ROOT]/e2e\gender.spec.ts:111:44
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\gender-real-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\gender-real-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\gender-real-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\gender-real-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › e2e\gender.spec.ts:62:3 › demo 390词性训练：首次答案、防重、恢复、弱项与数据隔离 ────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('status')
+    Expected substring: "正确冠词：der Apfel"
+    Error: strict mode violation: getByRole('status') resolved to 2 elements:
+        1) <p role="status">页面已缓存，现在可以离线打开。</p> aka getByText('页面已缓存，现在可以离线打开。')
+        2) <p role="status">…</p> aka getByText('× 错误 · 正确冠词：der Apfel')
+
+    Call log:
+      - Expect "toContainText" getByRole('status') with timeout 5000ms
+      - waiting for getByRole('status')
+
+
+      109 |       page.getByRole('heading', { name: '这次选错了' }),
+      110 |     ).toBeVisible()
+    > 111 |     await expect(page.getByRole('status')).toContainText('正确冠词：der Apfel')
+          |                                            ^
+      112 |     const wrong = await raw(page, scope)
+      113 |     expect(wrong.gender.events).toHaveLength(1)
+      114 |     expect(wrong.gender.events[0]).toMatchObject({
+        at [PROJECT_ROOT]/e2e\gender.spec.ts:111:44
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\gender-demo-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\gender-demo-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\gender-demo-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\gender-demo-390词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › e2e\gender.spec.ts:230:1 › 真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示 ────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('region', { name: '备份恢复预览' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('region', { name: '备份恢复预览' }) with timeout 5000ms
+      - waiting for getByRole('region', { name: '备份恢复预览' })
+
+
+      221 |     buffer: Buffer.from(JSON.stringify(backup)),
+      222 |   })
+    > 223 |   await expect(page.getByRole('region', { name: '备份恢复预览' })).toBeVisible()
+          |                                                              ^
+      224 |   await page.getByLabel('我确认用此备份完整覆盖当前模式的数据').check()
+      225 |   await page.getByRole('button', { name: '确认完整恢复', exact: true }).click()
+      226 |   await expect(
+        at restore ([PROJECT_ROOT]/e2e\gender.spec.ts:223:62)
+        at [PROJECT_ROOT]/e2e\gender.spec.ts:265:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\gender-真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\gender-真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\gender-真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\gender-真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5 failed
+    [chromium] › e2e\gender.spec.ts:62:3 › real 1366词性训练：首次答案、防重、恢复、弱项与数据隔离 ────────────────────────
+    [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 ─────────────────────────
+    [chromium] › e2e\gender.spec.ts:62:3 › real 390词性训练：首次答案、防重、恢复、弱项与数据隔离 ─────────────────────────
+    [chromium] › e2e\gender.spec.ts:62:3 › demo 390词性训练：首次答案、防重、恢复、弱项与数据隔离 ─────────────────────────
+    [chromium] › e2e\gender.spec.ts:230:1 › 真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示 ─────────────────────────
+[WebServer] (node:64360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:66456) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:63540) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:65528) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:66364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56240) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

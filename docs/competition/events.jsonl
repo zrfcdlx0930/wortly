@@ -457,3 +457,5 @@
 {"recordedAt":"2026-11-02T12:29:13.708Z","type":"git_commit","hash":"a19c20f9c4b735fbf96effe097b592295dfa7d8b","stageId":"v2-direct-quiz"}
 {"recordedAt":"2026-11-02T12:57:05.284Z","type":"stage_started","stageId":"v2-gender-training","startHead":"fff2f7c0042dc5c1527e65d3b8a21962d792caeb"}
 {"recordedAt":"2026-11-02T13:07:35.882Z","type":"git_commit","hash":"765761627eaf62d626d44c275a1339db670c05ac","stageId":"v2-gender-training"}
+{"recordedAt":"2026-11-02T13:10:42.019Z","type":"git_commit","hash":"3c34b110a5b9dd6a7369123557449ca13fa53564","stageId":"v2-gender-training"}
+{"recordedAt":"2026-11-02T13:13:52.703Z","type":"visible_messages_captured","stageId":"v2-gender-training"}

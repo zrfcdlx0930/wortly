@@ -1,0 +1,24 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/gender.spec.ts
+
+
+Running 5 tests using 4 workers
+
+  ok 3 [chromium] › e2e\gender.spec.ts:62:3 › demo 390词性训练：首次答案、防重、恢复、弱项与数据隔离 (2.5s)
+  ok 2 [chromium] › e2e\gender.spec.ts:62:3 › real 390词性训练：首次答案、防重、恢复、弱项与数据隔离 (3.2s)
+  ok 4 [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 (3.1s)
+  ok 1 [chromium] › e2e\gender.spec.ts:62:3 › real 1366词性训练：首次答案、防重、恢复、弱项与数据隔离 (3.4s)
+  ok 5 [chromium] › e2e\gender.spec.ts:232:1 › 真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示 (1.8s)
+
+  5 passed (6.8s)
+[WebServer] (node:34140) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:48280) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:5304) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57896) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

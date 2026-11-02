@@ -2768,3 +2768,37 @@ select {
     transform: none;
   }
 }
+/* 词性专项复用学习页结构，仅补充三选一和结果列表。 */
+.gender-choices {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.gender-choices .button {
+  min-height: 56px;
+  font-size: 1.25rem;
+  padding-inline: 8px;
+  white-space: nowrap;
+}
+.gender-choices .button::before {
+  display: none;
+}
+.gender-meaning {
+  font-size: 1.125rem;
+  margin-block: 12px 24px;
+}
+.gender-summary {
+  max-width: 840px;
+  margin-inline: auto;
+}
+.gender-errors {
+  list-style: none;
+  padding: 0;
+}
+.gender-errors li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}

@@ -264,7 +264,7 @@
 - [实际工作摘要](prompt-history/v2-gender-training/work-summary.md)
 - [原始 Prompt](prompt-history/v2-gender-training/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：7657616。
+- 已关联提交：7657616、3c34b11。
 
 ## 本地归档事件
 
@@ -727,3 +727,5 @@
 - 2026-11-02T12:29:13.708Z · git_commit · v2-direct-quiz · a19c20f9c4b735fbf96effe097b592295dfa7d8b
 - 2026-11-02T12:57:05.284Z · stage_started · v2-gender-training
 - 2026-11-02T13:07:35.882Z · git_commit · v2-gender-training · 765761627eaf62d626d44c275a1339db670c05ac
+- 2026-11-02T13:10:42.019Z · git_commit · v2-gender-training · 3c34b110a5b9dd6a7369123557449ca13fa53564
+- 2026-11-02T13:13:52.703Z · visible_messages_captured · v2-gender-training

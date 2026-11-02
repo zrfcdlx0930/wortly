@@ -18,6 +18,7 @@ import { useLearning } from '../features/learning/context'
 const LearningPage = lazy(() => import('../features/learning/LearningPage'))
 const ReviewPage = lazy(() => import('../features/review/ReviewPage'))
 const StudyPage = lazy(() => import('../features/review/StudyPage'))
+const GenderPage = lazy(() => import('../features/gender/GenderPage'))
 
 const navigation = [
   { to: '/', label: '学习', icon: House },
@@ -28,7 +29,7 @@ const navigation = [
 export function App() {
   const location = useLocation()
   const scope =
-    /^\/(learn|review|reinforce|study|settings|records)\/demo(?:\/|$)/.test(
+    /^\/(learn|review|reinforce|study|gender|settings|records)\/demo(?:\/|$)/.test(
       location.pathname,
     )
       ? 'demo'
@@ -46,7 +47,7 @@ function AppShell() {
   const mainRef = useRef<HTMLElement>(null)
   const isDemo =
     location.pathname === '/demo' || location.pathname.startsWith('/words/')
-  const isLearning = /^\/(learn|review|reinforce|study)(?:\/|$)/.test(
+  const isLearning = /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(
     location.pathname,
   )
 
@@ -59,6 +60,8 @@ function AppShell() {
       '/competition': '比赛与开发演示',
       '/demo': '词卡交互演示',
       '/learn': '新词学习',
+      '/gender': '词性专项训练',
+      '/gender/demo': '隔离词性训练',
       '/learn/demo': '隔离学习演示',
       '/review': '到期复习',
       '/review/demo': '隔离复习演示',
@@ -130,7 +133,7 @@ function AppShell() {
           <Route path="/records/demo" element={<RecordsPage />} />
           <Route path="/demo" element={<DemoPage />} />
           <Route path="/words/:wordId" element={<PreviewPage />} />
-          {['/learn', '/learn/demo'].map((path) => (
+          {['/learn', '/learn/demo', '/gender', '/gender/demo'].map((path) => (
             <Route
               key={path}
               path={path}
@@ -143,7 +146,11 @@ function AppShell() {
                     />
                   }
                 >
-                  <LearningPage />
+                  {path.startsWith('/gender') ? (
+                    <GenderPage />
+                  ) : (
+                    <LearningPage />
+                  )}
                 </Suspense>
               }
             />

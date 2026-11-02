@@ -13,6 +13,9 @@ export function CompetitionPage() {
         本页使用独立演示夹具，不计入正式学习；正式80词的发布决定不改变演示数据隔离。
       </p>
       <div className="study-links">
+        <Link className="button button-secondary" to="/gender/demo">
+          隔离词性训练
+        </Link>
         <Link className="button button-primary" to="/learn/demo">
           隔离学习演示
         </Link>

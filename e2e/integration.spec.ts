@@ -223,7 +223,7 @@ test('独立生产构建：离线已发布结构夹具学习/复习→完整备�
   await page.evaluate(
     () =>
       new Promise<void>((resolve, reject) => {
-        const r = indexedDB.open('wortly-learning-v1', 4)
+        const r = indexedDB.open('wortly-learning-v1', 5)
         r.onsuccess = () => {
           r.result.close()
           resolve()

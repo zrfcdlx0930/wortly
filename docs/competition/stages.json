@@ -1382,7 +1382,7 @@
       "phase": "V2.0第三阶段",
       "title": "德语名词词性专项训练",
       "module": "独立词性训练与备份兼容",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "src/domain/gender/",
         "src/features/gender/",
@@ -1397,7 +1397,9 @@
         "docs/competition/",
         "src/app/App.tsx",
         "src/features/backup/BackupPanel.tsx",
-        "e2e/review.spec.ts"
+        "e2e/review.spec.ts",
+        "src/features/learning/LearningProvider.tsx",
+        "README.md"
       ],
       "prompts": [
         "docs/competition/prompt-history/v2-gender-training/original-prompt.txt"
@@ -1412,7 +1414,19 @@
         "docs/competition/test-results/2026-11-02T13-07-43-272Z-gender-components.json",
         "docs/competition/test-results/2026-11-02T13-07-50-518Z-check.json",
         "docs/competition/test-results/2026-11-02T13-09-18-373Z-build.json",
-        "docs/competition/test-results/2026-11-02T13-10-12-750Z-gender-e2e.json"
+        "docs/competition/test-results/2026-11-02T13-10-12-750Z-gender-e2e.json",
+        "docs/competition/test-results/2026-11-02T13-10-29-983Z-gender-e2e.json",
+        "docs/competition/test-results/2026-11-02T13-10-41-962Z-check.json",
+        "docs/competition/test-results/2026-11-02T13-12-50-281Z-concurrency-unit.json",
+        "docs/competition/test-results/2026-11-02T13-12-56-596Z-build.json",
+        "docs/competition/test-results/2026-11-02T13-13-41-885Z-friends-build.json",
+        "docs/competition/test-results/2026-11-02T13-13-41-927Z-gender-e2e.json",
+        "docs/competition/test-results/2026-11-02T13-14-52-015Z-build.json",
+        "docs/competition/test-results/2026-11-02T13-16-53-297Z-check-final.json",
+        "docs/competition/test-results/2026-11-02T13-17-30-152Z-friends-build-final.json",
+        "docs/competition/test-results/2026-11-02T13-17-47-681Z-e2e-full.json",
+        "docs/v2-gender-training/verification.md",
+        "docs/v2-gender-training/scope-proof.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
