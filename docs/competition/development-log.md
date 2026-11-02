@@ -248,7 +248,15 @@
 - [实际工作摘要](prompt-history/v2-answer-retry/work-summary.md)
 - [原始 Prompt](prompt-history/v2-answer-retry/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：77550c6、b95662f。
+- 已关联提交：77550c6、b95662f、0d29268。
+
+## v2-direct-quiz · 可选直接测试并复用原评分
+
+- 阶段：V2.0第二轮改进；模块：每日新词检测入口。
+- [实际工作摘要](prompt-history/v2-direct-quiz/work-summary.md)
+- [原始 Prompt](prompt-history/v2-direct-quiz/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -705,3 +713,5 @@
 - 2026-10-31T13:46:58.263Z · git_commit · v2-answer-retry · 77550c6efb17a3b6459c2e308ffb5a12a7046dba
 - 2026-10-31T13:47:44.722Z · visible_messages_captured · v2-answer-retry
 - 2026-11-01T23:53:58.920Z · git_commit · v2-answer-retry · b95662f43dc972be55eb1a82f5a85d3215bd95ae
+- 2026-11-02T01:23:05.198Z · stage_started · v2-direct-quiz
+- 2026-11-02T12:22:55.181Z · visible_messages_captured · v2-direct-quiz

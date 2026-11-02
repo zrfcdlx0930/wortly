@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0首轮改进",
-  "currentStage": "v2-answer-retry",
+  "currentPhase": "V2.0第二轮改进",
+  "currentStage": "v2-direct-quiz",
   "stages": [
     {
       "id": "foundation",
@@ -1339,6 +1339,35 @@
         "docs/competition/test-results/2026-11-01T23-51-03-750Z-check.json",
         "docs/v2-answer-retry/verification.md",
         "docs/v2-answer-retry/scope-proof.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-direct-quiz",
+      "phase": "V2.0第二轮改进",
+      "title": "可选直接测试并复用原评分",
+      "module": "每日新词检测入口",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/domain/learning/model.ts",
+        "src/domain/learning/engine.ts",
+        "src/domain/learning/engine.test.ts",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/learning/LearningPage.test.tsx",
+        "src/features/lexicon/WordCard.tsx",
+        "e2e/direct-quiz.spec.ts",
+        "docs/v2-direct-quiz/",
+        "docs/competition/",
+        "e2e/speech.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-direct-quiz/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-02T12-21-59-397Z-direct-e2e.json",
+        "docs/competition/test-results/2026-11-02T12-22-34-863Z-friends-build.json",
+        "docs/competition/test-results/2026-11-02T12-22-53-667Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

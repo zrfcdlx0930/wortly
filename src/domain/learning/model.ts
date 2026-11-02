@@ -231,7 +231,13 @@ export const learningCommandSchema = z.discriminatedUnion('type', [
     .object({ ...meta, type: z.literal('start'), sessionId: z.string().min(1) })
     .strict(),
   z.object({ ...meta, type: z.literal('flip') }).strict(),
-  z.object({ ...meta, type: z.literal('quiz') }).strict(),
+  z
+    .object({
+      ...meta,
+      type: z.literal('quiz'),
+      direct: z.boolean().optional(),
+    })
+    .strict(),
   z
     .object({
       ...meta,
@@ -248,7 +254,7 @@ export type LearningCommand = z.infer<typeof learningCommandSchema>
 export type LearningIntent =
   | { type: 'start' }
   | { type: 'flip' }
-  | { type: 'quiz' }
+  | { type: 'quiz'; direct?: boolean }
   | { type: 'answer'; choiceKey: string }
   | { type: 'next' }
   | { type: 'set-goal'; goal: DailyGoal }

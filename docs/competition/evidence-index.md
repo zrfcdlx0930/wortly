@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0首轮改进；当前归档任务：v2-answer-retry。
+当前阶段：V2.0第二轮改进；当前归档任务：v2-direct-quiz。
 
-索引覆盖的内容提交：b95662f43dc972be55eb1a82f5a85d3215bd95ae。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：0d292681a471ed801f6d8ec9ed34ec6043a9bb1a。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -48,6 +48,7 @@
 - **原版布局普鲁士蓝配色及公开发布审查**： [Prompt](prompt-history/public-release-prussian/original-prompt.txt) · [工作摘要](prompt-history/public-release-prussian/work-summary.md) · [可见消息](prompt-history/public-release-prussian/visible-messages-2026-10-30T00-22-52-916Z.md) · 待手动导出
 - **两份PDF整体改写与连续排版**： [Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt) · [工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md) · [可见消息](prompt-history/judge-pdf-rewrite/visible-messages-2026-10-30T00-47-01-991Z.md) · 待手动导出
 - **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · [可见消息](prompt-history/v2-answer-retry/visible-messages-2026-10-31T13-47-44-711Z.md) · 待手动导出
+- **可选直接测试并复用原评分**： [Prompt](prompt-history/v2-direct-quiz/original-prompt.txt) · [工作摘要](prompt-history/v2-direct-quiz/work-summary.md) · [可见消息](prompt-history/v2-direct-quiz/visible-messages-2026-11-02T12-22-55-173Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -374,6 +375,9 @@
 - [e2e](test-results/2026-11-01T23-47-18-227Z-e2e.json)：退出码 0，2026-11-01T23:47:18.227Z，144775ms；[原始输出](test-results/2026-11-01T23-47-18-227Z-e2e.log)
 - [check](test-results/2026-11-01T23-50-53-329Z-check.json)：退出码 1，2026-11-01T23:50:53.329Z，464ms；[原始输出](test-results/2026-11-01T23-50-53-329Z-check.log)
 - [check](test-results/2026-11-01T23-51-03-750Z-check.json)：退出码 0，2026-11-01T23:51:03.750Z，70930ms；[原始输出](test-results/2026-11-01T23-51-03-750Z-check.log)
+- [direct-e2e](test-results/2026-11-02T12-21-59-397Z-direct-e2e.json)：退出码 0，2026-11-02T12:21:59.397Z，15821ms；[原始输出](test-results/2026-11-02T12-21-59-397Z-direct-e2e.log)
+- [friends-build](test-results/2026-11-02T12-22-34-863Z-friends-build.json)：退出码 0，2026-11-02T12:22:34.863Z，18624ms；[原始输出](test-results/2026-11-02T12-22-34-863Z-friends-build.log)
+- [build](test-results/2026-11-02T12-22-53-667Z-build.json)：退出码 0，2026-11-02T12:22:53.667Z，20323ms；[原始输出](test-results/2026-11-02T12-22-53-667Z-build.log)
 
 ## 快速入口
 

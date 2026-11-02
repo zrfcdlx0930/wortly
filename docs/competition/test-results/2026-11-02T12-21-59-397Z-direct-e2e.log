@@ -1,0 +1,24 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/direct-quiz.spec.ts
+
+
+Running 5 tests using 4 workers
+
+  ok 1 [chromium] › e2e\direct-quiz.spec.ts:43:3 › real 1366 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (8.0s)
+  ok 4 [chromium] › e2e\direct-quiz.spec.ts:43:3 › demo 320 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (8.1s)
+  ok 2 [chromium] › e2e\direct-quiz.spec.ts:43:3 › demo 390 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (8.1s)
+  ok 3 [chromium] › e2e\direct-quiz.spec.ts:43:3 › demo 1366 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (8.2s)
+  ok 5 [chromium] › e2e\direct-quiz.spec.ts:176:1 › 正常翻卡仍可完整学习，直接测试首次答对也只完成一次 (1.7s)
+
+  5 passed (14.3s)
+[WebServer] (node:27788) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:69612) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56412) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:60348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:67504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

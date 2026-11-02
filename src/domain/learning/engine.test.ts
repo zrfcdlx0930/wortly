@@ -74,6 +74,79 @@ export function finishTestGroup(
   return state
 }
 describe('阶段03学习计划和纯领域状态机', () => {
+  it('直接检测只绕过翻卡，不提前完成、不初始化FSRS；正常测验仍要求翻卡', () => {
+    const start = move(emptyLearningState('real'), {
+      type: 'start',
+      sessionId: 'direct-a',
+    })
+    expect(() => move(start, { type: 'quiz' })).toThrow('先回想并翻卡')
+    expect(() => move(start, { type: 'quiz', direct: false })).toThrow(
+      '先回想并翻卡',
+    )
+    const direct = move(start, { type: 'quiz', direct: true })
+    const normal = move(move(start, { type: 'flip' }), { type: 'quiz' })
+    expect(direct.session!.phase).toBe('question')
+    expect(direct.session!.question!.dimension).toBe(
+      normal.session!.question!.dimension,
+    )
+    expect(
+      direct.session!.question!.choices.map((c) => c.label).sort(),
+    ).toEqual(normal.session!.question!.choices.map((c) => c.label).sort())
+    expect(direct.session!.hasRevealed).toBe(false)
+    expect(direct.session!.back).toBe(false)
+    expect(direct.progress).toEqual(start.progress)
+    expect(direct.memoryCards).toEqual({})
+    expect(direct.reviewLogs).toEqual([])
+    expect(() => move(direct, { type: 'quiz', direct: true })).toThrow(
+      '先回想并翻卡',
+    )
+    learningStateSchema.parse(direct)
+  })
+
+  it('快速检测完成全部必测题才记首次完成，只建立一份New卡且不提交FSRS评分', () => {
+    let state = move(emptyLearningState('real'), {
+      type: 'start',
+      sessionId: 'direct-b',
+    })
+    const id = state.session!.task.wordId
+    state = move(state, { type: 'quiz', direct: true })
+    state = move(state, {
+      type: 'answer',
+      choiceKey: state.session!.question!.correctKey,
+    })
+    expect(learningStats(state, '2026-10-20').learned).toBe(0)
+    state = move(state, { type: 'next' })
+    expect(state.session!.question!.dimension).toBe('gender')
+    state = move(state, {
+      type: 'answer',
+      choiceKey: state.session!.question!.correctKey,
+    })
+    expect(state.memoryCards[id]).toBeUndefined()
+    state = move(state, { type: 'next' })
+    expect(learningStats(state, '2026-10-20').learned).toBe(1)
+    expect(dimensionTotals(state).meaning).toMatchObject({
+      attempts: 1,
+      correct: 1,
+    })
+    expect(dimensionTotals(state).gender).toMatchObject({
+      attempts: 1,
+      correct: 1,
+    })
+    expect(Object.keys(state.memoryCards)).toEqual([id])
+    expect(state.memoryCards[id]!.card).toMatchObject({
+      reps: 0,
+      state: 0,
+      lapses: 0,
+    })
+    expect(state.reviewLogs).toEqual([])
+    const completed = finishTestGroup(state)
+    expect(Object.keys(completed.memoryCards)).toHaveLength(5)
+    expect(completed.reviewLogs).toEqual([])
+    expect(completed.progress[id]!.firstCompletedAt).toBe(
+      state.progress[id]!.firstCompletedAt,
+    )
+  })
+
   it('正式入口加载80已发布词，仍拒绝草稿副本和演示夹具', () => {
     const draftPool = previewEntries.map((entry) => ({
       ...entry,

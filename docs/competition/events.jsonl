@@ -451,3 +451,5 @@
 {"recordedAt":"2026-10-31T13:46:58.263Z","type":"git_commit","hash":"77550c6efb17a3b6459c2e308ffb5a12a7046dba","stageId":"v2-answer-retry"}
 {"recordedAt":"2026-10-31T13:47:44.722Z","type":"visible_messages_captured","stageId":"v2-answer-retry"}
 {"recordedAt":"2026-11-01T23:53:58.920Z","type":"git_commit","hash":"b95662f43dc972be55eb1a82f5a85d3215bd95ae","stageId":"v2-answer-retry"}
+{"recordedAt":"2026-11-02T01:23:05.198Z","type":"stage_started","stageId":"v2-direct-quiz","startHead":"0d292681a471ed801f6d8ec9ed34ec6043a9bb1a"}
+{"recordedAt":"2026-11-02T12:22:55.181Z","type":"visible_messages_captured","stageId":"v2-direct-quiz"}

@@ -273,8 +273,12 @@ export function applyLearningCommand(
       session.back = !session.back
       session.hasRevealed = true
     } else if (command.type === 'quiz') {
-      if (session.phase !== 'introduce' || !session.hasRevealed)
+      if (
+        session.phase !== 'introduce' ||
+        (!session.hasRevealed && !command.direct)
+      )
         throw new Error('请先回想并翻卡核对，再开始测验。')
+      // 直接检测不伪造翻卡记录，后续作答和首次完成沿用同一状态机。
       session.phase = 'question'
       session.question = buildQuestion(
         word,
