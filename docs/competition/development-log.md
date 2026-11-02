@@ -256,7 +256,7 @@
 - [实际工作摘要](prompt-history/v2-direct-quiz/work-summary.md)
 - [原始 Prompt](prompt-history/v2-direct-quiz/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6d11480。
+- 已关联提交：6d11480、a19c20f。
 
 ## 本地归档事件
 
@@ -716,3 +716,4 @@
 - 2026-11-02T01:23:05.198Z · stage_started · v2-direct-quiz
 - 2026-11-02T12:22:55.181Z · visible_messages_captured · v2-direct-quiz
 - 2026-11-02T12:27:00.871Z · git_commit · v2-direct-quiz · 6d11480030640bf98e7e44d67d576eaa68fe5e69
+- 2026-11-02T12:29:13.708Z · git_commit · v2-direct-quiz · a19c20f9c4b735fbf96effe097b592295dfa7d8b

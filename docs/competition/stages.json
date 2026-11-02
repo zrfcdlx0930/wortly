@@ -1348,7 +1348,7 @@
       "phase": "V2.0第二轮改进",
       "title": "可选直接测试并复用原评分",
       "module": "每日新词检测入口",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "src/domain/learning/model.ts",
         "src/domain/learning/engine.ts",
@@ -1371,7 +1371,8 @@
         "docs/competition/test-results/2026-11-02T12-23-32-214Z-e2e.json",
         "docs/competition/test-results/2026-11-02T12-24-49-396Z-check.json",
         "docs/v2-direct-quiz/verification.md",
-        "docs/v2-direct-quiz/scope-proof.json"
+        "docs/v2-direct-quiz/scope-proof.json",
+        "docs/competition/test-results/2026-11-02T12-30-03-085Z-build-final.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
