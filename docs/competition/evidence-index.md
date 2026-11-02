@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0第二轮改进；当前归档任务：v2-direct-quiz。
+当前阶段：V2.0第三阶段；当前归档任务：v2-gender-training。
 
-索引覆盖的内容提交：a19c20f9c4b735fbf96effe097b592295dfa7d8b。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：fff2f7c0042dc5c1527e65d3b8a21962d792caeb。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -49,6 +49,7 @@
 - **两份PDF整体改写与连续排版**： [Prompt](prompt-history/judge-pdf-rewrite/original-prompt.txt) · [工作摘要](prompt-history/judge-pdf-rewrite/work-summary.md) · [可见消息](prompt-history/judge-pdf-rewrite/visible-messages-2026-10-30T00-47-01-991Z.md) · 待手动导出
 - **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · [可见消息](prompt-history/v2-answer-retry/visible-messages-2026-10-31T13-47-44-711Z.md) · 待手动导出
 - **可选直接测试并复用原评分**： [Prompt](prompt-history/v2-direct-quiz/original-prompt.txt) · [工作摘要](prompt-history/v2-direct-quiz/work-summary.md) · [可见消息](prompt-history/v2-direct-quiz/visible-messages-2026-11-02T12-22-55-173Z.md) · 待手动导出
+- **德语名词词性专项训练**： [Prompt](prompt-history/v2-gender-training/original-prompt.txt) · [工作摘要](prompt-history/v2-gender-training/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

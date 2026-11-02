@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0第二轮改进",
-  "currentStage": "v2-direct-quiz",
+  "currentPhase": "V2.0第三阶段",
+  "currentStage": "v2-gender-training",
   "stages": [
     {
       "id": "foundation",
@@ -1373,6 +1373,42 @@
         "docs/v2-direct-quiz/verification.md",
         "docs/v2-direct-quiz/scope-proof.json",
         "docs/competition/test-results/2026-11-02T12-30-03-085Z-build-final.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-gender-training",
+      "phase": "V2.0第三阶段",
+      "title": "德语名词词性专项训练",
+      "module": "独立词性训练与备份兼容",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/domain/gender/",
+        "src/features/gender/",
+        "src/storage/",
+        "src/domain/backup/",
+        "src/pages/HomePage.tsx",
+        "src/pages/CompetitionPage.tsx",
+        "src/styles/app.css",
+        "e2e/gender.spec.ts",
+        "e2e/integration.spec.ts",
+        "docs/v2-gender-training/",
+        "docs/competition/",
+        "src/app/App.tsx",
+        "src/features/backup/BackupPanel.tsx",
+        "e2e/review.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-gender-training/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-02T13-01-34-530Z-gender-unit-first.json",
+        "docs/competition/test-results/2026-11-02T13-02-13-900Z-model-unit.json",
+        "docs/competition/test-results/2026-11-02T13-02-37-930Z-typecheck-first.json",
+        "docs/competition/test-results/2026-11-02T13-02-53-254Z-typecheck-fixed.json",
+        "docs/competition/test-results/2026-11-02T13-04-49-149Z-lint-first.json",
+        "docs/competition/test-results/2026-11-02T13-06-06-872Z-storage-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

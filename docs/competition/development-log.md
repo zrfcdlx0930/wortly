@@ -256,7 +256,15 @@
 - [实际工作摘要](prompt-history/v2-direct-quiz/work-summary.md)
 - [原始 Prompt](prompt-history/v2-direct-quiz/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6d11480、a19c20f。
+- 已关联提交：6d11480、a19c20f、fff2f7c。
+
+## v2-gender-training · 德语名词词性专项训练
+
+- 阶段：V2.0第三阶段；模块：独立词性训练与备份兼容。
+- [实际工作摘要](prompt-history/v2-gender-training/work-summary.md)
+- [原始 Prompt](prompt-history/v2-gender-training/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -717,3 +725,4 @@
 - 2026-11-02T12:22:55.181Z · visible_messages_captured · v2-direct-quiz
 - 2026-11-02T12:27:00.871Z · git_commit · v2-direct-quiz · 6d11480030640bf98e7e44d67d576eaa68fe5e69
 - 2026-11-02T12:29:13.708Z · git_commit · v2-direct-quiz · a19c20f9c4b735fbf96effe097b592295dfa7d8b
+- 2026-11-02T12:57:05.284Z · stage_started · v2-gender-training
