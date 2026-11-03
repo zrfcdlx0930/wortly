@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { CheckCircle, XCircle } from '@phosphor-icons/react'
 import { Button, PageHeading, Progress } from '../../components/ui'
 import { useLearning } from '../learning/context'
 import { LearningStorageStatus } from '../learning/LearningStatus'
@@ -137,11 +138,27 @@ export default function GenderPage() {
                           key={article}
                           variant="secondary"
                           aria-pressed={answer?.selected === article}
+                          data-answer-state={
+                            answer
+                              ? article === answer.article
+                                ? 'correct'
+                                : article === answer.selected
+                                  ? 'wrong'
+                                  : undefined
+                              : undefined
+                          }
                           onClick={() => {
                             void act({ type: 'answer', selected: article })
                           }}
                         >
                           <span lang="de">{article}</span>
+                          {answer &&
+                            (article === answer.article ||
+                              article === answer.selected) && (
+                              <small className="gender-choice-note">
+                                {article === answer.article ? '正确' : '所选'}
+                              </small>
+                            )}
                         </Button>
                       ))}
                     </div>
@@ -149,17 +166,28 @@ export default function GenderPage() {
                 </section>
                 <aside className="learning-rail">
                   {answer ? (
-                    <>
-                      <h2>
-                        {answer.selected === answer.article
-                          ? '回答正确'
-                          : '这次选错了'}
-                      </h2>
+                    <section
+                      className="gender-feedback"
+                      data-result={
+                        answer.selected === answer.article
+                          ? 'correct'
+                          : 'incorrect'
+                      }
+                    >
+                      <div className="gender-feedback-title">
+                        {answer.selected === answer.article ? (
+                          <CheckCircle size={28} aria-hidden="true" />
+                        ) : (
+                          <XCircle size={28} aria-hidden="true" />
+                        )}
+                        <h2>
+                          {answer.selected === answer.article
+                            ? '回答正确'
+                            : '这次选错了'}
+                        </h2>
+                      </div>
                       <p role="status">
-                        {answer.selected === answer.article
-                          ? '✓ 正确'
-                          : '× 错误'}{' '}
-                        · 正确冠词：
+                        正确冠词：
                         <strong lang="de">
                           {answer.article} {word.lemma}
                         </strong>
@@ -177,7 +205,7 @@ export default function GenderPage() {
                           ? '查看训练结果'
                           : '下一题'}
                       </Button>
-                    </>
+                    </section>
                   ) : (
                     <>
                       <h2>记住名词，也记住冠词。</h2>

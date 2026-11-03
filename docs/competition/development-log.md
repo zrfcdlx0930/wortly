@@ -272,7 +272,15 @@
 - [实际工作摘要](prompt-history/v2-ux-refinement/work-summary.md)
 - [原始 Prompt](prompt-history/v2-ux-refinement/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：bcfb9a3、f1af4ac。
+- 已关联提交：bcfb9a3、f1af4ac、3ccfdd8。
+
+## v2-feedback-layout · 首屏布局与纠错反馈优化
+
+- 阶段：V2.0体验收尾；模块：首页词性入口与反馈展示。
+- [实际工作摘要](prompt-history/v2-feedback-layout/work-summary.md)
+- [原始 Prompt](prompt-history/v2-feedback-layout/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -742,3 +750,5 @@
 - 2026-11-03T04:42:55.213Z · visible_messages_captured · v2-ux-refinement
 - 2026-11-03T04:46:41.491Z · git_commit · v2-ux-refinement · bcfb9a329f78b92625718710e602b74b8c0b10b1
 - 2026-11-03T04:56:33.750Z · git_commit · v2-ux-refinement · f1af4acf031fab225d709516711d1fbfc935623e
+- 2026-11-03T07:48:08.811Z · stage_started · v2-feedback-layout
+- 2026-11-03T08:42:59.360Z · visible_messages_captured · v2-feedback-layout

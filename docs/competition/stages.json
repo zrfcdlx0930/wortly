@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0第四阶段",
-  "currentStage": "v2-ux-refinement",
+  "currentPhase": "V2.0体验收尾",
+  "currentStage": "v2-feedback-layout",
   "stages": [
     {
       "id": "foundation",
@@ -1475,6 +1475,50 @@
         "docs/v2-ux-refinement/verification.md",
         "docs/v2-ux-refinement/comparison.md",
         "docs/v2-ux-refinement/scope-proof.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-feedback-layout",
+      "phase": "V2.0体验收尾",
+      "title": "首屏布局与纠错反馈优化",
+      "module": "首页词性入口与反馈展示",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/pages/HomePage.tsx",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/learning/AnswerRetry.tsx",
+        "src/features/learning/LearningPage.test.tsx",
+        "src/features/gender/GenderPage.tsx",
+        "src/styles/app.css",
+        "src/styles/tokens.css",
+        "src/styles/theme.css",
+        "DESIGN.md",
+        "e2e/feedback-layout.spec.ts",
+        "e2e/home-library.spec.ts",
+        "e2e/ux-refinement.spec.ts",
+        "docs/v2-feedback-layout/",
+        "docs/competition/",
+        "e2e/ui-layout.spec.ts",
+        "src/pages/home-navigation.test.tsx"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-feedback-layout/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-03T07-49-11-807Z-build-before.json",
+        "docs/competition/test-results/2026-11-03T07-49-23-892Z-baseline.json",
+        "docs/competition/test-results/2026-11-03T08-33-55-571Z-unit-first.json",
+        "docs/competition/test-results/2026-11-03T08-34-11-680Z-build-after.json",
+        "docs/competition/test-results/2026-11-03T08-35-19-727Z-unit-fixed.json",
+        "docs/competition/test-results/2026-11-03T08-35-34-345Z-after.json",
+        "docs/competition/test-results/2026-11-03T08-37-38-015Z-unit-confirm.json",
+        "docs/competition/test-results/2026-11-03T08-37-53-626Z-build-confirm.json",
+        "docs/competition/test-results/2026-11-03T08-38-14-195Z-confirm.json",
+        "docs/competition/test-results/2026-11-03T08-41-42-760Z-check.json",
+        "docs/competition/test-results/2026-11-03T08-43-41-907Z-check.json",
+        "docs/competition/test-results/2026-11-03T08-45-55-085Z-friends-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

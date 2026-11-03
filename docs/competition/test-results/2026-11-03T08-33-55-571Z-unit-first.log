@@ -1,0 +1,535 @@
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/features/learning/LearningPage.test.tsx (8 tests | 1 failed) 3003ms
+   ❯ 学习页面与存储解耦 (8)
+     × 首次答错后可立即纠正，继续后评分与首次学习记录保留原始结果 483ms
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 10 passed (11)
+   Start at  16:33:57
+   Duration  13.61s (import 66%, tests 17%, environment 12%, setup 3%, transform 2%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/learning/LearningPage.test.tsx > 学习页面与存储解耦 > 首次答错后可立即纠正，继续后评分与首次学习记录保留原始结果
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "再核对一遍。"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "返回首页，保留进度":
+  [36m<a[39m
+    [33mclass[39m=[32m"back-link"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/"[39m
+  [36m/>[39m
+
+  Name "返回学习首页":
+  [36m<a[39m
+    [33mclass[39m=[32m"back-link"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "隔离学习演示":
+  [36m<h1 />[39m
+
+  Name "纠正成功，可以继续。":
+  [36m<h2[39m
+    [33mtabindex[39m=[32m"-1"[39m
+  [36m/>[39m
+
+  Name "核对后，再迈一步。":
+  [36m<h2 />[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"demo-notice"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"correct-answer"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"learning-retention-note"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mid[39m=[32m"demo-learning-goal-help"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  progressbar:
+
+  Name "本组首次学习进度":
+  [36m<div[39m
+    [33maria-label[39m=[32m"本组首次学习进度"[39m
+    [33maria-valuemax[39m=[32m"5"[39m
+    [33maria-valuemin[39m=[32m"0"[39m
+    [33maria-valuenow[39m=[32m"0"[39m
+    [33mclass[39m=[32m"progress"[39m
+    [33mrole[39m=[32m"progressbar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"learning-answer-feedback"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"answer-retry-result correct"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "立即再选一次":
+  [36m<fieldset[39m
+    [33mclass[39m=[32m"answer-retry"[39m
+    [33mdisabled[39m=[32m""[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<details[39m
+    [33mclass[39m=[32m"learning-options"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "书":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"button button-secondary "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "苹果":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mclass[39m=[32m"button button-secondary "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "房子；住宅":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"button button-secondary "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "水":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"false"[39m
+    [33mclass[39m=[32m"button button-secondary "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "继续":
+  [36m<button[39m
+    [33mclass[39m=[32m"button button-primary "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "演示时间推进24小时":
+  [36m<button[39m
+    [33mclass[39m=[32m"button button-secondary "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  Name "重置演示进度":
+  [36m<button[39m
+    [33mclass[39m=[32m"button button-quiet "[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "学习操作":
+  [36m<aside[39m
+    [33maria-label[39m=[32m"学习操作"[39m
+    [33mclass[39m=[32m"learning-rail"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  combobox:
+
+  Name "演示每日新词目标":
+  [36m<select[39m
+    [33maria-describedby[39m=[32m"demo-learning-goal-help"[39m
+    [33mid[39m=[32m"demo-learning-goal"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  option:
+
+  Name "5 个词 / 天":
+  [36m<option[39m
+    [33mvalue[39m=[32m"5"[39m
+  [36m/>[39m
+
+  Name "10 个词 / 天":
+  [36m<option[39m
+    [33mvalue[39m=[32m"10"[39m
+  [36m/>[39m
+
+  Name "15 个词 / 天":
+  [36m<option[39m
+    [33mvalue[39m=[32m"15"[39m
+  [36m/>[39m
+
+  Name "20 个词 / 天":
+  [36m<option[39m
+    [33mvalue[39m=[32m"20"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"learning-page learning-demo-page"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"back-link"[39m
+        [33mdata-discover[39m=[32m"true"[39m
+        [33mhref[39m=[32m"/"[39m
+      [36m>[39m
+        [36m<svg[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mfill[39m=[32m"currentColor"[39m
+          [33mheight[39m=[32m"18"[39m
+          [33mviewBox[39m=[32m"0 0 256 256"[39m
+          [33mwidth[39m=[32m"18"[39m
+          [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+        [36m>[39m
+          [36m<path[39m
+            [33md[39m=[32m"M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"[39m
+          [36m/>[39m
+        [36m</svg>[39m
+        [0m返回首页，保留进度[0m
+      [36m</a>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<h1>[39m
+            [0m隔离学习演示[0m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m今日首次学习 0 / 10 词 · 每组最多5个新词[0m
+          [36m</p>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"demo-notice"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"demo-label"[39m
+        [36m>[39m
+          [0m隔离演示[0m
+        [36m</span>[39m
+        [0m使用未审核候选的夹具副本，只写入独立演示库，不计入正式记录。[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"learning-progress"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m本组 [0m
+          [0m0[0m
+          [0m / [0m
+          [0m5[0m
+          [0m 词[0m
+        [36m</span>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"本组首次学习进度"[39m
+          [33maria-valuemax[39m=[32m"5"[39m
+          [33maria-valuemin[39m=[32m"0"[39m
+          [33maria-valuenow[39m=[32m"0"[39m
+          [33mclass[39m=[32m"progress"[39m
+          [33mrole[39m=[32m"progressbar"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mstyle[39m=[32m"transform: scaleX(0);"[39m
+          [36m/>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"learning-layout"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"learning-workspace"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33mclass[39m=[32m"learning-feedback-panel corrected"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"38"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"38"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2[39m
+              [33mtabindex[39m=[32m"-1"[39m
+            [36m>[39m
+              [0m纠正成功，可以继续。[0m
+            [36m</h2>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"learning-answer-feedback"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<p>[39m
+                [0m首次选择[0m
+                [0m：[0m
+                [0m书[0m
+              [36m</p>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"correct-answer"[39m
+              [36m>[39m
+                [0m正确答案：[0m
+                [36m<strong>[39m
+                  [0m苹果[0m
+                [36m</strong>[39m
+              [36m</p>[39m
+              [36m<p>[39m
+                [0m当前词条的中文释义是“苹果”，可结合已展示的例句再回想。[0m
+              [36m</p>[39m
+            [36m</div>[39m
+            [36m<fieldset[39m
+              [33mclass[39m=[32m"answer-retry"[39m
+              [33mdisabled[39m=[32m""[39m
+            [36m>[39m
+              [36m<legend>[39m
+                [0m立即再选一次[0m
+              [36m</legend>[39m
+              [36m<p>[39m
+                [0m选择 Apfel 的中文释义[0m
+              [36m</p>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"answer-retry-result correct"[39m
+                [33mrole[39m=[32m"status"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mfill[39m=[32m"currentColor"[39m
+                  [33mheight[39m=[32m"22"[39m
+                  [33mviewBox[39m=[32m"0 0 256 256"[39m
+                  [33mwidth[39m=[32m"22"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [0m这次答对了。首次答错记录保留。[0m
+              [36m</p>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"learning-choices"[39m
+              [36m>[39m
+                [36m<button[39m
+                  [33maria-pressed[39m=[32m"false"[39m
+                  [33mclass[39m=[32m"button button-secondary "[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m书[0m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33maria-pressed[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"button button-secondary "[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m苹果[0m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33maria-pressed[39m=[32m"false"[39m
+                  [33mclass[39m=[32m"button button-secondary "[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m房子；住宅[0m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33maria-pressed[39m=[32m"false"[39m
+                  [33mclass[39m=[32m"button button-secondary "[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0m水[0m
+                [36m</button>[39m
+              [36m</div>[39m
+            [36m</fieldset>[39m
+          [36m</section>[39m
+        [36m</div>[39m
+        [36m<aside[39m
+          [33maria-label[39m=[32m"学习操作"[39m
+          [33mclass[39m=[32m"learning-rail"[39m
+        [36m>[39m
+          [36m<h2>[39m
+            [0m核对后，再迈一步。[0m
+          [36m</h2>[39m
+          [36m<button[39m
+            [33mclass[39m=[32m"button button-primary "[39m
+            [33mtype[39m=[32m"button"[39m
+          [36m>[39m
+            [0m继续[0m
+          [36m</button>[39m
+          [36m<div[39m
+            [33maria-live[39m=[32m"polite"[39m
+            [33mclass[39m=[32m"learning-save-status"[39m
+          [36m/>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"learning-retention-note"[39m
+          [36m>[39m
+            [0m首次学习完成 ≠ 长期记忆成功[0m
+          [36m</p>[39m
+          [36m<details[39m
+            [33mclass[39m=[32m"learning-options"[39m
+          [36m>[39m
+            [36m<summary>[39m
+              [0m学习设置与存储说明[0m
+            [36m</summary>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"learning-options-body"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"goal-control"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"field-label"[39m
+                  [33mfor[39m=[32m"demo-learning-goal"[39m
+                [36m>[39m
+                  [0m演示每日新词目标[0m
+                [36m</label>[39m
+                [36m<select[39m
+                  [33maria-describedby[39m=[32m"demo-learning-goal-help"[39m
+                  [33mid[39m=[32m"demo-learning-goal"[39m
+                [36m>[39m
+                  [36m<option[39m
+                    [33mvalue[39m=[32m"5"[39m
+                  [36m>[39m
+                    [0m5[0m
+                    [0m 个词 / 天[0m
+                  [36m</option>[39m
+                  [36m<option[39m
+                    [33mvalue[39m=[32m"10"[39m
+                  [36m>[39m
+                    [0m10[0m
+                    [0m 个词 / 天[0m
+                  [36m</option>[39m
+                  [36m<option[39m
+                    [33mvalue[39m=[32m"15"[39m
+                  [36m>[39m
+                    [0m15[0m
+                    [0m 个词 / 天[0m
+                  [36m</option>[39m
+                  [36m<option[39m
+                    [33mvalue[39m=[32m"20"[39m
+                  [36m>[39m
+                    [0m20[0m
+                    [0m 个词 / 天[0m
+                  [36m</option>[39m
+                [36m</select>[39m
+                [36m<p[39m
+                  [33mid[39m=[32m"demo-learning-goal-help"[39m
+                [36m>[39m
+                  [0m未开始的小组随目标调整；已开始的小组会保留。[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<p>[39m
+                [0m每次操作提交后自动保存，可关闭或刷新后继续。[0m
+                [0m这里的目标和进度仅属于独立演示库。[0m
+              [36m</p>[39m
+              [36m<p>[39m
+                [0m演示时间：[0m
+                [0m2026/10/20 17:00:00[0m
+                [0m。推进仅影响演示调度，不修改系统时间或正式记录。[0m
+              [36m</p>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"button button-secondary "[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [0m演示时间推进24小时[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"button button-quiet "[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [0m重置演示进度[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</details>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"back-link"[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/"[39m
+          [36m>[39m
+            [0m返回学习首页[0m
+          [36m</a>[39m
+        [36m</aside>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/features/learning/LearningPage.test.tsx:191:19
+    189|     expect(retry.getByRole('status')).toHaveTextContent('这次答对了。')
+    190|     expect(correctButton).toBeDisabled()
+    191|     expect(screen.getByRole('heading', { name: '再核对一遍。' })).toBeVisibl…
+       |                   ^
+    192|     expect(await repository.readSnapshot()).toEqual(original)
+    193|     expect(execute).not.toHaveBeenCalled()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+

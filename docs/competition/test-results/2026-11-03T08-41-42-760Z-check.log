@@ -1,0 +1,601 @@
+
+> wortly@1.0.0 check
+> npm run typecheck && npm run lint && npm run format:check && npm test
+
+
+> wortly@1.0.0 typecheck
+> tsc -b
+
+
+> wortly@1.0.0 lint
+> eslint . --max-warnings 0
+
+
+> wortly@1.0.0 format:check
+> prettier --check .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> wortly@1.0.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/pages/home-navigation.test.tsx (8 tests | 1 failed) 1507ms
+   ❯ 首页入口保留原调度及只读行为 (8)
+     × 新用户可开始正式学习，主题捷径直达主题，浏览不提交事件 911ms
+
+ Test Files  1 failed | 31 passed (32)
+      Tests  1 failed | 211 passed (212)
+   Start at  16:42:42
+   Duration  26.86s (import 59%, environment 21%, tests 14%, setup 4%, transform 1%)
+
+    Isolate  32 workers spawned · ~2.90s startup each (spawn + environment, per file)
+             at least ~3.28s faster with isolate: false — reuses workers across files instead of one per file
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pages/home-navigation.test.tsx > 首页入口保留原调度及只读行为 > 新用户可开始正式学习，主题捷径直达主题，浏览不提交事件
+TestingLibraryElementError: Unable to find an accessible element with the role "heading" and name "从生活里，认识德语"
+
+Here are the accessible roles:
+
+  heading:
+
+  Name "Hallo，今天也见面了。":
+  [36m<h1 />[39m
+
+  Name "今天的几个新朋友":
+  [36m<h2[39m
+    [33mid[39m=[32m"daily-title"[39m
+  [36m/>[39m
+
+  Name "温故，才能知新":
+  [36m<h2 />[39m
+
+  Name "一点一滴，连续 0 天":
+  [36m<h2 />[39m
+
+  Name "Der / Die / Das 词性训练":
+  [36m<h2[39m
+    [33mid[39m=[32m"home-gender-title"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"initial-state-notice"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"daily-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"daily-empty-status"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p />[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "今天的几个新朋友":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"daily-title"[39m
+    [33mclass[39m=[32m"daily-card"[39m
+  [36m/>[39m
+
+  Name "连续学习未开始":
+  [36m<section[39m
+    [33maria-label[39m=[32m"连续学习未开始"[39m
+    [33mclass[39m=[32m"streak-card"[39m
+  [36m/>[39m
+
+  Name "Der / Die / Das 词性训练":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"home-gender-title"[39m
+    [33mclass[39m=[32m"home-gender-entry"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  strong:
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  Name "":
+  [36m<strong />[39m
+
+  --------------------------------------------------
+  progressbar:
+
+  Name "今日首次学习进度":
+  [36m<div[39m
+    [33maria-label[39m=[32m"今日首次学习进度"[39m
+    [33maria-valuemax[39m=[32m"10"[39m
+    [33maria-valuemin[39m=[32m"0"[39m
+    [33maria-valuenow[39m=[32m"0"[39m
+    [33mclass[39m=[32m"progress"[39m
+    [33mrole[39m=[32m"progressbar"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  link:
+
+  Name "开始学习":
+  [36m<a[39m
+    [33mclass[39m=[32m"button button-primary"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/learn"[39m
+  [36m/>[39m
+
+  Name "温故，才能知新 待复习 0 个词 暂无到期词 · 点击查看复习计划":
+  [36m<a[39m
+    [33mclass[39m=[32m"review-card"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/review"[39m
+  [36m/>[39m
+
+  Name "开始词性训练":
+  [36m<a[39m
+    [33mclass[39m=[32m"button button-primary"[39m
+    [33mdata-discover[39m=[32m"true"[39m
+    [33mhref[39m=[32m"/gender"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  img:
+
+  Name "周一暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周一暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "周二暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周二暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "周三暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周三暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "周四暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周四暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "周五暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周五暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "周六暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周六暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "周日暂无学习记录":
+  [36m<span[39m
+    [33maria-label[39m=[32m"周日暂无学习记录"[39m
+    [33mclass[39m=[32m"day-dot "[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "当前路径":
+  [36m<output[39m
+    [33maria-label[39m=[32m"当前路径"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"home-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"page-heading"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<h1>[39m
+            [0mHallo，今天也见面了。[0m
+          [36m</h1>[39m
+          [36m<p>[39m
+            [0m每天一点德语，让新的世界近一点。[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"welcome-stamp"[39m
+          [33mlang[39m=[32m"de"[39m
+        [36m>[39m
+          [0mSchön, dass du da bist.[0m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"initial-state-notice"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"initial-state-label"[39m
+        [36m>[39m
+          [0m未开始[0m
+        [36m</span>[39m
+        [0m先从每日新词开始，熟悉后再尝试词性训练。[0m
+      [36m</p>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"home-grid"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"daily-title"[39m
+          [33mclass[39m=[32m"daily-card"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex items-center justify-between gap-4"[39m
+          [36m>[39m
+            [36m<h2[39m
+              [33mid[39m=[32m"daily-title"[39m
+            [36m>[39m
+              [0m今天的几个新朋友[0m
+            [36m</h2>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"small-tag"[39m
+            [36m>[39m
+              [0m每日新词[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"daily-description"[39m
+          [36m>[39m
+            [0m认识单词 → 基础检测 → 完成学习[0m
+          [36m</p>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"daily-count"[39m
+          [36m>[39m
+            [36m<strong>[39m
+              [0m0[0m
+            [36m</strong>[39m
+            [36m<span>[39m
+              [0m/ [0m
+              [0m10[0m
+              [0m 词 · 今日首次学习[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"今日首次学习进度"[39m
+            [33maria-valuemax[39m=[32m"10"[39m
+            [33maria-valuemin[39m=[32m"0"[39m
+            [33maria-valuenow[39m=[32m"0"[39m
+            [33mclass[39m=[32m"progress"[39m
+            [33mrole[39m=[32m"progressbar"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mstyle[39m=[32m"transform: scaleX(0);"[39m
+            [36m/>[39m
+          [36m</div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"daily-empty-status"[39m
+          [36m>[39m
+            [0m今日尚未开始，先认识几个新词。[0m
+          [36m</p>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"button button-primary"[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/learn"[39m
+          [36m>[39m
+            [0m开始学习[0m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"currentColor"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mviewBox[39m=[32m"0 0 256 256"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</a>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"demo-caption"[39m
+          [36m>[39m
+            [0m当前计划10词 · 完成不代表长期掌握[0m
+          [36m</span>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"home-learning-links"[39m
+          [36m/>[39m
+        [36m</section>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"home-side"[39m
+        [36m>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"review-card"[39m
+            [33mdata-discover[39m=[32m"true"[39m
+            [33mhref[39m=[32m"/review"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"section-icon"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mviewBox[39m=[32m"0 0 256 256"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M240,56v48a8,8,0,0,1-8,8H184a8,8,0,0,1,0-16H211.4L184.81,71.64l-.25-.24a80,80,0,1,0-1.67,114.78,8,8,0,0,1,11,11.63A95.44,95.44,0,0,1,128,224h-1.32A96,96,0,1,1,195.75,60L224,85.8V56a8,8,0,1,1,16,0Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</div>[39m
+            [36m<div>[39m
+              [36m<h2>[39m
+                [0m温故，才能知新[0m
+              [36m</h2>[39m
+              [36m<p>[39m
+                [0m待复习 [0m
+                [36m<strong>[39m
+                  [0m0[0m
+                [36m</strong>[39m
+                [0m 个词[0m
+              [36m</p>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"muted text-sm"[39m
+              [36m>[39m
+                [0m暂无到期词 · 点击查看复习计划[0m
+              [36m</span>[39m
+            [36m</div>[39m
+          [36m</a>[39m
+          [36m<section[39m
+            [33maria-label[39m=[32m"连续学习未开始"[39m
+            [33mclass[39m=[32m"streak-card"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"streak-title"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mheight[39m=[32m"24"[39m
+                [33mviewBox[39m=[32m"0 0 256 256"[39m
+                [33mwidth[39m=[32m"24"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M208,144a80,80,0,0,1-160,0c0-30.57,14.42-58.26,31-80l33,32,26.27-72C159.86,41.92,208,88.15,208,144Z"[39m
+                  [33mopacity[39m=[32m"0.2"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<h2>[39m
+                [0m一点一滴，连续 [0m
+                [36m<strong>[39m
+                  [0m0[0m
+                [36m</strong>[39m
+                [0m 天[0m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"week-row"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"false"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m一[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周一暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"true"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m二[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周二暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"false"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m三[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周三暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"false"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m四[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周四暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"false"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m五[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周五暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"false"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m六[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周六暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mdata-today[39m=[32m"false"[39m
+              [36m>[39m
+                [36m<span>[39m
+                  [0m日[0m
+                [36m</span>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"周日暂无学习记录"[39m
+                  [33mclass[39m=[32m"day-dot "[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"day-empty"[39m
+                  [36m/>[39m
+                [36m</span>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<p>[39m
+              [0m还没有连续学习记录，从第一天开始。[0m
+            [36m</p>[39m
+          [36m</section>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"home-gender-title"[39m
+        [33mclass[39m=[32m"home-gender-entry"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<h2[39m
+            [33mid[39m=[32m"home-gender-title"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mlang[39m=[32m"de"[39m
+            [36m>[39m
+              [0mDer / Die / Das[0m
+            [36m</span>[39m
+            [0m 词性训练[0m
+          [36m</h2>[39m
+          [36m<p>[39m
+            [0m看名词、选冠词，单独练习词性判断。[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"button button-primary"[39m
+          [33mdata-discover[39m=[32m"true"[39m
+          [33mhref[39m=[32m"/gender"[39m
+        [36m>[39m
+          [0m开始词性训练[0m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mheight[39m=[32m"20"[39m
+            [33mviewBox[39m=[32m"0 0 256 256"[39m
+            [33mwidth[39m=[32m"20"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</a>[39m
+      [36m</section>[39m
+    [36m</div>[39m
+    [36m<output[39m
+      [33maria-label[39m=[32m"当前路径"[39m
+    [36m>[39m
+      [0m/[0m
+    [36m</output>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/pages/home-navigation.test.tsx:87:10
+     85|     const shortcuts = within(
+     86|       screen
+     87|         .getByRole('heading', { name: '从生活里，认识德语' })
+       |          ^
+     88|         .closest('section')!,
+     89|     )
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+

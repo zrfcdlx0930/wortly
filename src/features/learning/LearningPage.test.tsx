@@ -188,7 +188,13 @@ describe('学习页面与存储解耦', () => {
     })
     expect(retry.getByRole('status')).toHaveTextContent('这次答对了。')
     expect(correctButton).toBeDisabled()
-    expect(screen.getByRole('heading', { name: '再核对一遍。' })).toBeVisible()
+    expect(
+      screen.getByRole('heading', { name: '纠正成功，可以继续。' }),
+    ).toBeVisible()
+    expect(
+      screen.queryByRole('heading', { name: '再核对一遍。' }),
+    ).not.toBeInTheDocument()
+    expect(retry.getByRole('status')).toHaveTextContent('首次答错记录保留')
     expect(await repository.readSnapshot()).toEqual(original)
     expect(execute).not.toHaveBeenCalled()
     expect(recordSummary(original)).toMatchObject({
@@ -238,6 +244,9 @@ describe('学习页面与存储解耦', () => {
     await user.click(await screen.findByRole('button', { name: wrong.label }))
     await screen.findByRole('group', { name: '立即再选一次' })
     const retry = within(screen.getByRole('group', { name: '立即再选一次' }))
+    await waitFor(() =>
+      expect(retry.getByRole('button', { name: correct.label })).toBeEnabled(),
+    )
     retry.getByRole('button', { name: correct.label }).focus()
     await user.keyboard('{Enter}')
     expect(retry.getByRole('status')).toHaveTextContent('这次答对了。')

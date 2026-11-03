@@ -6,12 +6,10 @@ import {
 } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { InitialStateNotice, PageHeading, Progress } from '../components/ui'
-import { themes } from '../domain/themes'
 import { learningStats, dailyPlan } from '../domain/learning/engine'
 import { localDay } from '../domain/learning/model'
 import { useLearning } from '../features/learning/context'
 import { LearningStorageStatus } from '../features/learning/LearningStatus'
-import { ThemeIcon } from '../components/ThemeIcon'
 import {
   activeFlow,
   recommendedFlow,
@@ -99,7 +97,6 @@ export function HomePage() {
           </span>
           <div className="home-learning-links">
             {reviews.due > 0 && <Link to="/learn">跳过积压，继续新词</Link>}
-            <Link to="/gender">Der / Die / Das 词性训练</Link>
           </div>
         </section>
         <div className="home-side">
@@ -157,36 +154,20 @@ export function HomePage() {
           </section>
         </div>
       </div>
-      <section className="home-explore">
-        <div className="section-heading">
-          <h2>从生活里，认识德语</h2>
-          <Link to="/library">
-            全部主题
-            <ArrowUpRight size={17} aria-hidden="true" />
-          </Link>
+      <section
+        className="home-gender-entry"
+        aria-labelledby="home-gender-title"
+      >
+        <div>
+          <h2 id="home-gender-title">
+            <span lang="de">Der / Die / Das</span> 词性训练
+          </h2>
+          <p>看名词、选冠词，单独练习词性判断。</p>
         </div>
-        <div className="theme-preview-grid">
-          {themes.slice(0, 3).map((theme) => (
-            <Link
-              to={`/library/${theme.id}`}
-              className="theme-preview"
-              key={theme.id}
-            >
-              <span className="theme-icon">
-                <ThemeIcon name={theme.icon} />
-              </span>
-              <div>
-                <h3>{theme.name}</h3>
-                <p lang="de">{theme.german}</p>
-              </div>
-              <ArrowUpRight
-                className="preview-arrow"
-                size={19}
-                aria-hidden="true"
-              />
-            </Link>
-          ))}
-        </div>
+        <Link className="button button-primary" to="/gender">
+          开始词性训练
+          <ArrowUpRight size={20} aria-hidden="true" />
+        </Link>
       </section>
     </div>
   )

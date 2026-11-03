@@ -71,7 +71,7 @@ function activeState(flow: 'learn' | 'review' | 'reinforce'): LearningState {
 }
 
 describe('首页入口保留原调度及只读行为', () => {
-  it('新用户可开始正式学习，主题捷径直达主题，浏览不提交事件', () => {
+  it('新用户可开始正式学习，进入独立词性训练不提交学习事件', () => {
     const value = open()
     const before = structuredClone(value.data)
     expect(screen.getByRole('link', { name: '开始学习' })).toHaveAttribute(
@@ -82,20 +82,17 @@ describe('首页入口保留原调度及只读行为', () => {
       screen.getByRole('link', { name: /温故，才能知新/ }),
     ).toHaveAttribute('href', '/review')
     expect(screen.queryByRole('link', { name: /演示/ })).not.toBeInTheDocument()
-    const shortcuts = within(
+    expect(
+      screen.queryByRole('heading', { name: '从生活里，认识德语' }),
+    ).not.toBeInTheDocument()
+    const training = within(
       screen
-        .getByRole('heading', { name: '从生活里，认识德语' })
+        .getByRole('heading', { name: 'Der / Die / Das 词性训练' })
         .closest('section')!,
-    )
-      .getAllByRole('link')
-      .slice(1)
-    expect(shortcuts.map((link) => link.getAttribute('href'))).toEqual([
-      '/library/greetings',
-      '/library/food',
-      '/library/family',
-    ])
-    fireEvent.click(shortcuts[1]!)
-    expect(screen.getByLabelText('当前路径')).toHaveTextContent('/library/food')
+    ).getByRole('link', { name: '开始词性训练' })
+    expect(training).toHaveAttribute('href', '/gender')
+    fireEvent.click(training)
+    expect(screen.getByLabelText('当前路径')).toHaveTextContent('/gender')
     expect(value.send).not.toHaveBeenCalled()
     expect(value.data).toEqual(before)
   })

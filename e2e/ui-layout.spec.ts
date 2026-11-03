@@ -112,7 +112,7 @@ test('低窗口、200% 等效视口与放大字体下保留完整可滚动内容
               ? page.locator('.panel-footnote')
               : route === '/library'
                 ? page.locator('.inline-callout')
-                : page.locator('.home-explore')
+                : page.locator('.home-gender-entry')
       await tail.scrollIntoViewIfNeeded()
       const bounds = await tail.boundingBox()
       expect(bounds).not.toBeNull()

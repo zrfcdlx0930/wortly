@@ -1,0 +1,61 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/feedback-layout.spec.ts
+
+
+Running 6 tests using 4 workers
+
+  x  1 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1280x720 light 首屏、纠正状态与词性反馈 (3.2s)
+  ok 3 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1366x768 dark 首屏、纠正状态与词性反馈 (9.3s)
+  ok 4 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1366x768 light 首屏、纠正状态与词性反馈 (9.3s)
+  ok 2 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1920x1080 light 首屏、纠正状态与词性反馈 (9.5s)
+  ok 5 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 320x844 light 首屏、纠正状态与词性反馈 (8.3s)
+  ok 6 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 390x844 dark 首屏、纠正状态与词性反馈 (6.9s)
+
+
+  1) [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1280x720 light 首屏、纠正状态与词性反馈 ───────────────────
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 645
+    Received:    651.09375
+
+      52 |     main = (await page.locator('main').boundingBox())!
+      53 |   expect(box.y).toBeGreaterThanOrEqual(main.y)
+    > 54 |   expect(box.y + box.height).toBeLessThanOrEqual(main.y + main.height + 1)
+         |                              ^
+      55 | }
+      56 | for (const [width, height, theme] of [
+      57 |   [1280, 720, 'light'],
+        at inside ([PROJECT_ROOT]/e2e\feedback-layout.spec.ts:54:30)
+        at [PROJECT_ROOT]/e2e\feedback-layout.spec.ts:119:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\feedback-layout-1280x720-light-首屏、纠正状态与词性反馈-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\feedback-layout-1280x720-light-首屏、纠正状态与词性反馈-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\feedback-layout-1280x720-light-首屏、纠正状态与词性反馈-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\feedback-layout-1280x720-light-首屏、纠正状态与词性反馈-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1280x720 light 首屏、纠正状态与词性反馈 ────────────────────
+  5 passed (20.3s)
+[WebServer] (node:40468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:65880) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:61704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:71580) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:45720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:67924) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

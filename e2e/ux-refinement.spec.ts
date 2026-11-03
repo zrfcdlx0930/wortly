@@ -110,7 +110,9 @@ for (const [width, height] of [
         '.daily-description': 15,
         '.demo-caption': 14,
         '.initial-state-notice': 14,
-        '.home-learning-links': 14,
+        ...(phase === 'before'
+          ? { '.home-learning-links': 14 }
+          : { '.home-gender-entry p': 15 }),
       })
       if (phase === 'after') {
         await expect(page.locator('.daily-description')).toContainText(
@@ -119,7 +121,7 @@ for (const [width, height] of [
         expect(
           (await page
             .getByRole('link', {
-              name: 'Der / Die / Das 词性训练',
+              name: '开始词性训练',
               exact: true,
             })
             .boundingBox())!.height,

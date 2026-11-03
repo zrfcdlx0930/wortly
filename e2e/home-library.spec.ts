@@ -9,7 +9,7 @@ for (const [width, height] of [
   [1366, 768],
   [1920, 1080],
 ] as const) {
-  test(`${width}x${height} 原布局与普鲁士蓝：双主题、主操作和主题捷径`, async ({
+  test(`${width}x${height} 普鲁士蓝：双主题、主操作、词性入口与词库导航`, async ({
     page,
   }) => {
     test.setTimeout(120000)
@@ -64,14 +64,30 @@ for (const [width, height] of [
           .boundingBox()
       expect(button!.y + button!.height).toBeLessThanOrEqual(nav!.y)
       expect(button!.height).toBeGreaterThanOrEqual(44)
-      const shortcuts = page.locator('.theme-preview')
-      await expect(shortcuts).toHaveCount(3)
-      await expect(shortcuts.nth(1)).toHaveAttribute('href', '#/library/food')
+      await expect(page.locator('.theme-preview')).toHaveCount(0)
+      const training = page
+        .locator('.home-gender-entry')
+        .getByRole('link', { name: '开始词性训练', exact: true })
+      await expect(training).toHaveAttribute('href', '#/gender')
+      expect((await training.boundingBox())!.height).toBeGreaterThanOrEqual(44)
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
         path: `docs/public-release/screenshots/${width}-${mode}-home.png`,
       })
-      await shortcuts.nth(1).click()
+      await training.click()
+      await expect(page).toHaveURL(/#\/gender$/)
+      await expect(
+        page.getByRole('button', { name: '开始词性训练', exact: true }),
+      ).toBeVisible()
+      await page
+        .getByRole('link', { name: '返回学习首页，保留训练', exact: true })
+        .click()
+      await page
+        .getByRole('navigation', { name: '主导航' })
+        .getByRole('link', { name: '主题词库', exact: true })
+        .click()
+      await expect(page.locator('.theme-card')).toHaveCount(8)
+      await page.locator('.theme-content-link[href="#/library/food"]').click()
       await expect(page).toHaveURL(/#\/library\/food$/)
       await expect(page.locator('.entry-list > li')).toHaveCount(10)
       await page.goto('/#/library')

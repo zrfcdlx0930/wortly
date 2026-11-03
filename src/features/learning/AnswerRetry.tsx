@@ -7,9 +7,11 @@ import type { LearningQuestion } from '../../domain/learning/model'
 export function AnswerRetry({
   question,
   disabled,
+  onCorrect,
 }: {
   question: LearningQuestion
   disabled: boolean
+  onCorrect?: () => void
 }) {
   const [selectedKey, setSelectedKey] = useState<string | null>(null)
   const correct = selectedKey === question.correctKey
@@ -28,9 +30,9 @@ export function AnswerRetry({
             <XCircle size={22} aria-hidden="true" />
           ))}
         {selectedKey === null
-          ? '首次答错已记录；这里可立即纠正，不改变评分。'
+          ? '首次答错已记录，可立即重选。'
           : correct
-            ? '这次答对了。首次答错记录保留，可继续学习。'
+            ? '这次答对了。首次答错记录保留。'
             : '还没选对，再试一次。首次答错记录保留。'}
       </p>
       <div className="learning-choices">
@@ -39,7 +41,10 @@ export function AnswerRetry({
             key={choice.key}
             variant="secondary"
             aria-pressed={selectedKey === choice.key}
-            onClick={() => setSelectedKey(choice.key)}
+            onClick={() => {
+              setSelectedKey(choice.key)
+              if (choice.key === question.correctKey) onCorrect?.()
+            }}
           >
             {choice.label}
           </Button>

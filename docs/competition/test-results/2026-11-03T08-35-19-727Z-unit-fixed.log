@@ -1,0 +1,32 @@
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/features/learning/LearningPage.test.tsx (8 tests | 1 failed) 2967ms
+   ❯ 学习页面与存储解耦 (8)
+     × 刷新仍恢复首次错误，键盘可纠正，也可不纠正而直接继续 336ms
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 10 passed (11)
+   Start at  16:35:21
+   Duration  12.19s (import 64%, tests 19%, environment 12%, setup 3%, transform 2%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/features/learning/LearningPage.test.tsx > 学习页面与存储解耦 > 刷新仍恢复首次错误，键盘可纠正，也可不纠正而直接继续
+Error: expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  这次答对了。
+Received:
+  首次答错已记录，可立即重选。
+ ❯ src/features/learning/LearningPage.test.tsx:249:39
+    247|     retry.getByRole('button', { name: correct.label }).focus()
+    248|     await user.keyboard('{Enter}')
+    249|     expect(retry.getByRole('status')).toHaveTextContent('这次答对了。')
+       |                                       ^
+    250|     const saved = await repository.readSnapshot()
+    251|     view.unmount()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+

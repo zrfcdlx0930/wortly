@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { CheckCircle, XCircle, ArrowLeft } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { Button, PageHeading, Progress } from '../../components/ui'
@@ -19,7 +19,11 @@ export default function LearningPage() {
   const { data, scope, pool, day, now, ready, error, busy, send } =
     useLearning()
   const stepHeading = useRef<HTMLHeadingElement>(null)
+  // 仅同步当前纠正的视觉状态；原始答案与学习命令保持独立。
+  const [correctedStep, setCorrectedStep] = useState<string | null>(null)
   const session = data.session
+  const feedbackStep = session ? `${session.id}:${session.sequence}` : null
+  const corrected = feedbackStep !== null && correctedStep === feedbackStep
   const phase = session?.phase
   const wordId = session?.task.wordId
   const dimension = session?.question?.dimension
@@ -188,9 +192,9 @@ export default function LearningPage() {
           {active && session.phase === 'feedback' && session.feedback && (
             <section
               key={`${session.id}:${session.sequence}`}
-              className={`learning-feedback-panel ${session.feedback.correct ? 'correct' : 'incorrect'}`}
+              className={`learning-feedback-panel ${session.feedback.correct ? 'correct' : corrected ? 'corrected' : 'incorrect'}`}
             >
-              {session.feedback.correct ? (
+              {session.feedback.correct || corrected ? (
                 <CheckCircle size={38} aria-hidden="true" />
               ) : (
                 <XCircle size={38} aria-hidden="true" />
@@ -198,23 +202,26 @@ export default function LearningPage() {
               <h2 ref={stepHeading} tabIndex={-1}>
                 {session.feedback.correct
                   ? '回答正确，继续核对。'
-                  : '再核对一遍。'}
+                  : corrected
+                    ? '纠正成功，可以继续。'
+                    : '再核对一遍。'}
               </h2>
               <div role="status" className="learning-answer-feedback">
-                <p>你的答案：{session.feedback.selectedLabel}</p>
+                <p>
+                  {session.feedback.correct ? '你的答案' : '首次选择'}：
+                  {session.feedback.selectedLabel}
+                </p>
                 <p className="correct-answer">
                   正确答案：<strong>{session.feedback.correctLabel}</strong>
                 </p>
                 <p>{session.feedback.explanation}</p>
-                {!session.feedback.correct && (
-                  <p>
-                    已记录{dimensionNames[session.feedback.dimension]}
-                    错误；下方可立即重选，首次记录会保留。本组条件允许时还会安排重练。
-                  </p>
-                )}
               </div>
               {!session.feedback.correct && session.question && (
-                <AnswerRetry question={session.question} disabled={busy} />
+                <AnswerRetry
+                  question={session.question}
+                  disabled={busy}
+                  onCorrect={() => setCorrectedStep(feedbackStep)}
+                />
               )}
             </section>
           )}
