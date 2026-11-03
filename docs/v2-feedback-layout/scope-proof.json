@@ -1,0 +1,46 @@
+{
+  "capturedAt": "2026-11-03T08:47:13.319Z",
+  "baseline": "3ccfdd8",
+  "branch": "codex/v2-feedback-layout",
+  "protectedPaths": [
+    "src/domain",
+    "src/storage",
+    "src/content",
+    "src/app",
+    "src/features/learning/LearningProvider.tsx",
+    "src/features/learning/context.ts",
+    "src/features/learning/catalog.ts",
+    "src/features/review",
+    "src/features/backup",
+    "src/features/lexicon",
+    "public",
+    "submission",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts"
+  ],
+  "diff": "",
+  "compared": [
+    {
+      "file": "src/features/learning/LearningPage.tsx",
+      "commandCount": 6,
+      "unchanged": true
+    },
+    {
+      "file": "src/features/learning/AnswerRetry.tsx",
+      "commandCount": 0,
+      "unchanged": true
+    },
+    {
+      "file": "src/features/gender/GenderPage.tsx",
+      "commandCount": 5,
+      "unchanged": true
+    }
+  ],
+  "existingColorDeclarationsUnchanged": true,
+  "newDisplayState": "仅会话+步骤的临时纠正标识，不写库、不发学习命令",
+  "master": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "previousBranch": "3ccfdd8f287905166216a73dc3786f3a775f11e4",
+  "pushed": false,
+  "deployed": false
+}

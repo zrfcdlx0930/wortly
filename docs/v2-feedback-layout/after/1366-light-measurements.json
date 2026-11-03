@@ -1,0 +1,36 @@
+{
+  "phase": "after",
+  "width": 1366,
+  "height": 768,
+  "theme": "light",
+  "home": {
+    "scrollTop": 0,
+    "scrollHeight": 636,
+    "clientHeight": 636,
+    "windowScrollY": 0
+  },
+  "retry-wrong": {
+    "scrollTop": 0,
+    "scrollHeight": 712,
+    "clientHeight": 712,
+    "windowScrollY": 0
+  },
+  "retry-corrected": {
+    "scrollTop": 0,
+    "scrollHeight": 712,
+    "clientHeight": 712,
+    "windowScrollY": 0
+  },
+  "gender-wrong": {
+    "scrollTop": 0,
+    "scrollHeight": 712,
+    "clientHeight": 712,
+    "windowScrollY": 0
+  },
+  "gender-correct": {
+    "scrollTop": 0,
+    "scrollHeight": 712,
+    "clientHeight": 712,
+    "windowScrollY": 0
+  }
+}

@@ -280,7 +280,7 @@
 - [实际工作摘要](prompt-history/v2-feedback-layout/work-summary.md)
 - [原始 Prompt](prompt-history/v2-feedback-layout/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：2376c30。
 
 ## 本地归档事件
 
@@ -752,3 +752,4 @@
 - 2026-11-03T04:56:33.750Z · git_commit · v2-ux-refinement · f1af4acf031fab225d709516711d1fbfc935623e
 - 2026-11-03T07:48:08.811Z · stage_started · v2-feedback-layout
 - 2026-11-03T08:42:59.360Z · visible_messages_captured · v2-feedback-layout
+- 2026-11-03T08:48:51.529Z · git_commit · v2-feedback-layout · 2376c30523df841c0fdf462f91409aa3d81cb1f4

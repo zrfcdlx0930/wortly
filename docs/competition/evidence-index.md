@@ -4,7 +4,7 @@
 
 当前阶段：V2.0体验收尾；当前归档任务：v2-feedback-layout。
 
-索引覆盖的内容提交：3ccfdd8f287905166216a73dc3786f3a775f11e4。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：2376c30523df841c0fdf462f91409aa3d81cb1f4。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -430,6 +430,7 @@
 - [confirm](test-results/2026-11-03T08-38-14-195Z-confirm.json)：退出码 0，2026-11-03T08:38:14.195Z，57173ms；[原始输出](test-results/2026-11-03T08-38-14-195Z-confirm.log)
 - [check](test-results/2026-11-03T08-41-42-760Z-check.json)：退出码 1，2026-11-03T08:41:42.760Z，86956ms；[原始输出](test-results/2026-11-03T08-41-42-760Z-check.log)
 - [check](test-results/2026-11-03T08-43-41-907Z-check.json)：退出码 0，2026-11-03T08:43:41.907Z，93978ms；[原始输出](test-results/2026-11-03T08-43-41-907Z-check.log)
+- [friends-build](test-results/2026-11-03T08-45-55-085Z-friends-build.json)：退出码 0，2026-11-03T08:45:55.085Z，20102ms；[原始输出](test-results/2026-11-03T08-45-55-085Z-friends-build.log)
 
 ## 快速入口
 

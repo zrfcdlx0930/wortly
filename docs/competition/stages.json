@@ -1518,7 +1518,11 @@
         "docs/competition/test-results/2026-11-03T08-38-14-195Z-confirm.json",
         "docs/competition/test-results/2026-11-03T08-41-42-760Z-check.json",
         "docs/competition/test-results/2026-11-03T08-43-41-907Z-check.json",
-        "docs/competition/test-results/2026-11-03T08-45-55-085Z-friends-build.json"
+        "docs/competition/test-results/2026-11-03T08-45-55-085Z-friends-build.json",
+        "docs/competition/test-results/2026-11-03T08-46-15-343Z-e2e-full.json",
+        "docs/v2-feedback-layout/verification.md",
+        "docs/v2-feedback-layout/comparison.md",
+        "docs/v2-feedback-layout/scope-proof.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
