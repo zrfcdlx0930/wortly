@@ -280,7 +280,15 @@
 - [实际工作摘要](prompt-history/v2-feedback-layout/work-summary.md)
 - [原始 Prompt](prompt-history/v2-feedback-layout/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：2376c30、c10f978。
+- 已关联提交：2376c30、c10f978、bd0d6c5。
+
+## v2-release-audit · 数据安全与发布兼容性全面审查
+
+- 阶段：V2.0发布审查；模块：迁移验证及发布预案。
+- [实际工作摘要](prompt-history/v2-release-audit/work-summary.md)
+- [原始 Prompt](prompt-history/v2-release-audit/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -754,3 +762,4 @@
 - 2026-11-03T08:42:59.360Z · visible_messages_captured · v2-feedback-layout
 - 2026-11-03T08:48:51.529Z · git_commit · v2-feedback-layout · 2376c30523df841c0fdf462f91409aa3d81cb1f4
 - 2026-11-03T08:54:06.103Z · git_commit · v2-feedback-layout · c10f978ad28594f2df77f0c703dfa6752ca6c099
+- 2026-11-03T09:11:11.794Z · stage_started · v2-release-audit

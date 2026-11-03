@@ -1,0 +1,16 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/release-audit.spec.ts
+
+
+Running 3 tests using 1 worker
+
+  ok 1 [chromium] › e2e\release-audit.spec.ts:242:1 › 线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启及旧版回退边界 (29.2s)
+  ok 2 [chromium] › e2e\release-audit.spec.ts:488:1 › 新用户初始化、旧版真实备份及V2完整备份恢复，跨模式拒绝 (1.6s)
+  ok 3 [chromium] › e2e\release-audit.spec.ts:561:1 › 非配合旧标签页阻止升级时明确提示，关闭连接后重试且保留旧数据 (1.1s)
+
+  3 passed (35.0s)
+[WebServer] (node:51412) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:71076) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

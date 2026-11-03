@@ -100,7 +100,8 @@ function prepare() {
   const sourceDigest = sha(
     sources.map((file) => file + ':' + sha(fs.readFileSync(file))).join('\n'),
   )
-  const buildId = `wortly-v1.0.0-${sourceDigest.slice(0, 10)}`
+  const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
+  const buildId = `wortly-v${version}-${sourceDigest.slice(0, 10)}`
   if (!process.env.npm_execpath) throw Error('请运行npm run build:release')
   const built = spawnSync(
     process.execPath,
@@ -123,7 +124,7 @@ function prepare() {
   if (!directory.startsWith(root + path.sep)) throw Error('输出越界')
   const info = {
     edition: 'standard',
-    version: '1.0.0',
+    version,
     buildId,
     builtAt: new Date().toISOString(),
     sourceCommit: execFileSync('git', ['rev-parse', 'HEAD'], {

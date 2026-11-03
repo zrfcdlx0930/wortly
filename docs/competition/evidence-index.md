@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0体验收尾；当前归档任务：v2-feedback-layout。
+当前阶段：V2.0发布审查；当前归档任务：v2-release-audit。
 
-索引覆盖的内容提交：c10f978ad28594f2df77f0c703dfa6752ca6c099。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：bd0d6c55570c6027e7a0e1aa14260e1a51b55ed8。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -52,6 +52,7 @@
 - **德语名词词性专项训练**： [Prompt](prompt-history/v2-gender-training/original-prompt.txt) · [工作摘要](prompt-history/v2-gender-training/work-summary.md) · [可见消息](prompt-history/v2-gender-training/visible-messages-2026-11-02T13-13-52-698Z.md) · 待手动导出
 - **新手指引与阅读体验优化**： [Prompt](prompt-history/v2-ux-refinement/original-prompt.txt) · [工作摘要](prompt-history/v2-ux-refinement/work-summary.md) · [可见消息](prompt-history/v2-ux-refinement/visible-messages-2026-11-03T04-42-55-206Z.md) · 待手动导出
 - **首屏布局与纠错反馈优化**： [Prompt](prompt-history/v2-feedback-layout/original-prompt.txt) · [工作摘要](prompt-history/v2-feedback-layout/work-summary.md) · [可见消息](prompt-history/v2-feedback-layout/visible-messages-2026-11-03T08-42-59-348Z.md) · 待手动导出
+- **数据安全与发布兼容性全面审查**： [Prompt](prompt-history/v2-release-audit/original-prompt.txt) · [工作摘要](prompt-history/v2-release-audit/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

@@ -1,0 +1,47 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/release-audit.spec.ts
+
+
+Running 3 tests using 1 worker
+
+  x  1 [chromium] › e2e\release-audit.spec.ts:241:1 › 线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启及旧版回退边界 (4.0m)
+  -  2 [chromium] › e2e\release-audit.spec.ts:485:1 › 新用户初始化、旧版真实备份及V2完整备份恢复，跨模式拒绝
+  -  3 [chromium] › e2e\release-audit.spec.ts:558:1 › 非配合旧标签页阻止升级时明确提示，关闭连接后重试且保留旧数据
+
+
+  1) [chromium] › e2e\release-audit.spec.ts:241:1 › 线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启及旧版回退边界 ───────────
+
+    Test timeout of 240000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\test-failed-3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\error-context.md
+
+    Error Context: test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\release-audit-线上实际V1资源→V2：双库真实迁移、SW更新、离线-重启及旧版回退边界-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\release-audit.spec.ts:241:1 › 线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启及旧版回退边界 ────────────
+  2 did not run
+[WebServer] (node:71072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:37328) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

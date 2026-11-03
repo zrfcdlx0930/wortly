@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0体验收尾",
-  "currentStage": "v2-feedback-layout",
+  "currentPhase": "V2.0发布审查",
+  "currentStage": "v2-release-audit",
   "stages": [
     {
       "id": "foundation",
@@ -1523,6 +1523,34 @@
         "docs/v2-feedback-layout/verification.md",
         "docs/v2-feedback-layout/comparison.md",
         "docs/v2-feedback-layout/scope-proof.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-release-audit",
+      "phase": "V2.0发布审查",
+      "title": "数据安全与发布兼容性全面审查",
+      "module": "迁移验证及发布预案",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/v2-release-audit/",
+        "docs/competition/",
+        "e2e/release-audit.spec.ts",
+        "package.json",
+        "package-lock.json",
+        "scripts/prepare-release.mjs"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-release-audit/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-03T09-14-36-876Z-build.json",
+        "docs/competition/test-results/2026-11-03T13-56-40-544Z-upgrade-first.json",
+        "docs/competition/test-results/2026-11-03T14-02-40-147Z-upgrade-short-profile.json",
+        "docs/competition/test-results/2026-11-03T14-03-26-823Z-check.json",
+        "docs/competition/test-results/2026-11-03T14-07-05-969Z-upgrade-retry.json",
+        "docs/competition/test-results/2026-11-03T14-10-33-068Z-release-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
