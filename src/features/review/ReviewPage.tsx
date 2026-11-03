@@ -145,9 +145,7 @@ export default function ReviewPage({
               <p>
                 下一次复习：{formatReviewTime(summary.nextDue)}（本地时间）。
               </p>
-              <p>
-                新词首次学习只建立New卡，必须主动回忆、翻面核对并选择评分才产生FSRS调度。
-              </p>
+              <p>先回忆、翻面核对，再按记忆选择评分。系统会安排下次复习。</p>
             </>
           ) : (
             <>
@@ -337,7 +335,7 @@ export default function ReviewPage({
                         : '本次评分已保存。'}
                   </h2>
                   {review!.phase === 'recall' && (
-                    <p>回想中文与用法，点击词卡翻面核对；翻面不会提交评分。</p>
+                    <p>先回想中文与用法，再翻面核对，最后选择记忆评分。</p>
                   )}
                   {review!.phase === 'revealed' && (
                     <div className="rating-buttons">

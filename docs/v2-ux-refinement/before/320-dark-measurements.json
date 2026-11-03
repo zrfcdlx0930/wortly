@@ -1,0 +1,182 @@
+{
+  "phase": "before",
+  "width": 320,
+  "height": 844,
+  "theme": "dark",
+  "home": {
+    ".daily-description": {
+      "size": 13,
+      "lineHeight": 24.7,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 244,
+      "height": 24.6875,
+      "text": "从一个词开始，按自己的节奏认识德语。"
+    },
+    ".demo-caption": {
+      "size": 11,
+      "lineHeight": 18.15,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 244,
+      "height": 18.140625,
+      "text": "当前计划10词 · 完成不代表长期掌握"
+    },
+    ".initial-state-notice": {
+      "size": 12,
+      "lineHeight": 19.8,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 41.59375,
+      "text": "未开始当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。"
+    },
+    ".home-learning-links": {
+      "size": 13,
+      "lineHeight": 21.45,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 244,
+      "height": 21.4375,
+      "text": "Der / Die / Das 词性训练"
+    }
+  },
+  "learn-start": {
+    ".learning-start-panel > p": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 244,
+      "height": 46.1875,
+      "text": "今天准备了10个可用新词，从一组5词开始。"
+    },
+    ".learning-rail > p": {
+      "size": 13,
+      "lineHeight": 21.45,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 21.4375,
+      "text": "首次学习完成 ≠ 长期记忆成功"
+    },
+    ".learning-retention-note": {
+      "size": 13,
+      "lineHeight": 21.45,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 21.4375,
+      "text": "首次学习完成 ≠ 长期记忆成功"
+    }
+  },
+  "learn-card": {
+    ".learning-rail > p": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 46.1875,
+      "text": "翻面学习后开始基础测验，也可直接测试当前词汇。"
+    },
+    ".card-front span": {
+      "size": 12,
+      "lineHeight": 19.8,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 216,
+      "height": 19.796875,
+      "text": "核对后进入客观测验，进度保存在本机。"
+    },
+    ".back-link": {
+      "size": 13,
+      "lineHeight": 21.45,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 143,
+      "height": 44,
+      "text": "返回首页，保留进度"
+    }
+  },
+  "retry": {
+    ".answer-retry p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(230, 237, 243)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 244,
+      "height": 24.75,
+      "text": "选择 Apfel 的中文释义"
+    },
+    ".learning-answer-feedback > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(230, 237, 243)",
+      "background": "rgb(23, 36, 49)",
+      "width": 114,
+      "height": 40.75,
+      "text": "你的答案：书"
+    }
+  },
+  "review": {
+    ".rating-buttons small": {
+      "size": 12,
+      "lineHeight": 16.8,
+      "color": "rgb(230, 237, 243)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 41.75,
+      "height": 16.796875,
+      "text": "忘记了"
+    },
+    ".learning-rail > p": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 46.1875,
+      "text": "薄弱提示：中文释义。这些维度另做客观强化，不因本次评分自动解除。"
+    },
+    ".review-time-note": {
+      "size": 12,
+      "lineHeight": 19.8,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 39.59375,
+      "text": "到期按精确时间判断，每日数量按操作时本地日期统计；请保持系统时间正确。"
+    }
+  },
+  "gender": {
+    ".gender-summary > p": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 244,
+      "height": 46.1875,
+      "text": "可用42个名词，每轮最多10题，同词不重复。"
+    },
+    ".back-link": {
+      "size": 13,
+      "lineHeight": 21.45,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 143,
+      "height": 44,
+      "text": "返回学习首页，保留训练"
+    }
+  },
+  "gender-question": {
+    ".learning-rail > p": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 288,
+      "height": 46.1875,
+      "text": "每题只记录首次选择，答后核对，再进入下一题。"
+    }
+  }
+}

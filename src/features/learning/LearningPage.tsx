@@ -123,17 +123,15 @@ export default function LearningPage() {
             <section className="learning-start-panel">
               <h2>先回想，再核对。</h2>
               <p>
-                今天准备了{remaining.length}个可用新词，从一组
-                {Math.min(5, remaining.length)}词开始。
+                今天有{remaining.length}个新词，先从
+                {Math.min(5, remaining.length)}词的小组开始。
               </p>
               <ol>
                 <li>翻卡认识词义和词形</li>
-                <li>完成当前词的基础客观题</li>
+                <li>选择答案，检测记忆</li>
                 <li>核对反馈，再进入下一词</li>
               </ol>
-              <p>
-                名词首次覆盖词义与冠词性别，复数先展示、后续抽查。答错可立即纠正，间隔重练仍按原计划安排。
-              </p>
+              <p>名词会检测词义和冠词。答错后可立即重选，再继续下一词。</p>
             </section>
           )}
           {active && word && session.phase === 'introduce' && (
@@ -210,8 +208,8 @@ export default function LearningPage() {
                 <p>{session.feedback.explanation}</p>
                 {!session.feedback.correct && (
                   <p>
-                    错误已按{dimensionNames[session.feedback.dimension]}
-                    记录；满足两张其他词卡间隔且本组仍有额度时，会安排短期重练。
+                    已记录{dimensionNames[session.feedback.dimension]}
+                    错误；下方可立即重选，首次记录会保留。本组条件允许时还会安排重练。
                   </p>
                 )}
               </div>
@@ -243,9 +241,14 @@ export default function LearningPage() {
           </h2>
           {active && session.phase === 'introduce' && (
             <>
-              <p>翻面学习后开始基础测验，也可直接测试当前词汇。</p>
+              <p id="word-step-help">
+                {session.hasRevealed
+                  ? '释义已核对，点击“开始基础测验”，试着回想答案。'
+                  : '先翻卡查看释义，再开始测验；也可直接测试，跳过翻卡。'}
+              </p>
               <Button
                 disabled={busy || !session.hasRevealed}
+                aria-describedby="word-step-help"
                 onClick={() => {
                   void send({ type: 'quiz' })
                 }}
@@ -256,6 +259,7 @@ export default function LearningPage() {
                 <Button
                   variant="quiet"
                   disabled={busy}
+                  aria-describedby="word-step-help"
                   onClick={() => {
                     void send({ type: 'quiz', direct: true })
                   }}
@@ -266,7 +270,7 @@ export default function LearningPage() {
             </>
           )}
           {active && session.phase === 'question' && (
-            <p>每题只有一个正确选项。作答后会先显示正确答案和说明。</p>
+            <p>每题只有一个正确选项。作答后核对答案，答错也可立即重选。</p>
           )}
           {active && session.phase === 'feedback' && (
             <Button

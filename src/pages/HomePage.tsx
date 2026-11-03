@@ -50,16 +50,18 @@ export function HomePage() {
           Schön, dass du da bist.
         </span>
       </PageHeading>
-      {!Object.keys(data.progress).length && !active && <InitialStateNotice />}
+      {!Object.keys(data.progress).length && !active && (
+        <InitialStateNotice>
+          先从每日新词开始，熟悉后再尝试词性训练。
+        </InitialStateNotice>
+      )}
       <div className="home-grid">
         <section className="daily-card" aria-labelledby="daily-title">
           <div className="flex items-center justify-between gap-4">
             <h2 id="daily-title">今天的几个新朋友</h2>
             <span className="small-tag">每日新词</span>
           </div>
-          <p className="daily-description">
-            从一个词开始，按自己的节奏认识德语。
-          </p>
+          <p className="daily-description">认识单词 → 基础检测 → 完成学习</p>
           <div className="daily-count">
             <strong>{stats.newWords}</strong>
             <span>/ {data.goal} 词 · 今日首次学习</span>
@@ -74,7 +76,7 @@ export function HomePage() {
               ? '未完成会话已保存，随时继续。'
               : stats.newWords
                 ? `今日已完成${stats.newWords}词首次学习`
-                : '今日尚未开始 · 计划仅使用已发布词条'}
+                : '今日尚未开始，先认识几个新词。'}
           </p>
           <Link className="button button-primary" to={nextPath}>
             {active === 'review'

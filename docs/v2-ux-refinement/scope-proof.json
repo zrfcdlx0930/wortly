@@ -1,0 +1,58 @@
+{
+  "capturedAt": "2026-11-03T04:44:12.779Z",
+  "baseline": "3682181",
+  "protectedPaths": [
+    "src/domain",
+    "src/storage",
+    "src/content",
+    "src/features/learning/LearningProvider.tsx",
+    "src/features/learning/context.ts",
+    "src/features/learning/catalog.ts",
+    "src/features/learning/AnswerRetry.tsx",
+    "src/features/backup",
+    "src/app",
+    "public",
+    "submission",
+    "package.json",
+    "package-lock.json",
+    "vite.config.ts",
+    "src/styles/tokens.css",
+    "src/styles/theme.css"
+  ],
+  "diff": "",
+  "compared": [
+    {
+      "file": "src/pages/HomePage.tsx",
+      "handlerCount": 0,
+      "operationCount": 0,
+      "unchanged": true
+    },
+    {
+      "file": "src/features/learning/LearningPage.tsx",
+      "handlerCount": 6,
+      "operationCount": 6,
+      "unchanged": true
+    },
+    {
+      "file": "src/features/review/ReviewPage.tsx",
+      "handlerCount": 7,
+      "operationCount": 7,
+      "unchanged": true
+    },
+    {
+      "file": "src/features/gender/GenderPage.tsx",
+      "handlerCount": 4,
+      "operationCount": 5,
+      "unchanged": true
+    }
+  ],
+  "branch": "codex/v2-ux-refinement",
+  "master": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "preservedBranches": [
+    "0d292681a471ed801f6d8ec9ed34ec6043a9bb1a refs/heads/codex/v2-answer-retry",
+    "fff2f7c0042dc5c1527e65d3b8a21962d792caeb refs/heads/codex/v2-direct-quiz",
+    "36821816f3a87a46ea8322e19a4205f2d8cc27b6 refs/heads/codex/v2-gender-training"
+  ],
+  "pushed": false,
+  "deployed": false
+}

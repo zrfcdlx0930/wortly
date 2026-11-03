@@ -1463,7 +1463,18 @@
         "docs/competition/test-results/2026-11-03T04-41-11-391Z-build-after.json",
         "docs/competition/test-results/2026-11-03T04-41-24-888Z-ux-after.json",
         "docs/competition/test-results/2026-11-03T04-43-04-749Z-check.json",
-        "docs/competition/test-results/2026-11-03T04-43-14-945Z-friends-build.json"
+        "docs/competition/test-results/2026-11-03T04-43-14-945Z-friends-build.json",
+        "docs/competition/test-results/2026-11-03T04-43-59-725Z-e2e-full.json",
+        "docs/competition/test-results/2026-11-03T04-48-02-095Z-build-final.json",
+        "docs/competition/test-results/2026-11-03T04-48-16-923Z-ux-confirm.json",
+        "docs/competition/test-results/2026-11-03T04-48-38-113Z-check-final.json",
+        "docs/competition/test-results/2026-11-03T04-48-48-086Z-friends-build-final.json",
+        "docs/competition/test-results/2026-11-03T04-49-29-102Z-e2e-final.json",
+        "docs/competition/test-results/2026-11-03T04-50-32-275Z-check-final.json",
+        "docs/competition/test-results/2026-11-03T04-53-46-116Z-check-final.json",
+        "docs/v2-ux-refinement/verification.md",
+        "docs/v2-ux-refinement/comparison.md",
+        "docs/v2-ux-refinement/scope-proof.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

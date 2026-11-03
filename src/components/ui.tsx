@@ -72,11 +72,15 @@ export function BackLink() {
   )
 }
 
-export function InitialStateNotice() {
+export function InitialStateNotice({
+  children = '当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。',
+}: {
+  children?: ReactNode
+}) {
   return (
     <p className="initial-state-notice">
       <span className="initial-state-label">未开始</span>
-      当前尚无正式学习记录；候选预览和隔离演示不计入这里的统计。
+      {children}
     </p>
   )
 }

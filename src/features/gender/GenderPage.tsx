@@ -185,7 +185,7 @@ export default function GenderPage() {
                     </>
                   )}
                   <p className="muted">
-                    专项训练独立记录，不改变新词进度或FSRS复习安排。
+                    这里单独记录词性成绩，不影响每日新词和复习安排。
                   </p>
                 </aside>
               </div>
@@ -224,7 +224,10 @@ export default function GenderPage() {
                   )}
                 </>
               ) : (
-                <p>可用{nouns.length}个名词，每轮最多10题，同词不重复。</p>
+                <p>
+                  共{nouns.length}
+                  个名词，每轮最多10题：看词义、选冠词、核对答案。
+                </p>
               )}
               <div className="learning-actions">
                 <Button
@@ -249,7 +252,7 @@ export default function GenderPage() {
                 <p className="muted">暂无词性弱项，可以开始正常训练。</p>
               ) : (
                 <p className="muted">
-                  优先练习错过的词，并搭配普通名词；连续两次正确后降低优先级。
+                  先练错过的词，搭配普通名词；分两轮答对同一词后，它会回到普通练习。
                 </p>
               )}
               {!!state.events.length && (

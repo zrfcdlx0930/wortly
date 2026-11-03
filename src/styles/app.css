@@ -2261,7 +2261,19 @@ select {
     margin-bottom: 8px;
   }
   .home-page .daily-card {
-    padding: 18px 24px;
+    padding: 12px 24px;
+  }
+  .home-page .daily-description {
+    line-height: 1.65;
+  }
+  .home-page .daily-count {
+    margin-top: 4px;
+  }
+  .home-page .demo-caption {
+    margin-top: 4px;
+  }
+  .home-page .home-learning-links {
+    margin-top: 0;
   }
   .home-page .home-explore {
     margin-top: 8px;

@@ -1,0 +1,1128 @@
+{
+  "note": "本轮测试产生的旧阶段输出另存并按HEAD恢复旧文件，保留历史证据，不覆盖旧阶段截图。",
+  "files": [
+    {
+      "file": "docs/phase02/screenshots/1366x768-adjective.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-adjective.png",
+      "sha256": "cec075d2d1b41ffed78d9bece368ee5ab20b8c04accde70797578c63479b3b83"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-food.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-food.png",
+      "sha256": "4ffb4fb7735f3f53820a548f6b9067e1feb2172c285f1035d6211dc2240e200b"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-library.png",
+      "sha256": "c97745ae22cdb6352cb66f9432837b49ac230c5575dbf148bc6c85be5acef24a"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-noun-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-noun-back.png",
+      "sha256": "94f3d98c3abc8b61852b51083f5702625bc675809580d2a1cddc0c2f6a9a8f65"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-noun-front.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-noun-front.png",
+      "sha256": "3a9a504bfde473505ff5527c33933440cbed17e60451ddb8b178c56c18f5a11e"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-pending-details.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-pending-details.png",
+      "sha256": "05188b6fe8fec04d1edabe96ab9243b225706c01de24d59144849a3b2381d7f9"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-pending-field.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-pending-field.png",
+      "sha256": "d7811ffc068d09e580d562e492061262d9087322cd1205c3b914ef5e52a67a9b"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-preposition.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-preposition.png",
+      "sha256": "5c06cea18f64be2bf24e736edd2d2ed2b9615704a52e9a8f396cd131c2d8bc71"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "sha256": "2d5d44e257cb7e8a83db840748e6340cc0f38919b0c94e79d3846cca0cbd5db3"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-verb.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-verb.png",
+      "sha256": "2d5d44e257cb7e8a83db840748e6340cc0f38919b0c94e79d3846cca0cbd5db3"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-adjective.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-adjective.png",
+      "sha256": "ce34a5fe3da041a5f96fc6426fc9a21e4c353c1310dfb561c2eac26bcf8493b6"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-food.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-food.png",
+      "sha256": "36e127ad2a530fa70bcaeee92082f6777ae014c46e7dd773df457f3ef8a92645"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-library.png",
+      "sha256": "22a8c2e6737fa056368a7be8264a903add8d49667e20a5c578bb4a35354a95df"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-noun-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-noun-back.png",
+      "sha256": "d9eb30db3b9922abb4a2533c9ca554c542303b5b8705e5c5820282df7d92f632"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-noun-front.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-noun-front.png",
+      "sha256": "ca0a1ad9a2d067e6a75f61ec6727d6830c97366908a7225638e7915de2243d83"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-pending-details.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-pending-details.png",
+      "sha256": "d9006badc3a4f197b936d7767ccbc981e8e08b0e390e30aff1232ebf7a2465aa"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-pending-field.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-pending-field.png",
+      "sha256": "cc3e764c1c7c2d5c9a927bd92f1ac373053443e994c31bb3d055990d72ed1302"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-preposition.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-preposition.png",
+      "sha256": "960780c1a62b318c1e65c047efad83c1b37469d10c66d6d997db3cdd72017819"
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-verb.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-verb.png",
+      "sha256": "4bddf917627f20e5637008e82cbb0d0b4c99267a69b9fc0c79167e28894c55d6"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-adjective.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-adjective.png",
+      "sha256": "20de3debfdfac92ed8b5936d1a50cab3b1cd5cb7e5bdd5e9ec1547916ce4969b"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-food.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-food.png",
+      "sha256": "1fe96538110e6376c59916c20a40ae8c59b561dca5c11fb3d8293440771da9c0"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-library.png",
+      "sha256": "b51c865516714c17b37bf1c0a167b67258f0ccf4c9b54325d065f91f25aa971f"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-noun-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-noun-back.png",
+      "sha256": "f2957e5c359b7b019554922293e1050881e796776adb8dee6c16da4964547060"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-noun-front.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-noun-front.png",
+      "sha256": "af63eac1dd3b9744ea38d297ac604e2326bb462aeaf6d999934b9b48c3f50dd8"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-pending-details.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-pending-details.png",
+      "sha256": "d53353fda81ff725cf8f0bdf7964d49bc44e16a5767ecb9f5690abc9ec9ef1cf"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-pending-field.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-pending-field.png",
+      "sha256": "dd9852c28e4df409f1f771b6cbf13ffaaf600330544043b27867df1413c0b348"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-preposition.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-preposition.png",
+      "sha256": "8e56176163fc831eab0041274a448ddc0da7e167e69708044acbbc36ec05657a"
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-verb.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-verb.png",
+      "sha256": "42e4e53d0043b4a9411f24f0cb3e2dec42d92d40265bced9adcee8cf4a8a7045"
+    },
+    {
+      "file": "docs/phase02/screenshots/offline-verb.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/offline-verb.png",
+      "sha256": "3ee577fa6f2ed59820d110dcb32b62531b6e9b351d6277bea62db23b94dc0d10"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-card-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/1366x768-card-back.png",
+      "sha256": "b6d49c2f1363839fb69ad965b31731c84663eb82c6052000b2f06a5d995439c0"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/1366x768-complete.png",
+      "sha256": "d7a38cdecdd50b6c5ae38fa9de1f6a031921240ec37c7b58ac5aa4ec0163db47"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-intro.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/1366x768-intro.png",
+      "sha256": "16422523ac539bdac12489b416d917cc308c84fd46f78ffe888018a885f481e2"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/1366x768-question.png",
+      "sha256": "0dc8efd0ae42eae5d51e78f820adb8026a3d4e9e6ecba840f9d24e115856bc42"
+    },
+    {
+      "file": "docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "sha256": "0bf33497bc453fc9485527b6c6003341a19e3224804a49039dbd2030a7df03bb"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-card-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/320x844-card-back.png",
+      "sha256": "2969cc01339d5a816dc1f95ce6c837fe3a27d4c519e80bb62e152c828a6227d6"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/320x844-complete.png",
+      "sha256": "859ea616ef1da891b65995659ceeb9257e06180ee3c9158d33bd71c5c4ef970e"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-intro.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/320x844-intro.png",
+      "sha256": "4e2314e4a626b3f6184e032ff62cfdee54ea4f5178859b95195514b40eafb1a0"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/320x844-question.png",
+      "sha256": "90996d66b20cae3ad46209204290a8e3179aa67c12022aaa358d125e77628f22"
+    },
+    {
+      "file": "docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "sha256": "30b4023b6af80f3526fdc68274f85cfeea34804a1db22ab3a8d50d05ff540bde"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-card-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/390x844-card-back.png",
+      "sha256": "1f0482cf1ea9c2faf532dff316710edcef8b223bf5988da627ab5322147a90ee"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/390x844-complete.png",
+      "sha256": "7e31edbb49ac4c3714ea139a8df225f9478c6fc805895adfa85f2fbdb3268948"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-intro.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/390x844-intro.png",
+      "sha256": "d02f4145391deadce2b0f7dbe106fc7e424e766e7277a3a01a1961ca64c40c59"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/390x844-question.png",
+      "sha256": "8fd6057781710819e5525f9ef8be4e27db35bc9ee41c77218fcc0e67859c9828"
+    },
+    {
+      "file": "docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "sha256": "ae07bfcc018f33dd74400acdae4a8d4ca9d92721462d27cdfa8838583182c613"
+    },
+    {
+      "file": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase03/screenshots/offline-browser-reopened.png",
+      "sha256": "54070423b4e67ad465413144c8c0803844066181dce4aecd3441200cb3fe8c7e"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-graded.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-graded.png",
+      "sha256": "924055aa40291579d37a3911700dfb00f841c30116695c7f1eabfb72ab868a8d"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-plan.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-plan.png",
+      "sha256": "25412d75c9d6a7212b5c8660dea9123fa6a0a9a8e120e203473a2ef2c2b0833d"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-rating.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-rating.png",
+      "sha256": "dbc0eea2ad4e67ee896a93c4fbab940e2ab04fae3a7d2f54effdf7064ac49788"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-recall.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-recall.png",
+      "sha256": "ebd3db62c42077829e5ede11edb0c4c68b9dee30c3218e78a9d5ec66f0e8395d"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-review-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-review-complete.png",
+      "sha256": "7ea0f9d0b58e0e31d97bfcf279f24550b1c33d25af8f02e6ac1bc4115ee1df64"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-weak-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-weak-complete.png",
+      "sha256": "488814656e9da470e2a6c2927a4315134c263e72807669d036a6a8c99a5cea08"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "sha256": "63bc5c56712df6351818ef737678a35a043ef335650eb5c27aa6606cd46d5d8b"
+    },
+    {
+      "file": "docs/phase04/screenshots/1280x720-weak-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1280x720-weak-question.png",
+      "sha256": "26c350a3c70cf21c5a1de0a4e897190e6562d2dd00ee7cc041426bfd79458e1a"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-graded.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-graded.png",
+      "sha256": "2fe59ddc0d6d1e9e1f9a778cfa44bfd1ec6da1e06769fa3712478540425fb002"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-plan.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-plan.png",
+      "sha256": "bb87bab18baf6aff2f529e7f01e3b0597a4dd0e3275043e33223590e4279b967"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-rating.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-rating.png",
+      "sha256": "94f6b45fba266617d810a7ec9a1035098e6eca7a79de25eaf4f8a1ed38a5f6d5"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-recall.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-recall.png",
+      "sha256": "1595552fc5428e3b21ce77d0c47117a7a3a2fb836167f1e3f3581f42a4f339dc"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-review-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-review-complete.png",
+      "sha256": "d5b87a77d59a3ef9daea3bf1ea5dea4d20a2db9c705bddd5681c63a68de2c87a"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-weak-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-weak-complete.png",
+      "sha256": "3f298cee103800b18016a2f7d0611a1c85923bba7501165efedbf018355ef77a"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "sha256": "6ac48e9e4b556f6321f56b93306d2d892ccd6575e1d08cdb4c83b24d6d2dfa0c"
+    },
+    {
+      "file": "docs/phase04/screenshots/1366x768-weak-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1366x768-weak-question.png",
+      "sha256": "2e0f5f596186bd4a8fbdfbcbb2942a83fe370c1f0fd972520eca235e11a69806"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-graded.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-graded.png",
+      "sha256": "746df657a09d9188f2b277c342bf0f61392d7dc1fec33a1711f82be7c4cb2ed2"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-plan.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-plan.png",
+      "sha256": "2cbcffd1aab2bf97d4f2b843ea322ad24591a508eafe6ef74c99646b30287582"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-rating.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-rating.png",
+      "sha256": "83306f3a7dba5264686f57562aa34275e866e449460adbaffbfe7de56ba7d792"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-recall.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-recall.png",
+      "sha256": "ce20a6a7dd3ee5b256cfdb3702c4f3a65317d9cffdcc4b43b628b4e2e8a997b8"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-review-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-review-complete.png",
+      "sha256": "21028489a77db9267794d7a5c3cca63517a5da7656824c88b89b4ebf576f74ed"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "sha256": "fd707f6a9b398400c3fab522fd20c408fef8f91c6d15240f90e1effe548ad68b"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "sha256": "1b649cebe748d6d088537208f87babf635ab05611cb2989c43f0afddd48e888e"
+    },
+    {
+      "file": "docs/phase04/screenshots/1920x1080-weak-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/1920x1080-weak-question.png",
+      "sha256": "b2b3063741f5c8a57d59dce9c18f41ed12dd3d0e6ef7cd4099772c1da299ca9e"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-graded.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-graded.png",
+      "sha256": "4e9b806adcb13b774b8ab4f0956bd86dacbb6d4c66c8cee09d3e325bc7b9b157"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-plan.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-plan.png",
+      "sha256": "51dba836c0b3cdf710153e2a99fd32cbbbbc8b574a62e72218cddaf2e35ded34"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-rating.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-rating.png",
+      "sha256": "1b5f567bcf8c014ba33e98b1d4de2e916907f5f2c54cf6dfb1b89da2a86e17a9"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-recall.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-recall.png",
+      "sha256": "ce3562e8e4d2d54fadeb426705ba5dc6752f11df30d0b576aa1863449f5a1c44"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-review-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-review-complete.png",
+      "sha256": "f57d20109a47d330daa61f160ef95958e4218e41a0ac07a5562291c5ea447054"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-weak-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-weak-complete.png",
+      "sha256": "a25934904f92b6149e5111d271d430bed72bdbcca52c004dd4838a5f572332aa"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-weak-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-weak-feedback.png",
+      "sha256": "b8525bc1a38dfcb4b164f81fdb6337e2f4ed735b18744e75f5f6d45053e9b9f9"
+    },
+    {
+      "file": "docs/phase04/screenshots/320x844-weak-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/320x844-weak-question.png",
+      "sha256": "d6a260b39b9ae0bd68da506ea817d8957b728b41015139b5f8fd2e07b50b5267"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-graded.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-graded.png",
+      "sha256": "09e753fba2d97e570dc1a66669c0945d6a41877457a79b0cf233e051ca6dddd2"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-plan.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-plan.png",
+      "sha256": "e63c2c76b8c19bd9dacd28b2fb526b0f4021dbd7a8dbb3515dd0f1341f3d89c0"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-rating.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-rating.png",
+      "sha256": "309b0cf3072d6133ccd8d5150c214da12878f3db99a532e4b53f58fefead9dcd"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-recall.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-recall.png",
+      "sha256": "cd2e733492406e9899767c3b86c779ee733ea0f9b712b67facdd06b4354e16b2"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-review-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-review-complete.png",
+      "sha256": "450a76030a735e6db1b8f1d94b0d9a8fc1111f75e4cb37f34d97f8b7d1ec463b"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-weak-complete.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-weak-complete.png",
+      "sha256": "477473d6888cac0d68362727c51d243b153175111fb4c8a339d31417cacc391e"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-weak-feedback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-weak-feedback.png",
+      "sha256": "e9c69df205479ac01d047d1963263299ec8dced796810bb51200b0cd49e847d5"
+    },
+    {
+      "file": "docs/phase04/screenshots/390x844-weak-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/390x844-weak-question.png",
+      "sha256": "7a70fab8089d760dc9848e71cf7f96f5cb72c60e6d640c0ee66bccf3f6e46273"
+    },
+    {
+      "file": "docs/phase04/screenshots/offline-review-restored.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase04/screenshots/offline-review-restored.png",
+      "sha256": "2b576dbcb10458cf59c211a43a4d377277f60a96b060e9da916daf9b29452bbb"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-gern.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/1366-gern.png",
+      "sha256": "e570e9861e71ea5cb4d9ae91bde92d6980db4dcb3e0c3b7a38e9c3d4f55b4fc4"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-greetings.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/1366-greetings.png",
+      "sha256": "6c8eb8f27c06ad3804afa5b2f26430cb864824c584332f698a16d3b146e90b03"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-milk-pending.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/1366-milk-pending.png",
+      "sha256": "c77857425fdfbaa7ebee621736fa6012e3d95f105cd0c5b7c225448aca5a03b4"
+    },
+    {
+      "file": "docs/phase05/screenshots/1366-sein.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/1366-sein.png",
+      "sha256": "5dddafea724f739ceb3f0f60d40d957eb7ed9cd80d3a0c7ed4411bcdedc1fc6c"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-gern.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/320-gern.png",
+      "sha256": "463678910afce97ad80e0f17ad065c90f146fc8fd68b5fcbdf3be464809cd801"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-greetings.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/320-greetings.png",
+      "sha256": "4b010fae93cf2094318bcc4ec4981a93cf4b00ca2a573af4c246262ca19e4078"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-milk-pending.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/320-milk-pending.png",
+      "sha256": "cf3f6f539303b5f23376b7a305495418c71c6cd45a7b53419adec9a7f1cfd776"
+    },
+    {
+      "file": "docs/phase05/screenshots/320-sein.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase05/screenshots/320-sein.png",
+      "sha256": "9afdf6f3da9c66ce72198ecc627dff26e732b7838ac3b28d88a2432cac38be5c"
+    },
+    {
+      "file": "docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "sha256": "f8924cf40dec26d3171a9795f3255e12fcb7d63bb6611d24c607a5f3a167d927"
+    },
+    {
+      "file": "docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "sha256": "9d2dc24d43ce826e9be63391aa82b92a0ac3d309e16f9a69f11a59f928fcd43c"
+    },
+    {
+      "file": "docs/phase06/screenshots/320-restore-preview.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/320-restore-preview.png",
+      "sha256": "2d97fcacb452eec5ec53dc7f0a2f50192db727aab1956bc2dc19d149f0e7279d"
+    },
+    {
+      "file": "docs/phase06/screenshots/390-restore-preview.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/390-restore-preview.png",
+      "sha256": "e4116327614b50be944a82bc0d5d75d45b5253e7a2668aa598400c38999284d1"
+    },
+    {
+      "file": "docs/phase06/screenshots/offline-restored-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/offline-restored-records.png",
+      "sha256": "c33ab59f582281d4eda389fb6cf56368cf523947e02e94fced5f1bf8a825e0c9"
+    },
+    {
+      "file": "docs/phase06/screenshots/restore-failure-rollback.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/restore-failure-rollback.png",
+      "sha256": "4420883d9c2507bd29a6776b177baca38680c83f48767264728d3cc6f7d7264c"
+    },
+    {
+      "file": "docs/phase06/screenshots/updated-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/screenshots/updated-records.png",
+      "sha256": "e44fd5c1ae82fec4c77dc56c9c27ffb134c01932dbc183a28efccbdf783bc7a7"
+    },
+    {
+      "file": "docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "sha256": "cfab6b2c14102d31f76a17996965f517e876be0d8baccc2cef8c19581c2ebb0d"
+    },
+    {
+      "file": "docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "sha256": "7dcb5b54a6c5ca5b802cc907adcce94c983a57d542d9d7d6f4ca8cfd84bff2d1"
+    },
+    {
+      "file": "docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "sha256": "9008cf563749ed6649dc0a7aa2ecb60fbb7274836160f8b041bdc99ddb2531d3"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-competition.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-competition.png",
+      "sha256": "789ea3ee2fe6f0c003c4d286d398c1e68ac700eb0351e5970da89573879256e9"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-empty.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-empty.png",
+      "sha256": "7846c3c986c02c26e6306c5f70782f454890c89d7401d6ed59c1c0a6339a7804"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-home.png",
+      "sha256": "f376b739b4e64abee8d1f113d9834533e6380b6221796ccb2e0ccea6c93b9197"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-library.png",
+      "sha256": "3f62836ff7498aaa408ce5070db7d85e7c47dbd1702fcd397625d1db32e97111"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-question.png",
+      "sha256": "71390a40a7fade46fe49403abdbbe0034fd2ac198ade77ad378730a7b3d5d64a"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-records.png",
+      "sha256": "120606690ad77e3ba1c575982b38660563ee984f2ade4f55b61fa2faa7b5ed86"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-restore-preview.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-restore-preview.png",
+      "sha256": "a5aa57c5f1d3fd8604db5c99acbec36defef07428a143d5bb50171d1221398ab"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-review-empty.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-review-empty.png",
+      "sha256": "ed84079f371c06c61a8bdee6677688b9d0e554d0ac1a3016df3319d3f9c1a12e"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-settings.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-settings.png",
+      "sha256": "039ad4746245a32be5dded6693b7b6c653f3e22c7b94e35180a5a8937217d06d"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-study.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-study.png",
+      "sha256": "f329b7fdc9e4dcefe97228c7ae8299ae732ca02a81023d8a6d8afa219b696e23"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/1366-word-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/1366-word-back.png",
+      "sha256": "6b402d8e49881cb93a0607f8948129f9feac6d865c2f4a88ef58c3a1220442a0"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-competition.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-competition.png",
+      "sha256": "3882071b3c293a0a9e3f857fbf3b43feb54abbcd2f0ef929bbbc2db56721175d"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-empty.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-empty.png",
+      "sha256": "d637344456456e6c7c3d6b93f127d76af1543eae520a7da9f3a980a0964f6b65"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-home.png",
+      "sha256": "781ce90345724cab8a694d677861df731134c09e87bc7cbd0f5a8218c0fead42"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-library.png",
+      "sha256": "7dde23944740c68c57b7482c96430a085575bd7f7179f8aa27f7654ec19a440f"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-question.png",
+      "sha256": "1f38f61e3da97d5db7bdc623ffff7e66e68e0cb3cd5c725bf720a721baa07098"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-records.png",
+      "sha256": "2642f07f0b6dfb144af6b7017f881aabcf9a162d6454840e199df09099ea50cf"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-restore-preview.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-restore-preview.png",
+      "sha256": "4490dcebc836c1b449e04cd6e4f2b14176ca879c1e06e08507d3b1f542e048e9"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-review-empty.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-review-empty.png",
+      "sha256": "c8beabd867620a8057034a17d793867a138db66909e7522c386a0695f99be3d7"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-settings.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-settings.png",
+      "sha256": "6b97eb60a6e482c32126046274cd2c43c5949edf9f02366a1e83434159a74008"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-study.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-study.png",
+      "sha256": "e3fcc77caaeeb9f664337a040ec563faa6a256f7b163385ed87d92361275f473"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/320-word-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/320-word-back.png",
+      "sha256": "7eeae11528c7835ac41736f4c8388d645fc7362729f8838f57b8af055920f6b9"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-competition.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-competition.png",
+      "sha256": "ff485d77a84660bdd6089f86f01b55b656822975fa260517c4b275b40b76ed86"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-empty.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-empty.png",
+      "sha256": "fde8520fdbe37016181a107e197d5ebfa06b85d6f60402742214f98978f67f23"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-home.png",
+      "sha256": "eb1e45c2ad29fb34bd8f10a1d6c7287b408647aef761a6d95d7a26e3bf6d45f3"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-library.png",
+      "sha256": "c88478aeb4a703bba66b646b3213c21b2c965aa6b3aea7d7c600323eaa4caa00"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-question.png",
+      "sha256": "778a7505a14135813a900d0b35138fc5da3349567b3d650caefe491f7f5d3950"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-records.png",
+      "sha256": "1489e6c64aa8a4192145848e91099ce29984cb9245b09275ef96a24ce7eaf4ae"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-restore-preview.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-restore-preview.png",
+      "sha256": "775a6fd116b84ae72a077a018fa5c9aa486caf30ac292a1ba07b868522cf88cf"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-review-empty.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-review-empty.png",
+      "sha256": "d066a3f18ecc17f586b3b05ac94d9393ac03c17fe98bd215b09897dd0868d22c"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-settings.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-settings.png",
+      "sha256": "5ced703ef0f0dada2c8240c651ab3a209241d1ed52ebd47a8dfb784fb23eea05"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-study.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-study.png",
+      "sha256": "fbdf23625f22cc8373a1c2a3c3d6483857c49c5bd34b74d2f3fd11916eaac3e2"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/390-word-back.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/390-word-back.png",
+      "sha256": "01c82ad0cb830c4bcda30dcd158cac2a195607c0bb9cdba0f47ee2906227b1a2"
+    },
+    {
+      "file": "docs/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "sha256": "53b88a0051f545432b71d116274094a6187e1c62eaad8a7005043d40cd4f742a"
+    },
+    {
+      "file": "docs/phase072-flip3d/screenshots/320-grammar.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-flip3d/screenshots/320-grammar.png",
+      "sha256": "a41a4ad82593f547e0be26108134e67855e501d9156e6e2b6c5d286e8e825445"
+    },
+    {
+      "file": "docs/phase072-flip3d/screenshots/390-grammar.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-flip3d/screenshots/390-grammar.png",
+      "sha256": "dc72747bbbdf118ea2fe04fc097c46fc34b00d7b0b6988798ebb568230e02123"
+    },
+    {
+      "file": "docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "sha256": "99bd2f8ce4320a939f0ae20e5403a1e9352d2b505f7d4b409f4b4a1724649f8e"
+    },
+    {
+      "file": "docs/phase072/after/1366-speech-preparing.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072/after/1366-speech-preparing.png",
+      "sha256": "fb0b3584c2f6600258a002acf318481b9d44f7986f740727bed5ea64a4778ab9"
+    },
+    {
+      "file": "docs/phase072/after/320-speech-preparing.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072/after/320-speech-preparing.png",
+      "sha256": "8b6a1b4bfb9ba0e6cbddcac1053652860156a11a98d0f469e26d20e5b9bab749"
+    },
+    {
+      "file": "docs/phase072/after/390-speech-preparing.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase072/after/390-speech-preparing.png",
+      "sha256": "218402c07b5b3e197c8a53bf04400a26a501b99d2fdc5d2a4a3b1f3c96cc0287"
+    },
+    {
+      "file": "docs/phase073/browsers/chromium-compatibility.json",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase073/browsers/chromium-compatibility.json",
+      "sha256": "747f86531b60c584d88965354a6e12efbe8ad181a855a555f1a46f4521e67a93"
+    },
+    {
+      "file": "docs/phase073/screenshots/chromium-1366-guide.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase073/screenshots/chromium-1366-guide.png",
+      "sha256": "54b06a06c56134247cae00b03b2251631d10b8fb1d98f64052f9d0fd66ed4bd0"
+    },
+    {
+      "file": "docs/phase073/screenshots/chromium-320-guide.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase073/screenshots/chromium-320-guide.png",
+      "sha256": "b820e2924a6209ff5a23b32439394cb0f85cf1a53235a134d1a8dd1d75fcbd41"
+    },
+    {
+      "file": "docs/phase073/screenshots/chromium-390-guide.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase073/screenshots/chromium-390-guide.png",
+      "sha256": "ced683560926172f6adbbec1ff2e047e5c56eb629d007bdc5d254a95644eb305"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Milch.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/1366-Milch.png",
+      "sha256": "54a6623b0db8c7d3ea758455efee6bd1c481ba141863aa4aac67032d03f4394d"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Musik.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/1366-Musik.png",
+      "sha256": "dec00ea583c40f6cc8cbdfcb1ad71cb4245d318e01ebfdd2f8df892de6a5e1b8"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Sport.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/1366-Sport.png",
+      "sha256": "8fddf043dfc32b336327414f8c784041dacf027fa93135898b18b5a38cfe3849"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-Wasser.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/1366-Wasser.png",
+      "sha256": "d7d4f33e29e50cece0ef89b3661fdeb055c17d022a37a7741461553b046ff918"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-wl-0062.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/1366-wl-0062.png",
+      "sha256": "be561bbb8abf1995614d37524b96e19ac699f8f65091ada7a35544c459edcfa4"
+    },
+    {
+      "file": "docs/phase078/screenshots/1366-wl-0063.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/1366-wl-0063.png",
+      "sha256": "9628958dd1b4f424e41268dcea0743a46f2a17d50546c4634eb5f446cf9814f2"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Milch.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/320-Milch.png",
+      "sha256": "8f59009494e2ccc7b00d06bfd24a348cb1d6c81006b8b35ec911bdbeae08daf9"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Musik.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/320-Musik.png",
+      "sha256": "71c63338909ce93a0cab3c7a7442fdd33528be16fb48fdc687fe3b11e3496a1b"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Sport.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/320-Sport.png",
+      "sha256": "b89349c0ed325fd8b8f022068930149e3d194615c04353142eadfc61225a0e87"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-Wasser.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/320-Wasser.png",
+      "sha256": "f5dc093fbe0f9dcf7de4d91366b59782d8a3adc37dbcacbf409b17868414612c"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-wl-0062.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/320-wl-0062.png",
+      "sha256": "8f77d2af973873b39320f47be0466c4fbcd702d997d2c70328479cbfb0ba152c"
+    },
+    {
+      "file": "docs/phase078/screenshots/320-wl-0063.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/320-wl-0063.png",
+      "sha256": "8fd52c1e73468c79cc8f2ad4210651674f1e6b6339031c6a452b4556a2342692"
+    },
+    {
+      "file": "docs/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "sha256": "d1da271b0ebfbb0364a12a1042f471c042ab2a90977759e40fa1ce7cb7ca809b"
+    },
+    {
+      "file": "docs/phase078/screenshots/real-offline-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/screenshots/real-offline-records.png",
+      "sha256": "87212539823a364f83e4476cd0824d0ad4aa46e4d577cd2c863751377283fe42"
+    },
+    {
+      "file": "docs/phase078/update-verification.json",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase078/update-verification.json",
+      "sha256": "e97471df37457965e02b7d8944c5a958f50971b1c352e54f488aab285794d9d4"
+    },
+    {
+      "file": "docs/public-release/screenshots/1280-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1280-dark-home.png",
+      "sha256": "b9826897342a5dcccb2f5558bcdf604f728e21a8fd0dc6c923e5ea35642a77c0"
+    },
+    {
+      "file": "docs/public-release/screenshots/1280-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1280-light-home.png",
+      "sha256": "8fc38a994a9340a718b7e7ed5b69203a6418e810654350de0031089011039150"
+    },
+    {
+      "file": "docs/public-release/screenshots/1366-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1366-dark-home.png",
+      "sha256": "400ad42b66381618be42843f7c3ec81cb7d5f91ef85fbe749d92ec2360a7b11e"
+    },
+    {
+      "file": "docs/public-release/screenshots/1366-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1366-light-home.png",
+      "sha256": "08e35bad2ae66572e2b9d920e1729c49df7b5789b27e3d927cadcc2ea037bfce"
+    },
+    {
+      "file": "docs/public-release/screenshots/1920-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1920-dark-home.png",
+      "sha256": "05fe3e2741f575c7e0f33e98f400e00baadcb92b31f92b8b2675287274f438d3"
+    },
+    {
+      "file": "docs/public-release/screenshots/1920-dark-library.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1920-dark-library.png",
+      "sha256": "96b6e343fb9dfb5fe3b2b68962e4697130210a0b271dc96c25efaee4f1ebe508"
+    },
+    {
+      "file": "docs/public-release/screenshots/1920-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/1920-light-home.png",
+      "sha256": "576715f72c542a80d29f68b372039abc86a5ecf073812bdfbb6367b666c1624f"
+    },
+    {
+      "file": "docs/public-release/screenshots/320-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/320-dark-home.png",
+      "sha256": "90eba9dd358a533c2631ba9e8374278856f0a5af6e717b8ca9999c303f814f5e"
+    },
+    {
+      "file": "docs/public-release/screenshots/320-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/320-light-home.png",
+      "sha256": "718a50582cb04c3834284efe08598e4166291da1e4466b6ea4d25ac034060d73"
+    },
+    {
+      "file": "docs/public-release/screenshots/390-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/390-dark-home.png",
+      "sha256": "a201302b873b8c65679bac33b341253864794a1339b93465a533c345278dff39"
+    },
+    {
+      "file": "docs/public-release/screenshots/390-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/390-light-home.png",
+      "sha256": "fc68e7e8214527484c674f02eaf25549224b71433ad7613c02fa6979b250a911"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-correct.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-correct.png",
+      "sha256": "ea937ce6b0e42157e4ab66b27c14b53822a40dd9919bfbd556282b3910670e92"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-dark-home.png",
+      "sha256": "f376b739b4e64abee8d1f113d9834533e6380b6221796ccb2e0ccea6c93b9197"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-dark-word.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-dark-word.png",
+      "sha256": "ad968e073cf3c6e2a9ffea2d348480b7c2d9a131508722086f17cc07f85b4ca1"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-disabled-focus.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-disabled-focus.png",
+      "sha256": "c1116ec45a33ec104693ed5255c7f52c82ae1a0da9d057395589f8fb515c600d"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-incorrect.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-incorrect.png",
+      "sha256": "7ce173760a55cd4130595ac650c57c06175936a6cb21ea47d9d4e2952e4f4d79"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-light-home.png",
+      "sha256": "df3baf532ec3cd839fb16ddeb0332572276a8bd7efbda2255bf6dc04a0026b2b"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/1366-light-word.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/1366-light-word.png",
+      "sha256": "b047e2d59894ea98c0b1792fed061d69044a5f57f43d12a93e7e44e67b613d60"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-correct.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-correct.png",
+      "sha256": "82030b4c9612acc06e7bf83c579b93623a39cc19e18096aa1ac36bc808b31e11"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-dark-home.png",
+      "sha256": "781ce90345724cab8a694d677861df731134c09e87bc7cbd0f5a8218c0fead42"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-dark-word.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-dark-word.png",
+      "sha256": "262f0e2b1786fc2daf9d4df62daff03c39d3a8ed55c68081c74db2c7447879ab"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-disabled-focus.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-disabled-focus.png",
+      "sha256": "3092775ae05b1e0051293eafd6022053dcfb5c21396d7a91b565778040212cc9"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-incorrect.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-incorrect.png",
+      "sha256": "18b97c23a6bab5c1c1837754c18b637f9234bbe185663d9133e232b3fb35a479"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-light-home.png",
+      "sha256": "ff00e63062c406f042ae345e5a37204afeee5d7166b2f9a22156d31cb93d56da"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/320-light-word.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/320-light-word.png",
+      "sha256": "29300116aa031824e5b2f2d55ba64960b51fb12bbaaa0b0011a925d6255501c7"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-correct.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-correct.png",
+      "sha256": "f009f7d4bef1886e60cfe11c04c6b1b61a76979588e67e9fa89ae2e817e16f33"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-dark-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-dark-home.png",
+      "sha256": "eb1e45c2ad29fb34bd8f10a1d6c7287b408647aef761a6d95d7a26e3bf6d45f3"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-dark-word.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-dark-word.png",
+      "sha256": "f84b945854a3a8375a7f39a23d3b04ed85fde4935ac15607ded789aec6350370"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-disabled-focus.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-disabled-focus.png",
+      "sha256": "9a60f1db557ecbafc369929e7453d536916c8b2ddcc645dad886da561fffe235"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-incorrect.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-incorrect.png",
+      "sha256": "7016b651ac2c13491c9bed8f29c311d5d314ec6934b848449f107d2c3429a89d"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-light-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-light-home.png",
+      "sha256": "22ba6952356d05105163684d291ae9ccdead26bafa852a9f619da425743e9016"
+    },
+    {
+      "file": "docs/public-release/screenshots/word-states/390-light-word.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/public-release/screenshots/word-states/390-light-word.png",
+      "sha256": "dd6212064954c2ebf4d86d9c72b0166aaeaba57929105eab85792b6562acb3b0"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/ui-optimization/after/1366x500-font100-home.png",
+      "sha256": "012de67e8e1122e9ca13debb9e714d0f2f5bbf6c93f321b2a243174bf3bc9bd1"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/ui-optimization/after/1366x500-font100-records.png",
+      "sha256": "9916c57876917561f39597a67e4940aade0aea6d11b438ca45a071e842665507"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/ui-optimization/after/1366x768-font150-home.png",
+      "sha256": "922def08254cb09d259da4573a24f4083b8cd80f95e153ead212cdba0990edaa"
+    },
+    {
+      "file": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/ui-optimization/after/1366x768-font150-records.png",
+      "sha256": "d4f0be6d858bb184de3a23eaaf2d65fd96fda26c09a6339320375f7875f803ef"
+    },
+    {
+      "file": "docs/ui-optimization/after/683x384-font100-home.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/ui-optimization/after/683x384-font100-home.png",
+      "sha256": "9e7722597faefe6505bb0864e7e1317197d375f02b00bc2007d3e103d885f37b"
+    },
+    {
+      "file": "docs/ui-optimization/after/683x384-font100-records.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/ui-optimization/after/683x384-font100-records.png",
+      "sha256": "cdf65e53c0eb2b04c912e77080c905a0e4c33ec102030a7b978734d999eea9e6"
+    },
+    {
+      "file": "docs/v2-answer-retry/screenshots/demo-1366-dark-corrected.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-answer-retry/screenshots/demo-1366-dark-corrected.png",
+      "sha256": "ce05dcea1dc06b8b3ccbfc2b4c719650e15f76092072fc6a10bc9e68eaa8d479"
+    },
+    {
+      "file": "docs/v2-answer-retry/screenshots/demo-320-light-corrected.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-answer-retry/screenshots/demo-320-light-corrected.png",
+      "sha256": "a61514ab1b1b19deb0a77b5150073d7fadc50ec4140b6361c1697f3019f0eaf0"
+    },
+    {
+      "file": "docs/v2-answer-retry/screenshots/demo-390-dark-corrected.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-answer-retry/screenshots/demo-390-dark-corrected.png",
+      "sha256": "d1e98d96d5bae1bd2042d6b53c43dede7983bc52c9aef873709b0f6a0a66b62e"
+    },
+    {
+      "file": "docs/v2-answer-retry/screenshots/real-1366-light-corrected.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-answer-retry/screenshots/real-1366-light-corrected.png",
+      "sha256": "a2f465f0f7a5c3d747de6e51bfd3c74ce36c5e955de574aab99d0e8ebb243626"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/demo-1366-dark-entry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/demo-1366-dark-entry.png",
+      "sha256": "5575330c4a15a986f1b1141ee6ebbc8fb84e3d7f8d0ff56cc253527fe418681e"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/demo-1366-dark-retry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/demo-1366-dark-retry.png",
+      "sha256": "7f0f600e4ba9176afebde35edeca9772a4ebe1bfb5d04a75f08d5514cd443389"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/demo-320-dark-entry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/demo-320-dark-entry.png",
+      "sha256": "a950b48e34580f843853623227dde4ff037795975dadd7f645815e2c2e44f68a"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/demo-320-dark-retry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/demo-320-dark-retry.png",
+      "sha256": "233cd57ab8b33c74a5c598db88e8336a8f4844ed07c69a1c41ea0fd7fd401be5"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/demo-390-light-entry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/demo-390-light-entry.png",
+      "sha256": "5caa5e7d7b32335112fb15cd57149f7c12f18461833045ed9fcfe335cab7a989"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/demo-390-light-retry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/demo-390-light-retry.png",
+      "sha256": "4e9c6ed1b362ba754647a68d1984f8531c6580be96e437095d724700445f6b15"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/real-1366-light-entry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/real-1366-light-entry.png",
+      "sha256": "9843449ad1429b3d3e5d00ee07d84af496c41e7760a4bd6b7a2b3bb4d20435f6"
+    },
+    {
+      "file": "docs/v2-direct-quiz/screenshots/real-1366-light-retry.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-direct-quiz/screenshots/real-1366-light-retry.png",
+      "sha256": "eed8a10b470937503fb101f8a344cf429dadd4371e0df9b6e7f940ee18659797"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/demo-390-dark-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/demo-390-dark-question.png",
+      "sha256": "4ea9b352b1aa82b702266270264e4927ed43b001c3f59d09470e25a54ef9a35a"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/demo-390-dark-result.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/demo-390-dark-result.png",
+      "sha256": "15e0ca291535ca9a08e7eb1487b92e561d13724ec7808af2a9b610594bb85ce4"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/real-1366-light-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/real-1366-light-question.png",
+      "sha256": "d33fa7c282189104adfb12507af83a4d7ad6f1f5d1cce3409f0f4296070fd567"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/real-1366-light-result.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/real-1366-light-result.png",
+      "sha256": "de6ead955739872d37745d80df12088f8ede5726a7e57773da67f35ea6797486"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/real-320-dark-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/real-320-dark-question.png",
+      "sha256": "4b53c40f1bc67e461e99d82bff3dc8190940f301a53d6dc0111b13856801e097"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/real-320-dark-result.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/real-320-dark-result.png",
+      "sha256": "76b95864bc486694f5de6ff8466e1b1e70771c7fb59ae555ecc418f1aff8d6b5"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/real-390-light-question.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/real-390-light-question.png",
+      "sha256": "56a24d91979ae2b50465dcf712867920d96c1bf5628521d37ec73c66b6d8bd06"
+    },
+    {
+      "file": "docs/v2-gender-training/screenshots/real-390-light-result.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/v2-gender-training/screenshots/real-390-light-result.png",
+      "sha256": "29ae5a6e02bed9643daceb44f8c79def7ba717d9b94d97748d87d8148bf1d98f"
+    },
+    {
+      "file": "docs/phase02/screenshots/1366x768-family.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/1366x768-family.png",
+      "sha256": "f451c3bcc728e79d389e8b7e0ec1bc96ef709f4abc3053d8bb10e3e1338db1b9",
+      "newGeneratedOutput": true
+    },
+    {
+      "file": "docs/phase02/screenshots/320x844-family.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/320x844-family.png",
+      "sha256": "39992f0e58dc30974f7fb0349540ccb2a549b6abe19c9ed227a9dad0542036c5",
+      "newGeneratedOutput": true
+    },
+    {
+      "file": "docs/phase02/screenshots/390x844-family.png",
+      "archivedAt": "docs/v2-ux-refinement/regression-output/docs/phase02/screenshots/390x844-family.png",
+      "sha256": "60c6247f760f23555264bd9794806ba7b6c812feca768b0102e89ccc4a9237a3",
+      "newGeneratedOutput": true
+    }
+  ]
+}

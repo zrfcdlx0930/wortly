@@ -1,0 +1,32 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/ui-layout.spec.ts e2e/ux-refinement.spec.ts
+
+
+Running 13 tests using 4 workers
+
+  ok  3 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (1.2s)
+  ok  2 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (1.3s)
+  ok  1 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (1.4s)
+  ok  4 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (1.9s)
+  ok  5 [chromium] › e2e\ui-layout.spec.ts:71:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (3.5s)
+  ok  6 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 320 light 原位指引、字体、反馈和主要入口 (10.3s)
+  ok  7 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 320 dark 原位指引、字体、反馈和主要入口 (10.4s)
+  ok  8 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 390 light 原位指引、字体、反馈和主要入口 (10.5s)
+  ok 12 [chromium] › e2e\ux-refinement.spec.ts:236:3 › 683 字体100% 说明与操作仍可到达 (1.0s)
+  ok 13 [chromium] › e2e\ux-refinement.spec.ts:236:3 › 320 字体150% 说明与操作仍可到达 (963ms)
+  ok  9 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 390 dark 原位指引、字体、反馈和主要入口 (10.5s)
+  ok 10 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 1366 light 原位指引、字体、反馈和主要入口 (9.8s)
+  ok 11 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 1366 dark 原位指引、字体、反馈和主要入口 (9.9s)
+
+  13 passed (24.6s)
+[WebServer] (node:70424) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:68544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:63332) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23496) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:38076) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
