@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0第三阶段；当前归档任务：v2-gender-training。
+当前阶段：V2.0第四阶段；当前归档任务：v2-ux-refinement。
 
-索引覆盖的内容提交：431f7691d866c17b127d759b0c5ff04acc5b72bd。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：36821816f3a87a46ea8322e19a4205f2d8cc27b6。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -50,6 +50,7 @@
 - **答错后立即纠正且保留首次评分**： [Prompt](prompt-history/v2-answer-retry/original-prompt.txt) · [工作摘要](prompt-history/v2-answer-retry/work-summary.md) · [可见消息](prompt-history/v2-answer-retry/visible-messages-2026-10-31T13-47-44-711Z.md) · 待手动导出
 - **可选直接测试并复用原评分**： [Prompt](prompt-history/v2-direct-quiz/original-prompt.txt) · [工作摘要](prompt-history/v2-direct-quiz/work-summary.md) · [可见消息](prompt-history/v2-direct-quiz/visible-messages-2026-11-02T12-22-55-173Z.md) · 待手动导出
 - **德语名词词性专项训练**： [Prompt](prompt-history/v2-gender-training/original-prompt.txt) · [工作摘要](prompt-history/v2-gender-training/work-summary.md) · [可见消息](prompt-history/v2-gender-training/visible-messages-2026-11-02T13-13-52-698Z.md) · 待手动导出
+- **新手指引与阅读体验优化**： [Prompt](prompt-history/v2-ux-refinement/original-prompt.txt) · [工作摘要](prompt-history/v2-ux-refinement/work-summary.md) · [可见消息](prompt-history/v2-ux-refinement/visible-messages-2026-11-03T04-42-55-206Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -402,6 +403,13 @@
 - [check-final](test-results/2026-11-02T13-16-53-297Z-check-final.json)：退出码 0，2026-11-02T13:16:53.297Z，47153ms；[原始输出](test-results/2026-11-02T13-16-53-297Z-check-final.log)
 - [friends-build-final](test-results/2026-11-02T13-17-30-152Z-friends-build-final.json)：退出码 0，2026-11-02T13:17:30.152Z，17428ms；[原始输出](test-results/2026-11-02T13-17-30-152Z-friends-build-final.log)
 - [e2e-full](test-results/2026-11-02T13-17-47-681Z-e2e-full.json)：退出码 0，2026-11-02T13:17:47.681Z，128276ms；[原始输出](test-results/2026-11-02T13-17-47-681Z-e2e-full.log)
+- [build-before](test-results/2026-11-03T04-38-21-626Z-build-before.json)：退出码 0，2026-11-03T04:38:21.626Z，16286ms；[原始输出](test-results/2026-11-03T04-38-21-626Z-build-before.log)
+- [ux-before](test-results/2026-11-03T04-39-09-227Z-ux-before.json)：退出码 0，2026-11-03T04:39:09.227Z，26972ms；[原始输出](test-results/2026-11-03T04-39-09-227Z-ux-before.log)
+- [build-after](test-results/2026-11-03T04-40-44-521Z-build-after.json)：退出码 0，2026-11-03T04:40:44.521Z，15011ms；[原始输出](test-results/2026-11-03T04-40-44-521Z-build-after.log)
+- [build-after](test-results/2026-11-03T04-41-11-391Z-build-after.json)：退出码 0，2026-11-03T04:41:11.391Z，13358ms；[原始输出](test-results/2026-11-03T04-41-11-391Z-build-after.log)
+- [ux-after](test-results/2026-11-03T04-41-24-888Z-ux-after.json)：退出码 0，2026-11-03T04:41:24.888Z，27355ms；[原始输出](test-results/2026-11-03T04-41-24-888Z-ux-after.log)
+- [check](test-results/2026-11-03T04-43-04-749Z-check.json)：退出码 0，2026-11-03T04:43:04.749Z，123217ms；[原始输出](test-results/2026-11-03T04-43-04-749Z-check.log)
+- [friends-build](test-results/2026-11-03T04-43-14-945Z-friends-build.json)：退出码 0，2026-11-03T04:43:14.945Z，19262ms；[原始输出](test-results/2026-11-03T04-43-14-945Z-friends-build.log)
 
 ## 快速入口
 

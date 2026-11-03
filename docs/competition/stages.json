@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0第三阶段",
-  "currentStage": "v2-gender-training",
+  "currentPhase": "V2.0第四阶段",
+  "currentStage": "v2-ux-refinement",
   "stages": [
     {
       "id": "foundation",
@@ -1427,6 +1427,43 @@
         "docs/competition/test-results/2026-11-02T13-17-47-681Z-e2e-full.json",
         "docs/v2-gender-training/verification.md",
         "docs/v2-gender-training/scope-proof.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-ux-refinement",
+      "phase": "V2.0第四阶段",
+      "title": "新手指引与阅读体验优化",
+      "module": "展示文字与可读性",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/pages/HomePage.tsx",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/learning/AnswerRetry.tsx",
+        "src/features/learning/LearningCompletion.tsx",
+        "src/features/learning/LearningStatus.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "src/features/review/StudyPage.tsx",
+        "src/features/gender/GenderPage.tsx",
+        "src/styles/app.css",
+        "e2e/ux-refinement.spec.ts",
+        "docs/v2-ux-refinement/",
+        "docs/competition/",
+        "src/components/ui.tsx",
+        "DESIGN.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-ux-refinement/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-03T04-38-21-626Z-build-before.json",
+        "docs/competition/test-results/2026-11-03T04-39-09-227Z-ux-before.json",
+        "docs/competition/test-results/2026-11-03T04-40-44-521Z-build-after.json",
+        "docs/competition/test-results/2026-11-03T04-41-11-391Z-build-after.json",
+        "docs/competition/test-results/2026-11-03T04-41-24-888Z-ux-after.json",
+        "docs/competition/test-results/2026-11-03T04-43-04-749Z-check.json",
+        "docs/competition/test-results/2026-11-03T04-43-14-945Z-friends-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

@@ -264,7 +264,15 @@
 - [实际工作摘要](prompt-history/v2-gender-training/work-summary.md)
 - [原始 Prompt](prompt-history/v2-gender-training/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：7657616、3c34b11、431f769。
+- 已关联提交：7657616、3c34b11、431f769、3682181。
+
+## v2-ux-refinement · 新手指引与阅读体验优化
+
+- 阶段：V2.0第四阶段；模块：展示文字与可读性。
+- [实际工作摘要](prompt-history/v2-ux-refinement/work-summary.md)
+- [原始 Prompt](prompt-history/v2-ux-refinement/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -730,3 +738,5 @@
 - 2026-11-02T13:10:42.019Z · git_commit · v2-gender-training · 3c34b110a5b9dd6a7369123557449ca13fa53564
 - 2026-11-02T13:13:52.703Z · visible_messages_captured · v2-gender-training
 - 2026-11-02T13:22:24.381Z · git_commit · v2-gender-training · 431f7691d866c17b127d759b0c5ff04acc5b72bd
+- 2026-11-02T14:16:05.490Z · stage_started · v2-ux-refinement
+- 2026-11-03T04:42:55.213Z · visible_messages_captured · v2-ux-refinement

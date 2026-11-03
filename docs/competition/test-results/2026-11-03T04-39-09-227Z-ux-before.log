@@ -1,0 +1,27 @@
+
+> wortly@1.0.0 test:e2e
+> playwright test e2e/ux-refinement.spec.ts
+
+
+Running 8 tests using 4 workers
+
+  ok 2 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 320 light 原位指引、字体、反馈和主要入口 (12.3s)
+  ok 1 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 390 light 原位指引、字体、反馈和主要入口 (12.4s)
+  ok 4 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 320 dark 原位指引、字体、反馈和主要入口 (12.1s)
+  ok 3 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 390 dark 原位指引、字体、反馈和主要入口 (12.4s)
+  ok 8 [chromium] › e2e\ux-refinement.spec.ts:236:3 › 320 字体150% 说明与操作仍可到达 (1.2s)
+  ok 7 [chromium] › e2e\ux-refinement.spec.ts:236:3 › 683 字体100% 说明与操作仍可到达 (1.2s)
+  ok 5 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 1366 light 原位指引、字体、反馈和主要入口 (10.1s)
+  ok 6 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 1366 dark 原位指引、字体、反馈和主要入口 (10.2s)
+
+  8 passed (25.6s)
+[WebServer] (node:66660) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:27536) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:70720) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:65704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
