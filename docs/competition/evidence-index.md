@@ -4,7 +4,7 @@
 
 当前阶段：V2.0第四阶段；当前归档任务：v2-ux-refinement。
 
-索引覆盖的内容提交：bcfb9a329f78b92625718710e602b74b8c0b10b1。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：f1af4acf031fab225d709516711d1fbfc935623e。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -410,6 +410,14 @@
 - [ux-after](test-results/2026-11-03T04-41-24-888Z-ux-after.json)：退出码 0，2026-11-03T04:41:24.888Z，27355ms；[原始输出](test-results/2026-11-03T04-41-24-888Z-ux-after.log)
 - [check](test-results/2026-11-03T04-43-04-749Z-check.json)：退出码 0，2026-11-03T04:43:04.749Z，123217ms；[原始输出](test-results/2026-11-03T04-43-04-749Z-check.log)
 - [friends-build](test-results/2026-11-03T04-43-14-945Z-friends-build.json)：退出码 0，2026-11-03T04:43:14.945Z，19262ms；[原始输出](test-results/2026-11-03T04-43-14-945Z-friends-build.log)
+- [e2e-full](test-results/2026-11-03T04-43-59-725Z-e2e-full.json)：退出码 1，2026-11-03T04:43:59.725Z，215262ms；[原始输出](test-results/2026-11-03T04-43-59-725Z-e2e-full.log)
+- [build-final](test-results/2026-11-03T04-48-02-095Z-build-final.json)：退出码 0，2026-11-03T04:48:02.095Z，14706ms；[原始输出](test-results/2026-11-03T04-48-02-095Z-build-final.log)
+- [ux-confirm](test-results/2026-11-03T04-48-16-923Z-ux-confirm.json)：退出码 0，2026-11-03T04:48:16.923Z，25737ms；[原始输出](test-results/2026-11-03T04-48-16-923Z-ux-confirm.log)
+- [check-final](test-results/2026-11-03T04-48-38-113Z-check-final.json)：退出码 1，2026-11-03T04:48:38.113Z，46845ms；[原始输出](test-results/2026-11-03T04-48-38-113Z-check-final.log)
+- [friends-build-final](test-results/2026-11-03T04-48-48-086Z-friends-build-final.json)：退出码 0，2026-11-03T04:48:48.086Z，15230ms；[原始输出](test-results/2026-11-03T04-48-48-086Z-friends-build-final.log)
+- [e2e-final](test-results/2026-11-03T04-49-29-102Z-e2e-final.json)：退出码 0，2026-11-03T04:49:29.102Z，210823ms；[原始输出](test-results/2026-11-03T04-49-29-102Z-e2e-final.log)
+- [check-final](test-results/2026-11-03T04-50-32-275Z-check-final.json)：退出码 1，2026-11-03T04:50:32.275Z，108669ms；[原始输出](test-results/2026-11-03T04-50-32-275Z-check-final.log)
+- [check-final](test-results/2026-11-03T04-53-46-116Z-check-final.json)：退出码 0，2026-11-03T04:53:46.116Z，54204ms；[原始输出](test-results/2026-11-03T04-53-46-116Z-check-final.log)
 
 ## 快速入口
 

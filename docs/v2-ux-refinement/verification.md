@@ -43,3 +43,11 @@ scope-proof.json对比原领域、词库、存储、备份、Provider、路由�
 仍有既有大包体积及首屏主题经典脚本构建提示，构建正常完成；未扩大到打包优化。Safari、Firefox、真实手机、原生安装和辅助技术未验证。没有新增已知业务风险；主观易用性仍待人工体验。
 
 未推送、未部署、未合并master，停止于V2第四阶段。
+
+## 修改文件与复现前提
+
+实际应用文件仅src/styles/app.css、src/pages/HomePage.tsx、src/components/ui.tsx、src/features/learning/LearningPage.tsx、src/features/review/ReviewPage.tsx、src/features/gender/GenderPage.tsx。另更新DESIGN.md，新增e2e/ux-refinement.spec.ts和本阶段证据。源码哈希核对见consistency-check.json。
+
+完整回归复用既有.competition-local/releases/phase078-previous-site旧标准版夹具，朋友包本轮重新构建。最终224份变化的旧路径输出另存并恢复历史文件；不替换旧参赛截图。
+
+内容提交：bcfb9a3、f1af4ac。当前预览http://127.0.0.1:4292/，新来源不清除此前4290/4291记录。
