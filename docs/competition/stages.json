@@ -1587,7 +1587,18 @@
         "docs/v2-release-preparation/materials-inventory.md",
         "docs/v2-release-preparation/materials-protection.json",
         "docs/v2-release-preparation/integration.json",
-        "docs/v2-release-preparation/release-plan.md"
+        "docs/v2-release-preparation/release-plan.md",
+        "docs/competition/test-results/2026-11-04T10-26-00-756Z-production-build.json",
+        "docs/competition/test-results/2026-11-04T10-26-25-220Z-chromium-full.json",
+        "docs/competition/test-results/2026-11-04T10-31-33-263Z-format-final.json",
+        "docs/v2-release-preparation/backup-verification.json",
+        "docs/v2-release-preparation/blocked-upgrade-verification.json",
+        "docs/v2-release-preparation/consistency-check.json",
+        "docs/v2-release-preparation/package-check.json",
+        "docs/v2-release-preparation/regression-output-index.json",
+        "docs/v2-release-preparation/targets.json",
+        "docs/v2-release-preparation/upgrade-verification.json",
+        "docs/v2-release-preparation/verification.md"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

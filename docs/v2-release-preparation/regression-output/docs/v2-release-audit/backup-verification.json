@@ -1,0 +1,10 @@
+{
+  "verifiedAt": "2026-11-04T10:28:56.816Z",
+  "freshDatabaseVersion": 4,
+  "legacyBackupFromActualV1": true,
+  "oldFsrsAndSessionPreserved": true,
+  "oldBackupGenderEmpty": true,
+  "newBackupAllEventsFsrsSettingsSessionsAndGenderRestored": true,
+  "revisionFields": "恢复后仅并发栅栏递增，业务字段逐项相等",
+  "crossScopeRejectedBothDirections": true
+}

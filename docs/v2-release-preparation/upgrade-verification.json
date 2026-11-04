@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-11-04T10:28:55.066Z",
+  "fixtureClock": "2026-11-03T02:00:00.000Z",
+  "oldDatabaseVersion": 3,
+  "newDatabaseVersion": 4,
+  "realStateEventsPreferencesPreserved": true,
+  "demoStateEventsPreserved": true,
+  "realLearnedBefore": 5,
+  "realFsrsRatingsBefore": 5,
+  "oldBackupFormat": 1,
+  "newBackupFormat": 2,
+  "genderEventsAfter": 2,
+  "multiTabDuringUpdate": true,
+  "offlineRestartPreserved": true,
+  "oldV1Rollback": "VersionError可见、v4数据未改；恢复V2后可继续",
+  "oldEntryRemovedFromActiveCache": true,
+  "pageErrors": []
+}

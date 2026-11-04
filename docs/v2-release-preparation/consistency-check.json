@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-04T10:32:23.134Z",
+  "reports": [
+    "docs/competition/test-results/2026-11-04T10-22-09-638Z-check.json",
+    "docs/competition/test-results/2026-11-04T10-23-56-697Z-friends-build.json",
+    "docs/competition/test-results/2026-11-04T10-26-00-756Z-production-build.json",
+    "docs/competition/test-results/2026-11-04T10-26-25-220Z-chromium-full.json",
+    "docs/competition/test-results/2026-11-04T10-31-33-263Z-format-final.json"
+  ],
+  "sourceSnapshotsAllMatch": true,
+  "sourceFilesPerReport": 159,
+  "originalMaterialsAndBackupHashesChecked": 76,
+  "masterWorkingTreeUnchanged": true,
+  "masterHead": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "archivedOutputHashesChecked": 268,
+  "zipSha256Unchanged": true,
+  "applicationAndSubmittedMaterialsDiff": "",
+  "newTextEvidenceScanned": 30,
+  "credentialCandidates": [],
+  "historicalSecurityScan": "引用docs/v2-release-audit/security-scan.json；程序和历史未重写",
+  "packageSourceCommit": "b49ee9dc73f174600c459948f6ec508af4534df4",
+  "packageSourceDigest": "dff8cf30e6b1e10d1e92cfb720f073d59d4ef4f6f511a408946e3fadf800fd98",
+  "pushed": false,
+  "deployed": false
+}

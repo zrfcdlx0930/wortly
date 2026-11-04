@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-11-04T10:30:30.092Z",
+  "release": {
+    "url": "https://wortly.pages.dev/release-info.json",
+    "status": 200,
+    "data": {
+      "edition": "standard",
+      "version": "1.0.0",
+      "buildId": "wortly-v1.0.0-ddf11c6052",
+      "builtAt": "2026-10-26T04:13:37.784Z",
+      "sourceCommit": "4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad",
+      "sourceDigest": "ddf11c605228835c76fe71a6d248024b05a2cae17cf0ac579597ccc257ecbb50",
+      "published": 80,
+      "topics": 8,
+      "deployed": false
+    }
+  },
+  "manifest": {
+    "url": "https://wortly.pages.dev/manifest.webmanifest",
+    "status": 200,
+    "data": {
+      "name": "Wortly · 德语词汇学习",
+      "short_name": "Wortly",
+      "description": "每天一点德语，从一个单词开始。",
+      "start_url": "./",
+      "display": "standalone",
+      "background_color": "#F7F9F5",
+      "theme_color": "#F7F9F5",
+      "lang": "zh-CN",
+      "scope": "./",
+      "id": "./",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        },
+        {
+          "src": "icons/icon-512.png",
+          "sizes": "512x512",
+          "type": "image/png"
+        },
+        {
+          "src": "icons/maskable-512.png",
+          "sizes": "512x512",
+          "type": "image/png",
+          "purpose": "maskable"
+        }
+      ]
+    }
+  },
+  "remoteHeads": "2f5dc468fbaf5a44a5b70005118543995ddf8518\trefs/heads/master",
+  "cloudflare": {
+    "project": "wortly",
+    "product": "Pages",
+    "upload": "Direct Upload",
+    "productionUrl": "https://wortly.pages.dev/",
+    "configurationSource": "负责人本轮明确回复“是，仍是上述配置”",
+    "sourceMessageId": "01a1a612-3949-7f73-b923-e0a8203b2f2f",
+    "dashboardInspected": false,
+    "deployedThisTask": false
+  },
+  "github": {
+    "repository": "https://github.com/zrfcdlx0930/wortly",
+    "pushedThisTask": false
+  }
+}
