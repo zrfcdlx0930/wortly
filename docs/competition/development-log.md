@@ -288,7 +288,7 @@
 - [实际工作摘要](prompt-history/v2-release-audit/work-summary.md)
 - [原始 Prompt](prompt-history/v2-release-audit/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：bd2af41。
+- 已关联提交：bd2af41、beae9ec。
 
 ## 本地归档事件
 
@@ -765,3 +765,4 @@
 - 2026-11-03T09:11:11.794Z · stage_started · v2-release-audit
 - 2026-11-03T14:11:36.442Z · git_commit · v2-release-audit · bd2af4157b004d6192098912735fbc1ec9922736
 - 2026-11-04T08:18:05.402Z · visible_messages_captured · v2-release-audit
+- 2026-11-04T08:20:00.733Z · git_commit · v2-release-audit · beae9ecfa4c6bcf6cf1e11604c3ac65cf24e149f
