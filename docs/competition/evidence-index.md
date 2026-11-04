@@ -4,7 +4,7 @@
 
 当前阶段：V2.0正式发布准备；当前归档任务：v2-release-preparation。
 
-索引覆盖的内容提交：b49ee9dc73f174600c459948f6ec508af4534df4。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ff7ff5c7d28ade928c0042b26d6d983c166ae358。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -446,6 +446,9 @@
 - [e2e-full](test-results/2026-11-03T14-15-22-623Z-e2e-full.json)：退出码 0，2026-11-03T14:15:22.623Z，256240ms；[原始输出](test-results/2026-11-03T14-15-22-623Z-e2e-full.log)
 - [check](test-results/2026-11-04T10-22-09-638Z-check.json)：退出码 0，2026-11-04T10:22:09.638Z，80855ms；[原始输出](test-results/2026-11-04T10-22-09-638Z-check.log)
 - [friends-build](test-results/2026-11-04T10-23-56-697Z-friends-build.json)：退出码 0，2026-11-04T10:23:56.697Z，17897ms；[原始输出](test-results/2026-11-04T10-23-56-697Z-friends-build.log)
+- [production-build](test-results/2026-11-04T10-26-00-756Z-production-build.json)：退出码 0，2026-11-04T10:26:00.756Z，14862ms；[原始输出](test-results/2026-11-04T10-26-00-756Z-production-build.log)
+- [chromium-full](test-results/2026-11-04T10-26-25-220Z-chromium-full.json)：退出码 0，2026-11-04T10:26:25.220Z，192606ms；[原始输出](test-results/2026-11-04T10-26-25-220Z-chromium-full.log)
+- [format-final](test-results/2026-11-04T10-31-33-263Z-format-final.json)：退出码 0，2026-11-04T10:31:33.263Z，32930ms；[原始输出](test-results/2026-11-04T10-31-33-263Z-format-final.log)
 
 ## 快速入口
 
