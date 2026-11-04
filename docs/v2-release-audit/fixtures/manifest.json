@@ -1,0 +1,116 @@
+{
+  "capturedAt": "2026-11-04T08:15:42.754Z",
+  "fixtures": [
+    {
+      "zip": "online-v1-db3-test-fixture.zip",
+      "sha256": "22a47a5a3c91641fbeacb07582d1858f5edaae17d358417d181c5949166b6a77",
+      "extractTo": ".competition-local/releases/v2-audit-old-site",
+      "source": "本轮实际线上24资源快照，见online-observation.json"
+    },
+    {
+      "zip": "pre-phase078-existing-test-fixture.zip",
+      "sha256": "6fc30de6bb62835dfdd29de093e61b4b11ea51350b539c04143416c29e767751",
+      "extractTo": ".competition-local/releases/phase078-previous-site",
+      "source": "继承本机已用于既有published.spec.ts的旧标准版测试夹具；历史来源记录见docs/v2-answer-retry/verification.md，本轮未重新声称逐字节绑定历史commit",
+      "files": [
+        {
+          "file": "appearance-init.js",
+          "sha256": "6599fb8f145475c96c0d62f03f7f381085e92f11b2abade749c6cb525a8489d7"
+        },
+        {
+          "file": "assets/index-CgVIEHY4.js",
+          "sha256": "a1947286bc7917c6234ce4239c3e8a27fb8ef8885be060ceda58114a20c36b81"
+        },
+        {
+          "file": "assets/index-gwqQnCPt.css",
+          "sha256": "d3b640c57943018af5470ed7ae3d525b2d3f6c949a826f012eba035a9fa66bda"
+        },
+        {
+          "file": "assets/LearningPage-ChiZwzBE.js",
+          "sha256": "070cf2ee403b27ae6e0bc9d4da8b5653a8d9e64c9514764f3f5088b6924fde3a"
+        },
+        {
+          "file": "assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2",
+          "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e"
+        },
+        {
+          "file": "assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+          "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d"
+        },
+        {
+          "file": "assets/ReviewPage-BVsNA5sE.js",
+          "sha256": "a349a5ffa53e9bc48e937b79e035b89031a5216fd179233cfa91fc023c74f6a1"
+        },
+        {
+          "file": "assets/StudyPage-DbcuEtPX.js",
+          "sha256": "a36b44e5d77191d2fa0a7bd9d82f1710db1c6a958009630ac543bce5c678c0c2"
+        },
+        {
+          "file": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+          "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9"
+        },
+        {
+          "file": "assets/XCircle.es-DQrSsTTd.js",
+          "sha256": "4972b3cd9eaa6bd26fdfb1853891c22afbc280e3843c1317f040ac1e802abe40"
+        },
+        {
+          "file": "icons/apple-touch-icon.png",
+          "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611"
+        },
+        {
+          "file": "icons/icon-192.png",
+          "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb"
+        },
+        {
+          "file": "icons/icon-512.png",
+          "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe"
+        },
+        {
+          "file": "icons/maskable-512.png",
+          "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5"
+        },
+        {
+          "file": "icons/wortly.svg",
+          "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7"
+        },
+        {
+          "file": "index.html",
+          "sha256": "da1a56c2b1b686e33a60261336f0f0eac0c5a1983232c83a359b67d76c21e960"
+        },
+        {
+          "file": "licenses/Nunito-Sans-OFL.txt",
+          "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+        },
+        {
+          "file": "licenses/Phosphor-MIT.txt",
+          "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+        },
+        {
+          "file": "licenses/THIRD-PARTY-NOTICES.txt",
+          "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4"
+        },
+        {
+          "file": "manifest.webmanifest",
+          "sha256": "7a0f846a28887328a51b24e36136b563740c081d792b533ae2557ecf9a131469"
+        },
+        {
+          "file": "sw.js",
+          "sha256": "bfb533cacb29276178c5aeb4078ac5853961ebe4488a8c22c58c01d1dc292f1b"
+        },
+        {
+          "file": "test-guide.txt",
+          "sha256": "a3e22f8461de579308b3fb2a882103a724d72b4429e4539627b6c12b1f6e42f8"
+        },
+        {
+          "file": "workbox-9c191d2f.js",
+          "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37"
+        },
+        {
+          "file": "_headers",
+          "sha256": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741"
+        }
+      ]
+    }
+  ],
+  "warning": "仅测试，禁止作为V2生产包上传；不含用户浏览器资料或学习备份"
+}

@@ -1,0 +1,318 @@
+{
+  "capturedAt": "2026-11-03T09:14:35.756Z",
+  "origin": "https://wortly.pages.dev/",
+  "release": {
+    "edition": "standard",
+    "version": "1.0.0",
+    "buildId": "wortly-v1.0.0-ddf11c6052",
+    "builtAt": "2026-10-26T04:13:37.784Z",
+    "sourceCommit": "4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad",
+    "sourceDigest": "ddf11c605228835c76fe71a6d248024b05a2cae17cf0ac579597ccc257ecbb50",
+    "published": 80,
+    "topics": 8,
+    "deployed": false
+  },
+  "manifest": {
+    "name": "Wortly · 德语词汇学习",
+    "short_name": "Wortly",
+    "description": "每天一点德语，从一个单词开始。",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#F7F9F5",
+    "theme_color": "#F7F9F5",
+    "lang": "zh-CN",
+    "scope": "./",
+    "id": "./",
+    "icons": [
+      {
+        "src": "icons/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "icons/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      },
+      {
+        "src": "icons/maskable-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+    ]
+  },
+  "entry": "./assets/index-CzxCKEvG.js",
+  "precacheDeclarations": 26,
+  "uniqueFiles": 24,
+  "records": [
+    {
+      "url": "https://wortly.pages.dev/appearance-init.js",
+      "status": 200,
+      "bytes": 675,
+      "sha256": "6599fb8f145475c96c0d62f03f7f381085e92f11b2abade749c6cb525a8489d7",
+      "revision": "811d5f399b369f0acc3476bb8829cdea",
+      "revisionVerified": true,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:32.411Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/index-CzxCKEvG.js",
+      "status": 200,
+      "bytes": 926004,
+      "sha256": "28c3c93cca3adbb62b393603d30b7efe567df87488fb8f32796b2c15ba8aab18",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.494Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/index-D4u0YaYR.css",
+      "status": 200,
+      "bytes": 53709,
+      "sha256": "107788f3295f1c3ddebcc740de9ca1b766be32962b75d3be557ea0c56d0d5d4a",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:34.369Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/LearningPage-bZcXBV5D.js",
+      "status": 200,
+      "bytes": 10073,
+      "sha256": "c4bc0734717ea7e4ce564be2acb90632112b967f3b845ccd12098d5beb1ce023",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:34.154Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2",
+      "status": 200,
+      "bytes": 27908,
+      "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "font/woff2",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:34.359Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+      "status": 200,
+      "bytes": 31076,
+      "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "font/woff2",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:33.849Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/ReviewPage-SHHLiXsw.js",
+      "status": 200,
+      "bytes": 8673,
+      "sha256": "1303e94439afab66df02ece511fab53298ef8279112af7ae5a66153ac75e6791",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:33.713Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/StudyPage-Bd7u_mZs.js",
+      "status": 200,
+      "bytes": 3557,
+      "sha256": "f06b5243916f03283adca36873a8df869309f2c311011b899b39e6c8b3df4680",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:33.711Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "status": 200,
+      "bytes": 5653,
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:33.043Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/assets/XCircle.es-C1NGVZIe.js",
+      "status": 200,
+      "bytes": 2451,
+      "sha256": "174ac583f6b2907162788c1aa6bce04fd867e9238379dd65fc97bfcfb6dc8a8c",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:32.910Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/icons/apple-touch-icon.png",
+      "status": 200,
+      "bytes": 4589,
+      "sha256": "ad205e81473130c5bd021a9aeb9ef3c3028e4990ea1d5bfdd2bc035cc1bb8611",
+      "revision": "650e77b7b21bd6bc79555ee0c29f03ed",
+      "revisionVerified": true,
+      "contentType": "image/png",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:32.693Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/icons/icon-192.png",
+      "status": 200,
+      "bytes": 4845,
+      "sha256": "5beeead2ef9ebc59371d330d0b1135e8812e2301f3273000c5e9be69f5c3d9fb",
+      "revision": "1d47b9260276de2388d4282260345161",
+      "revisionVerified": true,
+      "contentType": "image/png",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:34.786Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/icons/icon-512.png",
+      "status": 200,
+      "bytes": 16540,
+      "sha256": "5baa763fb4b710b9d8bf01d39b1a04d20286c149161a05570c6cb329c372c5fe",
+      "revision": "c2f00fb940e7ef79937d863f89ed884d",
+      "revisionVerified": true,
+      "contentType": "image/png",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:32.313Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/icons/maskable-512.png",
+      "status": 200,
+      "bytes": 13625,
+      "sha256": "79b2201400032f6e58ce9efb2b0c7f637e69bad5ff1ef47f710eb6ca6401a0a5",
+      "revision": "4675ef6c90c3e9897aa5861b7ddb5eea",
+      "revisionVerified": true,
+      "contentType": "image/png",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:32.008Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/icons/wortly.svg",
+      "status": 200,
+      "bytes": 407,
+      "sha256": "be95e6c5d78dfaab45be3e1f2d5c9aa9c59d0bd93edce0875a3b1f338fc56dd7",
+      "revision": "af388a14cf02da9b2335dcb5f8c9197c",
+      "revisionVerified": true,
+      "contentType": "image/svg+xml",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:31.721Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/index.html",
+      "status": 200,
+      "bytes": 878,
+      "sha256": "ef3bdb414ed70c204db22323a28c4dd93ae0e75e5eaaf7e99ce3f5493f0cc450",
+      "revision": "6ed3c0b28e8ee32ef9729a6e04af497d",
+      "revisionVerified": true,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:33.077Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/licenses/Nunito-Sans-OFL.txt",
+      "status": 200,
+      "bytes": 4526,
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8",
+      "revision": "08614f4bff9784093bfdd42eb102d8ec",
+      "revisionVerified": true,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.086Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/licenses/Phosphor-MIT.txt",
+      "status": 200,
+      "bytes": 1071,
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4",
+      "revision": "1abb64523672bbdabbb93cef9ebfbe39",
+      "revisionVerified": true,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.283Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/licenses/THIRD-PARTY-NOTICES.txt",
+      "status": 200,
+      "bytes": 33915,
+      "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4",
+      "revision": "541a85fc29c0091faf040198651e4eee",
+      "revisionVerified": true,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.162Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/manifest.webmanifest",
+      "status": 200,
+      "bytes": 488,
+      "sha256": "7a0f846a28887328a51b24e36136b563740c081d792b533ae2557ecf9a131469",
+      "revision": "9ad27f804043cabbdbf103314633bf0f",
+      "revisionVerified": true,
+      "contentType": "application/manifest+json",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.384Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/release-info.json",
+      "status": 200,
+      "bytes": 335,
+      "sha256": "830c1f83d7d36ef8e68e180c83aff33c966a87314a7a8a8e2ff75ec4ad7e74e7",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/json",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.745Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/sw.js",
+      "status": 200,
+      "bytes": 2642,
+      "sha256": "e04e749a1de9eb9981d3146a5a66c47cec141241b02052d6f4243b3b5493b416",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.687Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/test-guide.txt",
+      "status": 200,
+      "bytes": 2906,
+      "sha256": "20c08848624c2baf8c0fc069df96b254fde825478de43daeb55a65a0a2c468af",
+      "revision": "6195bbbaf4d978f3e90b701bd9991bfd",
+      "revisionVerified": true,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:34.793Z"
+    },
+    {
+      "url": "https://wortly.pages.dev/workbox-9c191d2f.js",
+      "status": 200,
+      "bytes": 15112,
+      "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37",
+      "revision": null,
+      "revisionVerified": null,
+      "contentType": "application/javascript",
+      "cacheControl": "no-cache",
+      "accessedAt": "2026-11-03T09:14:35.587Z"
+    }
+  ],
+  "failures": [],
+  "database3CodeSnippets": [".open(O_[this.scope],3)"],
+  "deployedByThisTask": false,
+  "note": "保存线上实际公开静态资源为本地隔离升级夹具；release-info中的deployed:false为打包时字段，不是当前可访问状态判断。最终数据库版本以浏览器实际打开结果为准。"
+}

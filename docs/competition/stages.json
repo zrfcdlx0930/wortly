@@ -1550,7 +1550,20 @@
         "docs/competition/test-results/2026-11-03T14-02-40-147Z-upgrade-short-profile.json",
         "docs/competition/test-results/2026-11-03T14-03-26-823Z-check.json",
         "docs/competition/test-results/2026-11-03T14-07-05-969Z-upgrade-retry.json",
-        "docs/competition/test-results/2026-11-03T14-10-33-068Z-release-unit.json"
+        "docs/competition/test-results/2026-11-03T14-10-33-068Z-release-unit.json",
+        "docs/competition/test-results/2026-11-03T14-13-12-212Z-candidate-build.json",
+        "docs/competition/test-results/2026-11-03T14-13-22-420Z-friends-build.json",
+        "docs/competition/test-results/2026-11-03T14-15-14-770Z-check-final.json",
+        "docs/competition/test-results/2026-11-03T14-15-22-623Z-e2e-full.json",
+        "docs/v2-release-audit/report.md",
+        "docs/v2-release-audit/release-plan.md",
+        "docs/v2-release-audit/upgrade-verification.json",
+        "docs/v2-release-audit/backup-verification.json",
+        "docs/v2-release-audit/blocked-upgrade-verification.json",
+        "docs/v2-release-audit/candidate-check.json",
+        "docs/v2-release-audit/git-and-scope.json",
+        "docs/v2-release-audit/security-scan.json",
+        "docs/v2-release-audit/consistency-check.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

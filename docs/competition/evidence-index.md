@@ -4,7 +4,7 @@
 
 当前阶段：V2.0发布审查；当前归档任务：v2-release-audit。
 
-索引覆盖的内容提交：bd0d6c55570c6027e7a0e1aa14260e1a51b55ed8。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：bd2af4157b004d6192098912735fbc1ec9922736。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -52,7 +52,7 @@
 - **德语名词词性专项训练**： [Prompt](prompt-history/v2-gender-training/original-prompt.txt) · [工作摘要](prompt-history/v2-gender-training/work-summary.md) · [可见消息](prompt-history/v2-gender-training/visible-messages-2026-11-02T13-13-52-698Z.md) · 待手动导出
 - **新手指引与阅读体验优化**： [Prompt](prompt-history/v2-ux-refinement/original-prompt.txt) · [工作摘要](prompt-history/v2-ux-refinement/work-summary.md) · [可见消息](prompt-history/v2-ux-refinement/visible-messages-2026-11-03T04-42-55-206Z.md) · 待手动导出
 - **首屏布局与纠错反馈优化**： [Prompt](prompt-history/v2-feedback-layout/original-prompt.txt) · [工作摘要](prompt-history/v2-feedback-layout/work-summary.md) · [可见消息](prompt-history/v2-feedback-layout/visible-messages-2026-11-03T08-42-59-348Z.md) · 待手动导出
-- **数据安全与发布兼容性全面审查**： [Prompt](prompt-history/v2-release-audit/original-prompt.txt) · [工作摘要](prompt-history/v2-release-audit/work-summary.md) · 可见消息待保存 · 待手动导出
+- **数据安全与发布兼容性全面审查**： [Prompt](prompt-history/v2-release-audit/original-prompt.txt) · [工作摘要](prompt-history/v2-release-audit/work-summary.md) · [可见消息](prompt-history/v2-release-audit/visible-messages-2026-11-04T08-18-05-396Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -433,6 +433,16 @@
 - [check](test-results/2026-11-03T08-43-41-907Z-check.json)：退出码 0，2026-11-03T08:43:41.907Z，93978ms；[原始输出](test-results/2026-11-03T08-43-41-907Z-check.log)
 - [friends-build](test-results/2026-11-03T08-45-55-085Z-friends-build.json)：退出码 0，2026-11-03T08:45:55.085Z，20102ms；[原始输出](test-results/2026-11-03T08-45-55-085Z-friends-build.log)
 - [e2e-full](test-results/2026-11-03T08-46-15-343Z-e2e-full.json)：退出码 0，2026-11-03T08:46:15.343Z，226325ms；[原始输出](test-results/2026-11-03T08-46-15-343Z-e2e-full.log)
+- [build](test-results/2026-11-03T09-14-36-876Z-build.json)：退出码 0，2026-11-03T09:14:36.876Z，19830ms；[原始输出](test-results/2026-11-03T09-14-36-876Z-build.log)
+- [upgrade-first](test-results/2026-11-03T13-56-40-544Z-upgrade-first.json)：退出码 1，2026-11-03T13:56:40.544Z，246067ms；[原始输出](test-results/2026-11-03T13-56-40-544Z-upgrade-first.log)
+- [upgrade-short-profile](test-results/2026-11-03T14-02-40-147Z-upgrade-short-profile.json)：退出码 1，2026-11-03T14:02:40.147Z，248131ms；[原始输出](test-results/2026-11-03T14-02-40-147Z-upgrade-short-profile.log)
+- [check](test-results/2026-11-03T14-03-26-823Z-check.json)：退出码 0，2026-11-03T14:03:26.823Z，86799ms；[原始输出](test-results/2026-11-03T14-03-26-823Z-check.log)
+- [upgrade-retry](test-results/2026-11-03T14-07-05-969Z-upgrade-retry.json)：退出码 0，2026-11-03T14:07:05.969Z，36327ms；[原始输出](test-results/2026-11-03T14-07-05-969Z-upgrade-retry.log)
+- [release-unit](test-results/2026-11-03T14-10-33-068Z-release-unit.json)：退出码 0，2026-11-03T14:10:33.068Z，2969ms；[原始输出](test-results/2026-11-03T14-10-33-068Z-release-unit.log)
+- [candidate-build](test-results/2026-11-03T14-13-12-212Z-candidate-build.json)：退出码 0，2026-11-03T14:13:12.212Z，17912ms；[原始输出](test-results/2026-11-03T14-13-12-212Z-candidate-build.log)
+- [friends-build](test-results/2026-11-03T14-13-22-420Z-friends-build.json)：退出码 0，2026-11-03T14:13:22.420Z，18071ms；[原始输出](test-results/2026-11-03T14-13-22-420Z-friends-build.log)
+- [check-final](test-results/2026-11-03T14-15-14-770Z-check-final.json)：退出码 0，2026-11-03T14:15:14.770Z，134539ms；[原始输出](test-results/2026-11-03T14-15-14-770Z-check-final.log)
+- [e2e-full](test-results/2026-11-03T14-15-22-623Z-e2e-full.json)：退出码 0，2026-11-03T14:15:22.623Z，256240ms；[原始输出](test-results/2026-11-03T14-15-22-623Z-e2e-full.log)
 
 ## 快速入口
 

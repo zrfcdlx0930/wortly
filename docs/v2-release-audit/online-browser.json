@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-11-04T08:19:25.682Z",
+  "origin": "https://wortly.pages.dev/",
+  "profile": "本轮全新隔离Chromium；只读设置页面，不使用用户个人浏览器资料",
+  "databases": [
+    {
+      "name": "wortly-learning-v1",
+      "version": 3
+    }
+  ],
+  "selects": [
+    {
+      "label": "主题",
+      "options": [
+        {
+          "value": "system",
+          "label": "跟随系统"
+        },
+        {
+          "value": "light",
+          "label": "浅色"
+        },
+        {
+          "value": "dark",
+          "label": "深色"
+        }
+      ]
+    },
+    {
+      "label": "每日新词",
+      "options": [
+        {
+          "value": "5",
+          "label": "5 个词 / 天"
+        },
+        {
+          "value": "10",
+          "label": "10 个词 / 天"
+        },
+        {
+          "value": "15",
+          "label": "15 个词 / 天"
+        },
+        {
+          "value": "20",
+          "label": "20 个词 / 天"
+        }
+      ]
+    },
+    {
+      "label": "德语声音",
+      "options": [
+        {
+          "value": "",
+          "label": "自动选择（本地德语优先）"
+        }
+      ]
+    }
+  ]
+}

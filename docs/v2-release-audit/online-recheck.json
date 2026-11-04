@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-11-04T08:07:21.608Z",
+  "status": 200,
+  "release": {
+    "edition": "standard",
+    "version": "1.0.0",
+    "buildId": "wortly-v1.0.0-ddf11c6052",
+    "builtAt": "2026-10-26T04:13:37.784Z",
+    "sourceCommit": "4aa1f4a5f9b12e85f6f3ac91069747740ae7e8ad",
+    "sourceDigest": "ddf11c605228835c76fe71a6d248024b05a2cae17cf0ac579597ccc257ecbb50",
+    "published": 80,
+    "topics": 8,
+    "deployed": false
+  },
+  "sameBuildAsCapturedFixture": true
+}
