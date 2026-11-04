@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0发布审查",
-  "currentStage": "v2-release-audit",
+  "currentPhase": "V2.0正式发布准备",
+  "currentStage": "v2-release-preparation",
   "stages": [
     {
       "id": "foundation",
@@ -1564,6 +1564,30 @@
         "docs/v2-release-audit/git-and-scope.json",
         "docs/v2-release-audit/security-scan.json",
         "docs/v2-release-audit/consistency-check.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-release-preparation",
+      "phase": "V2.0正式发布准备",
+      "title": "安全整合与最终发布候选",
+      "module": "材料保护与发布验证",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/v2-release-preparation/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-release-preparation/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-04T10-22-09-638Z-check.json",
+        "docs/competition/test-results/2026-11-04T10-23-56-697Z-friends-build.json",
+        "docs/v2-release-preparation/materials-inventory.md",
+        "docs/v2-release-preparation/materials-protection.json",
+        "docs/v2-release-preparation/integration.json",
+        "docs/v2-release-preparation/release-plan.md"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

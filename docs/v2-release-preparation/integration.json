@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-11-04T10:21:33.831Z",
+  "method": "在独立工作树从master执行ff-only整合至审查分支；原master未移动",
+  "version": "2.0.0",
+  "refs": [
+    {
+      "name": "master",
+      "hash": "2f5dc468fbaf5a44a5b70005118543995ddf8518"
+    },
+    {
+      "name": "codex/v2-answer-retry",
+      "hash": "0d292681a471ed801f6d8ec9ed34ec6043a9bb1a"
+    },
+    {
+      "name": "codex/v2-direct-quiz",
+      "hash": "fff2f7c0042dc5c1527e65d3b8a21962d792caeb"
+    },
+    {
+      "name": "codex/v2-gender-training",
+      "hash": "36821816f3a87a46ea8322e19a4205f2d8cc27b6"
+    },
+    {
+      "name": "codex/v2-ux-refinement",
+      "hash": "3ccfdd8f287905166216a73dc3786f3a775f11e4"
+    },
+    {
+      "name": "codex/v2-feedback-layout",
+      "hash": "bd0d6c55570c6027e7a0e1aa14260e1a51b55ed8"
+    },
+    {
+      "name": "codex/v2-release-audit",
+      "hash": "aa8a772322a797a65da3452ee6cd3b858d130c5b"
+    },
+    {
+      "name": "codex/v2-release-2.0.0",
+      "hash": "aa8a772322a797a65da3452ee6cd3b858d130c5b"
+    }
+  ],
+  "allAncestryChecksPassed": true,
+  "auditTreeIdentical": true,
+  "commits": [
+    "77550c6efb17a3b6459c2e308ffb5a12a7046dba feat: 新词答错后可立即纠正并保留首次评分",
+    "b95662f43dc972be55eb1a82f5a85d3215bd95ae test: 验证即时纠正计分隔离与完整浏览器回归",
+    "0d292681a471ed801f6d8ec9ed34ec6043a9bb1a docs: 冻结V2即时纠正验证与比赛证据",
+    "6d11480030640bf98e7e44d67d576eaa68fe5e69 feat: 允许直接检测并沿用首次学习与FSRS初始化规则",
+    "a19c20f9c4b735fbf96effe097b592295dfa7d8b feat: 增加直接测试入口并验证不泄题与原始计分",
+    "fff2f7c0042dc5c1527e65d3b8a21962d792caeb docs: 冻结V2直接测试回归与比赛证据",
+    "765761627eaf62d626d44c275a1339db670c05ac feat: 建立独立词性题库与首次答题弱项模型",
+    "3c34b110a5b9dd6a7369123557449ca13fa53564 feat: 持久化独立词性事件并兼容新旧完整备份",
+    "431f7691d866c17b127d759b0c5ff04acc5b72bd feat: 接入词性专项训练入口与结果并完成浏览器回归",
+    "36821816f3a87a46ea8322e19a4205f2d8cc27b6 docs: 冻结词性专项训练验证与比赛证据",
+    "bcfb9a329f78b92625718710e602b74b8c0b10b1 fix: 提高功能说明可读性与次级入口触摸面积",
+    "f1af4acf031fab225d709516711d1fbfc935623e fix: 简化原位学习指引并保持笔记本首屏可操作",
+    "3ccfdd8f287905166216a73dc3786f3a775f11e4 docs: 冻结V2新手指引与可读性验证证据",
+    "2376c30523df841c0fdf462f91409aa3d81cb1f4 fix: 突出词性入口并精简首屏纠错反馈",
+    "c10f978ad28594f2df77f0c703dfa6752ca6c099 test: 归档首屏反馈对比与完整业务回归",
+    "bd0d6c55570c6027e7a0e1aa14260e1a51b55ed8 docs: 冻结首页入口与反馈布局验证证据",
+    "bd2af4157b004d6192098912735fbc1ec9922736 fix(release): 生产包读取项目版本并同步V2版本标识",
+    "beae9ecfa4c6bcf6cf1e11604c3ac65cf24e149f test: 完成V2真实旧站升级与发布安全审查",
+    "aa8a772322a797a65da3452ee6cd3b858d130c5b docs: 冻结V2发布审查结论与安全发布预案"
+  ],
+  "remote": "https://github.com/zrfcdlx0930/wortly.git",
+  "remoteHeads": "2f5dc468fbaf5a44a5b70005118543995ddf8518\trefs/heads/master",
+  "applicationChangesThisTask": [],
+  "pushed": false,
+  "deployed": false
+}

@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0发布审查；当前归档任务：v2-release-audit。
+当前阶段：V2.0正式发布准备；当前归档任务：v2-release-preparation。
 
-索引覆盖的内容提交：beae9ecfa4c6bcf6cf1e11604c3ac65cf24e149f。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：aa8a772322a797a65da3452ee6cd3b858d130c5b。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -53,6 +53,7 @@
 - **新手指引与阅读体验优化**： [Prompt](prompt-history/v2-ux-refinement/original-prompt.txt) · [工作摘要](prompt-history/v2-ux-refinement/work-summary.md) · [可见消息](prompt-history/v2-ux-refinement/visible-messages-2026-11-03T04-42-55-206Z.md) · 待手动导出
 - **首屏布局与纠错反馈优化**： [Prompt](prompt-history/v2-feedback-layout/original-prompt.txt) · [工作摘要](prompt-history/v2-feedback-layout/work-summary.md) · [可见消息](prompt-history/v2-feedback-layout/visible-messages-2026-11-03T08-42-59-348Z.md) · 待手动导出
 - **数据安全与发布兼容性全面审查**： [Prompt](prompt-history/v2-release-audit/original-prompt.txt) · [工作摘要](prompt-history/v2-release-audit/work-summary.md) · [可见消息](prompt-history/v2-release-audit/visible-messages-2026-11-04T08-18-05-396Z.md) · 待手动导出
+- **安全整合与最终发布候选**： [Prompt](prompt-history/v2-release-preparation/original-prompt.txt) · [工作摘要](prompt-history/v2-release-preparation/work-summary.md) · [可见消息](prompt-history/v2-release-preparation/visible-messages-2026-11-04T10-22-38-688Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -443,6 +444,8 @@
 - [friends-build](test-results/2026-11-03T14-13-22-420Z-friends-build.json)：退出码 0，2026-11-03T14:13:22.420Z，18071ms；[原始输出](test-results/2026-11-03T14-13-22-420Z-friends-build.log)
 - [check-final](test-results/2026-11-03T14-15-14-770Z-check-final.json)：退出码 0，2026-11-03T14:15:14.770Z，134539ms；[原始输出](test-results/2026-11-03T14-15-14-770Z-check-final.log)
 - [e2e-full](test-results/2026-11-03T14-15-22-623Z-e2e-full.json)：退出码 0，2026-11-03T14:15:22.623Z，256240ms；[原始输出](test-results/2026-11-03T14-15-22-623Z-e2e-full.log)
+- [check](test-results/2026-11-04T10-22-09-638Z-check.json)：退出码 0，2026-11-04T10:22:09.638Z，80855ms；[原始输出](test-results/2026-11-04T10-22-09-638Z-check.log)
+- [friends-build](test-results/2026-11-04T10-23-56-697Z-friends-build.json)：退出码 0，2026-11-04T10:23:56.697Z，17897ms；[原始输出](test-results/2026-11-04T10-23-56-697Z-friends-build.log)
 
 ## 快速入口
 

@@ -288,7 +288,15 @@
 - [实际工作摘要](prompt-history/v2-release-audit/work-summary.md)
 - [原始 Prompt](prompt-history/v2-release-audit/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：bd2af41、beae9ec。
+- 已关联提交：bd2af41、beae9ec、aa8a772。
+
+## v2-release-preparation · 安全整合与最终发布候选
+
+- 阶段：V2.0正式发布准备；模块：材料保护与发布验证。
+- [实际工作摘要](prompt-history/v2-release-preparation/work-summary.md)
+- [原始 Prompt](prompt-history/v2-release-preparation/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -766,3 +774,5 @@
 - 2026-11-03T14:11:36.442Z · git_commit · v2-release-audit · bd2af4157b004d6192098912735fbc1ec9922736
 - 2026-11-04T08:18:05.402Z · visible_messages_captured · v2-release-audit
 - 2026-11-04T08:20:00.733Z · git_commit · v2-release-audit · beae9ecfa4c6bcf6cf1e11604c3ac65cf24e149f
+- 2026-11-04T10:20:12.156Z · stage_started · v2-release-preparation
+- 2026-11-04T10:22:38.694Z · visible_messages_captured · v2-release-preparation

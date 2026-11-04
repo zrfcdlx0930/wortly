@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v2-release-preparation",
+  "capturedAt": "2026-11-04T10:22:38.688Z",
+  "completeRawConversation": false,
+  "sourceKind": "官方read_thread当前阶段可见用户/助手消息摘录；完整原始对话待导出",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "9d2e5c01982ca944d3b8cbf0f0cdd5bc336363449f8e3fce55a158f573e5d157",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a1a60e-9f30-72f3-b7cd-a75d024c7531",
+      "sourceTurnStartedAt": 1793787338,
+      "text": "# Wortly V2.0 · 正式发布第二阶段：安全合并与发布包准备\n\nWortly V2.0 的发布前审查已完成，审查结论为「有条件发布」。\n\n根据审查报告：\n\n- 212 项单元 / 组件测试通过。\n- 113 项 Chromium 测试通过。\n- IndexedDB v3 → v4 数据迁移已通过验证。\n- 备份恢复、离线更新和多标签页测试通过。\n- V2.0 生产候选包已生成。\n- 当前 master 工作区存在未提交的参赛材料。\n- Cloudflare Pages 使用的具体发布配置仍需最终确认。\n- Safari、Firefox 和真实手机仍有未完成的验证项目。\n\n现在开始正式发布准备的第二阶段。\n\n## 一、保护参赛材料\n\n首先检查 master 工作区里所有未提交的内容。\n\n要求：\n\n1. 完整列出未提交文件及其用途。\n2. 安全保留所有参赛 PPT、PDF、演示视频、AI 协作证据和其他材料。\n3. 不删除、不覆盖、不意外提交敏感文件。\n4. 如果需要将材料移出工作区或建立安全备份，先说明具体处理方式。\n5. 严禁使用 git reset --hard、git clean -fd 等可能破坏未提交材料的命令。\n\n## 二、安全整合 V2.0\n\n核对第一至第四阶段、最后一轮 UI 修复和发布审查分支的完整继承关系。\n\n在保留真实提交历史的前提下，将所有已验收成果安全整合到正式发布分支。\n\n要求：\n\n- 不丢失任何 V2.0 已验收功能。\n- 不改写现有 Git 历史。\n- 不把参赛材料误当成无关文件删除。\n- 不把新版本错误地合并回旧版本。\n- 保留明确的 V2.0 发布提交与版本信息。\n\n完成后核对最终差异，确认与 V2.0 候选版本一致。\n\n## 三、生成最终发布候选\n\n基于整合后的代码重新执行：\n\n- 类型检查\n- Lint\n- 格式检查\n- 全部单元 / 组件测试\n- Chromium 回归测试\n- 生产构建\n\n确认版本号为 2.0.0，检查最终构建文件及哈希。\n\n生成可用于 Cloudflare Pages 的生产发布 ZIP，确认其结构符合当前 Direct Upload 项目的实际要求。\n\n不要把源码、测试文件、参赛文档或敏感文件错误打包进网站部署包。\n\n## 四、发布安全检查\n\n确认：\n\n1. IndexedDB v3 → v4 升级方案仍然有效。\n2. 旧版备份可以恢复。\n3. 新版备份包含词性训练记录。\n4. PWA 更新机制正常。\n5. 部署失败时存在安全处理方案。\n6. 如果需要回退网站，不能直接部署无法读取 v4 数据库的旧版代码。\n7. 当前 Cloudflare Pages 项目、生产域名及 Direct Upload 配置已经核实。\n\n## 五、停止条件\n\n本轮可以完成安全整合、Git 提交、本地构建和发布包准备。\n\n但暂时不要：\n\n- 推送 GitHub\n- 部署 Cloudflare Pages\n- 删除原有参赛材料\n- 修改省赛已经提交的材料\n- 新增产品功能\n\n完成后请向我汇报：\n\n1. master 未提交材料如何得到保护。\n2. V2.0 是否已经安全整合。\n3. Git 提交与当前分支状态。\n4. 最终完整测试结果。\n5. 生产 ZIP 的位置和文件大小。\n6. GitHub 与 Cloudflare 的确切发布方式。\n7. 还需要我人工完成哪些事项。\n\n完成后停止，等待我确认是否正式上线。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016aeb05d32ea88191b0137effbd1fe7f9",
+      "sourceTurnStartedAt": 1793787338,
+      "text": "我会继续使用 Windows 环境，先逐项检查并备份 master 中未提交的材料，再创建正式发布分支整合已审查的 V2.0。材料备份会保留原目录结构，并核对文件哈希；完成后再重新测试、构建最终生产 ZIP，本轮不推送或部署。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016aeb0687f7048191a43ec30a2ecbc9cd",
+      "sourceTurnStartedAt": 1793787338,
+      "text": "已确认 master 有 14 个未提交文件，都是此前的演示材料和证据索引；没有应用源码改动。我会将它们连同桌面上的正式演示视频、PPT复制到本地私有备份并核对哈希，原文件留在原处；再用独立发布工作区快进整合 V2.0，避免触碰 master 的材料。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "call_3d7a2f17fef847ddb39361800a0ab642",
+      "sourceTurnStartedAt": 1793787338,
+      "text": "请确认 Cloudflare 后台：现有 wortly 项目是否仍是 Pages 的 Direct Upload（直接上传），正式域名为 wortly.pages.dev？当前环境没有可用的 Pages 管理授权，公开网站无法显示后台发布配置。\n- 是，仍是上述配置\n- 配置已改变，我补充说明",
+      "textRedacted": false
+    },
+    {
+      "role": "user",
+      "sourceMessageId": "01a1a612-3949-7f73-b923-e0a8203b2f2f",
+      "sourceTurnStartedAt": 1793787338,
+      "text": "<send_user_message_question_reply>\n[{\"questionItemId\":\"[\\\"request_user_input_async\\\",\\\"call_3d7a2f17fef847ddb39361800a0ab642\\\",0]\",\"question\":\"请确认 Cloudflare 后台：现有 wortly 项目是否仍是 Pages 的 Direct Upload（直接上传），正式域名为 wortly.pages.dev？当前环境没有可用的 Pages 管理授权，公开网站无法显示后台发布配置。\",\"answer\":\"是，仍是上述配置\"}]\n</send_user_message_question_reply>\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016aeb06c9b2988191b11ea1ce9f63df5f",
+      "sourceTurnStartedAt": 1793787338,
+      "text": "材料备份已完成：共 76 个文件，约 185 MB，副本哈希全部一致，原文件未移动。发布分支 `codex/v2-release-2.0.0` 已从 master 快进到审查版本，文件内容与审查候选完全一致。你也已确认 Cloudflare 仍使用现有 `wortly` Pages 项目的 Direct Upload；本轮只准备发布包。\n",
+      "textRedacted": false
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "createdAt": "2026-11-04T10:19:15.594Z",
+  "originalHead": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "dirtyTracked": [
+    "docs/competition/development-log.md",
+    "docs/competition/events.jsonl",
+    "docs/competition/evidence-index.md",
+    "docs/competition/git-milestones.md",
+    "docs/competition/stages.json"
+  ],
+  "untracked": [
+    "docs/competition/prompt-history/wortly-demo-ppt/integrity.json",
+    "docs/competition/prompt-history/wortly-demo-ppt/original-prompt.txt",
+    "docs/competition/prompt-history/wortly-demo-ppt/visible-messages-2026-10-30T11-58-05-418Z.json",
+    "docs/competition/prompt-history/wortly-demo-ppt/visible-messages-2026-10-30T11-58-05-418Z.md",
+    "docs/competition/prompt-history/wortly-demo-ppt/work-summary.md",
+    "submission/presentation/Wortly-参赛演示-预览.pdf",
+    "submission/presentation/Wortly-逐页讲解稿.md",
+    "submission/presentation/delivery-check.json",
+    "submission/presentation/sources-and-checks.json"
+  ],
+  "files": [
+    {
+      "file": "master/docs/competition/development-log.md",
+      "bytes": 42821,
+      "sha256": "7a2059bcfb6357a75710edf27af9a20eee0240c9471cf955b5a81bd582974ae2"
+    },
+    {
+      "file": "master/docs/competition/events.jsonl",
+      "bytes": 56251,
+      "sha256": "370e81332ac64eff46b3f54016f889b6b5f088bab751e7b6724163da6aee2342"
+    },
+    {
+      "file": "master/docs/competition/evidence-index.md",
+      "bytes": 66674,
+      "sha256": "4749b9bdbba75e80c1083421ab53fd1dc47c0a14918b8e977b9d9718c9ad3dce"
+    },
+    {
+      "file": "master/docs/competition/git-milestones.md",
+      "bytes": 122510,
+      "sha256": "1615532224ccaf47fcc9e3feecfda32e8650c75ca768b9384b263d85d0428f15"
+    },
+    {
+      "file": "master/docs/competition/stages.json",
+      "bytes": 59087,
+      "sha256": "37488bc553e2b964c04befae24421702540f86d51a3d8f72928953c6511bab31"
+    },
+    {
+      "file": "master/docs/competition/prompt-history/wortly-demo-ppt/integrity.json",
+      "bytes": 208,
+      "sha256": "4699b1a04b7603dab0d8d92895547757a0726d61f2766056283cbffc0e4a0cce"
+    },
+    {
+      "file": "master/docs/competition/prompt-history/wortly-demo-ppt/original-prompt.txt",
+      "bytes": 2269,
+      "sha256": "47505b955cbd35ed9302cb7e8a86f9fcdb8e827371dff1317173784a0742bbc7"
+    },
+    {
+      "file": "master/docs/competition/prompt-history/wortly-demo-ppt/visible-messages-2026-10-30T11-58-05-418Z.json",
+      "bytes": 3752,
+      "sha256": "2ed58dfdadf8a93a2195a9511d55a3c08bdd72731b430e081766f9f54c5d923f"
+    },
+    {
+      "file": "master/docs/competition/prompt-history/wortly-demo-ppt/visible-messages-2026-10-30T11-58-05-418Z.md",
+      "bytes": 2869,
+      "sha256": "7168671f89c00a1af0c55a756abaec4096445c6d8b7076540d1686da19661e0b"
+    },
+    {
+      "file": "master/docs/competition/prompt-history/wortly-demo-ppt/work-summary.md",
+      "bytes": 2840,
+      "sha256": "cbc8f9d522ccf196b238052dc6a6365c702a0869e8e933c8de58865e8d692376"
+    },
+    {
+      "file": "master/submission/presentation/Wortly-参赛演示-预览.pdf",
+      "bytes": 679092,
+      "sha256": "7423886c71be5a10f0759c990586653d8b545759ef21c959ad494d08e75f1109"
+    },
+    {
+      "file": "master/submission/presentation/Wortly-逐页讲解稿.md",
+      "bytes": 4491,
+      "sha256": "5deb977c9d4e52214017f85bdb320a13a6bad2ab6dd0c7bd29fe02fd033325d4"
+    },
+    {
+      "file": "master/submission/presentation/delivery-check.json",
+      "bytes": 955,
+      "sha256": "ca9ce139e3d8bcb15a5aaac8c289f2ad9333ba0c18f2d56501e552b1851c393c"
+    },
+    {
+      "file": "master/submission/presentation/sources-and-checks.json",
+      "bytes": 7666,
+      "sha256": "5a6e0bfcc997cdeb159497c5fa08bd14a8bb893e926502002a29f5531893255c"
+    },
+    {
+      "file": "master/submission/CHECKLIST.md",
+      "bytes": 3833,
+      "sha256": "7b6b62370435f42a7cfd9e7e409e73cb0898b49195fb58fe0e9eeaa2cb1cc028"
+    },
+    {
+      "file": "master/submission/evidence/ai-collaboration-index.md",
+      "bytes": 4094,
+      "sha256": "1177a4630eea2c0b279723c27ed211670e32161407740e9bf2ff3d1754d3d459"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/phase03-learning-original-prompt.txt",
+      "bytes": 4545,
+      "sha256": "b529c3c112d77126832599c229f230ecedf40f183a716b68de1b1fc704c1c444"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/phase03-learning-visible-snapshot.json.txt",
+      "bytes": 11094,
+      "sha256": "7961d83315aec6deaee38a78d4590d5ff09a30b4109027ea17c366bf9f6d31eb"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/phase04-fsrs-original-prompt.txt",
+      "bytes": 3954,
+      "sha256": "5d5b1b4f8e19fdc3eeb3f805ba2511dbad6ff505d6271e04d7675dc778f8d142"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/phase04-fsrs-visible-snapshot.json.txt",
+      "bytes": 5268,
+      "sha256": "b6548408ec88b5c4b1d140408b4ba39df1832d430ec251070ef477623282b193"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/phase06-integration-original-prompt.txt",
+      "bytes": 5426,
+      "sha256": "259db0077a7c026c08737762ed1fc4319214dbafac62ecac0af3186387020d4c"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/phase06-integration-visible-snapshot.json.txt",
+      "bytes": 6575,
+      "sha256": "3c56ded016b02b7e57d2311cb5768d2053f6f6a43e836909e200a521cb6947a5"
+    },
+    {
+      "file": "master/submission/evidence/ai-dialogues/README.md",
+      "bytes": 248,
+      "sha256": "6763a5d3f04fdbbd081781f2f57189e349660eda5f55fdbfa5e94ed38c43c59c"
+    },
+    {
+      "file": "master/submission/evidence/architecture.svg",
+      "bytes": 3810,
+      "sha256": "787433008f2bd40a8933e62c6c891bd3fb57d8d0417fff808bb7a2117b01dc9b"
+    },
+    {
+      "file": "master/submission/evidence/dialogue-sources.json",
+      "bytes": 2048,
+      "sha256": "2f7e01eb4d86e01248c05d8ff86333e5fb82429e03f30f8ae102974faefed566"
+    },
+    {
+      "file": "master/submission/evidence/git-evolution.md",
+      "bytes": 4693,
+      "sha256": "d831e2e797343cab3efec8c2cbdf71a444bebcdb6d7b4b39302b31106319afbc"
+    },
+    {
+      "file": "master/submission/evidence/git-log.txt",
+      "bytes": 10669,
+      "sha256": "c0246abbc997aa94f868c3e2ddf0a085c22f28928d5055f862654677c7f8f5f7"
+    },
+    {
+      "file": "master/submission/evidence/intro-pdf-text.txt",
+      "bytes": 5267,
+      "sha256": "aa587fc4b656858d115e304921d25a7df2de6e4a60aea5b21ed9d65df2a36866"
+    },
+    {
+      "file": "master/submission/evidence/judge-rewrite-check.json",
+      "bytes": 814,
+      "sha256": "eb75662941000284e143a1d0fc04641e97aa950d1fc5f8fd3c84bbd755672b5b"
+    },
+    {
+      "file": "master/submission/evidence/online-access.json",
+      "bytes": 1138,
+      "sha256": "73161eb3c33c38f5d0753de14df7b2ee2346405a6186a3217d8fecc16155bd13"
+    },
+    {
+      "file": "master/submission/evidence/owner-supplement.md",
+      "bytes": 750,
+      "sha256": "d71ebf46566381b23fb7fec159917bd21ca91677099af8335bc8d7779e9a8d96"
+    },
+    {
+      "file": "master/submission/evidence/pdf-structure-check.json",
+      "bytes": 872,
+      "sha256": "cff3432997f7dce222f43a6a3a7a4b17d000d53f48bf5becd9f0ee666dbbbe69"
+    },
+    {
+      "file": "master/submission/evidence/pdf-validation.json",
+      "bytes": 1466,
+      "sha256": "04d1e01d2148d4e9277efd13375823cbda42a2a55239004440c7e8b61bd01f29"
+    },
+    {
+      "file": "master/submission/evidence/project-audit.json",
+      "bytes": 6080,
+      "sha256": "c97135d6b460a0b65c383ea6f9614036498cc602ccb40a1b1aa359e356ed0468"
+    },
+    {
+      "file": "master/submission/evidence/reproduce-build.log",
+      "bytes": 2082,
+      "sha256": "9696d047e74ff1e50253817092e595162bb021b1787cbb741cc5c0ca8b694a5f"
+    },
+    {
+      "file": "master/submission/evidence/reproduce-install.log",
+      "bytes": 181,
+      "sha256": "7caa495fecc56019b1354b8474800408fc8cd2d4b8090be8cd5a2445a3cd0677"
+    },
+    {
+      "file": "master/submission/evidence/reproduction.json",
+      "bytes": 1254,
+      "sha256": "ac9c22f20f9e70d5cf36a17b7e53f4675c9ec7a70da44498ba9c6057664cae04"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/home-desktop.png",
+      "bytes": 231332,
+      "sha256": "8153d38a6de597d043388bfa6f58b3c13df96f683ea4972a4b411bb1d01acf5d"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/home-mobile-dark.png",
+      "bytes": 134978,
+      "sha256": "9d5fac5ea1475d9cc9ee5b00239f7192d4cee13456f0efe9031253058dbcdbd2"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/home-mobile-light.png",
+      "bytes": 135185,
+      "sha256": "a2c370bb238c04532d77e66a49b703294eef187050b01d20d3a5b7493e76f067"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/learning-complete.png",
+      "bytes": 157361,
+      "sha256": "961a0c9207b5d141ab74a5e66f50e6c19256e00e7498ac61873e89955069dec2"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/learning-front.png",
+      "bytes": 166414,
+      "sha256": "2a6e918fd891f8e1735c1b18a1f76809d0f0d1dd104f25ed819389d249f5c797"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/library-desktop.png",
+      "bytes": 276243,
+      "sha256": "503d65ef6d20d8e1c0790b1c3bbe67c55e34351bc8b988112175d1848fd7de58"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/quiz.png",
+      "bytes": 140015,
+      "sha256": "e85bbd146e9773074b0035b707ec34d1a51e4baf2c6b1f599f5043a39b97b35e"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/records.png",
+      "bytes": 296296,
+      "sha256": "d67079ec3ea60fccc4501942937585fb5a224117f2fd72cd98ae2f9b2a3374d7"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/review-rating.png",
+      "bytes": 191956,
+      "sha256": "f811808e10f75ef7e38b9988c4aef6a55d96f45e19b2d1fd1c39edd0092f82d1"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/review-recall.png",
+      "bytes": 188521,
+      "sha256": "0c17a0437a2f50b015236e8f29025030f162d4295142a0063d57cd3c2145281c"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/review-scheduled.png",
+      "bytes": 168900,
+      "sha256": "fd4d4c327b71a72f11334004d3ba6d7b8a68b6fdab0724b3a6a7847ce8c3ca04"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/settings.png",
+      "bytes": 270101,
+      "sha256": "ac173db437d18fdb8d12c15c85ed10093485de826c191b69c1ade0b0a1de4aa5"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/word-apfel.png",
+      "bytes": 74569,
+      "sha256": "e61c57ea57918ff9d6526686e37a006baa2e6df586f520ae4c49b0376782f900"
+    },
+    {
+      "file": "master/submission/evidence/screenshots/wrong-feedback.png",
+      "bytes": 160110,
+      "sha256": "4a5d47cc16a4b83822dee056d74a80b17ec495aa67a62ba2ea58efa8fb27aea4"
+    },
+    {
+      "file": "master/submission/evidence/screenshots.json",
+      "bytes": 7250,
+      "sha256": "d16f6f3a8f0b55fa51c4a112237417c8152186283b7a726df89a0508ceae5d08"
+    },
+    {
+      "file": "master/submission/evidence/tech-pdf-text.txt",
+      "bytes": 12339,
+      "sha256": "91eb7651be1cba21cad60ebc24de9013c97eb4d96314a17e7a32941d648cfcfa"
+    },
+    {
+      "file": "master/submission/MANIFEST.md",
+      "bytes": 2349,
+      "sha256": "e5bc0e08103b0de48f5afdb3e22e002b9b098446db40b3cd0cdd1f1999f4e6da"
+    },
+    {
+      "file": "master/submission/materials-source.json",
+      "bytes": 27079,
+      "sha256": "dc5813f388c9eba9a6a09c1f27efc54b3493019fd6bc1dd097a8ffa5cb59246f"
+    },
+    {
+      "file": "master/submission/tools/capture_screens.mjs",
+      "bytes": 10726,
+      "sha256": "6f4dfb3df5d3ef409e7cb191e84cbd70b10d919aab42c8547f6794fd06834fbf"
+    },
+    {
+      "file": "master/submission/tools/generate_materials.py",
+      "bytes": 9807,
+      "sha256": "614be136104b4526efdaf8d6106965b894d914a74c05cb3a627508fa2eac34f7"
+    },
+    {
+      "file": "master/submission/tools/package_submission.py",
+      "bytes": 10937,
+      "sha256": "409e55536b4331d33cb697affc3f2baa568a3b9d260ced257576248167a775f3"
+    },
+    {
+      "file": "master/submission/tools/prepare_evidence.py",
+      "bytes": 13020,
+      "sha256": "3451f23fa7350626cc7d1d735eff198676ce24191f482b89127dc0a3b2aeb204"
+    },
+    {
+      "file": "master/submission/tools/validate_pdfs.py",
+      "bytes": 5113,
+      "sha256": "201c6211a79f0aef6a4fdcac7be6ddc0b7d1c564719e29a5beb0a83e3182b287"
+    },
+    {
+      "file": "master/submission/Wortly-作品介绍.pdf",
+      "bytes": 681749,
+      "sha256": "e92e9f5e54bf0b0e8f0df15e74e53d7f1310fb676757503eb1b7a942da0009d9"
+    },
+    {
+      "file": "master/submission/Wortly-技术文档.pdf",
+      "bytes": 453996,
+      "sha256": "8e2448766aac3b67d83013ffb4e10d0f723e45d9fc2b76a445b3e4243bbad91f"
+    },
+    {
+      "file": "master/submission/Wortly-演示视频脚本.md",
+      "bytes": 6897,
+      "sha256": "3c37a66979fd37492ac4e2670b91c732d3b00d5a2bc88955a9e2c0a4085a0214"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-1.png",
+      "bytes": 190422,
+      "sha256": "f97bdddffd1b9b20deef4228edeb4440d745182adf29d256ee99c0695d1d5b78"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-2.png",
+      "bytes": 120146,
+      "sha256": "da8253574965266092d3fa7197ecbf85007d777cfa16f2459b18e642d1134ab1"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-3.png",
+      "bytes": 127104,
+      "sha256": "1389361c9a3e67372526732e8c97d1db22eb5f765a0bfcd1fb06d48551c27eb6"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-4.png",
+      "bytes": 129797,
+      "sha256": "84435ffb4f8c9d73d1b732ccba9d16cf5f927151ad5e2d727f06bfe61d1b173f"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-5.png",
+      "bytes": 188613,
+      "sha256": "d838cd75ec329655efd0dd7a6be3133ba0f37d2f3c0dbc7cb1f1244fd852bff3"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-6.png",
+      "bytes": 225308,
+      "sha256": "5cff25baba8f13df36831e6f4dfc23964500b89f23945210e9ae95c6e5f7e33e"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-7.png",
+      "bytes": 129427,
+      "sha256": "6e6f8b95b2069180417999c170b213599123f80e7d12246a321988519df84b8e"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG/slide-8.png",
+      "bytes": 154645,
+      "sha256": "efc4156672b42f8da8d85fb9e5b0e10fd4a73b3e1578dad0723c6f3dc3939136"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示-逐页PNG.zip",
+      "bytes": 1115377,
+      "sha256": "e4dd1a0e0d2ff362af3cb2c9b2c08556038cb0ccd687fbda488a6ccf8c5dea7b"
+    },
+    {
+      "file": "desktop-materials/Wortly-参赛演示.pptx",
+      "bytes": 413287,
+      "sha256": "dc015404b3db0ffaab08c17f2cb186b7a4ba57074a4c3b4736d2802d6867a326"
+    },
+    {
+      "file": "desktop-materials/介绍配音/第一段.wav",
+      "bytes": 390957,
+      "sha256": "acd34e9b052f2d19db42363ebd1e8f86b0997a116084fb41e3757e638cac7cbe"
+    },
+    {
+      "file": "desktop-materials/介绍配音/第二段.wav",
+      "bytes": 285549,
+      "sha256": "d115a108db0cea3d56fb849d1b5ff605665775a2d6174c2f7f05bad2a0ac6f08"
+    },
+    {
+      "file": "desktop-materials/演示视频.mp4",
+      "bytes": 176790518,
+      "sha256": "36a85fcda7d868fdf39aa5eabe81fe1d5b17782fbbcca09a5688e2af5baebe30"
+    }
+  ],
+  "bytes": 185232039,
+  "statusSha256": "dc4285f9d82bf0fc23ad1b8e3a17f3a27b38b79741cc66c4561f3a001aaf3913",
+  "allCopiesVerified": true,
+  "originalsMoved": false
+}
