@@ -1,0 +1,182 @@
+{
+  "phase": "after",
+  "width": 390,
+  "height": 844,
+  "theme": "dark",
+  "home": {
+    ".daily-description": {
+      "size": 15,
+      "lineHeight": 28.5,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 296,
+      "height": 28.5,
+      "text": "认识单词 → 基础检测 → 完成学习"
+    },
+    ".demo-caption": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 296,
+      "height": 23.09375,
+      "text": "当前计划10词 · 完成不代表长期掌握"
+    },
+    ".initial-state-notice": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 27.09375,
+      "text": "未开始先从每日新词开始，熟悉后再尝试词性训练。"
+    },
+    ".home-gender-entry p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 302,
+      "height": 24.75,
+      "text": "看名词、选冠词，单独练习词性判断。"
+    }
+  },
+  "learn-start": {
+    ".learning-start-panel > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 302,
+      "height": 24.75,
+      "text": "今天有10个新词，先从5词的小组开始。"
+    },
+    ".learning-rail > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 24.75,
+      "text": "首次学习完成 ≠ 长期记忆成功"
+    },
+    ".learning-retention-note": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(155, 198, 230)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 24.75,
+      "text": "首次学习完成 ≠ 长期记忆成功"
+    }
+  },
+  "learn-card": {
+    ".learning-rail > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 49.5,
+      "text": "先翻卡查看释义，再开始测验；也可直接测试，跳过翻卡。"
+    },
+    ".card-front span": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 252,
+      "height": 23.09375,
+      "text": "核对后进入客观测验，进度保存在本机。"
+    },
+    ".back-link": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 152,
+      "height": 44,
+      "text": "返回首页，保留进度"
+    }
+  },
+  "retry": {
+    ".answer-retry p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(230, 237, 243)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 302,
+      "height": 24.75,
+      "text": "选择 Apfel 的中文释义"
+    },
+    ".learning-answer-feedback > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(230, 237, 243)",
+      "background": "rgb(23, 36, 49)",
+      "width": 114,
+      "height": 40.75,
+      "text": "首次选择：书"
+    }
+  },
+  "review": {
+    ".rating-buttons small": {
+      "size": 14,
+      "lineHeight": 21,
+      "color": "rgb(230, 237, 243)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 42,
+      "height": 21,
+      "text": "忘记了"
+    },
+    ".learning-rail > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 49.5,
+      "text": "薄弱提示：中文释义。这些维度另做客观强化，不因本次评分自动解除。"
+    },
+    ".review-time-note": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 46.1875,
+      "text": "到期按精确时间判断，每日数量按操作时本地日期统计；请保持系统时间正确。"
+    }
+  },
+  "gender": {
+    ".gender-summary > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 302,
+      "height": 49.5,
+      "text": "共42个名词，每轮最多10题：看词义、选冠词、核对答案。"
+    },
+    ".back-link": {
+      "size": 14,
+      "lineHeight": 23.1,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 154,
+      "height": 44,
+      "text": "返回学习首页，保留训练"
+    }
+  },
+  "gender-question": {
+    ".learning-rail > p": {
+      "size": 15,
+      "lineHeight": 24.75,
+      "color": "rgb(174, 187, 199)",
+      "background": "rgba(0, 0, 0, 0)",
+      "width": 346,
+      "height": 24.75,
+      "text": "每题只记录首次选择，答后核对，再进入下一题。"
+    }
+  }
+}

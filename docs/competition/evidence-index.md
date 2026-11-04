@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0正式发布准备；当前归档任务：v2-release-preparation。
+当前阶段：V2.0GitHub正式发布；当前归档任务：v2-github-release。
 
-索引覆盖的内容提交：ff7ff5c7d28ade928c0042b26d6d983c166ae358。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：02a90cd4b79a599f1877931e7b62d44d9a734f2d。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -54,6 +54,7 @@
 - **首屏布局与纠错反馈优化**： [Prompt](prompt-history/v2-feedback-layout/original-prompt.txt) · [工作摘要](prompt-history/v2-feedback-layout/work-summary.md) · [可见消息](prompt-history/v2-feedback-layout/visible-messages-2026-11-03T08-42-59-348Z.md) · 待手动导出
 - **数据安全与发布兼容性全面审查**： [Prompt](prompt-history/v2-release-audit/original-prompt.txt) · [工作摘要](prompt-history/v2-release-audit/work-summary.md) · [可见消息](prompt-history/v2-release-audit/visible-messages-2026-11-04T08-18-05-396Z.md) · 待手动导出
 - **安全整合与最终发布候选**： [Prompt](prompt-history/v2-release-preparation/original-prompt.txt) · [工作摘要](prompt-history/v2-release-preparation/work-summary.md) · [可见消息](prompt-history/v2-release-preparation/visible-messages-2026-11-04T10-22-38-688Z.md) · 待手动导出
+- **安全合并master与普通推送**： [Prompt](prompt-history/v2-github-release/original-prompt.txt) · [工作摘要](prompt-history/v2-github-release/work-summary.md) · [可见消息](prompt-history/v2-github-release/visible-messages-2026-11-04T13-25-28-202Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -449,6 +450,9 @@
 - [production-build](test-results/2026-11-04T10-26-00-756Z-production-build.json)：退出码 0，2026-11-04T10:26:00.756Z，14862ms；[原始输出](test-results/2026-11-04T10-26-00-756Z-production-build.log)
 - [chromium-full](test-results/2026-11-04T10-26-25-220Z-chromium-full.json)：退出码 0，2026-11-04T10:26:25.220Z，192606ms；[原始输出](test-results/2026-11-04T10-26-25-220Z-chromium-full.log)
 - [format-final](test-results/2026-11-04T10-31-33-263Z-format-final.json)：退出码 0，2026-11-04T10:31:33.263Z，32930ms；[原始输出](test-results/2026-11-04T10-31-33-263Z-format-final.log)
+- [check](test-results/2026-11-04T13-23-58-212Z-check.json)：退出码 0，2026-11-04T13:23:58.212Z，81228ms；[原始输出](test-results/2026-11-04T13-23-58-212Z-check.log)
+- [friends-build](test-results/2026-11-04T13-26-04-028Z-friends-build.json)：退出码 0，2026-11-04T13:26:04.028Z，16226ms；[原始输出](test-results/2026-11-04T13-26-04-028Z-friends-build.log)
+- [production-build](test-results/2026-11-04T13-26-20-395Z-production-build.json)：退出码 0，2026-11-04T13:26:20.395Z，15114ms；[原始输出](test-results/2026-11-04T13-26-20-395Z-production-build.log)
 
 ## 快速入口
 

@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-11-04T13:23:56.221Z",
+  "scope": "项目master、V2分支和标签可达历史文本；不读取内部refs/codex、账号存储或其他项目会话",
+  "refs": [
+    "refs/heads/codex/v2-answer-retry",
+    "refs/heads/codex/v2-direct-quiz",
+    "refs/heads/codex/v2-feedback-layout",
+    "refs/heads/codex/v2-gender-training",
+    "refs/heads/codex/v2-release-2.0.0",
+    "refs/heads/codex/v2-release-audit",
+    "refs/heads/codex/v2-ux-refinement",
+    "refs/heads/master"
+  ],
+  "textBlobsScanned": 2293,
+  "candidateLocations": [],
+  "trackedEnvironmentFiles": [],
+  "distinctNonNoreplyAuthorEmails": 1,
+  "secretValuesStored": false,
+  "limits": "正则辅助扫描；二进制未做全量OCR。原Git身份和历史路径不重写，既有公开前审查的隐私接受记录保留。"
+}

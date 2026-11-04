@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0正式发布准备",
-  "currentStage": "v2-release-preparation",
+  "currentPhase": "V2.0GitHub正式发布",
+  "currentStage": "v2-github-release",
   "stages": [
     {
       "id": "foundation",
@@ -1599,6 +1599,38 @@
         "docs/v2-release-preparation/targets.json",
         "docs/v2-release-preparation/upgrade-verification.json",
         "docs/v2-release-preparation/verification.md"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v2-github-release",
+      "phase": "V2.0GitHub正式发布",
+      "title": "安全合并master与普通推送",
+      "module": "GitHub发布与材料保护",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/v2-github-release/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v2-github-release/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-04T13-23-58-212Z-check.json",
+        "docs/competition/test-results/2026-11-04T13-26-04-028Z-friends-build.json",
+        "docs/competition/test-results/2026-11-04T13-26-20-395Z-production-build.json",
+        "docs/competition/test-results/2026-11-04T13-26-35-796Z-chromium-full.json",
+        "docs/competition/test-results/2026-11-04T13-31-16-752Z-format-final.json",
+        "docs/v2-github-release/backup-verification.json",
+        "docs/v2-github-release/blocked-upgrade-verification.json",
+        "docs/v2-github-release/build-verification.json",
+        "docs/v2-github-release/regression-output-index.json",
+        "docs/v2-github-release/report.md",
+        "docs/v2-github-release/safety-check.json",
+        "docs/v2-github-release/security-scan.json",
+        "docs/v2-github-release/upgrade-verification.json",
+        "docs/v2-github-release/verification.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

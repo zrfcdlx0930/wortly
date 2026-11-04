@@ -296,7 +296,15 @@
 - [实际工作摘要](prompt-history/v2-release-preparation/work-summary.md)
 - [原始 Prompt](prompt-history/v2-release-preparation/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b49ee9d、ff7ff5c。
+- 已关联提交：b49ee9d、ff7ff5c、02a90cd。
+
+## v2-github-release · 安全合并master与普通推送
+
+- 阶段：V2.0GitHub正式发布；模块：GitHub发布与材料保护。
+- [实际工作摘要](prompt-history/v2-github-release/work-summary.md)
+- [原始 Prompt](prompt-history/v2-github-release/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -778,3 +786,5 @@
 - 2026-11-04T10:22:38.694Z · visible_messages_captured · v2-release-preparation
 - 2026-11-04T10:25:23.279Z · git_commit · v2-release-preparation · b49ee9dc73f174600c459948f6ec508af4534df4
 - 2026-11-04T10:32:29.106Z · git_commit · v2-release-preparation · ff7ff5c7d28ade928c0042b26d6d983c166ae358
+- 2026-11-04T13:22:48.810Z · stage_started · v2-github-release
+- 2026-11-04T13:25:28.207Z · visible_messages_captured · v2-github-release

@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-11-04T13:32:13.140Z",
+  "reports": [
+    "docs/competition/test-results/2026-11-04T13-23-58-212Z-check.json",
+    "docs/competition/test-results/2026-11-04T13-26-04-028Z-friends-build.json",
+    "docs/competition/test-results/2026-11-04T13-26-20-395Z-production-build.json",
+    "docs/competition/test-results/2026-11-04T13-26-35-796Z-chromium-full.json",
+    "docs/competition/test-results/2026-11-04T13-31-16-752Z-format-final.json"
+  ],
+  "allExitCodesZero": true,
+  "sourceFilesPerReport": 159,
+  "sourceSnapshotsStillMatch": true,
+  "archivedOutputsVerified": 268,
+  "actualTests": {
+    "unitComponent": 212,
+    "chromium": 113
+  },
+  "applicationBugFound": false
+}

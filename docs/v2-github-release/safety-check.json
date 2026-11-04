@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-11-04T13:31:06.396Z",
+  "masterHead": "02a90cd4b79a599f1877931e7b62d44d9a734f2d",
+  "releaseCandidate": "02a90cd4b79a599f1877931e7b62d44d9a734f2d",
+  "remoteTrackingHead": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "normalMerge": "ff-only，2f5dc46→02a90cd；无冲突",
+  "preservedHistory": [
+    {
+      "ref": "codex/v2-answer-retry",
+      "hash": "0d292681a471ed801f6d8ec9ed34ec6043a9bb1a"
+    },
+    {
+      "ref": "codex/v2-direct-quiz",
+      "hash": "fff2f7c0042dc5c1527e65d3b8a21962d792caeb"
+    },
+    {
+      "ref": "codex/v2-gender-training",
+      "hash": "36821816f3a87a46ea8322e19a4205f2d8cc27b6"
+    },
+    {
+      "ref": "codex/v2-ux-refinement",
+      "hash": "3ccfdd8f287905166216a73dc3786f3a775f11e4"
+    },
+    {
+      "ref": "codex/v2-feedback-layout",
+      "hash": "bd0d6c55570c6027e7a0e1aa14260e1a51b55ed8"
+    },
+    {
+      "ref": "codex/v2-release-audit",
+      "hash": "aa8a772322a797a65da3452ee6cd3b858d130c5b"
+    },
+    {
+      "ref": "codex/v2-release-2.0.0",
+      "hash": "02a90cd4b79a599f1877931e7b62d44d9a734f2d"
+    }
+  ],
+  "allAncestorsPreserved": true,
+  "protectionBranch": "codex/v1-submission-materials",
+  "protectionHead": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "originalUncommittedFiles": 14,
+  "originalStatusUnchanged": true,
+  "materialsAndBackupHashCount": 76,
+  "privateBackupVerified": true,
+  "websiteZipUnchanged": true,
+  "zip": ".competition-local/releases/wortly-v2.0.0-dff8cf30e6.zip",
+  "zipSha256": "ff6df995afcb36bc13241017e1f51c4b01fc3a611d2ce24d161e295dc829dcb6",
+  "applicationAndSubmissionDiff": "",
+  "outgoingFiles": 2610,
+  "forbiddenPaths": [],
+  "submittedMaterialsModified": false
+}
