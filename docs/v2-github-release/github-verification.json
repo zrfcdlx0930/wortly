@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-11-04T13:34:48.291Z",
+  "head": "68096106e41984cf4c789ae69d20133225d5e66e",
+  "repository": "https://github.com/zrfcdlx0930/wortly",
+  "remoteHead": "68096106e41984cf4c789ae69d20133225d5e66e",
+  "files": [
+    {
+      "file": "package.json",
+      "url": "https://raw.githubusercontent.com/zrfcdlx0930/wortly/68096106e41984cf4c789ae69d20133225d5e66e/package.json",
+      "status": 200,
+      "sha256": "c6fbc47ad26ab76c2eaefcf91fa44697ffed6b4fb61eb1a74f240e45ef10f514",
+      "matchesCommit": true,
+      "version": "2.0.0"
+    },
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/zrfcdlx0930/wortly/68096106e41984cf4c789ae69d20133225d5e66e/README.md",
+      "status": 200,
+      "sha256": "6c23a8e66158b97babdc33f4eb1dda4b3cd8c2dc5f348e33d685ff84ce8d17e3",
+      "matchesCommit": true,
+      "hasReadme": true
+    }
+  ],
+  "connectorRead": "GitHub连接器公开文件读取遇到客户端传输错误；使用公开raw文件和Git远程核对",
+  "pushed": true,
+  "cloudflareDeployed": false
+}

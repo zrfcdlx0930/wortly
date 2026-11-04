@@ -22,8 +22,16 @@ Windows原环境合并后重新运行：npm run check全部通过（TypeScript�
 
 推送前再次读取远程master；若不是已核对的2f5dc46，停止。只普通push master到已有origin，不推送保护分支或其他refs，不使用force。推送结果和最终HEAD以真实GitHub读取为准，不能预填成功。
 
+## 真实推送结果
+
+复核提交68096106e41984cf4c789ae69d20133225d5e66e已通过普通git push origin master:master上传，退出码0；实际远程从2f5dc46快进至6809610，读取远程HEAD与本地一致。推送前完整扫描2319个历史文本对象，凭据候选与环境文件均0。推送回执见push-result.json，原始输出见docs/competition/test-results/2026-11-04T13-32-56-704Z-github-push.log，附加扫描见security-pre-push.json。
+
+GitHub连接器读取文件遇到客户端传输错误后，改用公开raw链接与Git服务验证。package.json、README.md均HTTP200、内容哈希与6809610一致，版本2.0.0。验证见github-verification.json。文档检查点随后仅追加发布证据并正常同步，不改程序或已验收候选ZIP；最终检查点HEAD由真实Git历史及交付回复标识，避免自引用。
+
 ## 手动Cloudflare部署
 
 本轮不更新线上。负责人随后在现有wortly Pages项目创建Production部署，使用上一轮校验过的标准网站ZIP；GitHub更新不触发Direct Upload自动上线。先导出实际用户学习备份，上传后检查release-info的version/sourceCommit及原用户进度，缓存就绪后测试离线。已升级DB4的用户只能恢复DB4兼容版本，不能直接回退V1。
 
 Safari、Firefox、真实手机及原生PWA安装升级继续列为待人工验证。完整客户端原始对话待导出，本轮仅保存实际可获取的可见消息。
+
+原始推送输出存放在docs/competition/test-results/2026-11-04T13-32-56-704Z-github-push.log。收尾空白检查曾拦截porcelain固有的空格/制表格式，改用项目既有原始日志存放约定，保留字节与校验记录；未改应用、测试或检查标准。

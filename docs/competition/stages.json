@@ -1630,7 +1630,11 @@
         "docs/v2-github-release/safety-check.json",
         "docs/v2-github-release/security-scan.json",
         "docs/v2-github-release/upgrade-verification.json",
-        "docs/v2-github-release/verification.json"
+        "docs/v2-github-release/verification.json",
+        "docs/v2-github-release/push-result.json",
+        "docs/competition/test-results/2026-11-04T13-32-56-704Z-github-push.log",
+        "docs/v2-github-release/security-pre-push.json",
+        "docs/v2-github-release/github-verification.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

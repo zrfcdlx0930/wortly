@@ -304,7 +304,7 @@
 - [实际工作摘要](prompt-history/v2-github-release/work-summary.md)
 - [原始 Prompt](prompt-history/v2-github-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：6809610。
 
 ## 本地归档事件
 
@@ -788,3 +788,4 @@
 - 2026-11-04T10:32:29.106Z · git_commit · v2-release-preparation · ff7ff5c7d28ade928c0042b26d6d983c166ae358
 - 2026-11-04T13:22:48.810Z · stage_started · v2-github-release
 - 2026-11-04T13:25:28.207Z · visible_messages_captured · v2-github-release
+- 2026-11-04T13:32:18.905Z · git_commit · v2-github-release · 68096106e41984cf4c789ae69d20133225d5e66e

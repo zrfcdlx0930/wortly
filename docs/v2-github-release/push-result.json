@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-11-04T13:32:56.704Z",
+  "endedAt": "2026-11-04T13:33:23.367Z",
+  "repository": "https://github.com/zrfcdlx0930/wortly",
+  "branch": "master",
+  "head": "68096106e41984cf4c789ae69d20133225d5e66e",
+  "remoteHeadBefore": "2f5dc468fbaf5a44a5b70005118543995ddf8518",
+  "remoteHeadAfter": "68096106e41984cf4c789ae69d20133225d5e66e",
+  "remoteMatchesLocal": true,
+  "command": ["git", "push", "--porcelain", "origin", "master:master"],
+  "exitCode": 0,
+  "force": false,
+  "historyRewritten": false,
+  "protectionBranchPushed": false,
+  "cloudflareDeployed": false,
+  "log": "docs/competition/test-results/2026-11-04T13-32-56-704Z-github-push.log",
+  "note": "记录真实首次推送结果；随后证据文档检查点继续普通推送，不自引用。"
+}
