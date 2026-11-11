@@ -320,7 +320,7 @@
 - [实际工作摘要](prompt-history/v21-lexicon-balance/work-summary.md)
 - [原始 Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：97e2fc9。
 
 ## 本地归档事件
 
@@ -813,3 +813,4 @@
 - 2026-11-11T21:22:25.489Z · stage_started · v21-lexicon-balance
 - 2026-11-11T21:35:56.323Z · test_recorded · v21-lexicon-balance
 - 2026-11-11T21:50:14.463Z · visible_messages_captured · v21-lexicon-balance
+- 2026-11-11T21:53:13.099Z · git_commit · v21-lexicon-balance · 97e2fc9388bad9dee3ade402c61694c66c528f4a

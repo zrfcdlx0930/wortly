@@ -664,5 +664,11 @@
   "exitCode": 2,
   "outputRedacted": true,
   "log": "docs/competition/test-results/2026-11-11T21-38-56-977Z-v21-balance-typecheck.log",
-  "runner": "本轮本地串行检查；真实spawn输出与退出码，阶段结束统一关联索引"
+  "runner": "本轮本地串行检查；真实spawn输出与退出码，阶段结束统一关联索引",
+  "lineEndingNormalization": {
+    "kind": "CRLF-to-LF",
+    "beforeSha256": "1f6f071549cc5e90691cc1f67da1f2a44017e2a1f64d0c8cc2bc3a64bcd3843e",
+    "archivedSha256": "0a68be1cfeb560bc89de3e222b15eda006cdff1e682522575119ebb16c1a5d03",
+    "note": "公开日志按仓库LF规则统一换行，未改命令、文本、退出码或时间；归一化前的归档文本字节另存本地。"
+  }
 }
