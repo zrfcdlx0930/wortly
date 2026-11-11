@@ -484,3 +484,6 @@
 {"recordedAt":"2026-11-11T16:26:06.983Z","type":"test_recorded","stageId":"v21-lexicon","profile":"typecheck","exitCode":0}
 {"recordedAt":"2026-11-11T16:37:48.122Z","type":"visible_messages_captured","stageId":"v21-lexicon"}
 {"recordedAt":"2026-11-11T16:42:26.578Z","type":"git_commit","hash":"b3cbf7ae9cc794f6eddfdd0ee7353f314d4ed530","stageId":"v21-lexicon"}
+{"recordedAt":"2026-11-11T21:22:25.489Z","type":"stage_started","stageId":"v21-lexicon-balance","startHead":"e04a41d8fde17b5e05ed9fb3933ef84733d4edb4"}
+{"recordedAt":"2026-11-11T21:35:56.323Z","type":"test_recorded","stageId":"v21-lexicon-balance","profile":"lexicon","exitCode":0}
+{"recordedAt":"2026-11-11T21:50:14.463Z","type":"visible_messages_captured","stageId":"v21-lexicon-balance"}

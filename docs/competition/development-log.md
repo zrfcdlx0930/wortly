@@ -312,7 +312,15 @@
 - [实际工作摘要](prompt-history/v21-lexicon/work-summary.md)
 - [原始 Prompt](prompt-history/v21-lexicon/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b3cbf7a。
+- 已关联提交：b3cbf7a、e04a41d。
+
+## v21-lexicon-balance · 新增候选调整为60名词40动词20形容词
+
+- 阶段：V2.1词库均衡优化；模块：lexicon。
+- [实际工作摘要](prompt-history/v21-lexicon-balance/work-summary.md)
+- [原始 Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -802,3 +810,6 @@
 - 2026-11-11T16:26:06.983Z · test_recorded · v21-lexicon
 - 2026-11-11T16:37:48.122Z · visible_messages_captured · v21-lexicon
 - 2026-11-11T16:42:26.578Z · git_commit · v21-lexicon · b3cbf7ae9cc794f6eddfdd0ee7353f314d4ed530
+- 2026-11-11T21:22:25.489Z · stage_started · v21-lexicon-balance
+- 2026-11-11T21:35:56.323Z · test_recorded · v21-lexicon-balance
+- 2026-11-11T21:50:14.463Z · visible_messages_captured · v21-lexicon-balance

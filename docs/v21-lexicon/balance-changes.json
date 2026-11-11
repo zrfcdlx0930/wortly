@@ -1,0 +1,4894 @@
+{
+  "generatedAt": "2026-11-11T21:41:12.622Z",
+  "beforeCommit": "e04a41d",
+  "beforeDistribution": {
+    "noun": 100,
+    "verb": 0,
+    "adjective": 20,
+    "preposition": 0,
+    "adverb": 0
+  },
+  "afterDistribution": {
+    "noun": 60,
+    "verb": 40,
+    "adjective": 20,
+    "preposition": 0,
+    "adverb": 0
+  },
+  "idPolicy": "不把退役草稿ID复用于不同单词。保留80个仍选用候选的ID/版本/全部字段；40新动词使用wl-0201至wl-0240，原80正式词保持完整。",
+  "retained": [
+    {
+      "id": "wl-0081",
+      "lemma": "Adresse",
+      "sha256": "3b78d745d1d3e86ef572541c639e8692c0bdad3c571664569e54a8f697e89aa9"
+    },
+    {
+      "id": "wl-0082",
+      "lemma": "Land",
+      "sha256": "1a2e67b72388faaefdbf6b333ad633d27e475c3d37b4d5b41664d2f7233e02a7"
+    },
+    {
+      "id": "wl-0083",
+      "lemma": "Sprache",
+      "sha256": "6165dd9e38f349c4d5eabc580da01d66bb769648580db4b45cd55bc803e9cd2a"
+    },
+    {
+      "id": "wl-0084",
+      "lemma": "Nummer",
+      "sha256": "c76369c2a64f6d5ea89edbace7e5ed7510e3d4e232337748e0eb8f1183991d79"
+    },
+    {
+      "id": "wl-0085",
+      "lemma": "Telefon",
+      "sha256": "653eac6890964333eb58087f09ae89697cff876d43220c0cbcaad7eaad436fb8"
+    },
+    {
+      "id": "wl-0086",
+      "lemma": "E-Mail",
+      "sha256": "108f3d810f6bd257537c20f2bc700cafe6d421bc0b188602e68c9205ffa33d68"
+    },
+    {
+      "id": "wl-0088",
+      "lemma": "Beruf",
+      "sha256": "9d1be1c80105728d4ce2e62095a1c1ecfa51cda22f776310580b289b5ea3a429"
+    },
+    {
+      "id": "wl-0090",
+      "lemma": "Tomate",
+      "sha256": "77fd0170929de7147aa1cf36c03a80675338de73511277dfa3347f4affaa4839"
+    },
+    {
+      "id": "wl-0091",
+      "lemma": "Kartoffel",
+      "sha256": "d71be3d64493d906d63ffb12553c5b3b703e8fd590620f31bce9355760eee860"
+    },
+    {
+      "id": "wl-0092",
+      "lemma": "Reis",
+      "sha256": "a2043558a6c5d715f2e85853df583e30bae083f9371d1aa4c35af21e80fff6be"
+    },
+    {
+      "id": "wl-0093",
+      "lemma": "Fleisch",
+      "sha256": "7b7f018e92af9c00b7788dca2d84c099adeb610282a8f81988e5ceb5d0341866"
+    },
+    {
+      "id": "wl-0094",
+      "lemma": "Fisch",
+      "sha256": "29acb371293da783bc4412a306e4ea7fb70d31f7b5f09062b6796c1495e10780"
+    },
+    {
+      "id": "wl-0095",
+      "lemma": "Käse",
+      "sha256": "38b109845a65a28e1960eb9824d963d76c7eef62fa0ea5dde045e0ed5d4dc2ab"
+    },
+    {
+      "id": "wl-0097",
+      "lemma": "Brötchen",
+      "sha256": "38dad16f019fb380f77c7eb63ad0518c7acd0b65472a08ddbbbbb14b244e9c74"
+    },
+    {
+      "id": "wl-0101",
+      "lemma": "Frühstück",
+      "sha256": "9852febe2ecbc87fc00a45eddba99586689272fa46f892b23e05badda579d8f0"
+    },
+    {
+      "id": "wl-0103",
+      "lemma": "Obst",
+      "sha256": "2e3ab33d1e3195f4fa4b979846510a1774addf7c83f5a8f39c5a8222ea25c05c"
+    },
+    {
+      "id": "wl-0104",
+      "lemma": "Gemüse",
+      "sha256": "544276fa34071951b8fd0515e5eef9c00cf9bc8fbaba882d04ef72f5489dc90a"
+    },
+    {
+      "id": "wl-0105",
+      "lemma": "Saft",
+      "sha256": "4829e9e23ae748d30098bd20aefdbb5f2840fdd9b8812bbb6b14bf921dbb109d"
+    },
+    {
+      "id": "wl-0108",
+      "lemma": "Sohn",
+      "sha256": "a9413d1550659e1afe8f1163015a27372ef7358b7149d20a1e70a0940a474be0"
+    },
+    {
+      "id": "wl-0109",
+      "lemma": "Tochter",
+      "sha256": "771b97e231a0508dfa47227431bf0a0db51c818e1340c1e69b43b12194785f97"
+    },
+    {
+      "id": "wl-0110",
+      "lemma": "Baby",
+      "sha256": "a78f33655ab06c053dcd9d95efe2c9acd093d8badbccded3c3ba1e757c8ec384"
+    },
+    {
+      "id": "wl-0111",
+      "lemma": "Großmutter",
+      "sha256": "8a66a3b3f918ffd00f69f8cae2274111ddcec2a7e138be702daa9e76bc2c8a25"
+    },
+    {
+      "id": "wl-0112",
+      "lemma": "Großvater",
+      "sha256": "7653855d0d2d8c758f1ad35c7446df2154efc576d4b71521cb8a7738bd9ade00"
+    },
+    {
+      "id": "wl-0113",
+      "lemma": "Junge",
+      "sha256": "1a33308be831445dfdefb46014ddb20da14ad21e85a850d73d6672c882506149"
+    },
+    {
+      "id": "wl-0114",
+      "lemma": "Mädchen",
+      "sha256": "7e3523cc0b9fe093b3b10af760a02669e0ba527083167a273ce40243335acab7"
+    },
+    {
+      "id": "wl-0115",
+      "lemma": "Lehrer",
+      "sha256": "62938338f2f448b6d9b32728cec1d7937c142fbe2f04ffe62e6bf53923e637fc"
+    },
+    {
+      "id": "wl-0116",
+      "lemma": "Lehrerin",
+      "sha256": "764a931536487894d1a071ae14aff01352a4d5c50ce39fcc0f8ca2144fc0d58a"
+    },
+    {
+      "id": "wl-0117",
+      "lemma": "Wohnung",
+      "sha256": "46e59d6f2245c1f5cbdb5cbf4e80aa575686bf8caac380d2a207c5d8ce75e33c"
+    },
+    {
+      "id": "wl-0118",
+      "lemma": "Bad",
+      "sha256": "2fc246a3402467d1a4c59c8386e46ed2259990cdb702084092e47d1c0a091b5a"
+    },
+    {
+      "id": "wl-0120",
+      "lemma": "Garten",
+      "sha256": "3dbe1c2fb95ccb4d1afbb2090c39adc4412925c577843390fea349763e83d3b4"
+    },
+    {
+      "id": "wl-0121",
+      "lemma": "Sofa",
+      "sha256": "6684ddc3426549fffa29d3616ee365e304088e11859fa573209aff5f756cd728"
+    },
+    {
+      "id": "wl-0124",
+      "lemma": "Kühlschrank",
+      "sha256": "cf35e5eb0e0eaae55841a833eca2d33507c01e2ae218915259645b7dac442c8b"
+    },
+    {
+      "id": "wl-0125",
+      "lemma": "Dusche",
+      "sha256": "ba0743d7a71d908decca636a4f58b745776950add6d3e80835b44eb04afa5787"
+    },
+    {
+      "id": "wl-0126",
+      "lemma": "Toilette",
+      "sha256": "a065a9d64356fadf2cd06cc05346fd7cfe0a354332fa6b74cab8ec22986f3c18"
+    },
+    {
+      "id": "wl-0127",
+      "lemma": "Schlüssel",
+      "sha256": "28b211602f16573479e91d84982e11aefcdc4e215dbaad6c7b080b15c9f131ba"
+    },
+    {
+      "id": "wl-0130",
+      "lemma": "Tasche",
+      "sha256": "e451c748da63225c8ad7d85beddd8a9b10609a0515a3152783a30e3f7cc0e453"
+    },
+    {
+      "id": "wl-0133",
+      "lemma": "Glas",
+      "sha256": "fb88917d27c8f5542f557159cbbfbcd487441e091d57899d7f3c555d63fc7820"
+    },
+    {
+      "id": "wl-0134",
+      "lemma": "Flasche",
+      "sha256": "a568b6bfb28de0490542f95e885a90314633e863e8cb6c01e0cc31deb30d540e"
+    },
+    {
+      "id": "wl-0135",
+      "lemma": "Hotel",
+      "sha256": "6056e2311ae085ffe3db1255682860c14dca18cf4a15a751bbc263c87e6c3780"
+    },
+    {
+      "id": "wl-0136",
+      "lemma": "Restaurant",
+      "sha256": "cea64a8d7b63a7f7d559331211b39ed86d312b4e27011e4940891ccb515ab36f"
+    },
+    {
+      "id": "wl-0137",
+      "lemma": "Supermarkt",
+      "sha256": "63e61bcd37da48a6bc44c53520c25235a6a2727d18f0d7a827c32c75179bb5f3"
+    },
+    {
+      "id": "wl-0139",
+      "lemma": "Apotheke",
+      "sha256": "92930174814b04fbed0ddf28bbb9f8ab38c70522a2fb9b314f649b75c8398044"
+    },
+    {
+      "id": "wl-0141",
+      "lemma": "Schule",
+      "sha256": "0a596babb75e97a77e322601d758d18ac10aa09affdf4121d4868305261c61ff"
+    },
+    {
+      "id": "wl-0142",
+      "lemma": "Flughafen",
+      "sha256": "2bfc90129c8b59816bd2b17b99cb4eb977ce0bcf96746b73457dd42ec5ba289c"
+    },
+    {
+      "id": "wl-0143",
+      "lemma": "Haltestelle",
+      "sha256": "08bc89fc4db0014a29f6bbf08b1f822d7236beedcffd8de123d9165e0ad7fdfe"
+    },
+    {
+      "id": "wl-0144",
+      "lemma": "Fahrrad",
+      "sha256": "248f120fcdad9fca1c0f5bae10390b929f6fedd4fca42199aae36c6645b913e9"
+    },
+    {
+      "id": "wl-0145",
+      "lemma": "Taxi",
+      "sha256": "c0f9ac5650e0a4577565526930700d6aa8ade9ee6ae9edbac5c4452cbc77e6b0"
+    },
+    {
+      "id": "wl-0146",
+      "lemma": "Fahrkarte",
+      "sha256": "528a539390b75238d00d13e4975e64c710be59501279ec57a816d5da449bf023"
+    },
+    {
+      "id": "wl-0151",
+      "lemma": "Stadt",
+      "sha256": "6db2a7ad493954542188657afec42c7f7adc72ceb102218ae46c0175e11e00b5"
+    },
+    {
+      "id": "wl-0153",
+      "lemma": "Bank",
+      "sha256": "bc8839a75b9f6d59c67b8fa887d38f92af6530e1071353f1667e5aed4ed72e39"
+    },
+    {
+      "id": "wl-0155",
+      "lemma": "Stunde",
+      "sha256": "aa500f9b2d38b9f4907312d289c1af3866b008b7fad8a24a8f800607b30408c3"
+    },
+    {
+      "id": "wl-0156",
+      "lemma": "Minute",
+      "sha256": "aa00bf0aaf50b42276711786786a2fe0db1ba4d569df5e000e1e8fbdaae838b1"
+    },
+    {
+      "id": "wl-0160",
+      "lemma": "Abend",
+      "sha256": "dc23a4c3e533d89f45e931fa30f45e0a77859692010afbbf0e5f0f2b3bf1f0c8"
+    },
+    {
+      "id": "wl-0161",
+      "lemma": "Nacht",
+      "sha256": "c659e4c03b8d9dfdac4f8fcdea0445e8302a9347c72335d5b7b6ed9eb20af4eb"
+    },
+    {
+      "id": "wl-0162",
+      "lemma": "Termin",
+      "sha256": "278db0a17bec718e8038d958006be74ebc99a752b91e41da5e9da8a5a8cc699d"
+    },
+    {
+      "id": "wl-0165",
+      "lemma": "Arbeit",
+      "sha256": "cbd3b1a80e80e81d0bbe5b1046d0ad5cd2e82f8feb9b4f1fe44db6355e1d708e"
+    },
+    {
+      "id": "wl-0167",
+      "lemma": "Computer",
+      "sha256": "abe45e05064105838e84062a9bb82872506e95870a1cfa7717cad9ab44ac85ab"
+    },
+    {
+      "id": "wl-0168",
+      "lemma": "Handy",
+      "sha256": "32682f49968ef2e5c78e6b4aa2ef42c4d09ee51b9f19417e20abcd33378ab94f"
+    },
+    {
+      "id": "wl-0174",
+      "lemma": "Geld",
+      "sha256": "d1193ccd6a2231409f074eca12ebfda160ac71d1550cb9942dd9f81f5b6e9d15"
+    },
+    {
+      "id": "wl-0177",
+      "lemma": "Foto",
+      "sha256": "c099c1ca9afc103b40dc86613210900cdb1cb8c747c0c03226ef2d751d92d054"
+    },
+    {
+      "id": "wl-0181",
+      "lemma": "groß",
+      "sha256": "649dd75af68f80d0f2019b373d9fbfadc7ba173a2becad20aac611d0a936eb7c"
+    },
+    {
+      "id": "wl-0182",
+      "lemma": "alt",
+      "sha256": "83d4a52f273fbd9ab741f8f4df366f67045a30c46e7a2c88e570fa968828cb94"
+    },
+    {
+      "id": "wl-0183",
+      "lemma": "jung",
+      "sha256": "144604c44e70b772a7c4bf445df4765cf5d5864af8e42c737b7cc095cc2dd79c"
+    },
+    {
+      "id": "wl-0184",
+      "lemma": "schön",
+      "sha256": "0523c70304f739cd28676884f403fc3deab879ffaf975e4c1c5517f6566e47bc"
+    },
+    {
+      "id": "wl-0185",
+      "lemma": "billig",
+      "sha256": "2a1e9d9195127b0c5df433fc3a16d4f0fc6e28384819df44b24611436e117fda"
+    },
+    {
+      "id": "wl-0186",
+      "lemma": "teuer",
+      "sha256": "8ca6da4a72580fbe47eb66c04e11597a4d16faf6c3fea65427e434c0c23d803c"
+    },
+    {
+      "id": "wl-0187",
+      "lemma": "kaputt",
+      "sha256": "f644906f544a0b57cf96d968b4cbf9a28b4bd70504e3ad3b5fe18a0ef3828d4d"
+    },
+    {
+      "id": "wl-0188",
+      "lemma": "kalt",
+      "sha256": "1786c897af524e9c5adeca3b54178ab33275c7e1d502044eac3bdf6dbd39feb6"
+    },
+    {
+      "id": "wl-0189",
+      "lemma": "fertig",
+      "sha256": "1b83d376ffdc433060c76cb58bf15f855977e18a2ab9747764c3a45b54488352"
+    },
+    {
+      "id": "wl-0190",
+      "lemma": "lang",
+      "sha256": "c37976913ef190f7133f6a731137fdfc6e82696316b912babe63ec50c7839573"
+    },
+    {
+      "id": "wl-0191",
+      "lemma": "kurz",
+      "sha256": "e63148b0525920822095ca4c6202f32e1f0ed62f84a0b059ead61a9122e0f868"
+    },
+    {
+      "id": "wl-0192",
+      "lemma": "schnell",
+      "sha256": "82b291805486ac228ee9fa61fe917b4a7ebc9b31d5d82cec29ebd395a4eccc14"
+    },
+    {
+      "id": "wl-0193",
+      "lemma": "langsam",
+      "sha256": "9f630f8a0c0a59e1feb62438f2208aa12e10e799ade3c4f5687e204f74379a2c"
+    },
+    {
+      "id": "wl-0194",
+      "lemma": "müde",
+      "sha256": "583a62bf901b12a03a538629a5dbb3a25df03185bf67ebe07883eefe1047abd7"
+    },
+    {
+      "id": "wl-0195",
+      "lemma": "krank",
+      "sha256": "739de3fcfc088263879a54a15cacb30ef85b407d14de7ca67fed2d4c93159069"
+    },
+    {
+      "id": "wl-0196",
+      "lemma": "frei",
+      "sha256": "dddf9816842d5cf1646a59536fa2a5e27a7a63c8e52565f06342090081ed4da7"
+    },
+    {
+      "id": "wl-0197",
+      "lemma": "richtig",
+      "sha256": "9e8b89c071616ae93d6cc63545fa21455f8c5a65b1e89c54db37139ff8dfd7f1"
+    },
+    {
+      "id": "wl-0198",
+      "lemma": "falsch",
+      "sha256": "965810be0c77e2e9fbd6c671e45fdc25fa84afaa84aaeb9fd7375b67c832dc96"
+    },
+    {
+      "id": "wl-0199",
+      "lemma": "leicht",
+      "sha256": "2219f1117172fb9b650170eb1ae6ebd6e4c43813d130a85e82df0d75d4206968"
+    },
+    {
+      "id": "wl-0200",
+      "lemma": "schwer",
+      "sha256": "b815252940b86b84f0f7ff32f34a955e6bf9e90ff80477eb009f5d6f78274331"
+    }
+  ],
+  "removed": [
+    {
+      "id": "wl-0087",
+      "lemma": "Formular",
+      "reason": "书面填表场景暂缓；保留Adresse、Nummer等核心联系信息，给日常动作留出名额。",
+      "originalEntry": {
+        "id": "wl-0087",
+        "lemma": "Formular",
+        "meaningsZh": ["表格"],
+        "cefr": "A1",
+        "themeId": "greetings",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Formular（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Formular",
+            "recordedAt": "2026-11-11T16:16:43.917Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第9、10、13、15、26页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Bitte lesen Sie das Formular.",
+            "zh": "请阅读这张表格。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Formulare"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Formular",
+        "url": "https://de.wiktionary.org/wiki/Formular",
+        "finalUrl": "https://de.wiktionary.org/wiki/Formular",
+        "observedAt": "2026-11-11T16:16:43.917Z",
+        "httpStatus": 200,
+        "sha256": "aed231ae48af3afb67acde7ad0e81b6c775bebe73500deb9d7d53801e7e49f2d",
+        "revision": "10587946",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Formular",
+            "Nominativ Plural": "Formulare"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Formular",
+        "pages": [9, 10, 13, 15, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0089",
+      "lemma": "Birne",
+      "reason": "原库已有Apfel、Banane，新增仍保留其他食材；减少同一水果场景的名词密度。",
+      "originalEntry": {
+        "id": "wl-0089",
+        "lemma": "Birne",
+        "meaningsZh": ["梨"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Birne（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Birne",
+            "recordedAt": "2026-11-11T16:16:43.919Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第12页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Birne liegt in meiner Tasche.",
+            "zh": "这个梨在我的包里。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Birnen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Birne",
+        "url": "https://de.wiktionary.org/wiki/Birne",
+        "finalUrl": "https://de.wiktionary.org/wiki/Birne",
+        "observedAt": "2026-11-11T16:16:43.919Z",
+        "httpStatus": 200,
+        "sha256": "aa775c46b0d33fd3a34a535df8c0a70531d90a10e38475ce03c96e735b09e5e0",
+        "revision": "10673409",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Birne",
+            "Nominativ Plural": "Birnen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Birne",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0096",
+      "lemma": "Butter",
+      "reason": "早餐场景已有Brot及保留的Brötchen、Käse；本轮优先补足点餐和付款动作。",
+      "originalEntry": {
+        "id": "wl-0096",
+        "lemma": "Butter",
+        "meaningsZh": ["黄油"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Butter（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Butter",
+            "recordedAt": "2026-11-11T16:16:48.894Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第12页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Butter ist im Kühlschrank.",
+            "zh": "黄油在冰箱里。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "not-applicable",
+            "reason": "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+          },
+          "pluralDisplayNote": "本条日常义通常不用复数；特殊义项不纳入复数检测",
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Butter",
+        "url": "https://de.wiktionary.org/wiki/Butter",
+        "finalUrl": "https://de.wiktionary.org/wiki/Butter",
+        "observedAt": "2026-11-11T16:16:48.894Z",
+        "httpStatus": 200,
+        "sha256": "79faf4d44790391e02423d2f818f8e6e968a74da6a474e430f61b9b8fcb4ed6c",
+        "revision": "10680651",
+        "templates": [
+          {
+            "Genus 1": "f",
+            "Genus 2": "m",
+            "Genus 3": "n",
+            "Nominativ Singular 1": "Butter",
+            "Nominativ Singular 2": "Butter",
+            "Nominativ Singular 3": "Butter",
+            "Nominativ Plural": "—"
+          },
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Butter",
+            "Nominativ Plural": "Butters"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Butter",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0098",
+      "lemma": "Kuchen",
+      "reason": "甜点场景暂缓；减少食物名词数量，补充nehmen、bestellen等可组合动作。",
+      "originalEntry": {
+        "id": "wl-0098",
+        "lemma": "Kuchen",
+        "meaningsZh": ["蛋糕"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Kuchen（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Kuchen",
+            "recordedAt": "2026-11-11T16:16:48.895Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第13、18页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Kuchen ist für dich.",
+            "zh": "这个蛋糕是给你的。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Kuchen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Kuchen",
+        "url": "https://de.wiktionary.org/wiki/Kuchen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Kuchen",
+        "observedAt": "2026-11-11T16:16:48.895Z",
+        "httpStatus": 200,
+        "sha256": "c2de865f72a68e86b0cd5652c4fdb9e37c9872c0d9e26980dae9974555c23f75",
+        "revision": "10805936",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Kuchen",
+            "Nominativ Plural": "Kuchen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Kuchen",
+        "pages": [13, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0099",
+      "lemma": "Öl",
+      "reason": "食用油的物质义/种类复数需额外界定，本批优先保留更基础的食材与动作。",
+      "originalEntry": {
+        "id": "wl-0099",
+        "lemma": "Öl",
+        "meaningsZh": ["食用油"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Öl（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/%C3%96l",
+            "recordedAt": "2026-11-11T16:16:51.475Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第21页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich brauche Öl für den Salat.",
+            "zh": "我需要食用油做沙拉。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "not-applicable",
+            "reason": "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+          },
+          "pluralDisplayNote": "本条日常义通常不用复数；特殊义项不纳入复数检测",
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Öl",
+        "url": "https://de.wiktionary.org/wiki/%C3%96l",
+        "finalUrl": "https://de.wiktionary.org/wiki/%C3%96l",
+        "observedAt": "2026-11-11T16:16:51.475Z",
+        "httpStatus": 200,
+        "sha256": "1adcf2b513531aa1e992dd06c4f953305f5ae523ca429329d91e0a42975db5fa",
+        "revision": "10730206",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Öl",
+            "Nominativ Plural": "Öle"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Öl",
+        "pages": [21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0100",
+      "lemma": "Salz",
+      "reason": "物质义与化学种类复数需额外界定，当前200词不优先覆盖调味品细目。",
+      "originalEntry": {
+        "id": "wl-0100",
+        "lemma": "Salz",
+        "meaningsZh": ["盐"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Salz（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Salz",
+            "recordedAt": "2026-11-11T16:16:51.476Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第22页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich brauche nur wenig Salz.",
+            "zh": "我只需要一点盐。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "not-applicable",
+            "reason": "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+          },
+          "pluralDisplayNote": "本条日常义通常不用复数；特殊义项不纳入复数检测",
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Salz",
+        "url": "https://de.wiktionary.org/wiki/Salz",
+        "finalUrl": "https://de.wiktionary.org/wiki/Salz",
+        "observedAt": "2026-11-11T16:16:51.476Z",
+        "httpStatus": 200,
+        "sha256": "c9b17d910eccdb8e6b254e3ccb489db1d68feaec1942ac52a9c1550e0f4a369d",
+        "revision": "10808481",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Salz",
+            "Nominativ Plural": "Salze"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Salz",
+        "pages": [22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0102",
+      "lemma": "Salat",
+      "reason": "蔬菜与餐食场景已有Tomate、Gemüse等，优先补足与食物搭配的动作。",
+      "originalEntry": {
+        "id": "wl-0102",
+        "lemma": "Salat",
+        "meaningsZh": ["沙拉"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Salat（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Salat",
+            "recordedAt": "2026-11-11T16:16:53.470Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第21、22页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich mache einen Salat.",
+            "zh": "我做一份沙拉。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Salate"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Salat",
+        "url": "https://de.wiktionary.org/wiki/Salat",
+        "finalUrl": "https://de.wiktionary.org/wiki/Salat",
+        "observedAt": "2026-11-11T16:16:53.470Z",
+        "httpStatus": 200,
+        "sha256": "f96f38d9d911f16fb614da88440426de188bb7af89320aed663f050d3e7cc769",
+        "revision": "10716111",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Salat",
+            "Nominativ Plural": "Salate"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Salat",
+        "pages": [21, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0106",
+      "lemma": "Bier",
+      "reason": "酒类及份量/种类复数不作为首批200词重点，保留水、奶、茶、咖啡及果汁。",
+      "originalEntry": {
+        "id": "wl-0106",
+        "lemma": "Bier",
+        "meaningsZh": ["啤酒"],
+        "cefr": "A1",
+        "themeId": "food",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Bier（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Bier",
+            "recordedAt": "2026-11-11T16:16:54.839Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11、13、15页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich möchte ein Bier.",
+            "zh": "我想要一杯啤酒。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "not-applicable",
+            "reason": "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+          },
+          "pluralDisplayNote": "本条日常义通常不用复数；特殊义项不纳入复数检测",
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Bier",
+        "url": "https://de.wiktionary.org/wiki/Bier",
+        "finalUrl": "https://de.wiktionary.org/wiki/Bier",
+        "observedAt": "2026-11-11T16:16:54.839Z",
+        "httpStatus": 200,
+        "sha256": "bc9ccf949b2a3e62042cea9680295bb89c941b13493b7b011f8ddb2f9ab35f0d",
+        "revision": "10737184",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Bier",
+            "Nominativ Plural": "Biere"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Bier",
+        "pages": [11, 13, 15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0107",
+      "lemma": "Person",
+      "reason": "泛称人与原有Mann、Frau、Kind等人物场景重叠，优先加入家庭互动动词。",
+      "originalEntry": {
+        "id": "wl-0107",
+        "lemma": "Person",
+        "meaningsZh": ["人"],
+        "cefr": "A1",
+        "themeId": "family",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Person（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Person",
+            "recordedAt": "2026-11-11T16:16:54.839Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第4页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Hier wohnen drei Personen.",
+            "zh": "这里住着三个人。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Personen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "语法上为阴性 die Person，可指任何性别的人。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Person",
+        "url": "https://de.wiktionary.org/wiki/Person",
+        "finalUrl": "https://de.wiktionary.org/wiki/Person",
+        "observedAt": "2026-11-11T16:16:54.839Z",
+        "httpStatus": 200,
+        "sha256": "492c9524861d24e1a04fb88fd59f282289e85630b1f6bdd4f0d2bcf24f156a54",
+        "revision": "10575827",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Person",
+            "Nominativ Plural": "Personen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Person",
+        "pages": [4],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0119",
+      "lemma": "Balkon",
+      "reason": "居家细分设施暂缓，且有Balkone/Balkons变体；优先保障基本房间及动作。",
+      "originalEntry": {
+        "id": "wl-0119",
+        "lemma": "Balkon",
+        "meaningsZh": ["阳台"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Balkon（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Balkon",
+            "recordedAt": "2026-11-11T16:17:01.355Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Balkon ist groß.",
+            "zh": "阳台很大。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Balkone"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "本条选择常见复数 Balkone；词典也列有 Balkons。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Balkon",
+        "url": "https://de.wiktionary.org/wiki/Balkon",
+        "finalUrl": "https://de.wiktionary.org/wiki/Balkon",
+        "observedAt": "2026-11-11T16:17:01.355Z",
+        "httpStatus": 200,
+        "sha256": "d4148aac6ac10d41e102d339132105dca248163940f43ae7f7ab50336599bb21",
+        "revision": "10680586",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Balkon",
+            "Nominativ Plural 1": "Balkons",
+            "Nominativ Plural 2": "Balkone"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Balkon",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0122",
+      "lemma": "Schrank",
+      "reason": "原有家具与保留的Sofa等已支撑居家场景，给stehen、liegen等位置表达留出名额。",
+      "originalEntry": {
+        "id": "wl-0122",
+        "lemma": "Schrank",
+        "meaningsZh": ["柜子"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Schrank（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Schrank",
+            "recordedAt": "2026-11-11T16:17:02.725Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第9、12、22页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Schrank steht im Zimmer.",
+            "zh": "柜子放在房间里。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Schränke"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Schrank",
+        "url": "https://de.wiktionary.org/wiki/Schrank",
+        "finalUrl": "https://de.wiktionary.org/wiki/Schrank",
+        "observedAt": "2026-11-11T16:17:02.725Z",
+        "httpStatus": 200,
+        "sha256": "eefbbe69cd020ded3edea23a6eb9c0259535f9646bed8b952b5ea5d3abf17708",
+        "revision": "10527849",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Schrank",
+            "Nominativ Plural": "Schränke"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Schrank",
+        "pages": [9, 12, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0123",
+      "lemma": "Bild",
+      "reason": "与保留的Foto共享图像展示场景，本轮优先保留义项更集中的Foto。",
+      "originalEntry": {
+        "id": "wl-0123",
+        "lemma": "Bild",
+        "meaningsZh": ["图片；画"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Bild（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Bild",
+            "recordedAt": "2026-11-11T16:17:04.093Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das Bild hängt über dem Sofa.",
+            "zh": "这幅画挂在沙发上方。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Bilder"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Bild",
+        "url": "https://de.wiktionary.org/wiki/Bild",
+        "finalUrl": "https://de.wiktionary.org/wiki/Bild",
+        "observedAt": "2026-11-11T16:17:04.093Z",
+        "httpStatus": 200,
+        "sha256": "b5c230f6243663cb3ef96129c597b0068148ce6b09a9fed789c5439c99fb161f",
+        "revision": "10821274",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Bild",
+            "Nominativ Plural": "Bilder"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Bild",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0128",
+      "lemma": "Herd",
+      "reason": "厨房电器细目暂缓；保留Küche、Kühlschrank，优先加入打开、关闭等动作。",
+      "originalEntry": {
+        "id": "wl-0128",
+        "lemma": "Herd",
+        "meaningsZh": ["炉灶"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Herd（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Herd",
+            "recordedAt": "2026-11-11T16:17:06.055Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第17、18页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Herd ist neben dem Kühlschrank.",
+            "zh": "炉灶在冰箱旁边。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Herde"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Herd",
+        "url": "https://de.wiktionary.org/wiki/Herd",
+        "finalUrl": "https://de.wiktionary.org/wiki/Herd",
+        "observedAt": "2026-11-11T16:17:06.055Z",
+        "httpStatus": 200,
+        "sha256": "2ee950323b89bc5286a6b00638ba2b3f3af40a00e02fac5019e8d473c56467fc",
+        "revision": "10812402",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Herd",
+            "Nominativ Plural": "Herde"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Herd",
+        "pages": [17, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0129",
+      "lemma": "Blume",
+      "reason": "居家装饰植物暂缓，当前优先覆盖生活必需动作。",
+      "originalEntry": {
+        "id": "wl-0129",
+        "lemma": "Blume",
+        "meaningsZh": ["花"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Blume（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Blume",
+            "recordedAt": "2026-11-11T16:17:07.151Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第12页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Blume steht am Fenster.",
+            "zh": "这朵花放在窗边。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Blumen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Blume",
+        "url": "https://de.wiktionary.org/wiki/Blume",
+        "finalUrl": "https://de.wiktionary.org/wiki/Blume",
+        "observedAt": "2026-11-11T16:17:07.151Z",
+        "httpStatus": 200,
+        "sha256": "fb51e1793de54360f41a18cf47ffbe3232858cf2e18850aee004a7ec5241006e",
+        "revision": "10782585",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Blume",
+            "Nominativ Plural": "Blumen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Blume",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0131",
+      "lemma": "Treppe",
+      "reason": "建筑细目暂缓，已有城市方向词与本轮出行动词支撑初步表达。",
+      "originalEntry": {
+        "id": "wl-0131",
+        "lemma": "Treppe",
+        "meaningsZh": ["楼梯"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Treppe（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Treppe",
+            "recordedAt": "2026-11-11T16:17:07.153Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第24页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Treppe ist neben der Tür.",
+            "zh": "楼梯在门旁边。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Treppen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Treppe",
+        "url": "https://de.wiktionary.org/wiki/Treppe",
+        "finalUrl": "https://de.wiktionary.org/wiki/Treppe",
+        "observedAt": "2026-11-11T16:17:07.153Z",
+        "httpStatus": 200,
+        "sha256": "f9458f797ded6567ad7fc15a6fcfe998bf504f3b98f0c4f00bbcdccd01dd3dc4",
+        "revision": "10637720",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Treppe",
+            "Nominativ Plural": "Treppen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Treppe",
+        "pages": [24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0132",
+      "lemma": "Tasse",
+      "reason": "饮用器皿已有Glas、Flasche，减少同场景名词重复覆盖。",
+      "originalEntry": {
+        "id": "wl-0132",
+        "lemma": "Tasse",
+        "meaningsZh": ["杯子（有柄）"],
+        "cefr": "A1",
+        "themeId": "home",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Tasse（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Tasse",
+            "recordedAt": "2026-11-11T16:17:08.491Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第12页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Tasse ist für deinen Tee.",
+            "zh": "这个杯子用来装你的茶。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Tassen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Tasse",
+        "url": "https://de.wiktionary.org/wiki/Tasse",
+        "finalUrl": "https://de.wiktionary.org/wiki/Tasse",
+        "observedAt": "2026-11-11T16:17:08.491Z",
+        "httpStatus": 200,
+        "sha256": "6bfe9c1a7aed3fea87c85e566fd17904944e255978a2f90510769e4578c1a66c",
+        "revision": "10629827",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Tasse",
+            "Nominativ Plural": "Tassen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Tasse",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0138",
+      "lemma": "Bäckerei",
+      "reason": "保留Supermarkt和Restaurant，先保证通用购物、用餐及动作表达。",
+      "originalEntry": {
+        "id": "wl-0138",
+        "lemma": "Bäckerei",
+        "meaningsZh": ["面包店"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Bäckerei（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+            "recordedAt": "2026-11-11T16:17:12.150Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Bäckerei öffnet um sieben.",
+            "zh": "面包店七点开门。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Bäckereien"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Bäckerei",
+        "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+        "finalUrl": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+        "observedAt": "2026-11-11T16:17:12.150Z",
+        "httpStatus": 200,
+        "sha256": "f287c8aa45926224701139442534bfb29ce6ea9a94ca47f3bf9cd2861f4ec6d6",
+        "revision": "10265770",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Bäckerei",
+            "Nominativ Plural": "Bäckereien"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Bäckerei",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0140",
+      "lemma": "Praxis",
+      "reason": "诊所与实践等义项及Praxen/Praktiken范围复杂，本批暂缓专门场景。",
+      "originalEntry": {
+        "id": "wl-0140",
+        "lemma": "Praxis",
+        "meaningsZh": ["诊所"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Praxis（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Praxis",
+            "recordedAt": "2026-11-11T16:17:12.150Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第21页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Praxis öffnet um neun.",
+            "zh": "诊所九点开门。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Praxen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "这里只教诊所，复数 Praxen；不教抽象的实践或其他义项。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Praxis",
+        "url": "https://de.wiktionary.org/wiki/Praxis",
+        "finalUrl": "https://de.wiktionary.org/wiki/Praxis",
+        "observedAt": "2026-11-11T16:17:12.150Z",
+        "httpStatus": 200,
+        "sha256": "468a0d7884f900eb21928e50ce453804e3e4420bafc66a483b166f577917d72e",
+        "revision": "10691213",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Praxis",
+            "Nominativ Plural 1": "Praxen",
+            "Nominativ Plural 2": "Praktiken"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Praxis",
+        "pages": [21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0147",
+      "lemma": "Ticket",
+      "reason": "与Fahrkarte的交通票证场景重叠，当前保留Fahrkarte的明确车票义。",
+      "originalEntry": {
+        "id": "wl-0147",
+        "lemma": "Ticket",
+        "meaningsZh": ["票"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Ticket（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Ticket",
+            "recordedAt": "2026-11-11T16:17:17.825Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第24页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das Ticket kostet zehn Euro.",
+            "zh": "这张票十欧元。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Tickets"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Ticket",
+        "url": "https://de.wiktionary.org/wiki/Ticket",
+        "finalUrl": "https://de.wiktionary.org/wiki/Ticket",
+        "observedAt": "2026-11-11T16:17:17.825Z",
+        "httpStatus": 200,
+        "sha256": "ad41181cb367b000f0d11a904fec326fac7a8095a7a07b82b82825071611bd56",
+        "revision": "10685455",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Ticket",
+            "Nominativ Plural": "Tickets"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Ticket",
+        "pages": [24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0148",
+      "lemma": "Platz",
+      "reason": "广场、座位、空间等多义范围较宽，本批优先补足位置及出行动词。",
+      "originalEntry": {
+        "id": "wl-0148",
+        "lemma": "Platz",
+        "meaningsZh": ["广场；位置；座位"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Platz（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Platz",
+            "recordedAt": "2026-11-11T16:17:17.825Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11、15、21页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Dieser Platz ist noch frei.",
+            "zh": "这个座位还空着。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Plätze"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Platz",
+        "url": "https://de.wiktionary.org/wiki/Platz",
+        "finalUrl": "https://de.wiktionary.org/wiki/Platz",
+        "observedAt": "2026-11-11T16:17:17.825Z",
+        "httpStatus": 200,
+        "sha256": "684d00a1b43d5cb7634184b587b42539ff86428c0b97761b8bfb8369023865a5",
+        "revision": "10812240",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Platz",
+            "Nominativ Plural": "Plätze"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Platz",
+        "pages": [11, 15, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0149",
+      "lemma": "Ecke",
+      "reason": "街角细目暂缓；已有links、rechts等方向表达，优先扩展出行动作。",
+      "originalEntry": {
+        "id": "wl-0149",
+        "lemma": "Ecke",
+        "meaningsZh": ["拐角；角落"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Ecke（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Ecke",
+            "recordedAt": "2026-11-11T16:17:17.825Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第13、23、24页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Bank ist an der Ecke.",
+            "zh": "银行在拐角处。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Ecken"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Ecke",
+        "url": "https://de.wiktionary.org/wiki/Ecke",
+        "finalUrl": "https://de.wiktionary.org/wiki/Ecke",
+        "observedAt": "2026-11-11T16:17:17.825Z",
+        "httpStatus": 200,
+        "sha256": "d393a67e8916a836b1efba328e14b6ce82f921b38e14360cee1a954b3854a417",
+        "revision": "10664157",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Ecke",
+            "Nominativ Plural": "Ecken"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Ecke",
+        "pages": [13, 23, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0150",
+      "lemma": "Geschäft",
+      "reason": "商店义与保留的Supermarkt场景重叠，当前先保留具体购物场所。",
+      "originalEntry": {
+        "id": "wl-0150",
+        "lemma": "Geschäft",
+        "meaningsZh": ["商店"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Geschäft（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
+            "recordedAt": "2026-11-11T16:17:20.078Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第16、17页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das Geschäft ist klein.",
+            "zh": "这家商店很小。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Geschäfte"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Geschäft",
+        "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
+        "finalUrl": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
+        "observedAt": "2026-11-11T16:17:20.078Z",
+        "httpStatus": 200,
+        "sha256": "1d5c4e61c18acc85078166e01edb25202757a1f2034c8748a579ca0b2ba0b3c2",
+        "revision": "10823918",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Geschäft",
+            "Nominativ Plural": "Geschäfte"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Geschäft",
+        "pages": [16, 17],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0152",
+      "lemma": "Post",
+      "reason": "邮政、邮局、邮件等范围需额外区分，先保留电话/邮件及通信动词。",
+      "originalEntry": {
+        "id": "wl-0152",
+        "lemma": "Post",
+        "meaningsZh": ["邮局；邮政"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Post（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Post",
+            "recordedAt": "2026-11-11T16:17:20.078Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第4、12、13、18、21、26页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich gehe zur Post.",
+            "zh": "我去邮局。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "not-applicable",
+            "reason": "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+          },
+          "pluralDisplayNote": "本条日常义通常不用复数；特殊义项不纳入复数检测",
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Post",
+        "url": "https://de.wiktionary.org/wiki/Post",
+        "finalUrl": "https://de.wiktionary.org/wiki/Post",
+        "observedAt": "2026-11-11T16:17:20.078Z",
+        "httpStatus": 200,
+        "sha256": "b76defb08595f5f6dce570fa961e3767924da3366f656956818c5e4b2f2fa6b9",
+        "revision": "10727226",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Post",
+            "Nominativ Plural": "Posten"
+          },
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Post",
+            "Nominativ Plural": "Posts"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Post",
+        "pages": [4, 12, 13, 18, 21, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0154",
+      "lemma": "Park",
+      "reason": "与保留的Garten共享基础户外活动场景，本轮先补充旅行、跳舞等动作。",
+      "originalEntry": {
+        "id": "wl-0154",
+        "lemma": "Park",
+        "meaningsZh": ["公园"],
+        "cefr": "A1",
+        "themeId": "city",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Park（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Park",
+            "recordedAt": "2026-11-11T16:17:22.424Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Wir gehen in den Park.",
+            "zh": "我们去公园。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Parks"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Park",
+        "url": "https://de.wiktionary.org/wiki/Park",
+        "finalUrl": "https://de.wiktionary.org/wiki/Park",
+        "observedAt": "2026-11-11T16:17:22.424Z",
+        "httpStatus": 200,
+        "sha256": "0fc7446edd3c610b7ed8e40846d11342dc3d85dfb81c6c44b272be5fa9ba1605",
+        "revision": "10801981",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Park",
+            "Nominativ Plural 1": "Parks",
+            "Nominativ Plural 2": "Parke",
+            "Nominativ Plural 3": "Pärke"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Park",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0157",
+      "lemma": "Sekunde",
+      "reason": "保留Minute和Stunde；先满足日常约时与安排，细时间单位后续扩展。",
+      "originalEntry": {
+        "id": "wl-0157",
+        "lemma": "Sekunde",
+        "meaningsZh": ["秒"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Sekunde（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Sekunde",
+            "recordedAt": "2026-11-11T16:17:24.964Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第7页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Eine Minute hat sechzig Sekunden.",
+            "zh": "一分钟有六十秒。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Sekunden"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Sekunde",
+        "url": "https://de.wiktionary.org/wiki/Sekunde",
+        "finalUrl": "https://de.wiktionary.org/wiki/Sekunde",
+        "observedAt": "2026-11-11T16:17:24.964Z",
+        "httpStatus": 200,
+        "sha256": "a083c66544b8ee40dc9be61cda567806a27ec3d51f7dfd364432c73647a0de68",
+        "revision": "10761713",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Sekunde",
+            "Nominativ Plural": "Sekunden"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Sekunde",
+        "pages": [7],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0158",
+      "lemma": "Wochenende",
+      "reason": "已有Tag、Woche等基础时间单位，本轮优先补足beginnen、aufhören等时间相关动作。",
+      "originalEntry": {
+        "id": "wl-0158",
+        "lemma": "Wochenende",
+        "meaningsZh": ["周末"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Wochenende（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Wochenende",
+            "recordedAt": "2026-11-11T16:17:24.965Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第7、15、26页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Am Wochenende habe ich Zeit.",
+            "zh": "周末我有空。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Wochenenden"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Wochenende",
+        "url": "https://de.wiktionary.org/wiki/Wochenende",
+        "finalUrl": "https://de.wiktionary.org/wiki/Wochenende",
+        "observedAt": "2026-11-11T16:17:24.965Z",
+        "httpStatus": 200,
+        "sha256": "4c95ee1ca7a0e6310862ffd7f4f1dfe850270541f591aced6349d61890fe61ff",
+        "revision": "10663312",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Wochenende",
+            "Nominativ Plural": "Wochenenden"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Wochenende",
+        "pages": [7, 15, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0159",
+      "lemma": "Montag",
+      "reason": "不在本轮仅新增单个星期名称；已有日期基础，后续可成组覆盖星期。",
+      "originalEntry": {
+        "id": "wl-0159",
+        "lemma": "Montag",
+        "meaningsZh": ["星期一"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Montag（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Montag",
+            "recordedAt": "2026-11-11T16:17:25.916Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第7、9、14、21页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Am Montag arbeite ich.",
+            "zh": "我星期一上班。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Montage"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Montag",
+        "url": "https://de.wiktionary.org/wiki/Montag",
+        "finalUrl": "https://de.wiktionary.org/wiki/Montag",
+        "observedAt": "2026-11-11T16:17:25.916Z",
+        "httpStatus": 200,
+        "sha256": "52b4b5a7f71a7149b3905b42abae679407eb51083b8ecb374abdd7d71e1ff630",
+        "revision": "10818218",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Montag",
+            "Nominativ Plural": "Montage"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Montag",
+        "pages": [7, 9, 14, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0163",
+      "lemma": "Geburtstag",
+      "reason": "生日专题暂缓，保留基本家庭人物、时间和互动动作。",
+      "originalEntry": {
+        "id": "wl-0163",
+        "lemma": "Geburtstag",
+        "meaningsZh": ["生日"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Geburtstag（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Geburtstag",
+            "recordedAt": "2026-11-11T16:17:27.799Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第14、15、16页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Heute ist ihr Geburtstag.",
+            "zh": "今天是她的生日。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Geburtstage"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Geburtstag",
+        "url": "https://de.wiktionary.org/wiki/Geburtstag",
+        "finalUrl": "https://de.wiktionary.org/wiki/Geburtstag",
+        "observedAt": "2026-11-11T16:17:27.799Z",
+        "httpStatus": 200,
+        "sha256": "73e93151eacfcb169f3ec2f2aa5d5b182c7a9afcd6014c36015ebc92a478b235",
+        "revision": "10680851",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Geburtstag",
+            "Nominativ Plural": "Geburtstage"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Geburtstag",
+        "pages": [14, 15, 16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0164",
+      "lemma": "Datum",
+      "reason": "复数Daten与其他数据义容易混淆，先保留核心时间及预约表达。",
+      "originalEntry": {
+        "id": "wl-0164",
+        "lemma": "Datum",
+        "meaningsZh": ["日期"],
+        "cefr": "A1",
+        "themeId": "time",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Datum（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Datum",
+            "recordedAt": "2026-11-11T16:17:27.799Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第6、13页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Welches Datum haben wir heute?",
+            "zh": "今天是几月几号？"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Daten"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "表示日期，复数为 Daten；不能据此把所有 Daten 都译为日期。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Datum",
+        "url": "https://de.wiktionary.org/wiki/Datum",
+        "finalUrl": "https://de.wiktionary.org/wiki/Datum",
+        "observedAt": "2026-11-11T16:17:27.799Z",
+        "httpStatus": 200,
+        "sha256": "3a9701a5e36593dd04698403301d44924fb1678b3241f770ac22731fc806fadc",
+        "revision": "10670569",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Datum",
+            "Nominativ Plural": "Daten"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Datum",
+        "pages": [6, 13],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0166",
+      "lemma": "Büro",
+      "reason": "工作场所细目暂缓；保留Arbeit、Computer、Handy和原有arbeiten等。",
+      "originalEntry": {
+        "id": "wl-0166",
+        "lemma": "Büro",
+        "meaningsZh": ["办公室"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Büro（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/B%C3%BCro",
+            "recordedAt": "2026-11-11T16:17:29.840Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第9页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich bin heute im Büro.",
+            "zh": "我今天在办公室。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Büros"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Büro",
+        "url": "https://de.wiktionary.org/wiki/B%C3%BCro",
+        "finalUrl": "https://de.wiktionary.org/wiki/B%C3%BCro",
+        "observedAt": "2026-11-11T16:17:29.840Z",
+        "httpStatus": 200,
+        "sha256": "7b7e21fe982a58f2fc570757fac78363970fda6346b7c13a2ea070dfdc4ca04f",
+        "revision": "10737454",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Büro",
+            "Nominativ Plural": "Büros"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Büro",
+        "pages": [9],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0169",
+      "lemma": "Brief",
+      "reason": "书信场景暂缓；保留E-Mail、Telefon，并补充anrufen、telefonieren等通信动作。",
+      "originalEntry": {
+        "id": "wl-0169",
+        "lemma": "Brief",
+        "meaningsZh": ["信"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Brief（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Brief",
+            "recordedAt": "2026-11-11T16:17:31.440Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第9、11、12、13、14页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Brief ist für meine Mutter.",
+            "zh": "这封信是给我母亲的。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Briefe"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Brief",
+        "url": "https://de.wiktionary.org/wiki/Brief",
+        "finalUrl": "https://de.wiktionary.org/wiki/Brief",
+        "observedAt": "2026-11-11T16:17:31.440Z",
+        "httpStatus": 200,
+        "sha256": "65e7fb544af2c585bf163b08984e63ed7648dcb874afd913127df58459f73213",
+        "revision": "10822229",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Brief",
+            "Nominativ Plural": "Briefe"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Brief",
+        "pages": [9, 11, 12, 13, 14],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0170",
+      "lemma": "Zeitung",
+      "reason": "媒介细目暂缓；已有Buch及lesen，优先扩展知道、理解、收到等动作。",
+      "originalEntry": {
+        "id": "wl-0170",
+        "lemma": "Zeitung",
+        "meaningsZh": ["报纸"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Zeitung（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Zeitung",
+            "recordedAt": "2026-11-11T16:17:31.440Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第10、12、23、26页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Mein Vater liest die Zeitung.",
+            "zh": "我父亲在看报纸。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Zeitungen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Zeitung",
+        "url": "https://de.wiktionary.org/wiki/Zeitung",
+        "finalUrl": "https://de.wiktionary.org/wiki/Zeitung",
+        "observedAt": "2026-11-11T16:17:31.440Z",
+        "httpStatus": 200,
+        "sha256": "9c41af443301d43f6e5c2ac312b2af1ef51cfc8a4dabd0995152339722e17b5b",
+        "revision": "10702429",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Zeitung",
+            "Nominativ Plural": "Zeitungen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Zeitung",
+        "pages": [10, 12, 23, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0171",
+      "lemma": "Aufgabe",
+      "reason": "题目/任务名词暂缓，优先补足能与既有词组合的动作。",
+      "originalEntry": {
+        "id": "wl-0171",
+        "lemma": "Aufgabe",
+        "meaningsZh": ["任务；练习题"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Aufgabe（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Aufgabe",
+            "recordedAt": "2026-11-11T16:17:33.100Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第5、10页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Diese Aufgabe ist leicht.",
+            "zh": "这道练习题很简单。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Aufgaben"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Aufgabe",
+        "url": "https://de.wiktionary.org/wiki/Aufgabe",
+        "finalUrl": "https://de.wiktionary.org/wiki/Aufgabe",
+        "observedAt": "2026-11-11T16:17:33.100Z",
+        "httpStatus": 200,
+        "sha256": "bcada7d66219665592b6d40e75dd92bf5314a0dca82632e0514f369d412ae68c",
+        "revision": "10785311",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Aufgabe",
+            "Nominativ Plural": "Aufgaben"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Aufgabe",
+        "pages": [5, 10],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0172",
+      "lemma": "Frage",
+      "reason": "原有fragen及新增verstehen可覆盖初步问答表达，本轮先补足动作种类。",
+      "originalEntry": {
+        "id": "wl-0172",
+        "lemma": "Frage",
+        "meaningsZh": ["问题"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Frage（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Frage",
+            "recordedAt": "2026-11-11T16:17:33.101Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第15页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Ich habe noch eine Frage zum Kurs.",
+            "zh": "关于课程我还有一个问题。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Fragen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Frage",
+        "url": "https://de.wiktionary.org/wiki/Frage",
+        "finalUrl": "https://de.wiktionary.org/wiki/Frage",
+        "observedAt": "2026-11-11T16:17:33.101Z",
+        "httpStatus": 200,
+        "sha256": "c349d0982230ec79895d73811e4be48172d2949d63e6a38c3788f7bfcfc7b285",
+        "revision": "10623700",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Frage",
+            "Nominativ Plural": "Fragen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Frage",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0173",
+      "lemma": "Antwort",
+      "reason": "原有antworten已支持回答场景，当前不同时增加对应名词。",
+      "originalEntry": {
+        "id": "wl-0173",
+        "lemma": "Antwort",
+        "meaningsZh": ["回答；答案"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Antwort（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Antwort",
+            "recordedAt": "2026-11-11T16:17:33.101Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第5、10页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Antwort ist richtig.",
+            "zh": "这个答案是对的。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Antworten"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Antwort",
+        "url": "https://de.wiktionary.org/wiki/Antwort",
+        "finalUrl": "https://de.wiktionary.org/wiki/Antwort",
+        "observedAt": "2026-11-11T16:17:33.101Z",
+        "httpStatus": 200,
+        "sha256": "0ebdd711396cd3b6f80b424534d83879db471b25d880f880cf4528d01ec00f38",
+        "revision": "10155818",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Antwort",
+            "Nominativ Plural": "Antworten"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Antwort",
+        "pages": [5, 10],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0175",
+      "lemma": "Euro",
+      "reason": "金额表达可在A1例句中接触，暂不把Euro/Euros的词汇复数作为训练重点。",
+      "originalEntry": {
+        "id": "wl-0175",
+        "lemma": "Euro",
+        "meaningsZh": ["欧元"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Euro（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Euro",
+            "recordedAt": "2026-11-11T16:17:34.419Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第8、11、13、14、18、20、21、25、27页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das Buch kostet fünf Euro.",
+            "zh": "这本书五欧元。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Euros"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "复数 Euros；在具体金额中通常用不变的计量形式，如 fünf Euro。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Euro",
+        "url": "https://de.wiktionary.org/wiki/Euro",
+        "finalUrl": "https://de.wiktionary.org/wiki/Euro",
+        "observedAt": "2026-11-11T16:17:34.419Z",
+        "httpStatus": 200,
+        "sha256": "b58361544bcab9deb38202dfee41331b7065cbf8199a8070e980c40ec4b69c29",
+        "revision": "10769557",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Euro",
+            "Nominativ Plural 1": "Euros",
+            "Nominativ Plural 2": "Euro"
+          },
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Euro",
+            "Nominativ Plural": "Euros"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Euro",
+        "pages": [8, 11, 13, 14, 18, 20, 21, 25, 27],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0176",
+      "lemma": "Preis",
+      "reason": "先用kosten及bezahlen支持价格交流，价格名词在后续扩展中再纳入。",
+      "originalEntry": {
+        "id": "wl-0176",
+        "lemma": "Preis",
+        "meaningsZh": ["价格"],
+        "cefr": "A1",
+        "themeId": "life",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Preis（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Preis",
+            "recordedAt": "2026-11-11T16:17:34.419Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第4、14、16、21页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Der Preis ist gut.",
+            "zh": "这个价格不错。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Preise"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Preis",
+        "url": "https://de.wiktionary.org/wiki/Preis",
+        "finalUrl": "https://de.wiktionary.org/wiki/Preis",
+        "observedAt": "2026-11-11T16:17:34.419Z",
+        "httpStatus": 200,
+        "sha256": "12524454ab0c28c4a53003d7aa2ae7fc72ef8ed030c93d216a9550255de6aa05",
+        "revision": "10809084",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Preis",
+            "Nominativ Plural": "Preise"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Preis",
+        "pages": [4, 14, 16, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0178",
+      "lemma": "Spiel",
+      "reason": "原有spielen及Sport、Film等已覆盖部分休闲内容，新增优先补充其他活动。",
+      "originalEntry": {
+        "id": "wl-0178",
+        "lemma": "Spiel",
+        "meaningsZh": ["游戏；比赛"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Spiel（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Spiel",
+            "recordedAt": "2026-11-11T16:17:35.997Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第11、16页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Das Spiel beginnt um drei.",
+            "zh": "比赛三点开始。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "das"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "neuter"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Spiele"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Spiel",
+        "url": "https://de.wiktionary.org/wiki/Spiel",
+        "finalUrl": "https://de.wiktionary.org/wiki/Spiel",
+        "observedAt": "2026-11-11T16:17:35.997Z",
+        "httpStatus": 200,
+        "sha256": "e497a2dd64839dad1d887b436b66ac3f2bc1ea2794089ef4098e74ee9632daec",
+        "revision": "10790944",
+        "templates": [
+          {
+            "Genus": "n",
+            "Nominativ Singular": "Spiel",
+            "Nominativ Plural": "Spiele"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Spiel",
+        "pages": [11, 16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0179",
+      "lemma": "Urlaub",
+      "reason": "本轮保留reisen动作表达，假期等专题名词暂缓扩展。",
+      "originalEntry": {
+        "id": "wl-0179",
+        "lemma": "Urlaub",
+        "meaningsZh": ["假期；休假"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Urlaub（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Urlaub",
+            "recordedAt": "2026-11-11T16:17:35.997Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第4、9、15、17、18、20、22、25、26页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Im Urlaub habe ich viel Zeit.",
+            "zh": "休假时我有很多时间。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Urlaube"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Urlaub",
+        "url": "https://de.wiktionary.org/wiki/Urlaub",
+        "finalUrl": "https://de.wiktionary.org/wiki/Urlaub",
+        "observedAt": "2026-11-11T16:17:35.997Z",
+        "httpStatus": 200,
+        "sha256": "fa098932651b961836dc1f2a80a25a877a68e5f0846e675b1f7626ce39dbc44d",
+        "revision": "10762336",
+        "templates": [
+          {
+            "Genus": "m",
+            "Nominativ Singular": "Urlaub",
+            "Nominativ Plural": "Urlaube"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Urlaub",
+        "pages": [4, 9, 15, 17, 18, 20, 22, 25, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    },
+    {
+      "id": "wl-0180",
+      "lemma": "Reise",
+      "reason": "与本轮新增reisen共享旅行场景，先选择能直接组织句子的动词。",
+      "originalEntry": {
+        "id": "wl-0180",
+        "lemma": "Reise",
+        "meaningsZh": ["旅行"],
+        "cefr": "A1",
+        "themeId": "hobbies",
+        "contentVersion": "0.1.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-11-11T16:21:02.534Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": [
+            "中文释义、原创例句与译文、用法说明等待本轮人工终审",
+            "新增内容使用范围与正式发布等待负责人批准"
+          ]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Wiktionary / Reise（本轮实际读取词性及词形）",
+            "url": "https://de.wiktionary.org/wiki/Reise",
+            "recordedAt": "2026-11-11T16:17:38.036Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅参考词性、词形事实，不转载词典释义或例句。页面内容按其许可提供；本项目未主张词典转载授权。"
+            }
+          },
+          {
+            "type": "dictionary-reference",
+            "title": "Goethe-Institut A1 Wortliste，第22页出现定位",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+            "recordedAt": "2026-11-11T16:20:02.322946Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "用于A1范围筛选；只保存词语及页码定位，不复制词表示例或整份PDF，不代表获得官方认证或转载授权。"
+            }
+          }
+        ],
+        "examples": [
+          {
+            "de": "Die Reise dauert drei Tage.",
+            "zh": "这趟旅行持续三天。"
+          }
+        ],
+        "partOfSpeech": "noun",
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Reisen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+          }
+        }
+      },
+      "dictionaryObservation": {
+        "lemma": "Reise",
+        "url": "https://de.wiktionary.org/wiki/Reise",
+        "finalUrl": "https://de.wiktionary.org/wiki/Reise",
+        "observedAt": "2026-11-11T16:17:38.036Z",
+        "httpStatus": 200,
+        "sha256": "2544723deaac46b46b1df249528536e33c62dac356e6252d4e0a0e6b0ba60d37",
+        "revision": "10762783",
+        "templates": [
+          {
+            "Genus": "f",
+            "Nominativ Singular": "Reise",
+            "Nominativ Plural": "Reisen"
+          }
+        ],
+        "adjective": false
+      },
+      "a1Location": {
+        "lemma": "Reise",
+        "pages": [22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    }
+  ],
+  "added": [
+    {
+      "id": "wl-0201",
+      "lemma": "fahren",
+      "themeId": "city"
+    },
+    {
+      "id": "wl-0202",
+      "lemma": "schlafen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0203",
+      "lemma": "nehmen",
+      "themeId": "food"
+    },
+    {
+      "id": "wl-0204",
+      "lemma": "geben",
+      "themeId": "family"
+    },
+    {
+      "id": "wl-0205",
+      "lemma": "finden",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0206",
+      "lemma": "suchen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0207",
+      "lemma": "bringen",
+      "themeId": "family"
+    },
+    {
+      "id": "wl-0208",
+      "lemma": "bleiben",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0209",
+      "lemma": "stehen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0210",
+      "lemma": "sitzen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0211",
+      "lemma": "liegen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0212",
+      "lemma": "warten",
+      "themeId": "city"
+    },
+    {
+      "id": "wl-0213",
+      "lemma": "helfen",
+      "themeId": "family"
+    },
+    {
+      "id": "wl-0214",
+      "lemma": "bezahlen",
+      "themeId": "food"
+    },
+    {
+      "id": "wl-0215",
+      "lemma": "kosten",
+      "themeId": "food"
+    },
+    {
+      "id": "wl-0216",
+      "lemma": "bestellen",
+      "themeId": "food"
+    },
+    {
+      "id": "wl-0217",
+      "lemma": "öffnen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0218",
+      "lemma": "schließen",
+      "themeId": "home"
+    },
+    {
+      "id": "wl-0219",
+      "lemma": "beginnen",
+      "themeId": "time"
+    },
+    {
+      "id": "wl-0220",
+      "lemma": "aufhören",
+      "themeId": "time"
+    },
+    {
+      "id": "wl-0221",
+      "lemma": "besuchen",
+      "themeId": "family"
+    },
+    {
+      "id": "wl-0222",
+      "lemma": "treffen",
+      "themeId": "family"
+    },
+    {
+      "id": "wl-0223",
+      "lemma": "leben",
+      "themeId": "greetings"
+    },
+    {
+      "id": "wl-0224",
+      "lemma": "reisen",
+      "themeId": "hobbies"
+    },
+    {
+      "id": "wl-0225",
+      "lemma": "tanzen",
+      "themeId": "hobbies"
+    },
+    {
+      "id": "wl-0226",
+      "lemma": "verstehen",
+      "themeId": "greetings"
+    },
+    {
+      "id": "wl-0227",
+      "lemma": "lachen",
+      "themeId": "hobbies"
+    },
+    {
+      "id": "wl-0228",
+      "lemma": "telefonieren",
+      "themeId": "greetings"
+    },
+    {
+      "id": "wl-0229",
+      "lemma": "duschen",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0230",
+      "lemma": "sagen",
+      "themeId": "greetings"
+    },
+    {
+      "id": "wl-0231",
+      "lemma": "aufstehen",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0232",
+      "lemma": "einkaufen",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0233",
+      "lemma": "anrufen",
+      "themeId": "greetings"
+    },
+    {
+      "id": "wl-0234",
+      "lemma": "mitkommen",
+      "themeId": "city"
+    },
+    {
+      "id": "wl-0235",
+      "lemma": "abholen",
+      "themeId": "city"
+    },
+    {
+      "id": "wl-0236",
+      "lemma": "wissen",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0237",
+      "lemma": "bekommen",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0238",
+      "lemma": "wollen",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0239",
+      "lemma": "können",
+      "themeId": "life"
+    },
+    {
+      "id": "wl-0240",
+      "lemma": "müssen",
+      "themeId": "life"
+    }
+  ]
+}

@@ -4,6 +4,53 @@ import { describe, expect, it } from 'vitest'
 import { findEntry } from '../../domain/lexicon/catalog'
 import { WordCard } from './WordCard'
 
+describe('均衡候选词库新增动词', () => {
+  it.each([
+    {
+      id: 'wl-0201',
+      lemma: 'fahren',
+      forms: ['fahre', 'fährst', 'fährt', 'fahren', 'fahrt', 'fahren'],
+    },
+    {
+      id: 'wl-0231',
+      lemma: 'aufstehen',
+      forms: [
+        'stehe auf',
+        'stehst auf',
+        'steht auf',
+        'stehen auf',
+        'steht auf',
+        'stehen auf',
+      ],
+    },
+    {
+      id: 'wl-0239',
+      lemma: 'können',
+      forms: ['kann', 'kannst', 'kann', 'können', 'könnt', 'können'],
+    },
+  ])(
+    '新增动词 $lemma / 显示实际六人称，不混入名词字段',
+    async ({ id, lemma, forms }) => {
+      const user = userEvent.setup()
+      render(<WordCard entry={findEntry(id)!} />)
+      expect(screen.getByRole('heading', { name: lemma })).toBeVisible()
+      await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
+      await user.click(screen.getByText('看看基础语法'))
+      expect(
+        [...document.querySelectorAll('.conjugation-grid dd')].map(
+          (node) => node.textContent,
+        ),
+      ).toEqual(forms)
+      expect(
+        screen.queryByText('复数', { exact: true }),
+      ).not.toBeInTheDocument()
+      expect(screen.getAllByText('draft · 待正式确认').length).toBeGreaterThan(
+        0,
+      )
+    },
+  )
+})
+
 describe('不同词性的分层词卡', () => {
   it.each(['preview', 'learning', 'learning-demo'] as const)(
     '%s词卡正反面均在德语词旁提供独立朗读入口',

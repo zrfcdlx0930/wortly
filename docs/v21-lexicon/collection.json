@@ -2,16 +2,43 @@
   "total": 200,
   "originalPublished": 80,
   "newDrafts": 120,
-  "nounsAdded": 100,
+  "nounsAdded": 60,
+  "verbsAdded": 40,
   "adjectivesAdded": 20,
   "themeCounts": {
-    "greetings": 18,
-    "food": 32,
-    "family": 21,
-    "home": 31,
-    "city": 34,
-    "time": 20,
+    "greetings": 22,
+    "food": 29,
+    "family": 25,
+    "home": 33,
+    "city": 30,
+    "time": 17,
     "life": 29,
     "hobbies": 15
+  },
+  "originalDistribution": {
+    "noun": 42,
+    "verb": 23,
+    "adjective": 6,
+    "preposition": 3,
+    "adverb": 6
+  },
+  "addedDistribution": {
+    "noun": 60,
+    "verb": 40,
+    "adjective": 20,
+    "preposition": 0,
+    "adverb": 0
+  },
+  "totalDistribution": {
+    "noun": 102,
+    "verb": 63,
+    "adjective": 26,
+    "preposition": 3,
+    "adverb": 6
+  },
+  "nounArticles": {
+    "der": 17,
+    "die": 24,
+    "das": 19
   }
 }

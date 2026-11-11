@@ -1,0 +1,6 @@
+
+> wortly@2.1.0 typecheck
+> tsc -b
+
+tests/v21-lexicon.test.ts(19,1): error TS2578: Unused '@ts-expect-error' directive.
+tests/v21-lexicon.test.ts(23,8): error TS7016: Could not find a declaration file for module '../scripts/verify-v21-sources.mjs'. '[PRIVATE_PATH]/scripts/verify-v21-sources.mjs' implicitly has an 'any' type.

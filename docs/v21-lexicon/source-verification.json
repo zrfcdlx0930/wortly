@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-11T16:21:02.534Z",
-  "method": "实际HTTP访问、HTML词形模板提取与候选值对照；AI辅助整理，不是人工语言批准。完整HTML/PDF仅本地保留。",
+  "generatedAt": "2026-11-11T21:41:12.622Z",
+  "method": "本轮实际访问40个动词正文、40个Flexion页面及Goethe官方PDF；80个保留候选沿用既有实际页面证据，保留旧访问时间。词典事实与AI文本核对不登记为人工批准。",
   "dictionary": [
     {
       "lemma": "Land",
@@ -103,40 +103,6 @@
           "Genus": "f",
           "Nominativ Singular": "Nummer",
           "Nominativ Plural": "Nummern"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Formular",
-      "url": "https://de.wiktionary.org/wiki/Formular",
-      "finalUrl": "https://de.wiktionary.org/wiki/Formular",
-      "observedAt": "2026-11-11T16:16:43.917Z",
-      "httpStatus": 200,
-      "sha256": "aed231ae48af3afb67acde7ad0e81b6c775bebe73500deb9d7d53801e7e49f2d",
-      "revision": "10587946",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Formular",
-          "Nominativ Plural": "Formulare"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Birne",
-      "url": "https://de.wiktionary.org/wiki/Birne",
-      "finalUrl": "https://de.wiktionary.org/wiki/Birne",
-      "observedAt": "2026-11-11T16:16:43.919Z",
-      "httpStatus": 200,
-      "sha256": "aa775c46b0d33fd3a34a535df8c0a70531d90a10e38475ce03c96e735b09e5e0",
-      "revision": "10673409",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Birne",
-          "Nominativ Plural": "Birnen"
         }
       ],
       "adjective": false
@@ -266,23 +232,6 @@
       "adjective": false
     },
     {
-      "lemma": "Kuchen",
-      "url": "https://de.wiktionary.org/wiki/Kuchen",
-      "finalUrl": "https://de.wiktionary.org/wiki/Kuchen",
-      "observedAt": "2026-11-11T16:16:48.895Z",
-      "httpStatus": 200,
-      "sha256": "c2de865f72a68e86b0cd5652c4fdb9e37c9872c0d9e26980dae9974555c23f75",
-      "revision": "10805936",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Kuchen",
-          "Nominativ Plural": "Kuchen"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Brötchen",
       "url": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
       "finalUrl": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
@@ -295,66 +244,6 @@
           "Genus": "n",
           "Nominativ Singular": "Brötchen",
           "Nominativ Plural": "Brötchen"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Butter",
-      "url": "https://de.wiktionary.org/wiki/Butter",
-      "finalUrl": "https://de.wiktionary.org/wiki/Butter",
-      "observedAt": "2026-11-11T16:16:48.894Z",
-      "httpStatus": 200,
-      "sha256": "79faf4d44790391e02423d2f818f8e6e968a74da6a474e430f61b9b8fcb4ed6c",
-      "revision": "10680651",
-      "templates": [
-        {
-          "Genus 1": "f",
-          "Genus 2": "m",
-          "Genus 3": "n",
-          "Nominativ Singular 1": "Butter",
-          "Nominativ Singular 2": "Butter",
-          "Nominativ Singular 3": "Butter",
-          "Nominativ Plural": "—"
-        },
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Butter",
-          "Nominativ Plural": "Butters"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Salz",
-      "url": "https://de.wiktionary.org/wiki/Salz",
-      "finalUrl": "https://de.wiktionary.org/wiki/Salz",
-      "observedAt": "2026-11-11T16:16:51.476Z",
-      "httpStatus": 200,
-      "sha256": "c9b17d910eccdb8e6b254e3ccb489db1d68feaec1942ac52a9c1550e0f4a369d",
-      "revision": "10808481",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Salz",
-          "Nominativ Plural": "Salze"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Öl",
-      "url": "https://de.wiktionary.org/wiki/%C3%96l",
-      "finalUrl": "https://de.wiktionary.org/wiki/%C3%96l",
-      "observedAt": "2026-11-11T16:16:51.475Z",
-      "httpStatus": 200,
-      "sha256": "1adcf2b513531aa1e992dd06c4f953305f5ae523ca429329d91e0a42975db5fa",
-      "revision": "10730206",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Öl",
-          "Nominativ Plural": "Öle"
         }
       ],
       "adjective": false
@@ -406,57 +295,6 @@
           "Genus": "n",
           "Nominativ Singular": "Gemüse",
           "Nominativ Plural": "Gemüse"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Salat",
-      "url": "https://de.wiktionary.org/wiki/Salat",
-      "finalUrl": "https://de.wiktionary.org/wiki/Salat",
-      "observedAt": "2026-11-11T16:16:53.470Z",
-      "httpStatus": 200,
-      "sha256": "f96f38d9d911f16fb614da88440426de188bb7af89320aed663f050d3e7cc769",
-      "revision": "10716111",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Salat",
-          "Nominativ Plural": "Salate"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Person",
-      "url": "https://de.wiktionary.org/wiki/Person",
-      "finalUrl": "https://de.wiktionary.org/wiki/Person",
-      "observedAt": "2026-11-11T16:16:54.839Z",
-      "httpStatus": 200,
-      "sha256": "492c9524861d24e1a04fb88fd59f282289e85630b1f6bdd4f0d2bcf24f156a54",
-      "revision": "10575827",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Person",
-          "Nominativ Plural": "Personen"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Bier",
-      "url": "https://de.wiktionary.org/wiki/Bier",
-      "finalUrl": "https://de.wiktionary.org/wiki/Bier",
-      "observedAt": "2026-11-11T16:16:54.839Z",
-      "httpStatus": 200,
-      "sha256": "bc9ccf949b2a3e62042cea9680295bb89c941b13493b7b011f8ddb2f9ab35f0d",
-      "revision": "10737184",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Bier",
-          "Nominativ Plural": "Biere"
         }
       ],
       "adjective": false
@@ -674,24 +512,6 @@
       "adjective": false
     },
     {
-      "lemma": "Balkon",
-      "url": "https://de.wiktionary.org/wiki/Balkon",
-      "finalUrl": "https://de.wiktionary.org/wiki/Balkon",
-      "observedAt": "2026-11-11T16:17:01.355Z",
-      "httpStatus": 200,
-      "sha256": "d4148aac6ac10d41e102d339132105dca248163940f43ae7f7ab50336599bb21",
-      "revision": "10680586",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Balkon",
-          "Nominativ Plural 1": "Balkons",
-          "Nominativ Plural 2": "Balkone"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Sofa",
       "url": "https://de.wiktionary.org/wiki/Sofa",
       "finalUrl": "https://de.wiktionary.org/wiki/Sofa",
@@ -704,23 +524,6 @@
           "Genus": "n",
           "Nominativ Singular": "Sofa",
           "Nominativ Plural": "Sofas"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Schrank",
-      "url": "https://de.wiktionary.org/wiki/Schrank",
-      "finalUrl": "https://de.wiktionary.org/wiki/Schrank",
-      "observedAt": "2026-11-11T16:17:02.725Z",
-      "httpStatus": 200,
-      "sha256": "eefbbe69cd020ded3edea23a6eb9c0259535f9646bed8b952b5ea5d3abf17708",
-      "revision": "10527849",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Schrank",
-          "Nominativ Plural": "Schränke"
         }
       ],
       "adjective": false
@@ -777,23 +580,6 @@
       "adjective": false
     },
     {
-      "lemma": "Bild",
-      "url": "https://de.wiktionary.org/wiki/Bild",
-      "finalUrl": "https://de.wiktionary.org/wiki/Bild",
-      "observedAt": "2026-11-11T16:17:04.093Z",
-      "httpStatus": 200,
-      "sha256": "b5c230f6243663cb3ef96129c597b0068148ce6b09a9fed789c5439c99fb161f",
-      "revision": "10821274",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Bild",
-          "Nominativ Plural": "Bilder"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Toilette",
       "url": "https://de.wiktionary.org/wiki/Toilette",
       "finalUrl": "https://de.wiktionary.org/wiki/Toilette",
@@ -806,23 +592,6 @@
           "Genus": "f",
           "Nominativ Singular": "Toilette",
           "Nominativ Plural": "Toiletten"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Herd",
-      "url": "https://de.wiktionary.org/wiki/Herd",
-      "finalUrl": "https://de.wiktionary.org/wiki/Herd",
-      "observedAt": "2026-11-11T16:17:06.055Z",
-      "httpStatus": 200,
-      "sha256": "2ee950323b89bc5286a6b00638ba2b3f3af40a00e02fac5019e8d473c56467fc",
-      "revision": "10812402",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Herd",
-          "Nominativ Plural": "Herde"
         }
       ],
       "adjective": false
@@ -862,40 +631,6 @@
       "adjective": false
     },
     {
-      "lemma": "Blume",
-      "url": "https://de.wiktionary.org/wiki/Blume",
-      "finalUrl": "https://de.wiktionary.org/wiki/Blume",
-      "observedAt": "2026-11-11T16:17:07.151Z",
-      "httpStatus": 200,
-      "sha256": "fb51e1793de54360f41a18cf47ffbe3232858cf2e18850aee004a7ec5241006e",
-      "revision": "10782585",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Blume",
-          "Nominativ Plural": "Blumen"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Treppe",
-      "url": "https://de.wiktionary.org/wiki/Treppe",
-      "finalUrl": "https://de.wiktionary.org/wiki/Treppe",
-      "observedAt": "2026-11-11T16:17:07.153Z",
-      "httpStatus": 200,
-      "sha256": "f9458f797ded6567ad7fc15a6fcfe998bf504f3b98f0c4f00bbcdccd01dd3dc4",
-      "revision": "10637720",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Treppe",
-          "Nominativ Plural": "Treppen"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Glas",
       "url": "https://de.wiktionary.org/wiki/Glas",
       "finalUrl": "https://de.wiktionary.org/wiki/Glas",
@@ -930,23 +665,6 @@
           "Genus": "f",
           "Nominativ Singular": "Flasche",
           "Nominativ Plural": "Flaschen"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Tasse",
-      "url": "https://de.wiktionary.org/wiki/Tasse",
-      "finalUrl": "https://de.wiktionary.org/wiki/Tasse",
-      "observedAt": "2026-11-11T16:17:08.491Z",
-      "httpStatus": 200,
-      "sha256": "6bfe9c1a7aed3fea87c85e566fd17904944e255978a2f90510769e4578c1a66c",
-      "revision": "10629827",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Tasse",
-          "Nominativ Plural": "Tassen"
         }
       ],
       "adjective": false
@@ -998,41 +716,6 @@
           "Genus": "n",
           "Nominativ Singular": "Hotel",
           "Nominativ Plural": "Hotels"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Bäckerei",
-      "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
-      "finalUrl": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
-      "observedAt": "2026-11-11T16:17:12.150Z",
-      "httpStatus": 200,
-      "sha256": "f287c8aa45926224701139442534bfb29ce6ea9a94ca47f3bf9cd2861f4ec6d6",
-      "revision": "10265770",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Bäckerei",
-          "Nominativ Plural": "Bäckereien"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Praxis",
-      "url": "https://de.wiktionary.org/wiki/Praxis",
-      "finalUrl": "https://de.wiktionary.org/wiki/Praxis",
-      "observedAt": "2026-11-11T16:17:12.150Z",
-      "httpStatus": 200,
-      "sha256": "468a0d7884f900eb21928e50ce453804e3e4420bafc66a483b166f577917d72e",
-      "revision": "10691213",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Praxis",
-          "Nominativ Plural 1": "Praxen",
-          "Nominativ Plural 2": "Praktiken"
         }
       ],
       "adjective": false
@@ -1160,57 +843,6 @@
       "adjective": false
     },
     {
-      "lemma": "Platz",
-      "url": "https://de.wiktionary.org/wiki/Platz",
-      "finalUrl": "https://de.wiktionary.org/wiki/Platz",
-      "observedAt": "2026-11-11T16:17:17.825Z",
-      "httpStatus": 200,
-      "sha256": "684d00a1b43d5cb7634184b587b42539ff86428c0b97761b8bfb8369023865a5",
-      "revision": "10812240",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Platz",
-          "Nominativ Plural": "Plätze"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Ticket",
-      "url": "https://de.wiktionary.org/wiki/Ticket",
-      "finalUrl": "https://de.wiktionary.org/wiki/Ticket",
-      "observedAt": "2026-11-11T16:17:17.825Z",
-      "httpStatus": 200,
-      "sha256": "ad41181cb367b000f0d11a904fec326fac7a8095a7a07b82b82825071611bd56",
-      "revision": "10685455",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Ticket",
-          "Nominativ Plural": "Tickets"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Ecke",
-      "url": "https://de.wiktionary.org/wiki/Ecke",
-      "finalUrl": "https://de.wiktionary.org/wiki/Ecke",
-      "observedAt": "2026-11-11T16:17:17.825Z",
-      "httpStatus": 200,
-      "sha256": "d393a67e8916a836b1efba328e14b6ce82f921b38e14360cee1a954b3854a417",
-      "revision": "10664157",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Ecke",
-          "Nominativ Plural": "Ecken"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Stadt",
       "url": "https://de.wiktionary.org/wiki/Stadt",
       "finalUrl": "https://de.wiktionary.org/wiki/Stadt",
@@ -1223,64 +855,6 @@
           "Genus": "f",
           "Nominativ Singular": "Stadt",
           "Nominativ Plural": "Städte"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Post",
-      "url": "https://de.wiktionary.org/wiki/Post",
-      "finalUrl": "https://de.wiktionary.org/wiki/Post",
-      "observedAt": "2026-11-11T16:17:20.078Z",
-      "httpStatus": 200,
-      "sha256": "b76defb08595f5f6dce570fa961e3767924da3366f656956818c5e4b2f2fa6b9",
-      "revision": "10727226",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Post",
-          "Nominativ Plural": "Posten"
-        },
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Post",
-          "Nominativ Plural": "Posts"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Geschäft",
-      "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
-      "finalUrl": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
-      "observedAt": "2026-11-11T16:17:20.078Z",
-      "httpStatus": 200,
-      "sha256": "1d5c4e61c18acc85078166e01edb25202757a1f2034c8748a579ca0b2ba0b3c2",
-      "revision": "10823918",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Geschäft",
-          "Nominativ Plural": "Geschäfte"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Park",
-      "url": "https://de.wiktionary.org/wiki/Park",
-      "finalUrl": "https://de.wiktionary.org/wiki/Park",
-      "observedAt": "2026-11-11T16:17:22.424Z",
-      "httpStatus": 200,
-      "sha256": "0fc7446edd3c610b7ed8e40846d11342dc3d85dfb81c6c44b272be5fa9ba1605",
-      "revision": "10801981",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Park",
-          "Nominativ Plural 1": "Parks",
-          "Nominativ Plural 2": "Parke",
-          "Nominativ Plural 3": "Pärke"
         }
       ],
       "adjective": false
@@ -1325,40 +899,6 @@
       "adjective": false
     },
     {
-      "lemma": "Sekunde",
-      "url": "https://de.wiktionary.org/wiki/Sekunde",
-      "finalUrl": "https://de.wiktionary.org/wiki/Sekunde",
-      "observedAt": "2026-11-11T16:17:24.964Z",
-      "httpStatus": 200,
-      "sha256": "a083c66544b8ee40dc9be61cda567806a27ec3d51f7dfd364432c73647a0de68",
-      "revision": "10761713",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Sekunde",
-          "Nominativ Plural": "Sekunden"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Wochenende",
-      "url": "https://de.wiktionary.org/wiki/Wochenende",
-      "finalUrl": "https://de.wiktionary.org/wiki/Wochenende",
-      "observedAt": "2026-11-11T16:17:24.965Z",
-      "httpStatus": 200,
-      "sha256": "4c95ee1ca7a0e6310862ffd7f4f1dfe850270541f591aced6349d61890fe61ff",
-      "revision": "10663312",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Wochenende",
-          "Nominativ Plural": "Wochenenden"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Minute",
       "url": "https://de.wiktionary.org/wiki/Minute",
       "finalUrl": "https://de.wiktionary.org/wiki/Minute",
@@ -1388,23 +928,6 @@
           "Genus": "f",
           "Nominativ Singular": "Nacht",
           "Nominativ Plural": "Nächte"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Montag",
-      "url": "https://de.wiktionary.org/wiki/Montag",
-      "finalUrl": "https://de.wiktionary.org/wiki/Montag",
-      "observedAt": "2026-11-11T16:17:25.916Z",
-      "httpStatus": 200,
-      "sha256": "52b4b5a7f71a7149b3905b42abae679407eb51083b8ecb374abdd7d71e1ff630",
-      "revision": "10818218",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Montag",
-          "Nominativ Plural": "Montage"
         }
       ],
       "adjective": false
@@ -1444,57 +967,6 @@
       "adjective": false
     },
     {
-      "lemma": "Datum",
-      "url": "https://de.wiktionary.org/wiki/Datum",
-      "finalUrl": "https://de.wiktionary.org/wiki/Datum",
-      "observedAt": "2026-11-11T16:17:27.799Z",
-      "httpStatus": 200,
-      "sha256": "3a9701a5e36593dd04698403301d44924fb1678b3241f770ac22731fc806fadc",
-      "revision": "10670569",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Datum",
-          "Nominativ Plural": "Daten"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Geburtstag",
-      "url": "https://de.wiktionary.org/wiki/Geburtstag",
-      "finalUrl": "https://de.wiktionary.org/wiki/Geburtstag",
-      "observedAt": "2026-11-11T16:17:27.799Z",
-      "httpStatus": 200,
-      "sha256": "73e93151eacfcb169f3ec2f2aa5d5b182c7a9afcd6014c36015ebc92a478b235",
-      "revision": "10680851",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Geburtstag",
-          "Nominativ Plural": "Geburtstage"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Büro",
-      "url": "https://de.wiktionary.org/wiki/B%C3%BCro",
-      "finalUrl": "https://de.wiktionary.org/wiki/B%C3%BCro",
-      "observedAt": "2026-11-11T16:17:29.840Z",
-      "httpStatus": 200,
-      "sha256": "7b7e21fe982a58f2fc570757fac78363970fda6346b7c13a2ea070dfdc4ca04f",
-      "revision": "10737454",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Büro",
-          "Nominativ Plural": "Büros"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Computer",
       "url": "https://de.wiktionary.org/wiki/Computer",
       "finalUrl": "https://de.wiktionary.org/wiki/Computer",
@@ -1529,23 +1001,6 @@
       "adjective": false
     },
     {
-      "lemma": "Brief",
-      "url": "https://de.wiktionary.org/wiki/Brief",
-      "finalUrl": "https://de.wiktionary.org/wiki/Brief",
-      "observedAt": "2026-11-11T16:17:31.440Z",
-      "httpStatus": 200,
-      "sha256": "65e7fb544af2c585bf163b08984e63ed7648dcb874afd913127df58459f73213",
-      "revision": "10822229",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Brief",
-          "Nominativ Plural": "Briefe"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Handy",
       "url": "https://de.wiktionary.org/wiki/Handy",
       "finalUrl": "https://de.wiktionary.org/wiki/Handy",
@@ -1563,114 +1018,6 @@
       "adjective": false
     },
     {
-      "lemma": "Zeitung",
-      "url": "https://de.wiktionary.org/wiki/Zeitung",
-      "finalUrl": "https://de.wiktionary.org/wiki/Zeitung",
-      "observedAt": "2026-11-11T16:17:31.440Z",
-      "httpStatus": 200,
-      "sha256": "9c41af443301d43f6e5c2ac312b2af1ef51cfc8a4dabd0995152339722e17b5b",
-      "revision": "10702429",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Zeitung",
-          "Nominativ Plural": "Zeitungen"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Frage",
-      "url": "https://de.wiktionary.org/wiki/Frage",
-      "finalUrl": "https://de.wiktionary.org/wiki/Frage",
-      "observedAt": "2026-11-11T16:17:33.101Z",
-      "httpStatus": 200,
-      "sha256": "c349d0982230ec79895d73811e4be48172d2949d63e6a38c3788f7bfcfc7b285",
-      "revision": "10623700",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Frage",
-          "Nominativ Plural": "Fragen"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Antwort",
-      "url": "https://de.wiktionary.org/wiki/Antwort",
-      "finalUrl": "https://de.wiktionary.org/wiki/Antwort",
-      "observedAt": "2026-11-11T16:17:33.101Z",
-      "httpStatus": 200,
-      "sha256": "0ebdd711396cd3b6f80b424534d83879db471b25d880f880cf4528d01ec00f38",
-      "revision": "10155818",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Antwort",
-          "Nominativ Plural": "Antworten"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Aufgabe",
-      "url": "https://de.wiktionary.org/wiki/Aufgabe",
-      "finalUrl": "https://de.wiktionary.org/wiki/Aufgabe",
-      "observedAt": "2026-11-11T16:17:33.100Z",
-      "httpStatus": 200,
-      "sha256": "bcada7d66219665592b6d40e75dd92bf5314a0dca82632e0514f369d412ae68c",
-      "revision": "10785311",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Aufgabe",
-          "Nominativ Plural": "Aufgaben"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Euro",
-      "url": "https://de.wiktionary.org/wiki/Euro",
-      "finalUrl": "https://de.wiktionary.org/wiki/Euro",
-      "observedAt": "2026-11-11T16:17:34.419Z",
-      "httpStatus": 200,
-      "sha256": "b58361544bcab9deb38202dfee41331b7065cbf8199a8070e980c40ec4b69c29",
-      "revision": "10769557",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Euro",
-          "Nominativ Plural 1": "Euros",
-          "Nominativ Plural 2": "Euro"
-        },
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Euro",
-          "Nominativ Plural": "Euros"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Preis",
-      "url": "https://de.wiktionary.org/wiki/Preis",
-      "finalUrl": "https://de.wiktionary.org/wiki/Preis",
-      "observedAt": "2026-11-11T16:17:34.419Z",
-      "httpStatus": 200,
-      "sha256": "12524454ab0c28c4a53003d7aa2ae7fc72ef8ed030c93d216a9550255de6aa05",
-      "revision": "10809084",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Preis",
-          "Nominativ Plural": "Preise"
-        }
-      ],
-      "adjective": false
-    },
-    {
       "lemma": "Geld",
       "url": "https://de.wiktionary.org/wiki/Geld",
       "finalUrl": "https://de.wiktionary.org/wiki/Geld",
@@ -1683,40 +1030,6 @@
           "Genus": "n",
           "Nominativ Singular": "Geld",
           "Nominativ Plural": "Gelder"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Urlaub",
-      "url": "https://de.wiktionary.org/wiki/Urlaub",
-      "finalUrl": "https://de.wiktionary.org/wiki/Urlaub",
-      "observedAt": "2026-11-11T16:17:35.997Z",
-      "httpStatus": 200,
-      "sha256": "fa098932651b961836dc1f2a80a25a877a68e5f0846e675b1f7626ce39dbc44d",
-      "revision": "10762336",
-      "templates": [
-        {
-          "Genus": "m",
-          "Nominativ Singular": "Urlaub",
-          "Nominativ Plural": "Urlaube"
-        }
-      ],
-      "adjective": false
-    },
-    {
-      "lemma": "Spiel",
-      "url": "https://de.wiktionary.org/wiki/Spiel",
-      "finalUrl": "https://de.wiktionary.org/wiki/Spiel",
-      "observedAt": "2026-11-11T16:17:35.997Z",
-      "httpStatus": 200,
-      "sha256": "e497a2dd64839dad1d887b436b66ac3f2bc1ea2794089ef4098e74ee9632daec",
-      "revision": "10790944",
-      "templates": [
-        {
-          "Genus": "n",
-          "Nominativ Singular": "Spiel",
-          "Nominativ Plural": "Spiele"
         }
       ],
       "adjective": false
@@ -1755,23 +1068,6 @@
       "revision": "10784600",
       "templates": [],
       "adjective": true
-    },
-    {
-      "lemma": "Reise",
-      "url": "https://de.wiktionary.org/wiki/Reise",
-      "finalUrl": "https://de.wiktionary.org/wiki/Reise",
-      "observedAt": "2026-11-11T16:17:38.036Z",
-      "httpStatus": 200,
-      "sha256": "2544723deaac46b46b1df249528536e33c62dac356e6252d4e0a0e6b0ba60d37",
-      "revision": "10762783",
-      "templates": [
-        {
-          "Genus": "f",
-          "Nominativ Singular": "Reise",
-          "Nominativ Plural": "Reisen"
-        }
-      ],
-      "adjective": false
     },
     {
       "lemma": "groß",
@@ -1981,12 +1277,3782 @@
       "revision": null,
       "templates": [],
       "adjective": true
+    },
+    {
+      "lemma": "fahren",
+      "url": "https://de.wiktionary.org/wiki/fahren",
+      "finalUrl": "https://de.wiktionary.org/wiki/fahren",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:07.655Z",
+      "sha256": "80442a03c437bd495de2668781b270b4b640ba0f3f6fade12dd4525b69814bde",
+      "revision": "10731105",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "fahre",
+          "Präsens_du": "fährst",
+          "Präsens_er, sie, es": "fährt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Afahren",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Afahren",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:09.006Z",
+        "sha256": "ed2edf6d0bb922b5d62699d34af7a8fbe5951ae8417683fad7b37f39bb5ab1cb",
+        "revision": "7358119",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich fahre",
+            "ich fahre",
+            "ich werde gefahren",
+            "ich werde gefahren",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du fährst",
+            "du fahrest",
+            "du wirst gefahren",
+            "du werdest gefahren",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es fährt",
+            "er/sie/es fahre",
+            "er/sie/es wird gefahren",
+            "er/sie/es werde gefahren",
+            "—",
+            "—"
+          ],
+          [
+            "1. Person Plural",
+            "wir fahren",
+            "wir fahren",
+            "wir werden gefahren",
+            "wir werden gefahren",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr fahrt",
+            "ihr fahret",
+            "ihr werdet gefahren",
+            "ihr werdet gefahren",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie fahren",
+            "sie fahren",
+            "sie werden gefahren",
+            "sie werden gefahren",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "fahre",
+          "du": "fährst",
+          "erSieEs": "fährt",
+          "wir": "fahren",
+          "ihr": "fahrt",
+          "sieSie": "fahren"
+        }
+      }
+    },
+    {
+      "lemma": "schlafen",
+      "url": "https://de.wiktionary.org/wiki/schlafen",
+      "finalUrl": "https://de.wiktionary.org/wiki/schlafen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:07.689Z",
+      "sha256": "f400f896da17fef619d86a5d9078bea313a535e4aba98e3fe82d95cbc2968f18",
+      "revision": "10714695",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "schlafe",
+          "Präsens_du": "schläfst",
+          "Präsens_er, sie, es": "schläft"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aschlafen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aschlafen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:09.220Z",
+        "sha256": "72a481a3e593449b23afa1bd5f2333e07ac63378e4b4a439faf922ef0492ea5e",
+        "revision": "10735102",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich schlafe",
+            "ich schlafe",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du schläfst",
+            "du schlafest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es schläft",
+            "er/sie/es schlafe",
+            "es wird geschlafen",
+            "es werde geschlafen",
+            "—",
+            "—"
+          ],
+          [
+            "1. Person Plural",
+            "wir schlafen",
+            "wir schlafen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr schlaft",
+            "ihr schlafet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie schlafen",
+            "sie schlafen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "schlafe",
+          "du": "schläfst",
+          "erSieEs": "schläft",
+          "wir": "schlafen",
+          "ihr": "schlaft",
+          "sieSie": "schlafen"
+        }
+      }
+    },
+    {
+      "lemma": "nehmen",
+      "url": "https://de.wiktionary.org/wiki/nehmen",
+      "finalUrl": "https://de.wiktionary.org/wiki/nehmen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:07.691Z",
+      "sha256": "c344f8e5bbfb00ffc67e2c6e22fe66d7598069596848229e5207368b81f81d6c",
+      "revision": "10623967",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "nehme",
+          "Präsens_du": "nimmst",
+          "Präsens_er, sie, es": "nimmt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Anehmen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Anehmen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:08.820Z",
+        "sha256": "ccf45c238787b8db38d35e46c52e288574547b2497c88279ad0f6bee9354c7a0",
+        "revision": "4661172",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich nehme",
+            "ich nehme",
+            "ich werde genommen",
+            "ich werde genommen",
+            "ich bin genommen",
+            "ich sei genommen"
+          ],
+          [
+            "2. Person Singular",
+            "du nimmst",
+            "du nehmest",
+            "du wirst genommen",
+            "du werdest genommen",
+            "du bist genommen",
+            "du seiest genommen,du seist genommen"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es nimmt",
+            "er/sie/es nehme",
+            "er/sie/es wird genommen",
+            "er/sie/es werde genommen",
+            "er/sie/es ist genommen",
+            "er/sie/es sei genommen"
+          ],
+          [
+            "1. Person Plural",
+            "wir nehmen",
+            "wir nehmen",
+            "wir werden genommen",
+            "wir werden genommen",
+            "wir sind genommen",
+            "wir seien genommen"
+          ],
+          [
+            "2. Person Plural",
+            "ihr nehmt",
+            "ihr nehmet",
+            "ihr werdet genommen",
+            "ihr werdet genommen",
+            "ihr seid genommen",
+            "ihr seiet genommen"
+          ],
+          [
+            "3. Person Plural",
+            "sie nehmen",
+            "sie nehmen",
+            "sie werden genommen",
+            "sie werden genommen",
+            "sie sind genommen",
+            "sie seien genommen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "nehme",
+          "du": "nimmst",
+          "erSieEs": "nimmt",
+          "wir": "nehmen",
+          "ihr": "nehmt",
+          "sieSie": "nehmen"
+        }
+      }
+    },
+    {
+      "lemma": "suchen",
+      "url": "https://de.wiktionary.org/wiki/suchen",
+      "finalUrl": "https://de.wiktionary.org/wiki/suchen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:10.085Z",
+      "sha256": "cd2f6854f1f8b202a59f20f747271c91b7cf72a3c0a857ac86ab239555278f91",
+      "revision": "10775393",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "suche",
+          "Präsens_du": "suchst",
+          "Präsens_er, sie, es": "sucht"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Asuchen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Asuchen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:10.654Z",
+        "sha256": "5df729ce192351134c5a199611c59b649724cf27667acfaae3ac660d1623fe97",
+        "revision": "8083401",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich suche",
+            "ich suche",
+            "ich werde gesucht",
+            "ich werde gesucht",
+            "ich bin gesucht",
+            "ich sei gesucht"
+          ],
+          [
+            "2. Person Singular",
+            "du suchst",
+            "du suchest",
+            "du wirst gesucht",
+            "du werdest gesucht",
+            "du bist gesucht",
+            "du seiest gesucht,du seist gesucht"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es sucht",
+            "er/sie/es suche",
+            "er/sie/es wird gesucht",
+            "er/sie/es werde gesucht",
+            "er/sie/es ist gesucht",
+            "er/sie/es sei gesucht"
+          ],
+          [
+            "1. Person Plural",
+            "wir suchen",
+            "wir suchen",
+            "wir werden gesucht",
+            "wir werden gesucht",
+            "wir sind gesucht",
+            "wir seien gesucht"
+          ],
+          [
+            "2. Person Plural",
+            "ihr sucht",
+            "ihr suchet",
+            "ihr werdet gesucht",
+            "ihr werdet gesucht",
+            "ihr seid gesucht",
+            "ihr seiet gesucht"
+          ],
+          [
+            "3. Person Plural",
+            "sie suchen",
+            "sie suchen",
+            "sie werden gesucht",
+            "sie werden gesucht",
+            "sie sind gesucht",
+            "sie seien gesucht"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "suche",
+          "du": "suchst",
+          "erSieEs": "sucht",
+          "wir": "suchen",
+          "ihr": "sucht",
+          "sieSie": "suchen"
+        }
+      }
+    },
+    {
+      "lemma": "finden",
+      "url": "https://de.wiktionary.org/wiki/finden",
+      "finalUrl": "https://de.wiktionary.org/wiki/finden",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:10.085Z",
+      "sha256": "d885bbbd23e08387321f2e458badbd3621b124ea68ae176431f1e4da278faa9b",
+      "revision": "10635989",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "finde",
+          "Präsens_du": "findest",
+          "Präsens_er, sie, es": "findet"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Afinden",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Afinden",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:10.769Z",
+        "sha256": "a4f66f1b50bba70d0a88510aff0bf5065cf14547246e8b2e1a1fba483b870fcf",
+        "revision": "4286199",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich finde",
+            "ich finde",
+            "ich werde gefunden",
+            "ich werde gefunden",
+            "ich bin gefunden",
+            "ich sei gefunden"
+          ],
+          [
+            "2. Person Singular",
+            "du findest",
+            "du findest",
+            "du wirst gefunden",
+            "du werdest gefunden",
+            "du bist gefunden",
+            "du seiest gefunden,du seist gefunden"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es findet",
+            "er/sie/es finde",
+            "er/sie/es wird gefunden",
+            "er/sie/es werde gefunden",
+            "er/sie/es ist gefunden",
+            "er/sie/es sei gefunden"
+          ],
+          [
+            "1. Person Plural",
+            "wir finden",
+            "wir finden",
+            "wir werden gefunden",
+            "wir werden gefunden",
+            "wir sind gefunden",
+            "wir seien gefunden"
+          ],
+          [
+            "2. Person Plural",
+            "ihr findet",
+            "ihr findet",
+            "ihr werdet gefunden",
+            "ihr werdet gefunden",
+            "ihr seid gefunden",
+            "ihr seiet gefunden"
+          ],
+          [
+            "3. Person Plural",
+            "sie finden",
+            "sie finden",
+            "sie werden gefunden",
+            "sie werden gefunden",
+            "sie sind gefunden",
+            "sie seien gefunden"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "finde",
+          "du": "findest",
+          "erSieEs": "findet",
+          "wir": "finden",
+          "ihr": "findet",
+          "sieSie": "finden"
+        }
+      }
+    },
+    {
+      "lemma": "geben",
+      "url": "https://de.wiktionary.org/wiki/geben",
+      "finalUrl": "https://de.wiktionary.org/wiki/geben",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:10.085Z",
+      "sha256": "c97a3b74ef8e0f8af5e1f560c370f5f0f75c1e049e7256b50cc9ffa591dff2c2",
+      "revision": "10760044",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "gebe",
+          "Präsens_du": "gibst",
+          "Präsens_er, sie, es": "gibt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Ageben",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Ageben",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:11.396Z",
+        "sha256": "bbdae3ecb3e422b5c4acae7595e638680a5659f1c102f365cb6329192ecb5a47",
+        "revision": "4716520",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich gebe",
+            "ich gebe",
+            "ich werde gegeben",
+            "ich werde gegeben",
+            "ich bin gegeben",
+            "ich sei gegeben"
+          ],
+          [
+            "2. Person Singular",
+            "du gibst",
+            "du gebest",
+            "du wirst gegeben",
+            "du werdest gegeben",
+            "du bist gegeben",
+            "du seiest gegeben,du seist gegeben"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es gibt",
+            "er/sie/es gebe",
+            "er/sie/es wird gegeben",
+            "er/sie/es werde gegeben",
+            "er/sie/es ist gegeben",
+            "er/sie/es sei gegeben"
+          ],
+          [
+            "1. Person Plural",
+            "wir geben",
+            "wir geben",
+            "wir werden gegeben",
+            "wir werden gegeben",
+            "wir sind gegeben",
+            "wir seien gegeben"
+          ],
+          [
+            "2. Person Plural",
+            "ihr gebt",
+            "ihr gebet",
+            "ihr werdet gegeben",
+            "ihr werdet gegeben",
+            "ihr seid gegeben",
+            "ihr seiet gegeben"
+          ],
+          [
+            "3. Person Plural",
+            "sie geben",
+            "sie geben",
+            "sie werden gegeben",
+            "sie werden gegeben",
+            "sie sind gegeben",
+            "sie seien gegeben"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "gebe",
+          "du": "gibst",
+          "erSieEs": "gibt",
+          "wir": "geben",
+          "ihr": "gebt",
+          "sieSie": "geben"
+        }
+      }
+    },
+    {
+      "lemma": "stehen",
+      "url": "https://de.wiktionary.org/wiki/stehen",
+      "finalUrl": "https://de.wiktionary.org/wiki/stehen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:12.510Z",
+      "sha256": "a82fcd6efc25aca944d86f1934dd788ad82d3b752ec2202dd73fb2c36aa396fe",
+      "revision": "10791128",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "stehe",
+          "Präsens_du": "stehst",
+          "Präsens_er, sie, es": "steht"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Astehen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Astehen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:13.047Z",
+        "sha256": "7f6ef29157c5cb82ca1cf934be40375fb420bc00c5c9667f4cc6acb1a9748601",
+        "revision": "4307553",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich stehe", "ich stehe", "—", "—", "—", "—"],
+          ["2. Person Singular", "du stehst", "du stehest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es steht",
+            "er/sie/es stehe",
+            "er/sie/es wird gestanden",
+            "er/sie/es werde gestanden",
+            "er/sie/es ist gestanden",
+            "er/sie/es sei gestanden"
+          ],
+          ["1. Person Plural", "wir stehen", "wir stehen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr steht", "ihr stehet", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie stehen",
+            "sie stehen",
+            "sie werden gestanden",
+            "sie werden gestanden",
+            "sie sind gestanden",
+            "sie seien gestanden"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "stehe",
+          "du": "stehst",
+          "erSieEs": "steht",
+          "wir": "stehen",
+          "ihr": "steht",
+          "sieSie": "stehen"
+        }
+      }
+    },
+    {
+      "lemma": "bringen",
+      "url": "https://de.wiktionary.org/wiki/bringen",
+      "finalUrl": "https://de.wiktionary.org/wiki/bringen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:12.509Z",
+      "sha256": "6e289943b388addab3bd1b35bbf8efbfff79d41198a732c6dcb6918c3ab61c45",
+      "revision": "10610413",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "bringe",
+          "Präsens_du": "bringst",
+          "Präsens_er, sie, es": "bringt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Abringen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Abringen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:13.168Z",
+        "sha256": "fcda87e50c8382133cbb5bb0358208366a83e66b296634ef18af66364b29f8ce",
+        "revision": "4732787",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich bringe",
+            "ich bringe",
+            "ich werde gebracht",
+            "ich werde gebracht",
+            "ich bin gebracht",
+            "ich sei gebracht"
+          ],
+          [
+            "2. Person Singular",
+            "du bringst",
+            "du bringest",
+            "du wirst gebracht",
+            "du werdest gebracht",
+            "du bist gebracht",
+            "du seiest gebracht,du seist gebracht"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es bringt",
+            "er/sie/es bringe",
+            "er/sie/es wird gebracht",
+            "er/sie/es werde gebracht",
+            "er/sie/es ist gebracht",
+            "er/sie/es sei gebracht"
+          ],
+          [
+            "1. Person Plural",
+            "wir bringen",
+            "wir bringen",
+            "wir werden gebracht",
+            "wir werden gebracht",
+            "wir sind gebracht",
+            "wir seien gebracht"
+          ],
+          [
+            "2. Person Plural",
+            "ihr bringt",
+            "ihr bringet",
+            "ihr werdet gebracht",
+            "ihr werdet gebracht",
+            "ihr seid gebracht",
+            "ihr seiet gebracht"
+          ],
+          [
+            "3. Person Plural",
+            "sie bringen",
+            "sie bringen",
+            "sie werden gebracht",
+            "sie werden gebracht",
+            "sie sind gebracht",
+            "sie seien gebracht"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "bringe",
+          "du": "bringst",
+          "erSieEs": "bringt",
+          "wir": "bringen",
+          "ihr": "bringt",
+          "sieSie": "bringen"
+        }
+      }
+    },
+    {
+      "lemma": "bleiben",
+      "url": "https://de.wiktionary.org/wiki/bleiben",
+      "finalUrl": "https://de.wiktionary.org/wiki/bleiben",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:12.510Z",
+      "sha256": "55e4542c84a9d82da02b2dc3f42e52594ff037df1b6d65640868ab25e1f3eaf9",
+      "revision": "10700746",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "bleibe",
+          "Präsens_du": "bleibst",
+          "Präsens_er, sie, es": "bleibt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Ableiben",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Ableiben",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:15.178Z",
+        "sha256": "0571684aff7c2c77a2d3564546f3d59439fe8aa53c0b44a46474328ec239c922",
+        "revision": "10239903",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich bleibe",
+            "ich bleibe",
+            "—",
+            "—",
+            "ich bin geblieben",
+            "ich sei geblieben"
+          ],
+          [
+            "2. Person Singular",
+            "du bleibst",
+            "du bleibest",
+            "—",
+            "—",
+            "du bist geblieben",
+            "du seiest geblieben,du seist geblieben"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es bleibt",
+            "er/sie/es bleibe",
+            "es wird geblieben",
+            "es werde geblieben",
+            "er/sie/es ist geblieben",
+            "er/sie/es sei geblieben"
+          ],
+          [
+            "1. Person Plural",
+            "wir bleiben",
+            "wir bleiben",
+            "—",
+            "—",
+            "wir sind geblieben",
+            "wir seien geblieben"
+          ],
+          [
+            "2. Person Plural",
+            "ihr bleibt",
+            "ihr bleibet",
+            "—",
+            "—",
+            "ihr seid geblieben",
+            "ihr seiet geblieben"
+          ],
+          [
+            "3. Person Plural",
+            "sie bleiben",
+            "sie bleiben",
+            "—",
+            "—",
+            "sie sind geblieben",
+            "sie seien geblieben"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "bleibe",
+          "du": "bleibst",
+          "erSieEs": "bleibt",
+          "wir": "bleiben",
+          "ihr": "bleibt",
+          "sieSie": "bleiben"
+        }
+      }
+    },
+    {
+      "lemma": "liegen",
+      "url": "https://de.wiktionary.org/wiki/liegen",
+      "finalUrl": "https://de.wiktionary.org/wiki/liegen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:15.979Z",
+      "sha256": "215227b9e2f73e299c25f3f5e22881a37bdc1fca3d6e6a39253cc82e497159d8",
+      "revision": "10554883",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "liege",
+          "Präsens_du": "liegst",
+          "Präsens_er, sie, es": "liegt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aliegen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aliegen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:16.381Z",
+        "sha256": "9efc065a1cce865bee7c93d1a16916d3b85e027ae946a89c1ca1144b1da0ae5f",
+        "revision": "9924938",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich liege",
+            "ich liege",
+            "—",
+            "—",
+            "ich bin gelegen",
+            "ich sei gelegen"
+          ],
+          [
+            "2. Person Singular",
+            "du liegst",
+            "du liegest",
+            "—",
+            "—",
+            "du bist gelegen",
+            "du seiest gelegen,du seist gelegen"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es liegt",
+            "er/sie/es liege",
+            "—",
+            "—",
+            "er/sie/es ist gelegen",
+            "er/sie/es sei gelegen"
+          ],
+          [
+            "1. Person Plural",
+            "wir liegen",
+            "wir liegen",
+            "—",
+            "—",
+            "wir sind gelegen",
+            "wir seien gelegen"
+          ],
+          [
+            "2. Person Plural",
+            "ihr liegt",
+            "ihr lieget",
+            "—",
+            "—",
+            "ihr seid gelegen",
+            "ihr seiet gelegen"
+          ],
+          [
+            "3. Person Plural",
+            "sie liegen",
+            "sie liegen",
+            "—",
+            "—",
+            "sie sind gelegen",
+            "sie seien gelegen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "liege",
+          "du": "liegst",
+          "erSieEs": "liegt",
+          "wir": "liegen",
+          "ihr": "liegt",
+          "sieSie": "liegen"
+        }
+      }
+    },
+    {
+      "lemma": "warten",
+      "url": "https://de.wiktionary.org/wiki/warten",
+      "finalUrl": "https://de.wiktionary.org/wiki/warten",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:15.979Z",
+      "sha256": "969034b52f7b6844f44e89a96c466398a456e4b97b579856a0fffbadc8634348",
+      "revision": "10279543",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "warte",
+          "Präsens_du": "wartest",
+          "Präsens_er, sie, es": "wartet"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Awarten",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Awarten",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:16.554Z",
+        "sha256": "56dbf6c7262ecb7edc77ed17d52b94781549696f1b7fbd7c1294f7f8000f9aab",
+        "revision": "7935971",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich warte", "ich warte", "—", "—", "—", "—"],
+          [
+            "2. Person Singular",
+            "du wartest",
+            "du wartest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es wartet",
+            "er/sie/es warte",
+            "er/sie/es wird gewartet",
+            "er/sie/es werde gewartet",
+            "er/sie/es ist gewartet",
+            "er/sie/es sei gewartet"
+          ],
+          ["1. Person Plural", "wir warten", "wir warten", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr wartet", "ihr wartet", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie warten",
+            "sie warten",
+            "sie werden gewartet",
+            "sie werden gewartet",
+            "sie sind gewartet",
+            "sie seien gewartet"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "warte",
+          "du": "wartest",
+          "erSieEs": "wartet",
+          "wir": "warten",
+          "ihr": "wartet",
+          "sieSie": "warten"
+        }
+      }
+    },
+    {
+      "lemma": "sitzen",
+      "url": "https://de.wiktionary.org/wiki/sitzen",
+      "finalUrl": "https://de.wiktionary.org/wiki/sitzen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:15.979Z",
+      "sha256": "5db6a21d7c8dcc02793851c41fdc4c141f4439535f0493a0effaffb874589625",
+      "revision": "10774338",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "sitze",
+          "Präsens_du": "sitzt",
+          "Präsens_er, sie, es": "sitzt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Asitzen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Asitzen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:16.730Z",
+        "sha256": "89ddff613ca2e797e5f4d9e9fb37fcf3a8bcd394d8cae8949ea3bfc2b0296546",
+        "revision": "6905074",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich sitze", "ich sitze", "—", "—", "—", "—"],
+          ["2. Person Singular", "du sitzt", "du sitzest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es sitzt",
+            "er/sie/es sitze",
+            "es wird gesessen",
+            "es werde gesessen",
+            "—",
+            "—"
+          ],
+          ["1. Person Plural", "wir sitzen", "wir sitzen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr sitzt", "ihr sitzet", "—", "—", "—", "—"],
+          ["3. Person Plural", "sie sitzen", "sie sitzen", "—", "—", "—", "—"],
+          [""]
+        ],
+        "present": {
+          "ich": "sitze",
+          "du": "sitzt",
+          "erSieEs": "sitzt",
+          "wir": "sitzen",
+          "ihr": "sitzt",
+          "sieSie": "sitzen"
+        }
+      }
+    },
+    {
+      "lemma": "helfen",
+      "url": "https://de.wiktionary.org/wiki/helfen",
+      "finalUrl": "https://de.wiktionary.org/wiki/helfen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:17.430Z",
+      "sha256": "41babb446da832716acf44d577a83e2c227e26ff8a2df3a9d361b5574ddbd122",
+      "revision": "10630148",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "helfe",
+          "Präsens_du": "hilfst",
+          "Präsens_er, sie, es": "hilft"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Ahelfen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Ahelfen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:17.757Z",
+        "sha256": "9774d65638b8895d44d0ea32772aff0cf2986a1212919f69874fd8ff5cbb1529",
+        "revision": "4109623",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich helfe", "ich helfe", "—", "—", "—", "—"],
+          ["2. Person Singular", "du hilfst", "du helfest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es hilft",
+            "er/sie/es helfe",
+            "es wird geholfen",
+            "es werde geholfen",
+            "es ist geholfen",
+            "es sei geholfen"
+          ],
+          ["1. Person Plural", "wir helfen", "wir helfen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr helft", "ihr helfet", "—", "—", "—", "—"],
+          ["3. Person Plural", "sie helfen", "sie helfen", "—", "—", "—", "—"],
+          [""]
+        ],
+        "present": {
+          "ich": "helfe",
+          "du": "hilfst",
+          "erSieEs": "hilft",
+          "wir": "helfen",
+          "ihr": "helft",
+          "sieSie": "helfen"
+        }
+      }
+    },
+    {
+      "lemma": "bezahlen",
+      "url": "https://de.wiktionary.org/wiki/bezahlen",
+      "finalUrl": "https://de.wiktionary.org/wiki/bezahlen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:17.430Z",
+      "sha256": "14bd1b856ebce7800bf0f3bd8567b0e1e93eea238c12376ca4c23bd2d10b2a52",
+      "revision": "10810255",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "bezahle",
+          "Präsens_du": "bezahlst",
+          "Präsens_er, sie, es": "bezahlt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Abezahlen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Abezahlen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:17.979Z",
+        "sha256": "5024761d46749aae9d1e15b64fae768e1f4be9d508f113ecbdcfc31eb8e44133",
+        "revision": "7244410",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich bezahle",
+            "ich bezahle",
+            "ich werde bezahlt",
+            "ich werde bezahlt",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du bezahlst",
+            "du bezahlest",
+            "du wirst bezahlt",
+            "du werdest bezahlt",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es bezahlt",
+            "er/sie/es bezahle",
+            "er/sie/es wird bezahlt",
+            "er/sie/es werde bezahlt",
+            "er/sie/es ist bezahlt",
+            "er/sie/es sei bezahlt"
+          ],
+          [
+            "1. Person Plural",
+            "wir bezahlen",
+            "wir bezahlen",
+            "wir werden bezahlt",
+            "wir werden bezahlt",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr bezahlt",
+            "ihr bezahlet",
+            "ihr werdet bezahlt",
+            "ihr werdet bezahlt",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie bezahlen",
+            "sie bezahlen",
+            "sie werden bezahlt",
+            "sie werden bezahlt",
+            "sie sind bezahlt",
+            "sie seien bezahlt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "bezahle",
+          "du": "bezahlst",
+          "erSieEs": "bezahlt",
+          "wir": "bezahlen",
+          "ihr": "bezahlt",
+          "sieSie": "bezahlen"
+        }
+      }
+    },
+    {
+      "lemma": "kosten",
+      "url": "https://de.wiktionary.org/wiki/kosten",
+      "finalUrl": "https://de.wiktionary.org/wiki/kosten",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:17.430Z",
+      "sha256": "f4af5165584d1e507dc82cce2483642003200ec23ffd15ac87e2a5be67b67a06",
+      "revision": "10740344",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "koste",
+          "Präsens_du": "kostest",
+          "Präsens_er, sie, es": "kostet"
+        },
+        {
+          "Präsens_ich": "koste",
+          "Präsens_du": "kostest",
+          "Präsens_er, sie, es": "kostet"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Akosten",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Akosten",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:18.492Z",
+        "sha256": "716d1a057756a79af912899e2fab69c691231c430a8a61d6a8304dd679e31255",
+        "revision": "7557469",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich koste", "ich koste", "—", "—", "—", "—"],
+          [
+            "2. Person Singular",
+            "du kostest",
+            "du kostest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es kostet",
+            "er/sie/es koste",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          ["1. Person Plural", "wir kosten", "wir kosten", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr kostet", "ihr kostet", "—", "—", "—", "—"],
+          ["3. Person Plural", "sie kosten", "sie kosten", "—", "—", "—", "—"],
+          [""]
+        ],
+        "present": {
+          "ich": "koste",
+          "du": "kostest",
+          "erSieEs": "kostet",
+          "wir": "kosten",
+          "ihr": "kostet",
+          "sieSie": "kosten"
+        }
+      }
+    },
+    {
+      "lemma": "bestellen",
+      "url": "https://de.wiktionary.org/wiki/bestellen",
+      "finalUrl": "https://de.wiktionary.org/wiki/bestellen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:19.655Z",
+      "sha256": "c25d64ac2eb3d2fb44fd822565b8ad23b042da58962d025b71a9faf19daf333a",
+      "revision": "10806570",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "bestelle",
+          "Präsens_du": "bestellst",
+          "Präsens_er, sie, es": "bestellt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Abestellen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Abestellen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:19.967Z",
+        "sha256": "d5b6f6dcfc726b751977b5fbd4a9680c8945dd2d07ad8a77f566f19899d94888",
+        "revision": "7235442",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich bestelle",
+            "ich bestelle",
+            "ich werde bestellt",
+            "ich werde bestellt",
+            "ich bin bestellt",
+            "ich sei bestellt"
+          ],
+          [
+            "2. Person Singular",
+            "du bestellst",
+            "du bestellest",
+            "du wirst bestellt",
+            "du werdest bestellt",
+            "du bist bestellt",
+            "du seiest bestellt,du seist bestellt"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es bestellt",
+            "er/sie/es bestelle",
+            "er/sie/es wird bestellt",
+            "er/sie/es werde bestellt",
+            "er/sie/es ist bestellt",
+            "er/sie/es sei bestellt"
+          ],
+          [
+            "1. Person Plural",
+            "wir bestellen",
+            "wir bestellen",
+            "wir werden bestellt",
+            "wir werden bestellt",
+            "wir sind bestellt",
+            "wir seien bestellt"
+          ],
+          [
+            "2. Person Plural",
+            "ihr bestellt",
+            "ihr bestellet",
+            "ihr werdet bestellt",
+            "ihr werdet bestellt",
+            "ihr seid bestellt",
+            "ihr seiet bestellt"
+          ],
+          [
+            "3. Person Plural",
+            "sie bestellen",
+            "sie bestellen",
+            "sie werden bestellt",
+            "sie werden bestellt",
+            "sie sind bestellt",
+            "sie seien bestellt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "bestelle",
+          "du": "bestellst",
+          "erSieEs": "bestellt",
+          "wir": "bestellen",
+          "ihr": "bestellt",
+          "sieSie": "bestellen"
+        }
+      }
+    },
+    {
+      "lemma": "schließen",
+      "url": "https://de.wiktionary.org/wiki/schlie%C3%9Fen",
+      "finalUrl": "https://de.wiktionary.org/wiki/schlie%C3%9Fen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:19.655Z",
+      "sha256": "08d721c9661017b28455c8669874d2c54a79a8475fdc4ed0e951cc0e99eb4655",
+      "revision": "10325943",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "schließe",
+          "Präsens_du": "schließt",
+          "Präsens_er, sie, es": "schließt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aschlie%C3%9Fen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aschlie%C3%9Fen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:20.286Z",
+        "sha256": "72cb60d680fe4b26a4de039b5086a2db256da511945da67c950f3c58a9115b64",
+        "revision": "4111792",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich schließe",
+            "ich schließe",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du schließt",
+            "du schließest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es schließt",
+            "er/sie/es schließe",
+            "er/sie/es wird geschlossen",
+            "er/sie/es werde geschlossen",
+            "er/sie/es ist geschlossen",
+            "er/sie/es sei geschlossen"
+          ],
+          [
+            "1. Person Plural",
+            "wir schließen",
+            "wir schließen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr schließt",
+            "ihr schließet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie schließen",
+            "sie schließen",
+            "sie werden geschlossen",
+            "sie werden geschlossen",
+            "sie sind geschlossen",
+            "sie seien geschlossen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "schließe",
+          "du": "schließt",
+          "erSieEs": "schließt",
+          "wir": "schließen",
+          "ihr": "schließt",
+          "sieSie": "schließen"
+        }
+      }
+    },
+    {
+      "lemma": "öffnen",
+      "url": "https://de.wiktionary.org/wiki/%C3%B6ffnen",
+      "finalUrl": "https://de.wiktionary.org/wiki/%C3%B6ffnen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:19.655Z",
+      "sha256": "c7dd7054fc1a78ab112b3a42004f2d4492be540f8426549366d9179c901f420b",
+      "revision": "10441977",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "öffne",
+          "Präsens_du": "öffnest",
+          "Präsens_er, sie, es": "öffnet"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3A%C3%B6ffnen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3A%C3%B6ffnen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:20.381Z",
+        "sha256": "4a0b851a4bf8f0fbafb9f9d299235893b1f8586ebbcf9a8d2a850ebce7ec68b7",
+        "revision": "7321401",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich öffne", "ich öffne", "—", "—", "—", "—"],
+          [
+            "2. Person Singular",
+            "du öffnest",
+            "du öffnest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es öffnet",
+            "er/sie/es öffne",
+            "er/sie/es wird geöffnet",
+            "er/sie/es werde geöffnet",
+            "er/sie/es ist geöffnet",
+            "er/sie/es sei geöffnet"
+          ],
+          ["1. Person Plural", "wir öffnen", "wir öffnen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr öffnet", "ihr öffnet", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie öffnen",
+            "sie öffnen",
+            "sie werden geöffnet",
+            "sie werden geöffnet",
+            "sie sind geöffnet",
+            "sie seien geöffnet"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "öffne",
+          "du": "öffnest",
+          "erSieEs": "öffnet",
+          "wir": "öffnen",
+          "ihr": "öffnet",
+          "sieSie": "öffnen"
+        }
+      }
+    },
+    {
+      "lemma": "beginnen",
+      "url": "https://de.wiktionary.org/wiki/beginnen",
+      "finalUrl": "https://de.wiktionary.org/wiki/beginnen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:21.348Z",
+      "sha256": "f5e4ebd957bf3c730408e4b297de91032ed07b446661ad917b5197b16f59672b",
+      "revision": "10719074",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "beginne",
+          "Präsens_du": "beginnst",
+          "Präsens_er, sie, es": "beginnt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Abeginnen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Abeginnen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:21.720Z",
+        "sha256": "c63946d6bdd0cc4b2fd9a46329953df924875dee9b42f5498202fc9bda8ca4e4",
+        "revision": "6280284",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich beginne",
+            "ich beginne",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du beginnst",
+            "du beginnest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es beginnt",
+            "er/sie/es beginne",
+            "er/sie/es wird begonnen",
+            "er/sie/es werde begonnen",
+            "er/sie/es ist begonnen",
+            "er/sie/es sei begonnen"
+          ],
+          [
+            "1. Person Plural",
+            "wir beginnen",
+            "wir beginnen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr beginnt",
+            "ihr beginnet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie beginnen",
+            "sie beginnen",
+            "sie werden begonnen",
+            "sie werden begonnen",
+            "sie sind begonnen",
+            "sie seien begonnen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "beginne",
+          "du": "beginnst",
+          "erSieEs": "beginnt",
+          "wir": "beginnen",
+          "ihr": "beginnt",
+          "sieSie": "beginnen"
+        }
+      }
+    },
+    {
+      "lemma": "besuchen",
+      "url": "https://de.wiktionary.org/wiki/besuchen",
+      "finalUrl": "https://de.wiktionary.org/wiki/besuchen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:21.349Z",
+      "sha256": "3615e092503d8a2a6d9d70e322dbbf67f4fc4e93fb1f431999b64f8d660bc453",
+      "revision": "10745340",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "besuche",
+          "Präsens_du": "besuchst",
+          "Präsens_er, sie, es": "besucht"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Abesuchen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Abesuchen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:22.218Z",
+        "sha256": "d1c2812e83264639aaf29ea29a66d5fbaf36bc9eaf34c6f4984853f2486572d5",
+        "revision": "5115750",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich besuche",
+            "ich besuche",
+            "ich werde besucht",
+            "ich werde besucht",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du besuchst,veraltet: du besuchest",
+            "du besuchest",
+            "du wirst besucht",
+            "du werdest besucht",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es besucht,veraltet: er/sie/es besuchet",
+            "er/sie/es besuche",
+            "er/sie/es wird besucht",
+            "er/sie/es werde besucht",
+            "—",
+            "—"
+          ],
+          [
+            "1. Person Plural",
+            "wir besuchen",
+            "wir besuchen",
+            "wir werden besucht",
+            "wir werden besucht",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr besucht,veraltet: ihr besuchet",
+            "ihr besuchet",
+            "ihr werdet besucht",
+            "ihr werdet besucht",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie besuchen",
+            "sie besuchen",
+            "sie werden besucht",
+            "sie werden besucht",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "besuche",
+          "du": "besuchst",
+          "erSieEs": "besucht",
+          "wir": "besuchen",
+          "ihr": "besucht",
+          "sieSie": "besuchen"
+        }
+      }
+    },
+    {
+      "lemma": "aufhören",
+      "url": "https://de.wiktionary.org/wiki/aufh%C3%B6ren",
+      "finalUrl": "https://de.wiktionary.org/wiki/aufh%C3%B6ren",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:21.348Z",
+      "sha256": "37653c2cd9c26a69aca147babcf6c48ce93fb71b04575ddc2a691956f8df136a",
+      "revision": "10582298",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "höre auf",
+          "Präsens_du": "hörst auf",
+          "Präsens_er, sie, es": "hört auf"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aaufh%C3%B6ren",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aaufh%C3%B6ren",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:22.568Z",
+        "sha256": "0b4afe4f9698f981e6508e73238c559a4bf268ae258405713308409faf5ce752",
+        "revision": "7042630",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          ["Hauptsatzkonjugation", "Nebensatzkonjugation"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich höre auf",
+            "ich höre auf",
+            "ich aufhöre",
+            "ich aufhöre",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du hörst auf",
+            "du hörest auf",
+            "du aufhörst",
+            "du aufhörest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es hört auf,veraltet: er/sie/es höret auf",
+            "er/sie/es höre auf",
+            "er/sie/es aufhört",
+            "er/sie/es aufhöre",
+            "es wird aufgehört",
+            "es werde aufgehört",
+            "—",
+            "—"
+          ],
+          [
+            "1. Person Plural",
+            "wir hören auf",
+            "wir hören auf",
+            "wir aufhören",
+            "wir aufhören",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr hört auf,veraltet: ihr höret auf",
+            "ihr höret auf",
+            "ihr aufhört,veraltet: ihr aufhöret",
+            "ihr aufhöret",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie hören auf",
+            "sie hören auf",
+            "sie aufhören",
+            "sie aufhören",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "höre auf",
+          "du": "hörst auf",
+          "erSieEs": "hört auf",
+          "wir": "hören auf",
+          "ihr": "hört auf",
+          "sieSie": "hören auf"
+        }
+      }
+    },
+    {
+      "lemma": "leben",
+      "url": "https://de.wiktionary.org/wiki/leben",
+      "finalUrl": "https://de.wiktionary.org/wiki/leben",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:23.227Z",
+      "sha256": "79d1f6f9a6a62bc3ac560817d24318716af487a310803fd05f1c5ef8df03ab08",
+      "revision": "10649237",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "lebe",
+          "Präsens_du": "lebst",
+          "Präsens_er, sie, es": "lebt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aleben",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aleben",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:23.938Z",
+        "sha256": "aab22c671c571a9c215cbf0f58cdf0b6e65ec0f7fdb323f579d31c9ecd74a560",
+        "revision": "7562925",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich lebe", "ich lebe", "—", "—", "—", "—"],
+          ["2. Person Singular", "du lebst", "du lebest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es lebt",
+            "er/sie/es lebe",
+            "er/sie/es wird gelebt",
+            "er/sie/es werde gelebt",
+            "er/sie/es ist gelebt",
+            "er/sie/es sei gelebt"
+          ],
+          ["1. Person Plural", "wir leben", "wir leben", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr lebt", "ihr lebet", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie leben",
+            "sie leben",
+            "sie werden gelebt",
+            "sie werden gelebt",
+            "sie sind gelebt",
+            "sie seien gelebt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "lebe",
+          "du": "lebst",
+          "erSieEs": "lebt",
+          "wir": "leben",
+          "ihr": "lebt",
+          "sieSie": "leben"
+        }
+      }
+    },
+    {
+      "lemma": "treffen",
+      "url": "https://de.wiktionary.org/wiki/treffen",
+      "finalUrl": "https://de.wiktionary.org/wiki/treffen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:23.225Z",
+      "sha256": "0747b544ccba8198ab335750d7564f9ef216aa46376ac053e10adb033a292a48",
+      "revision": "10770068",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "treffe",
+          "Präsens_du": "triffst",
+          "Präsens_er, sie, es": "trifft"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Atreffen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Atreffen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:24.300Z",
+        "sha256": "f9e28283313f3325044f24ded4e82d3d8f889ce6248dccc0395417106ea5ff6b",
+        "revision": "4112404",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich treffe",
+            "ich treffe",
+            "ich werde getroffen",
+            "ich werde getroffen",
+            "ich bin getroffen",
+            "ich sei getroffen"
+          ],
+          [
+            "2. Person Singular",
+            "du triffst",
+            "du treffest",
+            "du wirst getroffen",
+            "du werdest getroffen",
+            "du bist getroffen",
+            "du seiest getroffen,du seist getroffen"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es trifft",
+            "er/sie/es treffe",
+            "er/sie/es wird getroffen",
+            "er/sie/es werde getroffen",
+            "er/sie/es ist getroffen",
+            "er/sie/es sei getroffen"
+          ],
+          [
+            "1. Person Plural",
+            "wir treffen",
+            "wir treffen",
+            "wir werden getroffen",
+            "wir werden getroffen",
+            "wir sind getroffen",
+            "wir seien getroffen"
+          ],
+          [
+            "2. Person Plural",
+            "ihr trefft",
+            "ihr treffet",
+            "ihr werdet getroffen",
+            "ihr werdet getroffen",
+            "ihr seid getroffen",
+            "ihr seiet getroffen"
+          ],
+          [
+            "3. Person Plural",
+            "sie treffen",
+            "sie treffen",
+            "sie werden getroffen",
+            "sie werden getroffen",
+            "sie sind getroffen",
+            "sie seien getroffen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "treffe",
+          "du": "triffst",
+          "erSieEs": "trifft",
+          "wir": "treffen",
+          "ihr": "trefft",
+          "sieSie": "treffen"
+        }
+      }
+    },
+    {
+      "lemma": "reisen",
+      "url": "https://de.wiktionary.org/wiki/reisen",
+      "finalUrl": "https://de.wiktionary.org/wiki/reisen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:23.227Z",
+      "sha256": "6ec4d3a7d358514f09626c64ae9bc09ebf2d0c4f6456a3b9b3077484ca7f1835",
+      "revision": "9980210",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "reise",
+          "Präsens_du": "reist",
+          "Präsens_er, sie, es": "reist"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Areisen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Areisen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:24.115Z",
+        "sha256": "cf64e80926db3b451be6ddcd2e4f64a67f93db5de8827927fb940707b71582c7",
+        "revision": "7289253",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich reise", "ich reise", "—", "—", "—", "—"],
+          ["2. Person Singular", "du reist", "du reisest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es reist,veraltet: er/sie/es reiset",
+            "er/sie/es reise",
+            "es wird gereist",
+            "es werde gereist",
+            "—",
+            "—"
+          ],
+          ["1. Person Plural", "wir reisen", "wir reisen", "—", "—", "—", "—"],
+          [
+            "2. Person Plural",
+            "ihr reist,veraltet: ihr reiset",
+            "ihr reiset",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          ["3. Person Plural", "sie reisen", "sie reisen", "—", "—", "—", "—"],
+          [""]
+        ],
+        "present": {
+          "ich": "reise",
+          "du": "reist",
+          "erSieEs": "reist",
+          "wir": "reisen",
+          "ihr": "reist",
+          "sieSie": "reisen"
+        }
+      }
+    },
+    {
+      "lemma": "verstehen",
+      "url": "https://de.wiktionary.org/wiki/verstehen",
+      "finalUrl": "https://de.wiktionary.org/wiki/verstehen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:24.983Z",
+      "sha256": "cdb70c60da93bcad766504b27efd264c8920b0dbf39e990701678b9803f99b05",
+      "revision": "10685060",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "verstehe",
+          "Präsens_du": "verstehst",
+          "Präsens_er, sie, es": "versteht"
+        },
+        {
+          "Präsens_ich": "verstehe",
+          "Präsens_du": "verstehst",
+          "Präsens_er, sie, es": "versteht"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Averstehen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Averstehen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:25.918Z",
+        "sha256": "b2c4c5e835fd6aa64a42a4bd7e68a26b1905cdce10605006886fa53d5dde66a1",
+        "revision": "4112908",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich verstehe",
+            "ich verstehe",
+            "ich werde verstanden",
+            "ich werde verstanden",
+            "ich bin verstanden",
+            "ich sei verstanden"
+          ],
+          [
+            "2. Person Singular",
+            "du verstehst",
+            "du verstehest",
+            "du wirst verstanden",
+            "du werdest verstanden",
+            "du bist verstanden",
+            "du seiest verstanden,du seist verstanden"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es versteht",
+            "er/sie/es verstehe",
+            "er/sie/es wird verstanden",
+            "er/sie/es werde verstanden",
+            "er/sie/es ist verstanden",
+            "er/sie/es sei verstanden"
+          ],
+          [
+            "1. Person Plural",
+            "wir verstehen",
+            "wir verstehen",
+            "wir werden verstanden",
+            "wir werden verstanden",
+            "wir sind verstanden",
+            "wir seien verstanden"
+          ],
+          [
+            "2. Person Plural",
+            "ihr versteht",
+            "ihr verstehet",
+            "ihr werdet verstanden",
+            "ihr werdet verstanden",
+            "ihr seid verstanden",
+            "ihr seiet verstanden"
+          ],
+          [
+            "3. Person Plural",
+            "sie verstehen",
+            "sie verstehen",
+            "sie werden verstanden",
+            "sie werden verstanden",
+            "sie sind verstanden",
+            "sie seien verstanden"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "verstehe",
+          "du": "verstehst",
+          "erSieEs": "versteht",
+          "wir": "verstehen",
+          "ihr": "versteht",
+          "sieSie": "verstehen"
+        }
+      }
+    },
+    {
+      "lemma": "tanzen",
+      "url": "https://de.wiktionary.org/wiki/tanzen",
+      "finalUrl": "https://de.wiktionary.org/wiki/tanzen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:24.982Z",
+      "sha256": "d2851063c3705c4480456000ec6e2ae6f59fbf89886d4d049b1178c9dc84bd01",
+      "revision": "10605732",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "tanze",
+          "Präsens_du": "tanzt",
+          "Präsens_er, sie, es": "tanzt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Atanzen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Atanzen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:26.147Z",
+        "sha256": "dc6afb1318b6a44e44cef19681d4f9f789c5a5447cc8f9803905202d93c8b713",
+        "revision": "8063683",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich tanze", "ich tanze", "—", "—", "—", "—"],
+          ["2. Person Singular", "du tanzt", "du tanzest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es tanzt,veraltet: er/sie/es tanzet",
+            "er/sie/es tanze",
+            "er/sie/es wird getanzt",
+            "er/sie/es werde getanzt",
+            "er/sie/es ist getanzt",
+            "er/sie/es sei getanzt"
+          ],
+          ["1. Person Plural", "wir tanzen", "wir tanzen", "—", "—", "—", "—"],
+          [
+            "2. Person Plural",
+            "ihr tanzt,veraltet: ihr tanzet",
+            "ihr tanzet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie tanzen",
+            "sie tanzen",
+            "sie werden getanzt",
+            "sie werden getanzt",
+            "sie sind getanzt",
+            "sie seien getanzt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "tanze",
+          "du": "tanzt",
+          "erSieEs": "tanzt",
+          "wir": "tanzen",
+          "ihr": "tanzt",
+          "sieSie": "tanzen"
+        }
+      }
+    },
+    {
+      "lemma": "lachen",
+      "url": "https://de.wiktionary.org/wiki/lachen",
+      "finalUrl": "https://de.wiktionary.org/wiki/lachen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:24.983Z",
+      "sha256": "da88ab105f6b307694fbbd20a93e855cfe5eb57b259a8e5f0e1c9e1e2c2e2c45",
+      "revision": "10237068",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "lache",
+          "Präsens_du": "lachst",
+          "Präsens_er, sie, es": "lacht"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Alachen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Alachen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:26.021Z",
+        "sha256": "e97e21976c198ce128a134fdbc215916953079bb5dcedb041a8fe39893cfd39e",
+        "revision": "7562049",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich lache", "ich lache", "—", "—", "—", "—"],
+          ["2. Person Singular", "du lachst", "du lachest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es lacht",
+            "er/sie/es lache",
+            "es wird gelacht",
+            "es werde gelacht",
+            "—",
+            "—"
+          ],
+          ["1. Person Plural", "wir lachen", "wir lachen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr lacht", "ihr lachet", "—", "—", "—", "—"],
+          ["3. Person Plural", "sie lachen", "sie lachen", "—", "—", "—", "—"],
+          [""]
+        ],
+        "present": {
+          "ich": "lache",
+          "du": "lachst",
+          "erSieEs": "lacht",
+          "wir": "lachen",
+          "ihr": "lacht",
+          "sieSie": "lachen"
+        }
+      }
+    },
+    {
+      "lemma": "telefonieren",
+      "url": "https://de.wiktionary.org/wiki/telefonieren",
+      "finalUrl": "https://de.wiktionary.org/wiki/telefonieren",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:27.467Z",
+      "sha256": "dfe4da9f4f0d9dfcddb0da83dd9b729d7491247d7dd205f7bf37f15d61776e39",
+      "revision": "10780218",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "telefoniere",
+          "Präsens_du": "telefonierst",
+          "Präsens_er, sie, es": "telefoniert"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Atelefonieren",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Atelefonieren",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:28.528Z",
+        "sha256": "9855ab8fb6703dc740ae25910e6fff9c9cd4759d8b4e38f2ba245af8aa32143a",
+        "revision": "8115444",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich telefoniere",
+            "ich telefoniere",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du telefonierst",
+            "du telefonierest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es telefoniert",
+            "er/sie/es telefoniere",
+            "es wird telefoniert",
+            "es werde telefoniert",
+            "—",
+            "—"
+          ],
+          [
+            "1. Person Plural",
+            "wir telefonieren",
+            "wir telefonieren",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr telefoniert",
+            "ihr telefonieret",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie telefonieren",
+            "sie telefonieren",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "telefoniere",
+          "du": "telefonierst",
+          "erSieEs": "telefoniert",
+          "wir": "telefonieren",
+          "ihr": "telefoniert",
+          "sieSie": "telefonieren"
+        }
+      }
+    },
+    {
+      "lemma": "sagen",
+      "url": "https://de.wiktionary.org/wiki/sagen",
+      "finalUrl": "https://de.wiktionary.org/wiki/sagen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:27.468Z",
+      "sha256": "3ade7bb4e5d6688fb99451455b2b6b29e174ed0b47c3441d31cabd5a7310b3ba",
+      "revision": "10214415",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "sage",
+          "Präsens_du": "sagst",
+          "Präsens_er, sie, es": "sagt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Asagen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Asagen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:28.128Z",
+        "sha256": "1f1d840afde8300e7146ba6305cda442858e891d6489a147c87b2944788bac74",
+        "revision": "7450727",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich sage", "ich sage", "—", "—", "—", "—"],
+          ["2. Person Singular", "du sagst", "du sagest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es sagt",
+            "er/sie/es sage",
+            "er/sie/es wird gesagt",
+            "er/sie/es werde gesagt",
+            "er/sie/es ist gesagt",
+            "er/sie/es sei gesagt"
+          ],
+          ["1. Person Plural", "wir sagen", "wir sagen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr sagt", "ihr saget", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie sagen",
+            "sie sagen",
+            "sie werden gesagt",
+            "sie werden gesagt",
+            "sie sind gesagt",
+            "sie seien gesagt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "sage",
+          "du": "sagst",
+          "erSieEs": "sagt",
+          "wir": "sagen",
+          "ihr": "sagt",
+          "sieSie": "sagen"
+        }
+      }
+    },
+    {
+      "lemma": "duschen",
+      "url": "https://de.wiktionary.org/wiki/duschen",
+      "finalUrl": "https://de.wiktionary.org/wiki/duschen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:27.468Z",
+      "sha256": "ce62b99035619bf95f3884d1e4ac157297ec7a52928785044de2b25330a47084",
+      "revision": "10785724",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "dusche",
+          "Präsens_du": "duschst",
+          "Präsens_du*": "duscht",
+          "Präsens_er, sie, es": "duscht"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aduschen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aduschen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:28.806Z",
+        "sha256": "faa5ed4d7ed92ebc88ab57554c5cb881234ba2e0223767da69f3f7e19496db5d",
+        "revision": "10338170",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich dusche",
+            "ich dusche",
+            "ich werde geduscht",
+            "ich werde geduscht",
+            "ich bin geduscht",
+            "ich sei geduscht"
+          ],
+          [
+            "2. Person Singular",
+            "du duschst,du duscht",
+            "du duschest",
+            "du wirst geduscht",
+            "du werdest geduscht",
+            "du bist geduscht",
+            "du seiest geduscht,du seist geduscht"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es duscht",
+            "er/sie/es dusche",
+            "er/sie/es wird geduscht",
+            "er/sie/es werde geduscht",
+            "er/sie/es ist geduscht",
+            "er/sie/es sei geduscht"
+          ],
+          [
+            "1. Person Plural",
+            "wir duschen",
+            "wir duschen",
+            "wir werden geduscht",
+            "wir werden geduscht",
+            "wir sind geduscht",
+            "wir seien geduscht"
+          ],
+          [
+            "2. Person Plural",
+            "ihr duscht",
+            "ihr duschet",
+            "ihr werdet geduscht",
+            "ihr werdet geduscht",
+            "ihr seid geduscht",
+            "ihr seiet geduscht"
+          ],
+          [
+            "3. Person Plural",
+            "sie duschen",
+            "sie duschen",
+            "sie werden geduscht",
+            "sie werden geduscht",
+            "sie sind geduscht",
+            "sie seien geduscht"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "dusche",
+          "du": "duschst",
+          "erSieEs": "duscht",
+          "wir": "duschen",
+          "ihr": "duscht",
+          "sieSie": "duschen"
+        }
+      }
+    },
+    {
+      "lemma": "aufstehen",
+      "url": "https://de.wiktionary.org/wiki/aufstehen",
+      "finalUrl": "https://de.wiktionary.org/wiki/aufstehen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:29.672Z",
+      "sha256": "a8ff1228f12c7851c545bde81b3ecfa6c2eb23b556260534d2b8c7909ae8868b",
+      "revision": "10801989",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "stehe auf",
+          "Präsens_du": "stehst auf",
+          "Präsens_er, sie, es": "steht auf"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aaufstehen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aaufstehen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:30.138Z",
+        "sha256": "60934d228dfb8a7cbd0c8a6b3ef403329d6e5f7f0730f5191aaa658cfdafdd7d",
+        "revision": "7358223",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          ["", "Hauptsatzkonjugation", "Nebensatzkonjugation", "", ""],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich stehe auf",
+            "ich stehe auf",
+            "ich aufstehe",
+            "ich aufstehe",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du stehst auf",
+            "du stehest auf",
+            "du aufstehst",
+            "du aufstehest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es steht auf",
+            "er/sie/es stehe auf",
+            "er/sie/es aufsteht",
+            "er/sie/es aufstehe",
+            "es wird aufgestanden",
+            "es werde aufgestanden",
+            "es ist aufgestanden",
+            "es sei aufgestanden"
+          ],
+          [
+            "1. Person Plural",
+            "wir stehen auf",
+            "wir stehen auf",
+            "wir aufstehen",
+            "wir aufstehen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr steht auf",
+            "ihr stehet auf",
+            "ihr aufsteht",
+            "ihr aufstehet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie stehen auf",
+            "sie stehen auf",
+            "sie aufstehen",
+            "sie aufstehen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "stehe auf",
+          "du": "stehst auf",
+          "erSieEs": "steht auf",
+          "wir": "stehen auf",
+          "ihr": "steht auf",
+          "sieSie": "stehen auf"
+        }
+      }
+    },
+    {
+      "lemma": "einkaufen",
+      "url": "https://de.wiktionary.org/wiki/einkaufen",
+      "finalUrl": "https://de.wiktionary.org/wiki/einkaufen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:29.673Z",
+      "sha256": "ffb6d347ca9ce85e52693b67ab095a817768dcddae711212ff455b2470e1f7c8",
+      "revision": "10554426",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "kaufe ein",
+          "Präsens_du": "kaufst ein",
+          "Präsens_er, sie, es": "kauft ein"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aeinkaufen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aeinkaufen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:30.347Z",
+        "sha256": "62a2ff5556b77d99806fa05e8d7239ac486437b8996a36cb7ab748f1c0c509c5",
+        "revision": "10279638",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          ["Hauptsatzkonjugation", "Nebensatzkonjugation"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich kaufe ein",
+            "ich kaufe ein",
+            "ich einkaufe",
+            "ich einkaufe",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du kaufst ein",
+            "du kaufest ein",
+            "du einkaufst",
+            "du einkaufest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es kauft ein",
+            "er/sie/es kaufe ein",
+            "er/sie/es einkauft",
+            "er/sie/es einkaufe",
+            "er/sie/es wird eingekauft",
+            "er/sie/es werde eingekauft",
+            "er/sie/es ist eingekauft",
+            "er/sie/es sei eingekauft"
+          ],
+          [
+            "1. Person Plural",
+            "wir kaufen ein",
+            "wir kaufen ein",
+            "wir einkaufen",
+            "wir einkaufen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr kauft ein",
+            "ihr kaufet ein",
+            "ihr einkauft",
+            "ihr einkaufet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie kaufen ein",
+            "sie kaufen ein",
+            "sie einkaufen",
+            "sie einkaufen",
+            "sie werden eingekauft",
+            "sie werden eingekauft",
+            "sie sind eingekauft",
+            "sie seien eingekauft"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "kaufe ein",
+          "du": "kaufst ein",
+          "erSieEs": "kauft ein",
+          "wir": "kaufen ein",
+          "ihr": "kauft ein",
+          "sieSie": "kaufen ein"
+        }
+      }
+    },
+    {
+      "lemma": "anrufen",
+      "url": "https://de.wiktionary.org/wiki/anrufen",
+      "finalUrl": "https://de.wiktionary.org/wiki/anrufen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:29.673Z",
+      "sha256": "695518a3c5a55f80d2460a412dc8c78e8b8a099e6010aca7793a55efb7c46303",
+      "revision": "10204290",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "rufe an",
+          "Präsens_du": "rufst an",
+          "Präsens_er, sie, es": "ruft an"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aanrufen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aanrufen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:30.829Z",
+        "sha256": "a886333f077e250a95ca65f8b25284a148629e41a1316b00f12bd7bff3ef5236",
+        "revision": "4106930",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          ["", "Hauptsatzkonjugation", "Nebensatzkonjugation", "", ""],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich rufe an",
+            "ich rufe an",
+            "ich anrufe",
+            "ich anrufe",
+            "ich werde angerufen",
+            "ich werde angerufen",
+            "ich bin angerufen",
+            "ich sei angerufen"
+          ],
+          [
+            "2. Person Singular",
+            "du rufst an",
+            "du rufest an",
+            "du anrufst",
+            "du anrufest",
+            "du wirst angerufen",
+            "du werdest angerufen",
+            "du bist angerufen",
+            "du seiest angerufen,du seist angerufen"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es ruft an",
+            "er/sie/es rufe an",
+            "er/sie/es anruft",
+            "er/sie/es anrufe",
+            "er/sie/es wird angerufen",
+            "er/sie/es werde angerufen",
+            "er/sie/es ist angerufen",
+            "er/sie/es sei angerufen"
+          ],
+          [
+            "1. Person Plural",
+            "wir rufen an",
+            "wir rufen an",
+            "wir anrufen",
+            "wir anrufen",
+            "wir werden angerufen",
+            "wir werden angerufen",
+            "wir sind angerufen",
+            "wir seien angerufen"
+          ],
+          [
+            "2. Person Plural",
+            "ihr ruft an",
+            "ihr rufet an",
+            "ihr anruft",
+            "ihr anrufet",
+            "ihr werdet angerufen",
+            "ihr werdet angerufen",
+            "ihr seid angerufen",
+            "ihr seiet angerufen"
+          ],
+          [
+            "3. Person Plural",
+            "sie rufen an",
+            "sie rufen an",
+            "sie anrufen",
+            "sie anrufen",
+            "sie werden angerufen",
+            "sie werden angerufen",
+            "sie sind angerufen",
+            "sie seien angerufen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "rufe an",
+          "du": "rufst an",
+          "erSieEs": "ruft an",
+          "wir": "rufen an",
+          "ihr": "ruft an",
+          "sieSie": "rufen an"
+        }
+      }
+    },
+    {
+      "lemma": "abholen",
+      "url": "https://de.wiktionary.org/wiki/abholen",
+      "finalUrl": "https://de.wiktionary.org/wiki/abholen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:32.099Z",
+      "sha256": "91d91721a123eb38fd1e37650174deeaba16c7d073c39e61443b01cba8f8a1f3",
+      "revision": "10223047",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "hole ab",
+          "Präsens_du": "holst ab",
+          "Präsens_er, sie, es": "holt ab"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Aabholen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Aabholen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:33.150Z",
+        "sha256": "6678f3f8b73b47a8caeb8691f8cddeb82732222b38e6c3d91e0b9090ce9b4b5b",
+        "revision": "6942481",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          ["Hauptsatzkonjugation", "Nebensatzkonjugation"],
+          [
+            "Person",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich hole ab",
+            "ich hole ab",
+            "ich abhole",
+            "ich abhole",
+            "ich werde abgeholt",
+            "ich werde abgeholt",
+            "ich bin abgeholt",
+            "ich sei abgeholt"
+          ],
+          [
+            "2. Person Singular",
+            "du holst ab",
+            "du holest ab",
+            "du abholst",
+            "du abholest",
+            "du wirst abgeholt",
+            "du werdest abgeholt",
+            "du bist abgeholt",
+            "du seiest abgeholt,du seist abgeholt"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es holt ab",
+            "er/sie/es hole ab",
+            "er/sie/es abholt",
+            "er/sie/es abhole",
+            "er/sie/es wird abgeholt",
+            "er/sie/es werde abgeholt",
+            "er/sie/es ist abgeholt",
+            "er/sie/es sei abgeholt"
+          ],
+          [
+            "1. Person Plural",
+            "wir holen ab",
+            "wir holen ab",
+            "wir abholen",
+            "wir abholen",
+            "wir werden abgeholt",
+            "wir werden abgeholt",
+            "wir sind abgeholt",
+            "wir seien abgeholt"
+          ],
+          [
+            "2. Person Plural",
+            "ihr holt ab",
+            "ihr holet ab",
+            "ihr abholt",
+            "ihr abholet",
+            "ihr werdet abgeholt",
+            "ihr werdet abgeholt",
+            "ihr seid abgeholt",
+            "ihr seiet abgeholt"
+          ],
+          [
+            "3. Person Plural",
+            "sie holen ab",
+            "sie holen ab",
+            "sie abholen",
+            "sie abholen",
+            "sie werden abgeholt",
+            "sie werden abgeholt",
+            "sie sind abgeholt",
+            "sie seien abgeholt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "hole ab",
+          "du": "holst ab",
+          "erSieEs": "holt ab",
+          "wir": "holen ab",
+          "ihr": "holt ab",
+          "sieSie": "holen ab"
+        }
+      }
+    },
+    {
+      "lemma": "wissen",
+      "url": "https://de.wiktionary.org/wiki/wissen",
+      "finalUrl": "https://de.wiktionary.org/wiki/wissen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:32.099Z",
+      "sha256": "64f91f35a17f5134b61439ab58f5eb3e57c1bfd9b57036a5100febba9c6aa013",
+      "revision": "10649705",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "weiß",
+          "Präsens_du": "weißt",
+          "Präsens_er, sie, es": "weiß"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Awissen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Awissen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:33.079Z",
+        "sha256": "e3424424a66ec102a31e8d9f48d9d14ea5f70689addf6a877bc00197eb4d2709",
+        "revision": "5441923",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich weiß", "ich wisse", "—", "—", "—", "—"],
+          ["2. Person Singular", "du weißt", "du wissest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es weiß",
+            "er/sie/es wisse",
+            "er/sie/es wird gewusst",
+            "er/sie/es werde gewusst",
+            "er/sie/es ist gewusst",
+            "er/sie/es sei gewusst"
+          ],
+          ["1. Person Plural", "wir wissen", "wir wissen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr wisst", "ihr wisset", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie wissen",
+            "sie wissen",
+            "sie werden gewusst",
+            "sie werden gewusst",
+            "sie sind gewusst",
+            "sie seien gewusst"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "weiß",
+          "du": "weißt",
+          "erSieEs": "weiß",
+          "wir": "wissen",
+          "ihr": "wisst",
+          "sieSie": "wissen"
+        }
+      }
+    },
+    {
+      "lemma": "mitkommen",
+      "url": "https://de.wiktionary.org/wiki/mitkommen",
+      "finalUrl": "https://de.wiktionary.org/wiki/mitkommen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:32.098Z",
+      "sha256": "14755b616b58905c015e7fcdb7ef58d95e743dccc2554b657904138f0a20bcc1",
+      "revision": "10641147",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "komme mit",
+          "Präsens_du": "kommst mit",
+          "Präsens_er, sie, es": "kommt mit"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Amitkommen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Amitkommen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:32.948Z",
+        "sha256": "85edde661e330abd0a3874f3da1240211363491169e820e45cbac41e40c9dd40",
+        "revision": "4110804",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          ["", "Hauptsatzkonjugation", "Nebensatzkonjugation", "", ""],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich komme mit",
+            "ich komme mit",
+            "ich mitkomme",
+            "ich mitkomme",
+            "—",
+            "—",
+            "ich bin mitgekommen",
+            "ich sei mitgekommen"
+          ],
+          [
+            "2. Person Singular",
+            "du kommst mit",
+            "du kommest mit",
+            "du mitkommst",
+            "du mitkommest",
+            "—",
+            "—",
+            "du bist mitgekommen",
+            "du seiest mitgekommen,du seist mitgekommen"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es kommt mit",
+            "er/sie/es komme mit",
+            "er/sie/es mitkommt",
+            "er/sie/es mitkomme",
+            "—",
+            "—",
+            "er/sie/es ist mitgekommen",
+            "er/sie/es sei mitgekommen"
+          ],
+          [
+            "1. Person Plural",
+            "wir kommen mit",
+            "wir kommen mit",
+            "wir mitkommen",
+            "wir mitkommen",
+            "—",
+            "—",
+            "wir sind mitgekommen",
+            "wir seien mitgekommen"
+          ],
+          [
+            "2. Person Plural",
+            "ihr kommt mit",
+            "ihr kommet mit",
+            "ihr mitkommt",
+            "ihr mitkommet",
+            "—",
+            "—",
+            "ihr seid mitgekommen",
+            "ihr seiet mitgekommen"
+          ],
+          [
+            "3. Person Plural",
+            "sie kommen mit",
+            "sie kommen mit",
+            "sie mitkommen",
+            "sie mitkommen",
+            "—",
+            "—",
+            "sie sind mitgekommen",
+            "sie seien mitgekommen"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "komme mit",
+          "du": "kommst mit",
+          "erSieEs": "kommt mit",
+          "wir": "kommen mit",
+          "ihr": "kommt mit",
+          "sieSie": "kommen mit"
+        }
+      }
+    },
+    {
+      "lemma": "können",
+      "url": "https://de.wiktionary.org/wiki/k%C3%B6nnen",
+      "finalUrl": "https://de.wiktionary.org/wiki/k%C3%B6nnen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:34.185Z",
+      "sha256": "278736e3d92b26c51def4e0b34d8465f708405623dd00f151ede6cf999c1edfc",
+      "revision": "10270287",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "kann",
+          "Präsens_du": "kannst",
+          "Präsens_er, sie, es": "kann"
+        },
+        {
+          "Präsens_ich": "kann",
+          "Präsens_du": "kannst",
+          "Präsens_er, sie, es": "kann"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Ak%C3%B6nnen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Ak%C3%B6nnen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:35.306Z",
+        "sha256": "39aeb2df3a52c4c77e8a363dc9b57ef878efb459ed0f36722ad9becf76ee97de",
+        "revision": "4110467",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich kann", "ich könne", "—", "—", "—", "—"],
+          ["2. Person Singular", "du kannst", "du könnest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es kann",
+            "er/sie/es könne",
+            "er/sie/es wird gekonnt",
+            "er/sie/es werde gekonnt",
+            "er/sie/es ist gekonnt",
+            "er/sie/es sei gekonnt"
+          ],
+          ["1. Person Plural", "wir können", "wir können", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr könnt", "ihr könnet", "—", "—", "—", "—"],
+          [
+            "3. Person Plural",
+            "sie können",
+            "sie können",
+            "sie werden gekonnt",
+            "sie werden gekonnt",
+            "sie sind gekonnt",
+            "sie seien gekonnt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "kann",
+          "du": "kannst",
+          "erSieEs": "kann",
+          "wir": "können",
+          "ihr": "könnt",
+          "sieSie": "können"
+        }
+      }
+    },
+    {
+      "lemma": "wollen",
+      "url": "https://de.wiktionary.org/wiki/wollen",
+      "finalUrl": "https://de.wiktionary.org/wiki/wollen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:34.185Z",
+      "sha256": "f90e2d5be7438cc061ad7344a616c78ba614c9195604136178caf8d23b4632b3",
+      "revision": "10699504",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "will",
+          "Präsens_du": "willst",
+          "Präsens_er, sie, es": "will"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Awollen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Awollen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:35.455Z",
+        "sha256": "27c103049f877bc11f5c72dd3622cccea2268af1b68b4707088817d3a3831fdc",
+        "revision": "6506442",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich will",
+            "ich wolle",
+            "ich werde gewollt",
+            "ich werde gewollt",
+            "ich bin gewollt",
+            "ich sei gewollt"
+          ],
+          [
+            "2. Person Singular",
+            "du willst",
+            "du wollest",
+            "du wirst gewollt",
+            "du werdest gewollt",
+            "du bist gewollt",
+            "du seiest gewollt,du seist gewollt"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es will",
+            "er/sie/es wolle",
+            "er/sie/es wird gewollt",
+            "er/sie/es werde gewollt",
+            "er/sie/es ist gewollt",
+            "er/sie/es sei gewollt"
+          ],
+          [
+            "1. Person Plural",
+            "wir wollen",
+            "wir wollen",
+            "wir werden gewollt",
+            "wir werden gewollt",
+            "wir sind gewollt",
+            "wir seien gewollt"
+          ],
+          [
+            "2. Person Plural",
+            "ihr wollt",
+            "ihr wollet",
+            "ihr werdet gewollt",
+            "ihr werdet gewollt",
+            "ihr seid gewollt",
+            "ihr seiet gewollt"
+          ],
+          [
+            "3. Person Plural",
+            "sie wollen",
+            "sie wollen",
+            "sie werden gewollt",
+            "sie werden gewollt",
+            "sie sind gewollt",
+            "sie seien gewollt"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "will",
+          "du": "willst",
+          "erSieEs": "will",
+          "wir": "wollen",
+          "ihr": "wollt",
+          "sieSie": "wollen"
+        }
+      }
+    },
+    {
+      "lemma": "müssen",
+      "url": "https://de.wiktionary.org/wiki/m%C3%BCssen",
+      "finalUrl": "https://de.wiktionary.org/wiki/m%C3%BCssen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:25:36.322Z",
+      "sha256": "3f957d09c282078d8234d5518ae6ad0af12080c963ede56b8866267942718e82",
+      "revision": "10735295",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "muss",
+          "Präsens_du": "musst",
+          "Präsens_er, sie, es": "muss"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Am%C3%BCssen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Am%C3%BCssen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:25:37.445Z",
+        "sha256": "34374e0793e25d0ea73749f9ed52f6c97ba77dde5a49c633dc6c96205bf9914e",
+        "revision": "6874550",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          ["1. Person Singular", "ich muss", "ich müsse", "—", "—", "—", "—"],
+          ["2. Person Singular", "du musst", "du müssest", "—", "—", "—", "—"],
+          [
+            "3. Person Singular",
+            "er/sie/es muss",
+            "er/sie/es müsse",
+            "es wird gemusst",
+            "es werde gemusst",
+            "—",
+            "—"
+          ],
+          ["1. Person Plural", "wir müssen", "wir müssen", "—", "—", "—", "—"],
+          ["2. Person Plural", "ihr müsst", "ihr müsset", "—", "—", "—", "—"],
+          ["3. Person Plural", "sie müssen", "sie müssen", "—", "—", "—", "—"],
+          [""]
+        ],
+        "present": {
+          "ich": "muss",
+          "du": "musst",
+          "erSieEs": "muss",
+          "wir": "müssen",
+          "ihr": "müsst",
+          "sieSie": "müssen"
+        }
+      }
+    },
+    {
+      "lemma": "bekommen",
+      "url": "https://de.wiktionary.org/wiki/bekommen",
+      "finalUrl": "https://de.wiktionary.org/wiki/bekommen",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T21:28:24.066Z",
+      "sha256": "0af3b32c2dd9c0c19d5b682c8d2a028a01bf3d78004fde07debaa3177d5414d4",
+      "revision": "10211370",
+      "verb": true,
+      "templates": [
+        {
+          "Präsens_ich": "bekomme",
+          "Präsens_du": "bekommst",
+          "Präsens_er, sie, es": "bekommt"
+        }
+      ],
+      "flexion": {
+        "url": "https://de.wiktionary.org/wiki/Flexion%3Abekommen",
+        "finalUrl": "https://de.wiktionary.org/wiki/Flexion%3Abekommen",
+        "httpStatus": 200,
+        "observedAt": "2026-11-11T21:28:25.705Z",
+        "sha256": "394616ca8ea9b29ca7f7d7e8f2df34ea0211ec77b1dfa744082861fa32dad642",
+        "revision": "6938570",
+        "verb": false,
+        "templates": [],
+        "presentRows": [
+          ["Präsens"],
+          ["Person", "Aktiv", "Vorgangspassiv", "Zustandspassiv"],
+          [
+            "",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I",
+            "Indikativ",
+            "Konjunktiv I"
+          ],
+          [
+            "1. Person Singular",
+            "ich bekomme",
+            "ich bekomme",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Singular",
+            "du bekommst",
+            "du bekommest",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Singular",
+            "er/sie/es bekommt",
+            "er/sie/es bekomme",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "1. Person Plural",
+            "wir bekommen",
+            "wir bekommen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "2. Person Plural",
+            "ihr bekommt",
+            "ihr bekommet",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [
+            "3. Person Plural",
+            "sie bekommen",
+            "sie bekommen",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          [""]
+        ],
+        "present": {
+          "ich": "bekomme",
+          "du": "bekommst",
+          "erSieEs": "bekommt",
+          "wir": "bekommen",
+          "ihr": "bekommt",
+          "sieSie": "bekommen"
+        }
+      }
     }
   ],
   "a1": {
     "source": "Goethe-Institut Start Deutsch 1 Wortliste",
     "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
-    "observedAt": "2026-11-11T16:20:02.322946Z",
+    "observedAt": "2026-11-11T21:29:56.547Z",
     "httpStatus": 200,
     "sha256": "45fb648bc0ac02338f7898cae065953e320ab72ed0c14e13e0deffe6f1c5d64e",
     "pageCount": 29,
@@ -1994,722 +5060,842 @@
       {
         "lemma": "Adresse",
         "pages": [4, 9],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [9],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Land",
         "pages": [8, 19],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [8, 19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Sprache",
         "pages": [3, 12, 21, 23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [3, 23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Nummer",
         "pages": [11, 21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [21],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Telefon",
         "pages": [4, 5, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "E-Mail",
         "pages": [14, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Formular",
-        "pages": [9, 10, 13, 15, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Beruf",
         "pages": [4, 11],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Birne",
-        "pages": [12],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Tomate",
         "pages": [24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Kartoffel",
         "pages": [18],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Reis",
         "pages": [22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Fleisch",
         "pages": [14, 15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Fisch",
         "pages": [14],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Käse",
         "pages": [12],
+        "headwordPages": [],
         "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Butter",
-        "pages": [12],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Brötchen",
         "pages": [12],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Kuchen",
-        "pages": [13, 18],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Öl",
-        "pages": [21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Salz",
-        "pages": [22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [12],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Frühstück",
         "pages": [12, 13, 15, 18],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Salat",
-        "pages": [21, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Obst",
         "pages": [21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [21],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Gemüse",
         "pages": [15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Saft",
         "pages": [22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Bier",
-        "pages": [11, 13, 15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Person",
-        "pages": [4],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Sohn",
         "pages": [11, 23, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Tochter",
         "pages": [13, 23, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Baby",
         "pages": [11, 19, 20],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Großmutter",
         "pages": [16],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [16],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Großvater",
         "pages": [16],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [16],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Junge",
         "pages": [18, 20, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Mädchen",
         "pages": [18, 20],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [20],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Lehrer",
         "pages": [3, 19, 20],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Lehrerin",
         "pages": [3, 25],
+        "headwordPages": [],
         "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Wohnung",
         "pages": [4, 10, 11, 13, 20, 24, 25, 26, 27],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [26],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Bad",
         "pages": [11],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Balkon",
-        "pages": [11],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Garten",
         "pages": [15, 16],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Sofa",
         "pages": [23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Schrank",
-        "pages": [9, 12, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Bild",
-        "pages": [11],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Kühlschrank",
         "pages": [19, 20],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Dusche",
         "pages": [13],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [13],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Toilette",
         "pages": [12, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Schlüssel",
         "pages": [9, 10, 14, 15, 22, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Herd",
-        "pages": [17, 18],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Blume",
-        "pages": [12],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Tasche",
         "pages": [13, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Treppe",
-        "pages": [24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Tasse",
-        "pages": [12],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Glas",
         "pages": [16, 18, 21, 25],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [16],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Flasche",
         "pages": [15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Hotel",
         "pages": [12, 17, 21, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [17],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Restaurant",
         "pages": [4, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Supermarkt",
         "pages": [19],
+        "headwordPages": [],
         "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Bäckerei",
-        "pages": [11],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Apotheke",
         "pages": [11],
+        "headwordPages": [],
         "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Praxis",
-        "pages": [21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Schule",
         "pages": [4, 10, 17, 20, 23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Flughafen",
         "pages": [15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Haltestelle",
         "pages": [17, 23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [17],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Fahrrad",
         "pages": [14, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Taxi",
         "pages": [24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Fahrkarte",
         "pages": [13, 14, 20],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Ticket",
-        "pages": [24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Platz",
-        "pages": [11, 15, 21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Ecke",
-        "pages": [13, 23, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Geschäft",
-        "pages": [16, 17],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Stadt",
         "pages": [9, 16, 18, 23, 24, 25],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Post",
-        "pages": [4, 12, 13, 18, 21, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Bank",
         "pages": [11, 13, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Park",
-        "pages": [11],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Stunde",
         "pages": [7, 18, 24, 25],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [7, 24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Minute",
         "pages": [7],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Sekunde",
-        "pages": [7],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Wochenende",
-        "pages": [7, 15, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Montag",
-        "pages": [7, 9, 14, 21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [7],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Abend",
         "pages": [7, 14, 18, 19, 21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [7],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Nacht",
         "pages": [7, 10],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [7],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Termin",
         "pages": [10, 24, 25],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Geburtstag",
-        "pages": [14, 15, 16],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Datum",
-        "pages": [6, 13],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Arbeit",
         "pages": [4, 10, 14, 18, 23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Büro",
-        "pages": [9],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [4, 10],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Computer",
         "pages": [12, 13],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [12],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Handy",
         "pages": [9, 17],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Brief",
-        "pages": [9, 11, 12, 13, 14],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Zeitung",
-        "pages": [10, 12, 23, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Aufgabe",
-        "pages": [5, 10],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Frage",
-        "pages": [15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Antwort",
-        "pages": [5, 10],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [17],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Geld",
         "pages": [10, 14, 15, 18, 21, 24],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Euro",
-        "pages": [8, 11, 13, 14, 18, 20, 21, 25, 27],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Preis",
-        "pages": [4, 14, 16, 21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "Foto",
         "pages": [15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Spiel",
-        "pages": [11, 16],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Urlaub",
-        "pages": [4, 9, 15, 17, 18, 20, 22, 25, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
-      },
-      {
-        "lemma": "Reise",
-        "pages": [22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "groß",
         "pages": [16, 19, 20, 23, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [16],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "alt",
         "pages": [9],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [9],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "jung",
         "pages": [17, 18],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "schön",
         "pages": [10, 20, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "billig",
         "pages": [11, 21],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "teuer",
         "pages": [12, 18, 19, 22, 24, 26],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "kaputt",
         "pages": [13, 18, 25],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "kalt",
         "pages": [18, 23],
+        "headwordPages": [],
         "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "fertig",
         "pages": [14, 17, 22, 25],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "lang",
         "pages": [19],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "kurz",
         "pages": [9, 19],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "schnell",
         "pages": [11, 13, 22, 23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "langsam",
         "pages": [19],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "müde",
         "pages": [20],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [20],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "krank",
         "pages": [13, 16, 18],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "frei",
         "pages": [15],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "richtig",
         "pages": [10, 22],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "falsch",
         "pages": [10, 14],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "leicht",
         "pages": [18, 19],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       },
       {
         "lemma": "schwer",
         "pages": [23],
-        "match": "exact-token-in-page",
-        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "fahren",
+        "pages": [9, 11, 14, 19, 22, 23],
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "schlafen",
+        "pages": [19, 20, 22],
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "nehmen",
+        "pages": [20, 21, 26],
+        "headwordPages": [20],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "geben",
+        "pages": [10, 15, 21],
+        "headwordPages": [15],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "finden",
+        "pages": [3, 12, 14],
+        "headwordPages": [14],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "suchen",
+        "pages": [24],
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "bringen",
+        "pages": [12, 15],
+        "headwordPages": [12],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "bleiben",
+        "pages": [12],
+        "headwordPages": [12],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "stehen",
+        "pages": [3, 5, 22, 23],
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "sitzen",
+        "pages": [13, 23],
+        "headwordPages": [23],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "liegen",
+        "pages": [19, 24],
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "warten",
+        "pages": [21, 25],
+        "headwordPages": [25],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "helfen",
+        "pages": [9, 13, 17, 18],
+        "headwordPages": [17],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "bezahlen",
+        "pages": [11],
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "kosten",
+        "pages": [13, 18],
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "bestellen",
+        "pages": [11],
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "öffnen",
+        "pages": [21],
+        "headwordPages": [21],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "schließen",
+        "pages": [16, 22],
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "beginnen",
+        "pages": [11],
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "aufhören",
+        "pages": [10],
+        "headwordPages": [10],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "besuchen",
+        "pages": [11],
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "treffen",
+        "pages": [9, 11, 12, 16, 24],
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "leben",
+        "pages": [14, 16, 19],
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "reisen",
+        "pages": [4, 22],
+        "headwordPages": [4, 22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "tanzen",
+        "pages": [13, 24],
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "verstehen",
+        "pages": [25],
+        "headwordPages": [25],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "lachen",
+        "pages": [19],
+        "headwordPages": [19],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "telefonieren",
+        "pages": [5, 24],
+        "headwordPages": [24],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "duschen",
+        "pages": [13],
+        "headwordPages": [13],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "sagen",
+        "pages": [9, 11, 22, 24],
+        "headwordPages": [22],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "aufstehen",
+        "pages": [10],
+        "headwordPages": [10],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "einkaufen",
+        "pages": [4, 13, 16, 20],
+        "headwordPages": [4, 13],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "anrufen",
+        "pages": [9, 25],
+        "headwordPages": [9],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "mitkommen",
+        "pages": [20],
+        "headwordPages": [20],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "abholen",
+        "pages": [9],
+        "headwordPages": [9],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "wissen",
+        "pages": [26],
+        "headwordPages": [26],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "bekommen",
+        "pages": [11, 14, 18, 19],
+        "headwordPages": [11],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "wollen",
+        "pages": [25, 26],
+        "headwordPages": [26],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "können",
+        "pages": [14, 16, 18, 19, 21, 23, 24],
+        "headwordPages": [18],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
+      },
+      {
+        "lemma": "müssen",
+        "pages": [9, 12, 14, 15, 17, 20, 23, 26],
+        "headwordPages": [20],
+        "match": "headed-line-or-wordgroup",
+        "scope": "自动定位，不把前言或例句出现自动冒充独立词条；阴性职业形式按该词表第3页说明人工确认范围。"
       }
     ]
   }

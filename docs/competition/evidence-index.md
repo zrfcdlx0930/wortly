@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.1词库扩充；当前归档任务：v21-lexicon。
+当前阶段：V2.1词库均衡优化；当前归档任务：v21-lexicon-balance。
 
-索引覆盖的内容提交：b3cbf7ae9cc794f6eddfdd0ee7353f314d4ed530。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：e04a41d8fde17b5e05ed9fb3933ef84733d4edb4。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -56,6 +56,7 @@
 - **安全整合与最终发布候选**： [Prompt](prompt-history/v2-release-preparation/original-prompt.txt) · [工作摘要](prompt-history/v2-release-preparation/work-summary.md) · [可见消息](prompt-history/v2-release-preparation/visible-messages-2026-11-04T10-22-38-688Z.md) · 待手动导出
 - **安全合并master与普通推送**： [Prompt](prompt-history/v2-github-release/original-prompt.txt) · [工作摘要](prompt-history/v2-github-release/work-summary.md) · [可见消息](prompt-history/v2-github-release/visible-messages-2026-11-04T13-25-28-202Z.md) · 待手动导出
 - **A1词库扩充与可追溯质量核验**： [Prompt](prompt-history/v21-lexicon/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon/work-summary.md) · [可见消息](prompt-history/v21-lexicon/visible-messages-2026-11-11T16-37-48-116Z.md) · 待手动导出
+- **新增候选调整为60名词40动词20形容词**： [Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon-balance/work-summary.md) · [可见消息](prompt-history/v21-lexicon-balance/visible-messages-2026-11-11T21-50-14-456Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -470,6 +471,14 @@
 - [unit](test-results/2026-11-11T16-32-54-149Z-v21-unit.json)：退出码 0，2026-11-11T16:32:54.149Z，22522ms；[原始输出](test-results/2026-11-11T16-32-54-149Z-v21-unit.log)
 - [build](test-results/2026-11-11T16-33-16-674Z-v21-build.json)：退出码 0，2026-11-11T16:33:16.674Z，18809ms；[原始输出](test-results/2026-11-11T16-33-16-674Z-v21-build.log)
 - [e2e](test-results/2026-11-11T16-33-35-488Z-v21-e2e.json)：退出码 0，2026-11-11T16:33:35.488Z，215547ms；[原始输出](test-results/2026-11-11T16-33-35-488Z-v21-e2e.log)
+- [lexicon](test-results/2026-11-11T21-35-55-064Z-lexicon.json)：退出码 0，2026-11-11T21:35:55.064Z，1252ms；[原始输出](test-results/2026-11-11T21-35-55-064Z-lexicon.log)
+- [typecheck](test-results/2026-11-11T21-38-56-977Z-v21-balance-typecheck.json)：退出码 2，2026-11-11T21:38:56.977Z，14095ms；[原始输出](test-results/2026-11-11T21-38-56-977Z-v21-balance-typecheck.log)
+- [typecheck](test-results/2026-11-11T21-42-12-605Z-v21-balance-typecheck.json)：退出码 0，2026-11-11T21:42:12.605Z，12702ms；[原始输出](test-results/2026-11-11T21-42-12-605Z-v21-balance-typecheck.log)
+- [lint](test-results/2026-11-11T21-42-25-311Z-v21-balance-lint.json)：退出码 0，2026-11-11T21:42:25.311Z，9968ms；[原始输出](test-results/2026-11-11T21-42-25-311Z-v21-balance-lint.log)
+- [format](test-results/2026-11-11T21-42-35-282Z-v21-balance-format.json)：退出码 0，2026-11-11T21:42:35.282Z，41305ms；[原始输出](test-results/2026-11-11T21-42-35-282Z-v21-balance-format.log)
+- [unit](test-results/2026-11-11T21-43-16-591Z-v21-balance-unit.json)：退出码 0，2026-11-11T21:43:16.591Z，27884ms；[原始输出](test-results/2026-11-11T21-43-16-591Z-v21-balance-unit.log)
+- [build](test-results/2026-11-11T21-43-44-481Z-v21-balance-build.json)：退出码 0，2026-11-11T21:43:44.481Z，18701ms；[原始输出](test-results/2026-11-11T21-43-44-481Z-v21-balance-build.log)
+- [e2e](test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.json)：退出码 0，2026-11-11T21:44:03.185Z，212995ms；[原始输出](test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.log)
 
 ## 快速入口
 

@@ -2,6 +2,39 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { resolve } from 'node:path'
 
+const people = [
+  '1. Person Singular',
+  '2. Person Singular',
+  '3. Person Singular',
+  '1. Person Plural',
+  '2. Person Plural',
+  '3. Person Plural',
+]
+const presentKeys = ['ich', 'du', 'erSieEs', 'wir', 'ihr', 'sieSie']
+
+// 同一HTML表可含多个时态；只接受Präsens标题下的第一列直陈式主句。
+export function presentFromRows(rows) {
+  const values = {}
+  let active = false
+  for (const cells of rows) {
+    if (cells.length === 1 && cells[0].trim()) {
+      if (active) break
+      active = cells[0] === 'Präsens'
+      continue
+    }
+    if (!active) continue
+    const index = people.indexOf(cells[0])
+    if (index < 0) continue
+    const form = cells[1]
+      ?.split(',')[0]
+      ?.replace(/^(?:ich|du|er\/sie\/es|wir|ihr|sie)\s+/, '')
+      .trim()
+    if (!form || form === '—') continue
+    values[presentKeys[index]] = form
+  }
+  return presentKeys.every((key) => values[key]) ? values : null
+}
+
 // 离线对照实际访问事实；不把自动对照标记成人工审核。
 export function sourceProblems(entries, evidence) {
   const errors = []
@@ -38,8 +71,49 @@ export function sourceProblems(entries, evidence) {
       if (!visit.adjective) errors.push(`${word.id}：缺少形容词依据`)
       continue
     }
+    if (word.partOfSpeech === 'verb') {
+      const flexion = visit.flexion
+      if (
+        !visit.verb ||
+        flexion?.httpStatus !== 200 ||
+        !/^[a-f0-9]{64}$/.test(flexion?.sha256 ?? '')
+      ) {
+        errors.push(`${word.id}：缺少动词正文或完整变位页访问证据`)
+        continue
+      }
+      const parsed = presentFromRows(flexion.presentRows ?? [])
+      if (!parsed || word.grammar.present.state !== 'provided') {
+        errors.push(`${word.id}：现在时六人称依据不完整`)
+        continue
+      }
+      for (const key of presentKeys)
+        if (parsed[key] !== word.grammar.present.value[key])
+          errors.push(`${word.id}：${key}现在时与实际来源不匹配`)
+      for (const [key, field] of [
+        ['ich', 'Präsens_ich'],
+        ['du', 'Präsens_du'],
+        ['erSieEs', 'Präsens_er, sie, es'],
+      ])
+        if (
+          !visit.templates.some(
+            (template) => template[field]?.split(',')[0].trim() === parsed[key],
+          )
+        )
+          errors.push(`${word.id}：${key}与词典正文单数形式不匹配`)
+      if (!location.headwordPages?.length)
+        errors.push(`${word.id}：动词缺少A1词条定位`)
+      if (
+        !word.sources.some(
+          (source) =>
+            source.url === flexion.url &&
+            source.recordedAt === flexion.observedAt,
+        )
+      )
+        errors.push(`${word.id}：完整变位来源未登记`)
+      continue
+    }
     if (word.partOfSpeech !== 'noun') {
-      errors.push(`${word.id}：本批只包含名词及形容词`)
+      errors.push(`${word.id}：本批只包含名词、动词及形容词`)
       continue
     }
     const gender = { der: 'm', die: 'f', das: 'n' }[word.grammar.article.value]
@@ -85,6 +159,6 @@ if (
     process.exitCode = 1
   } else
     console.log(
-      '120条新增数据：成功访问记录、A1页码、冠词及选定复数对照通过；人工终审与发布仍独立。',
+      '120条候选：60名词的冠词/复数、40动词的正文及六人称现在时、20形容词来源与A1页码对照通过；未改变人工审核状态。',
     )
 }

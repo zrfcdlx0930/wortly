@@ -1,0 +1,51 @@
+{
+  "verifiedAt": "2026-11-11T21:49:36.237Z",
+  "environment": "Windows / Node.js v24.20.0",
+  "branch": "codex/v2.1-lexicon",
+  "sourceCheck": {
+    "startedAt": "2026-11-11T21:49:35.985Z",
+    "endedAt": "2026-11-11T21:49:36.129Z",
+    "command": ["node", "scripts/verify-v21-sources.mjs"],
+    "exitCode": 0,
+    "output": "120条候选：60名词的冠词/复数、40动词的正文及六人称现在时、20形容词来源与A1页码对照通过；未改变人工审核状态。\n"
+  },
+  "checks": {
+    "typecheck": {
+      "report": "docs/competition/test-results/2026-11-11T21-42-12-605Z-v21-balance-typecheck.json",
+      "exitCode": 0
+    },
+    "lint": {
+      "report": "docs/competition/test-results/2026-11-11T21-42-25-311Z-v21-balance-lint.json",
+      "exitCode": 0
+    },
+    "format": {
+      "report": "docs/competition/test-results/2026-11-11T21-42-35-282Z-v21-balance-format.json",
+      "exitCode": 0
+    },
+    "unit": {
+      "report": "docs/competition/test-results/2026-11-11T21-43-16-591Z-v21-balance-unit.json",
+      "exitCode": 0
+    },
+    "build": {
+      "report": "docs/competition/test-results/2026-11-11T21-43-44-481Z-v21-balance-build.json",
+      "exitCode": 0
+    },
+    "e2e": {
+      "report": "docs/competition/test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.json",
+      "exitCode": 0
+    }
+  },
+  "unitPassed": 225,
+  "chromiumPassed": 116,
+  "protectedDiff": [],
+  "testedSourceUnchanged": true,
+  "published": 80,
+  "newDrafts": 120,
+  "unverified": [
+    "Safari",
+    "Firefox",
+    "真实手机",
+    "新增词人工语言终审及发布批准"
+  ],
+  "deployment": "未推送、未部署"
+}

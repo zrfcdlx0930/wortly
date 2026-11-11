@@ -6,12 +6,12 @@ export function collectionProblems(entries: readonly LexiconEntry[]): string[] {
   const errors: string[] = []
   if (entries.length !== 200) errors.push(`总量应为200，实际${entries.length}`)
   const expectedCounts = {
-    greetings: 18,
-    food: 32,
-    family: 21,
-    home: 31,
-    city: 34,
-    time: 20,
+    greetings: 22,
+    food: 29,
+    family: 25,
+    home: 33,
+    city: 30,
+    time: 17,
     life: 29,
     hobbies: 15,
   }

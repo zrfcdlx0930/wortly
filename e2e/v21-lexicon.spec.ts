@@ -43,7 +43,34 @@ for (const width of [320, 390, 1366]) {
     ).toBe(true)
     await mkdir('docs/v21-lexicon/screenshots', { recursive: true })
     await page.screenshot({
-      path: `docs/v21-lexicon/screenshots/${width}-offline-adjective.png`,
+      path: `docs/v21-lexicon/screenshots/balance-${width}-offline-adjective.png`,
+      fullPage: true,
+    })
+    await page.goto('/#/words/wl-0231')
+    await page.reload()
+    await expect(
+      page.getByRole('heading', { name: 'aufstehen', exact: true }),
+    ).toBeVisible()
+    await page.getByRole('button', { name: '翻卡查看释义' }).click()
+    await page.getByText('看看基础语法').click()
+    await expect(page.locator('.conjugation-grid dd')).toHaveText([
+      'stehe auf',
+      'stehst auf',
+      'steht auf',
+      'stehen auf',
+      'steht auf',
+      'stehen auf',
+    ])
+    await expect(
+      page.getByText('Ich stehe um sieben Uhr auf.', { exact: true }),
+    ).toBeVisible()
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true)
+    await page.screenshot({
+      path: `docs/v21-lexicon/screenshots/balance-${width}-offline-separable.png`,
       fullPage: true,
     })
     await context.setOffline(false)

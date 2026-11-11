@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.1词库扩充",
-  "currentStage": "v21-lexicon",
+  "currentPhase": "V2.1词库均衡优化",
+  "currentStage": "v21-lexicon-balance",
   "stages": [
     {
       "id": "foundation",
@@ -1678,6 +1678,41 @@
         "docs/competition/test-results/2026-11-11T16-33-16-674Z-v21-build.json",
         "docs/competition/test-results/2026-11-11T16-33-35-488Z-v21-e2e.json",
         "docs/v21-lexicon/verification.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v21-lexicon-balance",
+      "phase": "V2.1词库均衡优化",
+      "title": "新增候选调整为60名词40动词20形容词",
+      "module": "lexicon",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/content/lexicon/candidates.json",
+        "src/domain/lexicon/quality.ts",
+        "src/domain/lexicon/catalog.test.ts",
+        "src/pages/initial-state.test.tsx",
+        "tests/",
+        "e2e/",
+        "scripts/verify-v21-sources.mjs",
+        "docs/v21-lexicon/",
+        "docs/competition/",
+        "src/features/lexicon/WordCard.test.tsx"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v21-lexicon-balance/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-11T21-35-55-064Z-lexicon.json",
+        "docs/competition/test-results/2026-11-11T21-38-56-977Z-v21-balance-typecheck.json",
+        "docs/competition/test-results/2026-11-11T21-42-12-605Z-v21-balance-typecheck.json",
+        "docs/competition/test-results/2026-11-11T21-42-25-311Z-v21-balance-lint.json",
+        "docs/competition/test-results/2026-11-11T21-42-35-282Z-v21-balance-format.json",
+        "docs/competition/test-results/2026-11-11T21-43-16-591Z-v21-balance-unit.json",
+        "docs/competition/test-results/2026-11-11T21-43-44-481Z-v21-balance-build.json",
+        "docs/competition/test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.json",
+        "docs/v21-lexicon/verification-balance.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

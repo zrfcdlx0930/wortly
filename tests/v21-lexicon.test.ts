@@ -10,6 +10,7 @@ import { auditQuestions } from '../src/domain/lexicon/release-audit'
 import {
   applyLearningCommand,
   assertSessionCatalog,
+  dailyPlan,
 } from '../src/domain/learning/engine'
 import { emptyLearningState } from '../src/domain/learning/model'
 import { genderPool } from '../src/domain/gender/model'
@@ -17,7 +18,8 @@ import { createBackup, validateBackup } from '../src/domain/backup/model'
 import { IndexedLearningRepository } from '../src/storage/learning-repository'
 import { reviewCommand, testNow } from './review-fixture'
 // @ts-expect-error 同CLI使用实际JSON证据，脚本未声明TypeScript模块。
-import { sourceProblems } from '../scripts/verify-v21-sources.mjs'
+import * as sourceChecks from '../scripts/verify-v21-sources.mjs'
+const { sourceProblems, presentFromRows } = sourceChecks
 
 const json = (file: string) => JSON.parse(readFileSync(file, 'utf8'))
 const additions = previewEntries.slice(80)
@@ -52,7 +54,10 @@ describe('V2.1仅追加内容与可追溯核验', () => {
     ).toBe(200)
     expect(
       additions.filter((entry) => entry.partOfSpeech === 'noun'),
-    ).toHaveLength(100)
+    ).toHaveLength(60)
+    expect(
+      additions.filter((entry) => entry.partOfSpeech === 'verb'),
+    ).toHaveLength(40)
     expect(
       additions.filter((entry) => entry.partOfSpeech === 'adjective'),
     ).toHaveLength(20)
@@ -89,8 +94,107 @@ describe('V2.1仅追加内容与可追溯核验', () => {
     expect(
       additions.find((entry) => entry.lemma === 'Frühstück')?.grammar,
     ).toMatchObject({ plural: { value: 'die Frühstücke' } })
-    expect(genderPool(fixturePool, 'real')).toHaveLength(100)
+    expect(genderPool(fixturePool, 'real')).toHaveLength(60)
     expect(genderPool(fixturePool, 'demo')).toEqual([])
+  })
+  it('保留80候选内容及ID不改，40退役名词不复用ID，40动词均为新ID', () => {
+    const changes = json('docs/v21-lexicon/balance-changes.json')
+    expect(changes.retained).toHaveLength(80)
+    for (const entry of changes.retained)
+      expect(hash(additions.find((word) => word.id === entry.id))).toBe(
+        entry.sha256,
+      )
+    expect(changes.removed).toHaveLength(40)
+    for (const entry of changes.removed)
+      expect(
+        previewEntries.some(
+          (word) => word.id === entry.id || word.lemma === entry.lemma,
+        ),
+      ).toBe(false)
+    const verbs = additions.filter((entry) => entry.partOfSpeech === 'verb')
+    expect(
+      verbs.every(
+        (entry) =>
+          Number(entry.id.slice(3)) >= 201 && Number(entry.id.slice(3)) <= 240,
+      ),
+    ).toBe(true)
+  })
+  it('数据排列使未来默认10词含名词、动词和形容词，不需改计划生成器', () => {
+    const plan = dailyPlan(
+      emptyLearningState('real'),
+      fixturePool,
+      '2026-11-12',
+    )
+    const words = plan.wordIds.map((id) =>
+      fixturePool.find((word) => word.id === id)!,
+    )
+    expect(words.filter((word) => word.partOfSpeech === 'noun')).toHaveLength(6)
+    expect(words.filter((word) => word.partOfSpeech === 'verb')).toHaveLength(3)
+    expect(
+      words.filter((word) => word.partOfSpeech === 'adjective'),
+    ).toHaveLength(1)
+  })
+  it('现在时提取不跨入过去时，不把虚拟式或从句列当主句直陈式', () => {
+    const rows = [
+      ['Präsens'],
+      ['Person', 'Indikativ', 'Konjunktiv'],
+      ['1. Person Singular', 'ich fahre', 'ich fahre'],
+      ['2. Person Singular', 'du fährst', 'du fahrest'],
+      ['3. Person Singular', 'er/sie/es fährt', 'er/sie/es fahre'],
+      ['1. Person Plural', 'wir fahren', 'wir fahren'],
+      ['2. Person Plural', 'ihr fahrt', 'ihr fahret'],
+      ['3. Person Plural', 'sie fahren', 'sie fahren'],
+      ['Präteritum'],
+      ['2. Person Singular', 'du fuhrst', 'du führest'],
+    ]
+    expect(presentFromRows(rows)).toEqual({
+      ich: 'fahre',
+      du: 'fährst',
+      erSieEs: 'fährt',
+      wir: 'fahren',
+      ihr: 'fahrt',
+      sieSie: 'fahren',
+    })
+    expect(
+      presentFromRows(rows.filter((row) => row[0] !== '2. Person Plural')),
+    ).toBeNull()
+  })
+  it('40动词六人称均有实际证据，错变位或缺变位页明确失败；物质义不测试复数', () => {
+    const evidence = json('docs/v21-lexicon/source-verification.json')
+    for (const entry of additions.filter(
+      (word) => word.partOfSpeech === 'verb',
+    )) {
+      const changed = structuredClone(previewEntries)
+      const word = changed.find((item) => item.id === entry.id)!
+      if (
+        word.partOfSpeech !== 'verb' ||
+        word.grammar.present.state !== 'provided'
+      )
+        throw Error('变位数据不完整')
+      word.grammar.present.value.du = '错误形式'
+      expect(sourceProblems(changed, evidence).join(' ')).toContain(
+        `${entry.id}：du现在时`,
+      )
+    }
+    const missing = structuredClone(evidence)
+    delete missing.dictionary.find(
+      (record: { lemma: string }) => record.lemma === 'aufstehen',
+    ).flexion
+    expect(sourceProblems(previewEntries, missing).join(' ')).toContain(
+      '变位页',
+    )
+    for (const [lemma, du] of [
+      ['nehmen', 'nimmst'],
+      ['helfen', 'hilfst'],
+      ['wissen', 'weißt'],
+      ['aufstehen', 'stehst auf'],
+      ['können', 'kannst'],
+      ['müssen', 'musst'],
+    ]) {
+      expect(
+        additions.find((word) => word.lemma === lemma)?.grammar,
+      ).toMatchObject({ present: { state: 'provided', value: { du } } })
+    }
   })
   it('每个新增词批准态内存夹具可走正常/直接检测及真实FSRS，重复事件不重评分', () => {
     for (const [index, word] of fixturePool.entries()) {
