@@ -312,7 +312,7 @@
 - [实际工作摘要](prompt-history/v21-lexicon/work-summary.md)
 - [原始 Prompt](prompt-history/v21-lexicon/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：b3cbf7a。
 
 ## 本地归档事件
 
@@ -801,3 +801,4 @@
 - 2026-11-11T16:23:27.116Z · test_recorded · v21-lexicon
 - 2026-11-11T16:26:06.983Z · test_recorded · v21-lexicon
 - 2026-11-11T16:37:48.122Z · visible_messages_captured · v21-lexicon
+- 2026-11-11T16:42:26.578Z · git_commit · v21-lexicon · b3cbf7ae9cc794f6eddfdd0ee7353f314d4ed530
