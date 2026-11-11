@@ -1,0 +1,11 @@
+
+> wortly@2.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:37068) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+TypeError: Module "file:///[PRIVATE_HOME]/.codex/worktrees/wortly-v2-answer-retry/%E4%BC%A0%E6%99%BA%E6%9D%AF%E6%AF%94%E8%B5%9B/src/content/lexicon/candidates.json" needs an import attribute of "type: json"
+    at eval (<anonymous>:1:1)
+TypeError: Module "file:///[PRIVATE_HOME]/.codex/worktrees/wortly-v2-answer-retry/%E4%BC%A0%E6%99%BA%E6%9D%AF%E6%AF%94%E8%B5%9B/src/content/lexicon/candidates.json" needs an import attribute of "type: json"
+    at eval (<anonymous>:1:1)
+

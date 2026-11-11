@@ -10,22 +10,21 @@ import {
 import { themeIds, themes } from '../themes'
 import { collectionProblems } from './quality'
 
-describe('阶段05真实候选集合', () => {
-  it('80条已按负责人决定发布，AI制作来源仍保留', () => {
+describe('V2.1候选扩充与既有发布集合', () => {
+  it('200条结构有效，原80条已发布，新增120条待人工确认', () => {
     expect(catalog.ok).toBe(true)
-    expect(previewEntries).toHaveLength(80)
+    expect(previewEntries).toHaveLength(200)
     expect(collectionProblems(previewEntries)).toEqual([])
-    expect(
-      previewEntries.every(
-        (entry) => entry.cefr === 'A1' && entry.review.status === 'published',
-      ),
-    ).toBe(true)
+    expect(previewEntries.every((entry) => entry.cefr === 'A1')).toBe(true)
     expect(publishedLexicon).toHaveLength(80)
+    expect(
+      previewEntries.filter((entry) => entry.review.status === 'draft'),
+    ).toHaveLength(120)
     expect(new Set(previewEntries.map((entry) => entry.partOfSpeech))).toEqual(
       new Set(['noun', 'verb', 'adjective', 'preposition', 'adverb']),
     )
   })
-  it('稳定8主题，每主题10词，真实筛选和数量一致', () => {
+  it('稳定8主题，原发布词每主题10词，候选按真实数量计数', () => {
     expect(themes.map((theme) => theme.id)).toEqual([...themeIds])
     expect(
       entriesForTheme('food')
@@ -33,7 +32,10 @@ describe('阶段05真实候选集合', () => {
         .map((entry) => entry.lemma),
     ).toEqual(['Apfel', 'Wasser'])
     for (const id of themeIds)
-      expect(countsForTheme(id)).toEqual({ candidates: 0, published: 10 })
+      expect(countsForTheme(id)).toEqual({
+        candidates: entriesForTheme(id).length - 10,
+        published: 10,
+      })
     expect(
       themeIds.reduce((sum, id) => sum + countsForTheme(id).published, 0),
     ).toBe(80)
@@ -65,7 +67,9 @@ describe('阶段05真实候选集合', () => {
     expect(findEntry('wl-0001')?.contentVersion).toBe('0.1.1')
     expect(water.contentVersion).toBe('0.1.3')
     expect(
-      previewEntries.every((entry) => entry.review.status === 'published'),
+      previewEntries
+        .slice(0, 80)
+        .every((entry) => entry.review.status === 'published'),
     ).toBe(true)
     expect(publishedLexicon).toHaveLength(80)
   })

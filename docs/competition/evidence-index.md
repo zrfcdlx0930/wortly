@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.0GitHub正式发布；当前归档任务：v2-github-release。
+当前阶段：V2.1词库扩充；当前归档任务：v21-lexicon。
 
-索引覆盖的内容提交：68096106e41984cf4c789ae69d20133225d5e66e。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：a553c93226ec7a044236138763112df3dbc24a61。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -55,6 +55,7 @@
 - **数据安全与发布兼容性全面审查**： [Prompt](prompt-history/v2-release-audit/original-prompt.txt) · [工作摘要](prompt-history/v2-release-audit/work-summary.md) · [可见消息](prompt-history/v2-release-audit/visible-messages-2026-11-04T08-18-05-396Z.md) · 待手动导出
 - **安全整合与最终发布候选**： [Prompt](prompt-history/v2-release-preparation/original-prompt.txt) · [工作摘要](prompt-history/v2-release-preparation/work-summary.md) · [可见消息](prompt-history/v2-release-preparation/visible-messages-2026-11-04T10-22-38-688Z.md) · 待手动导出
 - **安全合并master与普通推送**： [Prompt](prompt-history/v2-github-release/original-prompt.txt) · [工作摘要](prompt-history/v2-github-release/work-summary.md) · [可见消息](prompt-history/v2-github-release/visible-messages-2026-11-04T13-25-28-202Z.md) · 待手动导出
+- **A1词库扩充与可追溯质量核验**： [Prompt](prompt-history/v21-lexicon/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon/work-summary.md) · [可见消息](prompt-history/v21-lexicon/visible-messages-2026-11-11T16-37-48-116Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -455,6 +456,20 @@
 - [production-build](test-results/2026-11-04T13-26-20-395Z-production-build.json)：退出码 0，2026-11-04T13:26:20.395Z，15114ms；[原始输出](test-results/2026-11-04T13-26-20-395Z-production-build.log)
 - [chromium-full](test-results/2026-11-04T13-26-35-796Z-chromium-full.json)：退出码 0，2026-11-04T13:26:35.796Z，202977ms；[原始输出](test-results/2026-11-04T13-26-35-796Z-chromium-full.log)
 - [format-final](test-results/2026-11-04T13-31-16-752Z-format-final.json)：退出码 0，2026-11-04T13:31:16.752Z，28793ms；[原始输出](test-results/2026-11-04T13-31-16-752Z-format-final.log)
+- [unit](test-results/2026-11-11T16-22-59-358Z-unit.json)：退出码 1，2026-11-11T16:22:59.358Z，27747ms；[原始输出](test-results/2026-11-11T16-22-59-358Z-unit.log)
+- [typecheck](test-results/2026-11-11T16-25-50-557Z-typecheck.json)：退出码 0，2026-11-11T16:25:50.557Z，16417ms；[原始输出](test-results/2026-11-11T16-25-50-557Z-typecheck.log)
+- [typecheck](test-results/2026-11-11T16-29-17-769Z-v21-typecheck.json)：退出码 0，2026-11-11T16:29:17.769Z，13303ms；[原始输出](test-results/2026-11-11T16-29-17-769Z-v21-typecheck.log)
+- [lint](test-results/2026-11-11T16-29-31-077Z-v21-lint.json)：退出码 0，2026-11-11T16:29:31.077Z，9234ms；[原始输出](test-results/2026-11-11T16-29-31-077Z-v21-lint.log)
+- [format](test-results/2026-11-11T16-29-40-315Z-v21-format.json)：退出码 0，2026-11-11T16:29:40.315Z，39456ms；[原始输出](test-results/2026-11-11T16-29-40-315Z-v21-format.log)
+- [unit](test-results/2026-11-11T16-30-19-774Z-v21-unit.json)：退出码 0，2026-11-11T16:30:19.774Z，22629ms；[原始输出](test-results/2026-11-11T16-30-19-774Z-v21-unit.log)
+- [build](test-results/2026-11-11T16-30-42-407Z-v21-build.json)：退出码 0，2026-11-11T16:30:42.407Z，19795ms；[原始输出](test-results/2026-11-11T16-30-42-407Z-v21-build.log)
+- [e2e](test-results/2026-11-11T16-31-02-205Z-v21-e2e.json)：退出码 1，2026-11-11T16:31:02.205Z，4660ms；[原始输出](test-results/2026-11-11T16-31-02-205Z-v21-e2e.log)
+- [typecheck](test-results/2026-11-11T16-31-53-049Z-v21-typecheck.json)：退出码 0，2026-11-11T16:31:53.049Z，11994ms；[原始输出](test-results/2026-11-11T16-31-53-049Z-v21-typecheck.log)
+- [lint](test-results/2026-11-11T16-32-05-046Z-v21-lint.json)：退出码 0，2026-11-11T16:32:05.046Z，9972ms；[原始输出](test-results/2026-11-11T16-32-05-046Z-v21-lint.log)
+- [format](test-results/2026-11-11T16-32-15-022Z-v21-format.json)：退出码 0，2026-11-11T16:32:15.022Z，39123ms；[原始输出](test-results/2026-11-11T16-32-15-022Z-v21-format.log)
+- [unit](test-results/2026-11-11T16-32-54-149Z-v21-unit.json)：退出码 0，2026-11-11T16:32:54.149Z，22522ms；[原始输出](test-results/2026-11-11T16-32-54-149Z-v21-unit.log)
+- [build](test-results/2026-11-11T16-33-16-674Z-v21-build.json)：退出码 0，2026-11-11T16:33:16.674Z，18809ms；[原始输出](test-results/2026-11-11T16-33-16-674Z-v21-build.log)
+- [e2e](test-results/2026-11-11T16-33-35-488Z-v21-e2e.json)：退出码 0，2026-11-11T16:33:35.488Z，215547ms；[原始输出](test-results/2026-11-11T16-33-35-488Z-v21-e2e.log)
 
 ## 快速入口
 

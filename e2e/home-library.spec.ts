@@ -1,6 +1,10 @@
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { mkdir } from 'node:fs/promises'
+import { readFileSync } from 'node:fs'
+const candidates = JSON.parse(
+  readFileSync('src/content/lexicon/candidates.json', 'utf8'),
+) as { entries: { themeId: string }[] }
 
 for (const [width, height] of [
   [320, 844],
@@ -89,7 +93,9 @@ for (const [width, height] of [
       await expect(page.locator('.theme-card')).toHaveCount(8)
       await page.locator('.theme-content-link[href="#/library/food"]').click()
       await expect(page).toHaveURL(/#\/library\/food$/)
-      await expect(page.locator('.entry-list > li')).toHaveCount(10)
+      await expect(page.locator('.entry-list > li')).toHaveCount(
+        candidates.entries.filter((entry) => entry.themeId === 'food').length,
+      )
       await page.goto('/#/library')
       await expect(page.locator('.theme-card')).toHaveCount(8)
       await expect(page.locator('.published-count')).toHaveText(

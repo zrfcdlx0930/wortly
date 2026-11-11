@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.0GitHub正式发布",
-  "currentStage": "v2-github-release",
+  "currentPhase": "V2.1词库扩充",
+  "currentStage": "v21-lexicon",
   "stages": [
     {
       "id": "foundation",
@@ -1635,6 +1635,49 @@
         "docs/competition/test-results/2026-11-04T13-32-56-704Z-github-push.log",
         "docs/v2-github-release/security-pre-push.json",
         "docs/v2-github-release/github-verification.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v21-lexicon",
+      "phase": "V2.1词库扩充",
+      "title": "A1词库扩充与可追溯质量核验",
+      "module": "lexicon",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/content/lexicon/",
+        "src/domain/lexicon/",
+        "tests/",
+        "e2e/",
+        "scripts/validate-lexicon.mjs",
+        "scripts/verify-v21-sources.mjs",
+        "docs/v21-lexicon/",
+        "docs/competition/",
+        "package.json",
+        "package-lock.json",
+        "src/pages/initial-state.test.tsx",
+        ".gitattributes"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v21-lexicon/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-11T16-22-59-358Z-unit.json",
+        "docs/competition/test-results/2026-11-11T16-25-50-557Z-typecheck.json",
+        "docs/competition/test-results/2026-11-11T16-29-17-769Z-v21-typecheck.json",
+        "docs/competition/test-results/2026-11-11T16-29-31-077Z-v21-lint.json",
+        "docs/competition/test-results/2026-11-11T16-29-40-315Z-v21-format.json",
+        "docs/competition/test-results/2026-11-11T16-30-19-774Z-v21-unit.json",
+        "docs/competition/test-results/2026-11-11T16-30-42-407Z-v21-build.json",
+        "docs/competition/test-results/2026-11-11T16-31-02-205Z-v21-e2e.json",
+        "docs/competition/test-results/2026-11-11T16-31-53-049Z-v21-typecheck.json",
+        "docs/competition/test-results/2026-11-11T16-32-05-046Z-v21-lint.json",
+        "docs/competition/test-results/2026-11-11T16-32-15-022Z-v21-format.json",
+        "docs/competition/test-results/2026-11-11T16-32-54-149Z-v21-unit.json",
+        "docs/competition/test-results/2026-11-11T16-33-16-674Z-v21-build.json",
+        "docs/competition/test-results/2026-11-11T16-33-35-488Z-v21-e2e.json",
+        "docs/v21-lexicon/verification.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

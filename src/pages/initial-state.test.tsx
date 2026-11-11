@@ -71,7 +71,7 @@ describe('阶段 01 默认未开始状态', () => {
     expect(screen.getAllByRole('article')).toHaveLength(8)
     const food = screen.getByRole('link', { name: /吃点什么/ })
     expect(food).toHaveAttribute('href', '/library/food')
-    expect(food).toHaveTextContent('0 个候选')
+    expect(food).toHaveTextContent('22 个候选')
     expect(food).toHaveTextContent('10 个已发布')
     expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
   })

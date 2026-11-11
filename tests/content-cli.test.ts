@@ -39,7 +39,7 @@ describe('项目JSON命令行校验', () => {
   it('真实候选文件通过并报告draft与发布数量', () => {
     const result = run()
     expect(result.status).toBe(0)
-    expect(result.stdout).toContain('draft 0，reviewed 0，published 80')
+    expect(result.stdout).toContain('draft 120，reviewed 0，published 80')
   })
   it('非法JSON给出清晰错误并以非零码退出', () => {
     const result = run(['--file', inputFile('{invalid')])

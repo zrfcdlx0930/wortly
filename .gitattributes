@@ -9,5 +9,6 @@ docs/competition/prompt-history/**/visible-messages* -whitespace
 docs/competition/test-results/*.log -whitespace
 # 本轮上传任务与证据原样副本需跨平台保持字节哈希，不转换换行。
 docs/competition/prompt-history/pre-guidance-20261031/original-prompt.txt -text -whitespace
+docs/competition/prompt-history/v21-lexicon/original-prompt.txt -text -whitespace
 submission/evidence/ai-dialogues/*.txt -text -whitespace
 submission/evidence/reproduce-*.log -text -whitespace

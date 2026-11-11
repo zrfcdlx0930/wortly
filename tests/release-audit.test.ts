@@ -65,8 +65,8 @@ describe('发布准备只读检查', () => {
       ),
     ).toMatchObject({ category: 'needs-changes', reviewStatus: 'draft' })
   })
-  it('80词Schema/主题分布/测验答案可检查，但不代替人工语义核验', () => {
-    expect(entries).toHaveLength(80)
+  it('200词Schema/主题分布/测验答案可检查，但不代替人工语义核验', () => {
+    expect(entries).toHaveLength(200)
     const result = auditQuestions(entries)
     expect(result.errors).toEqual([])
     expect(result.questionCount).toBeGreaterThan(320)

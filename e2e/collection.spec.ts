@@ -1,5 +1,9 @@
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
+import { readFileSync } from 'node:fs'
+const candidates = JSON.parse(
+  readFileSync('src/content/lexicon/candidates.json', 'utf8'),
+) as { entries: { themeId: string; review: { status: string } }[] }
 
 test('许可原文可从设置打开并在生产缓存后离线读取', async ({
   page,
@@ -17,9 +21,7 @@ test('许可原文可从设置打开并在生产缓存后离线读取', async ({
   await expect(page.locator('body')).toContainText('SIL OPEN FONT LICENSE')
 })
 
-test('八主题各10词，80个稳定ID不重复；预览不进入正式学习统计', async ({
-  page,
-}) => {
+test('八主题200个稳定ID不重复；80已发布与120草稿预览隔离', async ({ page }) => {
   const ids = new Set<string>()
   for (const theme of [
     'greetings',
@@ -32,10 +34,13 @@ test('八主题各10词，80个稳定ID不重复；预览不进入正式学习�
     'hobbies',
   ]) {
     await page.goto(`/#/library/${theme}`)
-    await expect(page.locator('.entry-list li')).toHaveCount(10)
-    await expect(page.locator('.draft-badge')).toHaveCount(10)
+    const words = candidates.entries.filter((entry) => entry.themeId === theme)
+    await expect(page.locator('.entry-list li')).toHaveCount(words.length)
+    await expect(page.locator('.draft-badge')).toHaveCount(words.length)
     await expect(page.locator('.draft-badge')).toHaveText(
-      Array(10).fill('published'),
+      words.map((word) =>
+        word.review.status === 'published' ? 'published' : 'draft · 待正式确认',
+      ),
     )
     for (const href of await page
       .locator('.entry-link')
@@ -47,7 +52,7 @@ test('八主题各10词，80个稳定ID不重复；预览不进入正式学习�
       ids.add(id)
     }
   }
-  expect(ids.size).toBe(80)
+  expect(ids.size).toBe(200)
   await page.goto('/#/words/wl-0016')
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await page.getByText('看看基础语法').click()

@@ -87,13 +87,15 @@ describe('07.5用户教学范围反馈不等于正式语言或发布批准', () 
     expect(JSON.stringify(byLemma('gern').grammar)).toContain('gerne')
   })
   it('本次真实负责人决定使80词发布，未把07.5旧反馈当本次批准', () => {
-    expect(previewEntries).toHaveLength(80)
+    expect(previewEntries.slice(0, 80)).toHaveLength(80)
     expect(
-      previewEntries.every(
-        (entry) =>
-          entry.review.status === 'published' &&
-          entry.review.pendingChecks.length === 0,
-      ),
+      previewEntries
+        .slice(0, 80)
+        .every(
+          (entry) =>
+            entry.review.status === 'published' &&
+            entry.review.pendingChecks.length === 0,
+        ),
     ).toBe(true)
     expect(publishedLexicon).toHaveLength(80)
     expect(

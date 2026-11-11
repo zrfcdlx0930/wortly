@@ -1,13 +1,24 @@
 import { themes } from '../themes.ts'
 import type { LexiconEntry } from './schema.ts'
 
-// 集合要求独立于单词Schema，隔离测试夹具不需要伪造80词。
+// 集合规模属于内容校验，学习、FSRS与数据库不依赖固定词数。
 export function collectionProblems(entries: readonly LexiconEntry[]): string[] {
   const errors: string[] = []
-  if (entries.length !== 80) errors.push(`总量应为80，实际${entries.length}`)
+  if (entries.length !== 200) errors.push(`总量应为200，实际${entries.length}`)
+  const expectedCounts = {
+    greetings: 18,
+    food: 32,
+    family: 21,
+    home: 31,
+    city: 34,
+    time: 20,
+    life: 29,
+    hobbies: 15,
+  }
   for (const theme of themes) {
     const count = entries.filter((entry) => entry.themeId === theme.id).length
-    if (count !== 10) errors.push(`${theme.id}应为10词，实际${count}`)
+    if (count !== expectedCounts[theme.id])
+      errors.push(`${theme.id}应为${expectedCounts[theme.id]}词，实际${count}`)
   }
   for (const entry of entries)
     if (entry.cefr !== 'A1') errors.push(`${entry.id}：集合仅接受A1候选标签`)

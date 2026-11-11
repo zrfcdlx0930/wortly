@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v21-lexicon",
+  "capturedAt": "2026-11-11T16:37:48.116Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天官方read_thread可见消息摘录；仅包含本轮任务与截至读取时的用户/助手正文，不包含工具或内部消息",
+  "sourceThreadId": "01a14d55-cfc8-7962-bc41-8cd1a1df4021",
+  "sourceInputSha256": "e1688b2b577621c1e8baa5becbf0040c75c68d804dd6a2202a15aa1d5a9da4f0",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a1cb60-163e-7960-a0a5-967c2dee28a7",
+      "sourceTurnStartedAt": null,
+      "text": "我们准备将 Wortly V2.0 升级为 V2.1，用于传智杯正式省赛的重新提交。\n\n本轮升级仅聚焦 A1 词库的扩充与数据质量，不增加其他功能，也不重新设计 UI。\n\n请先检查目前 80 个词汇的数据结构、分类、冠词、复数、释义、例句及其与学习系统的关联。\n\n目标是将词库扩充至约 200 个高质量、适合中文母语初学者的德语 A1 词汇，优先选择常见生活场景词汇，并合理增加可以用于 der / die / das 词性训练的名词。\n\n要求：\n\n1. 不添加重复词汇，保留现有 80 个词汇的 ID 和学习记录兼容性。\n2. 名词必须核对正确冠词与复数形式，中文释义及德语例句必须准确、自然。\n3. 使用可追溯的可靠词典或教学来源核验新增数据，记录核验来源；无法核实的词条不要加入正式词库。\n4. 保持现有主题分类合理，不为了凑数量添加不适合 A1 的词汇。\n5. 确保新增词汇能够正常参与新词学习、直接测试、FSRS 复习和词性专项训练。\n6. 不修改现有核心业务逻辑，不破坏 IndexedDB、备份恢复、离线能力及旧用户记录。\n7. 补充必要的自动化测试，运行完整回归检查。\n8. 创建独立的 V2.1 开发分支，保留已提交的 V2.0 版本。\n9. 不自动推送 GitHub，不自动部署 Cloudflare，不修改现有正式参赛材料。\n\n完成后报告实际新增数量、词性分布、核验来源、测试结果及人工验收方式。\n\n本轮完成后停止，等待我的人工验收。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af4938c4bb08191b68e250ad9719193",
+      "sourceTurnStartedAt": null,
+      "text": "我会沿用 Windows 环境，先核对 V2.0 分支、词库结构和发布校验规则，再创建独立的 V2.1 分支。新增词条会逐项保留实际来源；未能核实的内容不进入正式词库。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af493c0211c8191873af22d58323380",
+      "sourceTurnStartedAt": null,
+      "text": "当前工作区干净，已从正式 `master` 创建 `codex/v2.1-lexicon`。现有词库有 80 个已发布词条，审核机制要求新增内容经过人工确认才能发布；我会保留这道门槛，将有来源依据的新增词整理成可批量验收的候选集，不冒用 V2.0 的批准记录。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af494514f2c8191877d291a2d56cd6c",
+      "sourceTurnStartedAt": null,
+      "text": "已确认旧用户兼容的关键点：学习会话和备份按词条 ID、内容版本关联，追加词条不需要升级数据库，原 80 词也无需改动。另发现词库检查器把“80 词、每主题 10 词”写死了，我会仅调整这项集合约束，保留审核门槛和学习逻辑。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af4951866f88191bda015313bc7d60b",
+      "sourceTurnStartedAt": null,
+      "text": "已下载歌德学院官方 A1 词表，并开始逐页核对候选词的词性、冠词和复数。选词以食物、居家、出行和日常生活为主；词表中未定位到的候选会替换掉。对 E-Mail 的地区用法、Bank 的不同义项及物质名词，我会明确本项目采用的教学范围。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af496023fa481918fcaa28ad4c26fff",
+      "sourceTurnStartedAt": null,
+      "text": "已整理出 120 个新增候选：100 个名词、20 个形容词，连同原词库共 200 词。来源比对发现了需要特别区分的情况，例如 Bank 在“银行”义下的复数是 Banken，Balkon 有多个复数形式，Frühstück 也有可用复数；这些已落实到数据和审核说明。接下来验证测验生成、旧记录兼容性及草稿隔离。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af496a9655481918152592ab281eedb",
+      "sourceTurnStartedAt": null,
+      "text": "词库已追加完成，原 80 词及其审批文件保持不变，8 个主题 ID 也未改变。新增的自动化检查已能发现来源缺失、冠词或复数不匹配；流程测试会在内存中使用发布态副本验证新增词，生产数据仍保持待审核状态。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_0b86e1ec69af00c5016af4972c508c8191b6863b0f6ad77a2c",
+      "sourceTurnStartedAt": null,
+      "text": "首轮完整单元测试发现一处旧断言仍假定“没有候选词”，已改为检查本次实际的 22 个食物类候选词。新增兼容性测试也补上了恢复操作所需的词性记录版本号，继续使用原有并发保护规则；没有改动学习或存储实现。\n",
+      "textRedacted": false
+    }
+  ]
+}

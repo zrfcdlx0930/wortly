@@ -1,0 +1,51 @@
+{
+  "verifiedAt": "2026-11-11T16:40:34.068Z",
+  "environment": "Windows / Node.js v24.20.0",
+  "branch": "codex/v2.1-lexicon",
+  "sourceCheck": {
+    "startedAt": "2026-11-11T16:40:33.796Z",
+    "endedAt": "2026-11-11T16:40:33.942Z",
+    "command": ["node", "scripts/verify-v21-sources.mjs"],
+    "exitCode": 0,
+    "output": "120条新增数据：成功访问记录、A1页码、冠词及选定复数对照通过；人工终审与发布仍独立。\n"
+  },
+  "checks": {
+    "typecheck": {
+      "report": "docs/competition/test-results/2026-11-11T16-31-53-049Z-v21-typecheck.json",
+      "exitCode": 0
+    },
+    "lint": {
+      "report": "docs/competition/test-results/2026-11-11T16-32-05-046Z-v21-lint.json",
+      "exitCode": 0
+    },
+    "format": {
+      "report": "docs/competition/test-results/2026-11-11T16-32-15-022Z-v21-format.json",
+      "exitCode": 0
+    },
+    "unit": {
+      "report": "docs/competition/test-results/2026-11-11T16-32-54-149Z-v21-unit.json",
+      "exitCode": 0
+    },
+    "build": {
+      "report": "docs/competition/test-results/2026-11-11T16-33-16-674Z-v21-build.json",
+      "exitCode": 0
+    },
+    "e2e": {
+      "report": "docs/competition/test-results/2026-11-11T16-33-35-488Z-v21-e2e.json",
+      "exitCode": 0
+    }
+  },
+  "unitPassed": 218,
+  "chromiumPassed": 116,
+  "protectedDiff": [],
+  "testedSourceUnchanged": true,
+  "published": 80,
+  "newDrafts": 120,
+  "unverified": [
+    "Safari",
+    "Firefox",
+    "真实手机",
+    "新增词人工语言终审及发布批准"
+  ],
+  "deployment": "未推送、未部署"
+}

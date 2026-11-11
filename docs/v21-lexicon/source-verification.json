@@ -1,0 +1,2716 @@
+{
+  "generatedAt": "2026-11-11T16:21:02.534Z",
+  "method": "实际HTTP访问、HTML词形模板提取与候选值对照；AI辅助整理，不是人工语言批准。完整HTML/PDF仅本地保留。",
+  "dictionary": [
+    {
+      "lemma": "Land",
+      "url": "https://de.wiktionary.org/wiki/Land",
+      "finalUrl": "https://de.wiktionary.org/wiki/Land",
+      "observedAt": "2026-11-11T16:16:38.952Z",
+      "httpStatus": 200,
+      "sha256": "5c46d474e356661641d98fd88051d57f588e969088985407fc61317df44cffb2",
+      "revision": "10810011",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Land",
+          "Nominativ Plural 1": "Länder",
+          "Nominativ Plural 2": "Lande"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Adresse",
+      "url": "https://de.wiktionary.org/wiki/Adresse",
+      "finalUrl": "https://de.wiktionary.org/wiki/Adresse",
+      "observedAt": "2026-11-11T16:16:38.921Z",
+      "httpStatus": 200,
+      "sha256": "45eb6a95b3b1c1b2f1107145285e940c6c7c90fb4a04bbe809df1dde5ea9ec72",
+      "revision": "10717599",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Adresse",
+          "Nominativ Plural": "Adressen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Sprache",
+      "url": "https://de.wiktionary.org/wiki/Sprache",
+      "finalUrl": "https://de.wiktionary.org/wiki/Sprache",
+      "observedAt": "2026-11-11T16:16:38.953Z",
+      "httpStatus": 200,
+      "sha256": "f40617d1f045f0fc0003c125a1529ee62635c2c7783887d2cbd6397947d3608e",
+      "revision": "10733893",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Sprache",
+          "Nominativ Plural": "Sprachen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "E-Mail",
+      "url": "https://de.wiktionary.org/wiki/E-Mail",
+      "finalUrl": "https://de.wiktionary.org/wiki/E-Mail",
+      "observedAt": "2026-11-11T16:16:42.255Z",
+      "httpStatus": 200,
+      "sha256": "3baa794ff2747ce4e5973ec6c86117cbae2176b67337cdced6f8253872406798",
+      "revision": "10716647",
+      "templates": [
+        {
+          "Genus 1": "f",
+          "Genus 2": "n",
+          "Nominativ Singular 1": "E-Mail",
+          "Nominativ Singular 2": "E-Mail",
+          "Nominativ Plural": "E-Mails"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Telefon",
+      "url": "https://de.wiktionary.org/wiki/Telefon",
+      "finalUrl": "https://de.wiktionary.org/wiki/Telefon",
+      "observedAt": "2026-11-11T16:16:42.254Z",
+      "httpStatus": 200,
+      "sha256": "1db3ac993cb5925d5641e008334e7201a9430ace3a986331fc0181e6dc43484e",
+      "revision": "10679791",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Telefon",
+          "Nominativ Plural": "Telefone"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Nummer",
+      "url": "https://de.wiktionary.org/wiki/Nummer",
+      "finalUrl": "https://de.wiktionary.org/wiki/Nummer",
+      "observedAt": "2026-11-11T16:16:42.253Z",
+      "httpStatus": 200,
+      "sha256": "4998f9791d95422ae6b788068f6f5d4a85e5f00d5f7c3d2924597b7a1bfbb5f7",
+      "revision": "10629355",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Nummer",
+          "Nominativ Plural": "Nummern"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Formular",
+      "url": "https://de.wiktionary.org/wiki/Formular",
+      "finalUrl": "https://de.wiktionary.org/wiki/Formular",
+      "observedAt": "2026-11-11T16:16:43.917Z",
+      "httpStatus": 200,
+      "sha256": "aed231ae48af3afb67acde7ad0e81b6c775bebe73500deb9d7d53801e7e49f2d",
+      "revision": "10587946",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Formular",
+          "Nominativ Plural": "Formulare"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Birne",
+      "url": "https://de.wiktionary.org/wiki/Birne",
+      "finalUrl": "https://de.wiktionary.org/wiki/Birne",
+      "observedAt": "2026-11-11T16:16:43.919Z",
+      "httpStatus": 200,
+      "sha256": "aa775c46b0d33fd3a34a535df8c0a70531d90a10e38475ce03c96e735b09e5e0",
+      "revision": "10673409",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Birne",
+          "Nominativ Plural": "Birnen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Beruf",
+      "url": "https://de.wiktionary.org/wiki/Beruf",
+      "finalUrl": "https://de.wiktionary.org/wiki/Beruf",
+      "observedAt": "2026-11-11T16:16:43.918Z",
+      "httpStatus": 200,
+      "sha256": "cafebb173b03077c92d42b483316bf01bf9d5a31575cfaefe9be2372f424813b",
+      "revision": "10801561",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Beruf",
+          "Nominativ Plural": "Berufe"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Reis",
+      "url": "https://de.wiktionary.org/wiki/Reis",
+      "finalUrl": "https://de.wiktionary.org/wiki/Reis",
+      "observedAt": "2026-11-11T16:16:44.968Z",
+      "httpStatus": 200,
+      "sha256": "34d5f0ab9ecd86f8a88b168eacb2acd5941a28c2129aafae41e265a2643461eb",
+      "revision": "10656571",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Reis",
+          "Nominativ Plural": "Reise"
+        },
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Reis",
+          "Nominativ Plural": "Reiser"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Kartoffel",
+      "url": "https://de.wiktionary.org/wiki/Kartoffel",
+      "finalUrl": "https://de.wiktionary.org/wiki/Kartoffel",
+      "observedAt": "2026-11-11T16:16:44.968Z",
+      "httpStatus": 200,
+      "sha256": "9791a46a9bfa4e0cbb59075ed37bdcecc4e0b12632672fc36033de6dfc5b7eb7",
+      "revision": "10787200",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Kartoffel",
+          "Nominativ Plural": "Kartoffeln"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Tomate",
+      "url": "https://de.wiktionary.org/wiki/Tomate",
+      "finalUrl": "https://de.wiktionary.org/wiki/Tomate",
+      "observedAt": "2026-11-11T16:16:44.967Z",
+      "httpStatus": 200,
+      "sha256": "7bd1193ece9efbcd46c66c88b4ee84b3a517b2f14c7d7ee343376b3d58517c85",
+      "revision": "10682110",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Tomate",
+          "Nominativ Plural": "Tomaten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Fisch",
+      "url": "https://de.wiktionary.org/wiki/Fisch",
+      "finalUrl": "https://de.wiktionary.org/wiki/Fisch",
+      "observedAt": "2026-11-11T16:16:46.959Z",
+      "httpStatus": 200,
+      "sha256": "21fefdba48760364a799f852ce922fba14b09340a19d127fb28fabfb8842f6fd",
+      "revision": "10772805",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Fisch",
+          "Nominativ Plural": "Fische"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Käse",
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4se",
+      "finalUrl": "https://de.wiktionary.org/wiki/K%C3%A4se",
+      "observedAt": "2026-11-11T16:16:46.959Z",
+      "httpStatus": 200,
+      "sha256": "ae412e4aaaa8ebbf82e04cc8266cc2c18c2189d94f6a8daf47b54a4329b1f8c9",
+      "revision": "10791146",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Käse",
+          "Nominativ Plural": "Käse"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Fleisch",
+      "url": "https://de.wiktionary.org/wiki/Fleisch",
+      "finalUrl": "https://de.wiktionary.org/wiki/Fleisch",
+      "observedAt": "2026-11-11T16:16:46.958Z",
+      "httpStatus": 200,
+      "sha256": "3f552ced7e8af51649f5c672c5c69f4d13e047c103b76546a28d6aae9d42d0cd",
+      "revision": "10821737",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Fleisch",
+          "Nominativ Plural": "—"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Kuchen",
+      "url": "https://de.wiktionary.org/wiki/Kuchen",
+      "finalUrl": "https://de.wiktionary.org/wiki/Kuchen",
+      "observedAt": "2026-11-11T16:16:48.895Z",
+      "httpStatus": 200,
+      "sha256": "c2de865f72a68e86b0cd5652c4fdb9e37c9872c0d9e26980dae9974555c23f75",
+      "revision": "10805936",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Kuchen",
+          "Nominativ Plural": "Kuchen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Brötchen",
+      "url": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
+      "finalUrl": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
+      "observedAt": "2026-11-11T16:16:48.894Z",
+      "httpStatus": 200,
+      "sha256": "bdc271b86203eedee35bbb95ab7b8c4e4df16fa164eaa6f0e860ee15e96bb0b1",
+      "revision": "10731486",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Brötchen",
+          "Nominativ Plural": "Brötchen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Butter",
+      "url": "https://de.wiktionary.org/wiki/Butter",
+      "finalUrl": "https://de.wiktionary.org/wiki/Butter",
+      "observedAt": "2026-11-11T16:16:48.894Z",
+      "httpStatus": 200,
+      "sha256": "79faf4d44790391e02423d2f818f8e6e968a74da6a474e430f61b9b8fcb4ed6c",
+      "revision": "10680651",
+      "templates": [
+        {
+          "Genus 1": "f",
+          "Genus 2": "m",
+          "Genus 3": "n",
+          "Nominativ Singular 1": "Butter",
+          "Nominativ Singular 2": "Butter",
+          "Nominativ Singular 3": "Butter",
+          "Nominativ Plural": "—"
+        },
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Butter",
+          "Nominativ Plural": "Butters"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Salz",
+      "url": "https://de.wiktionary.org/wiki/Salz",
+      "finalUrl": "https://de.wiktionary.org/wiki/Salz",
+      "observedAt": "2026-11-11T16:16:51.476Z",
+      "httpStatus": 200,
+      "sha256": "c9b17d910eccdb8e6b254e3ccb489db1d68feaec1942ac52a9c1550e0f4a369d",
+      "revision": "10808481",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Salz",
+          "Nominativ Plural": "Salze"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Öl",
+      "url": "https://de.wiktionary.org/wiki/%C3%96l",
+      "finalUrl": "https://de.wiktionary.org/wiki/%C3%96l",
+      "observedAt": "2026-11-11T16:16:51.475Z",
+      "httpStatus": 200,
+      "sha256": "1adcf2b513531aa1e992dd06c4f953305f5ae523ca429329d91e0a42975db5fa",
+      "revision": "10730206",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Öl",
+          "Nominativ Plural": "Öle"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Frühstück",
+      "url": "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck",
+      "finalUrl": "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck",
+      "observedAt": "2026-11-11T16:16:51.476Z",
+      "httpStatus": 200,
+      "sha256": "a46db317d5069b18b4000e4a6f839b67e872b18727b670991d6273a8d462139c",
+      "revision": "10700344",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Frühstück",
+          "Nominativ Plural": "Frühstücke"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Obst",
+      "url": "https://de.wiktionary.org/wiki/Obst",
+      "finalUrl": "https://de.wiktionary.org/wiki/Obst",
+      "observedAt": "2026-11-11T16:16:53.471Z",
+      "httpStatus": 200,
+      "sha256": "074b706ca057afdf2cb7d13219c90e2d468ed8ad3a23da9abb0698617e783c58",
+      "revision": "10629361",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Obst",
+          "Nominativ Plural": "—"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Gemüse",
+      "url": "https://de.wiktionary.org/wiki/Gem%C3%BCse",
+      "finalUrl": "https://de.wiktionary.org/wiki/Gem%C3%BCse",
+      "observedAt": "2026-11-11T16:16:53.472Z",
+      "httpStatus": 200,
+      "sha256": "6a6ac74e33e196f4a3d3570e0c4f0445df073ac02bd49cc8f9a60ad41620013b",
+      "revision": "10682118",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Gemüse",
+          "Nominativ Plural": "Gemüse"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Salat",
+      "url": "https://de.wiktionary.org/wiki/Salat",
+      "finalUrl": "https://de.wiktionary.org/wiki/Salat",
+      "observedAt": "2026-11-11T16:16:53.470Z",
+      "httpStatus": 200,
+      "sha256": "f96f38d9d911f16fb614da88440426de188bb7af89320aed663f050d3e7cc769",
+      "revision": "10716111",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Salat",
+          "Nominativ Plural": "Salate"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Person",
+      "url": "https://de.wiktionary.org/wiki/Person",
+      "finalUrl": "https://de.wiktionary.org/wiki/Person",
+      "observedAt": "2026-11-11T16:16:54.839Z",
+      "httpStatus": 200,
+      "sha256": "492c9524861d24e1a04fb88fd59f282289e85630b1f6bdd4f0d2bcf24f156a54",
+      "revision": "10575827",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Person",
+          "Nominativ Plural": "Personen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Bier",
+      "url": "https://de.wiktionary.org/wiki/Bier",
+      "finalUrl": "https://de.wiktionary.org/wiki/Bier",
+      "observedAt": "2026-11-11T16:16:54.839Z",
+      "httpStatus": 200,
+      "sha256": "bc9ccf949b2a3e62042cea9680295bb89c941b13493b7b011f8ddb2f9ab35f0d",
+      "revision": "10737184",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Bier",
+          "Nominativ Plural": "Biere"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Saft",
+      "url": "https://de.wiktionary.org/wiki/Saft",
+      "finalUrl": "https://de.wiktionary.org/wiki/Saft",
+      "observedAt": "2026-11-11T16:16:54.838Z",
+      "httpStatus": 200,
+      "sha256": "549d52bd0dbcb0bf09b5c920de3147d6462029d7b82d9edbde83f003a78f47c1",
+      "revision": "10655428",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Saft",
+          "Nominativ Plural": "Säfte"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Tochter",
+      "url": "https://de.wiktionary.org/wiki/Tochter",
+      "finalUrl": "https://de.wiktionary.org/wiki/Tochter",
+      "observedAt": "2026-11-11T16:16:56.325Z",
+      "httpStatus": 200,
+      "sha256": "f5f4e80ce376a5764a088639f75fad12becdf441305b464801d47f6b389f1d75",
+      "revision": "10629869",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Tochter",
+          "Nominativ Plural": "Töchter"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Sohn",
+      "url": "https://de.wiktionary.org/wiki/Sohn",
+      "finalUrl": "https://de.wiktionary.org/wiki/Sohn",
+      "observedAt": "2026-11-11T16:16:56.325Z",
+      "httpStatus": 200,
+      "sha256": "02a56462df2e5cf8f3cc5ae0c87157fab10c076d47ae792bf5088f466e2b4218",
+      "revision": "10580848",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Sohn",
+          "Nominativ Plural": "Söhne"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Baby",
+      "url": "https://de.wiktionary.org/wiki/Baby",
+      "finalUrl": "https://de.wiktionary.org/wiki/Baby",
+      "observedAt": "2026-11-11T16:16:56.325Z",
+      "httpStatus": 200,
+      "sha256": "0c7bdf3ba27ee9533994277401fb091abb3a18cadd5ea13640a2ea6e4858cf25",
+      "revision": "10718870",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Baby",
+          "Nominativ Plural": "Babys"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Großvater",
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fvater",
+      "finalUrl": "https://de.wiktionary.org/wiki/Gro%C3%9Fvater",
+      "observedAt": "2026-11-11T16:16:58.070Z",
+      "httpStatus": 200,
+      "sha256": "b5e1c73e8b0a2d9137c4190f1bf925475473af7b30e731d6ee5aa9f4be6a415b",
+      "revision": "9799004",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Großvater",
+          "Nominativ Plural": "Großväter"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Großmutter",
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fmutter",
+      "finalUrl": "https://de.wiktionary.org/wiki/Gro%C3%9Fmutter",
+      "observedAt": "2026-11-11T16:16:58.070Z",
+      "httpStatus": 200,
+      "sha256": "568400851dea888d0817e65fe51b7a9f3daa889c1cd535804f4620a2eb52bcd5",
+      "revision": "10602603",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Großmutter",
+          "Nominativ Plural": "Großmütter"
+        },
+        {
+          "Genus": "0",
+          "Nominativ Singular": "Großmutter",
+          "Nominativ Plural": "—"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Junge",
+      "url": "https://de.wiktionary.org/wiki/Junge",
+      "finalUrl": "https://de.wiktionary.org/wiki/Junge",
+      "observedAt": "2026-11-11T16:16:58.070Z",
+      "httpStatus": 200,
+      "sha256": "c85de9cb62d1a90310d0bc00332e48a1183f0c49f46fb67f8dea44ee11fd4d7f",
+      "revision": "10801937",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Junge",
+          "Nominativ Plural 1": "Jungen",
+          "Nominativ Plural 2": "Jungs",
+          "Nominativ Plural 3": "Jungens"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Lehrerin",
+      "url": "https://de.wiktionary.org/wiki/Lehrerin",
+      "finalUrl": "https://de.wiktionary.org/wiki/Lehrerin",
+      "observedAt": "2026-11-11T16:16:59.837Z",
+      "httpStatus": 200,
+      "sha256": "bf69d293ece0e316008d8272b35997e59572afb6aaf85272bf404c812162c342",
+      "revision": "10556359",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Lehrerin",
+          "Nominativ Plural": "Lehrerinnen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Mädchen",
+      "url": "https://de.wiktionary.org/wiki/M%C3%A4dchen",
+      "finalUrl": "https://de.wiktionary.org/wiki/M%C3%A4dchen",
+      "observedAt": "2026-11-11T16:16:59.836Z",
+      "httpStatus": 200,
+      "sha256": "69f642af3d81a12c108d945d2a2db76dddc5e40c8dbd1a6e4ef102bb81c5b994",
+      "revision": "10656415",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Mädchen",
+          "Nominativ Plural 1": "Mädchen",
+          "Nominativ Plural 2": "Mädchens"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Lehrer",
+      "url": "https://de.wiktionary.org/wiki/Lehrer",
+      "finalUrl": "https://de.wiktionary.org/wiki/Lehrer",
+      "observedAt": "2026-11-11T16:16:59.836Z",
+      "httpStatus": 200,
+      "sha256": "d70adb9af2006224bcf654cebcecf00dfcac2d87fc5d34c5a09b80b90e70705a",
+      "revision": "10710446",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Lehrer",
+          "Nominativ Plural": "Lehrer"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Bad",
+      "url": "https://de.wiktionary.org/wiki/Bad",
+      "finalUrl": "https://de.wiktionary.org/wiki/Bad",
+      "observedAt": "2026-11-11T16:17:01.355Z",
+      "httpStatus": 200,
+      "sha256": "a3add65624398459f9fb749dbd5cf2200fd749d1851af8a5dfbff75b979cd1ff",
+      "revision": "10718875",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Bad",
+          "Nominativ Plural": "Bäder"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Wohnung",
+      "url": "https://de.wiktionary.org/wiki/Wohnung",
+      "finalUrl": "https://de.wiktionary.org/wiki/Wohnung",
+      "observedAt": "2026-11-11T16:17:01.354Z",
+      "httpStatus": 200,
+      "sha256": "4f4a606838dd3a44489c258151bb9ba4e25f8d3e9ebc5629c239826b5309789c",
+      "revision": "10760571",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Wohnung",
+          "Nominativ Plural": "Wohnungen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Balkon",
+      "url": "https://de.wiktionary.org/wiki/Balkon",
+      "finalUrl": "https://de.wiktionary.org/wiki/Balkon",
+      "observedAt": "2026-11-11T16:17:01.355Z",
+      "httpStatus": 200,
+      "sha256": "d4148aac6ac10d41e102d339132105dca248163940f43ae7f7ab50336599bb21",
+      "revision": "10680586",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Balkon",
+          "Nominativ Plural 1": "Balkons",
+          "Nominativ Plural 2": "Balkone"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Sofa",
+      "url": "https://de.wiktionary.org/wiki/Sofa",
+      "finalUrl": "https://de.wiktionary.org/wiki/Sofa",
+      "observedAt": "2026-11-11T16:17:02.725Z",
+      "httpStatus": 200,
+      "sha256": "7715c22f998f07a6295f69ec23f09606fdddcae30bbd28a196a854f155ce265b",
+      "revision": "10390164",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Sofa",
+          "Nominativ Plural": "Sofas"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Schrank",
+      "url": "https://de.wiktionary.org/wiki/Schrank",
+      "finalUrl": "https://de.wiktionary.org/wiki/Schrank",
+      "observedAt": "2026-11-11T16:17:02.725Z",
+      "httpStatus": 200,
+      "sha256": "eefbbe69cd020ded3edea23a6eb9c0259535f9646bed8b952b5ea5d3abf17708",
+      "revision": "10527849",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Schrank",
+          "Nominativ Plural": "Schränke"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Garten",
+      "url": "https://de.wiktionary.org/wiki/Garten",
+      "finalUrl": "https://de.wiktionary.org/wiki/Garten",
+      "observedAt": "2026-11-11T16:17:02.725Z",
+      "httpStatus": 200,
+      "sha256": "1f3e9dd5837923b44f8b3ae7886de848eb57d15f7724863581574d3813ee8e68",
+      "revision": "10770553",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Garten",
+          "Nominativ Plural": "Gärten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Kühlschrank",
+      "url": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+      "finalUrl": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+      "observedAt": "2026-11-11T16:17:04.094Z",
+      "httpStatus": 200,
+      "sha256": "688ac6dd38b81226889b8e63252a271ffce28ce3e08761fc4d2ea1e0d857b0c9",
+      "revision": "10606994",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Kühlschrank",
+          "Nominativ Plural": "Kühlschränke"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Dusche",
+      "url": "https://de.wiktionary.org/wiki/Dusche",
+      "finalUrl": "https://de.wiktionary.org/wiki/Dusche",
+      "observedAt": "2026-11-11T16:17:04.094Z",
+      "httpStatus": 200,
+      "sha256": "5a28d3fb449da6b03155e29d3d1d5f410c010124276d1075345fcfc6148ed38d",
+      "revision": "10195476",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Dusche",
+          "Nominativ Plural": "Duschen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Bild",
+      "url": "https://de.wiktionary.org/wiki/Bild",
+      "finalUrl": "https://de.wiktionary.org/wiki/Bild",
+      "observedAt": "2026-11-11T16:17:04.093Z",
+      "httpStatus": 200,
+      "sha256": "b5c230f6243663cb3ef96129c597b0068148ce6b09a9fed789c5439c99fb161f",
+      "revision": "10821274",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Bild",
+          "Nominativ Plural": "Bilder"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Toilette",
+      "url": "https://de.wiktionary.org/wiki/Toilette",
+      "finalUrl": "https://de.wiktionary.org/wiki/Toilette",
+      "observedAt": "2026-11-11T16:17:06.053Z",
+      "httpStatus": 200,
+      "sha256": "29731cf05c7b47320d0e42f94b4b1a9b7101f2b554b7073974e4852dc18a448e",
+      "revision": "10733666",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Toilette",
+          "Nominativ Plural": "Toiletten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Herd",
+      "url": "https://de.wiktionary.org/wiki/Herd",
+      "finalUrl": "https://de.wiktionary.org/wiki/Herd",
+      "observedAt": "2026-11-11T16:17:06.055Z",
+      "httpStatus": 200,
+      "sha256": "2ee950323b89bc5286a6b00638ba2b3f3af40a00e02fac5019e8d473c56467fc",
+      "revision": "10812402",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Herd",
+          "Nominativ Plural": "Herde"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Schlüssel",
+      "url": "https://de.wiktionary.org/wiki/Schl%C3%BCssel",
+      "finalUrl": "https://de.wiktionary.org/wiki/Schl%C3%BCssel",
+      "observedAt": "2026-11-11T16:17:06.054Z",
+      "httpStatus": 200,
+      "sha256": "0a912ae59024e812d201e6309c10b6789cb0b76a9c3bb4d55b8372b3c7d62957",
+      "revision": "10580518",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Schlüssel",
+          "Nominativ Plural": "Schlüssel"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Tasche",
+      "url": "https://de.wiktionary.org/wiki/Tasche",
+      "finalUrl": "https://de.wiktionary.org/wiki/Tasche",
+      "observedAt": "2026-11-11T16:17:07.152Z",
+      "httpStatus": 200,
+      "sha256": "6c2e2d0eab901677d408bcdce80fe8058cdd11c1a1391840d3b58cd1cac165ad",
+      "revision": "10779686",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Tasche",
+          "Nominativ Plural": "Taschen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Blume",
+      "url": "https://de.wiktionary.org/wiki/Blume",
+      "finalUrl": "https://de.wiktionary.org/wiki/Blume",
+      "observedAt": "2026-11-11T16:17:07.151Z",
+      "httpStatus": 200,
+      "sha256": "fb51e1793de54360f41a18cf47ffbe3232858cf2e18850aee004a7ec5241006e",
+      "revision": "10782585",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Blume",
+          "Nominativ Plural": "Blumen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Treppe",
+      "url": "https://de.wiktionary.org/wiki/Treppe",
+      "finalUrl": "https://de.wiktionary.org/wiki/Treppe",
+      "observedAt": "2026-11-11T16:17:07.153Z",
+      "httpStatus": 200,
+      "sha256": "f9458f797ded6567ad7fc15a6fcfe998bf504f3b98f0c4f00bbcdccd01dd3dc4",
+      "revision": "10637720",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Treppe",
+          "Nominativ Plural": "Treppen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Glas",
+      "url": "https://de.wiktionary.org/wiki/Glas",
+      "finalUrl": "https://de.wiktionary.org/wiki/Glas",
+      "observedAt": "2026-11-11T16:17:08.491Z",
+      "httpStatus": 200,
+      "sha256": "cc5fe084d1e6fe8766dc7b897a820e7ffb28991e7a40527edd4022bd80040e99",
+      "revision": "10775169",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Glas",
+          "Nominativ Plural": "Gläser"
+        },
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Glas",
+          "Nominativ Plural": "Glasen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Flasche",
+      "url": "https://de.wiktionary.org/wiki/Flasche",
+      "finalUrl": "https://de.wiktionary.org/wiki/Flasche",
+      "observedAt": "2026-11-11T16:17:08.491Z",
+      "httpStatus": 200,
+      "sha256": "2f155a41bf55380380380b2c1bcc84000d05b2889347e55d74e23dc92437a616",
+      "revision": "10823005",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Flasche",
+          "Nominativ Plural": "Flaschen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Tasse",
+      "url": "https://de.wiktionary.org/wiki/Tasse",
+      "finalUrl": "https://de.wiktionary.org/wiki/Tasse",
+      "observedAt": "2026-11-11T16:17:08.491Z",
+      "httpStatus": 200,
+      "sha256": "6bfe9c1a7aed3fea87c85e566fd17904944e255978a2f90510769e4578c1a66c",
+      "revision": "10629827",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Tasse",
+          "Nominativ Plural": "Tassen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Supermarkt",
+      "url": "https://de.wiktionary.org/wiki/Supermarkt",
+      "finalUrl": "https://de.wiktionary.org/wiki/Supermarkt",
+      "observedAt": "2026-11-11T16:17:10.176Z",
+      "httpStatus": 200,
+      "sha256": "d7cafea75449f0c3e096d75c61d101add382216f906f85005a083744f1b5fa8d",
+      "revision": "10407805",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Supermarkt",
+          "Nominativ Plural": "Supermärkte"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Restaurant",
+      "url": "https://de.wiktionary.org/wiki/Restaurant",
+      "finalUrl": "https://de.wiktionary.org/wiki/Restaurant",
+      "observedAt": "2026-11-11T16:17:10.176Z",
+      "httpStatus": 200,
+      "sha256": "961cc493540f09485675f98f1b4d3cab35dc1bf282508c133453aa441061cfb4",
+      "revision": "10737227",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Restaurant",
+          "Nominativ Plural": "Restaurants"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Hotel",
+      "url": "https://de.wiktionary.org/wiki/Hotel",
+      "finalUrl": "https://de.wiktionary.org/wiki/Hotel",
+      "observedAt": "2026-11-11T16:17:10.175Z",
+      "httpStatus": 200,
+      "sha256": "49f7fb4c1465705aa28a2a7b2b12b10a5268edad8c077035c8522cde9cd9a9f7",
+      "revision": "10655467",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Hotel",
+          "Nominativ Plural": "Hotels"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Bäckerei",
+      "url": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+      "finalUrl": "https://de.wiktionary.org/wiki/B%C3%A4ckerei",
+      "observedAt": "2026-11-11T16:17:12.150Z",
+      "httpStatus": 200,
+      "sha256": "f287c8aa45926224701139442534bfb29ce6ea9a94ca47f3bf9cd2861f4ec6d6",
+      "revision": "10265770",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Bäckerei",
+          "Nominativ Plural": "Bäckereien"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Praxis",
+      "url": "https://de.wiktionary.org/wiki/Praxis",
+      "finalUrl": "https://de.wiktionary.org/wiki/Praxis",
+      "observedAt": "2026-11-11T16:17:12.150Z",
+      "httpStatus": 200,
+      "sha256": "468a0d7884f900eb21928e50ce453804e3e4420bafc66a483b166f577917d72e",
+      "revision": "10691213",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Praxis",
+          "Nominativ Plural 1": "Praxen",
+          "Nominativ Plural 2": "Praktiken"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Apotheke",
+      "url": "https://de.wiktionary.org/wiki/Apotheke",
+      "finalUrl": "https://de.wiktionary.org/wiki/Apotheke",
+      "observedAt": "2026-11-11T16:17:12.150Z",
+      "httpStatus": 200,
+      "sha256": "c82e4533f3c167d788b47e2bb760d3f5c1044e07385dff74495c9ea05dad23e1",
+      "revision": "10692784",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Apotheke",
+          "Nominativ Plural": "Apotheken"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Haltestelle",
+      "url": "https://de.wiktionary.org/wiki/Haltestelle",
+      "finalUrl": "https://de.wiktionary.org/wiki/Haltestelle",
+      "observedAt": "2026-11-11T16:17:14.234Z",
+      "httpStatus": 200,
+      "sha256": "6ae4582295726a8f95d86b1321ce755a7962b492ec1ee265892ef958c84b8235",
+      "revision": "10118286",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Haltestelle",
+          "Nominativ Plural": "Haltestellen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Flughafen",
+      "url": "https://de.wiktionary.org/wiki/Flughafen",
+      "finalUrl": "https://de.wiktionary.org/wiki/Flughafen",
+      "observedAt": "2026-11-11T16:17:14.234Z",
+      "httpStatus": 200,
+      "sha256": "ca4e01184a6405452eeadbd7af0345416f20a6974d92d6d3e792cb8962b2501c",
+      "revision": "10799762",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Flughafen",
+          "Nominativ Plural": "Flughäfen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Schule",
+      "url": "https://de.wiktionary.org/wiki/Schule",
+      "finalUrl": "https://de.wiktionary.org/wiki/Schule",
+      "observedAt": "2026-11-11T16:17:14.233Z",
+      "httpStatus": 200,
+      "sha256": "d4f0343707bce8284d7bda0ac81c066dcd1e8670e2055110a89bd68a438a57fc",
+      "revision": "10809837",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Schule",
+          "Nominativ Plural": "Schulen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Taxi",
+      "url": "https://de.wiktionary.org/wiki/Taxi",
+      "finalUrl": "https://de.wiktionary.org/wiki/Taxi",
+      "observedAt": "2026-11-11T16:17:16.025Z",
+      "httpStatus": 200,
+      "sha256": "9a898ab48c3ae468209f2567c56d1e1e057751f187b334408c58e52ac349707b",
+      "revision": "10655455",
+      "templates": [
+        {
+          "Genus 1": "n",
+          "Genus 2": "m",
+          "Nominativ Singular 1": "Taxi",
+          "Nominativ Singular 2": "Taxi",
+          "Nominativ Plural 1": "Taxis",
+          "Nominativ Plural 2": "Taxen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Fahrrad",
+      "url": "https://de.wiktionary.org/wiki/Fahrrad",
+      "finalUrl": "https://de.wiktionary.org/wiki/Fahrrad",
+      "observedAt": "2026-11-11T16:17:16.025Z",
+      "httpStatus": 200,
+      "sha256": "b95c9d2a90ef60fef0f4b390c0f6c84a5f00e78af04fb6b2587571c209669770",
+      "revision": "10663346",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Fahrrad",
+          "Nominativ Plural": "Fahrräder"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Fahrkarte",
+      "url": "https://de.wiktionary.org/wiki/Fahrkarte",
+      "finalUrl": "https://de.wiktionary.org/wiki/Fahrkarte",
+      "observedAt": "2026-11-11T16:17:16.025Z",
+      "httpStatus": 200,
+      "sha256": "8809d7f1e2108cbe884a49dd46094cb958c676f7ce018fe7c60b08b8b0d065e4",
+      "revision": "10685456",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Fahrkarte",
+          "Nominativ Plural": "Fahrkarten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Platz",
+      "url": "https://de.wiktionary.org/wiki/Platz",
+      "finalUrl": "https://de.wiktionary.org/wiki/Platz",
+      "observedAt": "2026-11-11T16:17:17.825Z",
+      "httpStatus": 200,
+      "sha256": "684d00a1b43d5cb7634184b587b42539ff86428c0b97761b8bfb8369023865a5",
+      "revision": "10812240",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Platz",
+          "Nominativ Plural": "Plätze"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Ticket",
+      "url": "https://de.wiktionary.org/wiki/Ticket",
+      "finalUrl": "https://de.wiktionary.org/wiki/Ticket",
+      "observedAt": "2026-11-11T16:17:17.825Z",
+      "httpStatus": 200,
+      "sha256": "ad41181cb367b000f0d11a904fec326fac7a8095a7a07b82b82825071611bd56",
+      "revision": "10685455",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Ticket",
+          "Nominativ Plural": "Tickets"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Ecke",
+      "url": "https://de.wiktionary.org/wiki/Ecke",
+      "finalUrl": "https://de.wiktionary.org/wiki/Ecke",
+      "observedAt": "2026-11-11T16:17:17.825Z",
+      "httpStatus": 200,
+      "sha256": "d393a67e8916a836b1efba328e14b6ce82f921b38e14360cee1a954b3854a417",
+      "revision": "10664157",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Ecke",
+          "Nominativ Plural": "Ecken"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Stadt",
+      "url": "https://de.wiktionary.org/wiki/Stadt",
+      "finalUrl": "https://de.wiktionary.org/wiki/Stadt",
+      "observedAt": "2026-11-11T16:17:20.078Z",
+      "httpStatus": 200,
+      "sha256": "933dc04508c860e64455f3e58acd3cc70d31f00154ede657023265d3316f52dd",
+      "revision": "10807548",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Stadt",
+          "Nominativ Plural": "Städte"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Post",
+      "url": "https://de.wiktionary.org/wiki/Post",
+      "finalUrl": "https://de.wiktionary.org/wiki/Post",
+      "observedAt": "2026-11-11T16:17:20.078Z",
+      "httpStatus": 200,
+      "sha256": "b76defb08595f5f6dce570fa961e3767924da3366f656956818c5e4b2f2fa6b9",
+      "revision": "10727226",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Post",
+          "Nominativ Plural": "Posten"
+        },
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Post",
+          "Nominativ Plural": "Posts"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Geschäft",
+      "url": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
+      "finalUrl": "https://de.wiktionary.org/wiki/Gesch%C3%A4ft",
+      "observedAt": "2026-11-11T16:17:20.078Z",
+      "httpStatus": 200,
+      "sha256": "1d5c4e61c18acc85078166e01edb25202757a1f2034c8748a579ca0b2ba0b3c2",
+      "revision": "10823918",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Geschäft",
+          "Nominativ Plural": "Geschäfte"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Park",
+      "url": "https://de.wiktionary.org/wiki/Park",
+      "finalUrl": "https://de.wiktionary.org/wiki/Park",
+      "observedAt": "2026-11-11T16:17:22.424Z",
+      "httpStatus": 200,
+      "sha256": "0fc7446edd3c610b7ed8e40846d11342dc3d85dfb81c6c44b272be5fa9ba1605",
+      "revision": "10801981",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Park",
+          "Nominativ Plural 1": "Parks",
+          "Nominativ Plural 2": "Parke",
+          "Nominativ Plural 3": "Pärke"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Stunde",
+      "url": "https://de.wiktionary.org/wiki/Stunde",
+      "finalUrl": "https://de.wiktionary.org/wiki/Stunde",
+      "observedAt": "2026-11-11T16:17:22.425Z",
+      "httpStatus": 200,
+      "sha256": "86c6921aea846dd2fb78c3113cc044add482f649195784c99884033259649da3",
+      "revision": "10645217",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Stunde",
+          "Nominativ Plural": "Stunden"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Bank",
+      "url": "https://de.wiktionary.org/wiki/Bank",
+      "finalUrl": "https://de.wiktionary.org/wiki/Bank",
+      "observedAt": "2026-11-11T16:17:22.424Z",
+      "httpStatus": 200,
+      "sha256": "4be6fdcab33b5940d1675a87ed4de660c38401b554be5a56224da7a918d4df04",
+      "revision": "10719044",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Bank",
+          "Nominativ Plural": "Bänke"
+        },
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Bank",
+          "Nominativ Plural": "Banken"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Sekunde",
+      "url": "https://de.wiktionary.org/wiki/Sekunde",
+      "finalUrl": "https://de.wiktionary.org/wiki/Sekunde",
+      "observedAt": "2026-11-11T16:17:24.964Z",
+      "httpStatus": 200,
+      "sha256": "a083c66544b8ee40dc9be61cda567806a27ec3d51f7dfd364432c73647a0de68",
+      "revision": "10761713",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Sekunde",
+          "Nominativ Plural": "Sekunden"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Wochenende",
+      "url": "https://de.wiktionary.org/wiki/Wochenende",
+      "finalUrl": "https://de.wiktionary.org/wiki/Wochenende",
+      "observedAt": "2026-11-11T16:17:24.965Z",
+      "httpStatus": 200,
+      "sha256": "4c95ee1ca7a0e6310862ffd7f4f1dfe850270541f591aced6349d61890fe61ff",
+      "revision": "10663312",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Wochenende",
+          "Nominativ Plural": "Wochenenden"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Minute",
+      "url": "https://de.wiktionary.org/wiki/Minute",
+      "finalUrl": "https://de.wiktionary.org/wiki/Minute",
+      "observedAt": "2026-11-11T16:17:24.964Z",
+      "httpStatus": 200,
+      "sha256": "908c0a64542fb2b89710d96e986ba793c27a7527417887de0e965cc713624cf1",
+      "revision": "10610454",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Minute",
+          "Nominativ Plural": "Minuten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Nacht",
+      "url": "https://de.wiktionary.org/wiki/Nacht",
+      "finalUrl": "https://de.wiktionary.org/wiki/Nacht",
+      "observedAt": "2026-11-11T16:17:25.917Z",
+      "httpStatus": 200,
+      "sha256": "33f76747070200bde4bcdc0724c2f12c227a1e13d71673bda3f520d23cbb4f56",
+      "revision": "10671439",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Nacht",
+          "Nominativ Plural": "Nächte"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Montag",
+      "url": "https://de.wiktionary.org/wiki/Montag",
+      "finalUrl": "https://de.wiktionary.org/wiki/Montag",
+      "observedAt": "2026-11-11T16:17:25.916Z",
+      "httpStatus": 200,
+      "sha256": "52b4b5a7f71a7149b3905b42abae679407eb51083b8ecb374abdd7d71e1ff630",
+      "revision": "10818218",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Montag",
+          "Nominativ Plural": "Montage"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Abend",
+      "url": "https://de.wiktionary.org/wiki/Abend",
+      "finalUrl": "https://de.wiktionary.org/wiki/Abend",
+      "observedAt": "2026-11-11T16:17:25.917Z",
+      "httpStatus": 200,
+      "sha256": "2d98191cb58e949641af71fbf2a05235b3cc6336ab88ee814b395f3e2acd5905",
+      "revision": "10717673",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Abend",
+          "Nominativ Plural": "Abende"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Termin",
+      "url": "https://de.wiktionary.org/wiki/Termin",
+      "finalUrl": "https://de.wiktionary.org/wiki/Termin",
+      "observedAt": "2026-11-11T16:17:27.798Z",
+      "httpStatus": 200,
+      "sha256": "0146c0edd2df5008164221d71a56e2acb2a11e3673846071547973d806997eea",
+      "revision": "10649428",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Termin",
+          "Nominativ Plural": "Termine"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Datum",
+      "url": "https://de.wiktionary.org/wiki/Datum",
+      "finalUrl": "https://de.wiktionary.org/wiki/Datum",
+      "observedAt": "2026-11-11T16:17:27.799Z",
+      "httpStatus": 200,
+      "sha256": "3a9701a5e36593dd04698403301d44924fb1678b3241f770ac22731fc806fadc",
+      "revision": "10670569",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Datum",
+          "Nominativ Plural": "Daten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Geburtstag",
+      "url": "https://de.wiktionary.org/wiki/Geburtstag",
+      "finalUrl": "https://de.wiktionary.org/wiki/Geburtstag",
+      "observedAt": "2026-11-11T16:17:27.799Z",
+      "httpStatus": 200,
+      "sha256": "73e93151eacfcb169f3ec2f2aa5d5b182c7a9afcd6014c36015ebc92a478b235",
+      "revision": "10680851",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Geburtstag",
+          "Nominativ Plural": "Geburtstage"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Büro",
+      "url": "https://de.wiktionary.org/wiki/B%C3%BCro",
+      "finalUrl": "https://de.wiktionary.org/wiki/B%C3%BCro",
+      "observedAt": "2026-11-11T16:17:29.840Z",
+      "httpStatus": 200,
+      "sha256": "7b7e21fe982a58f2fc570757fac78363970fda6346b7c13a2ea070dfdc4ca04f",
+      "revision": "10737454",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Büro",
+          "Nominativ Plural": "Büros"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Computer",
+      "url": "https://de.wiktionary.org/wiki/Computer",
+      "finalUrl": "https://de.wiktionary.org/wiki/Computer",
+      "observedAt": "2026-11-11T16:17:29.840Z",
+      "httpStatus": 200,
+      "sha256": "132ced9c2dffcb946aaaf821b99c367df5d2b28bf6f0841fda6d8be91c9b5da7",
+      "revision": "10817497",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Computer",
+          "Nominativ Plural": "Computer"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Arbeit",
+      "url": "https://de.wiktionary.org/wiki/Arbeit",
+      "finalUrl": "https://de.wiktionary.org/wiki/Arbeit",
+      "observedAt": "2026-11-11T16:17:29.840Z",
+      "httpStatus": 200,
+      "sha256": "01eaf0b20ca0517ecc3c0006df64d758b00bbf0ec21ed3b68b58fab6259ca2ab",
+      "revision": "10807693",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Arbeit",
+          "Nominativ Plural": "Arbeiten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Brief",
+      "url": "https://de.wiktionary.org/wiki/Brief",
+      "finalUrl": "https://de.wiktionary.org/wiki/Brief",
+      "observedAt": "2026-11-11T16:17:31.440Z",
+      "httpStatus": 200,
+      "sha256": "65e7fb544af2c585bf163b08984e63ed7648dcb874afd913127df58459f73213",
+      "revision": "10822229",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Brief",
+          "Nominativ Plural": "Briefe"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Handy",
+      "url": "https://de.wiktionary.org/wiki/Handy",
+      "finalUrl": "https://de.wiktionary.org/wiki/Handy",
+      "observedAt": "2026-11-11T16:17:31.440Z",
+      "httpStatus": 200,
+      "sha256": "2884807918be74fb9d401fe9aec62687cbb7693a0f645628bd1173ac64c1d228",
+      "revision": "10655377",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Handy",
+          "Nominativ Plural": "Handys"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Zeitung",
+      "url": "https://de.wiktionary.org/wiki/Zeitung",
+      "finalUrl": "https://de.wiktionary.org/wiki/Zeitung",
+      "observedAt": "2026-11-11T16:17:31.440Z",
+      "httpStatus": 200,
+      "sha256": "9c41af443301d43f6e5c2ac312b2af1ef51cfc8a4dabd0995152339722e17b5b",
+      "revision": "10702429",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Zeitung",
+          "Nominativ Plural": "Zeitungen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Frage",
+      "url": "https://de.wiktionary.org/wiki/Frage",
+      "finalUrl": "https://de.wiktionary.org/wiki/Frage",
+      "observedAt": "2026-11-11T16:17:33.101Z",
+      "httpStatus": 200,
+      "sha256": "c349d0982230ec79895d73811e4be48172d2949d63e6a38c3788f7bfcfc7b285",
+      "revision": "10623700",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Frage",
+          "Nominativ Plural": "Fragen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Antwort",
+      "url": "https://de.wiktionary.org/wiki/Antwort",
+      "finalUrl": "https://de.wiktionary.org/wiki/Antwort",
+      "observedAt": "2026-11-11T16:17:33.101Z",
+      "httpStatus": 200,
+      "sha256": "0ebdd711396cd3b6f80b424534d83879db471b25d880f880cf4528d01ec00f38",
+      "revision": "10155818",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Antwort",
+          "Nominativ Plural": "Antworten"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Aufgabe",
+      "url": "https://de.wiktionary.org/wiki/Aufgabe",
+      "finalUrl": "https://de.wiktionary.org/wiki/Aufgabe",
+      "observedAt": "2026-11-11T16:17:33.100Z",
+      "httpStatus": 200,
+      "sha256": "bcada7d66219665592b6d40e75dd92bf5314a0dca82632e0514f369d412ae68c",
+      "revision": "10785311",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Aufgabe",
+          "Nominativ Plural": "Aufgaben"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Euro",
+      "url": "https://de.wiktionary.org/wiki/Euro",
+      "finalUrl": "https://de.wiktionary.org/wiki/Euro",
+      "observedAt": "2026-11-11T16:17:34.419Z",
+      "httpStatus": 200,
+      "sha256": "b58361544bcab9deb38202dfee41331b7065cbf8199a8070e980c40ec4b69c29",
+      "revision": "10769557",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Euro",
+          "Nominativ Plural 1": "Euros",
+          "Nominativ Plural 2": "Euro"
+        },
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Euro",
+          "Nominativ Plural": "Euros"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Preis",
+      "url": "https://de.wiktionary.org/wiki/Preis",
+      "finalUrl": "https://de.wiktionary.org/wiki/Preis",
+      "observedAt": "2026-11-11T16:17:34.419Z",
+      "httpStatus": 200,
+      "sha256": "12524454ab0c28c4a53003d7aa2ae7fc72ef8ed030c93d216a9550255de6aa05",
+      "revision": "10809084",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Preis",
+          "Nominativ Plural": "Preise"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Geld",
+      "url": "https://de.wiktionary.org/wiki/Geld",
+      "finalUrl": "https://de.wiktionary.org/wiki/Geld",
+      "observedAt": "2026-11-11T16:17:34.419Z",
+      "httpStatus": 200,
+      "sha256": "4472cf804890d3052d16773d2524c838a99e08d45be3f0a038b7321e459dbb22",
+      "revision": "10646481",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Geld",
+          "Nominativ Plural": "Gelder"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Urlaub",
+      "url": "https://de.wiktionary.org/wiki/Urlaub",
+      "finalUrl": "https://de.wiktionary.org/wiki/Urlaub",
+      "observedAt": "2026-11-11T16:17:35.997Z",
+      "httpStatus": 200,
+      "sha256": "fa098932651b961836dc1f2a80a25a877a68e5f0846e675b1f7626ce39dbc44d",
+      "revision": "10762336",
+      "templates": [
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Urlaub",
+          "Nominativ Plural": "Urlaube"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Spiel",
+      "url": "https://de.wiktionary.org/wiki/Spiel",
+      "finalUrl": "https://de.wiktionary.org/wiki/Spiel",
+      "observedAt": "2026-11-11T16:17:35.997Z",
+      "httpStatus": 200,
+      "sha256": "e497a2dd64839dad1d887b436b66ac3f2bc1ea2794089ef4098e74ee9632daec",
+      "revision": "10790944",
+      "templates": [
+        {
+          "Genus": "n",
+          "Nominativ Singular": "Spiel",
+          "Nominativ Plural": "Spiele"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "Foto",
+      "url": "https://de.wiktionary.org/wiki/Foto",
+      "finalUrl": "https://de.wiktionary.org/wiki/Foto",
+      "observedAt": "2026-11-11T16:17:35.997Z",
+      "httpStatus": 200,
+      "sha256": "56f1bbb4f8cf4414857e71ee3b18599ef183c5c5cf3ad5ab73b52fb4740dfa38",
+      "revision": "10726841",
+      "templates": [
+        {
+          "Genus 1": "n",
+          "Genus 2": "f",
+          "Nominativ Singular 1": "Foto",
+          "Nominativ Singular 2": "Foto",
+          "Nominativ Plural": "Fotos"
+        },
+        {
+          "Genus": "m",
+          "Nominativ Singular": "Foto",
+          "Nominativ Plural": "Fotos"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "alt",
+      "url": "https://de.wiktionary.org/wiki/alt",
+      "finalUrl": "https://de.wiktionary.org/wiki/alt",
+      "observedAt": "2026-11-11T16:17:38.037Z",
+      "httpStatus": 200,
+      "sha256": "356b8bca732775027a7aefea8b33480446c63c3121787cd11e3e88aa256bf980",
+      "revision": "10784600",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "Reise",
+      "url": "https://de.wiktionary.org/wiki/Reise",
+      "finalUrl": "https://de.wiktionary.org/wiki/Reise",
+      "observedAt": "2026-11-11T16:17:38.036Z",
+      "httpStatus": 200,
+      "sha256": "2544723deaac46b46b1df249528536e33c62dac356e6252d4e0a0e6b0ba60d37",
+      "revision": "10762783",
+      "templates": [
+        {
+          "Genus": "f",
+          "Nominativ Singular": "Reise",
+          "Nominativ Plural": "Reisen"
+        }
+      ],
+      "adjective": false
+    },
+    {
+      "lemma": "groß",
+      "url": "https://de.wiktionary.org/wiki/gro%C3%9F",
+      "finalUrl": "https://de.wiktionary.org/wiki/gro%C3%9F",
+      "observedAt": "2026-11-11T16:17:38.037Z",
+      "httpStatus": 200,
+      "sha256": "f1fe18d76dc41589a9b4df328759fff253af5dd1c2e6b29f5fea4e268545074d",
+      "revision": "10650279",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "billig",
+      "url": "https://de.wiktionary.org/wiki/billig",
+      "finalUrl": "https://de.wiktionary.org/wiki/billig",
+      "observedAt": "2026-11-11T16:17:41.643Z",
+      "httpStatus": 200,
+      "sha256": "628ea7af5df0a5c7559209f5ba371992a2347f12f7b08c51b0982cb9dc4956f9",
+      "revision": "10702217",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "schön",
+      "url": "https://de.wiktionary.org/wiki/sch%C3%B6n",
+      "finalUrl": "https://de.wiktionary.org/wiki/sch%C3%B6n",
+      "observedAt": "2026-11-11T16:17:41.643Z",
+      "httpStatus": 200,
+      "sha256": "b128abd91c2f01705409a32641eba0479c3144cba01555c83ad13ae91c70c2be",
+      "revision": "10818902",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "jung",
+      "url": "https://de.wiktionary.org/wiki/jung",
+      "finalUrl": "https://de.wiktionary.org/wiki/jung",
+      "observedAt": "2026-11-11T16:17:41.643Z",
+      "httpStatus": 200,
+      "sha256": "a3446a317239666142c5c2bd3267631225be0a45a30d00c2861eb74e8da4da9f",
+      "revision": "10716270",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "teuer",
+      "url": "https://de.wiktionary.org/wiki/teuer",
+      "finalUrl": "https://de.wiktionary.org/wiki/teuer",
+      "observedAt": "2026-11-11T16:17:42.920Z",
+      "httpStatus": 200,
+      "sha256": "5fe0c4c8ac55454ca4dc5334e9763d3ea8172801117b39fbe5af3cbd7f0aa316",
+      "revision": "10735250",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "kalt",
+      "url": "https://de.wiktionary.org/wiki/kalt",
+      "finalUrl": "https://de.wiktionary.org/wiki/kalt",
+      "observedAt": "2026-11-11T16:17:42.920Z",
+      "httpStatus": 200,
+      "sha256": "dd6e1ccf62430dbb1302690f0e7905ec7be8c1d55eda1237caa1d2cb510291a5",
+      "revision": "10553991",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "kurz",
+      "url": "https://de.wiktionary.org/wiki/kurz",
+      "finalUrl": "https://de.wiktionary.org/wiki/kurz",
+      "observedAt": "2026-11-11T16:17:45.286Z",
+      "httpStatus": 200,
+      "sha256": "367b63e41e9922be9e655af9fecac826a71bd592dac1f4ef2c4660f11b4bbf91",
+      "revision": "10560340",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "lang",
+      "url": "https://de.wiktionary.org/wiki/lang",
+      "finalUrl": "https://de.wiktionary.org/wiki/lang",
+      "observedAt": "2026-11-11T16:17:45.286Z",
+      "httpStatus": 200,
+      "sha256": "9dd25f3188b113062e1243b190aaeafbafdaa429dfed1013cbe2df4ea4ceb26c",
+      "revision": "10732873",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "langsam",
+      "url": "https://de.wiktionary.org/wiki/langsam",
+      "finalUrl": "https://de.wiktionary.org/wiki/langsam",
+      "observedAt": "2026-11-11T16:17:47.680Z",
+      "httpStatus": 200,
+      "sha256": "841009b60ce7db554f340b4e34e5f01ba4242dc343bf5ed1b044d11c58d9099c",
+      "revision": "10640129",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "müde",
+      "url": "https://de.wiktionary.org/wiki/m%C3%BCde",
+      "finalUrl": "https://de.wiktionary.org/wiki/m%C3%BCde",
+      "observedAt": "2026-11-11T16:17:47.681Z",
+      "httpStatus": 200,
+      "sha256": "8b6597fa983bc4cf1d5de185b6f4fdfc81aa69fbb3febf90e7ae606b4cf26fc0",
+      "revision": "10637952",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "schnell",
+      "url": "https://de.wiktionary.org/wiki/schnell",
+      "finalUrl": "https://de.wiktionary.org/wiki/schnell",
+      "observedAt": "2026-11-11T16:17:47.680Z",
+      "httpStatus": 200,
+      "sha256": "916edf3b1a53d3014cbee4774f28caf26468ac05932241dcafe7e8b34351acf6",
+      "revision": "10818942",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "richtig",
+      "url": "https://de.wiktionary.org/wiki/richtig",
+      "finalUrl": "https://de.wiktionary.org/wiki/richtig",
+      "observedAt": "2026-11-11T16:17:49.064Z",
+      "httpStatus": 200,
+      "sha256": "4a19389723c12479fae865a1e77c340c01d6711c1657d69d110d7967b8a5098f",
+      "revision": "10532995",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "krank",
+      "url": "https://de.wiktionary.org/wiki/krank",
+      "finalUrl": "https://de.wiktionary.org/wiki/krank",
+      "observedAt": "2026-11-11T16:17:49.064Z",
+      "httpStatus": 200,
+      "sha256": "53205828fe7bdec884be91cc288933f1050910d7efdd0b95ca61bd0bcc8c57b4",
+      "revision": "10637910",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "frei",
+      "url": "https://de.wiktionary.org/wiki/frei",
+      "finalUrl": "https://de.wiktionary.org/wiki/frei",
+      "observedAt": "2026-11-11T16:17:49.064Z",
+      "httpStatus": 200,
+      "sha256": "a1db8b73db527a7ae7e41c3a650ea493be7e72b2542e44e17e048f6632638fd0",
+      "revision": "10806688",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "schwer",
+      "url": "https://de.wiktionary.org/wiki/schwer",
+      "finalUrl": "https://de.wiktionary.org/wiki/schwer",
+      "observedAt": "2026-11-11T16:17:51.075Z",
+      "httpStatus": 200,
+      "sha256": "6e37c93b97d5049ee0ab277aa22678ffba4a38b089c7d5a023c85de37c2e4ebc",
+      "revision": "10728098",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "falsch",
+      "url": "https://de.wiktionary.org/wiki/falsch",
+      "finalUrl": "https://de.wiktionary.org/wiki/falsch",
+      "observedAt": "2026-11-11T16:17:51.073Z",
+      "httpStatus": 200,
+      "sha256": "212d18d7527a7a21495fca99110636c9a1b36392dcf0dbb54988e825c1b8ba18",
+      "revision": "10726748",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "leicht",
+      "url": "https://de.wiktionary.org/wiki/leicht",
+      "finalUrl": "https://de.wiktionary.org/wiki/leicht",
+      "observedAt": "2026-11-11T16:17:51.074Z",
+      "httpStatus": 200,
+      "sha256": "85f6c9b089e6cd44a552eeb677b17a89faba59ce64bf46e2a424d26b6a99a790",
+      "revision": "10701717",
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "kaputt",
+      "url": "https://de.wiktionary.org/wiki/kaputt",
+      "finalUrl": "https://de.wiktionary.org/wiki/kaputt",
+      "observedAt": "2026-11-11T16:19:02.793Z",
+      "httpStatus": 200,
+      "sha256": "6d513d5e1e6961fb6158af7654c52bf0838b364b3dbc54e2e13198172e79d9f2",
+      "revision": null,
+      "templates": [],
+      "adjective": true
+    },
+    {
+      "lemma": "fertig",
+      "url": "https://de.wiktionary.org/wiki/fertig",
+      "finalUrl": "https://de.wiktionary.org/wiki/fertig",
+      "httpStatus": 200,
+      "observedAt": "2026-11-11T16:20:00.535Z",
+      "sha256": "6defc9b1a2104305746563aa2962313af709199dd21565ad1a09a70087beea50",
+      "revision": null,
+      "templates": [],
+      "adjective": true
+    }
+  ],
+  "a1": {
+    "source": "Goethe-Institut Start Deutsch 1 Wortliste",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+    "observedAt": "2026-11-11T16:20:02.322946Z",
+    "httpStatus": 200,
+    "sha256": "45fb648bc0ac02338f7898cae065953e320ab72ed0c14e13e0deffe6f1c5d64e",
+    "pageCount": 29,
+    "records": [
+      {
+        "lemma": "Adresse",
+        "pages": [4, 9],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Land",
+        "pages": [8, 19],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Sprache",
+        "pages": [3, 12, 21, 23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Nummer",
+        "pages": [11, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Telefon",
+        "pages": [4, 5, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "E-Mail",
+        "pages": [14, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Formular",
+        "pages": [9, 10, 13, 15, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Beruf",
+        "pages": [4, 11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Birne",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Tomate",
+        "pages": [24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Kartoffel",
+        "pages": [18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Reis",
+        "pages": [22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Fleisch",
+        "pages": [14, 15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Fisch",
+        "pages": [14],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Käse",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Butter",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Brötchen",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Kuchen",
+        "pages": [13, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Öl",
+        "pages": [21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Salz",
+        "pages": [22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Frühstück",
+        "pages": [12, 13, 15, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Salat",
+        "pages": [21, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Obst",
+        "pages": [21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Gemüse",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Saft",
+        "pages": [22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Bier",
+        "pages": [11, 13, 15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Person",
+        "pages": [4],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Sohn",
+        "pages": [11, 23, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Tochter",
+        "pages": [13, 23, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Baby",
+        "pages": [11, 19, 20],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Großmutter",
+        "pages": [16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Großvater",
+        "pages": [16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Junge",
+        "pages": [18, 20, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Mädchen",
+        "pages": [18, 20],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Lehrer",
+        "pages": [3, 19, 20],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Lehrerin",
+        "pages": [3, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Wohnung",
+        "pages": [4, 10, 11, 13, 20, 24, 25, 26, 27],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Bad",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Balkon",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Garten",
+        "pages": [15, 16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Sofa",
+        "pages": [23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Schrank",
+        "pages": [9, 12, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Bild",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Kühlschrank",
+        "pages": [19, 20],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Dusche",
+        "pages": [13],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Toilette",
+        "pages": [12, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Schlüssel",
+        "pages": [9, 10, 14, 15, 22, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Herd",
+        "pages": [17, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Blume",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Tasche",
+        "pages": [13, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Treppe",
+        "pages": [24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Tasse",
+        "pages": [12],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Glas",
+        "pages": [16, 18, 21, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Flasche",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Hotel",
+        "pages": [12, 17, 21, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Restaurant",
+        "pages": [4, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Supermarkt",
+        "pages": [19],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Bäckerei",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Apotheke",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Praxis",
+        "pages": [21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Schule",
+        "pages": [4, 10, 17, 20, 23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Flughafen",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Haltestelle",
+        "pages": [17, 23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Fahrrad",
+        "pages": [14, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Taxi",
+        "pages": [24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Fahrkarte",
+        "pages": [13, 14, 20],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Ticket",
+        "pages": [24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Platz",
+        "pages": [11, 15, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Ecke",
+        "pages": [13, 23, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Geschäft",
+        "pages": [16, 17],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Stadt",
+        "pages": [9, 16, 18, 23, 24, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Post",
+        "pages": [4, 12, 13, 18, 21, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Bank",
+        "pages": [11, 13, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Park",
+        "pages": [11],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Stunde",
+        "pages": [7, 18, 24, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Minute",
+        "pages": [7],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Sekunde",
+        "pages": [7],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Wochenende",
+        "pages": [7, 15, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Montag",
+        "pages": [7, 9, 14, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Abend",
+        "pages": [7, 14, 18, 19, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Nacht",
+        "pages": [7, 10],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Termin",
+        "pages": [10, 24, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Geburtstag",
+        "pages": [14, 15, 16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Datum",
+        "pages": [6, 13],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Arbeit",
+        "pages": [4, 10, 14, 18, 23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Büro",
+        "pages": [9],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Computer",
+        "pages": [12, 13],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Handy",
+        "pages": [9, 17],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Brief",
+        "pages": [9, 11, 12, 13, 14],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Zeitung",
+        "pages": [10, 12, 23, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Aufgabe",
+        "pages": [5, 10],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Frage",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Antwort",
+        "pages": [5, 10],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Geld",
+        "pages": [10, 14, 15, 18, 21, 24],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Euro",
+        "pages": [8, 11, 13, 14, 18, 20, 21, 25, 27],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Preis",
+        "pages": [4, 14, 16, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Foto",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Spiel",
+        "pages": [11, 16],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Urlaub",
+        "pages": [4, 9, 15, 17, 18, 20, 22, 25, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "Reise",
+        "pages": [22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "groß",
+        "pages": [16, 19, 20, 23, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "alt",
+        "pages": [9],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "jung",
+        "pages": [17, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "schön",
+        "pages": [10, 20, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "billig",
+        "pages": [11, 21],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "teuer",
+        "pages": [12, 18, 19, 22, 24, 26],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "kaputt",
+        "pages": [13, 18, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "kalt",
+        "pages": [18, 23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "fertig",
+        "pages": [14, 17, 22, 25],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "lang",
+        "pages": [19],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "kurz",
+        "pages": [9, 19],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "schnell",
+        "pages": [11, 13, 22, 23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "langsam",
+        "pages": [19],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "müde",
+        "pages": [20],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "krank",
+        "pages": [13, 16, 18],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "frei",
+        "pages": [15],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "richtig",
+        "pages": [10, 22],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "falsch",
+        "pages": [10, 14],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "leicht",
+        "pages": [18, 19],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      },
+      {
+        "lemma": "schwer",
+        "pages": [23],
+        "match": "exact-token-in-page",
+        "scope": "出现定位；需结合词条或词组上下文核对，不将例句出现等同于独立标题"
+      }
+    ]
+  }
+}

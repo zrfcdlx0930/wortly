@@ -304,7 +304,15 @@
 - [实际工作摘要](prompt-history/v2-github-release/work-summary.md)
 - [原始 Prompt](prompt-history/v2-github-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6809610。
+- 已关联提交：6809610、a553c93。
+
+## v21-lexicon · A1词库扩充与可追溯质量核验
+
+- 阶段：V2.1词库扩充；模块：lexicon。
+- [实际工作摘要](prompt-history/v21-lexicon/work-summary.md)
+- [原始 Prompt](prompt-history/v21-lexicon/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -789,3 +797,7 @@
 - 2026-11-04T13:22:48.810Z · stage_started · v2-github-release
 - 2026-11-04T13:25:28.207Z · visible_messages_captured · v2-github-release
 - 2026-11-04T13:32:18.905Z · git_commit · v2-github-release · 68096106e41984cf4c789ae69d20133225d5e66e
+- 2026-11-11T16:12:22.286Z · stage_started · v21-lexicon
+- 2026-11-11T16:23:27.116Z · test_recorded · v21-lexicon
+- 2026-11-11T16:26:06.983Z · test_recorded · v21-lexicon
+- 2026-11-11T16:37:48.122Z · visible_messages_captured · v21-lexicon

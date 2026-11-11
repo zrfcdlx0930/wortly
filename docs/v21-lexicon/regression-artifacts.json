@@ -1,0 +1,1363 @@
+{
+  "capturedAt": "2026-11-11T16:38:51.405Z",
+  "count": 339,
+  "note": "历史阶段输出已恢复HEAD原件。本轮重跑的完整图片及测量副本保存于本地忽略目录.competition-local/inbox/v21-run-artifacts；本轮公开截图在docs/v21-lexicon/screenshots。",
+  "files": [
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-adjective.png",
+      "sha256": "e9a9d90a62721d9db3c0fcc157b331d49d35c0079a134276ab0dbabcaf6852ac"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-food.png",
+      "sha256": "11323f304a389ce132361a305e3397d83302f5480b62bc909ddc1efbf409d502"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-library.png",
+      "sha256": "5c7761082dd96338160c7307ed8b85b8f90f08b7d75c77da3835b5973357423e"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-noun-back.png",
+      "sha256": "250777eea5f774a234348873324e1901dfeda2fe77a21da4b8f5520efe3917a4"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-noun-front.png",
+      "sha256": "26cd6b66920ada7b69e26327d6a0f22c0fc59f8efc222b9b5c4c4b0042ec870b"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-pending-details.png",
+      "sha256": "8e68b72ba1b02d53b443745210125e18fd7698d9776c0fc06a44ff19bdf7312e"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-pending-field.png",
+      "sha256": "decf25cabcc5a4aa4c495aeac39a5a8bc47769b8ee83d0046710d104efa7d1f5"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-preposition.png",
+      "sha256": "120bd425dbb6cea9ff3df847dc4256f8ce7b108835528a20c6afbe20be1bed1d"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-verb-grammar.png",
+      "sha256": "02d8b01bd4e26e50709bc283d9f420bd4f92e11f34d2743e613271a769cf7a19"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/1366x768-verb.png",
+      "sha256": "02d8b01bd4e26e50709bc283d9f420bd4f92e11f34d2743e613271a769cf7a19"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-adjective.png",
+      "sha256": "a349c8b56d0c5a58e3e0c7ba212f03596000e469fbc583f598a914100dd17b1a"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-food.png",
+      "sha256": "5b760c72469e1bec6077f924f5576af315e056ed3aa0d4854d1c3d8c9776bb62"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-library.png",
+      "sha256": "a3d8a0b1ac95eaa09f33055201a5b2425bb6475754c78894ca4fa5b8ccd441d1"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-noun-back.png",
+      "sha256": "96a0ec94bc11422414c39a2d5bfacee18ee9423e965ee4467e070de1a9d979d3"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-noun-front.png",
+      "sha256": "4dc3df613ae88b07a9cb4d0f1120f1b540f07c810c1564b593983e14642fe3f4"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-pending-details.png",
+      "sha256": "28afd50b0ba10752c4665f9ccf260183d37203ee436ae52f7b52c62fb9edcaa3"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-pending-field.png",
+      "sha256": "776a92a96bac85a95efc0d83a740e03e6e3f6ccd8b60f357d9f4d62fd7678601"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-preposition.png",
+      "sha256": "c849bb828e18c63da8d402ec3cb128a80101c6857c146577d72ac1df6e6099ed"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/320x844-verb.png",
+      "sha256": "255b419532d818cb6c1aa36cc7ce4d9f0be400ea45a2c9577861a05d642b84a5"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-adjective.png",
+      "sha256": "3317affc1181affcb527b83bf22733d6c0cae3c09013f24b172498afc8ef4a4f"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-food.png",
+      "sha256": "6ec532bebd53f4969b20e5ccdeadf8de5df8026c3b7a5269ca6149a5ffea25b6"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-library.png",
+      "sha256": "17b37f2d42e7a67468ed181a24820c11dfd364335235698bf6dc051389d30be0"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-noun-back.png",
+      "sha256": "5d9097d5b4b5f0bbbec82ab491a111f896177fad58cb0905e7c0bc9f179d5c00"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-noun-front.png",
+      "sha256": "8097a8918909571f31774761183c09496b8e9af21036740b551e7ed65068c6f1"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-pending-details.png",
+      "sha256": "6ef30f0bbcb470467fba50ea3d966a358d28ad0c198281e43f3e922217be87e7"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-pending-field.png",
+      "sha256": "5977fb76824f84337c22f03c7d6ad4701615acde3d98d9fc56fc71b4ab86adfa"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-preposition.png",
+      "sha256": "f4efc987fff982afc674180dac2faaed57bdf80e1ff2376f48c073ca5ee1534c"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/390x844-verb.png",
+      "sha256": "0adb35691822f7924c395160531844cf6ca85e4ec8bc4b69c532607c58641986"
+    },
+    {
+      "originalTestOutput": "docs/phase02/screenshots/offline-verb.png",
+      "sha256": "986e97fd89b65d10bc35304dedf1db3fec99ccf86165d6c69222150118af5883"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/1366x768-card-back.png",
+      "sha256": "b6d49c2f1363839fb69ad965b31731c84663eb82c6052000b2f06a5d995439c0"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/1366x768-complete.png",
+      "sha256": "d7a38cdecdd50b6c5ae38fa9de1f6a031921240ec37c7b58ac5aa4ec0163db47"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/1366x768-intro.png",
+      "sha256": "16422523ac539bdac12489b416d917cc308c84fd46f78ffe888018a885f481e2"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/1366x768-question.png",
+      "sha256": "0dc8efd0ae42eae5d51e78f820adb8026a3d4e9e6ecba840f9d24e115856bc42"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/1366x768-wrong-feedback.png",
+      "sha256": "aef780c34e2d478f1e7b1c32a540ef2149e8f60fec28491292f891b45d439433"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/320x844-card-back.png",
+      "sha256": "2969cc01339d5a816dc1f95ce6c837fe3a27d4c519e80bb62e152c828a6227d6"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/320x844-complete.png",
+      "sha256": "859ea616ef1da891b65995659ceeb9257e06180ee3c9158d33bd71c5c4ef970e"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/320x844-intro.png",
+      "sha256": "4e2314e4a626b3f6184e032ff62cfdee54ea4f5178859b95195514b40eafb1a0"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/320x844-question.png",
+      "sha256": "90996d66b20cae3ad46209204290a8e3179aa67c12022aaa358d125e77628f22"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/320x844-wrong-feedback.png",
+      "sha256": "5cdfa68333e2967fe9c0c1c14fc469b6a507a65c6dc6274a8748770646a7961a"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/390x844-card-back.png",
+      "sha256": "1f0482cf1ea9c2faf532dff316710edcef8b223bf5988da627ab5322147a90ee"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/390x844-complete.png",
+      "sha256": "7e31edbb49ac4c3714ea139a8df225f9478c6fc805895adfa85f2fbdb3268948"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/390x844-intro.png",
+      "sha256": "d02f4145391deadce2b0f7dbe106fc7e424e766e7277a3a01a1961ca64c40c59"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/390x844-question.png",
+      "sha256": "8fd6057781710819e5525f9ef8be4e27db35bc9ee41c77218fcc0e67859c9828"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/390x844-wrong-feedback.png",
+      "sha256": "cb55145b4006dc9e7ba625ff3d550650cc7ade9ae79f8428809afe653c65f76e"
+    },
+    {
+      "originalTestOutput": "docs/phase03/screenshots/offline-browser-reopened.png",
+      "sha256": "8cc0529e32ade25ec2038f2e97b0eb4ab86946c9131101cdc7e7f1d1137ddd9c"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x500-font100-expanded.png",
+      "sha256": "7e1315bfd10ab6a5afddd05e17914f610f1d4758d3efe09718cfcf9f38e12d19"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-complete-expanded.png",
+      "sha256": "e963aa4cb88b7aa20b6636d9dc54150e9b1ab74d45ff098b00c47c53a3d34cef"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-complete.png",
+      "sha256": "6a54d4ac285835b572dd3c947b7f34c68f41b3f169855a105790d9dd4d4e4435"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-font150-expanded.png",
+      "sha256": "c17e46acd971b171f984176fac0abe6903ab1b0a46e84b08da401b407c765e20"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-home.png",
+      "sha256": "f99a88b67f7318ab76091ef5db923f9cf2173692bc9ff9777332e6c433bc0869"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-learning-back.png",
+      "sha256": "c86f92f85f3578681d83bec7afce78464b3453c5e74cbda9344c0cee4882416e"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-learning-front.png",
+      "sha256": "07c17509c7206d6f4b9da7ce5b49d81fcbf10188e53ba609b85697710a27f5cc"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-legacy-demo.png",
+      "sha256": "24bdeb845b6de30e2bf362219fb5d11a637709e2d2d4681e324d77caf371bf1b"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-library.png",
+      "sha256": "01abbf5fea8747b33d60fcec7e918f6a912dd8c11096f888920d2fc511f11241"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-measurements.json",
+      "sha256": "f3223ea7e26b623194fafb3afbe0692a0529e4253e051810479f41e376f916cd"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-question.png",
+      "sha256": "62032eb16d13ed2ccfcb2b7937762a217debb6486cc4df67111177d7d589d36e"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-records.png",
+      "sha256": "158843af50774d8f84d89828aa7f89ff7fd40a21d8c9689b752f6a1165e533c3"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-settings.png",
+      "sha256": "e8c82195b30d1fa4960c5738483357780c0b331bedf4b6c3205fd94e2f0e4b27"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-word-back.png",
+      "sha256": "ee5bddaec1bcac2a0b9046e444cf37b8a4e6c7e2928407f4a64f579fad83da26"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-word-front.png",
+      "sha256": "012a5727b22440dfef47250483198439eeebd004ef223ec6fd060d48a64ec3ae"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1280x720-wrong-feedback.png",
+      "sha256": "f5ca2507010a9c8e4c77f1c5d9f5fe7dab6c529be601465f294be72df39e8c96"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-complete-expanded.png",
+      "sha256": "d47174c9987d3f001c138be48b3046d4df821817626eec2c91a1455ac05727d4"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-complete.png",
+      "sha256": "d7a38cdecdd50b6c5ae38fa9de1f6a031921240ec37c7b58ac5aa4ec0163db47"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-home.png",
+      "sha256": "f88d3e2e8b46ec22f3d271c422a3fe8b5d3a8129eade55b45898a0f6f55d5abf"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-learning-back.png",
+      "sha256": "b6d49c2f1363839fb69ad965b31731c84663eb82c6052000b2f06a5d995439c0"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-learning-front.png",
+      "sha256": "16422523ac539bdac12489b416d917cc308c84fd46f78ffe888018a885f481e2"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-legacy-demo.png",
+      "sha256": "6f071486f01e0d316bf5a8ac5ce6dce4a1c404f5116f8c23bbd6849abaeb07ec"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-library.png",
+      "sha256": "85e9ec9a4f6978ea7e3dd82584b82c5634fff4148048ef0daebb4b89cda8d8e1"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-measurements.json",
+      "sha256": "0dd079c4fec6e5c41d27273dbd0e273a048dd45633b4c860f9c16b7b165ac947"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-question.png",
+      "sha256": "0dc8efd0ae42eae5d51e78f820adb8026a3d4e9e6ecba840f9d24e115856bc42"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-records.png",
+      "sha256": "8ed84ef093db2051294242006f6d4b26cd0545f46aa13fb047af5f6ab6cf480e"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-settings.png",
+      "sha256": "d9d31fe963e12564b33497d6c5fe8e660c1bd1d92f152570b8a385ec263b758b"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-word-back.png",
+      "sha256": "c58108672a4020006ace2277119380cd11b84192d2a680fcf4d25e990eff456d"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-word-front.png",
+      "sha256": "26cd6b66920ada7b69e26327d6a0f22c0fc59f8efc222b9b5c4c4b0042ec870b"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1366x768-wrong-feedback.png",
+      "sha256": "aef780c34e2d478f1e7b1c32a540ef2149e8f60fec28491292f891b45d439433"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-complete-expanded.png",
+      "sha256": "9bf3fad2b1cb9b061f8462d4bf117d7de4850ea1e062fa3e5c9ccefb8a93c8d9"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-complete.png",
+      "sha256": "10079e77518fc9a63d91f23c4263b16f3caf25e9b6909b5b3ad374c8ab48b246"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-home.png",
+      "sha256": "fd45a3005d703e736807f9fb54f69be80fc8b0a811696a8ecde44cb07cdfc263"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-learning-back.png",
+      "sha256": "1d89ea49c0053bfd76a8f328947814539af98a7e6c285e06e22dd038ef7924d7"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-learning-front.png",
+      "sha256": "42e147ddcbf10b37a345d8f43cafd0287b7368c5115c1b80bf5635676113b1f4"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-legacy-demo.png",
+      "sha256": "65ed995cd6a58a13513260f83d9fd853b6f02409edb929802216f2e997c245f1"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-library.png",
+      "sha256": "f0aa073337019613512eae89fe7c0ef4b03372d7083c1c0fca3b4d73ae0c6c45"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-measurements.json",
+      "sha256": "9f70c8135e15418ce8bb919ac4367ed66b6f7833d02162a1dabb5847d8ff7b1e"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-question.png",
+      "sha256": "2f8ca49de85996a398fc236c7f64e501fe5b6c97975f2195f24cdf6cb8277a1d"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-records.png",
+      "sha256": "33159c327c33c33c3a81aa9535a336a41a6896157104b7e29bcc1e60edb19348"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-settings.png",
+      "sha256": "28e73c9798664cd25d2a6df085658f13b41414c8017f6a7c1ad3ccc362fdfe52"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-word-back.png",
+      "sha256": "2b525a66222446004cde88ab189b0b047c6c61c2a4fdeb195ea85c4537c6b3e2"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-word-front.png",
+      "sha256": "ef08bb0b74450cb2ec25d07d2a5ba1d80cebebd4cfe76ec57342dd7286bbfb47"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/1920x1080-wrong-feedback.png",
+      "sha256": "b75619853330573a23b917d671ce9b2c2a8abe98cd60b43bd3ab3f3e0af8b66c"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-complete-expanded.png",
+      "sha256": "81532a6c7778f9049383b0d72cbf76cb8a990c7861534f6b316986d1a6f97882"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-complete.png",
+      "sha256": "859ea616ef1da891b65995659ceeb9257e06180ee3c9158d33bd71c5c4ef970e"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-home.png",
+      "sha256": "8578f937386089a34257ff284b26dfd7f8ca2c530ee8c278d766de4c70517e09"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-learning-back.png",
+      "sha256": "2969cc01339d5a816dc1f95ce6c837fe3a27d4c519e80bb62e152c828a6227d6"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-learning-front.png",
+      "sha256": "4e2314e4a626b3f6184e032ff62cfdee54ea4f5178859b95195514b40eafb1a0"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-legacy-demo.png",
+      "sha256": "119eb336b1c7be31408e6831ff2488696babf6550baf76c20f10779f924c8826"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-library.png",
+      "sha256": "a3d8a0b1ac95eaa09f33055201a5b2425bb6475754c78894ca4fa5b8ccd441d1"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-measurements.json",
+      "sha256": "73955d1cc03f14d34dcb5bb591e46fcd8fa56274da406254717d7ff31af31ad9"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-question.png",
+      "sha256": "90996d66b20cae3ad46209204290a8e3179aa67c12022aaa358d125e77628f22"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-records.png",
+      "sha256": "ea2820714476334c139249ea75b5845d7f4b4d0fe81952d0dbf6985ab203ac30"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-settings.png",
+      "sha256": "779e976a616778b1bc22b956461d449a09ddc1d2332ef2c9df3d348d6d8323a3"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-word-back.png",
+      "sha256": "a2cbc1dc95841f55dca0146c1142ea2092086ecd362baef3017c9a47b9050044"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-word-front.png",
+      "sha256": "4dc3df613ae88b07a9cb4d0f1120f1b540f07c810c1564b593983e14642fe3f4"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/320x844-wrong-feedback.png",
+      "sha256": "5cdfa68333e2967fe9c0c1c14fc469b6a507a65c6dc6274a8748770646a7961a"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-complete-expanded.png",
+      "sha256": "6b9ef76c6c17051a73710597766f660c3cf7dee9572178f846046b990dd576f7"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-complete.png",
+      "sha256": "7e31edbb49ac4c3714ea139a8df225f9478c6fc805895adfa85f2fbdb3268948"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-home.png",
+      "sha256": "83d432a77d54ffa48a34678f1dfaef3b614e96aff2d2493b4e099ee8cf933358"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-learning-back.png",
+      "sha256": "1f0482cf1ea9c2faf532dff316710edcef8b223bf5988da627ab5322147a90ee"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-learning-front.png",
+      "sha256": "d02f4145391deadce2b0f7dbe106fc7e424e766e7277a3a01a1961ca64c40c59"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-legacy-demo.png",
+      "sha256": "735756d6a47118467ecbcab648352d5d4e0936f73242af5c91cd2460ccd573da"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-library.png",
+      "sha256": "17b37f2d42e7a67468ed181a24820c11dfd364335235698bf6dc051389d30be0"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-measurements.json",
+      "sha256": "9f28101a5adc94c7ce505046b9dec2b8ada6fcc814c9ee4fa22c703e50937072"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-question.png",
+      "sha256": "8fd6057781710819e5525f9ef8be4e27db35bc9ee41c77218fcc0e67859c9828"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-records.png",
+      "sha256": "51953624219e354b8ee6b80540b16b37a984c56ca9265858aa8d3a6c72ef232f"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-settings.png",
+      "sha256": "915388792c2aacbb400624c561d04f8467989c8b24f19ad3335bfe67c9724196"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-word-back.png",
+      "sha256": "ba41e0a02ffa41f3a637b4be916ed89a423d87b1837f6e11aac24f154d5f885f"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-word-front.png",
+      "sha256": "8097a8918909571f31774761183c09496b8e9af21036740b551e7ed65068c6f1"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/390x844-wrong-feedback.png",
+      "sha256": "cb55145b4006dc9e7ba625ff3d550650cc7ade9ae79f8428809afe653c65f76e"
+    },
+    {
+      "originalTestOutput": "docs/phase035/after/640x360-font100-expanded.png",
+      "sha256": "1ae6ac9ef7487ba0aa0c52cc9d75c626e07721f44705c2c88d6fc939eb716970"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-graded.png",
+      "sha256": "924055aa40291579d37a3911700dfb00f841c30116695c7f1eabfb72ab868a8d"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-plan.png",
+      "sha256": "25412d75c9d6a7212b5c8660dea9123fa6a0a9a8e120e203473a2ef2c2b0833d"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-rating.png",
+      "sha256": "dbc0eea2ad4e67ee896a93c4fbab940e2ab04fae3a7d2f54effdf7064ac49788"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-recall.png",
+      "sha256": "ebd3db62c42077829e5ede11edb0c4c68b9dee30c3218e78a9d5ec66f0e8395d"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-review-complete.png",
+      "sha256": "7ea0f9d0b58e0e31d97bfcf279f24550b1c33d25af8f02e6ac1bc4115ee1df64"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-weak-complete.png",
+      "sha256": "488814656e9da470e2a6c2927a4315134c263e72807669d036a6a8c99a5cea08"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-weak-feedback.png",
+      "sha256": "63bc5c56712df6351818ef737678a35a043ef335650eb5c27aa6606cd46d5d8b"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1280x720-weak-question.png",
+      "sha256": "26c350a3c70cf21c5a1de0a4e897190e6562d2dd00ee7cc041426bfd79458e1a"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-graded.png",
+      "sha256": "2fe59ddc0d6d1e9e1f9a778cfa44bfd1ec6da1e06769fa3712478540425fb002"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-plan.png",
+      "sha256": "bb87bab18baf6aff2f529e7f01e3b0597a4dd0e3275043e33223590e4279b967"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-rating.png",
+      "sha256": "94f6b45fba266617d810a7ec9a1035098e6eca7a79de25eaf4f8a1ed38a5f6d5"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-recall.png",
+      "sha256": "1595552fc5428e3b21ce77d0c47117a7a3a2fb836167f1e3f3581f42a4f339dc"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-review-complete.png",
+      "sha256": "d5b87a77d59a3ef9daea3bf1ea5dea4d20a2db9c705bddd5681c63a68de2c87a"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-weak-complete.png",
+      "sha256": "3f298cee103800b18016a2f7d0611a1c85923bba7501165efedbf018355ef77a"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-weak-feedback.png",
+      "sha256": "6ac48e9e4b556f6321f56b93306d2d892ccd6575e1d08cdb4c83b24d6d2dfa0c"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1366x768-weak-question.png",
+      "sha256": "2e0f5f596186bd4a8fbdfbcbb2942a83fe370c1f0fd972520eca235e11a69806"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-graded.png",
+      "sha256": "746df657a09d9188f2b277c342bf0f61392d7dc1fec33a1711f82be7c4cb2ed2"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-plan.png",
+      "sha256": "2cbcffd1aab2bf97d4f2b843ea322ad24591a508eafe6ef74c99646b30287582"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-rating.png",
+      "sha256": "83306f3a7dba5264686f57562aa34275e866e449460adbaffbfe7de56ba7d792"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-recall.png",
+      "sha256": "ce20a6a7dd3ee5b256cfdb3702c4f3a65317d9cffdcc4b43b628b4e2e8a997b8"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-review-complete.png",
+      "sha256": "21028489a77db9267794d7a5c3cca63517a5da7656824c88b89b4ebf576f74ed"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-weak-complete.png",
+      "sha256": "fd707f6a9b398400c3fab522fd20c408fef8f91c6d15240f90e1effe548ad68b"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-weak-feedback.png",
+      "sha256": "1b649cebe748d6d088537208f87babf635ab05611cb2989c43f0afddd48e888e"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/1920x1080-weak-question.png",
+      "sha256": "b2b3063741f5c8a57d59dce9c18f41ed12dd3d0e6ef7cd4099772c1da299ca9e"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-graded.png",
+      "sha256": "4e9b806adcb13b774b8ab4f0956bd86dacbb6d4c66c8cee09d3e325bc7b9b157"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-plan.png",
+      "sha256": "51dba836c0b3cdf710153e2a99fd32cbbbbc8b574a62e72218cddaf2e35ded34"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-rating.png",
+      "sha256": "1b5f567bcf8c014ba33e98b1d4de2e916907f5f2c54cf6dfb1b89da2a86e17a9"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-recall.png",
+      "sha256": "ce3562e8e4d2d54fadeb426705ba5dc6752f11df30d0b576aa1863449f5a1c44"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-review-complete.png",
+      "sha256": "f57d20109a47d330daa61f160ef95958e4218e41a0ac07a5562291c5ea447054"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-weak-complete.png",
+      "sha256": "a25934904f92b6149e5111d271d430bed72bdbcca52c004dd4838a5f572332aa"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-weak-feedback.png",
+      "sha256": "b8525bc1a38dfcb4b164f81fdb6337e2f4ed735b18744e75f5f6d45053e9b9f9"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/320x844-weak-question.png",
+      "sha256": "d6a260b39b9ae0bd68da506ea817d8957b728b41015139b5f8fd2e07b50b5267"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-graded.png",
+      "sha256": "09e753fba2d97e570dc1a66669c0945d6a41877457a79b0cf233e051ca6dddd2"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-plan.png",
+      "sha256": "e63c2c76b8c19bd9dacd28b2fb526b0f4021dbd7a8dbb3515dd0f1341f3d89c0"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-rating.png",
+      "sha256": "309b0cf3072d6133ccd8d5150c214da12878f3db99a532e4b53f58fefead9dcd"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-recall.png",
+      "sha256": "cd2e733492406e9899767c3b86c779ee733ea0f9b712b67facdd06b4354e16b2"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-review-complete.png",
+      "sha256": "450a76030a735e6db1b8f1d94b0d9a8fc1111f75e4cb37f34d97f8b7d1ec463b"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-weak-complete.png",
+      "sha256": "477473d6888cac0d68362727c51d243b153175111fb4c8a339d31417cacc391e"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-weak-feedback.png",
+      "sha256": "e9c69df205479ac01d047d1963263299ec8dced796810bb51200b0cd49e847d5"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/390x844-weak-question.png",
+      "sha256": "7a70fab8089d760dc9848e71cf7f96f5cb72c60e6d640c0ee66bccf3f6e46273"
+    },
+    {
+      "originalTestOutput": "docs/phase04/screenshots/offline-review-restored.png",
+      "sha256": "e3aa1209c26ee56904c7783ce076141c53044f05d022faf561a36ce8c4a66f1a"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/1366-gern.png",
+      "sha256": "c8845c84cb0f347c85a2e491ae8959995990839a688a1f4e8311d758562a7529"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/1366-greetings.png",
+      "sha256": "2e121044d8a1f618e71f7fe3012e6e4dcccadeabb3c8075593af4c0ab9360129"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/1366-milk-pending.png",
+      "sha256": "99dbf9e96fb7ad3ae8d0b2bc1cb8a61299325d0b958b02299f461da21923ed9b"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/1366-sein.png",
+      "sha256": "5082f515a0019ca115a313be2692f3f4fb9c58841ed440a41901356b8c5b516c"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/320-gern.png",
+      "sha256": "18df0e8b949a59ef58b7da1b89c2b1666c448918f6e0c8565d4a469bf2b135a8"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/320-greetings.png",
+      "sha256": "49d68ec10ab8b315bce2312c9e5ea21e2055fafca658f3d3a6ef218cddc6e9f2"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/320-milk-pending.png",
+      "sha256": "0932be807caa827cda3a759b150898aea9a511ba0927466f8ccf37429add74ce"
+    },
+    {
+      "originalTestOutput": "docs/phase05/screenshots/320-sein.png",
+      "sha256": "33dc7f961e92a021a1b02b7c5c6e58ed7fa02518630842a749c82be554fb1d4c"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/1366-cache-notice-home-after-fix.png",
+      "sha256": "f88d3e2e8b46ec22f3d271c422a3fe8b5d3a8129eade55b45898a0f6f55d5abf"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/1366-cache-notice-records-after-fix.png",
+      "sha256": "9d2dc24d43ce826e9be63391aa82b92a0ac3d309e16f9a69f11a59f928fcd43c"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/320-restore-preview.png",
+      "sha256": "09bb8dabdaade60d1e06a4e00096a2f397571ad8ac08553265bf520c270d90d1"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/390-restore-preview.png",
+      "sha256": "14d3c491fb9152a752d0fa46e9ed3ea0c3ab614b35840d0a0bf3703483e40ba5"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/offline-restored-records.png",
+      "sha256": "3e136a20b4abd59029153fd416b0335af8d38199fdd337ede328adb81dab0317"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/restore-failure-rollback.png",
+      "sha256": "b9d8fdbec2268feba250577f8dba1ea28714efab1c85339f9b1ff29c8776e62c"
+    },
+    {
+      "originalTestOutput": "docs/phase06/screenshots/updated-records.png",
+      "sha256": "e44fd5c1ae82fec4c77dc56c9c27ffb134c01932dbc183a28efccbdf783bc7a7"
+    },
+    {
+      "originalTestOutput": "docs/phase06/tts-fix/screenshots/1366-wasser.png",
+      "sha256": "cfab6b2c14102d31f76a17996965f517e876be0d8baccc2cef8c19581c2ebb0d"
+    },
+    {
+      "originalTestOutput": "docs/phase06/tts-fix/screenshots/320-wasser.png",
+      "sha256": "7dcb5b54a6c5ca5b802cc907adcce94c983a57d542d9d7d6f4ca8cfd84bff2d1"
+    },
+    {
+      "originalTestOutput": "docs/phase06/tts-fix/screenshots/390-wasser.png",
+      "sha256": "9008cf563749ed6649dc0a7aa2ecb60fbb7274836160f8b041bdc99ddb2531d3"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-competition.png",
+      "sha256": "789ea3ee2fe6f0c003c4d286d398c1e68ac700eb0351e5970da89573879256e9"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-empty.png",
+      "sha256": "7846c3c986c02c26e6306c5f70782f454890c89d7401d6ed59c1c0a6339a7804"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-home.png",
+      "sha256": "6e35b05053361940e37a67dbfa602568b43ecd192e27b8c1d4d657bd022cf8a6"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-library.png",
+      "sha256": "9a93e529987584ed1aec378672185a04a9e76cadcd375a91aa96544b164e7f90"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-question.png",
+      "sha256": "71390a40a7fade46fe49403abdbbe0034fd2ac198ade77ad378730a7b3d5d64a"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-records.png",
+      "sha256": "120606690ad77e3ba1c575982b38660563ee984f2ade4f55b61fa2faa7b5ed86"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-restore-preview.png",
+      "sha256": "a5aa57c5f1d3fd8604db5c99acbec36defef07428a143d5bb50171d1221398ab"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-review-empty.png",
+      "sha256": "ed84079f371c06c61a8bdee6677688b9d0e554d0ac1a3016df3319d3f9c1a12e"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-settings.png",
+      "sha256": "039ad4746245a32be5dded6693b7b6c653f3e22c7b94e35180a5a8937217d06d"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-study.png",
+      "sha256": "f329b7fdc9e4dcefe97228c7ae8299ae732ca02a81023d8a6d8afa219b696e23"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/1366-word-back.png",
+      "sha256": "5c1d6abed5bba053f9a6c4bc2476d64e48da311bb6eb9cb53eeacd450158fb9b"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-competition.png",
+      "sha256": "3882071b3c293a0a9e3f857fbf3b43feb54abbcd2f0ef929bbbc2db56721175d"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-empty.png",
+      "sha256": "d637344456456e6c7c3d6b93f127d76af1543eae520a7da9f3a980a0964f6b65"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-home.png",
+      "sha256": "add56a5b36c97f76cff8d205539542eaa17654165ed3741b5ba31f5e361b1aa7"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-library.png",
+      "sha256": "04008120cccb7eed712c1e2a4cb4196dfd91a2484e93cec9e897c2121a1f570a"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-question.png",
+      "sha256": "1f38f61e3da97d5db7bdc623ffff7e66e68e0cb3cd5c725bf720a721baa07098"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-records.png",
+      "sha256": "2642f07f0b6dfb144af6b7017f881aabcf9a162d6454840e199df09099ea50cf"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-restore-preview.png",
+      "sha256": "6d89a97043e8c0691cd645c649ff9944d646a0daf1f33455764e392291e1ca81"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-review-empty.png",
+      "sha256": "c8beabd867620a8057034a17d793867a138db66909e7522c386a0695f99be3d7"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-settings.png",
+      "sha256": "6b97eb60a6e482c32126046274cd2c43c5949edf9f02366a1e83434159a74008"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-study.png",
+      "sha256": "e3fcc77caaeeb9f664337a040ec563faa6a256f7b163385ed87d92361275f473"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/320-word-back.png",
+      "sha256": "a997c32b97ff0040b067bb6c7eaed5c497cb96a41c5b4b83baff4660915eefdd"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-competition.png",
+      "sha256": "ff485d77a84660bdd6089f86f01b55b656822975fa260517c4b275b40b76ed86"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-empty.png",
+      "sha256": "fde8520fdbe37016181a107e197d5ebfa06b85d6f60402742214f98978f67f23"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-home.png",
+      "sha256": "9d0e3e494b92bee6a1f3585403aa98275391f429300a30200cdb6376a445d414"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-library.png",
+      "sha256": "80e3c47d4888239bf8719118d68c6474303d309a02b31898e905b73c2b43103d"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-question.png",
+      "sha256": "778a7505a14135813a900d0b35138fc5da3349567b3d650caefe491f7f5d3950"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-records.png",
+      "sha256": "1489e6c64aa8a4192145848e91099ce29984cb9245b09275ef96a24ce7eaf4ae"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-restore-preview.png",
+      "sha256": "b0f47162d8abe5606db909bc01b46621159287bb1b24c09dffd95afbdcda65a2"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-review-empty.png",
+      "sha256": "d066a3f18ecc17f586b3b05ac94d9393ac03c17fe98bd215b09897dd0868d22c"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-settings.png",
+      "sha256": "5ced703ef0f0dada2c8240c651ab3a209241d1ed52ebd47a8dfb784fb23eea05"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-study.png",
+      "sha256": "fbdf23625f22cc8373a1c2a3c3d6483857c49c5bd34b74d2f3fd11916eaac3e2"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/390-word-back.png",
+      "sha256": "7814c4f400701526985d0adbf73f57605b4dd5aff14b76afd206a003ef0f9db9"
+    },
+    {
+      "originalTestOutput": "docs/phase072-dark/screenshots/desktop-dark-mid-flip.png",
+      "sha256": "cdba3704667a565bb31058cc305a15617f93e063cfdc1d24ae120dce981c575f"
+    },
+    {
+      "originalTestOutput": "docs/phase072-flip3d/screenshots/320-grammar.png",
+      "sha256": "5fd6abbbd447a141d477ef03d803ebdca2f6e9280096cefa180e817bf71ceb61"
+    },
+    {
+      "originalTestOutput": "docs/phase072-flip3d/screenshots/390-grammar.png",
+      "sha256": "127a16a1d69c0b3eb37729e4dca1883cc2daf95c0e4c766407ee02deb74ca909"
+    },
+    {
+      "originalTestOutput": "docs/phase072-flip3d/screenshots/desktop-mid-flip.png",
+      "sha256": "eeae1f6281687cef777fc709b5a09f7b4fc8a4be9f13fae1b16732e3377c27ce"
+    },
+    {
+      "originalTestOutput": "docs/phase072/after/1366-speech-preparing.png",
+      "sha256": "fb0b3584c2f6600258a002acf318481b9d44f7986f740727bed5ea64a4778ab9"
+    },
+    {
+      "originalTestOutput": "docs/phase072/after/320-speech-preparing.png",
+      "sha256": "89b3a3bd9ecd68eb5a182f936595907122aa3eb40660bfbb13fbc4f49645190a"
+    },
+    {
+      "originalTestOutput": "docs/phase072/after/390-speech-preparing.png",
+      "sha256": "fbb30b94652b3704322f8b960cf12b76bf3547867fa54484f9d2ecb82fb9b2c5"
+    },
+    {
+      "originalTestOutput": "docs/phase073/browsers/chromium-compatibility.json",
+      "sha256": "aa03b2914dbc9bb673dffd33b87f08a037b596e7e8b70fb8a574a33aa12c87b6"
+    },
+    {
+      "originalTestOutput": "docs/phase073/screenshots/chromium-1366-guide.png",
+      "sha256": "01f1481317fe6cbf6375c7cba35a96521091c4a562bd26fda7273d104dc78333"
+    },
+    {
+      "originalTestOutput": "docs/phase073/screenshots/chromium-320-guide.png",
+      "sha256": "d041ba588a5eb8b39c2cf0a0e9a5b303d53b0a4c7e4a21660039251b23f8a461"
+    },
+    {
+      "originalTestOutput": "docs/phase073/screenshots/chromium-390-guide.png",
+      "sha256": "602d4d9e1fd05d2ba068103f04fb485414b2f497a32608a4f53259982a99be76"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/1366-Milch.png",
+      "sha256": "1ebd28fc7ca0bd34db03bcd7ce9a57a22da2af49e6154280345b6a596ddf7e5c"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/1366-Musik.png",
+      "sha256": "e9aaa1ec4854059cf14cf0473d862491f167555d5e077f0e5f9bd530ff25d183"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/1366-Sport.png",
+      "sha256": "dc7932f8cc6fded384556e454b113a20c397a0ebbef7106e820b37b6047a60d2"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/1366-Wasser.png",
+      "sha256": "6b9c40c380c46f3899771c096b5f50e1564ff467898db62e7eb167b05bc47d40"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/1366-wl-0062.png",
+      "sha256": "290089d9a991d8351445951c6268756f9d668c6872ff9300ba66239dc1c90736"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/1366-wl-0063.png",
+      "sha256": "aa58e70554d6fa824917ef7bdd7449b0a49b97550562c1e15eee21fbce3ba81b"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/320-Milch.png",
+      "sha256": "d481f368f8d3a5b61870bc4195a3fdf5ab264373f27574d2fbc49f7a547138ba"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/320-Musik.png",
+      "sha256": "e02cea0f4f37f3b3356b5c0d6c3851d38898e6c7043913fc2e543b75d80ee0bd"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/320-Sport.png",
+      "sha256": "0478a74c9b9e3d68965eb2c1ca823ebb93ab48cb245845aee51349a8a4143c89"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/320-Wasser.png",
+      "sha256": "f0d4c4753635b02f98b82441d791282bdaca656fef3034806f5ab63c7c7d9971"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/320-wl-0062.png",
+      "sha256": "32457c2183cc78a0021912749b3cce4cfba326c8759fa916b67168be2a52fc5e"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/320-wl-0063.png",
+      "sha256": "cc5958cfe2c359d48257c0773b33062b7324a8f249ff479ebcbef9b5e63cee8e"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/old-version-upgraded-offline-session.png",
+      "sha256": "d1da271b0ebfbb0364a12a1042f471c042ab2a90977759e40fa1ce7cb7ca809b"
+    },
+    {
+      "originalTestOutput": "docs/phase078/screenshots/real-offline-records.png",
+      "sha256": "87212539823a364f83e4476cd0824d0ad4aa46e4d577cd2c863751377283fe42"
+    },
+    {
+      "originalTestOutput": "docs/phase078/update-verification.json",
+      "sha256": "777fa6f149ddddd22b62de6d005244d8a9562ba6fdf9ec284315103e182e604b"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1280-dark-home.png",
+      "sha256": "5665731861aed428a133d2688e2c199c54ad0ed3ed82ca84dcfea3e9e9141890"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1280-dark-library.png",
+      "sha256": "94db3547f349492925a7a83884c8e49a7265ee25ae83305f4d6239a58d8406a1"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1280-light-home.png",
+      "sha256": "7189921ce0c58e58004a3eac8253f4a6d08b1b44ac75f1e5fab7c5c5287000cf"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1280-light-library.png",
+      "sha256": "6b1457073698ee5129ca4dbc572b10a06f831ea988da52a32918b208c30f0bcd"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1366-dark-home.png",
+      "sha256": "6e35b05053361940e37a67dbfa602568b43ecd192e27b8c1d4d657bd022cf8a6"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1366-dark-library.png",
+      "sha256": "e724c710bfcae5111bec3bf4390514d29ab0479e06dae62c4950cbb3759b0b38"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1366-light-home.png",
+      "sha256": "78360181aea08d799841102e0ccd73d02b3d06b533c84b1b963b11f8e57566ee"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1366-light-library.png",
+      "sha256": "46811e83c3976c1b0fb1d2e1545a1442ae1fc6b8da711157960bef47c6a4f6bf"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1920-dark-home.png",
+      "sha256": "fe3f2a2248d8ff0a0917faa0bb8ca3bd12fbf5763e4490fa1821642bfa3747df"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1920-dark-library.png",
+      "sha256": "20cf364e059c0614449a2dc660e252102e3878388db3ac3d2b034326e14d6647"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1920-light-home.png",
+      "sha256": "fd45a3005d703e736807f9fb54f69be80fc8b0a811696a8ecde44cb07cdfc263"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/1920-light-library.png",
+      "sha256": "5cc2cec970425660d61992a76a66feef063b4c000135f667753b0d528bf2d9ae"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/320-dark-home.png",
+      "sha256": "129fdea6ef0ebcd68aa4a31c87f2a419d3a3f304068fd5cf48dd6e7e1c47cf7d"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/320-dark-library.png",
+      "sha256": "2e9e0ba6094a4bab6943ddb097c91241ab54f54c6de7ddc4538e8b14b3b98e97"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/320-light-home.png",
+      "sha256": "c78f8baba7f7d4547a03cf96ac78c3734a6c80da0edfe9d577bd4f4a1cfdf5f2"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/320-light-library.png",
+      "sha256": "a1b4774658a422b2d22bab5b46967edab291e09508f39d85b4ef7a117d6d0d59"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/390-dark-home.png",
+      "sha256": "02aded990d6b66312f4daaa5251bb107f0bf7cb1322d328795da7c59bdbd53cf"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/390-dark-library.png",
+      "sha256": "8cad082dbaea0a6e9054bc236782a3c2f7fadceb0d52bdd0b379614da40ed467"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/390-light-home.png",
+      "sha256": "761cbffb2a9a01b0e3890f85917765395769fcd2646e826039c20f5f75489040"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/390-light-library.png",
+      "sha256": "1f25dc4b719232a3416e60036e7d40c297a4cf8c0b644f8ef52312530c4435c0"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-correct.png",
+      "sha256": "ea937ce6b0e42157e4ab66b27c14b53822a40dd9919bfbd556282b3910670e92"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-dark-home.png",
+      "sha256": "6e35b05053361940e37a67dbfa602568b43ecd192e27b8c1d4d657bd022cf8a6"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-dark-word.png",
+      "sha256": "8909487a262d2bb9041236b64a06ce83583eac2c160eaa62dee4b9a45444c6c1"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-disabled-focus.png",
+      "sha256": "c1116ec45a33ec104693ed5255c7f52c82ae1a0da9d057395589f8fb515c600d"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-incorrect.png",
+      "sha256": "c225d020e0cca1f9ac17d2bdc041fcb5008375562227cf23b41ef6dc1c0fed2c"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-light-home.png",
+      "sha256": "78360181aea08d799841102e0ccd73d02b3d06b533c84b1b963b11f8e57566ee"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/1366-light-word.png",
+      "sha256": "d921854429e512307fb5aa54eb08e1a3eb8277dc8021962e214d0a71c8031c6c"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-correct.png",
+      "sha256": "82030b4c9612acc06e7bf83c579b93623a39cc19e18096aa1ac36bc808b31e11"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-dark-home.png",
+      "sha256": "cc36b0c02a2c99bbb577da5532516b97bf513b538f7605e8b9b98c8528362947"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-dark-word.png",
+      "sha256": "ddb7613c28689ffc6e0940184c6b8f2b33f407e504f31acc1d0a7104bbc8a1cf"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-disabled-focus.png",
+      "sha256": "3092775ae05b1e0051293eafd6022053dcfb5c21396d7a91b565778040212cc9"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-incorrect.png",
+      "sha256": "2d42f4c353d5ad3026965be8c824628f2682f0da0b88dd6ddd9bd6fded5c2cfb"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-light-home.png",
+      "sha256": "55788f73bad840082f7a7e8637d84807b13fe3caae1482d098f8ba06df8426b3"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/320-light-word.png",
+      "sha256": "598a8c1ea3e4ad52bbc3ebc54a945b8f5e0888c722fd0164a97e30b01dffe18c"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-correct.png",
+      "sha256": "f009f7d4bef1886e60cfe11c04c6b1b61a76979588e67e9fa89ae2e817e16f33"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-dark-home.png",
+      "sha256": "883baec1bea1876d6d02c8534a2b0663c5affe03cbabc68acc98a29a768a3876"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-dark-word.png",
+      "sha256": "2f927c866a9cb713db057971a80d28223ab5e526a338cd0d2df75b17d2b4aeb2"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-disabled-focus.png",
+      "sha256": "9a60f1db557ecbafc369929e7453d536916c8b2ddcc645dad886da561fffe235"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-incorrect.png",
+      "sha256": "5c112d37fd1923b8f3a5812f6e5fc8d718675f9008d6a6a30d1e0eaa1cdbb14f"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-light-home.png",
+      "sha256": "877ab0fe78df12f000f92b4459aa9ebed5986ee7578fa30eca63bbfd42e47179"
+    },
+    {
+      "originalTestOutput": "docs/public-release/screenshots/word-states/390-light-word.png",
+      "sha256": "39371f61575ae9067b90f70f70cc8f83ed9d8e005eaa7d8e6ff7d7165f0f5b70"
+    },
+    {
+      "originalTestOutput": "docs/ui-optimization/after/1366x500-font100-home.png",
+      "sha256": "ae67be3657360b903edac609bb9cfb8d5298d92392787d4496c83cde45391323"
+    },
+    {
+      "originalTestOutput": "docs/ui-optimization/after/1366x500-font100-records.png",
+      "sha256": "a15e2dad39d83c0d6b9395ef3887e51c4b69b96849aa4914fbfe990af3113b84"
+    },
+    {
+      "originalTestOutput": "docs/ui-optimization/after/1366x768-font150-home.png",
+      "sha256": "0a54017faf674bdde0af34855a5f4b9dee90ffb2c65af2bae922d83b9f40ed4b"
+    },
+    {
+      "originalTestOutput": "docs/ui-optimization/after/1366x768-font150-records.png",
+      "sha256": "d4f0be6d858bb184de3a23eaaf2d65fd96fda26c09a6339320375f7875f803ef"
+    },
+    {
+      "originalTestOutput": "docs/ui-optimization/after/683x384-font100-home.png",
+      "sha256": "9e7722597faefe6505bb0864e7e1317197d375f02b00bc2007d3e103d885f37b"
+    },
+    {
+      "originalTestOutput": "docs/ui-optimization/after/683x384-font100-records.png",
+      "sha256": "9bf7442b6206622055cdc5c9fce8900ab795d5c936be24ac23662526caaab326"
+    },
+    {
+      "originalTestOutput": "docs/v2-answer-retry/screenshots/demo-1366-dark-corrected.png",
+      "sha256": "cb954ca39f45828adbbea24a234d1ef60ff3972778f594ff7511965496010359"
+    },
+    {
+      "originalTestOutput": "docs/v2-answer-retry/screenshots/demo-320-light-corrected.png",
+      "sha256": "447008410f64684c9bec60ad4725961490c194a4155b539b7a54f65e8e9fd8ff"
+    },
+    {
+      "originalTestOutput": "docs/v2-answer-retry/screenshots/demo-390-dark-corrected.png",
+      "sha256": "62a31d9e0c3dcabe1f8ac3e80b83e8a568e05512e56fc8c021cd09c892925159"
+    },
+    {
+      "originalTestOutput": "docs/v2-answer-retry/screenshots/real-1366-light-corrected.png",
+      "sha256": "965718e644a6942ee1b0c9acd152c2ed6900a402f044a462b3b442c2429314f9"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/demo-1366-dark-entry.png",
+      "sha256": "5575330c4a15a986f1b1141ee6ebbc8fb84e3d7f8d0ff56cc253527fe418681e"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/demo-1366-dark-retry.png",
+      "sha256": "100d9e9df10551b1f353da9e96c7473ffb309d3b4823abd7f0384f7a874ceed8"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/demo-320-dark-entry.png",
+      "sha256": "a950b48e34580f843853623227dde4ff037795975dadd7f645815e2c2e44f68a"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/demo-320-dark-retry.png",
+      "sha256": "3f3ad6eef5cb4abadca975b1fb509e0c5d9031947f656c0920e72d609e9fa61c"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/demo-390-light-entry.png",
+      "sha256": "5caa5e7d7b32335112fb15cd57149f7c12f18461833045ed9fcfe335cab7a989"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/demo-390-light-retry.png",
+      "sha256": "b92bf9b880a7a60d2041ad799b9b521c085af6a35ffa61c7486bb3909263244d"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/real-1366-light-entry.png",
+      "sha256": "9843449ad1429b3d3e5d00ee07d84af496c41e7760a4bd6b7a2b3bb4d20435f6"
+    },
+    {
+      "originalTestOutput": "docs/v2-direct-quiz/screenshots/real-1366-light-retry.png",
+      "sha256": "c2b094af27dbd31e8e60df4d932e9114fccf807d6a250b092aed20d1c4571c26"
+    },
+    {
+      "originalTestOutput": "docs/v2-feedback-layout/after/1280-light-home.png",
+      "sha256": "f99a88b67f7318ab76091ef5db923f9cf2173692bc9ff9777332e6c433bc0869"
+    },
+    {
+      "originalTestOutput": "docs/v2-feedback-layout/after/1366-dark-home.png",
+      "sha256": "6e35b05053361940e37a67dbfa602568b43ecd192e27b8c1d4d657bd022cf8a6"
+    },
+    {
+      "originalTestOutput": "docs/v2-feedback-layout/after/1366-light-home.png",
+      "sha256": "f88d3e2e8b46ec22f3d271c422a3fe8b5d3a8129eade55b45898a0f6f55d5abf"
+    },
+    {
+      "originalTestOutput": "docs/v2-feedback-layout/after/1920-light-home.png",
+      "sha256": "fd45a3005d703e736807f9fb54f69be80fc8b0a811696a8ecde44cb07cdfc263"
+    },
+    {
+      "originalTestOutput": "docs/v2-feedback-layout/after/320-light-home.png",
+      "sha256": "8578f937386089a34257ff284b26dfd7f8ca2c530ee8c278d766de4c70517e09"
+    },
+    {
+      "originalTestOutput": "docs/v2-feedback-layout/after/390-dark-home.png",
+      "sha256": "9d0e3e494b92bee6a1f3585403aa98275391f429300a30200cdb6376a445d414"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/demo-390-dark-question.png",
+      "sha256": "6e76e6f851f07f378bf35b6c64c7b295a2f1281962ab95d82bd7aa8fe58c1e37"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/demo-390-dark-result.png",
+      "sha256": "15e0ca291535ca9a08e7eb1487b92e561d13724ec7808af2a9b610594bb85ce4"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/real-1366-light-question.png",
+      "sha256": "e7b4457ab54b60eefe045c629de840e77828a7727dcbad4667d8e96b64c83aa5"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/real-1366-light-result.png",
+      "sha256": "de6ead955739872d37745d80df12088f8ede5726a7e57773da67f35ea6797486"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/real-320-dark-question.png",
+      "sha256": "0ccef8a26259439b0b129e5199ba1cbf2d7ee1443fc2b7f323afb23eaa58add1"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/real-320-dark-result.png",
+      "sha256": "76b95864bc486694f5de6ff8466e1b1e70771c7fb59ae555ecc418f1aff8d6b5"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/real-390-light-question.png",
+      "sha256": "72bdd1d30931317de62ba618e2178efe9bce53afcdc1f838d427f7a8463650aa"
+    },
+    {
+      "originalTestOutput": "docs/v2-gender-training/screenshots/real-390-light-result.png",
+      "sha256": "29ae5a6e02bed9643daceb44f8c79def7ba717d9b94d97748d87d8148bf1d98f"
+    },
+    {
+      "originalTestOutput": "docs/v2-release-audit/backup-verification.json",
+      "sha256": "02c6345757aab8f0e054241963a08644659edf274a4b4fe98baea5820ab11d2d"
+    },
+    {
+      "originalTestOutput": "docs/v2-release-audit/blocked-upgrade-verification.json",
+      "sha256": "465d097793a52eaee8ec75a1bcb1434037f6a4ea5076e1f800d19f8eb1d59605"
+    },
+    {
+      "originalTestOutput": "docs/v2-release-audit/screenshots/v2-offline-after-browser-restart.png",
+      "sha256": "fe8fd1af4d18fc6edcb832b3f4e1bbb8d7a9df6ecf52cad4a37ae5a6b77613bf"
+    },
+    {
+      "originalTestOutput": "docs/v2-release-audit/upgrade-verification.json",
+      "sha256": "e1984aeb79607a28f63c3a06d0ba25956629532dd13fde32756277b69341bd18"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-dark-gender-question.png",
+      "sha256": "9df1f4579ce234bb1f713a1410ff18bdaf5940dcb747be1d0c70b42604fdeb4c"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-dark-home.png",
+      "sha256": "6e35b05053361940e37a67dbfa602568b43ecd192e27b8c1d4d657bd022cf8a6"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-dark-measurements.json",
+      "sha256": "838f181ccac5828249eeaeae64085764836cc51e6f52a60d6e0c0d599637f808"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-dark-retry.png",
+      "sha256": "df9a926104805144a9db71d6e9ce9975c92b1b424d7e26b47672d675c53a1cf9"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-light-gender-question.png",
+      "sha256": "272c684db07c7162f6e680658c4fc8d21090d9abac05b93fcbad976bf0327fde"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-light-home.png",
+      "sha256": "f88d3e2e8b46ec22f3d271c422a3fe8b5d3a8129eade55b45898a0f6f55d5abf"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-light-measurements.json",
+      "sha256": "a01587397cb7f2ab94ec5fe4a059f2206f47395e0ef7caee9717fca5e07e2eaf"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/1366-light-retry.png",
+      "sha256": "a5be51f63a33a529913a8a20636a1b121e45ce19ecfa4ca76ae7297be622b429"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-dark-gender-question.png",
+      "sha256": "86526e78e1a2c029dd2d18b8d0104ec491eaa6661a9cbd9efbde0588aa5aad6b"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-dark-home.png",
+      "sha256": "add56a5b36c97f76cff8d205539542eaa17654165ed3741b5ba31f5e361b1aa7"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-dark-measurements.json",
+      "sha256": "eac564e0c21abcad618fb175216851e917a76d3cbb82acce2bf01f05454bc253"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-dark-retry.png",
+      "sha256": "615074d5d04fc696fcd0759039afbbd382b60a81cdf38ce6c803ba33cb50eb43"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-light-gender-question.png",
+      "sha256": "44f7fed9f3c74cbd1ecfc586982157e634a2633df3d449223d2e7ec3fbf62526"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-light-home.png",
+      "sha256": "8578f937386089a34257ff284b26dfd7f8ca2c530ee8c278d766de4c70517e09"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-light-measurements.json",
+      "sha256": "02193c9a2b482b6bc6bae9667e8eb4826f9a79e95aabe6bd983f6735a5f86385"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/320-light-retry.png",
+      "sha256": "e11d7270ba48bc2ba30b437b738f8b4164de70fc245bcae0f72fcdeea4c3bceb"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-dark-gender-question.png",
+      "sha256": "5493b9a53dd2013db4354259773e45100867fb915d33f8d5eb87aa83f4617874"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-dark-home.png",
+      "sha256": "9d0e3e494b92bee6a1f3585403aa98275391f429300a30200cdb6376a445d414"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-dark-measurements.json",
+      "sha256": "ea932592076aba65ca43be50176bc577096d8c612bc441723009d98e5f0c6600"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-dark-retry.png",
+      "sha256": "3fbf3e6ae8816fbfbe5d165b3387b0e6eae65128c60b3d0406396c5f9fa612e1"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-light-gender-question.png",
+      "sha256": "da287892fd9fccb550a92fe830b41f73b66f96663eb426f039c16675bdeeacaa"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-light-home.png",
+      "sha256": "83d432a77d54ffa48a34678f1dfaef3b614e96aff2d2493b4e099ee8cf933358"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-light-measurements.json",
+      "sha256": "f8b01c3c38fa5f9e66dd97f72836a661381a3c5d3eaea2cf1a8496e2d18e629c"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/390-light-retry.png",
+      "sha256": "b2b7329c6867ee01e9ce03d73060c89ef76b7e38f09b0f5416d9e95c5bd81661"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/zoom-320-150.png",
+      "sha256": "f8b8e0befed5dff34d24f037195409cd5ac95791fec89b37731aad4be22c9d79"
+    },
+    {
+      "originalTestOutput": "docs/v2-ux-refinement/after/zoom-683-100.png",
+      "sha256": "2efccc99f79ec1f9ec0f8e3313ee57dd9e7d6475415011c9c25f59d66526e22c"
+    }
+  ]
+}

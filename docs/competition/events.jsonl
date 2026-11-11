@@ -479,3 +479,7 @@
 {"recordedAt":"2026-11-04T13:22:48.810Z","type":"stage_started","stageId":"v2-github-release","startHead":"02a90cd4b79a599f1877931e7b62d44d9a734f2d"}
 {"recordedAt":"2026-11-04T13:25:28.207Z","type":"visible_messages_captured","stageId":"v2-github-release"}
 {"recordedAt":"2026-11-04T13:32:18.905Z","type":"git_commit","hash":"68096106e41984cf4c789ae69d20133225d5e66e","stageId":"v2-github-release"}
+{"recordedAt":"2026-11-11T16:12:22.286Z","type":"stage_started","stageId":"v21-lexicon","startHead":"a553c93226ec7a044236138763112df3dbc24a61"}
+{"recordedAt":"2026-11-11T16:23:27.116Z","type":"test_recorded","stageId":"v21-lexicon","profile":"unit","exitCode":1}
+{"recordedAt":"2026-11-11T16:26:06.983Z","type":"test_recorded","stageId":"v21-lexicon","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-11-11T16:37:48.122Z","type":"visible_messages_captured","stageId":"v21-lexicon"}

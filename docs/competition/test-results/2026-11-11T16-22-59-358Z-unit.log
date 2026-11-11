@@ -1,0 +1,39 @@
+
+> wortly@2.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+ ❯ src/pages/initial-state.test.tsx (3 tests | 1 failed) 860ms
+   ❯ 阶段 01 默认未开始状态 (3)
+     × 八个主题展示实际候选与发布数量，不虚构学习进度 276ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/pages/initial-state.test.tsx > 阶段 01 默认未开始状态 > 八个主题展示实际候选与发布数量，不虚构学习进度
+Error: expect(element).toHaveTextContent()
+
+Expected element to have text content:
+  0 个候选
+Received:
+  可以开始学习吃点什么Essen & Trinken从一颗苹果到一杯咖啡22 个候选10 个已发布浏览主题
+ ❯ src/pages/initial-state.test.tsx:74:18
+     72|     const food = screen.getByRole('link', { name: /吃点什么/ })
+     73|     expect(food).toHaveAttribute('href', '/library/food')
+     74|     expect(food).toHaveTextContent('0 个候选')
+       |                  ^
+     75|     expect(food).toHaveTextContent('10 个已发布')
+     76|     expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 32 passed (33)
+      Tests  1 failed | 217 passed (218)
+   Start at  00:23:00
+   Duration  26.21s (import 63%, environment 19%, tests 12%, setup 3%, transform 1%)
+
+    Isolate  33 workers spawned · ~2.44s startup each (spawn + environment, per file)
+             at least ~2.93s faster with isolate: false — reuses workers across files instead of one per file
+

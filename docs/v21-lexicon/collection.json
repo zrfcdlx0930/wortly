@@ -1,0 +1,17 @@
+{
+  "total": 200,
+  "originalPublished": 80,
+  "newDrafts": 120,
+  "nounsAdded": 100,
+  "adjectivesAdded": 20,
+  "themeCounts": {
+    "greetings": 18,
+    "food": 32,
+    "family": 21,
+    "home": 31,
+    "city": 34,
+    "time": 20,
+    "life": 29,
+    "hobbies": 15
+  }
+}
