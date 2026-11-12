@@ -1,0 +1,3546 @@
+{
+  "checkedAt": "2026-11-12T07:12:59.141Z",
+  "head": "f80e322327cadf1bd99f33ecf07ff241b323539f",
+  "scope": "仅当前120候选、当前来源台账对应160个HTML及一个Goethe PDF；大小写/标点/空白规范化完整句及完整说明匹配，不是全网抄袭检测或授权审定。",
+  "corpusCount": 161,
+  "missing": [],
+  "originalRecordHashes": {
+    "proposals": "4d008bc528aa11e87ea6148ee00ced5337c2d49cd8396283dbc6b959a0b730d5",
+    "verbs": "fadcb3dbb71339bc78cbee42eedfcf8ac40997f6725c06772eff6a31fe635f40"
+  },
+  "corpus": [
+    {
+      "url": "https://de.wiktionary.org/wiki/Land",
+      "sha256": "5c46d474e356661641d98fd88051d57f588e969088985407fc61317df44cffb2"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Adresse",
+      "sha256": "45eb6a95b3b1c1b2f1107145285e940c6c7c90fb4a04bbe809df1dde5ea9ec72"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Sprache",
+      "sha256": "f40617d1f045f0fc0003c125a1529ee62635c2c7783887d2cbd6397947d3608e"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/E-Mail",
+      "sha256": "3baa794ff2747ce4e5973ec6c86117cbae2176b67337cdced6f8253872406798"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Telefon",
+      "sha256": "1db3ac993cb5925d5641e008334e7201a9430ace3a986331fc0181e6dc43484e"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Nummer",
+      "sha256": "4998f9791d95422ae6b788068f6f5d4a85e5f00d5f7c3d2924597b7a1bfbb5f7"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Beruf",
+      "sha256": "cafebb173b03077c92d42b483316bf01bf9d5a31575cfaefe9be2372f424813b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Reis",
+      "sha256": "34d5f0ab9ecd86f8a88b168eacb2acd5941a28c2129aafae41e265a2643461eb"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Kartoffel",
+      "sha256": "9791a46a9bfa4e0cbb59075ed37bdcecc4e0b12632672fc36033de6dfc5b7eb7"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Tomate",
+      "sha256": "7bd1193ece9efbcd46c66c88b4ee84b3a517b2f14c7d7ee343376b3d58517c85"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Fisch",
+      "sha256": "21fefdba48760364a799f852ce922fba14b09340a19d127fb28fabfb8842f6fd"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4se",
+      "sha256": "ae412e4aaaa8ebbf82e04cc8266cc2c18c2189d94f6a8daf47b54a4329b1f8c9"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Fleisch",
+      "sha256": "3f552ced7e8af51649f5c672c5c69f4d13e047c103b76546a28d6aae9d42d0cd"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Br%C3%B6tchen",
+      "sha256": "bdc271b86203eedee35bbb95ab7b8c4e4df16fa164eaa6f0e860ee15e96bb0b1"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck",
+      "sha256": "a46db317d5069b18b4000e4a6f839b67e872b18727b670991d6273a8d462139c"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Obst",
+      "sha256": "074b706ca057afdf2cb7d13219c90e2d468ed8ad3a23da9abb0698617e783c58"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Gem%C3%BCse",
+      "sha256": "6a6ac74e33e196f4a3d3570e0c4f0445df073ac02bd49cc8f9a60ad41620013b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Saft",
+      "sha256": "549d52bd0dbcb0bf09b5c920de3147d6462029d7b82d9edbde83f003a78f47c1"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Tochter",
+      "sha256": "f5f4e80ce376a5764a088639f75fad12becdf441305b464801d47f6b389f1d75"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Sohn",
+      "sha256": "02a56462df2e5cf8f3cc5ae0c87157fab10c076d47ae792bf5088f466e2b4218"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Baby",
+      "sha256": "0c7bdf3ba27ee9533994277401fb091abb3a18cadd5ea13640a2ea6e4858cf25"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fvater",
+      "sha256": "b5e1c73e8b0a2d9137c4190f1bf925475473af7b30e731d6ee5aa9f4be6a415b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Gro%C3%9Fmutter",
+      "sha256": "568400851dea888d0817e65fe51b7a9f3daa889c1cd535804f4620a2eb52bcd5"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Junge",
+      "sha256": "c85de9cb62d1a90310d0bc00332e48a1183f0c49f46fb67f8dea44ee11fd4d7f"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Lehrerin",
+      "sha256": "bf69d293ece0e316008d8272b35997e59572afb6aaf85272bf404c812162c342"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/M%C3%A4dchen",
+      "sha256": "69f642af3d81a12c108d945d2a2db76dddc5e40c8dbd1a6e4ef102bb81c5b994"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Lehrer",
+      "sha256": "d70adb9af2006224bcf654cebcecf00dfcac2d87fc5d34c5a09b80b90e70705a"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Bad",
+      "sha256": "a3add65624398459f9fb749dbd5cf2200fd749d1851af8a5dfbff75b979cd1ff"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Wohnung",
+      "sha256": "4f4a606838dd3a44489c258151bb9ba4e25f8d3e9ebc5629c239826b5309789c"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Sofa",
+      "sha256": "7715c22f998f07a6295f69ec23f09606fdddcae30bbd28a196a854f155ce265b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Garten",
+      "sha256": "1f3e9dd5837923b44f8b3ae7886de848eb57d15f7724863581574d3813ee8e68"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/K%C3%BChlschrank",
+      "sha256": "688ac6dd38b81226889b8e63252a271ffce28ce3e08761fc4d2ea1e0d857b0c9"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Dusche",
+      "sha256": "5a28d3fb449da6b03155e29d3d1d5f410c010124276d1075345fcfc6148ed38d"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Toilette",
+      "sha256": "29731cf05c7b47320d0e42f94b4b1a9b7101f2b554b7073974e4852dc18a448e"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Schl%C3%BCssel",
+      "sha256": "0a912ae59024e812d201e6309c10b6789cb0b76a9c3bb4d55b8372b3c7d62957"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Tasche",
+      "sha256": "6c2e2d0eab901677d408bcdce80fe8058cdd11c1a1391840d3b58cd1cac165ad"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Glas",
+      "sha256": "cc5fe084d1e6fe8766dc7b897a820e7ffb28991e7a40527edd4022bd80040e99"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flasche",
+      "sha256": "2f155a41bf55380380380b2c1bcc84000d05b2889347e55d74e23dc92437a616"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Supermarkt",
+      "sha256": "d7cafea75449f0c3e096d75c61d101add382216f906f85005a083744f1b5fa8d"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Restaurant",
+      "sha256": "961cc493540f09485675f98f1b4d3cab35dc1bf282508c133453aa441061cfb4"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Hotel",
+      "sha256": "49f7fb4c1465705aa28a2a7b2b12b10a5268edad8c077035c8522cde9cd9a9f7"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Apotheke",
+      "sha256": "c82e4533f3c167d788b47e2bb760d3f5c1044e07385dff74495c9ea05dad23e1"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Haltestelle",
+      "sha256": "6ae4582295726a8f95d86b1321ce755a7962b492ec1ee265892ef958c84b8235"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flughafen",
+      "sha256": "ca4e01184a6405452eeadbd7af0345416f20a6974d92d6d3e792cb8962b2501c"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Schule",
+      "sha256": "d4f0343707bce8284d7bda0ac81c066dcd1e8670e2055110a89bd68a438a57fc"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Taxi",
+      "sha256": "9a898ab48c3ae468209f2567c56d1e1e057751f187b334408c58e52ac349707b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Fahrrad",
+      "sha256": "b95c9d2a90ef60fef0f4b390c0f6c84a5f00e78af04fb6b2587571c209669770"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Fahrkarte",
+      "sha256": "8809d7f1e2108cbe884a49dd46094cb958c676f7ce018fe7c60b08b8b0d065e4"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Stadt",
+      "sha256": "933dc04508c860e64455f3e58acd3cc70d31f00154ede657023265d3316f52dd"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Stunde",
+      "sha256": "86c6921aea846dd2fb78c3113cc044add482f649195784c99884033259649da3"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Bank",
+      "sha256": "4be6fdcab33b5940d1675a87ed4de660c38401b554be5a56224da7a918d4df04"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Minute",
+      "sha256": "908c0a64542fb2b89710d96e986ba793c27a7527417887de0e965cc713624cf1"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Nacht",
+      "sha256": "33f76747070200bde4bcdc0724c2f12c227a1e13d71673bda3f520d23cbb4f56"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Abend",
+      "sha256": "2d98191cb58e949641af71fbf2a05235b3cc6336ab88ee814b395f3e2acd5905"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Termin",
+      "sha256": "0146c0edd2df5008164221d71a56e2acb2a11e3673846071547973d806997eea"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Computer",
+      "sha256": "132ced9c2dffcb946aaaf821b99c367df5d2b28bf6f0841fda6d8be91c9b5da7"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Arbeit",
+      "sha256": "01eaf0b20ca0517ecc3c0006df64d758b00bbf0ec21ed3b68b58fab6259ca2ab"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Handy",
+      "sha256": "2884807918be74fb9d401fe9aec62687cbb7693a0f645628bd1173ac64c1d228"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Geld",
+      "sha256": "4472cf804890d3052d16773d2524c838a99e08d45be3f0a038b7321e459dbb22"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Foto",
+      "sha256": "56f1bbb4f8cf4414857e71ee3b18599ef183c5c5cf3ad5ab73b52fb4740dfa38"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/alt",
+      "sha256": "356b8bca732775027a7aefea8b33480446c63c3121787cd11e3e88aa256bf980"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/gro%C3%9F",
+      "sha256": "f1fe18d76dc41589a9b4df328759fff253af5dd1c2e6b29f5fea4e268545074d"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/billig",
+      "sha256": "628ea7af5df0a5c7559209f5ba371992a2347f12f7b08c51b0982cb9dc4956f9"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/sch%C3%B6n",
+      "sha256": "b128abd91c2f01705409a32641eba0479c3144cba01555c83ad13ae91c70c2be"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/jung",
+      "sha256": "a3446a317239666142c5c2bd3267631225be0a45a30d00c2861eb74e8da4da9f"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/teuer",
+      "sha256": "5fe0c4c8ac55454ca4dc5334e9763d3ea8172801117b39fbe5af3cbd7f0aa316"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/kalt",
+      "sha256": "dd6e1ccf62430dbb1302690f0e7905ec7be8c1d55eda1237caa1d2cb510291a5"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/kurz",
+      "sha256": "367b63e41e9922be9e655af9fecac826a71bd592dac1f4ef2c4660f11b4bbf91"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/lang",
+      "sha256": "9dd25f3188b113062e1243b190aaeafbafdaa429dfed1013cbe2df4ea4ceb26c"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/langsam",
+      "sha256": "841009b60ce7db554f340b4e34e5f01ba4242dc343bf5ed1b044d11c58d9099c"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/m%C3%BCde",
+      "sha256": "8b6597fa983bc4cf1d5de185b6f4fdfc81aa69fbb3febf90e7ae606b4cf26fc0"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/schnell",
+      "sha256": "916edf3b1a53d3014cbee4774f28caf26468ac05932241dcafe7e8b34351acf6"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/richtig",
+      "sha256": "4a19389723c12479fae865a1e77c340c01d6711c1657d69d110d7967b8a5098f"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/krank",
+      "sha256": "53205828fe7bdec884be91cc288933f1050910d7efdd0b95ca61bd0bcc8c57b4"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/frei",
+      "sha256": "a1db8b73db527a7ae7e41c3a650ea493be7e72b2542e44e17e048f6632638fd0"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/schwer",
+      "sha256": "6e37c93b97d5049ee0ab277aa22678ffba4a38b089c7d5a023c85de37c2e4ebc"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/falsch",
+      "sha256": "212d18d7527a7a21495fca99110636c9a1b36392dcf0dbb54988e825c1b8ba18"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/leicht",
+      "sha256": "85f6c9b089e6cd44a552eeb677b17a89faba59ce64bf46e2a424d26b6a99a790"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/kaputt",
+      "sha256": "6d513d5e1e6961fb6158af7654c52bf0838b364b3dbc54e2e13198172e79d9f2"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/fertig",
+      "sha256": "6defc9b1a2104305746563aa2962313af709199dd21565ad1a09a70087beea50"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/fahren",
+      "sha256": "80442a03c437bd495de2668781b270b4b640ba0f3f6fade12dd4525b69814bde"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Afahren",
+      "sha256": "ed2edf6d0bb922b5d62699d34af7a8fbe5951ae8417683fad7b37f39bb5ab1cb"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/schlafen",
+      "sha256": "f400f896da17fef619d86a5d9078bea313a535e4aba98e3fe82d95cbc2968f18"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aschlafen",
+      "sha256": "72a481a3e593449b23afa1bd5f2333e07ac63378e4b4a439faf922ef0492ea5e"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/nehmen",
+      "sha256": "c344f8e5bbfb00ffc67e2c6e22fe66d7598069596848229e5207368b81f81d6c"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Anehmen",
+      "sha256": "ccf45c238787b8db38d35e46c52e288574547b2497c88279ad0f6bee9354c7a0"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/suchen",
+      "sha256": "cd2f6854f1f8b202a59f20f747271c91b7cf72a3c0a857ac86ab239555278f91"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Asuchen",
+      "sha256": "5df729ce192351134c5a199611c59b649724cf27667acfaae3ac660d1623fe97"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/finden",
+      "sha256": "d885bbbd23e08387321f2e458badbd3621b124ea68ae176431f1e4da278faa9b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Afinden",
+      "sha256": "a4f66f1b50bba70d0a88510aff0bf5065cf14547246e8b2e1a1fba483b870fcf"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/geben",
+      "sha256": "c97a3b74ef8e0f8af5e1f560c370f5f0f75c1e049e7256b50cc9ffa591dff2c2"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Ageben",
+      "sha256": "bbdae3ecb3e422b5c4acae7595e638680a5659f1c102f365cb6329192ecb5a47"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/stehen",
+      "sha256": "a82fcd6efc25aca944d86f1934dd788ad82d3b752ec2202dd73fb2c36aa396fe"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Astehen",
+      "sha256": "7f6ef29157c5cb82ca1cf934be40375fb420bc00c5c9667f4cc6acb1a9748601"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/bringen",
+      "sha256": "6e289943b388addab3bd1b35bbf8efbfff79d41198a732c6dcb6918c3ab61c45"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Abringen",
+      "sha256": "fcda87e50c8382133cbb5bb0358208366a83e66b296634ef18af66364b29f8ce"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/bleiben",
+      "sha256": "55e4542c84a9d82da02b2dc3f42e52594ff037df1b6d65640868ab25e1f3eaf9"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Ableiben",
+      "sha256": "0571684aff7c2c77a2d3564546f3d59439fe8aa53c0b44a46474328ec239c922"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/liegen",
+      "sha256": "215227b9e2f73e299c25f3f5e22881a37bdc1fca3d6e6a39253cc82e497159d8"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aliegen",
+      "sha256": "9efc065a1cce865bee7c93d1a16916d3b85e027ae946a89c1ca1144b1da0ae5f"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/warten",
+      "sha256": "969034b52f7b6844f44e89a96c466398a456e4b97b579856a0fffbadc8634348"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Awarten",
+      "sha256": "56dbf6c7262ecb7edc77ed17d52b94781549696f1b7fbd7c1294f7f8000f9aab"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/sitzen",
+      "sha256": "5db6a21d7c8dcc02793851c41fdc4c141f4439535f0493a0effaffb874589625"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Asitzen",
+      "sha256": "89ddff613ca2e797e5f4d9e9fb37fcf3a8bcd394d8cae8949ea3bfc2b0296546"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/helfen",
+      "sha256": "41babb446da832716acf44d577a83e2c227e26ff8a2df3a9d361b5574ddbd122"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Ahelfen",
+      "sha256": "9774d65638b8895d44d0ea32772aff0cf2986a1212919f69874fd8ff5cbb1529"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/bezahlen",
+      "sha256": "14bd1b856ebce7800bf0f3bd8567b0e1e93eea238c12376ca4c23bd2d10b2a52"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Abezahlen",
+      "sha256": "5024761d46749aae9d1e15b64fae768e1f4be9d508f113ecbdcfc31eb8e44133"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/kosten",
+      "sha256": "f4af5165584d1e507dc82cce2483642003200ec23ffd15ac87e2a5be67b67a06"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Akosten",
+      "sha256": "716d1a057756a79af912899e2fab69c691231c430a8a61d6a8304dd679e31255"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/bestellen",
+      "sha256": "c25d64ac2eb3d2fb44fd822565b8ad23b042da58962d025b71a9faf19daf333a"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Abestellen",
+      "sha256": "d5b6f6dcfc726b751977b5fbd4a9680c8945dd2d07ad8a77f566f19899d94888"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/schlie%C3%9Fen",
+      "sha256": "08d721c9661017b28455c8669874d2c54a79a8475fdc4ed0e951cc0e99eb4655"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aschlie%C3%9Fen",
+      "sha256": "72cb60d680fe4b26a4de039b5086a2db256da511945da67c950f3c58a9115b64"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/%C3%B6ffnen",
+      "sha256": "c7dd7054fc1a78ab112b3a42004f2d4492be540f8426549366d9179c901f420b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3A%C3%B6ffnen",
+      "sha256": "4a0b851a4bf8f0fbafb9f9d299235893b1f8586ebbcf9a8d2a850ebce7ec68b7"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/beginnen",
+      "sha256": "f5e4ebd957bf3c730408e4b297de91032ed07b446661ad917b5197b16f59672b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Abeginnen",
+      "sha256": "c63946d6bdd0cc4b2fd9a46329953df924875dee9b42f5498202fc9bda8ca4e4"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/besuchen",
+      "sha256": "3615e092503d8a2a6d9d70e322dbbf67f4fc4e93fb1f431999b64f8d660bc453"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Abesuchen",
+      "sha256": "d1c2812e83264639aaf29ea29a66d5fbaf36bc9eaf34c6f4984853f2486572d5"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/aufh%C3%B6ren",
+      "sha256": "37653c2cd9c26a69aca147babcf6c48ce93fb71b04575ddc2a691956f8df136a"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aaufh%C3%B6ren",
+      "sha256": "0b4afe4f9698f981e6508e73238c559a4bf268ae258405713308409faf5ce752"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/leben",
+      "sha256": "79d1f6f9a6a62bc3ac560817d24318716af487a310803fd05f1c5ef8df03ab08"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aleben",
+      "sha256": "aab22c671c571a9c215cbf0f58cdf0b6e65ec0f7fdb323f579d31c9ecd74a560"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/treffen",
+      "sha256": "0747b544ccba8198ab335750d7564f9ef216aa46376ac053e10adb033a292a48"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Atreffen",
+      "sha256": "f9e28283313f3325044f24ded4e82d3d8f889ce6248dccc0395417106ea5ff6b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/reisen",
+      "sha256": "6ec4d3a7d358514f09626c64ae9bc09ebf2d0c4f6456a3b9b3077484ca7f1835"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Areisen",
+      "sha256": "cf64e80926db3b451be6ddcd2e4f64a67f93db5de8827927fb940707b71582c7"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/verstehen",
+      "sha256": "cdb70c60da93bcad766504b27efd264c8920b0dbf39e990701678b9803f99b05"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Averstehen",
+      "sha256": "b2c4c5e835fd6aa64a42a4bd7e68a26b1905cdce10605006886fa53d5dde66a1"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/tanzen",
+      "sha256": "d2851063c3705c4480456000ec6e2ae6f59fbf89886d4d049b1178c9dc84bd01"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Atanzen",
+      "sha256": "dc6afb1318b6a44e44cef19681d4f9f789c5a5447cc8f9803905202d93c8b713"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/lachen",
+      "sha256": "da88ab105f6b307694fbbd20a93e855cfe5eb57b259a8e5f0e1c9e1e2c2e2c45"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Alachen",
+      "sha256": "e97e21976c198ce128a134fdbc215916953079bb5dcedb041a8fe39893cfd39e"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/telefonieren",
+      "sha256": "dfe4da9f4f0d9dfcddb0da83dd9b729d7491247d7dd205f7bf37f15d61776e39"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Atelefonieren",
+      "sha256": "9855ab8fb6703dc740ae25910e6fff9c9cd4759d8b4e38f2ba245af8aa32143a"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/sagen",
+      "sha256": "3ade7bb4e5d6688fb99451455b2b6b29e174ed0b47c3441d31cabd5a7310b3ba"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Asagen",
+      "sha256": "1f1d840afde8300e7146ba6305cda442858e891d6489a147c87b2944788bac74"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/duschen",
+      "sha256": "ce62b99035619bf95f3884d1e4ac157297ec7a52928785044de2b25330a47084"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aduschen",
+      "sha256": "faa5ed4d7ed92ebc88ab57554c5cb881234ba2e0223767da69f3f7e19496db5d"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/aufstehen",
+      "sha256": "a8ff1228f12c7851c545bde81b3ecfa6c2eb23b556260534d2b8c7909ae8868b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aaufstehen",
+      "sha256": "60934d228dfb8a7cbd0c8a6b3ef403329d6e5f7f0730f5191aaa658cfdafdd7d"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/einkaufen",
+      "sha256": "ffb6d347ca9ce85e52693b67ab095a817768dcddae711212ff455b2470e1f7c8"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aeinkaufen",
+      "sha256": "62a2ff5556b77d99806fa05e8d7239ac486437b8996a36cb7ab748f1c0c509c5"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/anrufen",
+      "sha256": "695518a3c5a55f80d2460a412dc8c78e8b8a099e6010aca7793a55efb7c46303"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aanrufen",
+      "sha256": "a886333f077e250a95ca65f8b25284a148629e41a1316b00f12bd7bff3ef5236"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/abholen",
+      "sha256": "91d91721a123eb38fd1e37650174deeaba16c7d073c39e61443b01cba8f8a1f3"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Aabholen",
+      "sha256": "6678f3f8b73b47a8caeb8691f8cddeb82732222b38e6c3d91e0b9090ce9b4b5b"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/wissen",
+      "sha256": "64f91f35a17f5134b61439ab58f5eb3e57c1bfd9b57036a5100febba9c6aa013"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Awissen",
+      "sha256": "e3424424a66ec102a31e8d9f48d9d14ea5f70689addf6a877bc00197eb4d2709"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/mitkommen",
+      "sha256": "14755b616b58905c015e7fcdb7ef58d95e743dccc2554b657904138f0a20bcc1"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Amitkommen",
+      "sha256": "85edde661e330abd0a3874f3da1240211363491169e820e45cbac41e40c9dd40"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/k%C3%B6nnen",
+      "sha256": "278736e3d92b26c51def4e0b34d8465f708405623dd00f151ede6cf999c1edfc"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Ak%C3%B6nnen",
+      "sha256": "39aeb2df3a52c4c77e8a363dc9b57ef878efb459ed0f36722ad9becf76ee97de"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/wollen",
+      "sha256": "f90e2d5be7438cc061ad7344a616c78ba614c9195604136178caf8d23b4632b3"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Awollen",
+      "sha256": "27c103049f877bc11f5c72dd3622cccea2268af1b68b4707088817d3a3831fdc"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/m%C3%BCssen",
+      "sha256": "3f957d09c282078d8234d5518ae6ad0af12080c963ede56b8866267942718e82"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Am%C3%BCssen",
+      "sha256": "34374e0793e25d0ea73749f9ed52f6c97ba77dde5a49c633dc6c96205bf9914e"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/bekommen",
+      "sha256": "0af3b32c2dd9c0c19d5b682c8d2a028a01bf3d78004fde07debaa3177d5414d4"
+    },
+    {
+      "url": "https://de.wiktionary.org/wiki/Flexion%3Abekommen",
+      "sha256": "394616ca8ea9b29ca7f7d7e8f2df34ea0211ec77b1dfa744082861fa32dad642"
+    },
+    {
+      "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+      "sha256": "45fb648bc0ac02338f7898cae065953e320ab72ed0c14e13e0deffe6f1c5d64e"
+    }
+  ],
+  "records": [
+    {
+      "id": "wl-0081",
+      "lemma": "Adresse",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Meine Adresse steht hier.",
+        "zh": "我的地址写在这里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Adresse"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0082",
+      "lemma": "Land",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Land ist klein.",
+        "zh": "这个国家很小。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "当前义项为国家，复数 Länder；不将其他义项的 Lande 混入本题。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0083",
+      "lemma": "Sprache",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich lerne eine neue Sprache.",
+        "zh": "我在学一门新的语言。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Sprache"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0201",
+      "lemma": "fahren",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich fahre morgen mit dem Bus.",
+        "zh": "我明天坐公交车。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "表示乘车出行，可用mit加第三格交通工具；du fährst、er fährt有变音。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0202",
+      "lemma": "schlafen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Das Baby schläft noch.",
+        "zh": "婴儿还在睡觉。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/schlafen"],
+      "translationMatches": [],
+      "explanations": ["du schläfst、er schläft有变音；本例不带宾语。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0181",
+      "lemma": "groß",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Zimmer ist groß.",
+        "zh": "这个房间很大。"
+      },
+      "fullSentenceMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0084",
+      "lemma": "Nummer",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Welche Nummer hast du?",
+        "zh": "你的号码是多少？"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Nummer"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0085",
+      "lemma": "Telefon",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Telefon ist im Büro.",
+        "zh": "电话在办公室里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Telefon"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0086",
+      "lemma": "E-Mail",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich schreibe eine E-Mail.",
+        "zh": "我在写一封电子邮件。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/E-Mail"],
+      "translationMatches": [],
+      "explanations": [
+        "本条采用德国标准用法 die E-Mail；部分地区也用 das E-Mail，训练限定当前条目记录的冠词。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0203",
+      "lemma": "nehmen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich nehme ein Brötchen.",
+        "zh": "我要一个小面包。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "拿取或选择的对象用第四格；du nimmst、er nimmt为不规则形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0204",
+      "lemma": "geben",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich gebe meiner Tochter ein Buch.",
+        "zh": "我给女儿一本书。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/geben"],
+      "translationMatches": [],
+      "explanations": [
+        "geben常用第三格表示接受者、第四格表示给予的东西；本例meiner Tochter是第三格。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0182",
+      "lemma": "alt",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Haus ist alt.",
+        "zh": "这栋房子很旧。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0088",
+      "lemma": "Beruf",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Beruf macht mir Spaß.",
+        "zh": "我的工作让我感到快乐。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0090",
+      "lemma": "Tomate",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich brauche zwei Tomaten.",
+        "zh": "我需要两个番茄。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Tomate"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0091",
+      "lemma": "Kartoffel",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Kartoffeln sind warm.",
+        "zh": "这些土豆是热的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Kartoffel"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0205",
+      "lemma": "finden",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich finde meinen Schlüssel nicht.",
+        "zh": "我找不到我的钥匙。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["找到的对象用第四格；与表示寻找的suchen区分。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0206",
+      "lemma": "suchen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Wir suchen eine Wohnung.",
+        "zh": "我们在找住房。"
+      },
+      "fullSentenceMatches": ["https://de.wiktionary.org/wiki/suchen"],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/suchen"],
+      "translationMatches": [],
+      "explanations": [
+        "本条直接用第四格表示寻找的对象；本例eine Wohnung是第四格，不表示已经找到。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0183",
+      "lemma": "jung",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Vater ist noch jung.",
+        "zh": "我父亲还很年轻。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0092",
+      "lemma": "Reis",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich esse Reis mit Gemüse.",
+        "zh": "我吃米饭配蔬菜。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0093",
+      "lemma": "Fleisch",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Fleisch ist noch heiß.",
+        "zh": "这块肉还很烫。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [
+        "https://de.wiktionary.org/wiki/Fisch",
+        "https://de.wiktionary.org/wiki/Fleisch"
+      ],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0094",
+      "lemma": "Fisch",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Fisch schwimmt im Wasser.",
+        "zh": "鱼在水里游。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Fisch"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0207",
+      "lemma": "bringen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich bringe meinem Vater einen Tee.",
+        "zh": "我给父亲送一杯茶。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例第三格meinem Vater表示接受者，第四格einen Tee表示送去的东西。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0208",
+      "lemma": "bleiben",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Heute bleibe ich zu Hause.",
+        "zh": "我今天待在家里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["表示停留或保持某状态；本例zu Hause表示在家。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0184",
+      "lemma": "schön",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Foto ist schön.",
+        "zh": "这张照片很好看。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0095",
+      "lemma": "Käse",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich esse Brot mit Käse.",
+        "zh": "我吃奶酪面包。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/K%C3%A4se"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0097",
+      "lemma": "Brötchen",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich kaufe drei Brötchen.",
+        "zh": "我买三个小面包。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0101",
+      "lemma": "Frühstück",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Frühstück ist schon fertig.",
+        "zh": "我的早餐已经准备好了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [
+        "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck"
+      ],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0209",
+      "lemma": "stehen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Der Tisch steht neben dem Bett.",
+        "zh": "桌子放在床旁边。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "表示静态位置；本例neben dem Bett用第三格，不是放置动作。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0210",
+      "lemma": "sitzen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Meine Mutter sitzt im Garten.",
+        "zh": "我母亲坐在花园里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["表示坐着的状态；im是in dem的缩写，本例为第三格地点。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0185",
+      "lemma": "billig",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Tomaten sind billig.",
+        "zh": "这些番茄很便宜。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0103",
+      "lemma": "Obst",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich kaufe heute Obst.",
+        "zh": "我今天买水果。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0104",
+      "lemma": "Gemüse",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Wir essen jeden Tag Gemüse.",
+        "zh": "我们每天都吃蔬菜。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0105",
+      "lemma": "Saft",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Saft ist kalt.",
+        "zh": "果汁是凉的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0211",
+      "lemma": "liegen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Mein Handy liegt auf dem Tisch.",
+        "zh": "我的手机放在桌上。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "表示静态位置；本例auf dem Tisch用第三格，不要与放下动作混淆。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0212",
+      "lemma": "warten",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich warte auf den Bus.",
+        "zh": "我在等公交车。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "warten auf加第四格表示等候某人或某物；本例den Bus是第四格。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0186",
+      "lemma": "teuer",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Käse ist teuer.",
+        "zh": "这块奶酪很贵。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0108",
+      "lemma": "Sohn",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ihr Sohn ist fünf Jahre alt.",
+        "zh": "她的儿子五岁了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0109",
+      "lemma": "Tochter",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Seine Tochter geht zur Schule.",
+        "zh": "他的女儿上学了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0110",
+      "lemma": "Baby",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Baby schläft.",
+        "zh": "婴儿睡着了。"
+      },
+      "fullSentenceMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0213",
+      "lemma": "helfen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Meine Tochter hilft mir.",
+        "zh": "我的女儿帮助我。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/helfen"],
+      "translationMatches": [],
+      "explanations": [
+        "本条采用第三格表示帮助的对象；mir是ich的第三格。du hilfst、er hilft不规则。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0214",
+      "lemma": "bezahlen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich bezahle die Rechnung.",
+        "zh": "我支付账单。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "支付的账单或费用可直接用第四格；不把für当作所有用法的必需成分。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0187",
+      "lemma": "kaputt",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Handy ist kaputt.",
+        "zh": "我的手机坏了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0111",
+      "lemma": "Großmutter",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Meine Großmutter kommt heute.",
+        "zh": "我的祖母今天来。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["可指祖母或外祖母，德语原词本身不区分父系和母系。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0112",
+      "lemma": "Großvater",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Großvater liest gern.",
+        "zh": "我的祖父喜欢阅读。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["可指祖父或外祖父，德语原词本身不区分父系和母系。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0113",
+      "lemma": "Junge",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Junge spielt im Garten.",
+        "zh": "这个男孩在花园里玩。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Junge"],
+      "translationMatches": [],
+      "explanations": [
+        "常用复数 Jungen；本条不把口语变体作为唯一测验答案。单数宾语可用 den Jungen。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0215",
+      "lemma": "kosten",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Das Ticket kostet zwölf Euro.",
+        "zh": "这张票十二欧元。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例表示价格，物品作主语、金额补充价格；不教品尝这一其他义项。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0216",
+      "lemma": "bestellen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Wir bestellen zwei Salate.",
+        "zh": "我们点两份沙拉。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "点的餐食或订购的东西用第四格；本例zwei Salate是复数第四格。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0188",
+      "lemma": "kalt",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Wasser ist kalt.",
+        "zh": "水是冷的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0114",
+      "lemma": "Mädchen",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Mädchen liest ein Buch.",
+        "zh": "这个女孩在读一本书。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "语法上为中性，使用 das Mädchen；语法性别不等于所指人物的自然性别。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0115",
+      "lemma": "Lehrer",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Unser Lehrer kommt aus Berlin.",
+        "zh": "我们的男教师来自柏林。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0116",
+      "lemma": "Lehrerin",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Meine Lehrerin spricht langsam.",
+        "zh": "我的女教师说话很慢。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0217",
+      "lemma": "öffnen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Kannst du bitte das Fenster öffnen?",
+        "zh": "你能打开窗户吗？"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "打开的对象用第四格；本例kannst是情态动词，öffnen用不定式放在句末。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0218",
+      "lemma": "schließen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Wir schließen jetzt das Fenster.",
+        "zh": "我们现在关窗。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例das Fenster是第四格对象；du的现在时形式为schließt。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0189",
+      "lemma": "fertig",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Essen ist jetzt fertig.",
+        "zh": "饭现在做好了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0117",
+      "lemma": "Wohnung",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Wohnung hat drei Zimmer.",
+        "zh": "这套住房有三个房间。"
+      },
+      "fullSentenceMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0118",
+      "lemma": "Bad",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Bad ist klein.",
+        "zh": "浴室很小。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Bad"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0120",
+      "lemma": "Garten",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Kinder spielen im Garten.",
+        "zh": "孩子们在花园里玩。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0219",
+      "lemma": "beginnen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Der Kurs beginnt am Montag.",
+        "zh": "课程星期一开始。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例课程作主语；am Montag是an dem Montag的缩写，表示星期一。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0220",
+      "lemma": "aufhören",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich höre jetzt mit der Arbeit auf.",
+        "zh": "我现在结束工作。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "可分动词：主句中auf置于句末；mit加第三格说明停止的活动。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0190",
+      "lemma": "lang",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Straße ist lang.",
+        "zh": "这条街很长。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0121",
+      "lemma": "Sofa",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Unser Sofa steht am Fenster.",
+        "zh": "我们的沙发放在窗边。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0124",
+      "lemma": "Kühlschrank",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Milch ist im Kühlschrank.",
+        "zh": "牛奶在冰箱里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [
+        "https://de.wiktionary.org/wiki/K%C3%BChlschrank"
+      ],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0125",
+      "lemma": "Dusche",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Dusche ist im Bad.",
+        "zh": "淋浴设备在浴室里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0221",
+      "lemma": "besuchen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Am Sonntag besuche ich meine Mutter.",
+        "zh": "我星期日去看望母亲。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "拜访或参观的对象直接用第四格，不在对象前机械添加介词。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0222",
+      "lemma": "treffen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich treffe heute meine Freundin.",
+        "zh": "我今天和我的女性朋友见面。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例treffen加第四格；du triffst、er trifft不规则。Freundin的关系由语境决定。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0191",
+      "lemma": "kurz",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Weg ist kurz.",
+        "zh": "这条路很短。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0126",
+      "lemma": "Toilette",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Wo ist die Toilette?",
+        "zh": "卫生间在哪里？"
+      },
+      "fullSentenceMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0127",
+      "lemma": "Schlüssel",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Schlüssel liegt auf dem Tisch.",
+        "zh": "我的钥匙在桌上。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [
+        "https://de.wiktionary.org/wiki/Schl%C3%BCssel"
+      ],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0130",
+      "lemma": "Tasche",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Meine Tasche ist im Zimmer.",
+        "zh": "我的包在房间里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0223",
+      "lemma": "leben",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Meine Familie lebt in Berlin.",
+        "zh": "我的家人生活在柏林。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例表示长期生活在某地；in Berlin表示地点，不表示迁入动作。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0224",
+      "lemma": "reisen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Wir reisen im Sommer nach Berlin.",
+        "zh": "我们夏天去柏林旅行。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/reisen"],
+      "translationMatches": [],
+      "explanations": [
+        "目的地为不带冠词的城市时可用nach；im Sommer表示在夏天。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0192",
+      "lemma": "schnell",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Zug ist schnell.",
+        "zh": "这列火车很快。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0133",
+      "lemma": "Glas",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich möchte ein Glas Wasser.",
+        "zh": "我想要一杯水。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0134",
+      "lemma": "Flasche",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Flasche ist leer.",
+        "zh": "瓶子是空的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Flasche"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0135",
+      "lemma": "Hotel",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Hotel ist am Bahnhof.",
+        "zh": "旅馆在火车站旁。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0225",
+      "lemma": "tanzen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Am Wochenende tanzen wir gern.",
+        "zh": "我们周末喜欢跳舞。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["本例不带宾语；gern修饰跳舞这一活动，不是人称变位。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0226",
+      "lemma": "verstehen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich verstehe deine Frage nicht.",
+        "zh": "我没听懂你的问题。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["理解的对象用第四格；ver-不可分，不把前缀放到句末。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0193",
+      "lemma": "langsam",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Bus ist langsam.",
+        "zh": "这辆公交车很慢。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0136",
+      "lemma": "Restaurant",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Restaurant ist heute offen.",
+        "zh": "餐馆今天营业。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Restaurant"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0137",
+      "lemma": "Supermarkt",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich kaufe im Supermarkt ein.",
+        "zh": "我在超市购物。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0139",
+      "lemma": "Apotheke",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Apotheke ist neben der Bank.",
+        "zh": "药店在银行旁边。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Apotheke"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0227",
+      "lemma": "lachen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Die Kinder lachen im Garten.",
+        "zh": "孩子们在花园里笑。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/lachen"],
+      "translationMatches": [],
+      "explanations": ["本例不带宾语，描述笑的动作；不教嘲笑他人的其他搭配。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0228",
+      "lemma": "telefonieren",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich telefoniere mit meiner Mutter.",
+        "zh": "我和母亲通电话。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本条用mit加第三格表示通话对象，地区性及其他搭配不纳入本例。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0194",
+      "lemma": "müde",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich bin heute müde.",
+        "zh": "我今天很累。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0141",
+      "lemma": "Schule",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Schule ist nicht weit.",
+        "zh": "学校不远。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Schule"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0142",
+      "lemma": "Flughafen",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Wir fahren zum Flughafen.",
+        "zh": "我们去机场。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Flughafen"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0143",
+      "lemma": "Haltestelle",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich warte an der Haltestelle.",
+        "zh": "我在车站等候。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0229",
+      "lemma": "duschen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich dusche jeden Morgen.",
+        "zh": "我每天早晨淋浴。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例采用不带宾语的日常用法；jeden Morgen表示每天早晨，不据此要求所有用法都无宾语。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0230",
+      "lemma": "sagen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Bitte sag mir deinen Namen.",
+        "zh": "请告诉我你的名字。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例为du的祈使句sag；mir是接受者第三格，deinen Namen是第四格，Name有-n词形。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0195",
+      "lemma": "krank",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Bruder ist krank.",
+        "zh": "我的兄弟生病了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0144",
+      "lemma": "Fahrrad",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Fahrrad ist rot.",
+        "zh": "我的自行车是红色的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Fahrrad"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0145",
+      "lemma": "Taxi",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Wir nehmen ein Taxi.",
+        "zh": "我们乘出租车。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["本条采用 das Taxi，复数 Taxis；词典同时收录其他变体。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0146",
+      "lemma": "Fahrkarte",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich brauche eine Fahrkarte.",
+        "zh": "我需要一张车票。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0231",
+      "lemma": "aufstehen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich stehe um sieben Uhr auf.",
+        "zh": "我七点起床。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "可分动词：本例主句中auf在句末；不定式为aufstehen，du形式为stehst auf。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0232",
+      "lemma": "einkaufen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Wir kaufen heute im Supermarkt ein.",
+        "zh": "我们今天在超市购物。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "可分动词：主句中ein在句末；本例描述购物，不另造第四格对象。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0196",
+      "lemma": "frei",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Dieser Stuhl ist frei.",
+        "zh": "这把椅子空着。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0151",
+      "lemma": "Stadt",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Stadt hat einen Bahnhof.",
+        "zh": "这座城市有一个火车站。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Stadt"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0153",
+      "lemma": "Bank",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Bank ist heute geschlossen.",
+        "zh": "银行今天不营业。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Bank"],
+      "translationMatches": [],
+      "explanations": [
+        "这里只教银行，复数 Banken；表示长椅时复数 Bänke，不是本条义项。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0155",
+      "lemma": "Stunde",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Der Kurs dauert eine Stunde.",
+        "zh": "这节课持续一个小时。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0233",
+      "lemma": "anrufen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich rufe meinen Bruder an.",
+        "zh": "我给兄弟打电话。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "可分动词：an在句末；被呼叫的人用第四格，不写成an加第三格的对象。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0234",
+      "lemma": "mitkommen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Meine Freundin kommt morgen mit.",
+        "zh": "我的女性朋友明天一起来。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "可分动词：mit在主句句末；Freundin的朋友或恋爱关系由语境判断。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0197",
+      "lemma": "richtig",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Deine Antwort ist richtig.",
+        "zh": "你的答案是对的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0156",
+      "lemma": "Minute",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich komme in zehn Minuten.",
+        "zh": "我十分钟后到。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0160",
+      "lemma": "Abend",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Am Abend lese ich ein Buch.",
+        "zh": "我晚上读一本书。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Abend"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0161",
+      "lemma": "Nacht",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "In der Nacht ist es ruhig.",
+        "zh": "夜里很安静。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0235",
+      "lemma": "abholen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich hole meinen Vater am Bahnhof ab.",
+        "zh": "我到火车站接父亲。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "可分动词：ab在句末；接的人或取的物品用第四格，am Bahnhof表示地点。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0236",
+      "lemma": "wissen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich weiß deine Nummer nicht.",
+        "zh": "我不知道你的号码。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/wissen"],
+      "translationMatches": [],
+      "explanations": [
+        "ich weiß、du weißt、er weiß不规则；表示知道信息，不等于认识某个人的kennen。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0198",
+      "lemma": "falsch",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Diese Nummer ist falsch.",
+        "zh": "这个号码不对。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0162",
+      "lemma": "Termin",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich habe morgen einen Termin.",
+        "zh": "我明天有个预约。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0165",
+      "lemma": "Arbeit",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Meine Arbeit beginnt um acht.",
+        "zh": "我八点开始工作。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0167",
+      "lemma": "Computer",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Computer ist neu.",
+        "zh": "我的电脑是新的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Computer"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0237",
+      "lemma": "bekommen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich bekomme morgen ein Buch.",
+        "zh": "我明天会收到一本书。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": ["收到的东西用第四格；be-不可分，本例不把前缀移到句末。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0238",
+      "lemma": "wollen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich will heute zu Hause bleiben.",
+        "zh": "我今天想待在家里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例为情态动词，will变位、bleiben不定式在句末；此处不在不定式前加zu。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0199",
+      "lemma": "leicht",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Aufgabe ist leicht.",
+        "zh": "这道练习题很容易。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0168",
+      "lemma": "Handy",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Mein Handy liegt hier.",
+        "zh": "我的手机在这里。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Handy"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0174",
+      "lemma": "Geld",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Ich habe heute kein Geld dabei.",
+        "zh": "我今天没带钱。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Geld"],
+      "translationMatches": [],
+      "explanations": [
+        "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。",
+        "本条日常义通常不用复数；特殊义项不纳入复数检测",
+        "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0177",
+      "lemma": "Foto",
+      "partOfSpeech": "noun",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Das Foto ist von meinem Bruder.",
+        "zh": "这张照片是我兄弟拍的。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Foto"],
+      "translationMatches": [],
+      "explanations": ["本条采用 das Foto，复数 Fotos。"],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0239",
+      "lemma": "können",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich kann schon etwas Deutsch sprechen.",
+        "zh": "我已经会说一点德语了。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例表示能力；kann随ich变位，sprechen用不定式放在句末。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0240",
+      "lemma": "müssen",
+      "partOfSpeech": "verb",
+      "draftRecord": "V2.1均衡阶段verbs.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": true
+      },
+      "example": {
+        "de": "Ich muss morgen arbeiten.",
+        "zh": "我明天必须工作。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例muss变位、arbeiten不定式在句末；nicht müssen表示不必，不是禁止。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "wl-0200",
+      "lemma": "schwer",
+      "partOfSpeech": "adjective",
+      "draftRecord": "V2.1首批proposals.txt及生成工具",
+      "draftMatches": {
+        "meaning": true,
+        "de": true,
+        "zh": true,
+        "usage": null
+      },
+      "example": {
+        "de": "Die Tasche ist schwer.",
+        "zh": "这个包很重。"
+      },
+      "fullSentenceMatches": [],
+      "chineseMeaningMatches": [],
+      "translationMatches": [],
+      "explanations": [
+        "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
+      ],
+      "explanationMatches": [],
+      "reviewStatus": "draft"
+    }
+  ]
+}

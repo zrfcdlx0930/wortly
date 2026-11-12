@@ -1,0 +1,51 @@
+{
+  "createdAt": "2026-11-12T07:12:14.368Z",
+  "applied": false,
+  "alternatives": [
+    {
+      "id": "wl-0181",
+      "lemma": "groß",
+      "de": "Unser Garten ist groß und schön.",
+      "zh": "我们的花园又大又美。",
+      "grammar": "Garten阳性，unser作主语定语；ist单数，两个表语形容词不加词尾，und连接。",
+      "matchedKnownSources": [],
+      "scope": "本轮AI独立拟写并做基础句法/A1教学范围复核；尚待用户确认，不是新人工审核通过记录。"
+    },
+    {
+      "id": "wl-0206",
+      "lemma": "suchen",
+      "de": "Ich suche heute mein Buch.",
+      "zh": "我今天在找我的书。",
+      "grammar": "ich suche现在时；mein Buch为中性第四格直接宾语，保留寻找而非已经找到的含义。",
+      "matchedKnownSources": [],
+      "scope": "本轮AI独立拟写并做基础句法/A1教学范围复核；尚待用户确认，不是新人工审核通过记录。"
+    },
+    {
+      "id": "wl-0110",
+      "lemma": "Baby",
+      "de": "Mein Baby schläft im Zimmer.",
+      "zh": "我的宝宝在房间里睡觉。",
+      "grammar": "Baby中性单数，schläft对应第三人称单数；im Zimmer表示第三格静态地点。",
+      "matchedKnownSources": [],
+      "scope": "本轮AI独立拟写并做基础句法/A1教学范围复核；尚待用户确认，不是新人工审核通过记录。"
+    },
+    {
+      "id": "wl-0117",
+      "lemma": "Wohnung",
+      "de": "Unsere Wohnung ist klein, aber schön.",
+      "zh": "我们的住房很小，但很漂亮。",
+      "grammar": "Wohnung阴性单数，unsere与其一致；两个表语形容词不加词尾，aber连接对比。",
+      "matchedKnownSources": [],
+      "scope": "本轮AI独立拟写并做基础句法/A1教学范围复核；尚待用户确认，不是新人工审核通过记录。"
+    },
+    {
+      "id": "wl-0126",
+      "lemma": "Toilette",
+      "de": "Die Toilette ist neben der Küche.",
+      "zh": "卫生间在厨房旁边。",
+      "grammar": "Toilette取场所义；neben表示静态位置，Küche为阴性第三格der Küche。",
+      "matchedKnownSources": [],
+      "scope": "本轮AI独立拟写并做基础句法/A1教学范围复核；尚待用户确认，不是新人工审核通过记录。"
+    }
+  ]
+}

@@ -320,7 +320,15 @@
 - [实际工作摘要](prompt-history/v21-lexicon-balance/work-summary.md)
 - [原始 Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：97e2fc9。
+- 已关联提交：97e2fc9、f80e322。
+
+## v21-text-provenance · 新增120词文本来源对照及授权缺口
+
+- 阶段：V2.1来源与使用范围核查；模块：content-review。
+- [实际工作摘要](prompt-history/v21-text-provenance/work-summary.md)
+- [原始 Prompt](prompt-history/v21-text-provenance/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -814,3 +822,4 @@
 - 2026-11-11T21:35:56.323Z · test_recorded · v21-lexicon-balance
 - 2026-11-11T21:50:14.463Z · visible_messages_captured · v21-lexicon-balance
 - 2026-11-11T21:53:13.099Z · git_commit · v21-lexicon-balance · 97e2fc9388bad9dee3ade402c61694c66c528f4a
+- 2026-11-12T07:08:37.503Z · stage_started · v21-text-provenance

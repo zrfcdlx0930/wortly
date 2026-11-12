@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.1词库均衡优化",
-  "currentStage": "v21-lexicon-balance",
+  "currentPhase": "V2.1来源与使用范围核查",
+  "currentStage": "v21-text-provenance",
   "stages": [
     {
       "id": "foundation",
@@ -1714,6 +1714,23 @@
         "docs/competition/test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.json",
         "docs/v21-lexicon/verification-balance.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v21-text-provenance",
+      "phase": "V2.1来源与使用范围核查",
+      "title": "新增120词文本来源对照及授权缺口",
+      "module": "content-review",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/v21-lexicon/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v21-text-provenance/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.1词库均衡优化；当前归档任务：v21-lexicon-balance。
+当前阶段：V2.1来源与使用范围核查；当前归档任务：v21-text-provenance。
 
-索引覆盖的内容提交：97e2fc9388bad9dee3ade402c61694c66c528f4a。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：f80e322327cadf1bd99f33ecf07ff241b323539f。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -57,6 +57,7 @@
 - **安全合并master与普通推送**： [Prompt](prompt-history/v2-github-release/original-prompt.txt) · [工作摘要](prompt-history/v2-github-release/work-summary.md) · [可见消息](prompt-history/v2-github-release/visible-messages-2026-11-04T13-25-28-202Z.md) · 待手动导出
 - **A1词库扩充与可追溯质量核验**： [Prompt](prompt-history/v21-lexicon/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon/work-summary.md) · [可见消息](prompt-history/v21-lexicon/visible-messages-2026-11-11T16-37-48-116Z.md) · 待手动导出
 - **新增候选调整为60名词40动词20形容词**： [Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon-balance/work-summary.md) · [可见消息](prompt-history/v21-lexicon-balance/visible-messages-2026-11-11T21-50-14-456Z.md) · 待手动导出
+- **新增120词文本来源对照及授权缺口**： [Prompt](prompt-history/v21-text-provenance/original-prompt.txt) · [工作摘要](prompt-history/v21-text-provenance/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
