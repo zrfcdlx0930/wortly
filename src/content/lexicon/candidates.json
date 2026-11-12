@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2.1.1",
+  "contentVersion": "2.1.2",
   "entries": [
     {
       "id": "wl-0001",
@@ -4535,11 +4535,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0081-language-review",
+        "publicationApprovalId": "owner-v21-wl-0081-publication-approval"
       },
       "sources": [
         {
@@ -4547,8 +4546,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -4613,11 +4613,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0082-language-review",
+        "publicationApprovalId": "owner-v21-wl-0082-publication-approval"
       },
       "sources": [
         {
@@ -4625,8 +4624,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -4691,11 +4691,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0083-language-review",
+        "publicationApprovalId": "owner-v21-wl-0083-publication-approval"
       },
       "sources": [
         {
@@ -4703,8 +4702,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -4769,11 +4769,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0201-language-review",
+        "publicationApprovalId": "owner-v21-wl-0201-publication-approval"
       },
       "sources": [
         {
@@ -4781,8 +4780,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -4858,11 +4858,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0202-language-review",
+        "publicationApprovalId": "owner-v21-wl-0202-publication-approval"
       },
       "sources": [
         {
@@ -4870,8 +4869,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -4940,18 +4940,17 @@
       "meaningsZh": ["大的"],
       "cefr": "A1",
       "themeId": "home",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0181-language-review",
+        "publicationApprovalId": "owner-v21-wl-0181-publication-approval"
       },
       "sources": [
         {
@@ -4959,8 +4958,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -4988,8 +4988,8 @@
       ],
       "examples": [
         {
-          "de": "Das Zimmer ist groß.",
-          "zh": "这个房间很大。"
+          "de": "Unser Garten ist groß und schön.",
+          "zh": "我们的花园又大又美。"
         }
       ],
       "partOfSpeech": "adjective",
@@ -5013,11 +5013,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0084-language-review",
+        "publicationApprovalId": "owner-v21-wl-0084-publication-approval"
       },
       "sources": [
         {
@@ -5025,8 +5024,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5091,11 +5091,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0085-language-review",
+        "publicationApprovalId": "owner-v21-wl-0085-publication-approval"
       },
       "sources": [
         {
@@ -5103,8 +5102,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5169,11 +5169,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0086-language-review",
+        "publicationApprovalId": "owner-v21-wl-0086-publication-approval"
       },
       "sources": [
         {
@@ -5181,8 +5180,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5247,11 +5247,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0203-language-review",
+        "publicationApprovalId": "owner-v21-wl-0203-publication-approval"
       },
       "sources": [
         {
@@ -5259,8 +5258,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5336,11 +5336,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0204-language-review",
+        "publicationApprovalId": "owner-v21-wl-0204-publication-approval"
       },
       "sources": [
         {
@@ -5348,8 +5347,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5425,11 +5425,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0182-language-review",
+        "publicationApprovalId": "owner-v21-wl-0182-publication-approval"
       },
       "sources": [
         {
@@ -5437,8 +5436,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5491,11 +5491,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0088-language-review",
+        "publicationApprovalId": "owner-v21-wl-0088-publication-approval"
       },
       "sources": [
         {
@@ -5503,8 +5502,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5569,11 +5569,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0090-language-review",
+        "publicationApprovalId": "owner-v21-wl-0090-publication-approval"
       },
       "sources": [
         {
@@ -5581,8 +5580,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5647,11 +5647,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0091-language-review",
+        "publicationApprovalId": "owner-v21-wl-0091-publication-approval"
       },
       "sources": [
         {
@@ -5659,8 +5658,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5725,11 +5725,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0205-language-review",
+        "publicationApprovalId": "owner-v21-wl-0205-publication-approval"
       },
       "sources": [
         {
@@ -5737,8 +5736,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5807,18 +5807,17 @@
       "meaningsZh": ["寻找"],
       "cefr": "A1",
       "themeId": "home",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0206-language-review",
+        "publicationApprovalId": "owner-v21-wl-0206-publication-approval"
       },
       "sources": [
         {
@@ -5826,8 +5825,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5866,8 +5866,8 @@
       ],
       "examples": [
         {
-          "de": "Wir suchen eine Wohnung.",
-          "zh": "我们在找住房。"
+          "de": "Ich suche heute mein Buch.",
+          "zh": "我今天在找我的书。"
         }
       ],
       "partOfSpeech": "verb",
@@ -5903,11 +5903,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0183-language-review",
+        "publicationApprovalId": "owner-v21-wl-0183-publication-approval"
       },
       "sources": [
         {
@@ -5915,8 +5914,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -5969,11 +5969,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0092-language-review",
+        "publicationApprovalId": "owner-v21-wl-0092-publication-approval"
       },
       "sources": [
         {
@@ -5981,8 +5980,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6048,11 +6048,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0093-language-review",
+        "publicationApprovalId": "owner-v21-wl-0093-publication-approval"
       },
       "sources": [
         {
@@ -6060,8 +6059,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6127,11 +6127,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0094-language-review",
+        "publicationApprovalId": "owner-v21-wl-0094-publication-approval"
       },
       "sources": [
         {
@@ -6139,8 +6138,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6205,11 +6205,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0207-language-review",
+        "publicationApprovalId": "owner-v21-wl-0207-publication-approval"
       },
       "sources": [
         {
@@ -6217,8 +6216,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6294,11 +6294,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0208-language-review",
+        "publicationApprovalId": "owner-v21-wl-0208-publication-approval"
       },
       "sources": [
         {
@@ -6306,8 +6305,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6383,11 +6383,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0184-language-review",
+        "publicationApprovalId": "owner-v21-wl-0184-publication-approval"
       },
       "sources": [
         {
@@ -6395,8 +6394,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6449,11 +6449,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0095-language-review",
+        "publicationApprovalId": "owner-v21-wl-0095-publication-approval"
       },
       "sources": [
         {
@@ -6461,8 +6460,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6528,11 +6528,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0097-language-review",
+        "publicationApprovalId": "owner-v21-wl-0097-publication-approval"
       },
       "sources": [
         {
@@ -6540,8 +6539,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6606,11 +6606,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0101-language-review",
+        "publicationApprovalId": "owner-v21-wl-0101-publication-approval"
       },
       "sources": [
         {
@@ -6618,8 +6617,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6684,11 +6684,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0209-language-review",
+        "publicationApprovalId": "owner-v21-wl-0209-publication-approval"
       },
       "sources": [
         {
@@ -6696,8 +6695,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6773,11 +6773,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0210-language-review",
+        "publicationApprovalId": "owner-v21-wl-0210-publication-approval"
       },
       "sources": [
         {
@@ -6785,8 +6784,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6862,11 +6862,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0185-language-review",
+        "publicationApprovalId": "owner-v21-wl-0185-publication-approval"
       },
       "sources": [
         {
@@ -6874,8 +6873,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -6928,11 +6928,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0103-language-review",
+        "publicationApprovalId": "owner-v21-wl-0103-publication-approval"
       },
       "sources": [
         {
@@ -6940,8 +6939,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7007,11 +7007,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0104-language-review",
+        "publicationApprovalId": "owner-v21-wl-0104-publication-approval"
       },
       "sources": [
         {
@@ -7019,8 +7018,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7086,11 +7086,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0105-language-review",
+        "publicationApprovalId": "owner-v21-wl-0105-publication-approval"
       },
       "sources": [
         {
@@ -7098,8 +7097,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7164,11 +7164,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0211-language-review",
+        "publicationApprovalId": "owner-v21-wl-0211-publication-approval"
       },
       "sources": [
         {
@@ -7176,8 +7175,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7253,11 +7253,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0212-language-review",
+        "publicationApprovalId": "owner-v21-wl-0212-publication-approval"
       },
       "sources": [
         {
@@ -7265,8 +7264,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7342,11 +7342,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0186-language-review",
+        "publicationApprovalId": "owner-v21-wl-0186-publication-approval"
       },
       "sources": [
         {
@@ -7354,8 +7353,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7408,11 +7408,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0108-language-review",
+        "publicationApprovalId": "owner-v21-wl-0108-publication-approval"
       },
       "sources": [
         {
@@ -7420,8 +7419,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7486,11 +7486,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0109-language-review",
+        "publicationApprovalId": "owner-v21-wl-0109-publication-approval"
       },
       "sources": [
         {
@@ -7498,8 +7497,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7557,18 +7557,17 @@
       "meaningsZh": ["婴儿"],
       "cefr": "A1",
       "themeId": "family",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0110-language-review",
+        "publicationApprovalId": "owner-v21-wl-0110-publication-approval"
       },
       "sources": [
         {
@@ -7576,8 +7575,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7605,8 +7605,8 @@
       ],
       "examples": [
         {
-          "de": "Das Baby schläft.",
-          "zh": "婴儿睡着了。"
+          "de": "Mein Baby schläft im Zimmer.",
+          "zh": "我的宝宝在房间里睡觉。"
         }
       ],
       "partOfSpeech": "noun",
@@ -7642,11 +7642,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0213-language-review",
+        "publicationApprovalId": "owner-v21-wl-0213-publication-approval"
       },
       "sources": [
         {
@@ -7654,8 +7653,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7731,11 +7731,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0214-language-review",
+        "publicationApprovalId": "owner-v21-wl-0214-publication-approval"
       },
       "sources": [
         {
@@ -7743,8 +7742,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7820,11 +7820,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0187-language-review",
+        "publicationApprovalId": "owner-v21-wl-0187-publication-approval"
       },
       "sources": [
         {
@@ -7832,8 +7831,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7886,11 +7886,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0111-language-review",
+        "publicationApprovalId": "owner-v21-wl-0111-publication-approval"
       },
       "sources": [
         {
@@ -7898,8 +7897,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -7964,11 +7964,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0112-language-review",
+        "publicationApprovalId": "owner-v21-wl-0112-publication-approval"
       },
       "sources": [
         {
@@ -7976,8 +7975,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8042,11 +8042,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0113-language-review",
+        "publicationApprovalId": "owner-v21-wl-0113-publication-approval"
       },
       "sources": [
         {
@@ -8054,8 +8053,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8120,11 +8120,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0215-language-review",
+        "publicationApprovalId": "owner-v21-wl-0215-publication-approval"
       },
       "sources": [
         {
@@ -8132,8 +8131,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8209,11 +8209,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0216-language-review",
+        "publicationApprovalId": "owner-v21-wl-0216-publication-approval"
       },
       "sources": [
         {
@@ -8221,8 +8220,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8298,11 +8298,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0188-language-review",
+        "publicationApprovalId": "owner-v21-wl-0188-publication-approval"
       },
       "sources": [
         {
@@ -8310,8 +8309,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8364,11 +8364,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0114-language-review",
+        "publicationApprovalId": "owner-v21-wl-0114-publication-approval"
       },
       "sources": [
         {
@@ -8376,8 +8375,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8442,11 +8442,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0115-language-review",
+        "publicationApprovalId": "owner-v21-wl-0115-publication-approval"
       },
       "sources": [
         {
@@ -8454,8 +8453,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8520,11 +8520,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0116-language-review",
+        "publicationApprovalId": "owner-v21-wl-0116-publication-approval"
       },
       "sources": [
         {
@@ -8532,8 +8531,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8598,11 +8598,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0217-language-review",
+        "publicationApprovalId": "owner-v21-wl-0217-publication-approval"
       },
       "sources": [
         {
@@ -8610,8 +8609,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8687,11 +8687,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0218-language-review",
+        "publicationApprovalId": "owner-v21-wl-0218-publication-approval"
       },
       "sources": [
         {
@@ -8699,8 +8698,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8776,11 +8776,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0189-language-review",
+        "publicationApprovalId": "owner-v21-wl-0189-publication-approval"
       },
       "sources": [
         {
@@ -8788,8 +8787,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8835,18 +8835,17 @@
       "meaningsZh": ["公寓；住房"],
       "cefr": "A1",
       "themeId": "home",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0117-language-review",
+        "publicationApprovalId": "owner-v21-wl-0117-publication-approval"
       },
       "sources": [
         {
@@ -8854,8 +8853,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8883,8 +8883,8 @@
       ],
       "examples": [
         {
-          "de": "Die Wohnung hat drei Zimmer.",
-          "zh": "这套住房有三个房间。"
+          "de": "Unsere Wohnung ist klein, aber schön.",
+          "zh": "我们的住房很小，但很漂亮。"
         }
       ],
       "partOfSpeech": "noun",
@@ -8920,11 +8920,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0118-language-review",
+        "publicationApprovalId": "owner-v21-wl-0118-publication-approval"
       },
       "sources": [
         {
@@ -8932,8 +8931,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -8998,11 +8998,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0120-language-review",
+        "publicationApprovalId": "owner-v21-wl-0120-publication-approval"
       },
       "sources": [
         {
@@ -9010,8 +9009,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9076,11 +9076,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0219-language-review",
+        "publicationApprovalId": "owner-v21-wl-0219-publication-approval"
       },
       "sources": [
         {
@@ -9088,8 +9087,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9165,11 +9165,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0220-language-review",
+        "publicationApprovalId": "owner-v21-wl-0220-publication-approval"
       },
       "sources": [
         {
@@ -9177,8 +9176,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9254,11 +9254,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0190-language-review",
+        "publicationApprovalId": "owner-v21-wl-0190-publication-approval"
       },
       "sources": [
         {
@@ -9266,8 +9265,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9320,11 +9320,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0121-language-review",
+        "publicationApprovalId": "owner-v21-wl-0121-publication-approval"
       },
       "sources": [
         {
@@ -9332,8 +9331,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9398,11 +9398,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0124-language-review",
+        "publicationApprovalId": "owner-v21-wl-0124-publication-approval"
       },
       "sources": [
         {
@@ -9410,8 +9409,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9476,11 +9476,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0125-language-review",
+        "publicationApprovalId": "owner-v21-wl-0125-publication-approval"
       },
       "sources": [
         {
@@ -9488,8 +9487,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9554,11 +9554,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0221-language-review",
+        "publicationApprovalId": "owner-v21-wl-0221-publication-approval"
       },
       "sources": [
         {
@@ -9566,8 +9565,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9643,11 +9643,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0222-language-review",
+        "publicationApprovalId": "owner-v21-wl-0222-publication-approval"
       },
       "sources": [
         {
@@ -9655,8 +9654,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9732,11 +9732,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0191-language-review",
+        "publicationApprovalId": "owner-v21-wl-0191-publication-approval"
       },
       "sources": [
         {
@@ -9744,8 +9743,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9791,18 +9791,17 @@
       "meaningsZh": ["厕所；卫生间"],
       "cefr": "A1",
       "themeId": "home",
-      "contentVersion": "0.1.0",
+      "contentVersion": "0.1.1",
       "origin": {
         "kind": "ai-generated",
         "tool": "Codex",
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0126-language-review",
+        "publicationApprovalId": "owner-v21-wl-0126-publication-approval"
       },
       "sources": [
         {
@@ -9810,8 +9809,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9839,8 +9839,8 @@
       ],
       "examples": [
         {
-          "de": "Wo ist die Toilette?",
-          "zh": "卫生间在哪里？"
+          "de": "Die Toilette ist neben der Küche.",
+          "zh": "卫生间在厨房旁边。"
         }
       ],
       "partOfSpeech": "noun",
@@ -9876,11 +9876,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0127-language-review",
+        "publicationApprovalId": "owner-v21-wl-0127-publication-approval"
       },
       "sources": [
         {
@@ -9888,8 +9887,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -9954,11 +9954,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0130-language-review",
+        "publicationApprovalId": "owner-v21-wl-0130-publication-approval"
       },
       "sources": [
         {
@@ -9966,8 +9965,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10032,11 +10032,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0223-language-review",
+        "publicationApprovalId": "owner-v21-wl-0223-publication-approval"
       },
       "sources": [
         {
@@ -10044,8 +10043,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10121,11 +10121,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0224-language-review",
+        "publicationApprovalId": "owner-v21-wl-0224-publication-approval"
       },
       "sources": [
         {
@@ -10133,8 +10132,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10210,11 +10210,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0192-language-review",
+        "publicationApprovalId": "owner-v21-wl-0192-publication-approval"
       },
       "sources": [
         {
@@ -10222,8 +10221,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10276,11 +10276,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0133-language-review",
+        "publicationApprovalId": "owner-v21-wl-0133-publication-approval"
       },
       "sources": [
         {
@@ -10288,8 +10287,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10354,11 +10354,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0134-language-review",
+        "publicationApprovalId": "owner-v21-wl-0134-publication-approval"
       },
       "sources": [
         {
@@ -10366,8 +10365,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10432,11 +10432,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0135-language-review",
+        "publicationApprovalId": "owner-v21-wl-0135-publication-approval"
       },
       "sources": [
         {
@@ -10444,8 +10443,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10510,11 +10510,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0225-language-review",
+        "publicationApprovalId": "owner-v21-wl-0225-publication-approval"
       },
       "sources": [
         {
@@ -10522,8 +10521,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10599,11 +10599,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0226-language-review",
+        "publicationApprovalId": "owner-v21-wl-0226-publication-approval"
       },
       "sources": [
         {
@@ -10611,8 +10610,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10688,11 +10688,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0193-language-review",
+        "publicationApprovalId": "owner-v21-wl-0193-publication-approval"
       },
       "sources": [
         {
@@ -10700,8 +10699,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10754,11 +10754,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0136-language-review",
+        "publicationApprovalId": "owner-v21-wl-0136-publication-approval"
       },
       "sources": [
         {
@@ -10766,8 +10765,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10832,11 +10832,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0137-language-review",
+        "publicationApprovalId": "owner-v21-wl-0137-publication-approval"
       },
       "sources": [
         {
@@ -10844,8 +10843,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10910,11 +10910,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0139-language-review",
+        "publicationApprovalId": "owner-v21-wl-0139-publication-approval"
       },
       "sources": [
         {
@@ -10922,8 +10921,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -10988,11 +10988,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0227-language-review",
+        "publicationApprovalId": "owner-v21-wl-0227-publication-approval"
       },
       "sources": [
         {
@@ -11000,8 +10999,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11077,11 +11077,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0228-language-review",
+        "publicationApprovalId": "owner-v21-wl-0228-publication-approval"
       },
       "sources": [
         {
@@ -11089,8 +11088,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11166,11 +11166,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0194-language-review",
+        "publicationApprovalId": "owner-v21-wl-0194-publication-approval"
       },
       "sources": [
         {
@@ -11178,8 +11177,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11232,11 +11232,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0141-language-review",
+        "publicationApprovalId": "owner-v21-wl-0141-publication-approval"
       },
       "sources": [
         {
@@ -11244,8 +11243,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11310,11 +11310,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0142-language-review",
+        "publicationApprovalId": "owner-v21-wl-0142-publication-approval"
       },
       "sources": [
         {
@@ -11322,8 +11321,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11388,11 +11388,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0143-language-review",
+        "publicationApprovalId": "owner-v21-wl-0143-publication-approval"
       },
       "sources": [
         {
@@ -11400,8 +11399,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11466,11 +11466,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0229-language-review",
+        "publicationApprovalId": "owner-v21-wl-0229-publication-approval"
       },
       "sources": [
         {
@@ -11478,8 +11477,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11555,11 +11555,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0230-language-review",
+        "publicationApprovalId": "owner-v21-wl-0230-publication-approval"
       },
       "sources": [
         {
@@ -11567,8 +11566,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11644,11 +11644,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0195-language-review",
+        "publicationApprovalId": "owner-v21-wl-0195-publication-approval"
       },
       "sources": [
         {
@@ -11656,8 +11655,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11710,11 +11710,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0144-language-review",
+        "publicationApprovalId": "owner-v21-wl-0144-publication-approval"
       },
       "sources": [
         {
@@ -11722,8 +11721,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11788,11 +11788,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0145-language-review",
+        "publicationApprovalId": "owner-v21-wl-0145-publication-approval"
       },
       "sources": [
         {
@@ -11800,8 +11799,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11866,11 +11866,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0146-language-review",
+        "publicationApprovalId": "owner-v21-wl-0146-publication-approval"
       },
       "sources": [
         {
@@ -11878,8 +11877,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -11944,11 +11944,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0231-language-review",
+        "publicationApprovalId": "owner-v21-wl-0231-publication-approval"
       },
       "sources": [
         {
@@ -11956,8 +11955,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12033,11 +12033,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0232-language-review",
+        "publicationApprovalId": "owner-v21-wl-0232-publication-approval"
       },
       "sources": [
         {
@@ -12045,8 +12044,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12122,11 +12122,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0196-language-review",
+        "publicationApprovalId": "owner-v21-wl-0196-publication-approval"
       },
       "sources": [
         {
@@ -12134,8 +12133,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12188,11 +12188,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0151-language-review",
+        "publicationApprovalId": "owner-v21-wl-0151-publication-approval"
       },
       "sources": [
         {
@@ -12200,8 +12199,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12266,11 +12266,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0153-language-review",
+        "publicationApprovalId": "owner-v21-wl-0153-publication-approval"
       },
       "sources": [
         {
@@ -12278,8 +12277,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12344,11 +12344,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0155-language-review",
+        "publicationApprovalId": "owner-v21-wl-0155-publication-approval"
       },
       "sources": [
         {
@@ -12356,8 +12355,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12422,11 +12422,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0233-language-review",
+        "publicationApprovalId": "owner-v21-wl-0233-publication-approval"
       },
       "sources": [
         {
@@ -12434,8 +12433,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12511,11 +12511,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0234-language-review",
+        "publicationApprovalId": "owner-v21-wl-0234-publication-approval"
       },
       "sources": [
         {
@@ -12523,8 +12522,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12600,11 +12600,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0197-language-review",
+        "publicationApprovalId": "owner-v21-wl-0197-publication-approval"
       },
       "sources": [
         {
@@ -12612,8 +12611,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12666,11 +12666,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0156-language-review",
+        "publicationApprovalId": "owner-v21-wl-0156-publication-approval"
       },
       "sources": [
         {
@@ -12678,8 +12677,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12744,11 +12744,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0160-language-review",
+        "publicationApprovalId": "owner-v21-wl-0160-publication-approval"
       },
       "sources": [
         {
@@ -12756,8 +12755,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12822,11 +12822,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0161-language-review",
+        "publicationApprovalId": "owner-v21-wl-0161-publication-approval"
       },
       "sources": [
         {
@@ -12834,8 +12833,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12900,11 +12900,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0235-language-review",
+        "publicationApprovalId": "owner-v21-wl-0235-publication-approval"
       },
       "sources": [
         {
@@ -12912,8 +12911,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -12989,11 +12989,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0236-language-review",
+        "publicationApprovalId": "owner-v21-wl-0236-publication-approval"
       },
       "sources": [
         {
@@ -13001,8 +13000,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13078,11 +13078,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0198-language-review",
+        "publicationApprovalId": "owner-v21-wl-0198-publication-approval"
       },
       "sources": [
         {
@@ -13090,8 +13089,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13144,11 +13144,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0162-language-review",
+        "publicationApprovalId": "owner-v21-wl-0162-publication-approval"
       },
       "sources": [
         {
@@ -13156,8 +13155,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13222,11 +13222,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0165-language-review",
+        "publicationApprovalId": "owner-v21-wl-0165-publication-approval"
       },
       "sources": [
         {
@@ -13234,8 +13233,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13301,11 +13301,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0167-language-review",
+        "publicationApprovalId": "owner-v21-wl-0167-publication-approval"
       },
       "sources": [
         {
@@ -13313,8 +13312,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13379,11 +13379,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0237-language-review",
+        "publicationApprovalId": "owner-v21-wl-0237-publication-approval"
       },
       "sources": [
         {
@@ -13391,8 +13390,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13468,11 +13468,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0238-language-review",
+        "publicationApprovalId": "owner-v21-wl-0238-publication-approval"
       },
       "sources": [
         {
@@ -13480,8 +13479,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13557,11 +13557,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0199-language-review",
+        "publicationApprovalId": "owner-v21-wl-0199-publication-approval"
       },
       "sources": [
         {
@@ -13569,8 +13568,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13623,11 +13623,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0168-language-review",
+        "publicationApprovalId": "owner-v21-wl-0168-publication-approval"
       },
       "sources": [
         {
@@ -13635,8 +13634,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13701,11 +13701,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0174-language-review",
+        "publicationApprovalId": "owner-v21-wl-0174-publication-approval"
       },
       "sources": [
         {
@@ -13713,8 +13712,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13780,11 +13780,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0177-language-review",
+        "publicationApprovalId": "owner-v21-wl-0177-publication-approval"
       },
       "sources": [
         {
@@ -13792,8 +13791,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13858,11 +13858,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0239-language-review",
+        "publicationApprovalId": "owner-v21-wl-0239-publication-approval"
       },
       "sources": [
         {
@@ -13870,8 +13869,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -13947,11 +13947,10 @@
         "createdAt": "2026-11-11T21:41:12.622Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0240-language-review",
+        "publicationApprovalId": "owner-v21-wl-0240-publication-approval"
       },
       "sources": [
         {
@@ -13959,8 +13958,9 @@
           "title": "Codex V2.1均衡优化独立编写的释义、例句、译文及用法说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "AI辅助独立起草，未直接复制词典例句；使用范围与发布等待负责人确认。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {
@@ -14036,11 +14036,10 @@
         "createdAt": "2026-11-11T16:21:02.534Z"
       },
       "review": {
-        "status": "draft",
-        "pendingChecks": [
-          "中文释义、原创例句与译文、用法说明等待本轮人工终审",
-          "新增内容使用范围与正式发布等待负责人批准"
-        ]
+        "status": "published",
+        "pendingChecks": [],
+        "humanReviewId": "owner-v21-wl-0200-language-review",
+        "publicationApprovalId": "owner-v21-wl-0200-publication-approval"
       },
       "sources": [
         {
@@ -14048,8 +14047,9 @@
           "title": "Codex V2.1 独立起草中文释义、双语例句及说明",
           "use": "original-draft",
           "license": {
-            "status": "pending",
-            "note": "新文本由AI辅助编写，未复制参考词典例句；等待负责人对本批新内容确认使用范围，不沿用旧80词授权。"
+            "status": "permission-recorded",
+            "note": "项目负责人本轮已阅读来源核查报告、声明完成人工语言审核、明确采纳5条替代句，并要求其余已通过审核且无明确阻碍的文本完成发布。依该决定登记项目AI辅助独立起草文本的使用范围通过；并非获得Goethe/Wiktionary转载许可，参考来源许可状态不改，不主张绝对独创或第三方专家背书。",
+            "evidenceRef": "docs/v21-release/owner-decision.md"
           }
         },
         {

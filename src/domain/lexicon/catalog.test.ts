@@ -11,20 +11,20 @@ import { themeIds, themes } from '../themes'
 import { collectionProblems } from './quality'
 
 describe('V2.1候选扩充与既有发布集合', () => {
-  it('200条结构有效，原80条已发布，新增120条待人工确认', () => {
+  it('200条结构有效，全部200条按本轮真实决定发布', () => {
     expect(catalog.ok).toBe(true)
     expect(previewEntries).toHaveLength(200)
     expect(collectionProblems(previewEntries)).toEqual([])
     expect(previewEntries.every((entry) => entry.cefr === 'A1')).toBe(true)
-    expect(publishedLexicon).toHaveLength(80)
+    expect(publishedLexicon).toHaveLength(200)
     expect(
       previewEntries.filter((entry) => entry.review.status === 'draft'),
-    ).toHaveLength(120)
+    ).toHaveLength(0)
     expect(new Set(previewEntries.map((entry) => entry.partOfSpeech))).toEqual(
       new Set(['noun', 'verb', 'adjective', 'preposition', 'adverb']),
     )
   })
-  it('稳定8主题，原发布词每主题10词，候选按真实数量计数', () => {
+  it('稳定8主题，全部词条按主题实际数量计数', () => {
     expect(themes.map((theme) => theme.id)).toEqual([...themeIds])
     expect(
       entriesForTheme('food')
@@ -33,12 +33,12 @@ describe('V2.1候选扩充与既有发布集合', () => {
     ).toEqual(['Apfel', 'Wasser'])
     for (const id of themeIds)
       expect(countsForTheme(id)).toEqual({
-        candidates: entriesForTheme(id).length - 10,
-        published: 10,
+        candidates: 0,
+        published: entriesForTheme(id).length,
       })
     expect(
       themeIds.reduce((sum, id) => sum + countsForTheme(id).published, 0),
-    ).toBe(80)
+    ).toBe(200)
   })
   it('按ID读取，未知ID返回未找到而非猜测替代', () => {
     expect(findEntry('wl-0005')?.lemma).toBe('lernen')
@@ -71,6 +71,6 @@ describe('V2.1候选扩充与既有发布集合', () => {
         .slice(0, 80)
         .every((entry) => entry.review.status === 'published'),
     ).toBe(true)
-    expect(publishedLexicon).toHaveLength(80)
+    expect(publishedLexicon).toHaveLength(200)
   })
 })

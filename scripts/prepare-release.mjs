@@ -80,8 +80,8 @@ function prepare() {
     fs.readFileSync('src/content/lexicon/human-reviews.json', 'utf8'),
   )
   const words = publishedEntries(catalog, registry)
-  if (words.length !== 80)
-    throw Error('正式包必须有80个校验通过的published词条')
+  if (words.length !== 200 || words.length !== catalog.entries.length)
+    throw Error('V2.1正式包必须有200个校验通过的published词条')
   const sources = ['src', 'public']
     .flatMap((folder) => files(folder).map((name) => folder + '/' + name))
     .concat([
@@ -132,7 +132,7 @@ function prepare() {
       windowsHide: true,
     }).trim(),
     sourceDigest,
-    published: 80,
+    published: words.length,
     topics: 8,
     deployed: false,
   }
@@ -160,7 +160,7 @@ function prepare() {
       buildId,
       directory: report.directory,
       zip: report.zip,
-      published: 80,
+      published: words.length,
       deployed: false,
     }),
   )

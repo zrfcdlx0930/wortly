@@ -97,10 +97,10 @@ describe('07.5用户教学范围反馈不等于正式语言或发布批准', () 
             entry.review.pendingChecks.length === 0,
         ),
     ).toBe(true)
-    expect(publishedLexicon).toHaveLength(80)
+    expect(publishedLexicon).toHaveLength(200)
     expect(
       JSON.parse(readFileSync('src/content/lexicon/human-reviews.json', 'utf8'))
         .records,
-    ).toHaveLength(160)
+    ).toHaveLength(400)
   })
 })

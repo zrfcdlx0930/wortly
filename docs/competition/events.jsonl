@@ -490,3 +490,4 @@
 {"recordedAt":"2026-11-11T21:53:13.099Z","type":"git_commit","hash":"97e2fc9388bad9dee3ade402c61694c66c528f4a","stageId":"v21-lexicon-balance"}
 {"recordedAt":"2026-11-12T07:08:37.503Z","type":"stage_started","stageId":"v21-text-provenance","startHead":"f80e322327cadf1bd99f33ecf07ff241b323539f"}
 {"recordedAt":"2026-11-12T07:15:11.385Z","type":"git_commit","hash":"8437353982e2674d70f0b86106672138ce90c9b1","stageId":"v21-text-provenance"}
+{"recordedAt":"2026-11-12T07:45:01.894Z","type":"stage_started","stageId":"v21-release-candidate","startHead":"ddf8b4ed963274f1b5c5afdc7a044499d7fa0f2e"}

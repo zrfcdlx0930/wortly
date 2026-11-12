@@ -79,6 +79,17 @@ test('桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键
       ),
     ),
   ).toBeGreaterThan(0)
+  // 捕获真实原生动画的创建时刻；后续翻转恢复原生行为。
+  await rotor.evaluate((element) => {
+    const nativeAnimate = element.animate.bind(element)
+    element.animate = (frames, options) => {
+      const animation = nativeAnimate(frames, options)
+      element.animate = nativeAnimate
+      animation.pause()
+      animation.currentTime = 95
+      return animation
+    }
+  })
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   const motion = await rotor.evaluate((e) => {
     const a = e.getAnimations()[0]

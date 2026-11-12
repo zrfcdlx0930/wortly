@@ -54,13 +54,13 @@ function round(s: GenderState, id: string, wrong = false) {
   return s
 }
 describe('独立词性专项领域', () => {
-  it('正式池42名词，der17/die14/das11；草稿、无冠词、性别冲突和跨模式不进入', () => {
+  it('正式池102名词，der34/die38/das30；草稿、无冠词、性别冲突和跨模式不进入', () => {
     const nouns = genderPool(pool, 'real')
-    expect(nouns).toHaveLength(42)
+    expect(nouns).toHaveLength(102)
     for (const [a, n] of [
-      ['der', 17],
-      ['die', 14],
-      ['das', 11],
+      ['der', 34],
+      ['die', 38],
+      ['das', 30],
     ] as const)
       expect(
         nouns.filter(

@@ -1,0 +1,16 @@
+
+> wortly@2.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  33 passed (33)
+      Tests  226 passed (226)
+   Start at  15:50:22
+   Duration  34.33s (import 61%, environment 20%, tests 12%, setup 5%, transform 2%)
+
+    Isolate  33 workers spawned · ~3.29s startup each (spawn + environment, per file)
+             at least ~3.95s faster with isolate: false — reuses workers across files instead of one per file
+

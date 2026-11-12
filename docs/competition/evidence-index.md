@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.1来源与使用范围核查；当前归档任务：v21-text-provenance。
+当前阶段：V2.1发布候选；当前归档任务：v21-release-candidate。
 
-索引覆盖的内容提交：8437353982e2674d70f0b86106672138ce90c9b1。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ddf8b4ed963274f1b5c5afdc7a044499d7fa0f2e。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -58,6 +58,7 @@
 - **A1词库扩充与可追溯质量核验**： [Prompt](prompt-history/v21-lexicon/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon/work-summary.md) · [可见消息](prompt-history/v21-lexicon/visible-messages-2026-11-11T16-37-48-116Z.md) · 待手动导出
 - **新增候选调整为60名词40动词20形容词**： [Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon-balance/work-summary.md) · [可见消息](prompt-history/v21-lexicon-balance/visible-messages-2026-11-11T21-50-14-456Z.md) · 待手动导出
 - **新增120词文本来源对照及授权缺口**： [Prompt](prompt-history/v21-text-provenance/original-prompt.txt) · [工作摘要](prompt-history/v21-text-provenance/work-summary.md) · 可见消息待保存 · 待手动导出
+- **应用5条例句与120词批准并完整回归打包**： [Prompt](prompt-history/v21-release-candidate/original-prompt.txt) · [工作摘要](prompt-history/v21-release-candidate/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

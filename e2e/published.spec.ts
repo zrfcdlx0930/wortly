@@ -99,7 +99,7 @@ async function finishReview(page: Page, scope: 'real' | 'demo') {
   throw Error('正式复习未在有界步骤内结束')
 }
 
-test('80词正式入口：5词、性别错题、刷新、真实FSRS、正式备份及演示隔离', async ({
+test('200词正式入口：5词、性别错题、刷新、真实FSRS、正式备份及演示隔离', async ({
   page,
   context,
 }) => {
@@ -317,7 +317,7 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
     // 更新提示可正常消失；用新版独有的真实80词状态验证已加载新代码。
     await page.goto(origin + '/#/library')
     await expect(page.locator('.published-count')).toHaveText(
-      Array(8).fill('10 个已发布'),
+      [22, 29, 25, 33, 30, 17, 29, 15].map((count) => `${count} 个已发布`),
     )
     await page.goto(origin + '/#/learn')
     await ready(page)
@@ -340,7 +340,7 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
       JSON.stringify(
         {
           sourceOld: '5aabca7',
-          newPublished: 80,
+          newPublished: 200,
           realGoalPreserved: newReal.goal,
           demoProgressPreserved: true,
           demoFsrsPreserved: true,

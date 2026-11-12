@@ -99,7 +99,19 @@ for (const [width, height] of [
       await page.goto('/#/library')
       await expect(page.locator('.theme-card')).toHaveCount(8)
       await expect(page.locator('.published-count')).toHaveText(
-        Array(8).fill('10 个已发布'),
+        [
+          'greetings',
+          'food',
+          'family',
+          'home',
+          'city',
+          'time',
+          'life',
+          'hobbies',
+        ].map(
+          (theme) =>
+            `${candidates.entries.filter((entry) => entry.themeId === theme).length} 个已发布`,
+        ),
       )
       expect(
         await page

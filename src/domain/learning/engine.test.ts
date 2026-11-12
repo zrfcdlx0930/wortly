@@ -147,13 +147,13 @@ describe('阶段03学习计划和纯领域状态机', () => {
     )
   })
 
-  it('正式入口加载80已发布词，仍拒绝草稿副本和演示夹具', () => {
+  it('正式入口加载200已发布词，仍拒绝草稿副本和演示夹具', () => {
     const draftPool = previewEntries.map((entry) => ({
       ...entry,
       review: { status: 'draft' as const, pendingChecks: ['负向测试夹具'] },
     }))
-    expect(learningPool('real')).toHaveLength(80)
-    expect(eligiblePool(previewEntries, 'real')).toHaveLength(80)
+    expect(learningPool('real')).toHaveLength(200)
+    expect(eligiblePool(previewEntries, 'real')).toHaveLength(200)
     expect(eligiblePool(draftPool, 'real')).toEqual([])
     expect(eligiblePool(demoLearningFixtures, 'real')).toEqual([])
     expect(

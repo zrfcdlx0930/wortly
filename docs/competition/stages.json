@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.1来源与使用范围核查",
-  "currentStage": "v21-text-provenance",
+  "currentPhase": "V2.1发布候选",
+  "currentStage": "v21-release-candidate",
   "stages": [
     {
       "id": "foundation",
@@ -1734,6 +1734,44 @@
         "docs/v21-lexicon/text-provenance-audit.json",
         "docs/v21-lexicon/text-provenance-report.md",
         "docs/v21-lexicon/text-replacement-proposals.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v21-release-candidate",
+      "phase": "V2.1发布候选",
+      "title": "应用5条例句与120词批准并完整回归打包",
+      "module": "release",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/content/lexicon/",
+        "src/domain/lexicon/",
+        "src/domain/learning/engine.test.ts",
+        "src/domain/gender/model.test.ts",
+        "src/features/lexicon/WordCard.test.tsx",
+        "src/pages/initial-state.test.tsx",
+        "tests/",
+        "e2e/",
+        "scripts/prepare-release.mjs",
+        "docs/v21-release/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v21-release-candidate/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-12T07-49-00-027Z-v21-release-typecheck.json",
+        "docs/competition/test-results/2026-11-12T07-49-17-222Z-v21-release-lint.json",
+        "docs/competition/test-results/2026-11-12T07-49-29-788Z-v21-release-format.json",
+        "docs/competition/test-results/2026-11-12T07-50-20-323Z-v21-release-unit.json",
+        "docs/competition/test-results/2026-11-12T07-50-56-764Z-v21-release-build.json",
+        "docs/competition/test-results/2026-11-12T07-51-50-988Z-v21-release-e2e.json",
+        "docs/competition/test-results/2026-11-12T15-57-27-319Z-v21-release-typecheck.json",
+        "docs/competition/test-results/2026-11-12T15-57-38-622Z-v21-release-lint.json",
+        "docs/competition/test-results/2026-11-12T15-57-47-414Z-v21-release-format.json",
+        "docs/competition/test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.json",
+        "docs/v21-release/verification.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

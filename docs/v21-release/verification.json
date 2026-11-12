@@ -1,0 +1,56 @@
+{
+  "verifiedAt": "2026-11-12T16:01:19.163Z",
+  "version": "2.1.0",
+  "newlyPublished": 120,
+  "published": 200,
+  "excluded": [],
+  "distribution": {
+    "noun": 102,
+    "verb": 63,
+    "adjective": 26,
+    "preposition": 3,
+    "adverb": 6
+  },
+  "checks": {
+    "typecheck": {
+      "report": "docs/competition/test-results/2026-11-12T15-57-27-319Z-v21-release-typecheck.json",
+      "exitCode": 0
+    },
+    "lint": {
+      "report": "docs/competition/test-results/2026-11-12T15-57-38-622Z-v21-release-lint.json",
+      "exitCode": 0
+    },
+    "format": {
+      "report": "docs/competition/test-results/2026-11-12T15-57-47-414Z-v21-release-format.json",
+      "exitCode": 0
+    },
+    "unit": {
+      "report": "docs/competition/test-results/2026-11-12T07-50-20-323Z-v21-release-unit.json",
+      "exitCode": 0
+    },
+    "build": {
+      "report": "docs/competition/test-results/2026-11-12T07-50-56-764Z-v21-release-build.json",
+      "exitCode": 0
+    }
+  },
+  "unitPassed": 226,
+  "chromium": {
+    "totalUnique": 116,
+    "initial": {
+      "passed": 110,
+      "failed": 6,
+      "report": "docs/competition/test-results/2026-11-12T07-51-50-988Z-v21-release-e2e.json"
+    },
+    "retest": {
+      "passed": 6,
+      "failed": 0,
+      "report": "docs/competition/test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.json"
+    },
+    "allFinallyPassed": true
+  },
+  "old80Unchanged": true,
+  "testedSourceUnchanged": true,
+  "unverified": ["Safari", "Firefox", "真实手机"],
+  "pushed": false,
+  "deployed": false
+}

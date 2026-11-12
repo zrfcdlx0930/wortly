@@ -328,7 +328,15 @@
 - [实际工作摘要](prompt-history/v21-text-provenance/work-summary.md)
 - [原始 Prompt](prompt-history/v21-text-provenance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：8437353。
+- 已关联提交：8437353、ddf8b4e。
+
+## v21-release-candidate · 应用5条例句与120词批准并完整回归打包
+
+- 阶段：V2.1发布候选；模块：release。
+- [实际工作摘要](prompt-history/v21-release-candidate/work-summary.md)
+- [原始 Prompt](prompt-history/v21-release-candidate/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -824,3 +832,4 @@
 - 2026-11-11T21:53:13.099Z · git_commit · v21-lexicon-balance · 97e2fc9388bad9dee3ade402c61694c66c528f4a
 - 2026-11-12T07:08:37.503Z · stage_started · v21-text-provenance
 - 2026-11-12T07:15:11.385Z · git_commit · v21-text-provenance · 8437353982e2674d70f0b86106672138ce90c9b1
+- 2026-11-12T07:45:01.894Z · stage_started · v21-release-candidate

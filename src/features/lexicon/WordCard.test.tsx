@@ -44,9 +44,7 @@ describe('均衡候选词库新增动词', () => {
       expect(
         screen.queryByText('复数', { exact: true }),
       ).not.toBeInTheDocument()
-      expect(screen.getAllByText('draft · 待正式确认').length).toBeGreaterThan(
-        0,
-      )
+      expect(screen.getAllByText('published').length).toBeGreaterThan(0)
     },
   )
 })

@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { createHash } from 'node:crypto'
+import { execFileSync } from 'node:child_process'
+import { entrySnapshot } from '../src/domain/lexicon/approval-policy'
 import { readFileSync } from 'node:fs'
 import { IDBFactory } from 'fake-indexeddb'
 import { previewEntries, publishedLexicon } from '../src/domain/lexicon/catalog'
@@ -33,6 +35,32 @@ const fixturePool: LexiconEntry[] = additions.map((entry) => ({
 }))
 
 describe('V2.1仅追加内容与可追溯核验', () => {
+  it('本轮批准120词且五句替代与版本快照匹配，不把参考词典许可冒充已取得', () => {
+    const proposals = json(
+      'docs/v21-lexicon/text-replacement-proposals.json',
+    ).alternatives
+    for (const proposal of proposals) {
+      const word = additions.find((entry) => entry.id === proposal.id)!
+      expect(word.examples).toEqual([{ de: proposal.de, zh: proposal.zh }])
+      expect(word.contentVersion).toBe('0.1.1')
+      expect(word.review.status).toBe('published')
+    }
+    expect(
+      additions.every(
+        (word) =>
+          word.review.status === 'published' &&
+          !word.review.pendingChecks.length,
+      ),
+    ).toBe(true)
+    expect(
+      additions
+        .flatMap((word) =>
+          word.sources.filter((source) => source.use === 'reference-only'),
+        )
+        .every((source) => source.license.status !== 'permission-recorded'),
+    ).toBe(true)
+    expect(genderPool(publishedLexicon, 'real')).toHaveLength(102)
+  })
   it('旧80词逐字节内容语义和审批文件哈希保持，稳定ID/版本不变', () => {
     expect(
       previewEntries
@@ -40,10 +68,16 @@ describe('V2.1仅追加内容与可追溯核验', () => {
         .map((entry) => ({ id: entry.id, sha256: hash(entry) })),
     ).toEqual(baseline.entries)
     expect(
-      createHash('sha256')
-        .update(readFileSync('src/content/lexicon/human-reviews.json', 'utf8'))
-        .digest('hex'),
-    ).toBe(baseline.approvalsSha256)
+      json('src/content/lexicon/human-reviews.json').records.slice(0, 160),
+    ).toEqual(
+      JSON.parse(
+        execFileSync(
+          'git',
+          ['show', 'master:src/content/lexicon/human-reviews.json'],
+          { encoding: 'utf8' },
+        ),
+      ).records,
+    )
     expect(collectionProblems(previewEntries)).toEqual([])
     expect(
       new Set(
@@ -73,10 +107,21 @@ describe('V2.1仅追加内容与可追溯核验', () => {
     evidence.dictionary.shift()
     expect(sourceProblems(previewEntries, evidence).length).toBeGreaterThan(0)
   })
-  it('新增草稿不进入正式池、词性训练或审批记录，强改published被拒绝', () => {
-    expect(publishedLexicon).toHaveLength(80)
-    expect(additions.every((word) => word.review.status === 'draft')).toBe(true)
-    expect(genderPool(additions, 'real')).toEqual([])
+  it('已批准120词进入正式池，草稿副本与缺审批发布副本仍被拒绝', () => {
+    expect(publishedLexicon).toHaveLength(200)
+    expect(additions.every((word) => word.review.status === 'published')).toBe(
+      true,
+    )
+    expect(genderPool(additions, 'real')).toHaveLength(60)
+    expect(
+      genderPool(
+        additions.map((word) => ({
+          ...word,
+          review: { status: 'draft' as const, pendingChecks: ['负向测试草稿'] },
+        })),
+        'real',
+      ),
+    ).toEqual([])
     const invalid = {
       ...json('src/content/lexicon/candidates.json'),
       entries: fixturePool,
@@ -100,10 +145,31 @@ describe('V2.1仅追加内容与可追溯核验', () => {
   it('保留80候选内容及ID不改，40退役名词不复用ID，40动词均为新ID', () => {
     const changes = json('docs/v21-lexicon/balance-changes.json')
     expect(changes.retained).toHaveLength(80)
-    for (const entry of changes.retained)
-      expect(hash(additions.find((word) => word.id === entry.id))).toBe(
-        entry.sha256,
+    const before = JSON.parse(
+      execFileSync(
+        'git',
+        ['show', 'f80e322:src/content/lexicon/candidates.json'],
+        { encoding: 'utf8' },
+      ),
+    ).entries
+    const proposals = json(
+      'docs/v21-lexicon/text-replacement-proposals.json',
+    ).alternatives
+    for (const retained of changes.retained) {
+      const expected = structuredClone(
+        before.find((word: LexiconEntry) => word.id === retained.id),
       )
+      const proposal = proposals.find(
+        (item: { id: string }) => item.id === retained.id,
+      )
+      if (proposal) {
+        expected.examples = [{ de: proposal.de, zh: proposal.zh }]
+        expected.contentVersion = '0.1.1'
+      }
+      expect(
+        entrySnapshot(additions.find((word) => word.id === retained.id)!),
+      ).toBe(entrySnapshot(expected))
+    }
     expect(changes.removed).toHaveLength(40)
     for (const entry of changes.removed)
       expect(

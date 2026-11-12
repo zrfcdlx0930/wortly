@@ -21,7 +21,7 @@ test('完成演示并刷新后，正常页面仍是未开始状态', async ({ pa
   await page.getByRole('link', { name: '主题词库', exact: true }).click()
   await expect(page.locator('.published-count')).toHaveCount(8)
   await expect(page.locator('.published-count')).toHaveText(
-    Array(8).fill('10 个已发布'),
+    [22, 29, 25, 33, 30, 17, 29, 15].map((count) => `${count} 个已发布`),
   )
 })
 

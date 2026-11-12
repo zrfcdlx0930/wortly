@@ -1,0 +1,359 @@
+
+> wortly@2.1.0 test:e2e
+> playwright test
+
+[WebServer] (node:36936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 116 tests using 4 workers
+
+(node:37212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22880) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:34568) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37188) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok   2 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (11.9s)
+  ok   1 [chromium] › e2e\app.spec.ts:34:1 › 词卡完整流程、键盘交互与减少动效 (12.4s)
+  ok   4 [chromium] › e2e\app.spec.ts:90:3 › 320x844 页面布局、可访问性与真实截图 (27.5s)
+  ok   3 [chromium] › e2e\app.spec.ts:90:3 › 390x844 页面布局、可访问性与真实截图 (28.2s)
+  ok   5 [chromium] › e2e\app.spec.ts:90:3 › 1366x768 页面布局、可访问性与真实截图 (25.2s)
+  ok   6 [chromium] › e2e\app.spec.ts:90:3 › 1440x900 页面布局、可访问性与真实截图 (25.7s)
+  ok   8 [chromium] › e2e\app.spec.ts:143:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (16.2s)
+  ok   9 [chromium] › e2e\appearance.spec.ts:6:1 › 主应用加载前正确应用浅色默认与既有选择，非法值回退浅色 (11.7s)
+  ok  11 [chromium] › e2e\appearance.spec.ts:65:1 › 首次浅色、主动跟随系统、手动优先、刷新/新页持久化和离线 (11.2s)
+  ok   7 [chromium] › e2e\app.spec.ts:90:3 › 1920x1080 页面布局、可访问性与真实截图 (30.1s)
+  ok  10 [chromium] › e2e\appearance.spec.ts:36:1 › 关闭Chromium再打开仍保持主题选择 (19.1s)
+  x   15 [chromium] › e2e\appearance.spec.ts:195:1 › 深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致 (7.9s)
+(node:25020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  16 [chromium] › e2e\collection.spec.ts:8:1 › 许可原文可从设置打开并在生产缓存后离线读取 (7.3s)
+  ok  17 [chromium] › e2e\collection.spec.ts:24:1 › 八主题200个稳定ID不重复；80已发布与120草稿预览隔离 (12.0s)
+  ok  12 [chromium] › e2e\appearance.spec.ts:115:3 › 1366px 深色全站对比度、3D及正式入口 (55.3s)
+  ok  13 [chromium] › e2e\appearance.spec.ts:115:3 › 320px 深色全站对比度、3D及正式入口 (52.9s)
+  ok  14 [chromium] › e2e\appearance.spec.ts:115:3 › 390px 深色全站对比度、3D及正式入口 (56.3s)
+  ok  18 [chromium] › e2e\collection.spec.ts:83:3 › 1366px 新候选与主题实际截图、无横向溢出 (25.0s)
+  ok  19 [chromium] › e2e\collection.spec.ts:83:3 › 320px 新候选与主题实际截图、无横向溢出 (24.7s)
+  ok  20 [chromium] › e2e\direct-quiz.spec.ts:43:3 › real 1366 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (29.8s)
+  ok  21 [chromium] › e2e\direct-quiz.spec.ts:43:3 › demo 320 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (29.0s)
+  ok  24 [chromium] › e2e\direct-quiz.spec.ts:182:1 › 正常翻卡仍可完整学习，直接测试首次答对也只完成一次 (10.5s)
+  ok  22 [chromium] › e2e\direct-quiz.spec.ts:43:3 › demo 390 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (29.8s)
+  ok  23 [chromium] › e2e\direct-quiz.spec.ts:43:3 › demo 1366 直接检测：不泄题、恢复、即时纠正、完整小组与离线 (31.3s)
+  ok  25 [chromium] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (29.1s)
+  ok  27 [chromium] › e2e\distribution.spec.ts:254:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (23.7s)
+  ok  26 [chromium] › e2e\distribution.spec.ts:195:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (39.7s)
+  ok  28 [chromium] › e2e\experience.spec.ts:82:3 › 1280x720 全站核心操作、折叠统计与改版后截图 (1.3m)
+  ok  29 [chromium] › e2e\experience.spec.ts:82:3 › 1366x768 全站核心操作、折叠统计与改版后截图 (1.2m)
+  ok  30 [chromium] › e2e\experience.spec.ts:82:3 › 1920x1080 全站核心操作、折叠统计与改版后截图 (1.3m)
+  ok  33 [chromium] › e2e\experience.spec.ts:217:1 › 短时反馈、按下状态、键盘焦点及减少动效 (9.6s)
+  ok  31 [chromium] › e2e\experience.spec.ts:82:3 › 320x844 全站核心操作、折叠统计与改版后截图 (1.2m)
+  ok  35 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1280x720 light 首屏、纠正状态与词性反馈 (19.5s)
+  ok  36 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1366x768 light 首屏、纠正状态与词性反馈 (20.3s)
+  ok  32 [chromium] › e2e\experience.spec.ts:82:3 › 390x844 全站核心操作、折叠统计与改版后截图 (51.8s)
+  ok  34 [chromium] › e2e\experience.spec.ts:261:1 › 小高度、放大字体与等效缩放下展开内容仍可到达 (44.3s)
+  ok  37 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1366x768 dark 首屏、纠正状态与词性反馈 (30.0s)
+  x   41 [chromium] › e2e\flip-card.spec.ts:60:1 › 桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点 (9.1s)
+  ok  39 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 320x844 light 首屏、纠正状态与词性反馈 (28.4s)
+(node:22168) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  40 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 390x844 dark 首屏、纠正状态与词性反馈 (29.7s)
+  ok  43 [chromium] › e2e\flip-card.spec.ts:177:1 › 学习演示翻卡只保存展示状态，不作答、不完成新词或产生FSRS评分 (6.5s)
+  x   38 [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1920x1080 light 首屏、纠正状态与词性反馈 (39.4s)
+  ok  42 [chromium] › e2e\flip-card.spec.ts:127:3 › 390px触屏自然滚动、展开变位和隐藏面隔离 (15.7s)
+(node:36012) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  44 [chromium] › e2e\flip-card.spec.ts:127:3 › 320px触屏自然滚动、展开变位和隐藏面隔离 (16.9s)
+  ok  45 [chromium] › e2e\gender.spec.ts:62:3 › real 1366词性训练：首次答案、防重、恢复、弱项与数据隔离 (21.6s)
+  ok  46 [chromium] › e2e\gender.spec.ts:62:3 › real 390词性训练：首次答案、防重、恢复、弱项与数据隔离 (22.0s)
+  ok  48 [chromium] › e2e\gender.spec.ts:62:3 › demo 390词性训练：首次答案、防重、恢复、弱项与数据隔离 (21.9s)
+  ok  49 [chromium] › e2e\gender.spec.ts:238:1 › 真实设置页导出恢复词性会话，旧备份兼容，正式文件不能导入演示 (13.2s)
+  x   47 [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 (35.0s)
+(node:32084) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  50 [chromium] › e2e\home-library.spec.ts:16:3 › 320x844 普鲁士蓝：双主题、主操作、词性入口与词库导航 (26.3s)
+  ok  52 [chromium] › e2e\home-library.spec.ts:16:3 › 1280x720 普鲁士蓝：双主题、主操作、词性入口与词库导航 (19.8s)
+  ok  51 [chromium] › e2e\home-library.spec.ts:16:3 › 390x844 普鲁士蓝：双主题、主操作、词性入口与词库导航 (19.9s)
+  ok  56 [chromium] › e2e\learning.spec.ts:85:3 › real 1366px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (3.2s)
+  ok  53 [chromium] › e2e\home-library.spec.ts:16:3 › 1366x768 普鲁士蓝：双主题、主操作、词性入口与词库导航 (9.9s)
+  ok  54 [chromium] › e2e\home-library.spec.ts:16:3 › 1920x1080 普鲁士蓝：双主题、主操作、词性入口与词库导航 (9.6s)
+  ok  57 [chromium] › e2e\learning.spec.ts:85:3 › demo 320px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (6.7s)
+  ok  60 [chromium] › e2e\learning.spec.ts:167:1 › 正式入口为空，目标切换真实持久化，演示目标不影响正式设置 (2.6s)
+  ok  58 [chromium] › e2e\learning.spec.ts:85:3 › demo 390px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (7.2s)
+  ok  59 [chromium] › e2e\learning.spec.ts:85:3 › demo 1366px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (7.2s)
+  ok  62 [chromium] › e2e\learning.spec.ts:250:1 › 原生双击和另一页面同时作答，唯一事件和分数均只有一份 (2.5s)
+  ok  63 [chromium] › e2e\learning.spec.ts:295:3 › 1366x768 学习状态截图、核心操作与可访问性 (10.8s)
+  ok  61 [chromium] › e2e\learning.spec.ts:198:1 › 词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环 (13.3s)
+  ok  55 [chromium] › e2e\integration.spec.ts:126:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (8.7s)
+  ok  64 [chromium] › e2e\learning.spec.ts:295:3 › 320x844 学习状态截图、核心操作与可访问性 (10.6s)
+  ok  67 [chromium] › e2e\integration.spec.ts:252:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (3.0s)
+  ok  66 [chromium] › e2e\learning.spec.ts:364:1 › 持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独立数据库 (6.8s)
+  ok  69 [chromium] › e2e\integration.spec.ts:315:3 › 320px 恢复预览、长错误文本与键盘确认 (3.2s)
+  ok  68 [chromium] › e2e\lexicon.spec.ts:5:1 › 07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏可读 (5.7s)
+  ok  71 [chromium] › e2e\integration.spec.ts:315:3 › 390px 恢复预览、长错误文本与键盘确认 (3.6s)
+  ok  65 [chromium] › e2e\learning.spec.ts:295:3 › 390x844 学习状态截图、核心操作与可访问性 (11.3s)
+  ok  70 [chromium] › e2e\lexicon.spec.ts:85:1 › 真实主题筛选、词性信息与浏览统计隔离 (4.3s)
+  ok  75 [chromium] › e2e\lexicon.spec.ts:262:1 › 缓存后离线加载未访问词条与主题，浏览不持久化统计 (3.7s)
+  ok  72 [chromium] › e2e\lexicon.spec.ts:174:3 › 1366x768 候选预览截图、键盘名称与可访问性 (14.8s)
+  ok  73 [chromium] › e2e\lexicon.spec.ts:174:3 › 320x844 候选预览截图、键盘名称与可访问性 (14.6s)
+  ok  74 [chromium] › e2e\lexicon.spec.ts:174:3 › 390x844 候选预览截图、键盘名称与可访问性 (14.9s)
+  ok  76 [chromium] › e2e\published.spec.ts:102:1 › 200词正式入口：5词、性别错题、刷新、真实FSRS、正式备份及演示隔离 (16.2s)
+  ok  80 [chromium] › e2e\review.spec.ts:267:1 › 浏览器v1迁移、双击和多页同事件去重、跨天刷新、暂停跳过积压 (4.5s)
+  ok  79 [chromium] › e2e\review.spec.ts:192:1 › 正式空状态、真实首次学习建卡、FSRS评分与两次独立强化闭环 (11.9s)
+  ok  81 [chromium] › e2e\review.spec.ts:343:1 › 演示推进时间只改变演示时钟，系统倒退阻止评分且可恢复 (5.0s)
+  x   77 [chromium] › e2e\published.spec.ts:220:1 › 真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话 (22.2s)
+(node:14364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  82 [chromium] › e2e\review.spec.ts:381:3 › 1280x720 复习与强化核心操作、键盘、减少动效和截图 (17.8s)
+  ok  83 [chromium] › e2e\review.spec.ts:381:3 › 1366x768 复习与强化核心操作、键盘、减少动效和截图 (17.1s)
+  ok  78 [chromium] › e2e\release-audit.spec.ts:242:1 › 线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启及旧版回退边界 (36.0s)
+  ok  87 [chromium] › e2e\release-audit.spec.ts:504:1 › 新用户初始化、旧版真实备份及V2完整备份恢复，跨模式拒绝 (2.1s)
+  ok  84 [chromium] › e2e\review.spec.ts:381:3 › 1920x1080 复习与强化核心操作、键盘、减少动效和截图 (16.7s)
+  ok  88 [chromium] › e2e\release-audit.spec.ts:577:1 › 非配合旧标签页阻止升级时明确提示，关闭连接后重试且保留旧数据 (1.5s)
+  ok  90 [chromium] › e2e\speech.spec.ts:75:3 › 1366px 延迟语音即时反馈、防重入且不改变词卡与进度 (1.3s)
+  ok  91 [chromium] › e2e\speech.spec.ts:75:3 › 320px 延迟语音即时反馈、防重入且不改变词卡与进度 (1.3s)
+  ok  92 [chromium] › e2e\speech.spec.ts:75:3 › 390px 延迟语音即时反馈、防重入且不改变词卡与进度 (1.3s)
+  ok  85 [chromium] › e2e\review.spec.ts:381:3 › 320x844 复习与强化核心操作、键盘、减少动效和截图 (15.3s)
+  ok  86 [chromium] › e2e\review.spec.ts:381:3 › 390x844 复习与强化核心操作、键盘、减少动效和截图 (15.5s)
+  ok  89 [chromium] › e2e\review.spec.ts:459:1 › 关闭Chromium后断网重开恢复已评分复习，不追加评分 (11.1s)
+  ok  96 [chromium] › e2e\speech.spec.ts:264:1 › 无德语声音与生产缓存后离线均友好降级，不调用中文声音 (1.4s)
+  ok  94 [chromium] › e2e\speech.spec.ts:190:3 › 320px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (7.4s)
+  ok  98 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1366x768 首页与记录核心信息完整处于首屏 (1.4s)
+  ok  99 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1440x900 首页与记录核心信息完整处于首屏 (1.0s)
+  ok  95 [chromium] › e2e\speech.spec.ts:190:3 › 390px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (7.4s)
+  ok  93 [chromium] › e2e\speech.spec.ts:190:3 › 1366px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (12.3s)
+  ok 100 [chromium] › e2e\ui-layout.spec.ts:33:3 › 1920x1080 首页与记录核心信息完整处于首屏 (1.2s)
+  ok 101 [chromium] › e2e\ui-layout.spec.ts:71:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (3.7s)
+  x   97 [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 (7.5s)
+(node:31780) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 102 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 320 light 原位指引、字体、反馈和主要入口 (11.1s)
+  ok 103 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 320 dark 原位指引、字体、反馈和主要入口 (11.3s)
+  ok 104 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 390 light 原位指引、字体、反馈和主要入口 (11.3s)
+  ok 108 [chromium] › e2e\ux-refinement.spec.ts:238:3 › 683 字体100% 说明与操作仍可到达 (1.3s)
+  ok 105 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 390 dark 原位指引、字体、反馈和主要入口 (11.7s)
+  ok 109 [chromium] › e2e\ux-refinement.spec.ts:238:3 › 320 字体150% 说明与操作仍可到达 (1.2s)
+  ok 110 [chromium] › e2e\v21-lexicon.spec.ts:5:3 › V2.1 320px 新候选词卡、离线与正式统计隔离 (2.9s)
+  ok 111 [chromium] › e2e\v21-lexicon.spec.ts:5:3 › V2.1 390px 新候选词卡、离线与正式统计隔离 (2.9s)
+  ok 112 [chromium] › e2e\v21-lexicon.spec.ts:5:3 › V2.1 1366px 新候选词卡、离线与正式统计隔离 (2.7s)
+  ok 106 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 1366 light 原位指引、字体、反馈和主要入口 (11.4s)
+  ok 107 [chromium] › e2e\ux-refinement.spec.ts:59:5 › 1366 dark 原位指引、字体、反馈和主要入口 (11.9s)
+  ok 116 [chromium] › e2e\visual-foundation.spec.ts:114:1 › 品牌SVG、派生PWA图标及浏览器栏颜色一致，安装身份不变 (1.3s)
+  ok 113 [chromium] › e2e\visual-foundation.spec.ts:7:3 › 1366px 视觉基础：双主题、可读内容、焦点禁用与真实正误状态 (7.0s)
+  ok 114 [chromium] › e2e\visual-foundation.spec.ts:7:3 › 320px 视觉基础：双主题、可读内容、焦点禁用与真实正误状态 (7.0s)
+  ok 115 [chromium] › e2e\visual-foundation.spec.ts:7:3 › 390px 视觉基础：双主题、可读内容、焦点禁用与真实正误状态 (7.1s)
+
+
+  1) [chromium] › e2e\appearance.spec.ts:195:1 › 深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致 ───────────────────────
+
+    Error: locator.evaluate: Error: 深色翻转动画未运行
+        at eval (eval at evaluate (:370:30), <anonymous>:3:27)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at eval (eval at evaluate (:370:30), <anonymous>:3:27)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at [PRIVATE_PATH]\e2e\appearance.spec.ts:221:39
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\appearance-深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\appearance-深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\appearance-深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\appearance-深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1920x1080 light 首屏、纠正状态与词性反馈 ──────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\feedback-layout-1920x1080-light-首屏、纠正状态与词性反馈-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\feedback-layout-1920x1080-light-首屏、纠正状态与词性反馈-chromium\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\feedback-layout-1920x1080-light-首屏、纠正状态与词性反馈-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\feedback-layout-1920x1080-light-首屏、纠正状态与词性反馈-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\feedback-layout-1920x1080-light-首屏、纠正状态与词性反馈-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\flip-card.spec.ts:60:1 › 桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点 ───────────────────────
+
+    Error: locator.evaluate: Error: 没有真正运行的3D翻转动画
+        at eval (eval at evaluate (:370:30), <anonymous>:3:19)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at eval (eval at evaluate (:370:30), <anonymous>:3:19)
+        at UtilityScript.evaluate (<anonymous>:372:16)
+        at UtilityScript.<anonymous> (<anonymous>:1:44)
+        at [PRIVATE_PATH]\e2e\flip-card.spec.ts:83:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\flip-card-桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\flip-card-桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\flip-card-桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\flip-card-桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 ────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\gender-real-320词性训练：首次答案、防重、恢复、弱项与数据隔离-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › e2e\published.spec.ts:220:1 › 真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话 ──────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('.published-count')
+    Timeout: 5000ms
+    - Expected  - 8
+    + Received  + 8
+
+      Array [
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    +   "22 个已发布",
+    +   "29 个已发布",
+    +   "25 个已发布",
+    +   "33 个已发布",
+    +   "30 个已发布",
+    +   "17 个已发布",
+    +   "29 个已发布",
+    +   "15 个已发布",
+      ]
+
+    Call log:
+      - Expect "toHaveText" locator('.published-count') with timeout 5000ms
+      - waiting for locator('.published-count')
+        14 × locator resolved to 8 elements
+
+
+      317 |     // 更新提示可正常消失；用新版独有的真实80词状态验证已加载新代码。
+      318 |     await page.goto(origin + '/#/library')
+    > 319 |     await expect(page.locator('.published-count')).toHaveText(
+          |                                                    ^
+      320 |       Array(8).fill('10 个已发布'),
+      321 |     )
+      322 |     await page.goto(origin + '/#/learn')
+        at [PRIVATE_PATH]\e2e\published.spec.ts:319:52
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\published-真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\published-真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\published-真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\published-真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 ─────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator: locator('.published-count')
+    Timeout: 5000ms
+    - Expected  - 8
+    + Received  + 8
+
+      Array [
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    -   "10 个已发布",
+    +   "22 个已发布",
+    +   "29 个已发布",
+    +   "25 个已发布",
+    +   "33 个已发布",
+    +   "30 个已发布",
+    +   "17 个已发布",
+    +   "29 个已发布",
+    +   "15 个已发布",
+      ]
+
+    Call log:
+      - Expect "toHaveText" locator('.published-count') with timeout 5000ms
+      - waiting for locator('.published-count')
+        14 × locator resolved to 8 elements
+
+
+      21 |   await page.getByRole('link', { name: '主题词库', exact: true }).click()
+      22 |   await expect(page.locator('.published-count')).toHaveCount(8)
+    > 23 |   await expect(page.locator('.published-count')).toHaveText(
+         |                                                  ^
+      24 |     Array(8).fill('10 个已发布'),
+      25 |   )
+      26 | })
+        at [PRIVATE_PATH]\e2e\ui-layout.spec.ts:23:50
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-layout-完成演示并刷新后，正常页面仍是未开始状态-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-layout-完成演示并刷新后，正常页面仍是未开始状态-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\ui-layout-完成演示并刷新后，正常页面仍是未开始状态-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\ui-layout-完成演示并刷新后，正常页面仍是未开始状态-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6 failed
+    [chromium] › e2e\appearance.spec.ts:195:1 › 深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一致 ────────────────────────
+    [chromium] › e2e\feedback-layout.spec.ts:64:3 › 1920x1080 light 首屏、纠正状态与词性反馈 ───────────────────
+    [chromium] › e2e\flip-card.spec.ts:60:1 › 桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点 ────────────────────────
+    [chromium] › e2e\gender.spec.ts:62:3 › real 320词性训练：首次答案、防重、恢复、弱项与数据隔离 ─────────────────────────
+    [chromium] › e2e\published.spec.ts:220:1 › 真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话 ───────────────
+    [chromium] › e2e\ui-layout.spec.ts:3:1 › 完成演示并刷新后，正常页面仍是未开始状态 ──────────────────────────────────
+  110 passed (9.0m)

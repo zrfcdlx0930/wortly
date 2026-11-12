@@ -1,0 +1,86 @@
+{
+  "recordedAt": "2026-11-12T07:45:40.526Z",
+  "reason": "本轮用户明确采纳此前5个替代方案",
+  "changes": [
+    {
+      "id": "wl-0181",
+      "beforeVersion": "0.1.0",
+      "before": [
+        {
+          "de": "Das Zimmer ist groß.",
+          "zh": "这个房间很大。"
+        }
+      ],
+      "after": [
+        {
+          "de": "Unser Garten ist groß und schön.",
+          "zh": "我们的花园又大又美。"
+        }
+      ]
+    },
+    {
+      "id": "wl-0206",
+      "beforeVersion": "0.1.0",
+      "before": [
+        {
+          "de": "Wir suchen eine Wohnung.",
+          "zh": "我们在找住房。"
+        }
+      ],
+      "after": [
+        {
+          "de": "Ich suche heute mein Buch.",
+          "zh": "我今天在找我的书。"
+        }
+      ]
+    },
+    {
+      "id": "wl-0110",
+      "beforeVersion": "0.1.0",
+      "before": [
+        {
+          "de": "Das Baby schläft.",
+          "zh": "婴儿睡着了。"
+        }
+      ],
+      "after": [
+        {
+          "de": "Mein Baby schläft im Zimmer.",
+          "zh": "我的宝宝在房间里睡觉。"
+        }
+      ]
+    },
+    {
+      "id": "wl-0117",
+      "beforeVersion": "0.1.0",
+      "before": [
+        {
+          "de": "Die Wohnung hat drei Zimmer.",
+          "zh": "这套住房有三个房间。"
+        }
+      ],
+      "after": [
+        {
+          "de": "Unsere Wohnung ist klein, aber schön.",
+          "zh": "我们的住房很小，但很漂亮。"
+        }
+      ]
+    },
+    {
+      "id": "wl-0126",
+      "beforeVersion": "0.1.0",
+      "before": [
+        {
+          "de": "Wo ist die Toilette?",
+          "zh": "卫生间在哪里？"
+        }
+      ],
+      "after": [
+        {
+          "de": "Die Toilette ist neben der Küche.",
+          "zh": "卫生间在厨房旁边。"
+        }
+      ]
+    }
+  ]
+}

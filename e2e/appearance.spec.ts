@@ -217,6 +217,17 @@ test('深色3D恢复原有旋转与柔和光泽，安装资源与应用身份一
   await expect
     .poll(() => card.evaluate((e) => e.style.getPropertyValue('--shine')))
     .toBe('1')
+  // 在真实动画创建时暂停取帧，避免跨进程读取错过短动画。
+  await page.locator('.flip3d-rotor').evaluate((element) => {
+    const nativeAnimate = element.animate.bind(element)
+    element.animate = (frames, options) => {
+      const animation = nativeAnimate(frames, options)
+      element.animate = nativeAnimate
+      animation.pause()
+      animation.currentTime = 95
+      return animation
+    }
+  })
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await page.locator('.flip3d-rotor').evaluate((element) => {
     const animation = element.getAnimations()[0]
