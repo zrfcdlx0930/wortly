@@ -670,14 +670,14 @@
         "de": "Meine Adresse steht hier.",
         "zh": "我的地址写在这里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Adresse"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0082",
@@ -694,14 +694,14 @@
         "de": "Das Land ist klein.",
         "zh": "这个国家很小。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "当前义项为国家，复数 Länder；不将其他义项的 Lande 混入本题。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0083",
@@ -718,14 +718,14 @@
         "de": "Ich lerne eine neue Sprache.",
         "zh": "我在学一门新的语言。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Sprache"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0201",
@@ -742,14 +742,14 @@
         "de": "Ich fahre morgen mit dem Bus.",
         "zh": "我明天坐公交车。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "表示乘车出行，可用mit加第三格交通工具；du fährst、er fährt有变音。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0202",
@@ -766,12 +766,12 @@
         "de": "Das Baby schläft noch.",
         "zh": "婴儿还在睡觉。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/schlafen"],
       "translationMatches": [],
       "explanations": ["du schläfst、er schläft有变音；本例不带宾语。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0181",
@@ -788,16 +788,18 @@
         "de": "Das Zimmer ist groß.",
         "zh": "这个房间很大。"
       },
-      "fullSentenceMatches": [
-        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
-      ],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "matchClassification": "same-short-sentence",
+      "sourceLocator": "Goethe PDF p.26"
     },
     {
       "id": "wl-0084",
@@ -814,14 +816,14 @@
         "de": "Welche Nummer hast du?",
         "zh": "你的号码是多少？"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Nummer"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0085",
@@ -838,14 +840,14 @@
         "de": "Das Telefon ist im Büro.",
         "zh": "电话在办公室里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Telefon"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0086",
@@ -862,14 +864,14 @@
         "de": "Ich schreibe eine E-Mail.",
         "zh": "我在写一封电子邮件。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/E-Mail"],
       "translationMatches": [],
       "explanations": [
         "本条采用德国标准用法 die E-Mail；部分地区也用 das E-Mail，训练限定当前条目记录的冠词。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0203",
@@ -886,14 +888,14 @@
         "de": "Ich nehme ein Brötchen.",
         "zh": "我要一个小面包。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "拿取或选择的对象用第四格；du nimmst、er nimmt为不规则形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0204",
@@ -910,14 +912,14 @@
         "de": "Ich gebe meiner Tochter ein Buch.",
         "zh": "我给女儿一本书。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/geben"],
       "translationMatches": [],
       "explanations": [
         "geben常用第三格表示接受者、第四格表示给予的东西；本例meiner Tochter是第三格。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0182",
@@ -934,14 +936,14 @@
         "de": "Das Haus ist alt.",
         "zh": "这栋房子很旧。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0088",
@@ -958,14 +960,14 @@
         "de": "Mein Beruf macht mir Spaß.",
         "zh": "我的工作让我感到快乐。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0090",
@@ -982,14 +984,14 @@
         "de": "Ich brauche zwei Tomaten.",
         "zh": "我需要两个番茄。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Tomate"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0091",
@@ -1006,14 +1008,14 @@
         "de": "Die Kartoffeln sind warm.",
         "zh": "这些土豆是热的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Kartoffel"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0205",
@@ -1030,12 +1032,12 @@
         "de": "Ich finde meinen Schlüssel nicht.",
         "zh": "我找不到我的钥匙。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["找到的对象用第四格；与表示寻找的suchen区分。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0206",
@@ -1052,14 +1054,16 @@
         "de": "Wir suchen eine Wohnung.",
         "zh": "我们在找住房。"
       },
-      "fullSentenceMatches": ["https://de.wiktionary.org/wiki/suchen"],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/suchen"],
       "translationMatches": [],
       "explanations": [
         "本条直接用第四格表示寻找的对象；本例eine Wohnung是第四格，不表示已经找到。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": ["https://de.wiktionary.org/wiki/suchen"],
+      "matchClassification": "contained-in-longer-source-sentence",
+      "sourceLocator": "Wiktionary suchen / Beispiele [2]；原句末有in Hamburg"
     },
     {
       "id": "wl-0183",
@@ -1076,14 +1080,14 @@
         "de": "Mein Vater ist noch jung.",
         "zh": "我父亲还很年轻。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0092",
@@ -1100,7 +1104,6 @@
         "de": "Ich esse Reis mit Gemüse.",
         "zh": "我吃米饭配蔬菜。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
@@ -1109,7 +1112,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0093",
@@ -1126,7 +1130,6 @@
         "de": "Das Fleisch ist noch heiß.",
         "zh": "这块肉还很烫。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [
         "https://de.wiktionary.org/wiki/Fisch",
         "https://de.wiktionary.org/wiki/Fleisch"
@@ -1138,7 +1141,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0094",
@@ -1155,14 +1159,14 @@
         "de": "Der Fisch schwimmt im Wasser.",
         "zh": "鱼在水里游。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Fisch"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0207",
@@ -1179,14 +1183,14 @@
         "de": "Ich bringe meinem Vater einen Tee.",
         "zh": "我给父亲送一杯茶。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例第三格meinem Vater表示接受者，第四格einen Tee表示送去的东西。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0208",
@@ -1203,12 +1207,12 @@
         "de": "Heute bleibe ich zu Hause.",
         "zh": "我今天待在家里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["表示停留或保持某状态；本例zu Hause表示在家。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0184",
@@ -1225,14 +1229,14 @@
         "de": "Das Foto ist schön.",
         "zh": "这张照片很好看。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0095",
@@ -1249,7 +1253,6 @@
         "de": "Ich esse Brot mit Käse.",
         "zh": "我吃奶酪面包。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/K%C3%A4se"],
       "translationMatches": [],
       "explanations": [
@@ -1258,7 +1261,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0097",
@@ -1275,14 +1279,14 @@
         "de": "Ich kaufe drei Brötchen.",
         "zh": "我买三个小面包。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0101",
@@ -1299,7 +1303,6 @@
         "de": "Mein Frühstück ist schon fertig.",
         "zh": "我的早餐已经准备好了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [
         "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck"
       ],
@@ -1308,7 +1311,8 @@
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0209",
@@ -1325,14 +1329,14 @@
         "de": "Der Tisch steht neben dem Bett.",
         "zh": "桌子放在床旁边。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "表示静态位置；本例neben dem Bett用第三格，不是放置动作。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0210",
@@ -1349,12 +1353,12 @@
         "de": "Meine Mutter sitzt im Garten.",
         "zh": "我母亲坐在花园里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["表示坐着的状态；im是in dem的缩写，本例为第三格地点。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0185",
@@ -1371,14 +1375,14 @@
         "de": "Die Tomaten sind billig.",
         "zh": "这些番茄很便宜。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0103",
@@ -1395,7 +1399,6 @@
         "de": "Ich kaufe heute Obst.",
         "zh": "我今天买水果。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
@@ -1404,7 +1407,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0104",
@@ -1421,7 +1425,6 @@
         "de": "Wir essen jeden Tag Gemüse.",
         "zh": "我们每天都吃蔬菜。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
@@ -1430,7 +1433,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0105",
@@ -1447,14 +1451,14 @@
         "de": "Der Saft ist kalt.",
         "zh": "果汁是凉的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0211",
@@ -1471,14 +1475,14 @@
         "de": "Mein Handy liegt auf dem Tisch.",
         "zh": "我的手机放在桌上。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "表示静态位置；本例auf dem Tisch用第三格，不要与放下动作混淆。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0212",
@@ -1495,14 +1499,14 @@
         "de": "Ich warte auf den Bus.",
         "zh": "我在等公交车。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "warten auf加第四格表示等候某人或某物；本例den Bus是第四格。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0186",
@@ -1519,14 +1523,14 @@
         "de": "Der Käse ist teuer.",
         "zh": "这块奶酪很贵。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0108",
@@ -1543,14 +1547,14 @@
         "de": "Ihr Sohn ist fünf Jahre alt.",
         "zh": "她的儿子五岁了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0109",
@@ -1567,14 +1571,14 @@
         "de": "Seine Tochter geht zur Schule.",
         "zh": "他的女儿上学了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0110",
@@ -1591,16 +1595,18 @@
         "de": "Das Baby schläft.",
         "zh": "婴儿睡着了。"
       },
-      "fullSentenceMatches": [
-        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
-      ],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "matchClassification": "same-short-sentence",
+      "sourceLocator": "Goethe PDF p.19"
     },
     {
       "id": "wl-0213",
@@ -1617,14 +1623,14 @@
         "de": "Meine Tochter hilft mir.",
         "zh": "我的女儿帮助我。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/helfen"],
       "translationMatches": [],
       "explanations": [
         "本条采用第三格表示帮助的对象；mir是ich的第三格。du hilfst、er hilft不规则。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0214",
@@ -1641,14 +1647,14 @@
         "de": "Ich bezahle die Rechnung.",
         "zh": "我支付账单。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "支付的账单或费用可直接用第四格；不把für当作所有用法的必需成分。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0187",
@@ -1665,14 +1671,14 @@
         "de": "Mein Handy ist kaputt.",
         "zh": "我的手机坏了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0111",
@@ -1689,12 +1695,12 @@
         "de": "Meine Großmutter kommt heute.",
         "zh": "我的祖母今天来。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["可指祖母或外祖母，德语原词本身不区分父系和母系。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0112",
@@ -1711,12 +1717,12 @@
         "de": "Mein Großvater liest gern.",
         "zh": "我的祖父喜欢阅读。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["可指祖父或外祖父，德语原词本身不区分父系和母系。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0113",
@@ -1733,14 +1739,14 @@
         "de": "Der Junge spielt im Garten.",
         "zh": "这个男孩在花园里玩。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Junge"],
       "translationMatches": [],
       "explanations": [
         "常用复数 Jungen；本条不把口语变体作为唯一测验答案。单数宾语可用 den Jungen。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0215",
@@ -1757,14 +1763,14 @@
         "de": "Das Ticket kostet zwölf Euro.",
         "zh": "这张票十二欧元。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例表示价格，物品作主语、金额补充价格；不教品尝这一其他义项。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0216",
@@ -1781,14 +1787,14 @@
         "de": "Wir bestellen zwei Salate.",
         "zh": "我们点两份沙拉。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "点的餐食或订购的东西用第四格；本例zwei Salate是复数第四格。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0188",
@@ -1805,14 +1811,14 @@
         "de": "Das Wasser ist kalt.",
         "zh": "水是冷的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0114",
@@ -1829,14 +1835,14 @@
         "de": "Das Mädchen liest ein Buch.",
         "zh": "这个女孩在读一本书。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "语法上为中性，使用 das Mädchen；语法性别不等于所指人物的自然性别。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0115",
@@ -1853,14 +1859,14 @@
         "de": "Unser Lehrer kommt aus Berlin.",
         "zh": "我们的男教师来自柏林。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0116",
@@ -1877,14 +1883,14 @@
         "de": "Meine Lehrerin spricht langsam.",
         "zh": "我的女教师说话很慢。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0217",
@@ -1901,14 +1907,14 @@
         "de": "Kannst du bitte das Fenster öffnen?",
         "zh": "你能打开窗户吗？"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "打开的对象用第四格；本例kannst是情态动词，öffnen用不定式放在句末。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0218",
@@ -1925,14 +1931,14 @@
         "de": "Wir schließen jetzt das Fenster.",
         "zh": "我们现在关窗。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例das Fenster是第四格对象；du的现在时形式为schließt。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0189",
@@ -1949,14 +1955,14 @@
         "de": "Das Essen ist jetzt fertig.",
         "zh": "饭现在做好了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0117",
@@ -1973,16 +1979,18 @@
         "de": "Die Wohnung hat drei Zimmer.",
         "zh": "这套住房有三个房间。"
       },
-      "fullSentenceMatches": [
-        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
-      ],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "matchClassification": "same-short-sentence",
+      "sourceLocator": "Goethe PDF p.26"
     },
     {
       "id": "wl-0118",
@@ -1999,14 +2007,14 @@
         "de": "Das Bad ist klein.",
         "zh": "浴室很小。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Bad"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0120",
@@ -2023,14 +2031,14 @@
         "de": "Die Kinder spielen im Garten.",
         "zh": "孩子们在花园里玩。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0219",
@@ -2047,14 +2055,14 @@
         "de": "Der Kurs beginnt am Montag.",
         "zh": "课程星期一开始。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例课程作主语；am Montag是an dem Montag的缩写，表示星期一。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0220",
@@ -2071,14 +2079,14 @@
         "de": "Ich höre jetzt mit der Arbeit auf.",
         "zh": "我现在结束工作。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "可分动词：主句中auf置于句末；mit加第三格说明停止的活动。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0190",
@@ -2095,14 +2103,14 @@
         "de": "Die Straße ist lang.",
         "zh": "这条街很长。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0121",
@@ -2119,14 +2127,14 @@
         "de": "Unser Sofa steht am Fenster.",
         "zh": "我们的沙发放在窗边。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0124",
@@ -2143,7 +2151,6 @@
         "de": "Die Milch ist im Kühlschrank.",
         "zh": "牛奶在冰箱里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [
         "https://de.wiktionary.org/wiki/K%C3%BChlschrank"
       ],
@@ -2152,7 +2159,8 @@
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0125",
@@ -2169,14 +2177,14 @@
         "de": "Die Dusche ist im Bad.",
         "zh": "淋浴设备在浴室里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0221",
@@ -2193,14 +2201,14 @@
         "de": "Am Sonntag besuche ich meine Mutter.",
         "zh": "我星期日去看望母亲。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "拜访或参观的对象直接用第四格，不在对象前机械添加介词。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0222",
@@ -2217,14 +2225,14 @@
         "de": "Ich treffe heute meine Freundin.",
         "zh": "我今天和我的女性朋友见面。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例treffen加第四格；du triffst、er trifft不规则。Freundin的关系由语境决定。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0191",
@@ -2241,14 +2249,14 @@
         "de": "Der Weg ist kurz.",
         "zh": "这条路很短。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0126",
@@ -2265,16 +2273,18 @@
         "de": "Wo ist die Toilette?",
         "zh": "卫生间在哪里？"
       },
-      "fullSentenceMatches": [
-        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
-      ],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": [
+        "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+      ],
+      "matchClassification": "contained-in-longer-source-sentence",
+      "sourceLocator": "Goethe PDF p.24；原句含bitte"
     },
     {
       "id": "wl-0127",
@@ -2291,7 +2301,6 @@
         "de": "Mein Schlüssel liegt auf dem Tisch.",
         "zh": "我的钥匙在桌上。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [
         "https://de.wiktionary.org/wiki/Schl%C3%BCssel"
       ],
@@ -2300,7 +2309,8 @@
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0130",
@@ -2317,14 +2327,14 @@
         "de": "Meine Tasche ist im Zimmer.",
         "zh": "我的包在房间里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0223",
@@ -2341,14 +2351,14 @@
         "de": "Meine Familie lebt in Berlin.",
         "zh": "我的家人生活在柏林。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例表示长期生活在某地；in Berlin表示地点，不表示迁入动作。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0224",
@@ -2365,14 +2375,14 @@
         "de": "Wir reisen im Sommer nach Berlin.",
         "zh": "我们夏天去柏林旅行。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/reisen"],
       "translationMatches": [],
       "explanations": [
         "目的地为不带冠词的城市时可用nach；im Sommer表示在夏天。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0192",
@@ -2389,14 +2399,14 @@
         "de": "Der Zug ist schnell.",
         "zh": "这列火车很快。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0133",
@@ -2413,14 +2423,14 @@
         "de": "Ich möchte ein Glas Wasser.",
         "zh": "我想要一杯水。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0134",
@@ -2437,14 +2447,14 @@
         "de": "Die Flasche ist leer.",
         "zh": "瓶子是空的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Flasche"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0135",
@@ -2461,14 +2471,14 @@
         "de": "Das Hotel ist am Bahnhof.",
         "zh": "旅馆在火车站旁。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0225",
@@ -2485,12 +2495,12 @@
         "de": "Am Wochenende tanzen wir gern.",
         "zh": "我们周末喜欢跳舞。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["本例不带宾语；gern修饰跳舞这一活动，不是人称变位。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0226",
@@ -2507,12 +2517,12 @@
         "de": "Ich verstehe deine Frage nicht.",
         "zh": "我没听懂你的问题。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["理解的对象用第四格；ver-不可分，不把前缀放到句末。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0193",
@@ -2529,14 +2539,14 @@
         "de": "Der Bus ist langsam.",
         "zh": "这辆公交车很慢。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0136",
@@ -2553,14 +2563,14 @@
         "de": "Das Restaurant ist heute offen.",
         "zh": "餐馆今天营业。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Restaurant"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0137",
@@ -2577,14 +2587,14 @@
         "de": "Ich kaufe im Supermarkt ein.",
         "zh": "我在超市购物。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0139",
@@ -2601,14 +2611,14 @@
         "de": "Die Apotheke ist neben der Bank.",
         "zh": "药店在银行旁边。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Apotheke"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0227",
@@ -2625,12 +2635,12 @@
         "de": "Die Kinder lachen im Garten.",
         "zh": "孩子们在花园里笑。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/lachen"],
       "translationMatches": [],
       "explanations": ["本例不带宾语，描述笑的动作；不教嘲笑他人的其他搭配。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0228",
@@ -2647,14 +2657,14 @@
         "de": "Ich telefoniere mit meiner Mutter.",
         "zh": "我和母亲通电话。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本条用mit加第三格表示通话对象，地区性及其他搭配不纳入本例。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0194",
@@ -2671,14 +2681,14 @@
         "de": "Ich bin heute müde.",
         "zh": "我今天很累。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0141",
@@ -2695,14 +2705,14 @@
         "de": "Die Schule ist nicht weit.",
         "zh": "学校不远。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Schule"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0142",
@@ -2719,14 +2729,14 @@
         "de": "Wir fahren zum Flughafen.",
         "zh": "我们去机场。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Flughafen"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0143",
@@ -2743,14 +2753,14 @@
         "de": "Ich warte an der Haltestelle.",
         "zh": "我在车站等候。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0229",
@@ -2767,14 +2777,14 @@
         "de": "Ich dusche jeden Morgen.",
         "zh": "我每天早晨淋浴。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例采用不带宾语的日常用法；jeden Morgen表示每天早晨，不据此要求所有用法都无宾语。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0230",
@@ -2791,14 +2801,14 @@
         "de": "Bitte sag mir deinen Namen.",
         "zh": "请告诉我你的名字。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例为du的祈使句sag；mir是接受者第三格，deinen Namen是第四格，Name有-n词形。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0195",
@@ -2815,14 +2825,14 @@
         "de": "Mein Bruder ist krank.",
         "zh": "我的兄弟生病了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0144",
@@ -2839,14 +2849,14 @@
         "de": "Mein Fahrrad ist rot.",
         "zh": "我的自行车是红色的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Fahrrad"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0145",
@@ -2863,12 +2873,12 @@
         "de": "Wir nehmen ein Taxi.",
         "zh": "我们乘出租车。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["本条采用 das Taxi，复数 Taxis；词典同时收录其他变体。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0146",
@@ -2885,14 +2895,14 @@
         "de": "Ich brauche eine Fahrkarte.",
         "zh": "我需要一张车票。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0231",
@@ -2909,14 +2919,14 @@
         "de": "Ich stehe um sieben Uhr auf.",
         "zh": "我七点起床。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "可分动词：本例主句中auf在句末；不定式为aufstehen，du形式为stehst auf。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0232",
@@ -2933,14 +2943,14 @@
         "de": "Wir kaufen heute im Supermarkt ein.",
         "zh": "我们今天在超市购物。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "可分动词：主句中ein在句末；本例描述购物，不另造第四格对象。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0196",
@@ -2957,14 +2967,14 @@
         "de": "Dieser Stuhl ist frei.",
         "zh": "这把椅子空着。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0151",
@@ -2981,14 +2991,14 @@
         "de": "Die Stadt hat einen Bahnhof.",
         "zh": "这座城市有一个火车站。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Stadt"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0153",
@@ -3005,14 +3015,14 @@
         "de": "Die Bank ist heute geschlossen.",
         "zh": "银行今天不营业。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Bank"],
       "translationMatches": [],
       "explanations": [
         "这里只教银行，复数 Banken；表示长椅时复数 Bänke，不是本条义项。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0155",
@@ -3029,14 +3039,14 @@
         "de": "Der Kurs dauert eine Stunde.",
         "zh": "这节课持续一个小时。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0233",
@@ -3053,14 +3063,14 @@
         "de": "Ich rufe meinen Bruder an.",
         "zh": "我给兄弟打电话。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "可分动词：an在句末；被呼叫的人用第四格，不写成an加第三格的对象。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0234",
@@ -3077,14 +3087,14 @@
         "de": "Meine Freundin kommt morgen mit.",
         "zh": "我的女性朋友明天一起来。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "可分动词：mit在主句句末；Freundin的朋友或恋爱关系由语境判断。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0197",
@@ -3101,14 +3111,14 @@
         "de": "Deine Antwort ist richtig.",
         "zh": "你的答案是对的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0156",
@@ -3125,14 +3135,14 @@
         "de": "Ich komme in zehn Minuten.",
         "zh": "我十分钟后到。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0160",
@@ -3149,14 +3159,14 @@
         "de": "Am Abend lese ich ein Buch.",
         "zh": "我晚上读一本书。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Abend"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0161",
@@ -3173,14 +3183,14 @@
         "de": "In der Nacht ist es ruhig.",
         "zh": "夜里很安静。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0235",
@@ -3197,14 +3207,14 @@
         "de": "Ich hole meinen Vater am Bahnhof ab.",
         "zh": "我到火车站接父亲。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "可分动词：ab在句末；接的人或取的物品用第四格，am Bahnhof表示地点。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0236",
@@ -3221,14 +3231,14 @@
         "de": "Ich weiß deine Nummer nicht.",
         "zh": "我不知道你的号码。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/wissen"],
       "translationMatches": [],
       "explanations": [
         "ich weiß、du weißt、er weiß不规则；表示知道信息，不等于认识某个人的kennen。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0198",
@@ -3245,14 +3255,14 @@
         "de": "Diese Nummer ist falsch.",
         "zh": "这个号码不对。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0162",
@@ -3269,14 +3279,14 @@
         "de": "Ich habe morgen einen Termin.",
         "zh": "我明天有个预约。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0165",
@@ -3293,7 +3303,6 @@
         "de": "Meine Arbeit beginnt um acht.",
         "zh": "我八点开始工作。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
@@ -3302,7 +3311,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0167",
@@ -3319,14 +3329,14 @@
         "de": "Mein Computer ist neu.",
         "zh": "我的电脑是新的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Computer"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0237",
@@ -3343,12 +3353,12 @@
         "de": "Ich bekomme morgen ein Buch.",
         "zh": "我明天会收到一本书。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": ["收到的东西用第四格；be-不可分，本例不把前缀移到句末。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0238",
@@ -3365,14 +3375,14 @@
         "de": "Ich will heute zu Hause bleiben.",
         "zh": "我今天想待在家里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例为情态动词，will变位、bleiben不定式在句末；此处不在不定式前加zu。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0199",
@@ -3389,14 +3399,14 @@
         "de": "Die Aufgabe ist leicht.",
         "zh": "这道练习题很容易。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0168",
@@ -3413,14 +3423,14 @@
         "de": "Mein Handy liegt hier.",
         "zh": "我的手机在这里。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Handy"],
       "translationMatches": [],
       "explanations": [
         "把冠词与名词原形一起记忆；复数仅展示本条选定义项的常见形式。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0174",
@@ -3437,7 +3447,6 @@
         "de": "Ich habe heute kein Geld dabei.",
         "zh": "我今天没带钱。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Geld"],
       "translationMatches": [],
       "explanations": [
@@ -3446,7 +3455,8 @@
         "本条限定常见日常义，不测试物质、总称或抽象义的特殊复数；词典形式保留在来源记录中。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0177",
@@ -3463,12 +3473,12 @@
         "de": "Das Foto ist von meinem Bruder.",
         "zh": "这张照片是我兄弟拍的。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": ["https://de.wiktionary.org/wiki/Foto"],
       "translationMatches": [],
       "explanations": ["本条采用 das Foto，复数 Fotos。"],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0239",
@@ -3485,14 +3495,14 @@
         "de": "Ich kann schon etwas Deutsch sprechen.",
         "zh": "我已经会说一点德语了。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例表示能力；kann随ich变位，sprechen用不定式放在句末。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0240",
@@ -3509,14 +3519,14 @@
         "de": "Ich muss morgen arbeiten.",
         "zh": "我明天必须工作。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例muss变位、arbeiten不定式在句末；nicht müssen表示不必，不是禁止。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     },
     {
       "id": "wl-0200",
@@ -3533,14 +3543,19 @@
         "de": "Die Tasche ist schwer.",
         "zh": "这个包很重。"
       },
-      "fullSentenceMatches": [],
       "chineseMeaningMatches": [],
       "translationMatches": [],
       "explanations": [
         "本例在 sein 后说明状态，形容词不加词尾；不据此省略名词前作定语时的词尾。"
       ],
       "explanationMatches": [],
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "normalizedContainmentMatches": []
     }
-  ]
+  ],
+  "summary": {
+    "sameShortSentence": 3,
+    "containedInLongerSentence": 2,
+    "allFlagged": 5
+  }
 }

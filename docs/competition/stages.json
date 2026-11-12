@@ -1730,7 +1730,11 @@
       "prompts": [
         "docs/competition/prompt-history/v21-text-provenance/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/v21-lexicon/text-provenance-audit.json",
+        "docs/v21-lexicon/text-provenance-report.md",
+        "docs/v21-lexicon/text-replacement-proposals.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

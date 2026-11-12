@@ -328,7 +328,7 @@
 - [实际工作摘要](prompt-history/v21-text-provenance/work-summary.md)
 - [原始 Prompt](prompt-history/v21-text-provenance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：8437353。
 
 ## 本地归档事件
 
@@ -823,3 +823,4 @@
 - 2026-11-11T21:50:14.463Z · visible_messages_captured · v21-lexicon-balance
 - 2026-11-11T21:53:13.099Z · git_commit · v21-lexicon-balance · 97e2fc9388bad9dee3ade402c61694c66c528f4a
 - 2026-11-12T07:08:37.503Z · stage_started · v21-text-provenance
+- 2026-11-12T07:15:11.385Z · git_commit · v21-text-provenance · 8437353982e2674d70f0b86106672138ce90c9b1
