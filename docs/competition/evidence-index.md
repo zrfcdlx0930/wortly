@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.1发布候选；当前归档任务：v21-release-candidate。
+当前阶段：V2.1GitHub正式发布；当前归档任务：v21-github-release。
 
-索引覆盖的内容提交：d8a4dea5b1334a19d7b704e74ee23206bb97b79d。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：4760a37e5e96b5013f67eef187e3bb1d08729b61。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -59,6 +59,7 @@
 - **新增候选调整为60名词40动词20形容词**： [Prompt](prompt-history/v21-lexicon-balance/original-prompt.txt) · [工作摘要](prompt-history/v21-lexicon-balance/work-summary.md) · [可见消息](prompt-history/v21-lexicon-balance/visible-messages-2026-11-11T21-50-14-456Z.md) · 待手动导出
 - **新增120词文本来源对照及授权缺口**： [Prompt](prompt-history/v21-text-provenance/original-prompt.txt) · [工作摘要](prompt-history/v21-text-provenance/work-summary.md) · 可见消息待保存 · 待手动导出
 - **应用5条例句与120词批准并完整回归打包**： [Prompt](prompt-history/v21-release-candidate/original-prompt.txt) · [工作摘要](prompt-history/v21-release-candidate/work-summary.md) · 可见消息待保存 · 待手动导出
+- **安全整合master推送及复用验收ZIP**： [Prompt](prompt-history/v21-github-release/original-prompt.txt) · [工作摘要](prompt-history/v21-github-release/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

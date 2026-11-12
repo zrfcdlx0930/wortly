@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-11-12T16:18:47.518Z",
+  "branch": "codex/v2.1-lexicon",
+  "acceptedHead": "4760a37e5e96b5013f67eef187e3bb1d08729b61",
+  "localMaster": "a553c93226ec7a044236138763112df3dbc24a61",
+  "remoteMaster": "a553c93226ec7a044236138763112df3dbc24a61",
+  "materialWorktrees": [
+    {
+      "label": "原参赛材料工作区",
+      "dirtyFiles": 14,
+      "statusSha256": "560764afd93dca08e3b318cbbbeabdc520fa3661aaebeafb9b54d82a2e895b12",
+      "untouched": true
+    },
+    {
+      "label": "V2省赛材料工作区",
+      "dirtyFiles": 5,
+      "statusSha256": "c88152e5c00d77d64bc3d877065c518c3fce7103a6dd2e73097d092ecd43df08",
+      "untouched": true
+    }
+  ],
+  "backup": {
+    "files": 76,
+    "allHashesMatch": true,
+    "originalsMoved": false
+  },
+  "zip": {
+    "verifiedAtSource": "本次实际ZIP CRC/安全路径/解压及逐文件SHA256校验",
+    "zip": ".competition-local/releases/wortly-v2.1.0-1335566c91.zip",
+    "bytes": 1952606,
+    "sha256": "827b98567854760459cad1ca355286424a1657b4cccd61d82999b8ab64b6f72a",
+    "files": 27,
+    "crcPassed": true,
+    "extractionHashesMatch": true,
+    "noSourceOrPersonalBackupDirectories": true,
+    "version": "2.1.0",
+    "published": 200,
+    "buildId": "wortly-v2.1.0-1335566c91",
+    "sourceCommit": "d8a4dea5b1334a19d7b704e74ee23206bb97b79d",
+    "directory": ".competition-local/releases/wortly-v2.1.0-1335566c91",
+    "verifiedDirectory": ".competition-local/releases/wortly-v2.1.0-1335566c91-verified",
+    "deployed": false,
+    "acceptedFileUnchanged": true,
+    "applicationSourceDiff": []
+  },
+  "newSubmissionChanges": [],
+  "pushed": false,
+  "deployed": false
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.1发布候选",
-  "currentStage": "v21-release-candidate",
+  "currentPhase": "V2.1GitHub正式发布",
+  "currentStage": "v21-github-release",
   "stages": [
     {
       "id": "foundation",
@@ -1775,6 +1775,24 @@
         "docs/v21-release/package-verification.json",
         "docs/v21-release/preview-smoke.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v21-github-release",
+      "phase": "V2.1GitHub正式发布",
+      "title": "安全整合master推送及复用验收ZIP",
+      "module": "release",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/v21-github-release/",
+        "docs/competition/",
+        "README.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v21-github-release/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

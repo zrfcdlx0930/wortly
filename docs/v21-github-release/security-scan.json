@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-12T16:20:40.660Z",
+  "scope": "本轮HEAD与origin/master可达全部历史文本（即拟推送历史）；不读取内部refs/codex、账号存储或其他项目会话",
+  "refs": ["HEAD", "refs/remotes/origin/master"],
+  "textBlobsScanned": 2787,
+  "candidateLocations": [],
+  "trackedEnvironmentFiles": [],
+  "distinctNonNoreplyAuthorEmails": 1,
+  "secretValuesStored": false,
+  "limits": "正则辅助扫描；二进制未做全量OCR。原Git身份和历史路径不重写，既有公开前审查的隐私接受记录保留。"
+}

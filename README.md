@@ -1,16 +1,18 @@
-# Wortly
+# Wortly V2.1
 
 面向中文母语德语A1初学者的词汇与基础语法学习PWA。背词是主线，双语例句、冠词、词形和简短语法在词卡内按需展开。
 
-[在线体验](https://wortly.pages.dev/) · [源码仓库](https://github.com/zrfcdlx0930/wortly) · [作品介绍](submission/Wortly-作品介绍.pdf) · [技术文档](submission/Wortly-技术文档.pdf) · [AI协作证据](submission/evidence/ai-collaboration-index.md)
+[在线体验](https://wortly.pages.dev/) · [源码仓库](https://github.com/zrfcdlx0930/wortly) · [既有作品介绍](submission/Wortly-作品介绍.pdf) · [既有技术文档](submission/Wortly-技术文档.pdf) · [AI协作证据](submission/evidence/ai-collaboration-index.md)
 
 当前版本保留原版卡片布局，采用普鲁士蓝，提供浅色、深色与跟随系统三种外观。作品介绍与技术文档已整理为连续排版的评委阅读版。
 
 ![当前原版布局与普鲁士蓝首页](docs/public-release/screenshots/1366-light-home.png)
 
+仓库当前版本为V2.1；GitHub推送与Cloudflare Pages Direct Upload分别执行，网站更新由负责人手动完成。已提交的PDF、视频及材料副本保留原状。
+
 ## 能做什么
 
-- **80词、8主题**：稳定ID、德中双语例句、按词性的词形与语法；正式学习只读取published词条。
+- **200词、8主题**：稳定ID、德中双语例句、按词性的词形与语法；正式学习只读取published词条。
 - **每日新词与测验**：默认10词，可选5/10/15/20，每组最多5词；错误按meaning/gender/plural/present/case等维度记录，有限短期重练。
 - **真正的FSRS**：一词一张长期卡，先回忆、再翻面、由用户选Again/Hard/Good；强化客观题不重复评分长期记忆。
 - **本地可靠性**：IndexedDB事务、唯一事件和revision防重复，刷新恢复会话；JSON备份预览后确认完整覆盖，失败回滚。
@@ -19,7 +21,7 @@
 
 ## 10分钟快速复现
 
-前提：Node.js24+和npm已安装，依赖网络可达。以正常网络和已有运行环境为条件，不保证所有冷网络或新机器同速。本轮命令结果以[发布验证报告](docs/public-release/verification.md)为准。
+前提：Node.js24+和npm已安装，依赖网络可达。以正常网络和已有运行环境为条件，不保证所有冷网络或新机器同速。本轮命令结果以[发布验证报告](docs/v21-release/verification.json)为准。
 
 进入仓库或解压源码目录：
 
@@ -69,7 +71,7 @@ npm run build
 npm run test:e2e
 ```
 
-浏览器回归针对真实生产预览，包含学习、FSRS、持久化、隔离、备份恢复、离线和SW更新。原生安装与跨设备另有条件，不能把本机Chromium当成Safari/Firefox/真实手机已通过。实际数字、失败与修正见[验证报告](docs/public-release/verification.md)及[原始测试索引](docs/competition/evidence-index.md)。
+浏览器回归针对真实生产预览，包含学习、FSRS、持久化、隔离、备份恢复、离线和SW更新。原生安装与跨设备另有条件，不能把本机Chromium当成Safari/Firefox/真实手机已通过。实际数字、失败与修正见[验证报告](docs/v21-release/verification.json)及[原始测试索引](docs/competition/evidence-index.md)。
 
 ## 数据、隐私与模式
 
@@ -79,7 +81,7 @@ npm run test:e2e
 - 设置可切浅色、深色、跟随系统，保留已保存偏好，无保存时默认浅色；主题LocalStorage独立于学习JSON备份。
 - 备份恢复先校验、预览、确认完整覆盖；不静默合并或丢弃异常记录。
 - 当前开发版导出格式2/存储4，包含词性训练记录；兼容旧格式1/存储3，旧备份恢复时词性为空。旧应用不能读取新版数据库或备份，请更新应用后恢复。
-- V2词性训练从首页「Der / Die / Das 词性训练」进入，正式42名词；比赛入口为`/#/gender/demo`。专项成绩与原学习进度、FSRS独立。[实现规则与验收](docs/v2-gender-training/manual-check.md)
+- V2词性训练从首页「Der / Die / Das 词性训练」进入，正式102名词；比赛入口为`/#/gender/demo`。专项成绩与原学习进度、FSRS独立。[实现规则与验收](docs/v2-gender-training/manual-check.md)
 
 ## AI Agent与人的分工
 
@@ -89,11 +91,11 @@ npm run test:e2e
 
 [Git演进](submission/evidence/git-evolution.md) · [核心协作索引](submission/evidence/ai-collaboration-index.md) · [比赛归档规范](AGENTS.md) · [视频脚本](submission/Wortly-演示视频脚本.md)
 
-负责人已声明录制三组真实AI协作视频，本轮不覆盖；仓库尚未核验其文件位置、时长或完整性。完整原始文字链是否补齐也需核对，不能将有限快照或摘要称完整导出。正式5-8分钟演示视频由本人后续录制。
+既有演示视频和AI协作材料原样保留，本轮不覆盖、不重新制作；完整原始文字链的状态见比赛证据索引，有限快照和摘要不冒充完整导出。V2.1更新源码与词库统计，已提交材料的内容不自动改写。
 
 ## 许可与限制
 
-80词按真实项目负责人声明和审批发布，不能宣称第三方德语专家或机构认证；80词也不代表完整A1课程。第三方软件、字体许可原文见[归属清单](public/licenses/index.html)；参考3D效果后的独立实现说明见[来源记录](docs/phase072-flip3d/decisions.md)。不把公开访问当复制许可，不隐藏开源依赖。本项目整体源码许可由负责人决定，未擅自套用第三方许可证。
+200词按真实项目负责人声明和审批发布，不能宣称第三方德语专家或机构认证；200词也不代表完整A1课程。第三方软件、字体许可原文见[归属清单](public/licenses/index.html)；参考3D效果后的独立实现说明见[来源记录](docs/phase072-flip3d/decisions.md)。不把公开访问当复制许可，不隐藏开源依赖。本项目整体源码许可由负责人决定，未擅自套用第三方许可证。
 
 无登录、聊天、AI出题、付费服务或云同步。离线语音依赖设备，本机存储仍需主动备份。当前材料与网址的发布状态见[发布准备与确认清单](docs/public-release/release-plan.md)。
 

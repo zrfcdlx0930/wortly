@@ -336,7 +336,15 @@
 - [实际工作摘要](prompt-history/v21-release-candidate/work-summary.md)
 - [原始 Prompt](prompt-history/v21-release-candidate/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：d8a4dea。
+- 已关联提交：d8a4dea、4760a37。
+
+## v21-github-release · 安全整合master推送及复用验收ZIP
+
+- 阶段：V2.1GitHub正式发布；模块：release。
+- [实际工作摘要](prompt-history/v21-github-release/work-summary.md)
+- [原始 Prompt](prompt-history/v21-github-release/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -834,3 +842,4 @@
 - 2026-11-12T07:15:11.385Z · git_commit · v21-text-provenance · 8437353982e2674d70f0b86106672138ce90c9b1
 - 2026-11-12T07:45:01.894Z · stage_started · v21-release-candidate
 - 2026-11-12T16:04:47.329Z · git_commit · v21-release-candidate · d8a4dea5b1334a19d7b704e74ee23206bb97b79d
+- 2026-11-12T16:18:09.969Z · stage_started · v21-github-release
