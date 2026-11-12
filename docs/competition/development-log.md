@@ -344,7 +344,7 @@
 - [实际工作摘要](prompt-history/v21-github-release/work-summary.md)
 - [原始 Prompt](prompt-history/v21-github-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：8e19744。
 
 ## 本地归档事件
 
@@ -843,3 +843,4 @@
 - 2026-11-12T07:45:01.894Z · stage_started · v21-release-candidate
 - 2026-11-12T16:04:47.329Z · git_commit · v21-release-candidate · d8a4dea5b1334a19d7b704e74ee23206bb97b79d
 - 2026-11-12T16:18:09.969Z · stage_started · v21-github-release
+- 2026-11-12T16:22:51.634Z · git_commit · v21-github-release · 8e19744f82792a4a0014ab65c859d8f9f00947ff

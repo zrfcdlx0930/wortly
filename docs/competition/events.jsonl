@@ -493,3 +493,4 @@
 {"recordedAt":"2026-11-12T07:45:01.894Z","type":"stage_started","stageId":"v21-release-candidate","startHead":"ddf8b4ed963274f1b5c5afdc7a044499d7fa0f2e"}
 {"recordedAt":"2026-11-12T16:04:47.329Z","type":"git_commit","hash":"d8a4dea5b1334a19d7b704e74ee23206bb97b79d","stageId":"v21-release-candidate"}
 {"recordedAt":"2026-11-12T16:18:09.969Z","type":"stage_started","stageId":"v21-github-release","startHead":"4760a37e5e96b5013f67eef187e3bb1d08729b61"}
+{"recordedAt":"2026-11-12T16:22:51.634Z","type":"git_commit","hash":"8e19744f82792a4a0014ab65c859d8f9f00947ff","stageId":"v21-github-release"}
