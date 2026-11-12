@@ -1,0 +1,17 @@
+{
+  "verifiedAtSource": "本次实际ZIP CRC/安全路径/解压及逐文件SHA256校验",
+  "zip": ".competition-local/releases/wortly-v2.1.0-1335566c91.zip",
+  "bytes": 1952606,
+  "sha256": "827b98567854760459cad1ca355286424a1657b4cccd61d82999b8ab64b6f72a",
+  "files": 27,
+  "crcPassed": true,
+  "extractionHashesMatch": true,
+  "noSourceOrPersonalBackupDirectories": true,
+  "version": "2.1.0",
+  "published": 200,
+  "buildId": "wortly-v2.1.0-1335566c91",
+  "sourceCommit": "d8a4dea5b1334a19d7b704e74ee23206bb97b79d",
+  "directory": ".competition-local/releases/wortly-v2.1.0-1335566c91",
+  "verifiedDirectory": ".competition-local/releases/wortly-v2.1.0-1335566c91-verified",
+  "deployed": false
+}

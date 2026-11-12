@@ -1771,7 +1771,9 @@
         "docs/competition/test-results/2026-11-12T15-57-38-622Z-v21-release-lint.json",
         "docs/competition/test-results/2026-11-12T15-57-47-414Z-v21-release-format.json",
         "docs/competition/test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.json",
-        "docs/v21-release/verification.json"
+        "docs/v21-release/verification.json",
+        "docs/v21-release/package-verification.json",
+        "docs/v21-release/preview-smoke.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

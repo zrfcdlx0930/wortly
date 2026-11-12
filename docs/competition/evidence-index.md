@@ -4,7 +4,7 @@
 
 当前阶段：V2.1发布候选；当前归档任务：v21-release-candidate。
 
-索引覆盖的内容提交：ddf8b4ed963274f1b5c5afdc7a044499d7fa0f2e。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：d8a4dea5b1334a19d7b704e74ee23206bb97b79d。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -481,6 +481,16 @@
 - [unit](test-results/2026-11-11T21-43-16-591Z-v21-balance-unit.json)：退出码 0，2026-11-11T21:43:16.591Z，27884ms；[原始输出](test-results/2026-11-11T21-43-16-591Z-v21-balance-unit.log)
 - [build](test-results/2026-11-11T21-43-44-481Z-v21-balance-build.json)：退出码 0，2026-11-11T21:43:44.481Z，18701ms；[原始输出](test-results/2026-11-11T21-43-44-481Z-v21-balance-build.log)
 - [e2e](test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.json)：退出码 0，2026-11-11T21:44:03.185Z，212995ms；[原始输出](test-results/2026-11-11T21-44-03-185Z-v21-balance-e2e.log)
+- [typecheck](test-results/2026-11-12T07-49-00-027Z-v21-release-typecheck.json)：退出码 0，2026-11-12T07:49:00.027Z，17138ms；[原始输出](test-results/2026-11-12T07-49-00-027Z-v21-release-typecheck.log)
+- [lint](test-results/2026-11-12T07-49-17-222Z-v21-release-lint.json)：退出码 0，2026-11-12T07:49:17.222Z，12563ms；[原始输出](test-results/2026-11-12T07-49-17-222Z-v21-release-lint.log)
+- [format](test-results/2026-11-12T07-49-29-788Z-v21-release-format.json)：退出码 0，2026-11-12T07:49:29.788Z，50532ms；[原始输出](test-results/2026-11-12T07-49-29-788Z-v21-release-format.log)
+- [unit](test-results/2026-11-12T07-50-20-323Z-v21-release-unit.json)：退出码 0，2026-11-12T07:50:20.323Z，36436ms；[原始输出](test-results/2026-11-12T07-50-20-323Z-v21-release-unit.log)
+- [build](test-results/2026-11-12T07-50-56-764Z-v21-release-build.json)：退出码 0，2026-11-12T07:50:56.764Z，54210ms；[原始输出](test-results/2026-11-12T07-50-56-764Z-v21-release-build.log)
+- [e2e](test-results/2026-11-12T07-51-50-988Z-v21-release-e2e.json)：退出码 1，2026-11-12T07:51:50.988Z，545904ms；[原始输出](test-results/2026-11-12T07-51-50-988Z-v21-release-e2e.log)
+- [typecheck](test-results/2026-11-12T15-57-27-319Z-v21-release-typecheck.json)：退出码 0，2026-11-12T15:57:27.319Z，11299ms；[原始输出](test-results/2026-11-12T15-57-27-319Z-v21-release-typecheck.log)
+- [lint](test-results/2026-11-12T15-57-38-622Z-v21-release-lint.json)：退出码 0，2026-11-12T15:57:38.622Z，8788ms；[原始输出](test-results/2026-11-12T15-57-38-622Z-v21-release-lint.log)
+- [format](test-results/2026-11-12T15-57-47-414Z-v21-release-format.json)：退出码 0，2026-11-12T15:57:47.414Z，41699ms；[原始输出](test-results/2026-11-12T15-57-47-414Z-v21-release-format.log)
+- [e2e-retest](test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.json)：退出码 0，2026-11-12T15:58:29.116Z，35198ms；[原始输出](test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.log)
 
 ## 快速入口
 
