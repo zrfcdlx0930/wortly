@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "V2.1GitHub正式发布",
-  "currentStage": "v21-github-release",
+  "currentPhase": "Wortly-V3.0",
+  "currentStage": "v3-01",
   "stages": [
     {
       "id": "foundation",
@@ -1793,6 +1793,38 @@
         "docs/competition/prompt-history/v21-github-release/original-prompt.txt"
       ],
       "reportRefs": [],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-01",
+      "phase": "Wortly-V3.0",
+      "title": "V3-01 继承 V2.1 开发基线",
+      "module": "国赛集成基线",
+      "coreIteration": false,
+      "allowedPaths": [
+        "PRODUCT.md",
+        "AGENTS.md",
+        "TASKS.md",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/stages.json",
+        "docs/competition/checkpoints/v3-01.json",
+        "docs/competition/prompt-history/v3-01/",
+        "docs/competition/test-results/2026-11-29T07-10-56-207Z-build.json",
+        "docs/competition/test-results/2026-11-29T07-10-56-207Z-build.log",
+        "docs/competition/test-results/2026-11-29T07-11-36-356Z-unit.json",
+        "docs/competition/test-results/2026-11-29T07-11-36-356Z-unit.log"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-01/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-29T07-10-56-207Z-build.json",
+        "docs/competition/test-results/2026-11-29T07-11-36-356Z-unit.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

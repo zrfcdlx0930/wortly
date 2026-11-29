@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：V2.1GitHub正式发布；当前归档任务：v21-github-release。
+当前阶段：Wortly-V3.0；当前归档任务：v3-01。
 
-索引覆盖的内容提交：8e19744f82792a4a0014ab65c859d8f9f00947ff。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：86db7944a9e59559e421851c859dcba5f510ed9a。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -60,6 +60,7 @@
 - **新增120词文本来源对照及授权缺口**： [Prompt](prompt-history/v21-text-provenance/original-prompt.txt) · [工作摘要](prompt-history/v21-text-provenance/work-summary.md) · 可见消息待保存 · 待手动导出
 - **应用5条例句与120词批准并完整回归打包**： [Prompt](prompt-history/v21-release-candidate/original-prompt.txt) · [工作摘要](prompt-history/v21-release-candidate/work-summary.md) · 可见消息待保存 · 待手动导出
 - **安全整合master推送及复用验收ZIP**： [Prompt](prompt-history/v21-github-release/original-prompt.txt) · [工作摘要](prompt-history/v21-github-release/work-summary.md) · 可见消息待保存 · 待手动导出
+- **V3-01 继承 V2.1 开发基线**： [Prompt](prompt-history/v3-01/original-prompt.txt) · [工作摘要](prompt-history/v3-01/work-summary.md) · [可见消息](prompt-history/v3-01/visible-messages-2026-11-29T07-03-57-536Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -492,6 +493,8 @@
 - [lint](test-results/2026-11-12T15-57-38-622Z-v21-release-lint.json)：退出码 0，2026-11-12T15:57:38.622Z，8788ms；[原始输出](test-results/2026-11-12T15-57-38-622Z-v21-release-lint.log)
 - [format](test-results/2026-11-12T15-57-47-414Z-v21-release-format.json)：退出码 0，2026-11-12T15:57:47.414Z，41699ms；[原始输出](test-results/2026-11-12T15-57-47-414Z-v21-release-format.log)
 - [e2e-retest](test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.json)：退出码 0，2026-11-12T15:58:29.116Z，35198ms；[原始输出](test-results/2026-11-12T15-58-29-116Z-v21-release-e2e-retest.log)
+- [build](test-results/2026-11-29T07-10-56-207Z-build.json)：退出码 0，2026-11-29T07:10:56.207Z，16897ms；[原始输出](test-results/2026-11-29T07-10-56-207Z-build.log)
+- [unit](test-results/2026-11-29T07-11-36-356Z-unit.json)：退出码 1，2026-11-29T07:11:36.356Z，29594ms；[原始输出](test-results/2026-11-29T07-11-36-356Z-unit.log)
 
 ## 快速入口
 

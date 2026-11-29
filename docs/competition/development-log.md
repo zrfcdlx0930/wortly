@@ -344,7 +344,15 @@
 - [实际工作摘要](prompt-history/v21-github-release/work-summary.md)
 - [原始 Prompt](prompt-history/v21-github-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：8e19744。
+- 已关联提交：8e19744、add8472。
+
+## v3-01 · V3-01 继承 V2.1 开发基线
+
+- 阶段：Wortly-V3.0；模块：国赛集成基线。
+- [实际工作摘要](prompt-history/v3-01/work-summary.md)
+- [原始 Prompt](prompt-history/v3-01/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：86db794。
 
 ## 本地归档事件
 
@@ -844,3 +852,8 @@
 - 2026-11-12T16:04:47.329Z · git_commit · v21-release-candidate · d8a4dea5b1334a19d7b704e74ee23206bb97b79d
 - 2026-11-12T16:18:09.969Z · stage_started · v21-github-release
 - 2026-11-12T16:22:51.634Z · git_commit · v21-github-release · 8e19744f82792a4a0014ab65c859d8f9f00947ff
+- 2026-11-29T07:01:59.677Z · stage_started · v3-01
+- 2026-11-29T07:03:57.540Z · visible_messages_captured · v3-01
+- 2026-11-29T07:10:26.035Z · git_commit · v3-01 · 86db7944a9e59559e421851c859dcba5f510ed9a
+- 2026-11-29T07:11:13.111Z · test_recorded · v3-01
+- 2026-11-29T07:12:05.957Z · test_recorded · v3-01

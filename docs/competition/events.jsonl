@@ -494,3 +494,8 @@
 {"recordedAt":"2026-11-12T16:04:47.329Z","type":"git_commit","hash":"d8a4dea5b1334a19d7b704e74ee23206bb97b79d","stageId":"v21-release-candidate"}
 {"recordedAt":"2026-11-12T16:18:09.969Z","type":"stage_started","stageId":"v21-github-release","startHead":"4760a37e5e96b5013f67eef187e3bb1d08729b61"}
 {"recordedAt":"2026-11-12T16:22:51.634Z","type":"git_commit","hash":"8e19744f82792a4a0014ab65c859d8f9f00947ff","stageId":"v21-github-release"}
+{"recordedAt":"2026-11-29T07:01:59.677Z","type":"stage_started","stageId":"v3-01","startHead":"add847228776c212b2e0e20b6153138958e0597c"}
+{"recordedAt":"2026-11-29T07:03:57.540Z","type":"visible_messages_captured","stageId":"v3-01"}
+{"recordedAt":"2026-11-29T07:10:26.035Z","type":"git_commit","hash":"86db7944a9e59559e421851c859dcba5f510ed9a","stageId":"v3-01"}
+{"recordedAt":"2026-11-29T07:11:13.111Z","type":"test_recorded","stageId":"v3-01","profile":"build","exitCode":0}
+{"recordedAt":"2026-11-29T07:12:05.957Z","type":"test_recorded","stageId":"v3-01","profile":"unit","exitCode":1}
