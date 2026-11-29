@@ -360,7 +360,7 @@
 - [实际工作摘要](prompt-history/v3-02/work-summary.md)
 - [原始 Prompt](prompt-history/v3-02/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：0483981、2ae0fc5。
+- 已关联提交：0483981、2ae0fc5、76242e8。
 
 ## 本地归档事件
 
@@ -876,3 +876,4 @@
 - 2026-11-29T11:42:40.660Z · test_recorded · v3-02
 - 2026-11-29T11:43:23.562Z · test_recorded · v3-02
 - 2026-11-29T11:43:59.728Z · git_commit · v3-02 · 2ae0fc57de81cafed597ed8cd597c3503876a81f
+- 2026-11-29T11:45:33.223Z · git_commit · v3-02 · 76242e89f645a57238cf4852ec42e9277b7b2091
