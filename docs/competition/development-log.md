@@ -368,7 +368,7 @@
 - [实际工作摘要](prompt-history/v3-02-level-selector/work-summary.md)
 - [原始 Prompt](prompt-history/v3-02-level-selector/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：4d19fb3。
+- 已关联提交：4d19fb3、8729b49。
 
 ## 本地归档事件
 
@@ -889,3 +889,4 @@
 - 2026-11-29T12:08:48.740Z · visible_messages_captured · v3-02-level-selector
 - 2026-11-29T12:11:18.066Z · test_recorded · v3-02-level-selector
 - 2026-11-29T12:13:39.588Z · git_commit · v3-02-level-selector · 4d19fb3c09ea933696bbefe471960738571f7cbe
+- 2026-11-29T12:16:58.710Z · git_commit · v3-02-level-selector · 8729b49e1a84cad73d7bf9a00cbed34585740ab6
