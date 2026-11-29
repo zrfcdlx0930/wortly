@@ -1,4 +1,6 @@
 import { z } from 'zod'
+import { studyLevelSchema } from '../lexicon/study-levels'
+import type { StudyLevel } from '../lexicon/study-levels'
 import { commandMeta, dimensions } from './shared'
 import {
   emptyReviewExtension,
@@ -247,6 +249,9 @@ export const learningCommandSchema = z.discriminatedUnion('type', [
     .strict(),
   z.object({ ...meta, type: z.literal('next') }).strict(),
   z.object({ ...meta, type: z.literal('set-goal'), goal: goalSchema }).strict(),
+  z
+    .object({ ...meta, type: z.literal('set-level'), level: studyLevelSchema })
+    .strict(),
   z.object({ ...meta, type: z.literal('reset-demo') }).strict(),
   ...reviewCommands,
 ])
@@ -258,6 +263,7 @@ export type LearningIntent =
   | { type: 'answer'; choiceKey: string }
   | { type: 'next' }
   | { type: 'set-goal'; goal: DailyGoal }
+  | { type: 'set-level'; level: StudyLevel }
   | { type: 'reset-demo' }
   | ReviewIntent
 export function localDay(date = new Date()): string {

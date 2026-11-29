@@ -245,7 +245,7 @@ test('真实设置页导出恢复词性会话，旧备份兼容，正式文件�
   const before = await raw(page, 'real')
   await page.goto('/#/settings')
   const backup = await download(page)
-  expect(backup.formatVersion).toBe(2)
+  expect(backup.formatVersion).toBe(3)
   expect(backup.payload.gender.events).toEqual(before.gender.events)
   await page.goto('/#/gender')
   await page.getByRole('button', { name: '下一题', exact: true }).click()
@@ -261,7 +261,8 @@ test('真实设置页导出恢复词性会话，旧备份兼容，正式文件�
   expect(actual.gender.events).toEqual(before.gender.events)
   expect(actual.gender.session).toEqual(before.gender.session)
   // 旧协议夹具省略整个gender字段；恢复预览应明确说明词性记录将为空。
-  const { gender: omitted, ...oldPayload } = backup.payload
+  const { gender: omitted, selectedLevel, ...oldPayload } = backup.payload
+  expect(selectedLevel).toBe('A1')
   expect(omitted.events).toHaveLength(1)
   const legacy = {
     ...backup,

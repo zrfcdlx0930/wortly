@@ -1,17 +1,21 @@
 import { ArrowLeft, ArrowRight } from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router-dom'
 import { PageHeading } from '../../components/ui'
+import { catalog, previewEntries } from '../../domain/lexicon/catalog'
 import {
-  catalog,
-  entriesForTheme,
-  previewEntries,
-} from '../../domain/lexicon/catalog'
+  defaultStudyLevel,
+  wordsAtLevel,
+} from '../../domain/lexicon/study-levels'
+import { useLearning } from '../learning/context'
+import { LearningStorageStatus } from '../learning/LearningStatus'
 import { themes } from '../../domain/themes'
 import { ContentPreviewNotice } from './PreviewPage'
 import { partOfSpeechLabel } from './labels'
 
 export function ThemePage() {
   const { themeId } = useParams()
+  const { snapshot, ready, error } = useLearning()
+  if (!ready || error) return <LearningStorageStatus />
   const theme = themes.find((item) => item.id === themeId)
   if (!catalog.ok || (themeId !== 'all' && !theme))
     return (
@@ -25,7 +29,10 @@ export function ThemePage() {
         </Link>
       </section>
     )
-  const words = theme ? entriesForTheme(theme.id) : previewEntries
+  const level = snapshot?.selectedLevel ?? defaultStudyLevel
+  const words = wordsAtLevel(previewEntries, level).filter(
+    (entry) => !theme || entry.themeId === theme.id,
+  )
   const candidates = words.filter(
     (entry) => entry.review.status !== 'published',
   ).length
@@ -40,9 +47,11 @@ export function ThemePage() {
       </Link>
       <PageHeading
         title={theme?.name ?? '全部词汇'}
-        description={`${theme?.description ?? '本阶段内容预览'} · ${candidates}个候选 / ${published}个已发布`}
+        description={`${level} · ${theme?.description ?? '词库'} · ${candidates}个候选 / ${published}个已发布`}
       />
-      <ContentPreviewNotice published={candidates === 0 && words.length > 0} />
+      {words.length > 0 && (
+        <ContentPreviewNotice published={candidates === 0} />
+      )}
       {words.length ? (
         <ul className="entry-list">
           {words.map((entry) => (
@@ -79,13 +88,9 @@ export function ThemePage() {
         </ul>
       ) : (
         <section className="empty-theme">
-          <h2>这个主题还没有候选词。</h2>
-          <p>
-            当前共准备{previewEntries.length}
-            个候选，其余主题暂时为空；不会以占位词条凑数。
-          </p>
-          <Link className="button button-secondary" to="/library/all">
-            浏览现有候选词
+          <h2>{level} · 暂无词条</h2>
+          <Link className="button button-secondary" to="/library">
+            返回主题词库
           </Link>
         </section>
       )}

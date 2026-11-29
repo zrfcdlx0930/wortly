@@ -10,7 +10,11 @@ import type {
 import type { LexiconEntry } from '../../domain/lexicon/schema'
 import { learningRepository } from '../../storage/learning-repository'
 import type { LearningRepository } from '../../storage/learning-repository'
-import { learningPool } from './catalog'
+import { learningLevelMemberships, learningPool } from './catalog'
+import {
+  defaultStudyLevel,
+  wordsAtLevel,
+} from '../../domain/lexicon/study-levels'
 import { LearningContext } from './context'
 import { defaultPreferences } from '../../domain/backup/model'
 import type { LearningSnapshot } from '../../domain/backup/model'
@@ -43,6 +47,12 @@ export function LearningProvider({
     preferences: defaultPreferences(),
   }))
   const data = snapshot.state
+  const selectedLevel = snapshot.selectedLevel ?? defaultStudyLevel
+  const memberships = useMemo(() => learningLevelMemberships(scope), [scope])
+  const newWordPool = useMemo(
+    () => wordsAtLevel(pool, selectedLevel, memberships),
+    [pool, selectedLevel, memberships],
+  )
   const [wallNow, setWallNow] = useState(() => clock())
   const [ready, setReady] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -159,7 +169,7 @@ export function LearningProvider({
             ? { wordId: data.reviewSession.wordIds[data.reviewSession.index] }
             : {}),
         } as LearningCommand
-        const result = await repository.execute(command, pool)
+        const result = await repository.execute(command, pool, memberships)
         await reload()
         if (mounted.current) {
           setWallNow(clock())
@@ -186,7 +196,7 @@ export function LearningProvider({
         if (mounted.current) setBusy(false)
       }
     },
-    [ready, error, data, scope, clock, repository, pool, reload],
+    [ready, error, data, scope, clock, repository, pool, memberships, reload],
   )
   const runStorage = useCallback(
     async <T,>(
@@ -225,6 +235,7 @@ export function LearningProvider({
       scope,
       data,
       pool,
+      newWordPool,
       day: localDay(now),
       now,
       clockWarning,
@@ -242,6 +253,7 @@ export function LearningProvider({
       scope,
       data,
       pool,
+      newWordPool,
       now,
       clockWarning,
       ready,

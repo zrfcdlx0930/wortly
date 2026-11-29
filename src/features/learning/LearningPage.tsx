@@ -10,14 +10,28 @@ import {
   LearningOptions,
   LearningSaveStatus,
   LearningStorageStatus,
+  StudyLevelSelector,
 } from './LearningStatus'
 import { LearningCompletion } from './LearningCompletion'
 import { AnswerRetry } from './AnswerRetry'
 import { reviewSummary, activeFlow } from '../../domain/review/queries'
+import { defaultStudyLevel } from '../../domain/lexicon/study-levels'
+import { previewStudyLevels } from './catalog'
 
 export default function LearningPage() {
-  const { data, scope, pool, day, now, ready, error, busy, send } =
-    useLearning()
+  const {
+    data,
+    scope,
+    pool,
+    newWordPool = pool,
+    snapshot,
+    day,
+    now,
+    ready,
+    error,
+    busy,
+    send,
+  } = useLearning()
   const stepHeading = useRef<HTMLHeadingElement>(null)
   // 仅同步当前纠正的视觉状态；原始答案与学习命令保持独立。
   const [correctedStep, setCorrectedStep] = useState<string | null>(null)
@@ -51,7 +65,8 @@ export default function LearningPage() {
         </Link>
       </section>
     )
-  const plan = dailyPlan(data, pool, day)
+  const plan = dailyPlan(data, newWordPool, day)
+  const level = snapshot?.selectedLevel ?? defaultStudyLevel
   const remaining = plan.wordIds.filter(
     (id) => !data.progress[id]?.firstCompletedAt,
   )
@@ -63,6 +78,12 @@ export default function LearningPage() {
     : undefined
   const active = session && session.phase !== 'complete'
   const title = demo ? '隔离学习演示' : '今天，认识几个新词。'
+  const emptyReason =
+    stats.newWords >= data.goal
+      ? '今日目标已完成。'
+      : newWordPool.length
+        ? '当前等级的新词已学完。'
+        : `${level} 暂无${demo ? '测试样本' : '已发布词条'}。`
   if (!pool.length)
     return (
       <section className="learning-empty">
@@ -102,11 +123,15 @@ export default function LearningPage() {
       <PageHeading
         title={title}
         description={`今日首次学习 ${stats.newWords} / ${data.goal} 词 · 每组最多5个新词`}
-      />
+      >
+        <StudyLevelSelector />
+      </PageHeading>
       {demo && (
         <p className="demo-notice">
           <span className="demo-label">隔离演示</span>
-          使用未审核候选的夹具副本，只写入独立演示库，不计入正式记录。
+          {previewStudyLevels
+            ? 'A2–B2 使用待审核测试样本，只写入独立演示库。'
+            : '使用未审核候选的夹具副本，只写入独立演示库，不计入正式记录。'}
         </p>
       )}
       {session && (
@@ -123,7 +148,7 @@ export default function LearningPage() {
       )}
       <div className="learning-layout">
         <div className="learning-workspace">
-          {!session && (
+          {!session && remaining.length > 0 && (
             <section className="learning-start-panel">
               <h2>先回想，再核对。</h2>
               <p>
@@ -136,6 +161,11 @@ export default function LearningPage() {
                 <li>核对反馈，再进入下一词</li>
               </ol>
               <p>名词会检测词义和冠词。答错后可立即重选，再继续下一词。</p>
+            </section>
+          )}
+          {!active && !remaining.length && (
+            <section className="learning-start-panel">
+              <h2>{emptyReason}</h2>
             </section>
           )}
           {active && word && session.phase === 'introduce' && (
@@ -235,17 +265,17 @@ export default function LearningPage() {
               先复习到期词（{due}）
             </Link>
           )}
-          <h2>
-            {active
-              ? session.phase === 'introduce'
-                ? '先在心里回想中文。'
-                : session.phase === 'question'
-                  ? '按当前问题选择。'
-                  : '核对后，再迈一步。'
-              : remaining.length
-                ? '准备好这一小组。'
-                : '当前可用新词已完成。'}
-          </h2>
+          {(active || remaining.length > 0) && (
+            <h2>
+              {active
+                ? session.phase === 'introduce'
+                  ? '先在心里回想中文。'
+                  : session.phase === 'question'
+                    ? '按当前问题选择。'
+                    : '核对后，再迈一步。'
+                : '准备好这一小组。'}
+            </h2>
+          )}
           {active && session.phase === 'introduce' && (
             <>
               <p id="word-step-help">
@@ -299,13 +329,6 @@ export default function LearningPage() {
             >
               {session ? '学习下一组' : '开始本组学习'}
             </Button>
-          )}
-          {!active && !remaining.length && (
-            <p>
-              {stats.newWords >= data.goal
-                ? '今日目标已完成。'
-                : '可用词条不足每日目标，不会用未发布内容补数。'}
-            </p>
           )}
           <LearningSaveStatus />
           <p className="learning-retention-note">首次学习完成 ≠ 长期记忆成功</p>

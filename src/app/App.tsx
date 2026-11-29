@@ -14,6 +14,7 @@ import { ThemePage } from '../features/lexicon/ThemePage'
 import { LearningProvider } from '../features/learning/LearningProvider'
 import { PageHeading } from '../components/ui'
 import { useLearning } from '../features/learning/context'
+import { defaultStudyLevel } from '../domain/lexicon/study-levels'
 
 const LearningPage = lazy(() => import('../features/learning/LearningPage'))
 const ReviewPage = lazy(() => import('../features/review/ReviewPage'))
@@ -43,7 +44,7 @@ export function App() {
 
 function AppShell() {
   const location = useLocation()
-  const { ready } = useLearning()
+  const { ready, snapshot } = useLearning()
   const mainRef = useRef<HTMLElement>(null)
   const isDemo =
     location.pathname === '/demo' || location.pathname.startsWith('/words/')
@@ -108,7 +109,11 @@ function AppShell() {
           </span>
         </Link>
         <div className="header-right">
-          <span className="level-tag">德语 A1</span>
+          <span className="level-tag">
+            {ready
+              ? `德语 ${snapshot?.selectedLevel ?? defaultStudyLevel}`
+              : '德语'}
+          </span>
           <Link className="icon-button" to="/settings" aria-label="设置">
             <GearSix size={23} aria-hidden="true" />
           </Link>

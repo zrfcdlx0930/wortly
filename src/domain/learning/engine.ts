@@ -1,4 +1,6 @@
 import type { LexiconEntry } from '../lexicon/schema'
+import { defaultStudyLevel, wordsAtLevel } from '../lexicon/study-levels'
+import type { StudyLevel, WordLevelMembership } from '../lexicon/study-levels'
 import { eligiblePool } from './catalog-policy'
 export { eligiblePool } from './catalog-policy'
 import { applyReviewCommand, assertReviewCatalog } from '../review/engine'
@@ -163,6 +165,8 @@ export function applyLearningCommand(
   previous: LearningState,
   command: LearningCommand,
   inputPool: readonly LexiconEntry[],
+  level: StudyLevel = defaultStudyLevel,
+  memberships: readonly WordLevelMembership[] = [],
 ): LearningState {
   if (command.scope !== previous.scope)
     throw new Error('学习命名空间不匹配，拒绝跨模式写入。')
@@ -183,6 +187,20 @@ export function applyLearningCommand(
     Date.parse(command.at) < Date.parse(previous.clockCheckpoint)
   )
     throw Error('系统时间早于已保存记录，请校准时间后继续；原数据未改动。')
+  if (command.type === 'set-level') {
+    if (command.level === level) return previous
+    // 只重排今天未开始的名额，既有会话、记录和卡片维持原样。
+    const plan = dailyPlan(
+      previous,
+      wordsAtLevel(pool, command.level, memberships),
+      command.day,
+    )
+    return {
+      ...previous,
+      revision: previous.revision + 1,
+      plans: { ...previous.plans, [command.day]: plan },
+    }
+  }
   const state = structuredClone(ensureMemoryCards(previous, pool))
   if (command.type === 'reset-demo') {
     if (state.scope !== 'demo')
@@ -216,7 +234,11 @@ export function applyLearningCommand(
   }
   if (command.type === 'set-goal') {
     state.goal = command.goal
-    state.plans[command.day] = dailyPlan(state, pool, command.day)
+    state.plans[command.day] = dailyPlan(
+      state,
+      wordsAtLevel(pool, level, memberships),
+      command.day,
+    )
   } else if (command.type === 'start') {
     if (
       (state.reviewSession &&
@@ -228,7 +250,11 @@ export function applyLearningCommand(
     )
       throw Error('请先继续未完成的复习或强化会话。')
     if (state.session && state.session.phase !== 'complete') return previous
-    const plan = dailyPlan(state, pool, command.day)
+    const plan = dailyPlan(
+      state,
+      wordsAtLevel(pool, level, memberships),
+      command.day,
+    )
     const ids = plan.wordIds
       .filter((id) => !state.progress[id]?.firstCompletedAt)
       .slice(0, 5)

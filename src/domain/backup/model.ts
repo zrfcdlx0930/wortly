@@ -13,6 +13,8 @@ import {
 } from '../learning/model'
 import type { LearningScope, LearningState } from '../learning/model'
 import type { LexiconEntry } from '../lexicon/schema'
+import { defaultStudyLevel, studyLevelSchema } from '../lexicon/study-levels'
+import type { StudyLevel } from '../lexicon/study-levels'
 import {
   instantSchema,
   fsrsLogSchema,
@@ -73,6 +75,7 @@ export interface LearningSnapshot {
   events: StoredEvent[]
   preferences: Preferences
   gender?: GenderState
+  selectedLevel?: StudyLevel
 }
 const backupBase = z
   .object({
@@ -100,19 +103,34 @@ const backupBase = z
       .strict(),
   })
   .strict()
-const currentBackupSchema = backupBase.extend({
+const versionTwoBackupSchema = backupBase.extend({
   formatVersion: z.literal(2),
   storageVersion: z.literal(4),
   payload: backupBase.shape.payload.extend({ gender: genderStateSchema }),
 })
-// 旧文件只在入口转换一次；保留原ID、时间和学习数据，词性记录安全初始化为空。
+const currentBackupSchema = versionTwoBackupSchema.extend({
+  formatVersion: z.literal(3),
+  payload: versionTwoBackupSchema.shape.payload.extend({
+    selectedLevel: studyLevelSchema,
+  }),
+})
+// 旧文件在入口补齐新增字段，保留已有学习、词性和 FSRS 记录。
 export const backupSchema = z.union([
   currentBackupSchema,
+  versionTwoBackupSchema.transform((legacy) => ({
+    ...legacy,
+    formatVersion: 3 as const,
+    payload: { ...legacy.payload, selectedLevel: defaultStudyLevel },
+  })),
   backupBase.transform((legacy) => ({
     ...legacy,
-    formatVersion: 2 as const,
+    formatVersion: 3 as const,
     storageVersion: 4 as const,
-    payload: { ...legacy.payload, gender: emptyGenderState(legacy.scope) },
+    payload: {
+      ...legacy.payload,
+      gender: emptyGenderState(legacy.scope),
+      selectedLevel: defaultStudyLevel,
+    },
   })),
 ])
 export type LearningBackup = z.infer<typeof backupSchema>
@@ -199,10 +217,21 @@ export function validateBackup(
       b.catalog.map((word) => [word.id, word.contentVersion]),
     ),
     ids = references(b.payload)
-  if ((input as { formatVersion?: number }).formatVersion === 1)
+  const inputVersion = (input as { formatVersion: number }).formatVersion
+  if (inputVersion === 1)
     warnings.push('旧版备份已兼容转换，词性训练记录恢复为空。')
+  if (inputVersion < 3) warnings.push('旧版备份的学习等级默认为 A1。')
   const gender = b.payload.gender
   if (gender.scope !== scope) problems.push('词性训练模式不匹配')
+  if (
+    scope === 'demo' &&
+    b.payload.selectedLevel !== defaultStudyLevel &&
+    !catalog.some(
+      (word) =>
+        word.id.startsWith('fixture-') && word.cefr === b.payload.selectedLevel,
+    )
+  )
+    problems.push('当前演示未启用该等级的测试样本')
   const nouns = genderPool(catalog, scope)
   for (const event of gender.events) {
     const word = catalog.find((word) => word.id === event.wordId)
@@ -495,7 +524,7 @@ export function createBackup(
   }))
   const backup = {
     application: 'Wortly',
-    formatVersion: 2,
+    formatVersion: 3,
     storageVersion: 4,
     fsrsVersion: '5.4.2',
     id,
@@ -505,6 +534,7 @@ export function createBackup(
     payload: structuredClone({
       ...snapshot,
       gender: snapshot.gender ?? emptyGenderState(snapshot.state.scope),
+      selectedLevel: snapshot.selectedLevel ?? defaultStudyLevel,
     }),
   }
   const validated = validateBackup(

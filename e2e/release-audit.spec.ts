@@ -433,7 +433,7 @@ test('线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启�
     await page.goto(origin + '/#/settings')
     newBackup = await download(page)
     newSample = await snapshot(page)
-    expect(newBackup).toMatchObject({ formatVersion: 2, storageVersion: 4 })
+    expect(newBackup).toMatchObject({ formatVersion: 3, storageVersion: 4 })
     expect(newBackup.payload.gender.events).toHaveLength(2)
     await context.setOffline(false)
     // 故意模拟错误的网站回退，必须拒绝旧程序读取而保留v4数据。

@@ -3,15 +3,24 @@ import { Link } from 'react-router-dom'
 import { PageHeading } from '../components/ui'
 import { ThemeIcon } from '../components/ThemeIcon'
 import { themes } from '../domain/themes'
+import { catalog, previewEntries } from '../domain/lexicon/catalog'
+import { defaultStudyLevel, wordsAtLevel } from '../domain/lexicon/study-levels'
+import { useLearning } from '../features/learning/context'
 import {
-  catalog,
-  countsForTheme,
-  previewEntries,
-  publishedLexicon,
-} from '../domain/lexicon/catalog'
+  LearningSaveStatus,
+  LearningStorageStatus,
+  StudyLevelSelector,
+} from '../features/learning/LearningStatus'
 import { ContentPreviewNotice } from '../features/lexicon/PreviewPage'
 
 export function LibraryPage() {
+  const { snapshot, ready, error, message } = useLearning()
+  if (!ready || error) return <LearningStorageStatus />
+  const level = snapshot?.selectedLevel ?? defaultStudyLevel
+  const words = wordsAtLevel(previewEntries, level)
+  const published = words.filter(
+    (entry) => entry.review.status === 'published',
+  ).length
   if (!catalog.ok)
     return (
       <section className="empty-page">
@@ -28,22 +37,26 @@ export function LibraryPage() {
     <div className="library-page">
       <PageHeading
         title="把德语，放进生活。"
-        description={`8 个日常主题 · ${previewEntries.filter((entry) => entry.review.status !== 'published').length} 个候选 / ${publishedLexicon.length} 个已发布`}
+        description={`8 个日常主题 · ${words.length - published} 个候选 / ${published} 个已发布`}
       >
+        <StudyLevelSelector />
         <Link className="button button-primary" to="/library/all">
           查看全部词汇
           <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </PageHeading>
-      <ContentPreviewNotice
-        published={
-          publishedLexicon.length === previewEntries.length &&
-          previewEntries.length > 0
-        }
-      />
+      {message && <LearningSaveStatus />}
+      {words.length > 0 && (
+        <ContentPreviewNotice published={published === words.length} />
+      )}
+      {words.length === 0 && <p role="status">{level} 暂无已发布词条。</p>}
       <div className="library-grid">
         {themes.map((theme, i) => {
-          const counts = countsForTheme(theme.id)
+          const themeWords = words.filter((entry) => entry.themeId === theme.id)
+          const published = themeWords.filter(
+            (entry) => entry.review.status === 'published',
+          ).length
+          const candidates = themeWords.length - published
           return (
             <article className="theme-card" key={theme.id}>
               <Link className="theme-content-link" to={`/library/${theme.id}`}>
@@ -52,9 +65,9 @@ export function LibraryPage() {
                     <ThemeIcon name={theme.icon} />
                   </span>
                   <span className="muted text-sm">
-                    {counts.published === 10
+                    {published > 0
                       ? '可以开始学习'
-                      : counts.candidates
+                      : candidates
                         ? '待正式确认'
                         : '暂无词条'}
                   </span>
@@ -66,10 +79,10 @@ export function LibraryPage() {
                 <p className="theme-description">{theme.description}</p>
                 <div className="theme-counts">
                   <span>
-                    <strong>{counts.candidates}</strong> 个候选
+                    <strong>{candidates}</strong> 个候选
                   </span>
                   <span className="published-count">
-                    <strong>{counts.published}</strong> 个已发布
+                    <strong>{published}</strong> 个已发布
                   </span>
                 </div>
                 <span className="theme-browse">
@@ -85,7 +98,9 @@ export function LibraryPage() {
         <BookOpen size={26} aria-hidden="true" />
         <div>
           <h2>把词汇放进日常</h2>
-          <p>浏览全部 {previewEntries.length} 个词条，不改变学习记录。</p>
+          <p>
+            浏览 {level} 的全部 {words.length} 个词条，不改变学习记录。
+          </p>
         </div>
       </section>
     </div>

@@ -81,6 +81,7 @@ export function recommendedFlow(
   state: LearningState,
   pool: readonly LexiconEntry[],
   now: Date,
+  newWordPool: readonly LexiconEntry[] = pool,
 ) {
   const unfinished = activeFlow(state)
   if (unfinished) return unfinished
@@ -90,7 +91,7 @@ export function recommendedFlow(
   ).length
   if (
     completedToday < state.goal &&
-    eligiblePool(pool, state.scope).some(
+    eligiblePool(newWordPool, state.scope).some(
       (word) => !state.progress[word.id]?.firstCompletedAt,
     )
   )

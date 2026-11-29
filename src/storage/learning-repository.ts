@@ -1,4 +1,10 @@
 import type { LexiconEntry } from '../domain/lexicon/schema'
+import {
+  defaultStudyLevel,
+  studyLevelKey,
+  studyLevelSchema,
+} from '../domain/lexicon/study-levels'
+import type { WordLevelMembership } from '../domain/lexicon/study-levels'
 import { executeGenderTransaction, parseGender } from './gender-store'
 import type { GenderCommand } from '../domain/gender/model'
 import { emptyGenderState } from '../domain/gender/model'
@@ -60,6 +66,7 @@ export interface LearningRepository {
   execute(
     command: LearningCommand,
     pool: readonly LexiconEntry[],
+    memberships?: readonly WordLevelMembership[],
   ): Promise<LearningWriteResult>
 }
 
@@ -219,6 +226,7 @@ export class IndexedLearningRepository implements LearningRepository {
   async execute(
     input: LearningCommand,
     pool: readonly LexiconEntry[],
+    memberships: readonly WordLevelMembership[] = [],
   ): Promise<LearningWriteResult> {
     const parsed = learningCommandSchema.safeParse(input)
     if (!parsed.success) throw new Error('学习操作格式无效，未保存变更。')
@@ -230,12 +238,14 @@ export class IndexedLearningRepository implements LearningRepository {
       // 先读唯一事件，再读状态并计算，所有写入在同一个事务中原子提交。
       const transaction = db.transaction(
         command.type === 'reset-demo'
-          ? ['state', 'events', 'gender']
-          : ['state', 'events'],
+          ? ['state', 'events', 'preferences', 'gender']
+          : ['state', 'events', 'preferences'],
         'readwrite',
       )
       const states = transaction.objectStore('state')
       const events = transaction.objectStore('events')
+      const preferences = transaction.objectStore('preferences')
+      const selection = preferences.get(studyLevelKey)
       const resetGender =
         command.type === 'reset-demo'
           ? transaction.objectStore('gender').get('root')
@@ -256,14 +266,31 @@ export class IndexedLearningRepository implements LearningRepository {
               result = { status: 'conflict', state: previous }
               return
             }
-            const next = applyLearningCommand(previous, command, pool)
+            const level =
+              selection.result === undefined
+                ? defaultStudyLevel
+                : studyLevelSchema.parse(selection.result)
+            const next = applyLearningCommand(
+              previous,
+              command,
+              pool,
+              level,
+              memberships,
+            )
             if (next === previous) {
               result = { status: 'noop', state: previous }
               return
             }
             learningStateSchema.parse(next)
             states.put(next, 'root')
+            if (command.type === 'set-level') {
+              preferences.put(command.level, studyLevelKey)
+              // 设置不作为作答事件保存，旧客户端仍能读取原有事件结构。
+              result = { status: 'applied', state: next }
+              return
+            }
             if (command.type === 'reset-demo') {
+              preferences.delete(studyLevelKey)
               events.clear()
               transaction.objectStore('gender').put(
                 {
@@ -380,11 +407,16 @@ export class IndexedLearningRepository implements LearningRepository {
       const state = tx.objectStore('state').get('root'),
         events = tx.objectStore('events').getAll(),
         preferences = tx.objectStore('preferences').get('root'),
+        selection = tx.objectStore('preferences').get(studyLevelKey),
         gender = tx.objectStore('gender').get('root')
       tx.oncomplete = () => {
         try {
           resolve({
             gender: parseGender(gender.result, this.scope),
+            selectedLevel:
+              selection.result === undefined
+                ? defaultStudyLevel
+                : studyLevelSchema.parse(selection.result),
             state: this.parseStored(state.result),
             events: events.result.map((event: unknown) =>
               storedEventSchema.parse(event),
@@ -475,11 +507,12 @@ export class IndexedLearningRepository implements LearningRepository {
       const oldState = states.get('root'),
         oldEvents = events.getAll(),
         oldPreferences = preferences.get('root'),
+        oldSelection = preferences.get(studyLevelKey),
         oldGender = tx.objectStore('gender').get('root')
       let ready = 0,
         failure: unknown
       const replace = () => {
-        if (++ready !== 4) return
+        if (++ready !== 5) return
         try {
           const previous = this.parseStored(oldState.result)
           const previousGender = parseGender(oldGender.result, this.scope)
@@ -498,6 +531,7 @@ export class IndexedLearningRepository implements LearningRepository {
               state: oldState.result ?? previous,
               events: oldEvents.result,
               preferences: oldPreferences.result ?? defaultPreferences(),
+              selectedLevel: oldSelection.result ?? defaultStudyLevel,
               gender: previousGender,
             },
             `before-restore:${crypto.randomUUID()}`,
@@ -509,6 +543,7 @@ export class IndexedLearningRepository implements LearningRepository {
           events.clear()
           for (const event of backup.payload.events) events.add(event)
           preferences.put(backup.payload.preferences, 'root')
+          preferences.put(backup.payload.selectedLevel, studyLevelKey)
           const restoredGender = structuredClone(backup.payload.gender)
           restoredGender.revision =
             Math.max(previousGender.revision, restoredGender.revision) + 1
@@ -521,6 +556,7 @@ export class IndexedLearningRepository implements LearningRepository {
       oldState.onsuccess = replace
       oldEvents.onsuccess = replace
       oldPreferences.onsuccess = replace
+      oldSelection.onsuccess = replace
       oldGender.onsuccess = replace
       tx.oncomplete = () => resolve()
       tx.onabort = () =>

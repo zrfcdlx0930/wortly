@@ -137,7 +137,7 @@ describe('词性独立事务、迁移与完整备份', () => {
     await move(repo, { type: 'answer', index: 0, selected: 'das' })
     const before = await repo.readSnapshot(),
       backup = await repo.exportBackup(learningPool('real'))
-    expect(backup.formatVersion).toBe(2)
+    expect(backup.formatVersion).toBe(3)
     expect(backup.storageVersion).toBe(4)
     const parsed = parseBackup(
       JSON.stringify(backup),
@@ -183,7 +183,8 @@ describe('词性独立事务、迁移与完整备份', () => {
     const repo = new IndexedLearningRepository('demo', new IDBFactory()),
       backup = await repo.exportBackup(demoLearningFixtures)
     // 按真实旧版协议构造无词性字段的兼容性夹具，不冒充用户导出的历史文件。
-    const { gender: omitted, ...legacyPayload } = backup.payload
+    const { gender: omitted, selectedLevel, ...legacyPayload } = backup.payload
+    expect(selectedLevel).toBe('A1')
     expect(omitted.events).toEqual([])
     const legacy = {
       ...backup,

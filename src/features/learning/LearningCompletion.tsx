@@ -6,7 +6,11 @@ import { dimensionTotals } from '../../domain/learning/engine'
 import type { LearningState } from '../../domain/learning/model'
 import { useLearning } from './context'
 import { DimensionStats } from './DimensionStats'
-import { LearningOptions, LearningSaveStatus } from './LearningStatus'
+import {
+  LearningOptions,
+  LearningSaveStatus,
+  StudyLevelSelector,
+} from './LearningStatus'
 import { reviewSummary } from '../../domain/review/queries'
 
 export function LearningCompletion({
@@ -38,7 +42,9 @@ export function LearningCompletion({
       <PageHeading
         title="本组首次学习完成"
         description={`今日首次学习 ${today} / ${data.goal} 词`}
-      />
+      >
+        <StudyLevelSelector />
+      </PageHeading>
       {demo && (
         <p className="demo-notice">
           <span className="demo-label">隔离演示</span>
@@ -105,7 +111,7 @@ export function LearningCompletion({
                 ? '按自己的节奏，再来一组。'
                 : today >= data.goal
                   ? '今日目标已完成。'
-                  : '当前可用新词已完成。'}
+                  : '当前等级没有待学的新词。'}
             </h3>
             {remaining ? (
               <Button
@@ -137,9 +143,6 @@ export function LearningCompletion({
             还有{session.deferredMistakes}
             个错误维度未在本组重练，已保留记录。本组不再增加重复。
           </p>
-        )}
-        {!remaining && today < data.goal && (
-          <p>可用词条不足每日目标，不会用未发布内容补数。</p>
         )}
         <details className="completion-details">
           <summary>

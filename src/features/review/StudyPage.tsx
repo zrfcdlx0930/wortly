@@ -15,15 +15,24 @@ import {
 import { formatReviewTime } from './format'
 
 export default function StudyPage() {
-  const { data, pool, scope, day, now, ready, error } = useLearning()
+  const {
+    data,
+    pool,
+    newWordPool = pool,
+    scope,
+    day,
+    now,
+    ready,
+    error,
+  } = useLearning()
   if (!ready || error) return <LearningStorageStatus />
   const suffix = scope === 'demo' ? '/demo' : ''
   const summary = reviewSummary(data, pool, now, day)
-  const plan = dailyPlan(data, pool, day)
+  const plan = dailyPlan(data, newWordPool, day)
   const remaining = plan.wordIds.filter(
     (id) => !data.progress[id]?.firstCompletedAt,
   ).length
-  const recommended = recommendedFlow(data, pool, now)
+  const recommended = recommendedFlow(data, pool, now, newWordPool)
   const unfinished = activeFlow(data)
   const href = {
     learn: `/learn${suffix}`,

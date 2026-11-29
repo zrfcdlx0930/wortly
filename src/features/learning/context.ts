@@ -11,7 +11,9 @@ import type {
 export interface LearningContextValue {
   scope: LearningScope
   data: LearningState
+  // 完整词库用于既有会话和所有复习，当前候选只用于新词计划。
   pool: readonly LexiconEntry[]
+  newWordPool?: readonly LexiconEntry[]
   day: string
   now: Date
   clockWarning: string | null
