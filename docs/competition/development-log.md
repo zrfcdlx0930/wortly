@@ -352,7 +352,7 @@
 - [实际工作摘要](prompt-history/v3-01/work-summary.md)
 - [原始 Prompt](prompt-history/v3-01/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：86db794。
+- 已关联提交：86db794、e82c8ab。
 
 ## 本地归档事件
 
@@ -857,3 +857,4 @@
 - 2026-11-29T07:10:26.035Z · git_commit · v3-01 · 86db7944a9e59559e421851c859dcba5f510ed9a
 - 2026-11-29T07:11:13.111Z · test_recorded · v3-01
 - 2026-11-29T07:12:05.957Z · test_recorded · v3-01
+- 2026-11-29T07:22:42.150Z · git_commit · v3-01 · e82c8abf3050bd17edc5e8756e883474cabe55a4

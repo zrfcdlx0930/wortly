@@ -131,3 +131,4 @@
 | 8e19744f82792a4a0014ab65c859d8f9f00947ff | 2026-11-13T00:22:49+08:00 | docs(release): 记录V2.1 GitHub发布授权与材料及ZIP安全核验 | release | [Prompt](prompt-history/v21-github-release/original-prompt.txt) | 尚未关联；不等于已验证 |
 | add847228776c212b2e0e20b6153138958e0597c | 2026-11-13T00:27:27+08:00 | docs(release): 冻结V2.1 master整合与GitHub推送前证据 | release | [Prompt](prompt-history/v21-github-release/original-prompt.txt) | 尚未关联；不等于已验证 |
 | 86db7944a9e59559e421851c859dcba5f510ed9a | 2026-11-29T16:10:25+09:00 | docs(v3): 从 V2.1 基线继承三份国赛规划文档 | 国赛集成基线 | [Prompt](prompt-history/v3-01/original-prompt.txt) | [报告](test-results/2026-11-29T07-10-56-207Z-build.json)、[报告](test-results/2026-11-29T07-11-36-356Z-unit.json) |
+| e82c8abf3050bd17edc5e8756e883474cabe55a4 | 2026-11-29T16:22:40+09:00 | docs(v3): 记录集成基线验证和 V3-02 交接 | 国赛集成基线 | [Prompt](prompt-history/v3-01/original-prompt.txt) | [报告](test-results/2026-11-29T07-10-56-207Z-build.json)、[报告](test-results/2026-11-29T07-11-36-356Z-unit.json) |
