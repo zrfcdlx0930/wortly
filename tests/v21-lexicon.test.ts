@@ -73,7 +73,8 @@ describe('V2.1仅追加内容与可追溯核验', () => {
       JSON.parse(
         execFileSync(
           'git',
-          ['show', 'master:src/content/lexicon/human-reviews.json'],
+          // 固定首次正式发布 80 词的版本，master 已包含后续新增审批。
+          ['show', '4aa1f4a:src/content/lexicon/human-reviews.json'],
           { encoding: 'utf8' },
         ),
       ).records,
