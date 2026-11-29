@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-01",
+  "currentStage": "v3-02",
   "stages": [
     {
       "id": "foundation",
@@ -1824,6 +1824,57 @@
       "reportRefs": [
         "docs/competition/test-results/2026-11-29T07-10-56-207Z-build.json",
         "docs/competition/test-results/2026-11-29T07-11-36-356Z-unit.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-02",
+      "phase": "Wortly-V3.0",
+      "title": "V3-02 A1–B2 分级学习系统",
+      "module": "分级词汇与学习计划",
+      "coreIteration": true,
+      "allowedPaths": [
+        "TASKS.md",
+        "tests/v21-lexicon.test.ts",
+        "src/domain/lexicon/study-levels.ts",
+        "src/domain/learning/engine.ts",
+        "src/domain/learning/model.ts",
+        "src/domain/review/queries.ts",
+        "src/domain/backup/model.ts",
+        "src/storage/learning-repository.ts",
+        "src/storage/study-levels.test.ts",
+        "src/features/learning/",
+        "src/features/backup/BackupPanel.tsx",
+        "src/features/review/StudyPage.tsx",
+        "src/pages/HomePage.tsx",
+        "src/pages/LibraryPage.tsx",
+        "src/features/lexicon/ThemePage.tsx",
+        "src/styles/app.css",
+        "e2e/gender.spec.ts",
+        "e2e/release-audit.spec.ts",
+        "e2e/study-levels.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-02/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-02.json",
+        "src/storage/gender.test.ts",
+        "src/app/App.tsx"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-02/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-29T11-37-58-508Z-build.json",
+        "docs/competition/test-results/2026-11-29T11-38-41-915Z-unit.json",
+        "docs/competition/test-results/2026-11-29T11-39-44-599Z-lint.json",
+        "docs/competition/test-results/2026-11-29T11-40-53-476Z-build.json",
+        "docs/competition/test-results/2026-11-29T11-41-52-467Z-unit.json",
+        "docs/competition/test-results/2026-11-29T11-43-10-055Z-lint.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

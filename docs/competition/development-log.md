@@ -352,7 +352,15 @@
 - [实际工作摘要](prompt-history/v3-01/work-summary.md)
 - [原始 Prompt](prompt-history/v3-01/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：86db794、e82c8ab。
+- 已关联提交：86db794、e82c8ab、f29f9b2。
+
+## v3-02 · V3-02 A1–B2 分级学习系统
+
+- 阶段：Wortly-V3.0；模块：分级词汇与学习计划。
+- [实际工作摘要](prompt-history/v3-02/work-summary.md)
+- [原始 Prompt](prompt-history/v3-02/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：0483981、2ae0fc5。
 
 ## 本地归档事件
 
@@ -858,3 +866,13 @@
 - 2026-11-29T07:11:13.111Z · test_recorded · v3-01
 - 2026-11-29T07:12:05.957Z · test_recorded · v3-01
 - 2026-11-29T07:22:42.150Z · git_commit · v3-01 · e82c8abf3050bd17edc5e8756e883474cabe55a4
+- 2026-11-29T11:29:24.597Z · stage_started · v3-02
+- 2026-11-29T11:36:45.253Z · git_commit · v3-02 · 0483981d389b0815e5fe73fd3f8f5f27810ce410
+- 2026-11-29T11:37:33.659Z · visible_messages_captured · v3-02
+- 2026-11-29T11:38:18.829Z · test_recorded · v3-02
+- 2026-11-29T11:39:21.677Z · test_recorded · v3-02
+- 2026-11-29T11:39:55.168Z · test_recorded · v3-02
+- 2026-11-29T11:41:19.065Z · test_recorded · v3-02
+- 2026-11-29T11:42:40.660Z · test_recorded · v3-02
+- 2026-11-29T11:43:23.562Z · test_recorded · v3-02
+- 2026-11-29T11:43:59.728Z · git_commit · v3-02 · 2ae0fc57de81cafed597ed8cd597c3503876a81f

@@ -4,6 +4,9 @@
 
 ## 当前状态
 
+- `V3-02` 已完成。沿用下文的独立集成工作树，从 `f29f9b2` 建立 `codex/v3-word-levels`。历史审批断言修复 `0483981`，分级学习和备份功能 `2ae0fc5`。本地集成分支以本任务证据检查点为交接起点。
+- A1 保留 200 个原正式词条，A2–B2 当前暂无正式发布词条。三个独立样本及一个跨级引用只在显式开启的本机隔离演示中使用。备份格式 v3 保存等级，v1/v2 导入时默认为 A1。
+- 以下 V3-01 条目保留基线交接时的状态。
 - `V3-01` 已建立本地集成基线。实际工作树为 `C:/Users/lzr13/Documents/ChatGPT/传智杯比赛/.competition-local/worktrees/wortly-v3-integration`，分支为 `codex/v3-integration`。V2.1 基点是 `master@add8472`，三份规划文档的原样导入提交是 `86db794`。
 - V3-01 通过词库、类型、生产构建和词性路由验证。单测 225 通过、1 失败，已定位到旧 80 词审批测试使用可移动的 `master` 引用。对历史快照的独立比对通过，详情见[本轮验证与归档](docs/competition/prompt-history/v3-01/work-summary.md)。
 - 以下 V3-00 条目保留总规划交接时的状态。
@@ -36,7 +39,7 @@
 | ------ | --------------------------- | --------------------- | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | V3-00  | 总规划                      | 无                    | 已完成，实际 `codex/v3`，无提交      | 阅读实际 V2.1 源码并核对基线，交付三个入口文档、数据合同、依赖和验证矩阵，记录负责人确认的规则。                                          |
 | V3-01  | 继承 V2.1、建立国赛集成基线 | V3-00                 | 已完成，实际 `codex/v3-integration`  | 以 `add8472` 建立干净的国赛集成工作树，精确带入三份规划文档；验证 200 个正式 ID、正式词性路由和测试工具。保留旧分支、旧工作树及省赛材料。 |
-| V3-02  | 等级选择与学习计划          | V3-01                 | 待启动，`codex/v3-word-levels`       | 小样本覆盖 A1–B2 和一个跨级词。切换前后的计划、新词推荐、恢复、复习和 ID 语义符合决定，备份可带等级偏好并兼容旧文件。                     |
+| V3-02  | 等级选择与学习计划          | V3-01                 | 已完成，实际 `codex/v3-word-levels` | 小样本覆盖 A1–B2 和一个跨级词。切换前后的计划、新词推荐、恢复、复习和 ID 语义符合决定，备份可带等级偏好并兼容旧文件。                     |
 | V3-03  | 语法数据合同与纯判分引擎    | V3-01                 | 待启动，`codex/v3-grammar-engine`    | 模块、知识点、题库可校验。用 6–9 道独立样题覆盖三种题型及合法变体。统一结果格式和解释，验证重复 token、大小写和误输入。                   |
 | V3-04  | 语法持久化、掌握与备份      | V3-02、V3-03          | 待启动，`codex/v3-grammar-storage`   | 可续做、按知识点强化、幂等记分，DB v4 → v5 保留原数据，恢复整库原子化，通过旧备份、跨模式、并发和回滚用例。                               |
 | V3-05  | 语法中心与原词性入口        | V3-03、V3-04          | 待启动，`codex/v3-grammar-center`    | 路由、讲解、变化表、练习和强化贯通，词性旧入口、统计与在途会话能继续，移动与键盘可用。                                                    |
@@ -73,12 +76,19 @@ V3-02 与 V3-03 可以分别推进，V3-07 可以独立安排。V3-09A 和 V3-09
 | -------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------- |
 | V3-00          | `codex/v3@2f5dc46`，无提交 | Git 基点、V2.1 词条数量和应用模块只读核对。总规划核对基线，确认回复仅检查决策、文档格式、路径和工作区差异。应用测试未运行。 | 单 Agent，子 Agent 0。实际模型调用次数和 Token 用量未知，具体模型名未知。 | 语法参考资料与内容规模留待后续阶段，具体词量和题量在原型通过后确定。 |
 | V3-01 | `codex/v3-integration`，规划导入 `86db794`。交接和检查点提交见本分支 Git 历史。 | [Git、200 个唯一 A1 ID、Chrome 词性双入口及分库](docs/competition/prompt-history/v3-01/work-summary.md)，[词库、类型、生产构建](docs/competition/test-results/2026-11-29T07-10-56-207Z-build.json)，[单测 225 通过、1 失败](docs/competition/test-results/2026-11-29T07-11-36-356Z-unit.json)。 | 单 Agent，子 Agent 0。实际模型调用次数、Token 用量和具体模型名未知。 | 发布后的 `master` 导致旧审批断言误报。后续获准修复时将测试比较对象固定为历史 80 词快照 `4aa1f4a`。完整浏览器回归和人工发布验收留待对应阶段。 |
-| V3-02 至 V3-10 | 尚未创建 | 未运行 | 未启动 | 以每行依赖为准。 |
+| V3-02 | `codex/v3-word-levels`，基点 `f29f9b2`，修复 `0483981`，功能 `2ae0fc5`。 | [231 条单测](docs/competition/test-results/2026-11-29T11-41-52-467Z-unit.json)、[构建与词库](docs/competition/test-results/2026-11-29T11-40-53-476Z-build.json)、[Lint](docs/competition/test-results/2026-11-29T11-43-10-055Z-lint.json)、[浏览器验收](docs/competition/prompt-history/v3-02/work-summary.md#真实验证)。 | 单 Agent，子 Agent 0。当前接口无单轮 Token 增量、调用次数及具体模型的可核验数据，记为未知。 | 人工验收待进行。全套 Playwright、真实旧版 Service Worker 升级及发布验收留待后续。 |
+| V3-03 至 V3-10 | 尚未创建 | 未运行 | 未启动 | 以每行依赖为准。 |
 
 源代码定位以 `master@add8472` 为准，可用 `git show add8472:src/domain/backup/model.ts` 等只读核对。关键文件为 `src/domain/lexicon/schema.ts`、`src/domain/learning/engine.ts`、`src/domain/review/queries.ts`、`src/domain/review/fsrs.ts`、`src/domain/gender/model.ts`、`src/storage/learning-repository.ts`、`src/domain/backup/model.ts`、`src/app/App.tsx` 和 `vite.config.ts`。历史材料定位为 `668aa23:docs/v21-final-materials/`。
 
+## V3-02 下游接口
+
+- `src/domain/lexicon/study-levels.ts` 定义学习等级和补充归属。词条身份与内容版本由既有词库决定。
+- `LearningProvider.pool` 为完整模式目录。新的 `newWordPool` 用于新词计划及推荐，跨级复习、会话校验和恢复继续使用完整目录。
+- IndexedDB 保持 v4，`preferences` 对象存储中的 `selectedLevel` 与当天计划在同一事务更新。V3-04 扩充语法备份时保留备份 v3 的 `payload.selectedLevel`，继续兼容缺省 A1 的旧档。
+
 ## 下一会话启动提示词
 
-> 获得负责人授权后开始 Wortly V3-02。先进入上文记录的集成工作树，读 PRODUCT.md、AGENTS.md 和 TASKS.md 的 V3-02 条目。确认 `codex/v3-integration` 顶端为 V3-01 的证据检查点，可用 `git log -1 --format="%h %s" codex/v3-integration` 查真实提交，再从该提交创建 `codex/v3-word-levels`。先登记阶段和允许路径，再按 V3-02 完成标准验证小样本切级、现有会话、备份及 FSRS 进度。若独立工作树重新检出后证据检查报历史 Prompt 哈希不符，按 V3-01 工作摘要核对两份历史追问的原始换行。
+> 获得负责人授权后开始 Wortly V3-03。进入同一集成工作树，确认 `codex/v3-integration` 已包含 V3-02 的证据检查点，用 `git log -1 --format="%h %s" codex/v3-integration` 取得真实提交。读 PRODUCT.md、AGENTS.md 和 V3-03 条目，再登记独立模块分支和允许路径。V3-03 交付语法数据合同、纯判分引擎及少量样题。V3-07 可独立安排，V3-04 等待 V3-03 完成。
 
-V3-03 和 V3-07 也以该集成基线为起点，各自等待授权。完整原始对话待手动导出。
+完整原始对话待手动导出。
