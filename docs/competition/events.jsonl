@@ -511,3 +511,7 @@
 {"recordedAt":"2026-11-29T11:43:23.562Z","type":"test_recorded","stageId":"v3-02","profile":"lint","exitCode":0}
 {"recordedAt":"2026-11-29T11:43:59.728Z","type":"git_commit","hash":"2ae0fc57de81cafed597ed8cd597c3503876a81f","stageId":"v3-02"}
 {"recordedAt":"2026-11-29T11:45:33.223Z","type":"git_commit","hash":"76242e89f645a57238cf4852ec42e9277b7b2091","stageId":"v3-02"}
+{"recordedAt":"2026-11-29T12:05:59.821Z","type":"stage_started","stageId":"v3-02-level-selector","startHead":"93773e110111bf7e53921c9bc627d6cca0e57c8e"}
+{"recordedAt":"2026-11-29T12:08:48.740Z","type":"visible_messages_captured","stageId":"v3-02-level-selector"}
+{"recordedAt":"2026-11-29T12:11:18.066Z","type":"test_recorded","stageId":"v3-02-level-selector","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-11-29T12:13:39.588Z","type":"git_commit","hash":"4d19fb3c09ea933696bbefe471960738571f7cbe","stageId":"v3-02-level-selector"}

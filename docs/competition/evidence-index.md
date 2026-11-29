@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-02。
+当前阶段：Wortly-V3.0；当前归档任务：v3-02-level-selector。
 
-索引覆盖的内容提交：76242e89f645a57238cf4852ec42e9277b7b2091。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：4d19fb3c09ea933696bbefe471960738571f7cbe。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -62,6 +62,7 @@
 - **安全整合master推送及复用验收ZIP**： [Prompt](prompt-history/v21-github-release/original-prompt.txt) · [工作摘要](prompt-history/v21-github-release/work-summary.md) · 可见消息待保存 · 待手动导出
 - **V3-01 继承 V2.1 开发基线**： [Prompt](prompt-history/v3-01/original-prompt.txt) · [工作摘要](prompt-history/v3-01/work-summary.md) · [可见消息](prompt-history/v3-01/visible-messages-2026-11-29T07-03-57-536Z.md) · 待手动导出
 - **V3-02 A1–B2 分级学习系统**： [Prompt](prompt-history/v3-02/original-prompt.txt) · [工作摘要](prompt-history/v3-02/work-summary.md) · [可见消息](prompt-history/v3-02/visible-messages-2026-11-29T11-37-33-654Z.md) · 待手动导出
+- **V3-02 人工验收：等级选择器**： [Prompt](prompt-history/v3-02-level-selector/original-prompt.txt) · [工作摘要](prompt-history/v3-02-level-selector/work-summary.md) · [可见消息](prompt-history/v3-02-level-selector/visible-messages-2026-11-29T12-08-48-734Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -502,6 +503,7 @@
 - [build](test-results/2026-11-29T11-40-53-476Z-build.json)：退出码 0，2026-11-29T11:40:53.476Z，25576ms；[原始输出](test-results/2026-11-29T11-40-53-476Z-build.log)
 - [unit](test-results/2026-11-29T11-41-52-467Z-unit.json)：退出码 0，2026-11-29T11:41:52.467Z，48182ms；[原始输出](test-results/2026-11-29T11-41-52-467Z-unit.log)
 - [lint](test-results/2026-11-29T11-43-10-055Z-lint.json)：退出码 0，2026-11-29T11:43:10.055Z，13494ms；[原始输出](test-results/2026-11-29T11-43-10-055Z-lint.log)
+- [typecheck](test-results/2026-11-29T12-11-05-950Z-typecheck.json)：退出码 0，2026-11-29T12:11:05.950Z，12106ms；[原始输出](test-results/2026-11-29T12-11-05-950Z-typecheck.log)
 
 ## 快速入口
 

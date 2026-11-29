@@ -4,6 +4,7 @@
 
 ## 当前状态
 
+- V3-02 人工验收修订。共享等级选择器已改为 Wortly 风格的浮层，支持键盘、触控和深色。选择器修订提交 `4d19fb3`，等待人工复验。[定向验收记录](docs/competition/prompt-history/v3-02-level-selector/work-summary.md)。
 - `V3-02` 已完成。沿用下文的独立集成工作树，从 `f29f9b2` 建立 `codex/v3-word-levels`。历史审批断言修复 `0483981`，分级学习和备份功能 `2ae0fc5`。本地集成分支以本任务证据检查点为交接起点。
 - A1 保留 200 个原正式词条，A2–B2 当前暂无正式发布词条。三个独立样本及一个跨级引用只在显式开启的本机隔离演示中使用。备份格式 v3 保存等级，v1/v2 导入时默认为 A1。
 - 以下 V3-01 条目保留基线交接时的状态。
@@ -77,6 +78,7 @@ V3-02 与 V3-03 可以分别推进，V3-07 可以独立安排。V3-09A 和 V3-09
 | V3-00          | `codex/v3@2f5dc46`，无提交 | Git 基点、V2.1 词条数量和应用模块只读核对。总规划核对基线，确认回复仅检查决策、文档格式、路径和工作区差异。应用测试未运行。 | 单 Agent，子 Agent 0。实际模型调用次数和 Token 用量未知，具体模型名未知。 | 语法参考资料与内容规模留待后续阶段，具体词量和题量在原型通过后确定。 |
 | V3-01 | `codex/v3-integration`，规划导入 `86db794`。交接和检查点提交见本分支 Git 历史。 | [Git、200 个唯一 A1 ID、Chrome 词性双入口及分库](docs/competition/prompt-history/v3-01/work-summary.md)，[词库、类型、生产构建](docs/competition/test-results/2026-11-29T07-10-56-207Z-build.json)，[单测 225 通过、1 失败](docs/competition/test-results/2026-11-29T07-11-36-356Z-unit.json)。 | 单 Agent，子 Agent 0。实际模型调用次数、Token 用量和具体模型名未知。 | 发布后的 `master` 导致旧审批断言误报。后续获准修复时将测试比较对象固定为历史 80 词快照 `4aa1f4a`。完整浏览器回归和人工发布验收留待对应阶段。 |
 | V3-02 | `codex/v3-word-levels`，基点 `f29f9b2`，修复 `0483981`，功能 `2ae0fc5`。 | [231 条单测](docs/competition/test-results/2026-11-29T11-41-52-467Z-unit.json)、[构建与词库](docs/competition/test-results/2026-11-29T11-40-53-476Z-build.json)、[Lint](docs/competition/test-results/2026-11-29T11-43-10-055Z-lint.json)、[浏览器验收](docs/competition/prompt-history/v3-02/work-summary.md#真实验证)。 | 单 Agent，子 Agent 0。当前接口无单轮 Token 增量、调用次数及具体模型的可核验数据，记为未知。 | 人工验收待进行。全套 Playwright、真实旧版 Service Worker 升级及发布验收留待后续。 |
+| V3-02 等级选择器 | 从 `93773e1` 建立 `codex/v3-level-selector`，修订 `4d19fb3`。 | [6 条 Chrome 定向用例与 11 条首页相关单测](docs/competition/prompt-history/v3-02-level-selector/work-summary.md#定向验证)，[类型检查](docs/competition/test-results/2026-11-29T12-11-05-950Z-typecheck.json)。 | 单 Agent，子 Agent 0。实际 Token 增量、模型调用次数及具体模型名未知。 | 人工复验待进行。 |
 | V3-03 至 V3-10 | 尚未创建 | 未运行 | 未启动 | 以每行依赖为准。 |
 
 源代码定位以 `master@add8472` 为准，可用 `git show add8472:src/domain/backup/model.ts` 等只读核对。关键文件为 `src/domain/lexicon/schema.ts`、`src/domain/learning/engine.ts`、`src/domain/review/queries.ts`、`src/domain/review/fsrs.ts`、`src/domain/gender/model.ts`、`src/storage/learning-repository.ts`、`src/domain/backup/model.ts`、`src/app/App.tsx` 和 `vite.config.ts`。历史材料定位为 `668aa23:docs/v21-final-materials/`。

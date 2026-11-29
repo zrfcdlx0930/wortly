@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v3-02-level-selector",
+  "capturedAt": "2026-11-29T12:08:48.734Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前 Codex 对话可见文本摘录，含本轮验收反馈原文和前两条助手进度。完整原始对话待手动导出。",
+  "sourceThreadId": null,
+  "sourceInputSha256": "d41adb5c9b88778849cbfbbf6d05a6b00c2d6887aa803ef2473a86c945ecd335",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": null,
+      "sourceTurnStartedAt": null,
+      "text": "V3-02 人工验收发现一个 UI 问题：学习等级选择器使用了浏览器原生下拉菜单，展开后非常突兀，与 Wortly 原有设计风格不一致。\\\n\\\n请仅针对等级选择器进行视觉与交互优化。\\\n\\\n要求：\\\n\\- 将原生下拉菜单替换为符合 Wortly 设计体系的自定义选择组件。\\\n\\- 延续普鲁士蓝、暖白色、圆角、柔和阴影及现有字体规范。\\\n\\- 展开后显示 A1 基础入门、A2 初级进阶、B1 独立表达、B2 中高级应用。\\\n\\- 当前等级通过浅蓝背景及勾号明确标识。\\\n\\- 使用简洁自然的展开和收起过渡动画。\\\n\\- 点击外部或按 Esc 可以关闭，支持键盘操作及移动端触控。\\\n\\- 下拉菜单采用浮层布局，展开时不能挤压首页内容或造成页面滚动。\\\n\\- 适配深色模式，保持现有首页布局及首屏完整性。\\\n\\- 参考项目现有组件和 DESIGN.md，不引入不必要的第三方 UI 库。\\\n\\\n本轮只修改等级选择器，不改变等级切换逻辑、学习状态、FSRS 或其他功能。\\\n\\\n完成必要的定向测试，更新 TASKS.md 并直接打开本地预览，等待我验收。不进行全量回归或无关优化。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": null,
+      "sourceTurnStartedAt": null,
+      "text": "我会沿用现有集成工作树的 Windows PowerShell、Node.js 和 Chrome，用 impeccable 技能对照 `DESIGN.md` 检查现有控件。改动会集中在等级选择器，并用定向测试验证键盘、触控、深色和浮层布局。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": null,
+      "sourceTurnStartedAt": null,
+      "text": "收起时会保留现有「学习等级 + 等级代码」的尺寸。展开后用覆盖在页面上方的列表展示说明和勾选状态。验收时会对比展开前后的首页位置和滚动尺寸，并确认只有选中不同等级时才提交切换。",
+      "textRedacted": false
+    }
+  ]
+}

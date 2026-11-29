@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-02",
+  "currentStage": "v3-02-level-selector",
   "stages": [
     {
       "id": "foundation",
@@ -1875,6 +1875,36 @@
         "docs/competition/test-results/2026-11-29T11-40-53-476Z-build.json",
         "docs/competition/test-results/2026-11-29T11-41-52-467Z-unit.json",
         "docs/competition/test-results/2026-11-29T11-43-10-055Z-lint.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-02-level-selector",
+      "phase": "Wortly-V3.0",
+      "title": "V3-02 人工验收：等级选择器",
+      "module": "等级选择器界面与交互",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "src/features/learning/LearningStatus.tsx",
+        "src/features/learning/StudyLevelSelector.tsx",
+        "src/styles/app.css",
+        "e2e/study-levels.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-02-level-selector/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-02-level-selector.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-02-level-selector/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-29T12-11-05-950Z-typecheck.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

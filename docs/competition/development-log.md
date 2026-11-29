@@ -360,7 +360,15 @@
 - [实际工作摘要](prompt-history/v3-02/work-summary.md)
 - [原始 Prompt](prompt-history/v3-02/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：0483981、2ae0fc5、76242e8。
+- 已关联提交：0483981、2ae0fc5、76242e8、93773e1。
+
+## v3-02-level-selector · V3-02 人工验收：等级选择器
+
+- 阶段：Wortly-V3.0；模块：等级选择器界面与交互。
+- [实际工作摘要](prompt-history/v3-02-level-selector/work-summary.md)
+- [原始 Prompt](prompt-history/v3-02-level-selector/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：4d19fb3。
 
 ## 本地归档事件
 
@@ -877,3 +885,7 @@
 - 2026-11-29T11:43:23.562Z · test_recorded · v3-02
 - 2026-11-29T11:43:59.728Z · git_commit · v3-02 · 2ae0fc57de81cafed597ed8cd597c3503876a81f
 - 2026-11-29T11:45:33.223Z · git_commit · v3-02 · 76242e89f645a57238cf4852ec42e9277b7b2091
+- 2026-11-29T12:05:59.821Z · stage_started · v3-02-level-selector
+- 2026-11-29T12:08:48.740Z · visible_messages_captured · v3-02-level-selector
+- 2026-11-29T12:11:18.066Z · test_recorded · v3-02-level-selector
+- 2026-11-29T12:13:39.588Z · git_commit · v3-02-level-selector · 4d19fb3c09ea933696bbefe471960738571f7cbe
