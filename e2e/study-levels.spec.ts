@@ -1,22 +1,35 @@
 import { expect, test } from '@playwright/test'
+import type { Page } from '@playwright/test'
+import AxeBuilder from '@axe-core/playwright'
 import type { LearningState } from '../src/domain/learning/model'
+
+const levelControl = (page: Page) =>
+  page.getByRole('combobox', { name: '学习等级' })
+const levelOption = (page: Page, level: string) =>
+  page.getByRole('option', { name: new RegExp('^' + level + ' ') })
+
+async function selectLevel(page: Page, level: string) {
+  await levelControl(page).click()
+  await levelOption(page, level).click()
+  await expect(levelControl(page)).toHaveText(level)
+}
 
 test('正式等级跨标签同步，空等级不借用样本，切级可继续旧组', async ({
   page,
   context,
 }) => {
   await page.goto('/#/')
-  const level = page.getByRole('combobox', { name: '学习等级' })
-  await expect(level).toHaveValue('A1')
+  const level = levelControl(page)
+  await expect(level).toHaveText('A1')
   const other = await context.newPage()
   await other.goto('/#/learn')
-  const otherLevel = other.getByRole('combobox', { name: '学习等级' })
-  await expect(otherLevel).toHaveValue('A1')
+  const otherLevel = levelControl(other)
+  await expect(otherLevel).toHaveText('A1')
 
-  await level.selectOption('B2')
+  await selectLevel(page, 'B2')
   await expect(page.getByText('德语 B2', { exact: true })).toBeVisible()
   await expect(page.getByText('今日尚未开始，先认识几个新词。')).toHaveCount(0)
-  await expect(otherLevel).toHaveValue('B2')
+  await expect(otherLevel).toHaveText('B2')
   await expect(
     other.getByRole('heading', { name: 'B2 暂无已发布词条。' }),
   ).toBeVisible()
@@ -35,16 +48,16 @@ test('正式等级跨标签同步，空等级不借用样本，切级可继续�
     page.getByRole('heading', { name: 'B2 · 暂无词条' }),
   ).toBeVisible()
 
-  await otherLevel.selectOption('A1')
+  await selectLevel(other, 'A1')
   await other.getByRole('button', { name: '开始本组学习' }).click()
   await other.getByRole('button', { name: '直接测试' }).click()
   const question = other.getByRole('heading', { name: 'Apfel', exact: true })
   await expect(question).toBeVisible()
-  await otherLevel.selectOption('B1')
-  await expect(otherLevel).toHaveValue('B1')
+  await selectLevel(other, 'B1')
+  await expect(otherLevel).toHaveText('B1')
   await expect(question).toBeVisible()
   await other.reload()
-  await expect(otherLevel).toHaveValue('B1')
+  await expect(otherLevel).toHaveText('B1')
   await expect(other.getByText('德语 B1', { exact: true })).toBeVisible()
   await expect(question).toBeVisible()
   await expect(
@@ -63,7 +76,7 @@ for (const [level, id] of [
       '需要本机分级样本预览',
     )
     await page.goto('/#/learn/demo')
-    await page.getByRole('combobox', { name: '学习等级' }).selectOption(level)
+    await selectLevel(page, level)
     await expect(
       page.getByText('A2–B2 使用待审核测试样本，只写入独立演示库。'),
     ).toBeVisible()
@@ -91,3 +104,123 @@ for (const [level, id] of [
     expect(ids).toEqual(level === 'A2' ? ['fixture-wl-0001', id] : [id])
   })
 }
+
+const pageGeometry = (page: Page) =>
+  page.evaluate(() => ({
+    width: document.documentElement.scrollWidth,
+    height: document.documentElement.scrollHeight,
+    top: window.scrollY,
+  }))
+
+test('等级浮层键盘选择、外部关闭和首屏布局', async ({ page }, testInfo) => {
+  await page.setViewportSize({ width: 1366, height: 768 })
+  await page.goto('/#/')
+  const control = levelControl(page)
+  const list = page.getByRole('listbox', { name: '学习等级' })
+  await expect(control).toHaveText('A1')
+  await page.evaluate(() => document.fonts.ready)
+  const daily = page.getByRole('region', { name: '今天的几个新朋友' })
+  const originalCard = await daily.boundingBox()
+  const originalPage = await pageGeometry(page)
+  await control.focus()
+  await control.press('Enter')
+  await expect(list).toBeVisible()
+  await expect(list.getByRole('option')).toHaveText([
+    'A1 基础入门',
+    'A2 初级进阶',
+    'B1 独立表达',
+    'B2 中高级应用',
+  ])
+  await expect(levelOption(page, 'A1')).toHaveAttribute('aria-selected', 'true')
+  await expect(levelOption(page, 'A1').locator('svg')).toBeVisible()
+  const report = await new AxeBuilder({ page })
+    .include('.study-level-control')
+    .include('.study-level-menu')
+    .analyze()
+  expect(report.violations).toEqual([])
+  await page.screenshot({ path: testInfo.outputPath('desktop-light-open.png') })
+
+  await control.press('ArrowDown')
+  const a2 = levelOption(page, 'A2')
+  await expect(control).toHaveAttribute(
+    'aria-activedescendant',
+    (await a2.getAttribute('id'))!,
+  )
+  await expect(control).toHaveText('A1')
+  await expect(a2).toHaveAttribute('aria-selected', 'false')
+  await expect.poll(() => daily.boundingBox()).toEqual(originalCard)
+  await expect.poll(() => pageGeometry(page)).toEqual(originalPage)
+  await control.press('Escape')
+  await expect(control).toHaveAttribute('aria-expanded', 'false')
+  await expect(control).toBeFocused()
+  await expect(list).toHaveCount(0)
+
+  await control.click()
+  await expect(list).toBeVisible()
+  await page.getByRole('heading', { level: 1 }).click()
+  await expect(control).toHaveAttribute('aria-expanded', 'false')
+  await expect(control).toHaveText('A1')
+  const label = page.locator('.study-level-control label')
+  await label.click()
+  await expect(list).toBeVisible()
+  await label.click()
+  await expect(control).toHaveAttribute('aria-expanded', 'false')
+  await control.focus()
+  await control.press('End')
+  await expect(levelOption(page, 'B2')).toBeVisible()
+  await control.press('Enter')
+  await expect(control).toHaveText('B2')
+  await expect(control).toBeFocused()
+  await expect(control).toHaveAttribute('aria-expanded', 'false')
+  await control.press('Space')
+  await expect(levelOption(page, 'B2')).toHaveAttribute('aria-selected', 'true')
+  await expect(levelOption(page, 'B2').locator('svg')).toBeVisible()
+  await control.press('Tab')
+  await expect(control).toHaveAttribute('aria-expanded', 'false')
+  await expect(control).not.toBeFocused()
+})
+
+test.describe('深色触控等级选择器', () => {
+  test.use({
+    viewport: { width: 320, height: 740 },
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: 'reduce',
+  })
+
+  test('窄屏浮层可点按且页面不移动', async ({ page }, testInfo) => {
+    await page.addInitScript(() =>
+      localStorage.setItem('wortly-appearance-v1', 'dark'),
+    )
+    await page.goto('/#/')
+    const control = levelControl(page)
+    await expect(control).toHaveText('A1')
+    await page.evaluate(() => document.fonts.ready)
+    const before = await pageGeometry(page)
+    const list = page.getByRole('listbox', { name: '学习等级' })
+    await control.tap()
+    await expect(list).toBeVisible()
+    await expect(list).toHaveCSS('background-color', 'rgb(23, 36, 49)')
+    await expect(levelOption(page, 'A1')).toHaveCSS(
+      'background-color',
+      'rgb(32, 54, 71)',
+    )
+    await expect(list).toHaveCSS('transition-duration', '0s')
+    const box = await list.boundingBox()
+    expect(box!.x).toBeGreaterThanOrEqual(0)
+    expect(box!.x + box!.width).toBeLessThanOrEqual(320)
+    expect(box!.y + box!.height).toBeLessThanOrEqual(740)
+    await expect.poll(() => pageGeometry(page)).toEqual(before)
+    await page.screenshot({ path: testInfo.outputPath('mobile-dark-open.png') })
+    await levelOption(page, 'B1').tap()
+    await expect(control).toHaveText('B1')
+    await expect(control).toHaveAttribute('aria-expanded', 'false')
+    await control.tap()
+    await expect(levelOption(page, 'B1')).toHaveAttribute(
+      'aria-selected',
+      'true',
+    )
+    await page.getByRole('heading', { level: 1 }).tap()
+    await expect(control).toHaveAttribute('aria-expanded', 'false')
+  })
+})

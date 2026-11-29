@@ -1,15 +1,9 @@
-import { useId } from 'react'
 import { Link } from 'react-router-dom'
 import { Button, PageHeading } from '../../components/ui'
 import { goals } from '../../domain/learning/model'
 import type { DailyGoal } from '../../domain/learning/model'
 import { useLearning } from './context'
-import { previewStudyLevels } from './catalog'
-import {
-  defaultStudyLevel,
-  studyLevels,
-} from '../../domain/lexicon/study-levels'
-import type { StudyLevel } from '../../domain/lexicon/study-levels'
+export { StudyLevelSelector } from './StudyLevelSelector'
 
 export function LearningStorageStatus() {
   const { ready, error, reload } = useLearning()
@@ -79,36 +73,6 @@ export function GoalSelector({ id = 'daily-goal' }: { id?: string }) {
         ))}
       </select>
       <p id={`${id}-help`}>未开始的小组随目标调整；已开始的小组会保留。</p>
-    </div>
-  )
-}
-
-export function StudyLevelSelector() {
-  const { scope, snapshot, busy, send } = useLearning()
-  const id = useId()
-  if (scope === 'demo' && !previewStudyLevels) return null
-  return (
-    <div className="study-level-control">
-      <label className="field-label" htmlFor={id}>
-        学习等级
-      </label>
-      <select
-        id={id}
-        value={snapshot?.selectedLevel ?? defaultStudyLevel}
-        disabled={busy}
-        onChange={(event) => {
-          void send({
-            type: 'set-level',
-            level: event.currentTarget.value as StudyLevel,
-          })
-        }}
-      >
-        {studyLevels.map((level) => (
-          <option key={level} value={level}>
-            {level}
-          </option>
-        ))}
-      </select>
     </div>
   )
 }
