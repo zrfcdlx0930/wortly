@@ -192,3 +192,17 @@
 .grammar-question > .button-quiet {
   margin-top: var(--space-3);
 }
+
+.grammar-curriculum-levels .button {
+  min-width: 52px;
+  padding-inline: var(--space-3);
+}
+.grammar-curriculum > details {
+  border-top: 1px solid var(--border);
+}
+.grammar-curriculum > details > summary {
+  display: list-item;
+}
+.grammar-curriculum > details .grammar-list {
+  margin-top: 0;
+}

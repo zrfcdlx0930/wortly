@@ -27,6 +27,7 @@ import {
   GrammarFeedbackDetails,
   GrammarQuestionForm,
 } from './GrammarQuestionForm'
+import { GrammarCurriculum } from './GrammarCurriculum'
 import './grammar.css'
 
 const kindLabels = { choice: '选择题', fill: '填空题', order: '语序题' }
@@ -390,7 +391,7 @@ export default function GrammarPage({
       />
       {scope === 'demo' && (
         <DemoNotice>
-          两组原创样题，语言内容待审核。练习记录保存在独立演示库。
+          课程目录和原创样题供验收。练习记录保存在独立演示库。
         </DemoNotice>
       )}
       {alert}
@@ -427,6 +428,9 @@ export default function GrammarPage({
             ))}
           </ul>
         </section>
+      )}
+      {scope === 'demo' && (
+        <GrammarCurriculum available={catalog.points.map(({ id }) => id)} />
       )}
       {catalog.points.length > 0 && (
         <section className="learning-start-panel grammar-section">
@@ -491,10 +495,8 @@ export default function GrammarPage({
         <section className="learning-start-panel grammar-section">
           <h2>语法练习试点</h2>
           <p>
-            {grammarCatalogs.demo.points
-              .map((sample) => sample.level + ' ' + sample.title)
-              .join('与')}
-            ， 共 {grammarCatalogs.demo.questions.length} 道样题。
+            浏览 A1–B2 课程目录，体验 {grammarCatalogs.demo.points.length}{' '}
+            个知识点的 {grammarCatalogs.demo.questions.length} 道样题。
           </p>
           <Link className="button button-primary" to="/grammar/demo">
             体验语法样题

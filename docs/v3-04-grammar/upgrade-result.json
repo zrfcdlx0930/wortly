@@ -1,0 +1,16 @@
+{
+  "oldWorker": "fa03dffe12f8f91a26250aec3ad09252c4f7ec0840340d9d17e46f1f297b2b61",
+  "newWorker": "5ad50eff9b76ba0d3afad8660f4b532385fe8797ca51f183dbabf9f62fe20ce0",
+  "oldDb": 4,
+  "newDb": 5,
+  "oldDemoDb": 4,
+  "newDemoDb": 5,
+  "fsrsRatings": 1,
+  "retainedCards": 5,
+  "level": "B2",
+  "blockedAndRetried": true,
+  "rollbackRejected": true,
+  "offlineRestart": true,
+  "backupRoundTrip": true,
+  "errors": []
+}

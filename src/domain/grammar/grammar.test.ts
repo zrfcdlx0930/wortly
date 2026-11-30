@@ -1,9 +1,13 @@
+import { grammarPilot } from '../../content/grammar/pilot'
 import { describe, expect, it } from 'vitest'
 import { parseGrammarCatalog } from './catalog'
 import { gradeGrammar } from './grading'
 import { grammarCatalogs } from './library'
 
-const catalog = grammarCatalogs.demo
+const catalog = parseGrammarCatalog({
+  modules: grammarCatalogs.demo.modules,
+  ...grammarPilot,
+})
 const get = (id: string) =>
   catalog.questions.find((question) => question.id === id)!
 
