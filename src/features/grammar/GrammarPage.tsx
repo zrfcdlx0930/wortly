@@ -29,6 +29,8 @@ import {
   GrammarQuestionForm,
 } from './GrammarQuestionForm'
 import { GrammarCurriculum } from './GrammarCurriculum'
+import { GrammarBackLink } from './GrammarBackLink'
+import { nounGenderLesson } from '../../content/grammar/noun-gender'
 import './grammar.css'
 
 const kindLabels = { choice: '选择题', fill: '填空题', order: '语序题' }
@@ -46,6 +48,12 @@ function Explanation({ point }: { point: GrammarPoint }) {
       {point.blocks.map((block, index) => {
         if (block.kind === 'heading') return <h2 key={index}>{block.text}</h2>
         if (block.kind === 'text') return <p key={index}>{block.text}</p>
+        if (block.kind === 'tip')
+          return (
+            <p key={index} className="grammar-lesson-tip">
+              {block.text}
+            </p>
+          )
         if (block.kind === 'example')
           return (
             <blockquote key={index}>
@@ -196,12 +204,12 @@ export default function GrammarPage({
   }
 
   if (!ready || error) return <LearningStorageStatus />
-  if (pointId === 'noun-gender' && !practice)
+  if (scope === 'real' && pointId === nounGenderLesson.id && !practice)
     return (
       <div className="learning-page grammar-page grammar-lesson">
-        <Link className="back-link" to={base + '/modules/nouns' + search}>
+        <GrammarBackLink to={base + '/modules/nouns' + search}>
           返回名词与冠词
-        </Link>
+        </GrammarBackLink>
         <PageHeading title="名词词性与定冠词" description="A1 · 名词与冠词">
           <Link
             className="button button-primary"
@@ -210,34 +218,30 @@ export default function GrammarPage({
             进入词性训练
           </Link>
         </PageHeading>
-        {scope === 'demo' && (
-          <DemoNotice>练习进度保存在独立演示库。</DemoNotice>
-        )}
-        <section className="learning-start-panel grammar-explanation">
-          <h2>把冠词和名词一起记</h2>
-          <p>
-            德语名词有阳性、阴性、中性。第一格单数里，三类名词分别用
-            der、die、das。词性属于词本身，例如椅子是 der Stuhl，门是 die
-            Tür，窗是 das Fenster。
-          </p>
-          <h2>练习时先认词，再选冠词</h2>
-          <p>
-            看到 Fenster，可以先在心里读出 das Fenster，再选择
-            das。这里练习的是名词词性。以后学到格，同一个名词前可能出现其他冠词形式，它原本的词性依然相同。
-          </p>
-        </section>
+        <p className="demo-notice">
+          <span className="demo-label">教学样本</span>
+          讲解供验收。分步练习使用演示记录。
+        </p>
+        <Explanation point={nounGenderLesson} />
+        <Link
+          className="button button-secondary grammar-lesson-practice"
+          to={
+            '/grammar/demo/noun-gender/practice' +
+            (search ? search + '&setup=1' : '?setup=1')
+          }
+        >
+          前往演示练习
+        </Link>
       </div>
     )
   if (pointId && !point)
     return (
       <section className="empty-page">
+        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
         <PageHeading
           title="这个语法知识点暂不可用"
           description="请从语法中心选择可练习的内容。"
         />
-        <Link className="button button-secondary" to={base + search}>
-          返回语法中心
-        </Link>
       </section>
     )
 
@@ -252,13 +256,11 @@ export default function GrammarPage({
   if (practice && point && session?.pointId === point.id && !question)
     return (
       <section className="empty-page">
+        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
         <PageHeading
           title="练习题目版本不可用"
           description="当前会话和历史记录已保留，请使用包含该题版本的应用继续。"
         />
-        <Link className="button button-secondary" to={base + search}>
-          返回语法中心
-        </Link>
       </section>
     )
   if (
@@ -275,9 +277,7 @@ export default function GrammarPage({
       )
       return (
         <div className="learning-page grammar-page">
-          <Link className="back-link" to={base + search}>
-            返回语法中心
-          </Link>
+          <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
           <PageHeading title="本组语法练习已结束" description={point.title} />
           <section className="learning-start-panel">
             <h2 ref={title} tabIndex={-1}>
@@ -312,9 +312,7 @@ export default function GrammarPage({
     }
     return (
       <div className="learning-page grammar-page">
-        <Link className="back-link" to={base + search}>
-          返回语法中心
-        </Link>
+        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
         <PageHeading
           title={point.title}
           description={
@@ -381,12 +379,9 @@ export default function GrammarPage({
     const continuePath = `${base}/${activePoint}/practice${search}`
     return (
       <div className="learning-page grammar-page grammar-lesson">
-        <Link
-          className="back-link"
-          to={`${base}/modules/${module.id}${search}`}
-        >
+        <GrammarBackLink to={`${base}/modules/${module.id}${search}`}>
           返回{module.title}
-        </Link>
+        </GrammarBackLink>
         <PageHeading
           title={point.title}
           description={`${point.level} · ${module.title}${sampleSuffix}`}
@@ -431,7 +426,25 @@ export default function GrammarPage({
             <p className="learning-start-panel">这个知识点暂时没有可用练习。</p>
           )
         ) : (
-          <Explanation point={point} />
+          <>
+            <Explanation point={point} />
+            {point.id === nounGenderLesson.id && (
+              <div className="grammar-actions grammar-lesson-practice">
+                <Link
+                  className="button button-primary"
+                  to={activePoint === point.id ? continuePath : setupPath}
+                >
+                  {activePoint === point.id ? '继续本课练习' : '开始本课练习'}
+                </Link>
+                <Link
+                  className="button button-secondary"
+                  to={base + '/modules/nouns/gender' + search}
+                >
+                  进入词性训练
+                </Link>
+              </div>
+            )}
+          </>
         )}
       </div>
     )

@@ -4,6 +4,9 @@
 
 ## 当前状态
 
+- V3-04B 人工验收修订从 `e5a90f5` 开始，分支 `codex/v3-grammar-teaching-review`。统一语法子页返回入口，新增「名词词性与定冠词」完整样本及 10 题，补足动词与形容词两节的术语、判断步骤和错因。三节修订样本等待复验，通过后进入 V3-09B。[来源与页码](docs/v3-04-grammar/sources-teaching-review.md) · [本轮验证](docs/competition/prompt-history/v3-04b-teaching-review/work-summary.md)。
+  Windows 定向验证通过 15 条单测、8 条 Chrome 用例、类型检查和生产构建。
+
 - `V3-04B` 从集成检查点 `ade24da` 建立 `codex/v3-grammar-center`，功能提交 `b129e76`，交付新导航、语法中心、冠词整合、题量选择及两节深度样本。八模块 70 点保留，样本仅供隔离演示。下一步是负责人验收教学深度，通过后直接进入 V3-09B。[本轮验证与交接](docs/competition/prompt-history/v3-04b/work-summary.md)。
 - `V3-04` 已完成兼容验证与课程试点，从 `8b34cd3` 建立 `codex/v3-grammar-storage`，功能提交 `a7dfc64`。真实旧版 SW 和两库 v4 → v5 的升级、阻塞、旧备份、回退与离线重开均通过。八模块 70 点、建议新增 616–776 题和四组新样本待确认。[课程方案](docs/v3-04-grammar/README.md) · [升级记录](docs/v3-04-grammar/upgrade.md)。
 - `V3-03` 原型已完成。交接依据 `93773e1`，从包含等级选择器修订的实际集成基点 `ebf354f` 创建 `codex/v3-grammar-engine`。语法功能提交 `9512d5a)。等待两点八题的人工验收。[V3-03 验证与接口](docs/competition/prompt-history/v3-03/work-summary.md)。

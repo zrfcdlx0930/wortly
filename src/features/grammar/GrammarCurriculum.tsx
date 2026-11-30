@@ -24,6 +24,7 @@ import { grammarCatalogs } from '../../domain/grammar/library'
 import { grammarQuestion, pointProgress } from '../../domain/grammar/progress'
 import type { GrammarProgress } from '../../domain/grammar/progress'
 import { useLearning } from '../learning/context'
+import { GrammarBackLink } from './GrammarBackLink'
 
 const moduleDetails = {
   nouns: [Article, '名词的性、数与冠词'],
@@ -129,9 +130,7 @@ export function GrammarCurriculum({
       .sort((a, b) => b.sessionNumber - a.sessionNumber || b.step - a.step)
     return (
       <div className="learning-page grammar-page">
-        <Link className="back-link" to={base + search}>
-          返回语法中心
-        </Link>
+        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
         <PageHeading
           title="弱项强化"
           description="用新的练习巩固答错过的规则。"
@@ -203,13 +202,11 @@ export function GrammarCurriculum({
     if (!activeModule)
       return (
         <section className="empty-page">
+          <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
           <PageHeading
             title="这个语法模块暂不可用"
             description="返回语法中心，选择其他模块。"
           />
-          <Link className="back-link" to={base + search}>
-            返回语法中心
-          </Link>
         </section>
       )
     const rows = curriculumPoints.filter(
@@ -218,9 +215,7 @@ export function GrammarCurriculum({
     const hasSamples = rows.some(({ id }) => grammarSampleIds.has(id))
     return (
       <div className="grammar-page grammar-module">
-        <Link className="back-link" to={base + search}>
-          返回语法中心
-        </Link>
+        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
         <PageHeading
           title={activeModule.title}
           description={moduleDetails[activeModule.id][1]}
@@ -269,37 +264,33 @@ export function GrammarCurriculum({
                     )}
                   </div>
                   <div className="grammar-actions">
-                    {article ? (
-                      <>
-                        <Link
-                          className="button button-quiet"
-                          to={pointPath + search}
-                        >
-                          查看讲解
-                        </Link>
-                        <Link
-                          className="button button-secondary"
-                          to={genderPath}
-                        >
-                          {genderActive ? '继续词性训练' : '进入词性训练'}
-                        </Link>
-                      </>
-                    ) : available ? (
-                      <>
-                        <Link
-                          className="button button-quiet"
-                          to={pointPath + search}
-                        >
-                          查看讲解
-                        </Link>
-                        <Link
-                          className="button button-secondary"
-                          to={`${pointPath}/practice${search}${practicing ? '' : search ? '&setup=1' : '?setup=1'}`}
-                        >
-                          {practicing ? '继续练习' : '直接练习'}
-                        </Link>
-                      </>
-                    ) : (
+                    {(article || available) && (
+                      <Link
+                        className="button button-quiet"
+                        to={pointPath + search}
+                      >
+                        查看讲解
+                      </Link>
+                    )}
+                    {available && (
+                      <Link
+                        className="button button-secondary"
+                        to={
+                          pointPath +
+                          '/practice' +
+                          search +
+                          (practicing ? '' : search ? '&setup=1' : '?setup=1')
+                        }
+                      >
+                        {practicing ? '继续练习' : '直接练习'}
+                      </Link>
+                    )}
+                    {article && (
+                      <Link className="button button-secondary" to={genderPath}>
+                        {genderActive ? '继续词性训练' : '进入词性训练'}
+                      </Link>
+                    )}
+                    {!article && !available && (
                       <span className="grammar-unavailable">待发布</span>
                     )}
                   </div>
@@ -381,10 +372,10 @@ export function GrammarCurriculum({
               (item) =>
                 item.moduleId === id && (!level || item.level === level),
             )
-            const practiced = points.filter((item) =>
-              item.id === 'noun-gender'
-                ? Boolean(gender?.events.length)
-                : progress.has(item.id),
+            const practiced = points.filter(
+              (item) =>
+                progress.has(item.id) ||
+                (item.id === 'noun-gender' && Boolean(gender?.events.length)),
             ).length
             return (
               <li key={id}>

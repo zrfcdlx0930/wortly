@@ -6,6 +6,7 @@ import {
   levelPlan,
 } from '../../content/grammar/curriculum'
 import { grammarCurriculumPilot } from '../../content/grammar/curriculum-pilot'
+import { nounGenderPractice } from '../../content/grammar/noun-gender'
 import { grammarPilot } from '../../content/grammar/pilot'
 import { parseGrammarCatalog } from './catalog'
 import { deepPractice } from '../../content/grammar/deep-practice'
@@ -54,8 +55,18 @@ describe('V3-04 课程目录和隔离样本', () => {
     const demo = grammarCatalogs.demo
     expect(grammarCatalogs.real.questions).toEqual([])
     expect(grammarCatalogs.real.points).toEqual([])
-    expect(demo.points).toHaveLength(6)
-    expect(demo.questions).toHaveLength(52)
+    expect(demo.points).toHaveLength(7)
+    expect(demo.questions).toHaveLength(62)
+    expect(
+      demo.questions.filter(
+        ({ primaryPointId }) => primaryPointId === 'noun-gender',
+      ),
+    ).toHaveLength(10)
+    expect(demo.points.find(({ id }) => id === 'noun-gender')).toMatchObject({
+      level: 'A1',
+      moduleId: 'nouns',
+      sourceRefs: expect.arrayContaining(['dreyer-schmitt-cn-2001-sec-3']),
+    })
     expect(grammarCurriculumPilot.points.map(({ level }) => level)).toEqual(
       curriculumLevels,
     )
@@ -87,8 +98,8 @@ describe('V3-04 课程目录和隔离样本', () => {
         .slice(0, old.points.length)
         .map(({ id, contentVersion }) => [id, contentVersion]),
     ).toEqual([
-      ['present-conjugation', '2.0.0'],
-      ['adjective-endings', '2.0.0'],
+      ['present-conjugation', '3.0.0'],
+      ['adjective-endings', '3.0.0'],
     ])
     for (const sample of demo.points.slice(0, old.points.length)) {
       expect(
@@ -110,7 +121,11 @@ describe('V3-04 课程目录和隔离样本', () => {
     expect(demo.questions.slice(0, old.questions.length)).toEqual(old.questions)
   })
   it('旧试点与深度样本的标准答案均可得分，A1 和 B2 的语序变体均被认可', () => {
-    for (const item of [...grammarCurriculumPilot.questions, ...deepPractice]) {
+    for (const item of [
+      ...grammarCurriculumPilot.questions,
+      ...deepPractice,
+      ...nounGenderPractice,
+    ]) {
       if (item.kind === 'choice') {
         expect(
           gradeGrammar(item, { kind: 'choice', optionId: item.correctOptionId })

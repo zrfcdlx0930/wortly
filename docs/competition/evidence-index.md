@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-04b。
+当前阶段：Wortly-V3.0；当前归档任务：v3-04b-teaching-review。
 
-索引覆盖的内容提交：2c4eb5cf9007f2cca4362b5968a9bfe96be43d39。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：e5a90f5dda00869235b60d1ff4d80d5d2acb3254。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -66,6 +66,7 @@
 - **V3-03 通用语法练习引擎**： [Prompt](prompt-history/v3-03/original-prompt.txt) · [工作摘要](prompt-history/v3-03/work-summary.md) · [可见消息](prompt-history/v3-03/visible-messages-2026-11-30T01-35-41-016Z.md) · 待手动导出
 - **V3-04 语法目录、教材试点与兼容验收**： [Prompt](prompt-history/v3-04/original-prompt.txt) · [工作摘要](prompt-history/v3-04/work-summary.md) · [可见消息](prompt-history/v3-04/visible-messages-2026-11-30T09-39-39-293Z.md) · 待手动导出
 - **语法中心产品体验与教学深度升级**： [Prompt](prompt-history/v3-04b/original-prompt.txt) · [工作摘要](prompt-history/v3-04b/work-summary.md) · [可见消息](prompt-history/v3-04b/visible-messages-2026-11-30T10-12-47-526Z.md) · 待手动导出
+- **语法中心人工验收修订**： [Prompt](prompt-history/v3-04b-teaching-review/original-prompt.txt) · [工作摘要](prompt-history/v3-04b-teaching-review/work-summary.md) · [可见消息](prompt-history/v3-04b-teaching-review/visible-messages-2026-11-30T15-06-39-228Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -511,6 +512,7 @@
 - [typecheck](test-results/2026-11-30T09-41-21-451Z-typecheck.json)：退出码 0，2026-11-30T09:41:21.451Z，7314ms；[原始输出](test-results/2026-11-30T09-41-21-451Z-typecheck.log)
 - [typecheck](test-results/2026-11-30T10-08-17-990Z-typecheck.json)：退出码 0，2026-11-30T10:08:17.990Z，14920ms；[原始输出](test-results/2026-11-30T10-08-17-990Z-typecheck.log)
 - [typecheck](test-results/2026-11-30T10-09-55-693Z-typecheck.json)：退出码 0，2026-11-30T10:09:55.693Z，15082ms；[原始输出](test-results/2026-11-30T10-09-55-693Z-typecheck.log)
+- [typecheck](test-results/2026-11-30T15-08-28-003Z-typecheck.json)：退出码 0，2026-11-30T15:08:28.003Z，10449ms；[原始输出](test-results/2026-11-30T15-08-28-003Z-typecheck.log)
 
 ## 快速入口
 

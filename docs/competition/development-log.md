@@ -392,7 +392,15 @@
 - [实际工作摘要](prompt-history/v3-04b/work-summary.md)
 - [原始 Prompt](prompt-history/v3-04b/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b129e76、2c4eb5c。
+- 已关联提交：b129e76、2c4eb5c、e5a90f5。
+
+## v3-04b-teaching-review · 语法中心人工验收修订
+
+- 阶段：Wortly-V3.0；模块：语法中心。
+- [实际工作摘要](prompt-history/v3-04b-teaching-review/work-summary.md)
+- [原始 Prompt](prompt-history/v3-04b-teaching-review/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -931,3 +939,6 @@
 - 2026-11-30T14:42:35.235Z · followup_captured · v3-04b
 - 2026-11-30T14:44:16.065Z · git_commit · v3-04b · b129e76e440cecc7207b756d5ba9a9bf5b2f97e1
 - 2026-11-30T14:45:27.589Z · git_commit · v3-04b · 2c4eb5cf9007f2cca4362b5968a9bfe96be43d39
+- 2026-11-30T14:59:33.051Z · stage_started · v3-04b-teaching-review
+- 2026-11-30T15:06:39.232Z · visible_messages_captured · v3-04b-teaching-review
+- 2026-11-30T15:08:38.461Z · test_recorded · v3-04b-teaching-review

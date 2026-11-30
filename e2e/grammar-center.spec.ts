@@ -123,3 +123,136 @@ test('深色窄屏可读四格变化表，题量与会话固定，练习进度�
     page.getByRole('link', { name: /^形容词及词尾变化/ }),
   ).toContainText('已练 0')
 })
+
+test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习', async ({
+  page,
+}, testInfo) => {
+  await page.setViewportSize({ width: 320, height: 740 })
+  await page.addInitScript(() =>
+    localStorage.setItem('wortly-appearance-v1', 'dark'),
+  )
+  await page.goto('/#/grammar/modules/nouns?level=A1')
+  const toCenter = page.getByRole('link', { name: '返回语法中心', exact: true })
+  await expect(toCenter).toBeVisible()
+  await expect(toCenter.locator('svg[aria-hidden="true"]')).toHaveCount(1)
+  expect((await toCenter.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+  await expect(toCenter).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
+  await expect(toCenter).toHaveAttribute('href', '#/grammar?level=A1')
+  await page.getByRole('link', { name: '查看讲解', exact: true }).click()
+  const toModule = page.getByRole('link', {
+    name: '返回名词与冠词',
+    exact: true,
+  })
+  await expect(toModule).toHaveAttribute(
+    'href',
+    '#/grammar/modules/nouns?level=A1',
+  )
+  await expect(toModule.locator('svg')).toHaveCount(1)
+  await expect(page.getByText('教学样本', { exact: true })).toBeVisible()
+  await expect(
+    page
+      .getByRole('table', { name: '定冠词如何随格与单复数变化' })
+      .getByRole('row'),
+  ).toHaveCount(5)
+  await expect(
+    page.getByRole('heading', { name: '三个容易错的判断' }),
+  ).toBeVisible()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
+    320,
+  )
+  expect(
+    (await new AxeBuilder({ page }).include('.grammar-lesson').analyze())
+      .violations,
+  ).toEqual([])
+  await page.screenshot({
+    path: testInfo.outputPath('noun-lesson-mobile-dark.png'),
+  })
+  await page.getByRole('link', { name: '前往演示练习' }).click()
+  await expect(page).toHaveURL(
+    /grammar\/demo\/noun-gender\/practice\?level=A1&setup=1$/,
+  )
+  await expect(page.getByText('演示模式', { exact: true })).toBeVisible()
+  await page.getByRole('radio', { name: '全部（10 题）' }).check()
+  await page.getByRole('button', { name: '开始练习', exact: true }).click()
+  const backFromPractice = page.getByRole('link', {
+    name: '返回语法中心',
+    exact: true,
+  })
+  await expect(backFromPractice.locator('svg')).toHaveCount(1)
+  const solutions = [
+    ['radio', 'Das'],
+    ['radio', '表示复数主语'],
+    ['radio', 'das'],
+    ['radio', 'die Balkontür'],
+    ['radio', 'Der'],
+    ['fill', 'die'],
+    ['fill', 'den'],
+    ['fill', 'der'],
+    ['fill', 'Die'],
+  ] as const
+  const feedback = page.locator('.grammar-question').getByRole('status')
+  const submit = page.getByRole('button', { name: '提交答案', exact: true })
+  for (const [kind, answer] of solutions) {
+    if (kind === 'radio')
+      await page.getByRole('radio', { name: answer, exact: true }).check()
+    else await page.getByRole('textbox', { name: /填写定冠词/ }).fill(answer)
+    await submit.click()
+    await expect(feedback).toContainText('回答正确')
+    if (answer === 'den') {
+      await backFromPractice.focus()
+      await page.keyboard.press('Enter')
+      await expect(page).toHaveURL(/grammar\/demo\?level=A1$/)
+      await page.getByRole('link', { name: /^继续学习/ }).click()
+      await expect(feedback).toContainText('回答正确')
+    }
+    await page.getByRole('button', { name: '下一题', exact: true }).click()
+  }
+  const bank = page.getByRole('group', { name: '可用词块' })
+  for (const token of ['der', 'Schlüssel', 'liegt', 'hier.'])
+    await bank.getByRole('button', { name: token, exact: true }).click()
+  await submit.click()
+  await expect(feedback).toContainText('回答正确')
+  await page.getByRole('button', { name: '完成本组' }).click()
+  await expect(page.getByText('首答正确 10 题，已作答 10 题。')).toBeVisible()
+  await expect(
+    page
+      .getByRole('link', { name: '返回语法中心', exact: true })
+      .locator('svg'),
+  ).toHaveCount(1)
+  await page.goto('/#/grammar')
+  await expect(page.getByRole('link', { name: /^名词与冠词/ })).toContainText(
+    '已练 0',
+  )
+})
+
+test('桌面两节修订样本保留旧路径并呈现新增判断步骤', async ({
+  page,
+}, testInfo) => {
+  await page.setViewportSize({ width: 1366, height: 768 })
+  await page.goto('/#/grammar/demo/present-conjugation?level=A1')
+  const back = page.getByRole('link', { name: '返回动词与变位' })
+  await expect(back).toHaveAttribute(
+    'href',
+    '#/grammar/demo/modules/verbs?level=A1',
+  )
+  await expect(back.locator('svg')).toHaveCount(1)
+  await expect(
+    page.getByRole('table', { name: '同一个主语 ich，动词形式不变' }),
+  ).toBeVisible()
+  await expect(
+    page.getByRole('table', { name: '用错时回到哪一步' }),
+  ).toBeVisible()
+  await page.screenshot({
+    path: testInfo.outputPath('verb-lesson-desktop.png'),
+  })
+  await page.goto('/#/grammar/demo/adjective-endings?level=A2')
+  await expect(
+    page.getByRole('link', { name: '返回形容词及词尾变化' }),
+  ).toHaveAttribute('href', '#/grammar/demo/modules/adjectives?level=A2')
+  await expect(
+    page.getByRole('table', { name: '三个问题决定查哪一格' }),
+  ).toBeVisible()
+  await expect(
+    page.getByRole('table', { name: '常见错误与改法' }),
+  ).toBeVisible()
+})

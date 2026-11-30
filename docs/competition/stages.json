@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-04b",
+  "currentStage": "v3-04b-teaching-review",
   "stages": [
     {
       "id": "foundation",
@@ -2034,6 +2034,41 @@
       "reportRefs": [
         "docs/competition/test-results/2026-11-30T10-08-17-990Z-typecheck.json",
         "docs/competition/test-results/2026-11-30T10-09-55-693Z-typecheck.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-04b-teaching-review",
+      "phase": "Wortly-V3.0",
+      "title": "语法中心人工验收修订",
+      "module": "语法中心",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "DESIGN.md",
+        "docs/v3-04-grammar/authoring.md",
+        "docs/v3-04-grammar/sources-teaching-review.md",
+        "src/content/grammar/",
+        "src/domain/grammar/",
+        "src/features/grammar/",
+        "src/features/gender/GenderPage.tsx",
+        "e2e/grammar-center.spec.ts",
+        "e2e/grammar.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/events.jsonl",
+        "docs/competition/development-log.md",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-04b-teaching-review/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-04b-teaching-review.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-04b-teaching-review/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-30T15-08-28-003Z-typecheck.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

@@ -482,3 +482,16 @@
     margin-top: var(--space-2);
   }
 }
+
+.grammar-explanation .grammar-lesson-tip {
+  max-width: none;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--color-brand-soft);
+  color: var(--color-ink);
+  font-weight: 750;
+}
+
+.grammar-lesson-practice {
+  margin-top: var(--space-4);
+}

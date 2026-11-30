@@ -8,6 +8,7 @@ const labels = z.object({ id: grammarId, text }).strict()
 const explanationBlock = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('text'), text }).strict(),
   z.object({ kind: z.literal('heading'), text }).strict(),
+  z.object({ kind: z.literal('tip'), text }).strict(),
   z
     .object({
       kind: z.literal('example'),
