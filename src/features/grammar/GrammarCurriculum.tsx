@@ -1,80 +1,416 @@
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Button } from '../../components/ui'
+import {
+  ArrowRight,
+  ArrowsLeftRight,
+  Article,
+  Clock,
+  Compass,
+  Lightning,
+  ListNumbers,
+  Play,
+  TextAa,
+  TreeStructure,
+  UserCircle,
+} from '@phosphor-icons/react'
+import { Link, useSearchParams } from 'react-router-dom'
+import { Button, DemoNotice, PageHeading } from '../../components/ui'
 import {
   curriculumLevels,
   curriculumPoints,
   grammarCurriculum,
-  levelPlan,
 } from '../../content/grammar/curriculum'
-import type { StudyLevel } from '../../domain/lexicon/study-levels'
+import { genderPool, weakIds } from '../../domain/gender/model'
+import type { GrammarCatalog } from '../../domain/grammar/catalog'
+import { grammarCatalogs } from '../../domain/grammar/library'
+import { grammarQuestion, pointProgress } from '../../domain/grammar/progress'
+import type { GrammarProgress } from '../../domain/grammar/progress'
+import { useLearning } from '../learning/context'
+
+const moduleDetails = {
+  nouns: [Article, '名词的性、数与冠词'],
+  verbs: [Lightning, '人称变位、助动词与动词搭配'],
+  adjectives: [TextAa, '形容词词尾、比较与最高级'],
+  pronouns: [UserCircle, '用代词指人、指物与回指'],
+  prepositions: [Compass, '地点、方向与介词支配的格'],
+  tenses: [Clock, '现在、过去与将来的表达'],
+  sentences: [ListNumbers, '动词位置、主从句与连接词'],
+  advanced: [TreeStructure, '被动、虚拟式与进阶结构'],
+} as const
+const levels = ['全部', ...curriculumLevels] as const
+const grammarSampleIds = new Set(
+  grammarCatalogs.demo.points.map(({ id }) => id),
+)
+
+type Props = {
+  base: string
+  moduleId?: string
+  catalog: GrammarCatalog
+  current: GrammarProgress
+  progress: ReturnType<typeof pointProgress>
+  activePoint: string | null | undefined
+  weakPage: boolean
+  startReinforcement: (id: string) => Promise<void>
+}
 
 export function GrammarCurriculum({
-  available,
-}: {
-  available: readonly string[]
-}) {
-  const [level, setLevel] = useState<StudyLevel>('A1')
-  const points = curriculumPoints.filter((item) => item.level === level)
-  const [min, max] = levelPlan[level].questions
+  base,
+  moduleId,
+  catalog,
+  current,
+  progress,
+  activePoint,
+  weakPage,
+  startReinforcement,
+}: Props) {
+  const [params, setParams] = useSearchParams()
+  const { scope, snapshot, pool, busy } = useLearning()
+  const demo = scope === 'demo'
+  const level = curriculumLevels.find((item) => item === params.get('level'))
+  const search = level ? `?level=${level}` : ''
+  const activeModule = grammarCurriculum.find(({ id }) => id === moduleId)
+  const gender = snapshot?.gender
+  const genderPath = `${base}/modules/nouns/gender${search}`
+  const genderActive = gender?.session && gender.session.phase !== 'complete'
+  const trainableNouns = new Set(genderPool(pool, scope).map(({ id }) => id))
+  const pendingNouns = gender
+    ? weakIds(gender).filter((id) => trainableNouns.has(id)).length
+    : 0
+  const weak = [...progress.entries()]
+    .filter(([, record]) => record.weak)
+    .sort(
+      ([, a], [, b]) =>
+        b.lastError!.sessionNumber - a.lastError!.sessionNumber ||
+        b.lastError!.step - a.lastError!.step,
+    )
+  const activeLesson = catalog.points.find(({ id }) => id === activePoint)
+  const previousLesson =
+    current.session &&
+    catalog.points.find(({ id }) => id === current.session?.pointId)
+  const suggestedPath = demo ? `${base}/modules/verbs` : `${base}/modules/nouns`
+  const nextPath = activeLesson
+    ? `${base}/${activeLesson.id}/practice`
+    : genderActive
+      ? genderPath
+      : previousLesson
+        ? `${base}/${previousLesson.id}`
+        : suggestedPath
 
-  return (
-    <details className="learning-start-panel grammar-section grammar-curriculum">
-      <summary>A1–B2 课程目录（{curriculumPoints.length} 点）</summary>
-      <div
-        className="grammar-actions grammar-curriculum-levels"
-        role="group"
-        aria-label="课程等级"
-      >
-        {curriculumLevels.map((item) => (
-          <Button
-            key={item}
-            variant={level === item ? 'primary' : 'secondary'}
-            aria-pressed={level === item}
-            onClick={() => setLevel(item)}
-          >
-            {item}
-          </Button>
-        ))}
-      </div>
-      <p>
-        {level} · {points.length} 个知识点 · 每点建议 {min}–{max} 题
-      </p>
-      {grammarCurriculum.map((module) => {
-        const rows = points.filter(({ moduleId }) => moduleId === module.id)
-        if (!rows.length) return null
-        return (
-          <details key={level + module.id}>
-            <summary>
-              {module.title}（{rows.length}）
-            </summary>
+  const filter = (
+    <div className="grammar-levels" role="group" aria-label="课程等级">
+      {levels.map((item) => (
+        <Button
+          key={item}
+          variant={item === (level ?? '全部') ? 'primary' : 'quiet'}
+          aria-pressed={item === (level ?? '全部')}
+          onClick={() =>
+            setParams(item === '全部' ? {} : { level: item }, { replace: true })
+          }
+        >
+          {item}
+        </Button>
+      ))}
+    </div>
+  )
+  const modeLink = (
+    <Link
+      className="button button-secondary"
+      to={demo ? '/grammar' : '/grammar/demo' + search}
+    >
+      {demo ? '返回正式语法中心' : '体验语法样题'}
+      <ArrowRight size={18} aria-hidden="true" />
+    </Link>
+  )
+  const notice = demo && (
+    <DemoNotice>课程样本供验收。练习进度保存在独立演示库。</DemoNotice>
+  )
+
+  if (weakPage) {
+    const errors = current.attempts
+      .filter(({ outcome }) => outcome === 'incorrect')
+      .sort((a, b) => b.sessionNumber - a.sessionNumber || b.step - a.step)
+    return (
+      <div className="learning-page grammar-page">
+        <Link className="back-link" to={base + search}>
+          返回语法中心
+        </Link>
+        <PageHeading
+          title="弱项强化"
+          description="用新的练习巩固答错过的规则。"
+        />
+        {notice}
+        {activeLesson && (
+          <Link className="button button-secondary" to={nextPath}>
+            继续未完成的语法练习
+          </Link>
+        )}
+        <section className="learning-start-panel grammar-section">
+          <h2>待强化知识点</h2>
+          {!weak.length && <p>暂时没有待强化的知识点。</p>}
+          {weak.length > 0 && (
             <ul className="grammar-list">
-              {rows.map((item) => (
-                <li key={item.id}>
+              {weak.map(([id, record]) => (
+                <li key={id}>
                   <div>
-                    <h3>{item.title}</h3>
-                    <p>{item.goal}</p>
+                    <h3>
+                      {catalog.points.find((item) => item.id === id)!.title}
+                    </h3>
+                    <p>
+                      已在 {record.successfulSessions.size} / 2
+                      个后续会话首次答对
+                    </p>
                   </div>
-                  {available.includes(item.id) ? (
-                    <Link
-                      className="button button-secondary"
-                      to={'/grammar/demo/' + item.id}
-                    >
-                      查看样本
-                    </Link>
-                  ) : item.id === 'noun-gender' ? (
-                    <Link className="button button-secondary" to="/gender/demo">
-                      进入词性训练
-                    </Link>
-                  ) : (
-                    <span className="muted">规划中</span>
-                  )}
+                  <Button
+                    variant="secondary"
+                    disabled={busy || Boolean(activePoint)}
+                    onClick={() => void startReinforcement(id)}
+                  >
+                    开始强化
+                  </Button>
                 </li>
               ))}
             </ul>
+          )}
+          {pendingNouns > 0 && (
+            <Link className="button button-secondary" to={genderPath}>
+              冠词专项 · {pendingNouns} 词待强化
+            </Link>
+          )}
+        </section>
+        {errors.length > 0 && (
+          <details className="learning-start-panel grammar-section">
+            <summary>错题记录（{errors.length}）</summary>
+            <ul className="grammar-list">
+              {errors.map((attempt) => {
+                const question = grammarQuestion(catalog, attempt.question)!
+                return (
+                  <li key={attempt.id}>
+                    <div>
+                      <Link to={`${base}/${attempt.primaryPointId}${search}`}>
+                        {question.prompt}
+                      </Link>
+                      <p>{question.explanation}</p>
+                    </div>
+                  </li>
+                )
+              })}
+            </ul>
           </details>
-        )
-      })}
-    </details>
+        )}
+      </div>
+    )
+  }
+
+  if (moduleId) {
+    if (!activeModule)
+      return (
+        <section className="empty-page">
+          <PageHeading
+            title="这个语法模块暂不可用"
+            description="返回语法中心，选择其他模块。"
+          />
+          <Link className="back-link" to={base + search}>
+            返回语法中心
+          </Link>
+        </section>
+      )
+    const rows = curriculumPoints.filter(
+      (item) => item.moduleId === moduleId && (!level || item.level === level),
+    )
+    const hasSamples = rows.some(({ id }) => grammarSampleIds.has(id))
+    return (
+      <div className="grammar-page grammar-module">
+        <Link className="back-link" to={base + search}>
+          返回语法中心
+        </Link>
+        <PageHeading
+          title={activeModule.title}
+          description={moduleDetails[activeModule.id][1]}
+        />
+        {notice}
+        <div className="grammar-module-toolbar">
+          {filter}
+          {!demo && hasSamples && (
+            <Link
+              className="button button-secondary"
+              to={`/grammar/demo/modules/${moduleId}${search}`}
+            >
+              体验本模块样本 <ArrowRight size={18} aria-hidden="true" />
+            </Link>
+          )}
+        </div>
+        {!rows.length ? (
+          <p className="learning-start-panel">
+            这个模块没有 {level} 知识点，切换等级可查看其他内容。
+          </p>
+        ) : (
+          <ul className="grammar-module-list">
+            {rows.map((item) => {
+              const available = catalog.points.some(({ id }) => id === item.id)
+              const attempts = progress.get(item.id)
+              const article = item.id === 'noun-gender'
+              const pointPath = `${base}/${item.id}`
+              const practicing = activePoint === item.id
+              return (
+                <li key={item.id} className="grammar-module-row">
+                  <span className="grammar-level-mark">{item.level}</span>
+                  <div className="grammar-module-row-copy">
+                    <h2>{item.title}</h2>
+                    <p>{item.goal}</p>
+                    {article && (
+                      <p>
+                        已作答 {gender?.events.length ?? 0} 次 · 待强化{' '}
+                        {pendingNouns} 词
+                      </p>
+                    )}
+                    {attempts && (
+                      <p>
+                        已作答 {attempts.correct + attempts.wrong} 题 · 首答正确{' '}
+                        {attempts.correct} 题
+                      </p>
+                    )}
+                  </div>
+                  <div className="grammar-actions">
+                    {article ? (
+                      <>
+                        <Link
+                          className="button button-quiet"
+                          to={pointPath + search}
+                        >
+                          查看讲解
+                        </Link>
+                        <Link
+                          className="button button-secondary"
+                          to={genderPath}
+                        >
+                          {genderActive ? '继续词性训练' : '进入词性训练'}
+                        </Link>
+                      </>
+                    ) : available ? (
+                      <>
+                        <Link
+                          className="button button-quiet"
+                          to={pointPath + search}
+                        >
+                          查看讲解
+                        </Link>
+                        <Link
+                          className="button button-secondary"
+                          to={`${pointPath}/practice${search}${practicing ? '' : search ? '&setup=1' : '?setup=1'}`}
+                        >
+                          {practicing ? '继续练习' : '直接练习'}
+                        </Link>
+                      </>
+                    ) : (
+                      <span className="grammar-unavailable">待发布</span>
+                    )}
+                  </div>
+                </li>
+              )
+            })}
+          </ul>
+        )}
+      </div>
+    )
+  }
+
+  return (
+    <div className="grammar-center">
+      <div className="grammar-center-heading">
+        <PageHeading
+          title={demo ? '语法学习 · 课程演示' : '语法学习'}
+          description={
+            demo
+              ? '从词尾到语序，一步一步读懂德语。'
+              : '从词尾到语序，学会德语句子是怎么搭成的。'
+          }
+        >
+          {modeLink}
+        </PageHeading>
+      </div>
+      {notice}
+      <div className="grammar-shortcuts">
+        <Link className="grammar-shortcut grammar-shortcut-main" to={nextPath}>
+          <span className="section-icon">
+            <Play size={23} weight="duotone" aria-hidden="true" />
+          </span>
+          <span>
+            <strong>继续学习</strong>
+            <span>
+              {activeLesson?.title ??
+                (genderActive
+                  ? '继续 Der / Die / Das 词性训练'
+                  : (previousLesson?.title ??
+                    (demo ? '从动词现在时变位开始' : '从名词与冠词开始')))}
+            </span>
+          </span>
+          <ArrowRight size={21} aria-hidden="true" />
+        </Link>
+        <Link className="grammar-shortcut" to={base + '/weak' + search}>
+          <span className="section-icon">
+            <ArrowsLeftRight size={23} weight="duotone" aria-hidden="true" />
+          </span>
+          <span>
+            <strong>弱项强化</strong>
+            <span>
+              {weak.length || pendingNouns
+                ? `${weak.length} 个知识点 · ${pendingNouns} 个冠词练习词`
+                : '暂无待强化内容'}
+            </span>
+          </span>
+          <ArrowRight size={21} aria-hidden="true" />
+        </Link>
+      </div>
+      <section aria-labelledby="grammar-modules-title">
+        <div className="grammar-center-toolbar">
+          <div>
+            <h2 id="grammar-modules-title">语法模块</h2>
+            <p aria-live="polite">
+              {
+                curriculumPoints.filter(
+                  (item) => !level || item.level === level,
+                ).length
+              }{' '}
+              个知识点{demo ? '' : ' · 正式课程分批发布'}
+            </p>
+          </div>
+          {filter}
+        </div>
+        <ul className="grammar-module-grid">
+          {grammarCurriculum.map(({ id, title }) => {
+            const [Icon, description] = moduleDetails[id]
+            const points = curriculumPoints.filter(
+              (item) =>
+                item.moduleId === id && (!level || item.level === level),
+            )
+            const practiced = points.filter((item) =>
+              item.id === 'noun-gender'
+                ? Boolean(gender?.events.length)
+                : progress.has(item.id),
+            ).length
+            return (
+              <li key={id}>
+                <Link
+                  className="grammar-module-card"
+                  to={`${base}/modules/${id}${search}`}
+                >
+                  <span className="section-icon">
+                    <Icon size={22} weight="duotone" aria-hidden="true" />
+                  </span>
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                  <span className="grammar-module-card-foot">
+                    <span>
+                      {points.length
+                        ? `${points.length} 个知识点 · 已练 ${practiced}`
+                        : `本模块暂无 ${level} 内容`}
+                    </span>
+                    <ArrowRight size={18} aria-hidden="true" />
+                  </span>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+    </div>
   )
 }

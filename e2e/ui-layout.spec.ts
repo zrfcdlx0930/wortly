@@ -18,7 +18,8 @@ test('完成演示并刷新后，正常页面仍是未开始状态', async ({ pa
   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
   await expect(page.getByText('暂无数据', { exact: true })).toHaveCount(3)
   await expect(page.getByRole('progressbar')).toHaveCount(0)
-  await page.getByRole('link', { name: '主题词库', exact: true }).click()
+  await page.getByRole('link', { name: '词汇学习', exact: true }).click()
+  await page.getByRole('link', { name: /^主题词库/ }).click()
   await expect(page.locator('.published-count')).toHaveCount(8)
   await expect(page.locator('.published-count')).toHaveText(
     [22, 29, 25, 33, 30, 17, 29, 15].map((count) => `${count} 个已发布`),
@@ -112,7 +113,7 @@ test('低窗口、200% 等效视口与放大字体下保留完整可滚动内容
               ? page.locator('.panel-footnote')
               : route === '/library'
                 ? page.locator('.inline-callout')
-                : page.locator('.home-gender-entry')
+                : page.locator('.home-library-entry')
       await tail.scrollIntoViewIfNeeded()
       const bounds = await tail.boundingBox()
       expect(bounds).not.toBeNull()

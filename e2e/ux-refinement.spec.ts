@@ -112,7 +112,7 @@ for (const [width, height] of [
         '.initial-state-notice': 14,
         ...(phase === 'before'
           ? { '.home-learning-links': 14 }
-          : { '.home-gender-entry p': 15 }),
+          : { '.home-library-entry p': 15 }),
       })
       if (phase === 'after') {
         await expect(page.locator('.daily-description')).toContainText(
@@ -121,8 +121,7 @@ for (const [width, height] of [
         expect(
           (await page
             .getByRole('link', {
-              name: '开始词性训练',
-              exact: true,
+              name: /^主题词库/,
             })
             .boundingBox())!.height,
         ).toBeGreaterThanOrEqual(44)

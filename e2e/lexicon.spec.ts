@@ -88,7 +88,7 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(
     page
       .getByRole('navigation', { name: '主导航' })
-      .getByRole('link', { name: '主题词库' }),
+      .getByRole('link', { name: '词汇学习' }),
   ).toHaveAttribute('aria-current', 'page')
   await expect(page.locator('.entry-list li')).toHaveCount(29)
   await page.getByRole('link', { name: /der Apfel/ }).click()

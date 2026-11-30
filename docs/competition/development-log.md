@@ -384,7 +384,15 @@
 - [实际工作摘要](prompt-history/v3-04/work-summary.md)
 - [原始 Prompt](prompt-history/v3-04/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：a7dfc64、01668e1。
+- 已关联提交：a7dfc64、01668e1、ade24da。
+
+## v3-04b · 语法中心产品体验与教学深度升级
+
+- 阶段：Wortly-V3.0；模块：语法中心。
+- [实际工作摘要](prompt-history/v3-04b/work-summary.md)
+- [原始 Prompt](prompt-history/v3-04b/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -916,3 +924,8 @@
 - 2026-11-30T09:41:28.772Z · test_recorded · v3-04
 - 2026-11-30T09:43:09.582Z · git_commit · v3-04 · a7dfc64ecdbd849e75dbeecf0135c091c7919cfd
 - 2026-11-30T09:44:24.084Z · git_commit · v3-04 · 01668e1937a776513e3685ad051e207d0ca67eee
+- 2026-11-30T09:57:46.143Z · stage_started · v3-04b
+- 2026-11-30T10:08:32.919Z · test_recorded · v3-04b
+- 2026-11-30T10:10:10.783Z · test_recorded · v3-04b
+- 2026-11-30T10:12:47.533Z · visible_messages_captured · v3-04b
+- 2026-11-30T14:42:35.235Z · followup_captured · v3-04b

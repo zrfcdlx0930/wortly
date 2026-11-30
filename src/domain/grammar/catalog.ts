@@ -7,10 +7,19 @@ export const grammarVersion = z.string().regex(/^\d+\.\d+\.\d+$/)
 const labels = z.object({ id: grammarId, text }).strict()
 const explanationBlock = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('text'), text }).strict(),
-  z.object({ kind: z.literal('example'), de: text, zh: text }).strict(),
+  z.object({ kind: z.literal('heading'), text }).strict(),
+  z
+    .object({
+      kind: z.literal('example'),
+      de: text,
+      zh: text,
+      steps: z.array(text).min(1).optional(),
+    })
+    .strict(),
   z
     .object({
       kind: z.literal('table'),
+      title: text.optional(),
       columns: z.array(text).min(1),
       rows: z.array(z.array(text).min(1)).min(1),
     })

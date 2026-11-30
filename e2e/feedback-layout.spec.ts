@@ -110,11 +110,8 @@ for (const [width, height, theme] of [
         page.getByRole('heading', { name: '从生活里，认识德语' }),
       ).toHaveCount(0)
       await expect(page.locator('.theme-preview')).toHaveCount(0)
-      await expect(page.locator('.home-gender-entry')).toHaveCount(1)
-      const link = page
-        .locator('.home-gender-entry')
-        .getByRole('link', { name: '开始词性训练', exact: true })
-      await expect(link).toHaveAttribute('href', '#/gender')
+      const link = page.getByRole('link', { name: /^主题词库/ })
+      await expect(link).toHaveAttribute('href', '#/library')
       if (width >= 1024) {
         await inside(page, link)
         expect(
@@ -185,11 +182,11 @@ for (const [width, height, theme] of [
       await page
         .getByRole('link', { name: 'Der / Die / Das 词性训练', exact: true })
         .click()
-    else
-      await page
-        .locator('.home-gender-entry')
-        .getByRole('link', { name: '开始词性训练', exact: true })
-        .click()
+    else {
+      await page.getByRole('link', { name: '语法学习', exact: true }).click()
+      await page.getByRole('link', { name: /^名词与冠词/ }).click()
+      await page.getByRole('link', { name: '进入词性训练' }).click()
+    }
     await page
       .getByRole('button', { name: '开始词性训练', exact: true })
       .click()

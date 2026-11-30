@@ -8,6 +8,13 @@ import {
 import { grammarCurriculumPilot } from '../../content/grammar/curriculum-pilot'
 import { grammarPilot } from '../../content/grammar/pilot'
 import { parseGrammarCatalog } from './catalog'
+import { deepPractice } from '../../content/grammar/deep-practice'
+import {
+  applyGrammar,
+  assertGrammarProgress,
+  emptyGrammar,
+  practiceRoundSizes,
+} from './progress'
 import { gradeGrammar } from './grading'
 import { grammarCatalogs } from './library'
 
@@ -48,7 +55,7 @@ describe('V3-04 课程目录和隔离样本', () => {
     expect(grammarCatalogs.real.questions).toEqual([])
     expect(grammarCatalogs.real.points).toEqual([])
     expect(demo.points).toHaveLength(6)
-    expect(demo.questions).toHaveLength(20)
+    expect(demo.questions).toHaveLength(52)
     expect(grammarCurriculumPilot.points.map(({ level }) => level)).toEqual(
       curriculumLevels,
     )
@@ -75,11 +82,35 @@ describe('V3-04 课程目录和隔离样本', () => {
       ).toEqual(['choice', 'fill', 'order'])
     }
     const old = parseGrammarCatalog({ modules: demo.modules, ...grammarPilot })
-    expect(demo.points.slice(0, old.points.length)).toEqual(old.points)
+    expect(
+      demo.points
+        .slice(0, old.points.length)
+        .map(({ id, contentVersion }) => [id, contentVersion]),
+    ).toEqual([
+      ['present-conjugation', '2.0.0'],
+      ['adjective-endings', '2.0.0'],
+    ])
+    for (const sample of demo.points.slice(0, old.points.length)) {
+      expect(
+        sample.blocks.filter(({ kind }) => kind === 'heading').length,
+      ).toBeGreaterThanOrEqual(5)
+      expect(
+        sample.blocks.filter(
+          (block) => block.kind === 'example' && block.steps?.length,
+        ).length,
+      ).toBeGreaterThanOrEqual(3)
+    }
+    expect(
+      old.points.map(
+        ({ id }) =>
+          demo.questions.filter(({ primaryPointId }) => primaryPointId === id)
+            .length,
+      ),
+    ).toEqual([16, 24])
     expect(demo.questions.slice(0, old.questions.length)).toEqual(old.questions)
   })
-  it('四组样本的标准答案均可得分，A1 和 B2 的语序变体均被认可', () => {
-    for (const item of grammarCurriculumPilot.questions) {
+  it('旧试点与深度样本的标准答案均可得分，A1 和 B2 的语序变体均被认可', () => {
+    for (const item of [...grammarCurriculumPilot.questions, ...deepPractice]) {
       if (item.kind === 'choice') {
         expect(
           gradeGrammar(item, { kind: 'choice', optionId: item.correctOptionId })
@@ -118,4 +149,40 @@ describe('V3-04 课程目录和隔离样本', () => {
       expect(order.kind === 'order' && order.acceptedOrders.length).toBe(2)
     }
   })
+})
+
+it('题量适配题库，旧会话题目列表在扩充后仍按原版本和数量恢复', () => {
+  expect([3, 5, 10, 16, 20, 24].map(practiceRoundSizes)).toEqual([
+    [],
+    [],
+    [5],
+    [5, 10],
+    [5, 10],
+    [5, 10, 20],
+  ])
+  const start = {
+    type: 'start',
+    sessionId: 'b08163bd-3b05-42a4-84c6-7130f446312d',
+    pointId: 'present-conjugation',
+    mode: 'practice',
+    scope: 'demo',
+    expectedRevision: 0,
+    at: '2026-11-30T00:00:00.000Z',
+  } as const
+  const demo = grammarCatalogs.demo
+  const old = parseGrammarCatalog({ modules: demo.modules, ...grammarPilot })
+  const initial = emptyGrammar('demo')
+  const legacy = applyGrammar(initial, start, old).progress
+  expect(legacy.session?.items).toHaveLength(4)
+  expect(() => assertGrammarProgress(legacy, 'demo', demo)).not.toThrow()
+  const chosen = applyGrammar(
+    initial,
+    { ...start, questionCount: 5 },
+    demo,
+  ).progress
+  expect(chosen.session?.items).toHaveLength(5)
+  expect(chosen.session?.items.slice(0, 4)).toEqual(legacy.session?.items)
+  expect(() =>
+    applyGrammar(initial, { ...start, questionCount: 20 }, demo),
+  ).toThrow('题量')
 })

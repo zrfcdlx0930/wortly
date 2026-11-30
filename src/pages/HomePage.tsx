@@ -1,5 +1,6 @@
 import {
   ArrowUpRight,
+  Books,
   Fire,
   ArrowClockwise,
   Check,
@@ -70,7 +71,7 @@ export function HomePage() {
       </PageHeading>
       {!Object.keys(data.progress).length && !active && showNewWordIntro && (
         <InitialStateNotice>
-          先从每日新词开始，熟悉后再尝试词性训练。
+          先从每日新词开始，也可以按主题浏览词汇。
         </InitialStateNotice>
       )}
       <div className="home-grid">
@@ -192,26 +193,20 @@ export function HomePage() {
           </section>
         </div>
       </div>
-      <section
-        className="home-gender-entry"
-        aria-labelledby="home-gender-title"
-      >
+      <Link className="home-library-entry" to="/library">
+        <span className="section-icon">
+          <Books size={24} aria-hidden="true" />
+        </span>
         <div>
-          <h2 id="home-gender-title">
-            <span lang="de">Der / Die / Das</span> 词性训练
-          </h2>
-          <p>看名词、选冠词，单独练习词性判断。</p>
+          <h2>主题词库</h2>
+          <p>按生活主题浏览词汇、例句与词卡。</p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <Link className="button button-secondary" to="/grammar">
-            语法中心
-          </Link>
-          <Link className="button button-primary" to="/gender">
-            开始词性训练
-            <ArrowUpRight size={20} aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
+        <ArrowUpRight
+          className="home-library-arrow"
+          size={20}
+          aria-hidden="true"
+        />
+      </Link>
     </div>
   )
 }

@@ -1,4 +1,4 @@
-import { render, screen, within, fireEvent } from '@testing-library/react'
+import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter, useLocation } from 'react-router-dom'
 import { describe, expect, it, vi } from 'vitest'
 import { HomePage } from './HomePage'
@@ -71,7 +71,7 @@ function activeState(flow: 'learn' | 'review' | 'reinforce'): LearningState {
 }
 
 describe('首页入口保留原调度及只读行为', () => {
-  it('新用户可开始正式学习，进入独立词性训练不提交学习事件', () => {
+  it('新用户可开始正式学习，浏览主题词库不提交学习事件', () => {
     const value = open()
     const before = structuredClone(value.data)
     expect(screen.getByRole('link', { name: '开始学习' })).toHaveAttribute(
@@ -85,14 +85,10 @@ describe('首页入口保留原调度及只读行为', () => {
     expect(
       screen.queryByRole('heading', { name: '从生活里，认识德语' }),
     ).not.toBeInTheDocument()
-    const training = within(
-      screen
-        .getByRole('heading', { name: 'Der / Die / Das 词性训练' })
-        .closest('section')!,
-    ).getByRole('link', { name: '开始词性训练' })
-    expect(training).toHaveAttribute('href', '/gender')
-    fireEvent.click(training)
-    expect(screen.getByLabelText('当前路径')).toHaveTextContent('/gender')
+    const library = screen.getByRole('link', { name: /^主题词库/ })
+    expect(library).toHaveAttribute('href', '/library')
+    fireEvent.click(library)
+    expect(screen.getByLabelText('当前路径')).toHaveTextContent('/library')
     expect(value.send).not.toHaveBeenCalled()
     expect(value.data).toEqual(before)
   })

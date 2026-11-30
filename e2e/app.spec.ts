@@ -9,10 +9,17 @@ test('三个主导航、设置与返回', async ({ page }) => {
   await expect(
     page.getByRole('heading', { name: 'Hallo，今天也见面了。' }),
   ).toBeVisible()
-  await page.getByRole('link', { name: '主题词库', exact: true }).click()
+  await page.getByRole('link', { name: /^主题词库/ }).click()
   await expect(page.getByRole('article')).toHaveCount(8)
   await expect(
-    page.getByRole('link', { name: '主题词库', exact: true }),
+    page.getByRole('link', { name: '词汇学习', exact: true }),
+  ).toHaveAttribute('aria-current', 'page')
+  await page.getByRole('link', { name: '语法学习', exact: true }).click()
+  await expect(
+    page.getByRole('heading', { name: '语法学习', exact: true }),
+  ).toBeVisible()
+  await expect(
+    page.getByRole('link', { name: '语法学习', exact: true }),
   ).toHaveAttribute('aria-current', 'page')
   await page.getByRole('link', { name: '学习记录', exact: true }).click()
   await expect(

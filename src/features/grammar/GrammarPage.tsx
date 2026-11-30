@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import type { RefObject } from 'react'
 import {
-  BackLink,
-  Button,
-  DemoNotice,
-  PageHeading,
-  Progress,
-} from '../../components/ui'
-import { genderStats, weakIds } from '../../domain/gender/model'
+  Link,
+  useLocation,
+  useNavigate,
+  useParams,
+  useSearchParams,
+} from 'react-router-dom'
+import { Button, DemoNotice, PageHeading, Progress } from '../../components/ui'
 import { gradeGrammar } from '../../domain/grammar/grading'
 import type {
   GrammarAnswer,
@@ -18,6 +18,7 @@ import {
   emptyGrammar,
   grammarQuestion,
   pointProgress,
+  practiceRoundSizes,
 } from '../../domain/grammar/progress'
 import type { GrammarCommand } from '../../domain/grammar/progress'
 import type { GrammarPoint } from '../../domain/grammar/catalog'
@@ -43,17 +44,25 @@ function Explanation({ point }: { point: GrammarPoint }) {
       aria-label="语法讲解"
     >
       {point.blocks.map((block, index) => {
+        if (block.kind === 'heading') return <h2 key={index}>{block.text}</h2>
         if (block.kind === 'text') return <p key={index}>{block.text}</p>
         if (block.kind === 'example')
           return (
             <blockquote key={index}>
               <strong lang="de">{block.de}</strong>
               <p>{block.zh}</p>
+              {block.steps && (
+                <ol>
+                  {block.steps.map((step) => (
+                    <li key={step}>{step}</li>
+                  ))}
+                </ol>
+              )}
             </blockquote>
           )
         return (
           <table key={index}>
-            <caption>变化表</caption>
+            <caption>{block.title ?? '变化表'}</caption>
             <thead>
               <tr>
                 {block.columns.map((column) => (
@@ -91,7 +100,12 @@ export default function GrammarPage({
   practice?: boolean
 }) {
   const { scope, snapshot, ready, error, busy, runStorage } = useLearning()
-  const { pointId } = useParams()
+  const { pointId, moduleId } = useParams()
+  const { pathname } = useLocation()
+  const [searchParams] = useSearchParams()
+  const setup = searchParams.has('setup')
+  const level = searchParams.get('level')
+  const search = level ? '?' + new URLSearchParams({ level }) : ''
   const navigate = useNavigate()
   const catalog = grammarCatalogs[scope]
   const current = snapshot?.grammar ?? emptyGrammar(scope)
@@ -120,7 +134,7 @@ export default function GrammarPage({
   const errorText = notice?.key === stepKey ? notice.text : ''
   useEffect(() => {
     if (practice) title.current?.focus({ preventScroll: true })
-  }, [practice, stepKey])
+  }, [practice, setup, stepKey])
 
   async function execute(intent: GrammarIntent) {
     if (pending.current || !runStorage) return false
@@ -159,9 +173,13 @@ export default function GrammarPage({
     }
   }
 
-  async function start(id: string, mode: 'practice' | 'reinforce') {
+  async function start(
+    id: string,
+    mode: 'practice' | 'reinforce',
+    questionCount?: 5 | 10 | 20,
+  ) {
     if (activePoint === id) {
-      navigate(`${base}/${id}/practice`)
+      navigate(`${base}/${id}/practice${search}`, { replace: setup })
       return
     }
     if (
@@ -170,13 +188,46 @@ export default function GrammarPage({
         sessionId: crypto.randomUUID(),
         pointId: id,
         mode,
+        questionCount,
       })
     ) {
-      navigate(`${base}/${id}/practice`)
+      navigate(`${base}/${id}/practice${search}`, { replace: setup })
     }
   }
 
   if (!ready || error) return <LearningStorageStatus />
+  if (pointId === 'noun-gender' && !practice)
+    return (
+      <div className="learning-page grammar-page grammar-lesson">
+        <Link className="back-link" to={base + '/modules/nouns' + search}>
+          返回名词与冠词
+        </Link>
+        <PageHeading title="名词词性与定冠词" description="A1 · 名词与冠词">
+          <Link
+            className="button button-primary"
+            to={base + '/modules/nouns/gender' + search}
+          >
+            进入词性训练
+          </Link>
+        </PageHeading>
+        {scope === 'demo' && (
+          <DemoNotice>练习进度保存在独立演示库。</DemoNotice>
+        )}
+        <section className="learning-start-panel grammar-explanation">
+          <h2>把冠词和名词一起记</h2>
+          <p>
+            德语名词有阳性、阴性、中性。第一格单数里，三类名词分别用
+            der、die、das。词性属于词本身，例如椅子是 der Stuhl，门是 die
+            Tür，窗是 das Fenster。
+          </p>
+          <h2>练习时先认词，再选冠词</h2>
+          <p>
+            看到 Fenster，可以先在心里读出 das Fenster，再选择
+            das。这里练习的是名词词性。以后学到格，同一个名词前可能出现其他冠词形式，它原本的词性依然相同。
+          </p>
+        </section>
+      </div>
+    )
   if (pointId && !point)
     return (
       <section className="empty-page">
@@ -184,7 +235,7 @@ export default function GrammarPage({
           title="这个语法知识点暂不可用"
           description="请从语法中心选择可练习的内容。"
         />
-        <Link className="button button-secondary" to={base}>
+        <Link className="button button-secondary" to={base + search}>
           返回语法中心
         </Link>
       </section>
@@ -195,7 +246,8 @@ export default function GrammarPage({
       {errorText}
     </p>
   )
-  const pointPath = point && `${base}/${point.id}`
+  const pointPath = `${base}/${pointId}`
+  const setupPath = `${pointPath}/practice?${new URLSearchParams(level ? { level, setup: '1' } : { setup: '1' })}`
   const otherActive = activePoint && activePoint !== point?.id
   if (practice && point && session?.pointId === point.id && !question)
     return (
@@ -204,13 +256,14 @@ export default function GrammarPage({
           title="练习题目版本不可用"
           description="当前会话和历史记录已保留，请使用包含该题版本的应用继续。"
         />
-        <Link className="button button-secondary" to={base}>
+        <Link className="button button-secondary" to={base + search}>
           返回语法中心
         </Link>
       </section>
     )
   if (
     practice &&
+    (!setup || session?.phase !== 'complete') &&
     point &&
     session?.pointId === point.id &&
     question &&
@@ -222,7 +275,7 @@ export default function GrammarPage({
       )
       return (
         <div className="learning-page grammar-page">
-          <Link className="back-link" to={base}>
+          <Link className="back-link" to={base + search}>
             返回语法中心
           </Link>
           <PageHeading title="本组语法练习已结束" description={point.title} />
@@ -236,12 +289,9 @@ export default function GrammarPage({
               题，已作答 {results.length} 题。
             </p>
             <div className="study-links">
-              <Button
-                disabled={busy}
-                onClick={() => void start(point.id, 'practice')}
-              >
+              <Link className="button button-primary" to={setupPath}>
                 再练一组
-              </Button>
+              </Link>
               {progress.get(point.id)?.weak && (
                 <Button
                   variant="secondary"
@@ -251,7 +301,7 @@ export default function GrammarPage({
                   强化这个知识点
                 </Button>
               )}
-              <Link className="button button-secondary" to={pointPath!}>
+              <Link className="button button-secondary" to={pointPath + search}>
                 查看讲解
               </Link>
             </div>
@@ -262,7 +312,7 @@ export default function GrammarPage({
     }
     return (
       <div className="learning-page grammar-page">
-        <Link className="back-link" to={base}>
+        <Link className="back-link" to={base + search}>
           返回语法中心
         </Link>
         <PageHeading
@@ -272,7 +322,7 @@ export default function GrammarPage({
             sampleSuffix
           }
         >
-          <Link className="button button-secondary" to={pointPath!}>
+          <Link className="button button-secondary" to={pointPath + search}>
             查看讲解
           </Link>
         </PageHeading>
@@ -323,204 +373,132 @@ export default function GrammarPage({
     )
   }
 
-  if (point)
+  if (point) {
+    const module = catalog.modules.find(({ id }) => id === point.moduleId)!
+    const total = catalog.questions.filter(
+      ({ primaryPointId }) => primaryPointId === point.id,
+    ).length
+    const continuePath = `${base}/${activePoint}/practice${search}`
     return (
       <div className="learning-page grammar-page grammar-lesson">
-        <Link className="back-link" to={base}>
-          返回语法中心
+        <Link
+          className="back-link"
+          to={`${base}/modules/${module.id}${search}`}
+        >
+          返回{module.title}
         </Link>
         <PageHeading
           title={point.title}
-          description={`${point.level} · ${catalog.modules.find(({ id }) => id === point.moduleId)!.title}${sampleSuffix}`}
+          description={`${point.level} · ${module.title}${sampleSuffix}`}
         >
-          <Button
-            disabled={busy || Boolean(otherActive)}
-            onClick={() => void start(point.id, 'practice')}
-          >
-            {activePoint === point.id ? '继续练习' : '开始练习'}
-          </Button>
+          {practice ? (
+            <Link className="button button-secondary" to={pointPath + search}>
+              查看讲解
+            </Link>
+          ) : (
+            total > 0 && (
+              <Link
+                className="button button-primary"
+                to={activePoint === point.id ? continuePath : setupPath}
+              >
+                {activePoint === point.id ? '继续练习' : '直接练习'}
+              </Link>
+            )
+          )}
         </PageHeading>
-        {otherActive && (
-          <Link className="back-link" to={`${base}/${activePoint}/practice`}>
-            继续当前练习后可开始新组
-          </Link>
+        {scope === 'demo' && (
+          <DemoNotice>课程讲解与练习供验收，进度保存在独立演示库。</DemoNotice>
         )}
         {alert}
-        {!practice && <Explanation point={point} />}
-        {practice && (
-          <p>
-            <Link className="back-link" to={pointPath!}>
-              先查看语法讲解
-            </Link>
-          </p>
+        {practice ? (
+          otherActive ? (
+            <section className="learning-start-panel">
+              <h2>还有一组练习进行中</h2>
+              <p>完成或结束当前练习后，可以开始新的一组。</p>
+              <Link className="button button-primary" to={continuePath}>
+                继续当前练习
+              </Link>
+            </section>
+          ) : total ? (
+            <PracticeSetup
+              key={point.id}
+              heading={title}
+              total={total}
+              busy={busy}
+              onStart={(count) => void start(point.id, 'practice', count)}
+            />
+          ) : (
+            <p className="learning-start-panel">这个知识点暂时没有可用练习。</p>
+          )
+        ) : (
+          <Explanation point={point} />
         )}
       </div>
     )
+  }
 
-  const gender = snapshot?.gender
-  const genderDone = Object.values(genderStats(gender?.events ?? [])).reduce(
-    (total, entry) => total + entry.correct + entry.wrong,
-    0,
-  )
-  const weak = [...progress.entries()]
-    .filter(([, info]) => info.weak)
-    .sort(
-      ([, a], [, b]) =>
-        b.lastError!.sessionNumber - a.lastError!.sessionNumber ||
-        b.lastError!.step - a.lastError!.step,
-    )
-  const errors = current.attempts
-    .filter(({ outcome }) => outcome === 'incorrect')
-    .sort((a, b) => b.sessionNumber - a.sessionNumber || b.step - a.step)
   return (
-    <div className="learning-page grammar-page grammar-center">
-      {scope === 'demo' ? (
-        <Link className="back-link" to="/grammar">
-          返回正式语法中心
-        </Link>
-      ) : (
-        <BackLink />
-      )}
-      <PageHeading
-        title="语法中心"
-        description={
-          scope === 'demo'
-            ? '按知识点查看讲解，或直接做题。'
-            : '从词性专项开始，也可以体验新的语法练习。'
-        }
-      />
-      {scope === 'demo' && (
-        <DemoNotice>
-          课程目录和原创样题供验收。练习记录保存在独立演示库。
-        </DemoNotice>
-      )}
+    <>
       {alert}
-      {activePoint && (
-        <Link
-          className="button button-primary"
-          to={`${base}/${activePoint}/practice`}
-        >
-          继续未完成的语法练习
-        </Link>
-      )}
-      {weak.length > 0 && (
-        <section className="learning-start-panel grammar-section">
-          <h2>待强化知识点</h2>
-          <ul className="grammar-list">
-            {weak.map(([id, info]) => (
-              <li key={id}>
-                <div>
-                  <h3>
-                    {catalog.points.find((item) => item.id === id)!.title}
-                  </h3>
-                  <p>
-                    已在 {info.successfulSessions.size} / 2 个后续会话首次答对
-                  </p>
-                </div>
-                <Button
-                  variant="secondary"
-                  disabled={busy || Boolean(activePoint)}
-                  onClick={() => void start(id, 'reinforce')}
-                >
-                  开始强化
-                </Button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {scope === 'demo' && (
-        <GrammarCurriculum available={catalog.points.map(({ id }) => id)} />
-      )}
-      {catalog.points.length > 0 && (
-        <section className="learning-start-panel grammar-section">
-          <h2>选择知识点</h2>
-          <ul className="grammar-list">
-            {catalog.points.map((item) => (
-              <li key={item.id}>
-                <div>
-                  <h3>
-                    <Link to={`${base}/${item.id}`}>{item.title}</Link>
-                  </h3>
-                  <p>
-                    {item.level} ·{' '}
-                    {
-                      catalog.modules.find(({ id }) => id === item.moduleId)!
-                        .title
-                    }
-                  </p>
-                </div>
-                <div className="grammar-actions">
-                  <Link
-                    className="button button-quiet"
-                    to={`${base}/${item.id}`}
-                  >
-                    查看讲解
-                  </Link>
-                  <Button
-                    variant="secondary"
-                    disabled={
-                      busy || Boolean(activePoint && activePoint !== item.id)
-                    }
-                    onClick={() => void start(item.id, 'practice')}
-                  >
-                    {activePoint === item.id ? '继续练习' : '直接练习'}
-                  </Button>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {errors.length > 0 && (
-        <details className="learning-start-panel grammar-section">
-          <summary>错题记录（{errors.length}）</summary>
-          <ul className="grammar-list">
-            {errors.map((attempt) => (
-              <li key={attempt.id}>
-                <div>
-                  <Link to={`${base}/${attempt.primaryPointId}`}>
-                    {grammarQuestion(catalog, attempt.question)!.prompt}
-                  </Link>
-                  <p>
-                    {grammarQuestion(catalog, attempt.question)!.explanation}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </details>
-      )}
-      {scope === 'real' && (
-        <section className="learning-start-panel grammar-section">
-          <h2>语法练习试点</h2>
-          <p>
-            浏览 A1–B2 课程目录，体验 {grammarCatalogs.demo.points.length}{' '}
-            个知识点的 {grammarCatalogs.demo.questions.length} 道样题。
-          </p>
-          <Link className="button button-primary" to="/grammar/demo">
-            体验语法样题
-          </Link>
-        </section>
-      )}
-      <section className="learning-start-panel grammar-section">
-        <h2>
-          <span lang="de">Der / Die / Das</span> 词性训练
-        </h2>
-        <p>
-          名词与冠词 · 已作答 {genderDone} 次 · 待强化{' '}
-          {gender ? weakIds(gender).length : 0} 词
-        </p>
-        <Link
-          className="button button-secondary"
-          to={scope === 'demo' ? '/gender/demo' : '/gender'}
-        >
-          {gender?.session && gender.session.phase !== 'complete'
-            ? '继续词性训练'
-            : '进入词性训练'}
-        </Link>
-      </section>
-    </div>
+      <GrammarCurriculum
+        base={base}
+        moduleId={moduleId}
+        catalog={catalog}
+        current={current}
+        progress={progress}
+        activePoint={activePoint}
+        weakPage={pathname === base + '/weak'}
+        startReinforcement={(id) => start(id, 'reinforce')}
+      />
+    </>
+  )
+}
+
+function PracticeSetup({
+  heading,
+  total,
+  busy,
+  onStart,
+}: {
+  heading: RefObject<HTMLHeadingElement | null>
+  total: number
+  busy: boolean
+  onStart: (count?: 5 | 10 | 20) => void
+}) {
+  const sizes = practiceRoundSizes(total)
+  const [count, setCount] = useState<5 | 10 | 20 | undefined>(sizes[0])
+  return (
+    <section className="learning-start-panel grammar-section">
+      <h2 ref={heading} tabIndex={-1}>
+        开始一组练习
+      </h2>
+      <fieldset className="grammar-round-options">
+        <legend>每轮题量</legend>
+        {sizes.map((size) => (
+          <label key={size}>
+            <input
+              type="radio"
+              name="grammar-round"
+              checked={count === size}
+              onChange={() => setCount(size)}
+            />
+            {size} 题
+          </label>
+        ))}
+        <label>
+          <input
+            type="radio"
+            name="grammar-round"
+            checked={count === undefined}
+            onChange={() => setCount(undefined)}
+          />
+          全部（{total} 题）
+        </label>
+      </fieldset>
+      <Button disabled={busy} onClick={() => onStart(count)}>
+        开始练习
+      </Button>
+    </section>
   )
 }
 

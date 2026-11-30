@@ -566,7 +566,7 @@ export const grammarCurriculum = [
       ],
     },
   },
-] satisfies readonly Module[]
+] as const satisfies readonly Module[]
 
 export const curriculumLevels = ['A1', 'A2', 'B1', 'B2'] as const
 
@@ -585,6 +585,7 @@ export const curriculumPoints = grammarCurriculum.flatMap(({ id, levels }) =>
   ),
 )
 
+// V3-04 的历史估算。后续题量按编写规范中的复杂度确定。
 export const levelPlan = {
   A1: { questions: [8, 10] },
   A2: { questions: [8, 10] },

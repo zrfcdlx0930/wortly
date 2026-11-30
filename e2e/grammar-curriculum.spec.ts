@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 test('可浏览四级完整目录并练习 B2 原创样本', async ({ page }, testInfo) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/#/grammar/demo')
-  await page.getByText('A1–B2 课程目录（70 点）', { exact: true }).click()
+  await expect(page.getByText('70 个知识点', { exact: true })).toBeVisible()
   const levels = page.getByRole('group', { name: '课程等级' })
   for (const [level, count] of [
     ['A1', '20'],
@@ -15,19 +15,22 @@ test('可浏览四级完整目录并练习 B2 原创样本', async ({ page }, te
     await button.click()
     await expect(button).toHaveAttribute('aria-pressed', 'true')
     await expect(
-      page.getByText(level + ' · ' + count + ' 个知识点', { exact: false }),
+      page.getByText(count + ' 个知识点', { exact: true }),
     ).toBeVisible()
   }
-  await page.getByText('进阶语法（4）', { exact: true }).click()
+  await page.getByRole('link', { name: /^进阶语法/ }).click()
+  await expect(
+    page.getByRole('heading', { name: '进阶语法', exact: true }),
+  ).toBeVisible()
   const row = page
     .getByRole('listitem')
     .filter({ hasText: '带情态动词的过程被动' })
-    .filter({ has: page.getByRole('link', { name: '查看样本' }) })
+    .filter({ has: page.getByRole('link', { name: '查看讲解' }) })
   await expect(row).toBeVisible()
   const unbuilt = page
     .getByRole('listitem')
     .filter({ hasText: '状态被动与过程被动对照' })
-  await expect(unbuilt.getByText('规划中', { exact: true })).toBeVisible()
+  await expect(unbuilt.getByText('待发布', { exact: true })).toBeVisible()
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
     390,
   )
@@ -35,11 +38,13 @@ test('可浏览四级完整目录并练习 B2 原创样本', async ({ page }, te
     path: testInfo.outputPath('curriculum-mobile.png'),
     fullPage: true,
   })
-  await row.getByRole('link', { name: '查看样本' }).click()
+  await row.getByRole('link', { name: '查看讲解' }).click()
   await expect(page.getByRole('table', { name: '变化表' })).toBeVisible()
   await expect(
     page.getByText('Das Messgerät muss vor dem Versand kalibriert werden.'),
   ).toBeVisible()
+  await page.getByRole('link', { name: '直接练习' }).click()
+  await expect(page.getByRole('radio')).toHaveCount(1)
   await page.getByRole('button', { name: '开始练习' }).click()
   await page.getByRole('radio', { name: 'muss', exact: true }).check()
   await page.getByRole('button', { name: '提交答案' }).click()

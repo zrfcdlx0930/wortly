@@ -1,5 +1,7 @@
 import { grammarCurriculum } from '../../content/grammar/curriculum'
 import { grammarCurriculumPilot } from '../../content/grammar/curriculum-pilot'
+import { deepLessons } from '../../content/grammar/deep-lessons'
+import { deepPractice } from '../../content/grammar/deep-practice'
 import { grammarPilot } from '../../content/grammar/pilot'
 import { parseGrammarCatalog } from './catalog'
 
@@ -13,7 +15,19 @@ export const grammarCatalogs = {
   real: parseGrammarCatalog({ modules, points: [], questions: [] }),
   demo: parseGrammarCatalog({
     modules,
-    points: [...grammarPilot.points, ...grammarCurriculumPilot.points],
-    questions: [...grammarPilot.questions, ...grammarCurriculumPilot.questions],
+    points: [
+      ...grammarPilot.points.map((point) => ({
+        ...point,
+        ...deepLessons[point.id]!,
+        contentVersion: '2.0.0',
+        reviewRef: 'v3-04b-original-pending-review',
+      })),
+      ...grammarCurriculumPilot.points,
+    ],
+    questions: [
+      ...grammarPilot.questions,
+      ...grammarCurriculumPilot.questions,
+      ...deepPractice,
+    ],
   }),
 }

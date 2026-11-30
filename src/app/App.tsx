@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useRef } from 'react'
 import { BookOpen, ChartBar, House, GearSix } from '@phosphor-icons/react'
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, Route, Routes, useLocation, useMatch } from 'react-router-dom'
 import { HomePage } from '../pages/HomePage'
 import { LibraryPage } from '../pages/LibraryPage'
 import { RecordsPage } from '../pages/RecordsPage'
@@ -23,8 +23,8 @@ const GenderPage = lazy(() => import('../features/gender/GenderPage'))
 const GrammarPage = lazy(() => import('../features/grammar/GrammarPage'))
 
 const navigation = [
-  { to: '/', label: '学习', icon: House },
-  { to: '/library', label: '主题词库', icon: BookOpen },
+  { to: '/', label: '词汇学习', icon: House },
+  { to: '/grammar', label: '语法学习', icon: BookOpen },
   { to: '/records', label: '学习记录', icon: ChartBar },
 ]
 
@@ -45,18 +45,28 @@ export function App() {
 
 function AppShell() {
   const location = useLocation()
-  const { ready, snapshot } = useLearning()
+  const { ready, snapshot, scope } = useLearning()
+  const isLibrary = useMatch('/library/*')
+  const inGrammar = useMatch('/grammar/*')
+  const inRecords = useMatch('/records/*')
+  const grammarBase = scope === 'demo' ? '/grammar/demo' : '/grammar'
+  const genderRoutes = [
+    '/gender',
+    '/gender/demo',
+    '/grammar/modules/nouns/gender',
+    '/grammar/demo/modules/nouns/gender',
+  ]
   const mainRef = useRef<HTMLElement>(null)
   const isDemo =
     location.pathname === '/demo' || location.pathname.startsWith('/words/')
   const isLearning =
     /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(
       location.pathname,
-    ) || /^\/grammar\/.+\/practice$/.test(location.pathname)
+    ) || /^\/grammar\/.+\/(practice|gender)$/.test(location.pathname)
 
   useEffect(() => {
     const names: Record<string, string> = {
-      '/': '学习',
+      '/': '词汇学习',
       '/library': '主题词库',
       '/records': '学习记录',
       '/settings': '设置',
@@ -119,7 +129,11 @@ function AppShell() {
               ? `德语 ${snapshot?.selectedLevel ?? defaultStudyLevel}`
               : '德语'}
           </span>
-          <Link className="icon-button" to="/settings" aria-label="设置">
+          <Link
+            className="icon-button"
+            to={scope === 'demo' ? '/settings/demo' : '/settings'}
+            aria-label="设置"
+          >
             <GearSix size={23} aria-hidden="true" />
           </Link>
         </div>
@@ -146,6 +160,8 @@ function AppShell() {
           {['/grammar', '/grammar/demo']
             .flatMap((base) => [
               base,
+              base + '/weak',
+              base + '/modules/:moduleId',
               base + '/:pointId',
               base + '/:pointId/practice',
             ])
@@ -167,7 +183,7 @@ function AppShell() {
                 }
               />
             ))}
-          {['/learn', '/learn/demo', '/gender', '/gender/demo'].map((path) => (
+          {['/learn', '/learn/demo', ...genderRoutes].map((path) => (
             <Route
               key={path}
               path={path}
@@ -180,7 +196,7 @@ function AppShell() {
                     />
                   }
                 >
-                  {path.startsWith('/gender') ? (
+                  {genderRoutes.includes(path) ? (
                     <GenderPage />
                   ) : (
                     <LearningPage />
@@ -236,19 +252,33 @@ function AppShell() {
       </main>
       {!isDemo && !isLearning && (
         <nav className="bottom-nav" aria-label="主导航">
-          {navigation.map(({ to, label, icon: Icon }) => (
-            <NavLink
-              key={to}
-              to={to}
-              end={to === '/'}
-              className={({ isActive }) =>
-                `nav-item ${isActive ? 'active' : ''}`
-              }
-            >
-              <Icon size={23} aria-hidden="true" />
-              <span>{label}</span>
-            </NavLink>
-          ))}
+          {navigation.map(({ to, label, icon: Icon }) => {
+            const active =
+              to === '/grammar'
+                ? inGrammar
+                : to === '/records'
+                  ? inRecords
+                  : isLibrary || location.pathname === '/'
+            const target =
+              scope === 'demo'
+                ? to === '/grammar'
+                  ? grammarBase
+                  : to === '/records'
+                    ? '/records/demo'
+                    : '/learn/demo'
+                : to
+            return (
+              <Link
+                key={to}
+                to={target}
+                aria-current={active ? 'page' : undefined}
+                className={active ? 'nav-item active' : 'nav-item'}
+              >
+                <Icon size={23} aria-hidden="true" />
+                <span>{label}</span>
+              </Link>
+            )
+          })}
         </nav>
       )}
     </>

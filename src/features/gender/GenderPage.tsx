@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { CheckCircle, XCircle } from '@phosphor-icons/react'
 import { Button, PageHeading, Progress } from '../../components/ui'
 import { useLearning } from '../learning/context'
@@ -20,6 +20,7 @@ type Intent =
 export default function GenderPage() {
   const { scope, snapshot, pool, ready, error, busy, runStorage } =
     useLearning()
+  const { search } = useLocation()
   const state = snapshot?.gender ?? emptyGenderState(scope),
     session = state.session
   const nouns = genderPool(pool, scope),
@@ -81,8 +82,15 @@ export default function GenderPage() {
   const stats = genderStats(state.events)
   return (
     <div className="learning-page gender-page">
-      <Link className="back-link" to={scope === 'demo' ? '/competition' : '/'}>
-        返回{scope === 'demo' ? '比赛演示' : '学习首页'}，保留训练
+      <Link
+        className="back-link"
+        to={
+          (scope === 'demo'
+            ? '/grammar/demo/modules/nouns'
+            : '/grammar/modules/nouns') + search
+        }
+      >
+        返回名词与冠词，保留训练
       </Link>
       <PageHeading title="Der / Die / Das" description="德语名词词性专项训练" />
       {scope === 'demo' && (

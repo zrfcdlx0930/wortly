@@ -2934,7 +2934,7 @@ select {
   overflow-wrap: anywhere;
 }
 /* 首页只保留一个专项入口，主题仍从主导航进入。 */
-.home-gender-entry {
+.home-library-entry {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2945,17 +2945,14 @@ select {
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
 }
-.home-gender-entry h2 {
+.home-library-entry h2 {
   font-size: 1.125rem;
   line-height: 1.5;
 }
-.home-gender-entry p {
+.home-library-entry p {
   margin-top: 4px;
   color: var(--color-muted);
   font-size: 0.9375rem;
-}
-.home-gender-entry .button {
-  flex-shrink: 0;
 }
 @media (min-width: 1024px) and (max-height: 800px) {
   .home-page .review-card,
@@ -2965,7 +2962,7 @@ select {
   .home-page .home-side {
     gap: 8px;
   }
-  .home-page .home-gender-entry {
+  .home-page .home-library-entry {
     padding-block: 12px;
     margin-top: 8px;
   }
@@ -3081,13 +3078,23 @@ select {
   }
 }
 @media (max-width: 800px) {
-  .home-gender-entry {
+  .home-library-entry {
     align-items: stretch;
     flex-direction: column;
     padding: 20px 22px;
     gap: 14px;
   }
-  .home-gender-entry .button {
+  .home-library-entry .button {
     width: 100%;
   }
+}
+
+.home-library-entry:hover {
+  background: var(--color-brand-soft);
+}
+.home-library-entry > div {
+  flex: 1;
+}
+.home-library-entry .home-library-arrow {
+  flex-shrink: 0;
 }

@@ -7,6 +7,10 @@ import type { GrammarFeedback } from './grading'
 const scopeSchema = z.enum(['real', 'demo'])
 const counter = z.number().int().nonnegative()
 const mode = z.enum(['practice', 'reinforce'])
+const roundSizes = [5, 10, 20] as const
+
+export const practiceRoundSizes = (total: number) =>
+  roundSizes.filter((size) => size < total)
 const itemRef = z.object({ id: grammarId, version: grammarVersion }).strict()
 const activeKeys = { sessionId: z.uuid(), step: counter }
 const sessionSchema = z
@@ -58,6 +62,7 @@ export const grammarCommandSchema = z.discriminatedUnion('type', [
       sessionId: z.uuid(),
       pointId: grammarId,
       mode,
+      questionCount: z.literal(roundSizes).optional(),
     })
     .strict(),
   z
@@ -244,6 +249,12 @@ export function applyGrammar(
     )
     if (!questions.length) throw new Error('该知识点暂无可用练习。')
     if (
+      command.questionCount &&
+      (command.mode !== 'practice' ||
+        !practiceRoundSizes(questions.length).includes(command.questionCount))
+    )
+      throw new Error('这组题量已不可用，请重新选择。')
+    if (
       previous.session?.id === command.sessionId ||
       previous.attempts.some(
         (attempt) => attempt.sessionId === command.sessionId,
@@ -257,7 +268,7 @@ export function applyGrammar(
             0,
             2,
           )
-        : questions
+        : questions.slice(0, command.questionCount ?? questions.length)
     if (
       command.mode === 'reinforce' &&
       !pointProgress(previous.attempts).get(command.pointId)?.weak

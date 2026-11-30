@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-04。
+当前阶段：Wortly-V3.0；当前归档任务：v3-04b。
 
-索引覆盖的内容提交：01668e1937a776513e3685ad051e207d0ca67eee。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ade24daa077cf5fbc86c94ce0539283dfb448a15。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -65,6 +65,7 @@
 - **V3-02 人工验收：等级选择器**： [Prompt](prompt-history/v3-02-level-selector/original-prompt.txt) · [工作摘要](prompt-history/v3-02-level-selector/work-summary.md) · [可见消息](prompt-history/v3-02-level-selector/visible-messages-2026-11-29T12-08-48-734Z.md) · 待手动导出
 - **V3-03 通用语法练习引擎**： [Prompt](prompt-history/v3-03/original-prompt.txt) · [工作摘要](prompt-history/v3-03/work-summary.md) · [可见消息](prompt-history/v3-03/visible-messages-2026-11-30T01-35-41-016Z.md) · 待手动导出
 - **V3-04 语法目录、教材试点与兼容验收**： [Prompt](prompt-history/v3-04/original-prompt.txt) · [工作摘要](prompt-history/v3-04/work-summary.md) · [可见消息](prompt-history/v3-04/visible-messages-2026-11-30T09-39-39-293Z.md) · 待手动导出
+- **语法中心产品体验与教学深度升级**： [Prompt](prompt-history/v3-04b/original-prompt.txt) · [工作摘要](prompt-history/v3-04b/work-summary.md) · [可见消息](prompt-history/v3-04b/visible-messages-2026-11-30T10-12-47-526Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -508,6 +509,8 @@
 - [typecheck](test-results/2026-11-29T12-11-05-950Z-typecheck.json)：退出码 0，2026-11-29T12:11:05.950Z，12106ms；[原始输出](test-results/2026-11-29T12-11-05-950Z-typecheck.log)
 - [build](test-results/2026-11-30T01-39-04-512Z-build.json)：退出码 0，2026-11-30T01:39:04.512Z，30657ms；[原始输出](test-results/2026-11-30T01-39-04-512Z-build.log)
 - [typecheck](test-results/2026-11-30T09-41-21-451Z-typecheck.json)：退出码 0，2026-11-30T09:41:21.451Z，7314ms；[原始输出](test-results/2026-11-30T09-41-21-451Z-typecheck.log)
+- [typecheck](test-results/2026-11-30T10-08-17-990Z-typecheck.json)：退出码 0，2026-11-30T10:08:17.990Z，14920ms；[原始输出](test-results/2026-11-30T10-08-17-990Z-typecheck.log)
+- [typecheck](test-results/2026-11-30T10-09-55-693Z-typecheck.json)：退出码 0，2026-11-30T10:09:55.693Z，15082ms；[原始输出](test-results/2026-11-30T10-09-55-693Z-typecheck.log)
 
 ## 快速入口
 

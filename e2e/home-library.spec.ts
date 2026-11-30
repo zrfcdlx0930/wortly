@@ -1,6 +1,5 @@
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
-import { mkdir } from 'node:fs/promises'
 import { readFileSync } from 'node:fs'
 const candidates = JSON.parse(
   readFileSync('src/content/lexicon/candidates.json', 'utf8'),
@@ -13,13 +12,12 @@ for (const [width, height] of [
   [1366, 768],
   [1920, 1080],
 ] as const) {
-  test(`${width}x${height} 普鲁士蓝：双主题、主操作、词性入口与词库导航`, async ({
+  test(`${width}x${height} 普鲁士蓝：双主题、主操作与词库导航`, async ({
     page,
-  }) => {
+  }, testInfo) => {
     test.setTimeout(120000)
     await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
-    await mkdir('docs/public-release/screenshots', { recursive: true })
     for (const mode of ['light', 'dark'] as const) {
       await page.goto('/#/settings')
       await page
@@ -69,27 +67,14 @@ for (const [width, height] of [
       expect(button!.y + button!.height).toBeLessThanOrEqual(nav!.y)
       expect(button!.height).toBeGreaterThanOrEqual(44)
       await expect(page.locator('.theme-preview')).toHaveCount(0)
-      const training = page
-        .locator('.home-gender-entry')
-        .getByRole('link', { name: '开始词性训练', exact: true })
-      await expect(training).toHaveAttribute('href', '#/gender')
-      expect((await training.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+      const library = page.getByRole('link', { name: /^主题词库/ })
+      await expect(library).toHaveAttribute('href', '#/library')
+      expect((await library.boundingBox())!.height).toBeGreaterThanOrEqual(44)
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
-        path: `docs/public-release/screenshots/${width}-${mode}-home.png`,
+        path: testInfo.outputPath(width + '-' + mode + '-home.png'),
       })
-      await training.click()
-      await expect(page).toHaveURL(/#\/gender$/)
-      await expect(
-        page.getByRole('button', { name: '开始词性训练', exact: true }),
-      ).toBeVisible()
-      await page
-        .getByRole('link', { name: '返回学习首页，保留训练', exact: true })
-        .click()
-      await page
-        .getByRole('navigation', { name: '主导航' })
-        .getByRole('link', { name: '主题词库', exact: true })
-        .click()
+      await library.click()
       await expect(page.locator('.theme-card')).toHaveCount(8)
       await page.locator('.theme-content-link[href="#/library/food"]').click()
       await expect(page).toHaveURL(/#\/library\/food$/)
@@ -130,7 +115,7 @@ for (const [width, height] of [
       ).toBe(true)
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       await page.screenshot({
-        path: `docs/public-release/screenshots/${width}-${mode}-library.png`,
+        path: testInfo.outputPath(`${width}-${mode}-library.png`),
       })
       const last = page.locator('.theme-content-link').last()
       await last.scrollIntoViewIfNeeded()

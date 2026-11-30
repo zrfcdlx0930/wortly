@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-04",
+  "currentStage": "v3-04b",
   "stages": [
     {
       "id": "foundation",
@@ -1983,6 +1983,57 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-11-30T09-41-21-451Z-typecheck.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-04b",
+      "phase": "Wortly-V3.0",
+      "title": "语法中心产品体验与教学深度升级",
+      "module": "语法中心",
+      "coreIteration": false,
+      "allowedPaths": [
+        "PRODUCT.md",
+        "DESIGN.md",
+        "TASKS.md",
+        "docs/v3-04-grammar/README.md",
+        "docs/v3-04-grammar/authoring.md",
+        "src/app/App.tsx",
+        "src/pages/HomePage.tsx",
+        "src/pages/CompetitionPage.tsx",
+        "src/pages/home-navigation.test.tsx",
+        "src/styles/app.css",
+        "src/features/grammar/",
+        "src/features/gender/GenderPage.tsx",
+        "src/domain/grammar/",
+        "src/content/grammar/",
+        "src/storage/grammar-store.test.ts",
+        "e2e/grammar.spec.ts",
+        "e2e/grammar-curriculum.spec.ts",
+        "e2e/grammar-center.spec.ts",
+        "e2e/app.spec.ts",
+        "e2e/lexicon.spec.ts",
+        "e2e/home-library.spec.ts",
+        "e2e/feedback-layout.spec.ts",
+        "e2e/ui-layout.spec.ts",
+        "e2e/ux-refinement.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-04b/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-04b.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-04b/original-prompt.txt",
+        "docs/competition/prompt-history/v3-04b/follow-up-2026-11-30T14-42-35-228Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-30T10-08-17-990Z-typecheck.json",
+        "docs/competition/test-results/2026-11-30T10-09-55-693Z-typecheck.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
