@@ -141,3 +141,4 @@
 | 8729b49e1a84cad73d7bf9a00cbed34585740ab6 | 2026-11-29T21:16:57+09:00 | docs(v3): 记录等级选择器人工复验交接 | 等级选择器界面与交互 | [Prompt](prompt-history/v3-02-level-selector/original-prompt.txt) | [报告](test-results/2026-11-29T12-11-05-950Z-typecheck.json) |
 | ebf354ff510388d1feabcca4d5b40cb020af79dc | 2026-11-29T21:19:42+09:00 | docs(v3): 冻结等级选择器人工验收修订证据 | 等级选择器界面与交互 | [Prompt](prompt-history/v3-02-level-selector/original-prompt.txt) | [报告](test-results/2026-11-29T12-11-05-950Z-typecheck.json) |
 | 9512d5a2eaec4ccc9cd006f8d72423179d61f2c9 | 2026-11-30T10:41:45+09:00 | feat(grammar): 加入三题型语法练习与弱项强化原型 | 语法原型、弱项与兼容 | [Prompt](prompt-history/v3-03/original-prompt.txt) | [报告](test-results/2026-11-30T01-39-04-512Z-build.json) |
+| f5d6ca632d527f936beb710bca6fb5a5f40578dd | 2026-11-30T10:42:58+09:00 | docs(v3): 记录语法原型验收与下游交接 | 语法原型、弱项与兼容 | [Prompt](prompt-history/v3-03/original-prompt.txt) | [报告](test-results/2026-11-30T01-39-04-512Z-build.json) |

@@ -376,7 +376,7 @@
 - [实际工作摘要](prompt-history/v3-03/work-summary.md)
 - [原始 Prompt](prompt-history/v3-03/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9512d5a。
+- 已关联提交：9512d5a、f5d6ca6。
 
 ## 本地归档事件
 
@@ -902,3 +902,4 @@
 - 2026-11-30T01:35:41.030Z · visible_messages_captured · v3-03
 - 2026-11-30T01:39:35.181Z · test_recorded · v3-03
 - 2026-11-30T01:41:46.365Z · git_commit · v3-03 · 9512d5a2eaec4ccc9cd006f8d72423179d61f2c9
+- 2026-11-30T01:43:00.051Z · git_commit · v3-03 · f5d6ca632d527f936beb710bca6fb5a5f40578dd
