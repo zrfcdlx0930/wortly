@@ -384,7 +384,7 @@
 - [实际工作摘要](prompt-history/v3-04/work-summary.md)
 - [原始 Prompt](prompt-history/v3-04/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：a7dfc64。
+- 已关联提交：a7dfc64、01668e1。
 
 ## 本地归档事件
 
@@ -915,3 +915,4 @@
 - 2026-11-30T09:39:39.298Z · visible_messages_captured · v3-04
 - 2026-11-30T09:41:28.772Z · test_recorded · v3-04
 - 2026-11-30T09:43:09.582Z · git_commit · v3-04 · a7dfc64ecdbd849e75dbeecf0135c091c7919cfd
+- 2026-11-30T09:44:24.084Z · git_commit · v3-04 · 01668e1937a776513e3685ad051e207d0ca67eee

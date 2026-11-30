@@ -144,3 +144,4 @@
 | f5d6ca632d527f936beb710bca6fb5a5f40578dd | 2026-11-30T10:42:58+09:00 | docs(v3): 记录语法原型验收与下游交接 | 语法原型、弱项与兼容 | [Prompt](prompt-history/v3-03/original-prompt.txt) | [报告](test-results/2026-11-30T01-39-04-512Z-build.json) |
 | 8b34cd309b4a8f51e0c95a068f354a1fe3ad1e45 | 2026-11-30T10:46:06+09:00 | docs(v3): 冻结通用语法原型验证证据 | 语法原型、弱项与兼容 | [Prompt](prompt-history/v3-03/original-prompt.txt) | [报告](test-results/2026-11-30T01-39-04-512Z-build.json) |
 | a7dfc64ecdbd849e75dbeecf0135c091c7919cfd | 2026-11-30T18:43:08+09:00 | feat(grammar): 交付四级课程目录、原创样本和真实升级验收 | PWA 升级、语法目录与原创样本 | [Prompt](prompt-history/v3-04/original-prompt.txt) | [报告](test-results/2026-11-30T09-41-21-451Z-typecheck.json) |
+| 01668e1937a776513e3685ad051e207d0ca67eee | 2026-11-30T18:44:22+09:00 | docs(v3): 记录 V3-04 兼容、课程方案和验收交接 | PWA 升级、语法目录与原创样本 | [Prompt](prompt-history/v3-04/original-prompt.txt) | [报告](test-results/2026-11-30T09-41-21-451Z-typecheck.json) |
