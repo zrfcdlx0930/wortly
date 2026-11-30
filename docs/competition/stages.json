@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-03",
+  "currentStage": "v3-04",
   "stages": [
     {
       "id": "foundation",
@@ -1951,6 +1951,38 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-11-30T01-39-04-512Z-build.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-04",
+      "phase": "Wortly-V3.0",
+      "title": "V3-04 语法目录、教材试点与兼容验收",
+      "module": "PWA 升级、语法目录与原创样本",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "docs/v3-04-grammar/",
+        "src/content/grammar/",
+        "src/domain/grammar/",
+        "src/features/grammar/",
+        "e2e/grammar-upgrade.spec.ts",
+        "e2e/grammar-curriculum.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-04/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-04.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-04/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-30T09-41-21-451Z-typecheck.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

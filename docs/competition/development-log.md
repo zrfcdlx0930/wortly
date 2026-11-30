@@ -376,7 +376,15 @@
 - [实际工作摘要](prompt-history/v3-03/work-summary.md)
 - [原始 Prompt](prompt-history/v3-03/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9512d5a、f5d6ca6。
+- 已关联提交：9512d5a、f5d6ca6、8b34cd3。
+
+## v3-04 · V3-04 语法目录、教材试点与兼容验收
+
+- 阶段：Wortly-V3.0；模块：PWA 升级、语法目录与原创样本。
+- [实际工作摘要](prompt-history/v3-04/work-summary.md)
+- [原始 Prompt](prompt-history/v3-04/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：a7dfc64。
 
 ## 本地归档事件
 
@@ -903,3 +911,7 @@
 - 2026-11-30T01:39:35.181Z · test_recorded · v3-03
 - 2026-11-30T01:41:46.365Z · git_commit · v3-03 · 9512d5a2eaec4ccc9cd006f8d72423179d61f2c9
 - 2026-11-30T01:43:00.051Z · git_commit · v3-03 · f5d6ca632d527f936beb710bca6fb5a5f40578dd
+- 2026-11-30T01:50:50.611Z · stage_started · v3-04
+- 2026-11-30T09:39:39.298Z · visible_messages_captured · v3-04
+- 2026-11-30T09:41:28.772Z · test_recorded · v3-04
+- 2026-11-30T09:43:09.582Z · git_commit · v3-04 · a7dfc64ecdbd849e75dbeecf0135c091c7919cfd
