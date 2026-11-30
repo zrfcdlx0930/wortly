@@ -392,7 +392,7 @@
 - [实际工作摘要](prompt-history/v3-04b/work-summary.md)
 - [原始 Prompt](prompt-history/v3-04b/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：b129e76、2c4eb5c。
 
 ## 本地归档事件
 
@@ -929,3 +929,5 @@
 - 2026-11-30T10:10:10.783Z · test_recorded · v3-04b
 - 2026-11-30T10:12:47.533Z · visible_messages_captured · v3-04b
 - 2026-11-30T14:42:35.235Z · followup_captured · v3-04b
+- 2026-11-30T14:44:16.065Z · git_commit · v3-04b · b129e76e440cecc7207b756d5ba9a9bf5b2f97e1
+- 2026-11-30T14:45:27.589Z · git_commit · v3-04b · 2c4eb5cf9007f2cca4362b5968a9bfe96be43d39

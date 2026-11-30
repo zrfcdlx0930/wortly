@@ -1992,7 +1992,7 @@
       "phase": "Wortly-V3.0",
       "title": "语法中心产品体验与教学深度升级",
       "module": "语法中心",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "PRODUCT.md",
         "DESIGN.md",
