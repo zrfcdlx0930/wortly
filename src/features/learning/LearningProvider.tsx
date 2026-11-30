@@ -63,9 +63,9 @@ export function LearningProvider({
   const channel = useRef<BroadcastChannel | null>(null)
   const accept = useCallback((next: LearningSnapshot) => {
     setSnapshot((previous) =>
-      next.state.revision > previous.state.revision ||
-      (next.state.revision === previous.state.revision &&
-        (next.gender?.revision ?? 0) >= (previous.gender?.revision ?? 0))
+      next.state.revision >= previous.state.revision &&
+      (next.gender?.revision ?? 0) >= (previous.gender?.revision ?? 0) &&
+      (next.grammar?.revision ?? 0) >= (previous.grammar?.revision ?? 0)
         ? next
         : previous,
     )

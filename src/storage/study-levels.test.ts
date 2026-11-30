@@ -163,7 +163,7 @@ describe('分级新词与跨级复习', () => {
     const backup = await repo.exportBackup(pool, testNow)
     expect(backup).toMatchObject({
       formatVersion: 3,
-      storageVersion: 4,
+      storageVersion: 5,
       payload: { selectedLevel: 'B1' },
     })
     expect(() =>
@@ -187,6 +187,7 @@ describe('分级新词与跨级复习', () => {
       {
         ...header,
         formatVersion: 2,
+        storageVersion: 4,
         payload: { state, events, preferences, gender },
       },
       {

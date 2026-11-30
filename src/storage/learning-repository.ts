@@ -6,12 +6,22 @@ import {
 } from '../domain/lexicon/study-levels'
 import type { WordLevelMembership } from '../domain/lexicon/study-levels'
 import { executeGenderTransaction, parseGender } from './gender-store'
+import {
+  executeGrammarTransaction,
+  grammarStores,
+  parseGrammar,
+  readGrammar,
+  replaceGrammar,
+} from './grammar-store'
+import { emptyGrammar } from '../domain/grammar/progress'
+import type { GrammarCommand } from '../domain/grammar/progress'
 import type { GenderCommand } from '../domain/gender/model'
 import { emptyGenderState } from '../domain/gender/model'
 import {
   createBackup,
   validateBackup,
   defaultPreferences,
+  learningStorageVersion,
   preferencesSchema,
   storedEventSchema,
 } from '../domain/backup/model'
@@ -43,6 +53,9 @@ export type LearningWriteResult = {
   state: LearningState
 }
 export interface LearningRepository {
+  executeGrammar?(
+    command: GrammarCommand,
+  ): ReturnType<typeof executeGrammarTransaction>
   executeGender?(
     command: GenderCommand,
     catalog: readonly LexiconEntry[],
@@ -61,6 +74,7 @@ export interface LearningRepository {
     catalog: readonly LexiconEntry[],
     expectedRevision: number,
     expectedGenderRevision?: number,
+    expectedGrammarRevision?: number,
   ): Promise<void>
   load(pool?: readonly LexiconEntry[]): Promise<LearningState>
   execute(
@@ -84,7 +98,10 @@ export class IndexedLearningRepository implements LearningRepository {
       )
     if (!this.database) {
       this.database = new Promise((resolve, reject) => {
-        const request = this.factory!.open(learningDatabaseNames[this.scope], 4)
+        const request = this.factory!.open(
+          learningDatabaseNames[this.scope],
+          learningStorageVersion,
+        )
         let rejected = false
         let migrationFailure: unknown
         request.onupgradeneeded = (event) => {
@@ -99,7 +116,11 @@ export class IndexedLearningRepository implements LearningRepository {
             db.createObjectStore('preferences')
           if (!db.objectStoreNames.contains('gender'))
             db.createObjectStore('gender')
-          // v2状态无需改写；只新增设置存储。v1仍沿用原转换，不清空数据库。
+          if (!db.objectStoreNames.contains(grammarStores[0]))
+            db.createObjectStore(grammarStores[0])
+          if (!db.objectStoreNames.contains(grammarStores[1]))
+            db.createObjectStore(grammarStores[1], { keyPath: 'id' })
+          // v2 至 v4 的已有数据无需改写；v1 沿用原转换。
           if (event.oldVersion === 0 || event.oldVersion >= 2) return
           const tx = request.transaction!
           const states = tx.objectStore('state')
@@ -238,7 +259,7 @@ export class IndexedLearningRepository implements LearningRepository {
       // 先读唯一事件，再读状态并计算，所有写入在同一个事务中原子提交。
       const transaction = db.transaction(
         command.type === 'reset-demo'
-          ? ['state', 'events', 'preferences', 'gender']
+          ? ['state', 'events', 'preferences', 'gender', ...grammarStores]
           : ['state', 'events', 'preferences'],
         'readwrite',
       )
@@ -250,6 +271,8 @@ export class IndexedLearningRepository implements LearningRepository {
         command.type === 'reset-demo'
           ? transaction.objectStore('gender').get('root')
           : null
+      const resetGrammar =
+        command.type === 'reset-demo' ? readGrammar(transaction) : null
       let result: LearningWriteResult | undefined
       let failure: unknown
       const eventRequest = events.get(command.id)
@@ -292,6 +315,10 @@ export class IndexedLearningRepository implements LearningRepository {
             if (command.type === 'reset-demo') {
               preferences.delete(studyLevelKey)
               events.clear()
+              replaceGrammar(transaction, {
+                ...emptyGrammar(this.scope),
+                revision: parseGrammar(resetGrammar!, this.scope).revision + 1,
+              })
               transaction.objectStore('gender').put(
                 {
                   ...emptyGenderState(this.scope),
@@ -401,18 +428,20 @@ export class IndexedLearningRepository implements LearningRepository {
     const db = await this.open()
     return new Promise((resolve, reject) => {
       const tx = db.transaction(
-        ['state', 'events', 'preferences', 'gender'],
+        ['state', 'events', 'preferences', 'gender', ...grammarStores],
         'readonly',
       )
       const state = tx.objectStore('state').get('root'),
         events = tx.objectStore('events').getAll(),
         preferences = tx.objectStore('preferences').get('root'),
         selection = tx.objectStore('preferences').get(studyLevelKey),
-        gender = tx.objectStore('gender').get('root')
+        gender = tx.objectStore('gender').get('root'),
+        grammar = readGrammar(tx)
       tx.oncomplete = () => {
         try {
           resolve({
             gender: parseGender(gender.result, this.scope),
+            grammar: parseGrammar(grammar, this.scope),
             selectedLevel:
               selection.result === undefined
                 ? defaultStudyLevel
@@ -488,17 +517,29 @@ export class IndexedLearningRepository implements LearningRepository {
     )
   }
 
+  async executeGrammar(command: GrammarCommand) {
+    return executeGrammarTransaction(await this.open(), this.scope, command)
+  }
+
   async restoreBackup(
     input: LearningBackup,
     catalog: readonly LexiconEntry[],
     expectedRevision: number,
     expectedGenderRevision = 0,
+    expectedGrammarRevision = 0,
   ): Promise<void> {
     const { backup } = validateBackup(input, this.scope, catalog),
       db = await this.open()
     return new Promise((resolve, reject) => {
       const tx = db.transaction(
-        ['state', 'events', 'preferences', 'gender', 'migration-backups'],
+        [
+          'state',
+          'events',
+          'preferences',
+          'gender',
+          'migration-backups',
+          ...grammarStores,
+        ],
         'readwrite',
       )
       const states = tx.objectStore('state'),
@@ -508,17 +549,20 @@ export class IndexedLearningRepository implements LearningRepository {
         oldEvents = events.getAll(),
         oldPreferences = preferences.get('root'),
         oldSelection = preferences.get(studyLevelKey),
-        oldGender = tx.objectStore('gender').get('root')
+        oldGender = tx.objectStore('gender').get('root'),
+        oldGrammar = readGrammar(tx)
       let ready = 0,
         failure: unknown
       const replace = () => {
-        if (++ready !== 5) return
+        if (++ready !== 7) return
         try {
           const previous = this.parseStored(oldState.result)
           const previousGender = parseGender(oldGender.result, this.scope)
+          const previousGrammar = parseGrammar(oldGrammar, this.scope)
           if (
             previous.revision !== expectedRevision ||
-            previousGender.revision !== expectedGenderRevision
+            previousGender.revision !== expectedGenderRevision ||
+            previousGrammar.revision !== expectedGrammarRevision
           )
             throw new Error(
               '预览后进度或设置已变化，请重新选择文件预览；没有覆盖。',
@@ -533,6 +577,7 @@ export class IndexedLearningRepository implements LearningRepository {
               preferences: oldPreferences.result ?? defaultPreferences(),
               selectedLevel: oldSelection.result ?? defaultStudyLevel,
               gender: previousGender,
+              grammar: previousGrammar,
             },
             `before-restore:${crypto.randomUUID()}`,
           )
@@ -548,6 +593,12 @@ export class IndexedLearningRepository implements LearningRepository {
           restoredGender.revision =
             Math.max(previousGender.revision, restoredGender.revision) + 1
           tx.objectStore('gender').put(restoredGender, 'root')
+          const restoredGrammar = backup.payload.grammar
+          replaceGrammar(tx, {
+            ...restoredGrammar,
+            revision:
+              Math.max(previousGrammar.revision, restoredGrammar.revision) + 1,
+          })
         } catch (error) {
           failure = error
           tx.abort()
@@ -558,6 +609,8 @@ export class IndexedLearningRepository implements LearningRepository {
       oldPreferences.onsuccess = replace
       oldSelection.onsuccess = replace
       oldGender.onsuccess = replace
+      oldGrammar.position.onsuccess = replace
+      oldGrammar.attempts.onsuccess = replace
       tx.oncomplete = () => resolve()
       tx.onabort = () =>
         reject(

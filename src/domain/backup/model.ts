@@ -1,4 +1,11 @@
 import { z } from 'zod'
+import { grammarCatalogs } from '../grammar/library'
+import {
+  assertGrammarProgress,
+  emptyGrammar,
+  grammarProgressSchema,
+} from '../grammar/progress'
+import type { GrammarProgress } from '../grammar/progress'
 import {
   emptyGenderState,
   genderPool,
@@ -75,6 +82,7 @@ export interface LearningSnapshot {
   events: StoredEvent[]
   preferences: Preferences
   gender?: GenderState
+  grammar?: GrammarProgress
   selectedLevel?: StudyLevel
 }
 const backupBase = z
@@ -108,28 +116,46 @@ const versionTwoBackupSchema = backupBase.extend({
   storageVersion: z.literal(4),
   payload: backupBase.shape.payload.extend({ gender: genderStateSchema }),
 })
-const currentBackupSchema = versionTwoBackupSchema.extend({
+const versionThreeLegacySchema = versionTwoBackupSchema.extend({
   formatVersion: z.literal(3),
   payload: versionTwoBackupSchema.shape.payload.extend({
     selectedLevel: studyLevelSchema,
   }),
 })
-// 旧文件在入口补齐新增字段，保留已有学习、词性和 FSRS 记录。
+export const learningStorageVersion = 5 as const
+const currentBackupSchema = versionThreeLegacySchema.extend({
+  storageVersion: z.literal(learningStorageVersion),
+  payload: versionThreeLegacySchema.shape.payload.extend({
+    grammar: grammarProgressSchema,
+  }),
+})
+// 旧格式在入口补齐语法、等级或词性字段，保留所有已有记录。
 export const backupSchema = z.union([
   currentBackupSchema,
+  versionThreeLegacySchema.transform((legacy) => ({
+    ...legacy,
+    storageVersion: learningStorageVersion,
+    payload: { ...legacy.payload, grammar: emptyGrammar(legacy.scope) },
+  })),
   versionTwoBackupSchema.transform((legacy) => ({
     ...legacy,
     formatVersion: 3 as const,
-    payload: { ...legacy.payload, selectedLevel: defaultStudyLevel },
+    storageVersion: learningStorageVersion,
+    payload: {
+      ...legacy.payload,
+      selectedLevel: defaultStudyLevel,
+      grammar: emptyGrammar(legacy.scope),
+    },
   })),
   backupBase.transform((legacy) => ({
     ...legacy,
     formatVersion: 3 as const,
-    storageVersion: 4 as const,
+    storageVersion: learningStorageVersion,
     payload: {
       ...legacy.payload,
       gender: emptyGenderState(legacy.scope),
       selectedLevel: defaultStudyLevel,
+      grammar: emptyGrammar(legacy.scope),
     },
   })),
 ])
@@ -217,7 +243,11 @@ export function validateBackup(
       b.catalog.map((word) => [word.id, word.contentVersion]),
     ),
     ids = references(b.payload)
-  const inputVersion = (input as { formatVersion: number }).formatVersion
+  const { formatVersion: inputVersion, storageVersion: inputStorage } =
+    input as { formatVersion: number; storageVersion: number }
+  assertGrammarProgress(b.payload.grammar, scope, grammarCatalogs[scope])
+  if (inputStorage < learningStorageVersion)
+    warnings.push('旧版备份的语法记录恢复为空。')
   if (inputVersion === 1)
     warnings.push('旧版备份已兼容转换，词性训练记录恢复为空。')
   if (inputVersion < 3) warnings.push('旧版备份的学习等级默认为 A1。')
@@ -525,7 +555,7 @@ export function createBackup(
   const backup = {
     application: 'Wortly',
     formatVersion: 3,
-    storageVersion: 4,
+    storageVersion: learningStorageVersion,
     fsrsVersion: '5.4.2',
     id,
     exportedAt: at.toISOString(),
@@ -534,6 +564,7 @@ export function createBackup(
     payload: structuredClone({
       ...snapshot,
       gender: snapshot.gender ?? emptyGenderState(snapshot.state.scope),
+      grammar: snapshot.grammar ?? emptyGrammar(snapshot.state.scope),
       selectedLevel: snapshot.selectedLevel ?? defaultStudyLevel,
     }),
   }

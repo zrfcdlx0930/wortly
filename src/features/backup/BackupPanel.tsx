@@ -29,6 +29,7 @@ export function BackupPanel() {
     backup: LearningBackup
     revision: number
     genderRevision: number
+    grammarRevision: number
     warnings: string[]
   } | null>(null)
   const [confirmed, setConfirmed] = useState(false),
@@ -83,6 +84,7 @@ export function BackupPanel() {
         ...parsed,
         revision: data.revision,
         genderRevision: snapshot?.gender?.revision ?? 0,
+        grammarRevision: snapshot?.grammar?.revision ?? 0,
       })
     } catch (cause) {
       setError(
@@ -105,6 +107,7 @@ export function BackupPanel() {
           catalog,
           proposal.revision,
           proposal.genderRevision,
+          proposal.grammarRevision,
         )
       })
       setProposal(null)
@@ -168,7 +171,8 @@ export function BackupPanel() {
             词；FSRS评分{state.reviewLogs.length}次；事件
             {proposal.backup.payload.events.length}条；每日目标{state.goal}词。
             词性专项答题{proposal.backup.payload.gender.events.length}次。
-            学习等级 {proposal.backup.payload.selectedLevel}。
+            学习等级 {proposal.backup.payload.selectedLevel}。 语法首次作答{' '}
+            {proposal.backup.payload.grammar.attempts.length} 次。
           </p>
           <p>
             未完成会话和完整FSRS到期时间、薄弱点、词性训练、设置将一起恢复。当前模式原记录会被完整覆盖，不合并；覆盖前的本机快照在同一事务保留。

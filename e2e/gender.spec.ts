@@ -261,7 +261,13 @@ test('真实设置页导出恢复词性会话，旧备份兼容，正式文件�
   expect(actual.gender.events).toEqual(before.gender.events)
   expect(actual.gender.session).toEqual(before.gender.session)
   // 旧协议夹具省略整个gender字段；恢复预览应明确说明词性记录将为空。
-  const { gender: omitted, selectedLevel, ...oldPayload } = backup.payload
+  const {
+    gender: omitted,
+    grammar,
+    selectedLevel,
+    ...oldPayload
+  } = backup.payload
+  expect(grammar.attempts).toEqual([])
   expect(selectedLevel).toBe('A1')
   expect(omitted.events).toHaveLength(1)
   const legacy = {

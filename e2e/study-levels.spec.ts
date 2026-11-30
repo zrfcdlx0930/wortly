@@ -84,7 +84,7 @@ for (const [level, id] of [
     await expect(page.getByRole('button', { name: '直接测试' })).toBeVisible()
     const { names, ids } = await page.evaluate(async () => {
       const names = (await indexedDB.databases()).map(({ name }) => name)
-      const open = indexedDB.open('wortly-learning-demo-v1', 4)
+      const open = indexedDB.open('wortly-learning-demo-v1')
       const db = await new Promise<IDBDatabase>((resolve, reject) => {
         open.onsuccess = () => resolve(open.result)
         open.onerror = () => reject(open.error)

@@ -202,10 +202,15 @@ export function HomePage() {
           </h2>
           <p>看名词、选冠词，单独练习词性判断。</p>
         </div>
-        <Link className="button button-primary" to="/gender">
-          开始词性训练
-          <ArrowUpRight size={20} aria-hidden="true" />
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          <Link className="button button-secondary" to="/grammar">
+            语法中心
+          </Link>
+          <Link className="button button-primary" to="/gender">
+            开始词性训练
+            <ArrowUpRight size={20} aria-hidden="true" />
+          </Link>
+        </div>
       </section>
     </div>
   )

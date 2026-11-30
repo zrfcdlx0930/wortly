@@ -358,7 +358,7 @@ test('线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启�
     await context.setOffline(false)
     await update(page)
     const realV2 = await snapshot(page)
-    expect(realV2.databaseVersion).toBe(4)
+    expect(realV2.databaseVersion).toBe(5)
     expect(realV2.stores).toContain('gender')
     expect(realV2.state).toEqual(oldReal.state)
     expect(realV2.events).toEqual(oldReal.events)
@@ -367,7 +367,7 @@ test('线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启�
     await page.goto(origin + '/#/settings/demo')
     await ready(page)
     const demoV2 = await snapshot(page, 'demo')
-    expect(demoV2.databaseVersion).toBe(4)
+    expect(demoV2.databaseVersion).toBe(5)
     expect(demoV2.state).toEqual(oldDemo.state)
     expect(demoV2.events).toEqual(oldDemo.events)
     const currentHtml = await readFile(
@@ -433,7 +433,7 @@ test('线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启�
     await page.goto(origin + '/#/settings')
     newBackup = await download(page)
     newSample = await snapshot(page)
-    expect(newBackup).toMatchObject({ formatVersion: 3, storageVersion: 4 })
+    expect(newBackup).toMatchObject({ formatVersion: 3, storageVersion: 5 })
     expect(newBackup.payload.gender.events).toHaveLength(2)
     await context.setOffline(false)
     // 故意模拟错误的网站回退，必须拒绝旧程序读取而保留v4数据。
@@ -516,7 +516,7 @@ test('新用户初始化、旧版真实备份及V2完整备份恢复，跨模式
       page.getByRole('link', { name: '开始学习', exact: true }),
     ).toBeVisible()
     const initial = await snapshot(page)
-    expect(initial.databaseVersion).toBe(4)
+    expect(initial.databaseVersion).toBe(5)
     expect(initial.state?.progress ?? {}).toEqual({})
     expect(initial.events).toEqual([])
     expect(initial.stores).toContain('gender')
@@ -621,7 +621,7 @@ test('非配合旧标签页阻止升级时明确提示，关闭连接后重试�
       next.getByRole('link', { name: '开始学习', exact: true }),
     ).toBeVisible()
     const after = await snapshot(next)
-    expect(after.databaseVersion).toBe(4)
+    expect(after.databaseVersion).toBe(5)
     expect(after.state).toEqual(before.state)
     expect(after.events).toEqual(before.events)
     await writeFile(

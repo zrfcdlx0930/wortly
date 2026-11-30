@@ -107,6 +107,10 @@ describe('备份完整覆盖与事务保护', () => {
     expect(restored).toEqual({
       ...original,
       gender: { ...original.gender!, revision: original.gender!.revision + 1 },
+      grammar: {
+        ...original.grammar!,
+        revision: original.grammar!.revision + 1,
+      },
       state: { ...original.state, revision: before.revision + 1 },
     })
     expect(restored.state.reviewSession?.phase).toBe('rated')
@@ -253,7 +257,7 @@ describe('备份完整覆盖与事务保护', () => {
     )
     repo.close()
     await new Promise<void>((resolve) => {
-      const r = factory.open(learningDatabaseNames.real, 5)
+      const r = factory.open(learningDatabaseNames.real, 6)
       r.onsuccess = () => {
         r.result.close()
         resolve()

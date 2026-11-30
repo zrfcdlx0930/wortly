@@ -1,0 +1,194 @@
+.grammar-page {
+  max-width: 880px;
+  margin-inline: auto;
+}
+.grammar-page .page-heading {
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.grammar-section + .grammar-section,
+.grammar-center > .button + .grammar-section {
+  margin-top: var(--space-4);
+}
+.grammar-section > .button {
+  margin-top: var(--space-3);
+}
+.grammar-section h3 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 800;
+}
+.grammar-section summary {
+  min-height: 44px;
+  padding-block: var(--space-2);
+  color: var(--color-brand-deep);
+  cursor: pointer;
+  font-weight: 800;
+}
+.grammar-list {
+  display: grid;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.grammar-list > li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--border);
+}
+.grammar-list > li p {
+  margin: var(--space-1) 0 0;
+}
+.grammar-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.grammar-explanation {
+  display: grid;
+  gap: var(--space-4);
+}
+.grammar-explanation p {
+  margin: 0;
+  max-width: 65ch;
+}
+.grammar-explanation blockquote {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--color-brand-soft);
+}
+.grammar-explanation table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.grammar-explanation caption {
+  padding-block: var(--space-2);
+  text-align: left;
+  font-weight: 800;
+}
+.grammar-explanation th,
+.grammar-explanation td {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.grammar-explanation thead th {
+  background: var(--color-brand-soft);
+}
+.grammar-question h2 {
+  margin: 0 0 var(--space-4);
+  font-size: 1.25rem;
+}
+.grammar-form fieldset,
+.grammar-answer-review {
+  display: grid;
+  gap: var(--space-3);
+}
+.grammar-form fieldset > .button {
+  justify-self: start;
+}
+.grammar-choices label,
+.grammar-fill input,
+.grammar-token,
+.grammar-order-moves button {
+  min-height: 44px;
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+.grammar-choices label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-inline: var(--space-3);
+  cursor: pointer;
+}
+.grammar-choices label:has(input:checked) {
+  background: var(--color-brand-soft);
+}
+.grammar-choices input {
+  accent-color: var(--color-brand);
+}
+.grammar-fill {
+  display: grid;
+  gap: var(--space-3);
+}
+.grammar-fill label {
+  display: grid;
+  max-width: 24rem;
+  gap: var(--space-1);
+  font-size: 0.9375rem;
+}
+.grammar-fill input {
+  width: 100%;
+  padding-inline: var(--space-3);
+  font: inherit;
+}
+.grammar-order,
+.grammar-order-piece {
+  display: grid;
+  gap: var(--space-2);
+}
+.grammar-sentence,
+.grammar-token-bank {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+.grammar-sentence {
+  align-items: center;
+  padding: var(--space-3);
+  border-radius: var(--radius-control);
+  background: var(--color-brand-soft);
+}
+.grammar-token {
+  padding-inline: var(--space-3);
+  cursor: pointer;
+}
+.grammar-order-moves {
+  display: flex;
+}
+.grammar-order-moves button {
+  display: grid;
+  width: 44px;
+  place-items: center;
+  cursor: pointer;
+}
+.grammar-order-moves button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.grammar-feedback {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--color-success-soft);
+}
+.grammar-feedback strong {
+  color: var(--color-success);
+}
+.grammar-incorrect {
+  background: var(--color-error-soft);
+}
+.grammar-incorrect strong,
+.grammar-alert {
+  color: var(--color-error);
+}
+.grammar-feedback ul {
+  margin: var(--space-2) 0;
+  padding-inline-start: 1.25rem;
+}
+.grammar-feedback li span {
+  margin-inline-start: var(--space-2);
+}
+.grammar-question > .button-quiet {
+  margin-top: var(--space-3);
+}

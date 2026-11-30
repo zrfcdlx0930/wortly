@@ -31,7 +31,7 @@ async function move(
   )
 }
 describe('词性独立事务、迁移与完整备份', () => {
-  it('v3→v4仅新增gender存储，保留原学习、FSRS、事件与偏好；训练不改写它们', async () => {
+  it('v3 升级到当前库保留原学习、FSRS、事件与偏好，词性训练不改写它们', async () => {
     const factory = new IDBFactory(),
       { state } = reviewFixture()
     const preferences = { version: 1, ttsEnabled: true, voiceURI: 'de-local' }
@@ -92,7 +92,7 @@ describe('词性独立事务、迁移与完整备份', () => {
       const r = factory.open(learningDatabaseNames.demo)
       r.onsuccess = () => resolve(r.result)
     })
-    expect(opened.version).toBe(4)
+    expect(opened.version).toBe(5)
     expect(opened.objectStoreNames.contains('gender')).toBe(true)
     opened.close()
   })
@@ -138,7 +138,7 @@ describe('词性独立事务、迁移与完整备份', () => {
     const before = await repo.readSnapshot(),
       backup = await repo.exportBackup(learningPool('real'))
     expect(backup.formatVersion).toBe(3)
-    expect(backup.storageVersion).toBe(4)
+    expect(backup.storageVersion).toBe(5)
     const parsed = parseBackup(
       JSON.stringify(backup),
       'real',
@@ -183,7 +183,13 @@ describe('词性独立事务、迁移与完整备份', () => {
     const repo = new IndexedLearningRepository('demo', new IDBFactory()),
       backup = await repo.exportBackup(demoLearningFixtures)
     // 按真实旧版协议构造无词性字段的兼容性夹具，不冒充用户导出的历史文件。
-    const { gender: omitted, selectedLevel, ...legacyPayload } = backup.payload
+    const {
+      gender: omitted,
+      grammar,
+      selectedLevel,
+      ...legacyPayload
+    } = backup.payload
+    expect(grammar.attempts).toEqual([])
     expect(selectedLevel).toBe('A1')
     expect(omitted.events).toEqual([])
     const legacy = {

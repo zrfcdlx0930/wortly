@@ -20,6 +20,7 @@ const LearningPage = lazy(() => import('../features/learning/LearningPage'))
 const ReviewPage = lazy(() => import('../features/review/ReviewPage'))
 const StudyPage = lazy(() => import('../features/review/StudyPage'))
 const GenderPage = lazy(() => import('../features/gender/GenderPage'))
+const GrammarPage = lazy(() => import('../features/grammar/GrammarPage'))
 
 const navigation = [
   { to: '/', label: '学习', icon: House },
@@ -30,7 +31,7 @@ const navigation = [
 export function App() {
   const location = useLocation()
   const scope =
-    /^\/(learn|review|reinforce|study|gender|settings|records)\/demo(?:\/|$)/.test(
+    /^\/(learn|review|reinforce|study|gender|grammar|settings|records)\/demo(?:\/|$)/.test(
       location.pathname,
     )
       ? 'demo'
@@ -48,9 +49,10 @@ function AppShell() {
   const mainRef = useRef<HTMLElement>(null)
   const isDemo =
     location.pathname === '/demo' || location.pathname.startsWith('/words/')
-  const isLearning = /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(
-    location.pathname,
-  )
+  const isLearning =
+    /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(
+      location.pathname,
+    ) || /^\/grammar\/.+\/practice$/.test(location.pathname)
 
   useEffect(() => {
     const names: Record<string, string> = {
@@ -62,6 +64,7 @@ function AppShell() {
       '/demo': '词卡交互演示',
       '/learn': '新词学习',
       '/gender': '词性专项训练',
+      '/grammar': '语法中心',
       '/gender/demo': '隔离词性训练',
       '/learn/demo': '隔离学习演示',
       '/review': '到期复习',
@@ -73,11 +76,13 @@ function AppShell() {
       '/settings/demo': '隔离演示设置',
       '/records/demo': '隔离演示记录',
     }
-    const name = location.pathname.startsWith('/words/')
-      ? '候选词卡'
-      : location.pathname.startsWith('/library/')
-        ? '主题内容预览'
-        : (names[location.pathname] ?? '页面未找到')
+    const name = location.pathname.startsWith('/grammar/')
+      ? '语法中心'
+      : location.pathname.startsWith('/words/')
+        ? '候选词卡'
+        : location.pathname.startsWith('/library/')
+          ? '主题内容预览'
+          : (names[location.pathname] ?? '页面未找到')
     document.title = `${name} · Wortly`
     mainRef.current?.focus({ preventScroll: true })
     mainRef.current?.scrollTo(0, 0)
@@ -138,6 +143,30 @@ function AppShell() {
           <Route path="/records/demo" element={<RecordsPage />} />
           <Route path="/demo" element={<DemoPage />} />
           <Route path="/words/:wordId" element={<PreviewPage />} />
+          {['/grammar', '/grammar/demo']
+            .flatMap((base) => [
+              base,
+              base + '/:pointId',
+              base + '/:pointId/practice',
+            ])
+            .map((path) => (
+              <Route
+                key={path}
+                path={path}
+                element={
+                  <Suspense
+                    fallback={
+                      <PageHeading
+                        title="正在打开语法中心"
+                        description="请稍候。"
+                      />
+                    }
+                  >
+                    <GrammarPage practice={path.endsWith('/practice')} />
+                  </Suspense>
+                }
+              />
+            ))}
           {['/learn', '/learn/demo', '/gender', '/gender/demo'].map((path) => (
             <Route
               key={path}
