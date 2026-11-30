@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-02-level-selector",
+  "currentStage": "v3-03",
   "stages": [
     {
       "id": "foundation",
@@ -1905,6 +1905,52 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-11-29T12-11-05-950Z-typecheck.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-03",
+      "phase": "Wortly-V3.0",
+      "title": "V3-03 通用语法练习引擎",
+      "module": "语法原型、弱项与兼容",
+      "coreIteration": true,
+      "allowedPaths": [
+        "TASKS.md",
+        "src/domain/grammar/",
+        "src/content/grammar/",
+        "src/features/grammar/",
+        "src/domain/backup/model.ts",
+        "src/storage/learning-repository.ts",
+        "src/storage/grammar-store.ts",
+        "src/storage/grammar-store.test.ts",
+        "src/storage/gender.test.ts",
+        "src/storage/backup.test.ts",
+        "src/storage/study-levels.test.ts",
+        "src/features/backup/BackupPanel.tsx",
+        "src/features/learning/LearningProvider.tsx",
+        "src/app/App.tsx",
+        "src/pages/HomePage.tsx",
+        "e2e/grammar.spec.ts",
+        "e2e/study-levels.spec.ts",
+        "e2e/gender.spec.ts",
+        "e2e/release-audit.spec.ts",
+        "e2e/integration.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-03/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-03.json",
+        "src/storage/review-migration.test.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-03/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-11-30T01-39-04-512Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

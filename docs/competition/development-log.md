@@ -368,7 +368,15 @@
 - [实际工作摘要](prompt-history/v3-02-level-selector/work-summary.md)
 - [原始 Prompt](prompt-history/v3-02-level-selector/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：4d19fb3、8729b49。
+- 已关联提交：4d19fb3、8729b49、ebf354f。
+
+## v3-03 · V3-03 通用语法练习引擎
+
+- 阶段：Wortly-V3.0；模块：语法原型、弱项与兼容。
+- [实际工作摘要](prompt-history/v3-03/work-summary.md)
+- [原始 Prompt](prompt-history/v3-03/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：9512d5a。
 
 ## 本地归档事件
 
@@ -890,3 +898,7 @@
 - 2026-11-29T12:11:18.066Z · test_recorded · v3-02-level-selector
 - 2026-11-29T12:13:39.588Z · git_commit · v3-02-level-selector · 4d19fb3c09ea933696bbefe471960738571f7cbe
 - 2026-11-29T12:16:58.710Z · git_commit · v3-02-level-selector · 8729b49e1a84cad73d7bf9a00cbed34585740ab6
+- 2026-11-30T01:25:28.717Z · stage_started · v3-03
+- 2026-11-30T01:35:41.030Z · visible_messages_captured · v3-03
+- 2026-11-30T01:39:35.181Z · test_recorded · v3-03
+- 2026-11-30T01:41:46.365Z · git_commit · v3-03 · 9512d5a2eaec4ccc9cd006f8d72423179d61f2c9
