@@ -400,7 +400,7 @@
 - [实际工作摘要](prompt-history/v3-04b-teaching-review/work-summary.md)
 - [原始 Prompt](prompt-history/v3-04b-teaching-review/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：8e0a7ad。
 
 ## 本地归档事件
 
@@ -942,3 +942,4 @@
 - 2026-11-30T14:59:33.051Z · stage_started · v3-04b-teaching-review
 - 2026-11-30T15:06:39.232Z · visible_messages_captured · v3-04b-teaching-review
 - 2026-11-30T15:08:38.461Z · test_recorded · v3-04b-teaching-review
+- 2026-11-30T15:10:46.341Z · git_commit · v3-04b-teaching-review · 8e0a7ad0fee87f13d8a3535fd288d0a101ac5643
