@@ -546,3 +546,5 @@
 {"recordedAt":"2026-12-01T11:22:58.510Z","type":"followup_captured","stageId":"v3-09b"}
 {"recordedAt":"2026-12-01T11:23:34.629Z","type":"test_recorded","stageId":"v3-09b","profile":"typecheck","exitCode":0}
 {"recordedAt":"2026-12-01T11:25:24.706Z","type":"git_commit","hash":"62d705a7e10d0c6740b3cd20bfe86c7efcbdcfca","stageId":"v3-09b"}
+{"recordedAt":"2026-12-01T14:32:37.138Z","type":"stage_started","stageId":"v3-09b-handoff","startHead":"de1abd4c3f11cb4f459a3a5735043baf12550e3c"}
+{"recordedAt":"2026-12-01T14:34:34.375Z","type":"visible_messages_captured","stageId":"v3-09b-handoff"}

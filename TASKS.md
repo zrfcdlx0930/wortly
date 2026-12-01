@@ -4,7 +4,7 @@
 
 ## 当前状态
 
-- V3-09B 已按负责人确认的三节样本开工。集成工作树从 `bd61a53` 建立 `codex/v3-grammar-content`，A1–B2 已完成 70 点 996 题（新增 934 题）并通过定向验证。新课程在隔离演示中试读，待人工语言审核。各等级的进度、出处和审阅稿见[课程交接](docs/v3-09b/README.md)。
+- V3-09B 已集成。负责人已完成产品体验及抽样验收。集成分支 `codex/v3-integration` 从 `bd61a53` 快进到内容交接点 `de1abd4`，保留 70 个知识点、996 道题及现有审核记录。课程继续通过隔离演示审阅，逐项语言审核和正式发布授权仍待完成。[课程清单与来源](docs/v3-09b/README.md) · [本轮交接记录](docs/competition/prompt-history/v3-09b-handoff/work-summary.md)。
 
 - V3-04B 人工验收修订从 `e5a90f5` 开始，分支 `codex/v3-grammar-teaching-review`。统一语法子页返回入口，新增「名词词性与定冠词」完整样本及 10 题，补足动词与形容词两节的术语、判断步骤和错因。三节修订样本已通过负责人验收，并作为 V3-09B 的写作基准。[来源与页码](docs/v3-04-grammar/sources-teaching-review.md) · [本轮验证](docs/competition/prompt-history/v3-04b-teaching-review/work-summary.md)。
   Windows 定向验证通过 15 条单测、8 条 Chrome 用例、类型检查和生产构建。
@@ -57,7 +57,7 @@
 | V3-07  | 品牌开屏                              | V3-01                 | 待启动，`codex/v3-splash`                            | 只在冷启动播放，建议 1–1.5 秒。验证浅色、深色、比赛演示、减少动效、深链和离线，首屏操作无需等待。                                         |
 | V3-08  | 词汇内容试点与成本测算                | V3-04B、V3-06         | 待启动，`codex/v3-content-pilot`                     | 负责人验收词汇原型及双例句，确认分级方法、语言审核、各级词量及内容包策略。                                                                |
 | V3-09A | 词汇与双例句生产                      | V3-08、生产授权       | 待启动，`codex/v3-lexicon-content`                   | 达到审批的各级目标，ID 检查、来源、原稿、语言审核、双例句覆盖和审核门槛均达标。                                                           |
-| V3-09B | 语法内容生产                          | V3-04B 样本通过       | 课程与题库完成，待人工审核                           | 达到审批的八模块知识点和题型覆盖，检查链接、原创性和人工审核，完成内容轮次验收。                                                          |
+| V3-09B | 语法内容生产                          | V3-04B 样本通过       | 已集成，产品抽样验收通过                             | 达到审批的八模块知识点和题型覆盖，检查链接、原创性和人工审核，完成内容轮次验收。                                                          |
 | V3-10  | 国赛版集成与发布验收                  | V3-07、V3-09A、V3-09B | 待启动，`codex/v3-release-candidate`                 | 完整回归、生产包与旧版升级验证、内容清单及材料交接。单独记录本地候选、GitHub 和线上状态。                                                 |
 
 V3-02 与 V3-03 可以分别推进，V3-07 可以独立安排。V3-09A 和 V3-09B 依据锁定的知识点 ID 和内容索引协作，涉及同一文件、归档登记和内容合并时串行。任务拆分与并行安排由真实依赖决定，默认每个会话独立使用一个 Agent。
@@ -91,7 +91,7 @@ V3-02 与 V3-03 可以分别推进，V3-07 可以独立安排。V3-09A 和 V3-09
 | V3-03            | `codex/v3-grammar-engine`，实际基点 `ebf354f`，功能 `9512d5a)。                 | [62 条定向单测、6 条 Chrome 定向用例](docs/competition/prompt-history/v3-03/work-summary.md#真实验证)，[生产构建及类型检查](docs/competition/test-results/2026-11-30T01-39-04-512Z-build.json)。                                                                                                                          | 单 Agent，子 Agent 0。实际 Token 增量、模型调用次数及具体模型未知。                         | 人工验收、真实旧版 Service Worker 升级、完整生产覆盖留待对应阶段。                                                                           |
 | V3-04            | `codex/v3-grammar-storage`，基点 `8b34cd3`，功能 `a7dfc64`。                    | [两条 Chrome 定向用例与 16 条单测](docs/competition/prompt-history/v3-04/work-summary.md#真实验证)，[真实升级记录](docs/v3-04-grammar/upgrade-result.json)，[类型检查](docs/competition/test-results/2026-11-30T09-41-21-451Z-typecheck.json)。                                                                           | 单 Agent，子 Agent 0。实际 Token 增量、调用次数及具体模型未知。                             | 学员试学数据、课程覆盖、题量与正式发布待确认。                                                                                               |
 | V3-04B           | `codex/v3-grammar-center`，基点 `ade24da`，功能 `b129e76`。                     | 33 条定向单测、17 条 Chrome 定向用例、类型检查、定向 ESLint、生产构建。[验证记录](docs/competition/prompt-history/v3-04b/work-summary.md#真实验证)                                                                                                                                                                        | 单 Agent，子 Agent 0。Token 增量、调用次数及模型未知。                                      | 两节样本在演示中待人工验收。                                                                                                                 |
-| V3-05 至 V3-10   | 尚未创建                                                                        | 未运行                                                                                                                                                                                                                                                                                                                    | 未启动                                                                                      | 以每行依赖为准。                                                                                                                             |
+| 其余待启动任务   | 尚未创建                                                                        | 未运行                                                                                                                                                                                                                                                                                                                    | 未启动                                                                                      | 以每行依赖为准。                                                                                                                             |
 
 源代码定位以 `master@add8472` 为准，可用 `git show add8472:src/domain/backup/model.ts` 等只读核对。关键文件为 `src/domain/lexicon/schema.ts`、`src/domain/learning/engine.ts`、`src/domain/review/queries.ts`、`src/domain/review/fsrs.ts`、`src/domain/gender/model.ts`、`src/storage/learning-repository.ts`、`src/domain/backup/model.ts`、`src/app/App.tsx` 和 `vite.config.ts`。历史材料定位为 `668aa23:docs/v21-final-materials/`。
 
@@ -118,5 +118,12 @@ V3-02 与 V3-03 可以分别推进，V3-07 可以独立安排。V3-09A 和 V3-09
 - 演示目录的两节深度样本继续使用 `present-conjugation` 与 `adjective-endings`。讲解版本 2.0.0，旧 8 题的 ID、版本、顺序和答案保留，新增 32 道原创题。其中动词总计 16 题，形容词总计 24 题。
 - 题量选择只传给 `start`。存档继续使用原来的题目 ID 与版本列表，备份格式 v3、存储版本 5 的合同保持。通用语法和冠词专项各自统计。正式课程后续按发布授权逐项纳入。
 - 在本地「语法学习 → 体验语法样题」进入两个模块验收。请检查中文判断步骤、德中例句、例外和题解是否达到预期。验收通过后按新编写规范启动 V3-09B，70 点目录直接作为生产清单。
+
+## V3-09B 集成与下游
+
+- 内容交接点为 `de1abd4`，也是将内容快进纳入 `codex/v3-integration` 的集成提交。保留内容分支 `codex/v3-grammar-content` 和四个原分批提交。A1 `6a3d662`（20 点、252 题），A2 `b51d4b8`（18 点、247 题），B1 `a5fb193`（21 点、312 题），B2 `62d705a`（11 点、185 题）。合计 996 题，其中本轮新增 934 题，沿用原有 62 题。
+- 负责人确认的是产品体验和抽样验收。三节 V3-04B 样本及各课现有审核记录继续保留。缺少逐项语言审核记录的中文讲解、德语例句与译文、题干、作答变体和解析仍须核对，重点覆盖本轮新增内容。正式发布需按审核结果确认范围并另行授权。内容和审核入口见[四级课程审阅稿](docs/v3-09b/README.md)。
+- 生产阶段的 25 条定向单测、12 条 Chrome 用例、类型检查、ESLint 和构建均引用[既有验证记录](docs/competition/prompt-history/v3-09b/work-summary.md#b2-与全目录验收)。本次交接仅核对 Git 历史、内容与审核记录的文件差异以及文档链接。
+- 下一步是完成语法语言审核并登记可发布范围。国赛版集成与发布验收仍对应 V3-10，按原表等待 V3-07、V3-09A、V3-09B 的依赖齐备，再核对完整回归、生产包、旧版升级和发布材料。
 
 完整原始对话待手动导出。

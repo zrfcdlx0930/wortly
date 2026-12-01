@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-09b",
+  "currentStage": "v3-09b-handoff",
   "stages": [
     {
       "id": "foundation",
@@ -2106,6 +2106,29 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-01T11-23-23-760Z-typecheck.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-09b-handoff",
+      "phase": "Wortly-V3.0",
+      "title": "四级语法成果集成与验收交接",
+      "module": "语法课程",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/stages.json",
+        "docs/competition/prompt-history/v3-09b-handoff/",
+        "docs/competition/checkpoints/v3-09b-handoff.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-09b-handoff/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

@@ -408,7 +408,15 @@
 - [实际工作摘要](prompt-history/v3-09b/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09b/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6a3d662、b51d4b8、a5fb193、62d705a。
+- 已关联提交：6a3d662、b51d4b8、a5fb193、62d705a、de1abd4。
+
+## v3-09b-handoff · 四级语法成果集成与验收交接
+
+- 阶段：Wortly-V3.0；模块：语法课程。
+- [实际工作摘要](prompt-history/v3-09b-handoff/work-summary.md)
+- [原始 Prompt](prompt-history/v3-09b-handoff/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -960,3 +968,5 @@
 - 2026-12-01T11:22:58.510Z · followup_captured · v3-09b
 - 2026-12-01T11:23:34.629Z · test_recorded · v3-09b
 - 2026-12-01T11:25:24.706Z · git_commit · v3-09b · 62d705a7e10d0c6740b3cd20bfe86c7efcbdcfca
+- 2026-12-01T14:32:37.138Z · stage_started · v3-09b-handoff
+- 2026-12-01T14:34:34.375Z · visible_messages_captured · v3-09b-handoff
