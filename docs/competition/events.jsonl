@@ -537,3 +537,6 @@
 {"recordedAt":"2026-11-30T15:06:39.232Z","type":"visible_messages_captured","stageId":"v3-04b-teaching-review"}
 {"recordedAt":"2026-11-30T15:08:38.461Z","type":"test_recorded","stageId":"v3-04b-teaching-review","profile":"typecheck","exitCode":0}
 {"recordedAt":"2026-11-30T15:10:46.341Z","type":"git_commit","hash":"8e0a7ad0fee87f13d8a3535fd288d0a101ac5643","stageId":"v3-04b-teaching-review"}
+{"recordedAt":"2026-11-30T15:20:13.531Z","type":"stage_started","stageId":"v3-09b","startHead":"bd61a5377faba2198ce06f78062d650deeaf8a7d"}
+{"recordedAt":"2026-12-01T01:55:23.339Z","type":"followup_captured","stageId":"v3-09b"}
+{"recordedAt":"2026-12-01T01:57:10.198Z","type":"visible_messages_captured","stageId":"v3-09b"}

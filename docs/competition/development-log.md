@@ -400,7 +400,15 @@
 - [实际工作摘要](prompt-history/v3-04b-teaching-review/work-summary.md)
 - [原始 Prompt](prompt-history/v3-04b-teaching-review/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：8e0a7ad。
+- 已关联提交：8e0a7ad、bd61a53。
+
+## v3-09b · 分级语法课程与原创题库生产
+
+- 阶段：Wortly-V3.0；模块：语法课程。
+- [实际工作摘要](prompt-history/v3-09b/work-summary.md)
+- [原始 Prompt](prompt-history/v3-09b/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -943,3 +951,6 @@
 - 2026-11-30T15:06:39.232Z · visible_messages_captured · v3-04b-teaching-review
 - 2026-11-30T15:08:38.461Z · test_recorded · v3-04b-teaching-review
 - 2026-11-30T15:10:46.341Z · git_commit · v3-04b-teaching-review · 8e0a7ad0fee87f13d8a3535fd288d0a101ac5643
+- 2026-11-30T15:20:13.531Z · stage_started · v3-09b
+- 2026-12-01T01:55:23.339Z · followup_captured · v3-09b
+- 2026-12-01T01:57:10.198Z · visible_messages_captured · v3-09b

@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-04b-teaching-review。
+当前阶段：Wortly-V3.0；当前归档任务：v3-09b。
 
-索引覆盖的内容提交：8e0a7ad0fee87f13d8a3535fd288d0a101ac5643。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：bd61a5377faba2198ce06f78062d650deeaf8a7d。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -67,6 +67,7 @@
 - **V3-04 语法目录、教材试点与兼容验收**： [Prompt](prompt-history/v3-04/original-prompt.txt) · [工作摘要](prompt-history/v3-04/work-summary.md) · [可见消息](prompt-history/v3-04/visible-messages-2026-11-30T09-39-39-293Z.md) · 待手动导出
 - **语法中心产品体验与教学深度升级**： [Prompt](prompt-history/v3-04b/original-prompt.txt) · [工作摘要](prompt-history/v3-04b/work-summary.md) · [可见消息](prompt-history/v3-04b/visible-messages-2026-11-30T10-12-47-526Z.md) · 待手动导出
 - **语法中心人工验收修订**： [Prompt](prompt-history/v3-04b-teaching-review/original-prompt.txt) · [工作摘要](prompt-history/v3-04b-teaching-review/work-summary.md) · [可见消息](prompt-history/v3-04b-teaching-review/visible-messages-2026-11-30T15-06-39-228Z.md) · 待手动导出
+- **分级语法课程与原创题库生产**： [Prompt](prompt-history/v3-09b/original-prompt.txt) · [工作摘要](prompt-history/v3-09b/work-summary.md) · [可见消息](prompt-history/v3-09b/visible-messages-2026-12-01T01-57-10-193Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

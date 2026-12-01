@@ -1,0 +1,25 @@
+import { expect, test } from '@playwright/test'
+
+test('A1 新课在演示里用现有讲解、判分和备份边界', async ({ page }) => {
+  await page.goto('/#/grammar/modules/nouns?level=A1')
+  const item = page.getByRole('listitem').filter({ hasText: '不定冠词和 kein' })
+  await expect(item).toContainText('待发布')
+  await page.getByRole('link', { name: '体验本模块样本' }).click()
+  await item.getByRole('link', { name: '查看讲解' }).click()
+  await expect(
+    page.getByRole('table', { name: '第一格与第四格' }),
+  ).toBeVisible()
+  await page.getByRole('link', { name: '直接练习' }).click()
+  await page.getByRole('button', { name: '开始练习' }).click()
+  await page.getByRole('radio', { name: 'eine', exact: true }).check()
+  await page.getByRole('button', { name: '提交答案' }).click()
+  await expect(
+    page.locator('.grammar-question').getByRole('status'),
+  ).toContainText('回答正确')
+  await page.reload()
+  await expect(
+    page.locator('.grammar-question').getByRole('status'),
+  ).toContainText('回答正确')
+  await page.goto('/#/grammar/modules/nouns?level=A1')
+  await expect(item).toContainText('待发布')
+})

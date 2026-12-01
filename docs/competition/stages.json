@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-04b-teaching-review",
+  "currentStage": "v3-09b",
   "stages": [
     {
       "id": "foundation",
@@ -2070,6 +2070,38 @@
       "reportRefs": [
         "docs/competition/test-results/2026-11-30T15-08-28-003Z-typecheck.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-09b",
+      "phase": "Wortly-V3.0",
+      "title": "分级语法课程与原创题库生产",
+      "module": "语法课程",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "docs/v3-09b/",
+        "src/content/grammar/production/",
+        "src/domain/grammar/library.ts",
+        "src/domain/grammar/curriculum.test.ts",
+        "src/domain/grammar/production.test.ts",
+        "scripts/grammar-review.mjs",
+        "e2e/grammar-production.spec.ts",
+        "docs/competition/stages.json",
+        "docs/competition/events.jsonl",
+        "docs/competition/development-log.md",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-09b/",
+        "docs/competition/test-results/",
+        "docs/competition/checkpoints/v3-09b.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-09b/original-prompt.txt",
+        "docs/competition/prompt-history/v3-09b/follow-up-2026-12-01T01-55-23-331Z.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

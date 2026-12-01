@@ -6,6 +6,7 @@ import {
   nounGenderLesson,
   nounGenderPractice,
 } from '../../content/grammar/noun-gender'
+import { productionUnits } from '../../content/grammar/production'
 import { grammarPilot } from '../../content/grammar/pilot'
 import { parseGrammarCatalog } from './catalog'
 
@@ -15,25 +16,38 @@ const modules = grammarCurriculum.map(({ id, title }, index) => ({
   order: index + 1,
 }))
 
+const existingPoints = [
+  ...grammarPilot.points.map((point) => ({
+    ...point,
+    ...deepLessons[point.id]!,
+    contentVersion: '3.0.0',
+    reviewRef: 'v3-04b-teaching-review-pending',
+  })),
+  ...grammarCurriculumPilot.points,
+  nounGenderLesson,
+]
+const productionPoints = new Map(
+  productionUnits.flatMap(({ point }) =>
+    point ? [[point.id, point] as const] : [],
+  ),
+)
+
 export const grammarCatalogs = {
   real: parseGrammarCatalog({ modules, points: [], questions: [] }),
   demo: parseGrammarCatalog({
     modules,
     points: [
-      ...grammarPilot.points.map((point) => ({
-        ...point,
-        ...deepLessons[point.id]!,
-        contentVersion: '3.0.0',
-        reviewRef: 'v3-04b-teaching-review-pending',
-      })),
-      ...grammarCurriculumPilot.points,
-      nounGenderLesson,
+      ...existingPoints.map((point) => productionPoints.get(point.id) ?? point),
+      ...[...productionPoints.values()].filter(
+        (point) => !existingPoints.some(({ id }) => id === point.id),
+      ),
     ],
     questions: [
       ...grammarPilot.questions,
       ...grammarCurriculumPilot.questions,
       ...deepPractice,
       ...nounGenderPractice,
+      ...productionUnits.flatMap(({ questions }) => questions),
     ],
   }),
 }

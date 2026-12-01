@@ -51,12 +51,17 @@ describe('V3-04 课程目录和隔离样本', () => {
     ).toBe(776)
   })
 
-  it('每级一个新样本，三种题型，正式目录保持独立，旧样题逐项不变', () => {
+  it('正式目录保持独立，旧题目与已验收讲解继续可用', () => {
     const demo = grammarCatalogs.demo
     expect(grammarCatalogs.real.questions).toEqual([])
     expect(grammarCatalogs.real.points).toEqual([])
-    expect(demo.points).toHaveLength(7)
-    expect(demo.questions).toHaveLength(62)
+    expect(demo.points.length).toBeGreaterThanOrEqual(7)
+    expect(demo.questions.slice(0, 62)).toEqual([
+      ...grammarPilot.questions,
+      ...grammarCurriculumPilot.questions,
+      ...deepPractice,
+      ...nounGenderPractice,
+    ])
     expect(
       demo.questions.filter(
         ({ primaryPointId }) => primaryPointId === 'noun-gender',
@@ -71,9 +76,11 @@ describe('V3-04 课程目录和隔离样本', () => {
       curriculumLevels,
     )
     for (const sample of grammarCurriculumPilot.points) {
-      expect(demo.points.find(({ id }) => id === sample.id)).toMatchObject(
-        sample,
-      )
+      expect(demo.points.find(({ id }) => id === sample.id)).toMatchObject({
+        title: sample.title,
+        moduleId: sample.moduleId,
+        level: sample.level,
+      })
       expect(curriculumPoints.find(({ id }) => id === sample.id)).toMatchObject(
         {
           title: sample.title,
@@ -89,6 +96,7 @@ describe('V3-04 课程目录和隔离样本', () => {
       expect(
         demo.questions
           .filter(({ primaryPointId }) => primaryPointId === sample.id)
+          .slice(0, 3)
           .map(({ kind }) => kind),
       ).toEqual(['choice', 'fill', 'order'])
     }
