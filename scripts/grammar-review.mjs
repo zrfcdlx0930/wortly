@@ -1,8 +1,14 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 import { createServer } from 'vite'
+import { format, resolveConfig } from 'prettier'
 
 // 从预览实际读取的课程目录导出审阅稿，避免内容和审阅材料手工维护两份。
 const [, , ...requested] = process.argv
+const acceptedSamples = new Set([
+  'noun-gender',
+  'present-conjugation',
+  'adjective-endings',
+])
 const server = await createServer({
   configFile: false,
   optimizeDeps: { noDiscovery: true, include: [] },
@@ -121,6 +127,9 @@ try {
             point.id +
             '` · ' +
             point.reviewRef,
+          acceptedSamples.has(point.id)
+            ? '负责人已确认此样本体验。正式发布待授权。'
+            : '本轮语言自校与程序验证已完成，等待负责人审核。',
           '试读路径 `/#/grammar/demo/' + point.id + '`',
           '来源 ' +
             point.sourceRefs
@@ -137,8 +146,8 @@ try {
       )
     }
     const name = level.toLowerCase() + '-review.md'
-    await writeFile(
-      base + '/' + name,
+    const filepath = base + '/' + name
+    const review =
       [
         '# ' + level + ' 课程与题库审阅稿',
         '现有演示目录包含 ' +
@@ -152,7 +161,11 @@ try {
           inventory,
         ),
         ...sections,
-      ].join('\n\n') + '\n',
+      ].join('\n\n') + '\n'
+    const config = await resolveConfig(filepath)
+    await writeFile(
+      filepath,
+      await format(review, { ...config, filepath }),
       'utf8',
     )
     process.stdout.write(level + ' ' + taught.length + ' 点 ' + total + ' 题\n')

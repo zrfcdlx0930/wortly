@@ -231,7 +231,7 @@ export default [
       ],
       [
         'f07',
-        'Jeden Freitag ___ Mia um sechs.（aufstehen：只填变位部分，末尾另有 auf）',
+        'Jeden Freitag ___ Mia um sechs auf.（aufstehen，只填变位部分）',
         'steht',
         'jeden Freitag 是重复，Mia 用 steht … auf。',
       ],

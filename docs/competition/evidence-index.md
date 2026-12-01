@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-09b。
 
-索引覆盖的内容提交：b51d4b834509f67427bf1e08e5e17e43c3aa3330。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：a5fb193100543316ac3961f770f21eb2872a643c。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -514,6 +514,7 @@
 - [typecheck](test-results/2026-11-30T10-08-17-990Z-typecheck.json)：退出码 0，2026-11-30T10:08:17.990Z，14920ms；[原始输出](test-results/2026-11-30T10-08-17-990Z-typecheck.log)
 - [typecheck](test-results/2026-11-30T10-09-55-693Z-typecheck.json)：退出码 0，2026-11-30T10:09:55.693Z，15082ms；[原始输出](test-results/2026-11-30T10-09-55-693Z-typecheck.log)
 - [typecheck](test-results/2026-11-30T15-08-28-003Z-typecheck.json)：退出码 0，2026-11-30T15:08:28.003Z，10449ms；[原始输出](test-results/2026-11-30T15-08-28-003Z-typecheck.log)
+- [typecheck](test-results/2026-12-01T11-23-23-760Z-typecheck.json)：退出码 0，2026-12-01T11:23:23.760Z，10863ms；[原始输出](test-results/2026-12-01T11-23-23-760Z-typecheck.log)
 
 ## 快速入口
 

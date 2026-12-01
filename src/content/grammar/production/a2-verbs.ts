@@ -289,7 +289,7 @@ export default [
     ],
     {
       start:
-        'anrufen 可以拆成 ruft … an，besuchen 却不会拆成 sucht … be。认出不可分前缀有两个用途：把现在时写成一个词，也能看懂为什么 viele 分词不像 gemacht 那样带 ge-。',
+        'anrufen 可以拆成 ruft … an，besuchen 却不会拆成 sucht … be。认出不可分前缀后，就能理解为什么现在时写成一个词，分词也不像 gemacht 那样带 ge-。',
       rule: 'be-、emp-、ent-、er-、ge-、miss-、ver-、zer- 构成的常见动词通常保持前缀和主干相连，重音一般不在前缀。不可分动词的第二分词不在外面加 ge-，但强、弱结尾照该动词的类型。',
       chart: [
         '主句变位和第二分词',

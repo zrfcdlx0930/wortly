@@ -1,0 +1,503 @@
+import { unit } from './unit'
+
+export default [
+  unit(
+    'verb-noun-collocation',
+    [
+      'https://grammis.ids-mannheim.de/kontrastive-grammatik/3827',
+      'https://bfu.goethe.de/b2_mod_2MX6/schreiben.php',
+    ],
+    {
+      start:
+        '书面上常说 eine Entscheidung treffen，而不一定用 sich entscheiden。主要意义由名词表达，动词却决定句子是「采取行动」「进入状态」还是「一直保持状态」。读报告时把整个组合一起认，比按单词字面解读高效。',
+      rule: '常见名动词组合的动词、名词与介词有相对固定的搭配。很多可用一个简单动词近似改写，但目的、施事或体貌可能改变。正式文书可选择这种组合突出事项、程序或状态，日常对话则简单动词往往更直接。',
+      chart: [
+        '按功能记固定搭配',
+        ['组合', '作用', '近义或对照'],
+        [
+          ['eine Entscheidung treffen', '作出决定', 'sich entscheiden'],
+          ['Einfluss auf etwas nehmen', '主动施加影响', 'etwas beeinflussen'],
+          ['in Kraft treten / setzen', '生效 / 使生效', '主语是规则／制定者'],
+          ['in Betrieb nehmen / sein', '开始启用 / 在运行', '行动与状态'],
+          [
+            'zur Verfügung stehen / stellen',
+            '可供使用 / 提供',
+            '资源主语／提供者',
+          ],
+        ],
+      ],
+      method:
+        '先确定要谁作主语、是行动还是结果。确认名词的格和约定介词，变位时只改变动词。若改写为简单动词，检查补足语是否要重新安排。zu、in 等在这些结构中不能只按空间翻译。',
+      examples: [
+        [
+          'Die Verwaltung stellt den Vereinen zwei Räume zur Verfügung.',
+          '管理方提供两间房供协会使用。',
+          '提供者是 Verwaltung，用 zur Verfügung stellen。',
+          '接收者 den Vereinen 第三格，所提供的 Räume 第四格。',
+        ],
+        [
+          'Ab Juni stehen den Vereinen zwei Räume zur Verfügung.',
+          '从六月起，协会可使用两间房。',
+          '此句把可用资源 Räume 当主语，用 stehen。',
+          '第三格接收者不变，焦点从提供行动改为可用状态。',
+        ],
+        [
+          'Die Regelung tritt am Montag in Kraft. Der Rat setzt sie in Kraft.',
+          '规定周一生效。理事会使它生效。',
+          'treten 的主语是规则。',
+          'setzen 的主语是造成生效的人或机构，规则成了对象。',
+        ],
+      ],
+      pitfalls:
+        '不要把所有名词加动词都视作可任意搭配。eine Entscheidung treffen 与 eine Entscheidung fällen 都见于书面，不应把其中一个当无条件错误。在题里可指定固定词、使用语义对立或给不同宾语结构。',
+      recap:
+        '整项记搭配，按行动/状态与施事选择动词。改写后检查格、介词和语体。',
+    },
+    [
+      [
+        'c01',
+        '「规则在五月生效」，以规则作主语。',
+        'Die Regelung tritt im Mai in Kraft.',
+        'Die Regelung setzt im Mai in Kraft.',
+        'Die Regelung nimmt im Mai in Kraft.',
+        '生效状态开始用 in Kraft treten。',
+      ],
+      [
+        'c02',
+        '「现有三间房可用」，不谈提供行为。',
+        'Drei Räume stehen zur Verfügung.',
+        'Drei Räume stellen zur Verfügung.',
+        'Drei Räume nehmen zur Verfügung.',
+        '资源作主语，用 stehen。',
+      ],
+      [
+        'c03',
+        '哪个相当于 sich entscheiden？',
+        'eine Entscheidung treffen',
+        'eine Frage stellen',
+        'eine Entscheidung begründen',
+        'treffen 表作出决定，不等于解释已有决定。',
+      ],
+      [
+        'c04',
+        '哪句将施事与生效关系明确写出？',
+        'Der Rat setzt die Vorschrift in Kraft.',
+        'Der Rat tritt die Vorschrift in Kraft.',
+        'Die Vorschrift setzt den Rat in Kraft.',
+        '使规则生效用 setzen。',
+      ],
+      [
+        'f05',
+        'Die Geräte sind bereits in ___.（处于运行状态）',
+        'Betrieb',
+        '固定搭配 in Betrieb sein。',
+      ],
+      [
+        'f06',
+        'Die Firma nimmt die Anlage morgen in ___.（启用）',
+        'Betrieb',
+        'in Betrieb nehmen 表开始投入运行。',
+      ],
+      [
+        'f07',
+        'Sie nehmen Einfluss ___ die Entscheidung.（介词）',
+        'auf',
+        '固定搭配 Einfluss nehmen auf。',
+      ],
+      [
+        'f08',
+        'Das Büro ___ weitere Formulare zur Verfügung.（提供，主语单数，现在时）',
+        'stellt',
+        '有施事 Büro，主动提供用 stellt。',
+      ],
+      [
+        'f09',
+        'Der Entwurf steht zur ___.（正在供讨论）',
+        'Diskussion',
+        'zur Diskussion stehen 表议题待讨论。',
+      ],
+      [
+        'f10',
+        'Der Verein ___ morgen eine Entscheidung.（使用 treffen）',
+        'trifft',
+        '作出决定用 treffen，人称单数 trifft。',
+      ],
+      [
+        'f11',
+        'Der Vortrag ___ heute zum Abschluss.（会议报告告终，用 kommen）',
+        'kommt',
+        '自然结束可用 zum Abschluss kommen。',
+      ],
+      [
+        'f12',
+        'Ein Teammitglied hat die Regel außer Kraft ___.（setzen，分词）',
+        'gesetzt',
+        'außer Kraft setzen 表使失效。',
+      ],
+      [
+        'f13',
+        'Die Sprecherin nimmt Stellung ___ dem Bericht.（固定介词）',
+        'zu',
+        'Stellung nehmen zu 配第三格。',
+      ],
+      [
+        'f14',
+        'Die Gruppe hat vor Ort Hilfe ___.（leisten，分词）',
+        'geleistet',
+        'Hilfe leisten 表提供帮助。',
+      ],
+      [
+        'c15',
+        '哪组说的是「有人把方案提到会议上讨论」？',
+        'etwas zur Diskussion stellen',
+        'etwas zur Diskussion stehen',
+        'über etwas zur Verfügung stehen',
+        '施事提出用 stellen。',
+      ],
+      [
+        'c16',
+        '哪个保留 „in Kraft treten“ 的主语角色？',
+        'Die Vorschrift wird wirksam.',
+        'Die Behörde beschließt die Vorschrift.',
+        'Die Vorschrift wird erläutert.',
+        '规则本身进入生效状态。',
+      ],
+      [
+        'o17',
+        '以 Ab Montag 开头排「从周一起三间房可供团队使用」。先写团队第三格，再写房间，固定末端 zur Verfügung。',
+        ['ab Montag', 'stehen', 'dem Team', 'drei Räume', 'zur Verfügung.'],
+        '资源三间房为主语，复数 stehen。',
+      ],
+    ],
+  ),
+  unit(
+    'adjective-nominalized',
+    [
+      'https://grammis.ids-mannheim.de/kontrastive-grammatik/3627',
+      'https://grammis.ids-mannheim.de/rechtschreibung',
+    ],
+    {
+      start:
+        '通知里的 die Reisenden 和 etwas Neues 看起来像形容词却以大写开头。前者可以代替「旅行的人」，后者表示「新的东西」。形容词或分词可以不再修饰显式名词，而是自己占据名词的位置。',
+      rule: '名词化形容词和分词通常大写，仍按形容词的强、弱、混合规则选词尾。指一位人时以性数格和限定词定形式。etwas、nichts 后常用中性强变化形式，如 etwas Neues；同一人物称谓随冠词或格变形。',
+      chart: [
+        '三类例子',
+        ['用途', '形式', '分析'],
+        [
+          ['指定那位男人', 'der Verletzte', '定冠词后阳性第一格 -e'],
+          [
+            '引入一位申请人',
+            'ein Bewerbender',
+            '阳性主格 ein 无尾，形容词式 -er',
+          ],
+          ['复数第三格', 'mit den Reisenden', '复数第三格，定冠词后 -en'],
+          ['物或抽象意思', 'etwas Nützliches', '中性第四格词尾 -es'],
+        ],
+      ],
+      method:
+        '先找它是否自己表示人或物，还是继续修饰一个名词。有明确被省掉的同类名词、只在选项中重复指物时，可能按省略结构而保留小写，例如比较两件外套时 die rote。若是独立类别 Reisende / Neues，按名词化大写。最后按原形容词变化查限定词。',
+      examples: [
+        [
+          'Eine Reisende fragte nach dem Bahnsteig.',
+          '一位女旅客问站台在哪里。',
+          'reisend 是第一分词，独立指人因此大写。',
+          '阴性主语在 eine 后用 -e。',
+        ],
+        [
+          'Wir sprechen mit einem Bekannten.',
+          '我们和一位熟人聊天。',
+          'bekannt 作为独立人称，大写。',
+          'mit 要第三格，einem 后定语式 -en。',
+        ],
+        [
+          'Bei der Kontrolle wurde nichts Verdächtiges gefunden.',
+          '检查没有发现可疑之处。',
+          'verdächtig 自己表示可疑的东西，作名词化中性。',
+          'nichts 后常用 -es，Verdächtiges 大写。',
+        ],
+      ],
+      pitfalls:
+        '别只看开头是否大写就把词当其他名词体系。Ein Deutscher / der Deutsche 的尾巴仍依形容词规则。ein Verletzter 和 eine Verletzte 指不同的单数人物，复数 die Verletzten 不标明每人的性别。',
+      recap:
+        '看词是否独立占名词位置，再判性数格与限定词，最后检查大写和定语式词尾。',
+    },
+    [
+      [
+        'c01',
+        '「新东西」，与 etwas 搭配，应写？',
+        'etwas Neues',
+        'etwas neues',
+        'etwas Neuen',
+        '名词化大写，中性强形式 -es。',
+      ],
+      [
+        'c02',
+        '阳性主格，特指一位受伤者。',
+        'der Verletzte',
+        'der Verletzter',
+        'der verletzte',
+        '定冠词后 -e，人称名词化大写。',
+      ],
+      [
+        'c03',
+        '哪项在说复数的人？',
+        'die Reisenden warten',
+        'eine Reisende wartet',
+        'der Reisende wartet',
+        'die …-en 加复数 warten。',
+      ],
+      [
+        'f04',
+        'Ein ___ saß neben der Tür.（reisend，男旅客）',
+        'Reisender',
+        'ein 无词尾，强形容词式 -er。',
+      ],
+      [
+        'f05',
+        'Wir helfen der ___.（verletzt，女伤者）',
+        'Verletzten',
+        '确指阴性第三格，词尾 -en。',
+      ],
+      [
+        'f06',
+        'Mara bringt etwas ___ mit.（nützlich）',
+        'Nützliches',
+        '独立指物，大写且 -es。',
+      ],
+      [
+        'f07',
+        'Die Polizei fand nichts ___.（verdächtig）',
+        'Verdächtiges',
+        '中性名词化 -es。',
+      ],
+      [
+        'f08',
+        'Die ___ stellen Fragen.（anwesend，带定冠词复数）',
+        'Anwesenden',
+        '复数定冠后弱变化 -en。',
+      ],
+      [
+        'f09',
+        'Sie spricht mit einem ___.（bekannt，男性熟人）',
+        'Bekannten',
+        '定性数为阳性第三格，einem 后 -en。',
+      ],
+      [
+        'f10',
+        'Eine ___ meldete sich zuerst.（jugendlich，女青少年）',
+        'Jugendliche',
+        '阴性主格 eine 后 -e。',
+      ],
+      [
+        'f11',
+        'Er trifft einen ___.（deutsch，男性德国人）',
+        'Deutschen',
+        'einen 标第四格，名词化仍用 -en。',
+      ],
+      [
+        'f12',
+        'Der Ratgeber enthält viel ___.（wichtig，指重要内容）',
+        'Wichtiges',
+        'viel 后中性名词化常用强变化 -es。',
+      ],
+      [
+        'c13',
+        '比较两件已提及的外套时，「我拿红色那件」，明确省略 Jacke。',
+        'Ich nehme die rote.',
+        'Ich nehme den Roten.',
+        'Ich nehme rotes.',
+        '被省略的是阴性 Jacke，仍是小写形容词同一类。',
+      ],
+      [
+        'c14',
+        'der Deutsche / ein Deutscher 的差异来自？',
+        '冠词换了，形容词式词尾跟着换',
+        '国籍换了',
+        '单数转复数',
+        '定冠词与零词尾 ein 影响结尾。',
+      ],
+      [
+        'f15',
+        'Wir sprechen mit den ___.（reisend，特指复数）',
+        'Reisenden',
+        '定冠词第三格复数，名词化分词 -en。',
+      ],
+      [
+        'o16',
+        '以 Nichts 开头排「没有发现任何新的东西」。用现在完成时的过程被动。',
+        ['nichts Neues', 'ist', 'entdeckt', 'worden.'],
+        'Neues 名词化，完成时过程被动 ist … worden。',
+      ],
+    ],
+  ),
+  unit(
+    'relative-prep-genitive',
+    [
+      'https://grammis.ids-mannheim.de/terminologie/611',
+      'https://grammis.ids-mannheim.de/progr%40mm/5252',
+    ],
+    {
+      start:
+        '读到 die Firma, bei der sie arbeitet 时，要同时追踪公司和工作关系。读到 die Firma, deren Standort … 还要识别「它的地址」。介词关系从句和 dessen/deren 把多个角色组织到一个完好的说明句里。',
+      rule: '介词可放在关系代词前，如 mit dem、für die、an denen。介词决定关系代词的格，先行词决定性数。dessen/deren 表归属：阳性或中性单数用 dessen，阴性单数或复数用 deren。其后的名词在关系从句中有自己的角色。',
+      chart: [
+        '把两类关系分开',
+        ['先行词与关系', '示例', '判断'],
+        [
+          ['阳性，mit', 'der Kollege, mit dem …', 'mit 第三格阳性'],
+          ['复数，für', 'die Projekte, für die …', 'für 第四格复数'],
+          ['中性，其内部', 'das Haus, dessen Dach …', 'dessen 回指 Haus'],
+          [
+            '阴性，其员工',
+            'die Firma, deren Mitarbeiter …',
+            'deren 回指 Firma',
+          ],
+          [
+            '介词＋归属',
+            'das Gebäude, in dessen Flur …',
+            'in 影响 Flur，自身回指为 dessen',
+          ],
+        ],
+      ],
+      method:
+        '先还原从句，例如 Sie arbeitet bei der Firma.，选 bei der，再把它挪到关系从句开头。表示所属时先圈所有者替成 dessen/deren，再单独判所拥有名词的角色。deren 后不能再添加定冠词。有定语时按这种结构的词尾来处理，如 deren neue Kollegin。',
+      examples: [
+        [
+          'Das ist die Firma, bei der Lina früher gearbeitet hat.',
+          '这是莉娜曾就职的公司。',
+          '原结构 bei der Firma，bei 固定第三格。',
+          'Firma 阴性，关系代词是 der。',
+        ],
+        [
+          'Der Autor, dessen Bücher wir lesen, kommt heute.',
+          '我们阅读其著作的作者今天来。',
+          '拥有者 Autor 阳性，用 dessen。',
+          'Bücher 在从句里是 lesen 的第四格对象，仍保留复数。',
+        ],
+        [
+          'Wir prüfen das Gebäude, in dessen Keller Wasser gefunden wurde.',
+          '我们检查那栋大楼，水是在它的地下室发现的。',
+          'Gebäude 中性，因此回指 dessen。',
+          'in 的地点关系决定 Keller 所在短语的格，不能把 dessen 改成 einem。',
+        ],
+      ],
+      pitfalls:
+        '不要从被拥有物反推 dessen/deren。der Autor, dessen Tochter … 仍用 dessen。带地点的关系从句有时可用 wo，但明确的介词加关系代词也常用。正式任务要求某介词时保留它，与适合人称/非人指代的其他形式区分。',
+      recap: '还原从句 → 判介词支配或所属回指 → 检查先行词性数与从句末位。',
+    },
+    [
+      [
+        'c01',
+        'die Firma, ___ sie arbeitet（bei）',
+        'bei der',
+        'bei die',
+        'bei deren',
+        'bei 用第三格，Firma 阴性。',
+      ],
+      [
+        'c02',
+        'der Antrag, ___ wir gesprochen haben（über；谈论对象）',
+        'über den',
+        'über dem',
+        'über der',
+        'sprechen über + 第四格，Antrag 阳性。',
+      ],
+      [
+        'c03',
+        'die Häuser, ___ Dächer repariert werden',
+        'deren',
+        'dessen',
+        'denen',
+        '所有者为复数，使用 deren。',
+      ],
+      [
+        'c04',
+        '「那个工具，其按钮坏了」。',
+        'das Gerät, dessen Taste kaputt ist',
+        'das Gerät, deren Taste kaputt ist',
+        'das Gerät, das Taste kaputt ist',
+        '关系成分表示中性 Gerät 的归属。',
+      ],
+      [
+        'f05',
+        'Das ist der Kollege, mit ___ ich telefoniere.',
+        'dem',
+        'mit 第三格阳性。',
+      ],
+      [
+        'f06',
+        'Wo ist die Brücke, über ___ wir fahren sollen?（穿越方向）',
+        'die',
+        'über 方向第四格，Brücke 阴性 die。',
+      ],
+      [
+        'f07',
+        'Die Projekte, für ___ wir Geld sammeln, sind neu.',
+        'die',
+        'für 固定第四格，复数 die。',
+      ],
+      [
+        'f08',
+        'Hier ist die Künstlerin, ___ Werk wir ausstellen.',
+        'deren',
+        'Künstlerin 阴性，其作品用 deren。',
+      ],
+      [
+        'f09',
+        'Das Kind, ___ Vater uns kennt, wartet.',
+        'dessen',
+        '所有者 Kind 中性。',
+      ],
+      [
+        'f10',
+        'Die Orte, an ___ wir gehalten haben, liegen am Fluss.',
+        'denen',
+        '既有位置 an 用第三格，复数关系词 denen。',
+      ],
+      [
+        'f11',
+        'Das Haus, in ___ Garten ein Baum steht, ist renoviert.（表示「它的」）',
+        'dessen',
+        'Haus 中性回指，in dessen Garten。',
+      ],
+      [
+        'f12',
+        'Die Leiterin, ___ Plan wir prüfen, nimmt teil.',
+        'deren',
+        'Leiterin 阴性，Plan 自身阳性无关。',
+      ],
+      [
+        'f13',
+        'Hier ist das Gerät, mit ___ ich das Kabel messe.',
+        'dem',
+        'mit 固定第三格，Gerät 中性。',
+      ],
+      [
+        'c14',
+        '哪个 dessen 后多加了无须冠词？',
+        'dessen der Ausweis fehlt',
+        'dessen Ausweis fehlt',
+        'dessen Ausweis sie prüft',
+        'dessen 有限定作用，不再写 der。',
+      ],
+      [
+        'f15',
+        'Er nennt zwei Schulen, ___ Ergebnisse wir vergleichen.',
+        'deren',
+        '复数所有者用 deren。',
+      ],
+      [
+        'o16',
+        '只排关系从句「我与他一起工作的」，阳性先行词，使用 mit。',
+        ['mit dem', 'ich', 'zusammenarbeite'],
+        '介词在关系词之前，动词末置。',
+      ],
+      [
+        'o17',
+        '只排「其屋顶漏水的」关系从句，先行词 das Haus。',
+        ['dessen', 'Dach', 'undicht', 'ist'],
+        'dessen 回指中性 Haus，Dach 在从句作主语。',
+      ],
+    ],
+  ),
+]

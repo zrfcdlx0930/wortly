@@ -2078,7 +2078,7 @@
       "phase": "Wortly-V3.0",
       "title": "分级语法课程与原创题库生产",
       "module": "语法课程",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "TASKS.md",
         "docs/v3-09b/",
@@ -2095,13 +2095,17 @@
         "docs/competition/git-milestones.md",
         "docs/competition/prompt-history/v3-09b/",
         "docs/competition/test-results/",
-        "docs/competition/checkpoints/v3-09b.json"
+        "docs/competition/checkpoints/v3-09b.json",
+        "e2e/grammar-curriculum.spec.ts"
       ],
       "prompts": [
         "docs/competition/prompt-history/v3-09b/original-prompt.txt",
-        "docs/competition/prompt-history/v3-09b/follow-up-2026-12-01T01-55-23-331Z.txt"
+        "docs/competition/prompt-history/v3-09b/follow-up-2026-12-01T01-55-23-331Z.txt",
+        "docs/competition/prompt-history/v3-09b/follow-up-2026-12-01T11-22-58-504Z.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-01T11-23-23-760Z-typecheck.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

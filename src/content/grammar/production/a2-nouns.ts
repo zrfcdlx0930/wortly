@@ -168,10 +168,10 @@ export default [
           'Kinder 不以 -n 或 -s 结束，加 -n。',
         ],
         [
-          'Mia hängt Bilder zwischen den Türen auf.',
-          '米娅把图片挂在几扇门之间。',
-          '此处在门之间的位置，使用第三格。',
-          'Türen 已以 -n 结束，不能写 Tür en n。',
+          'Die Bilder hängen zwischen den Türen.',
+          '图片挂在几扇门之间。',
+          '图片已经挂在那里，位置用第三格。',
+          'Türen 已以 -n 结束，不能再添加一个 -n。',
         ],
         [
           'Bei den Taxis wartet die Reisegruppe.',

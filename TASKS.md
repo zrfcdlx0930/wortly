@@ -4,9 +4,9 @@
 
 ## 当前状态
 
-- V3-09B 已按负责人确认的三节样本开工。集成工作树从 `bd61a53` 建立 `codex/v3-grammar-content`，A1–B1 已完成 59 点 811 题并通过定向验证。新课程在隔离演示中试读。各等级的进度、出处和审阅稿见[课程交接](docs/v3-09b/README.md)。
+- V3-09B 已按负责人确认的三节样本开工。集成工作树从 `bd61a53` 建立 `codex/v3-grammar-content`，A1–B2 已完成 70 点 996 题（新增 934 题）并通过定向验证。新课程在隔离演示中试读，待人工语言审核。各等级的进度、出处和审阅稿见[课程交接](docs/v3-09b/README.md)。
 
-- V3-04B 人工验收修订从 `e5a90f5` 开始，分支 `codex/v3-grammar-teaching-review`。统一语法子页返回入口，新增「名词词性与定冠词」完整样本及 10 题，补足动词与形容词两节的术语、判断步骤和错因。三节修订样本等待复验，通过后进入 V3-09B。[来源与页码](docs/v3-04-grammar/sources-teaching-review.md) · [本轮验证](docs/competition/prompt-history/v3-04b-teaching-review/work-summary.md)。
+- V3-04B 人工验收修订从 `e5a90f5` 开始，分支 `codex/v3-grammar-teaching-review`。统一语法子页返回入口，新增「名词词性与定冠词」完整样本及 10 题，补足动词与形容词两节的术语、判断步骤和错因。三节修订样本已通过负责人验收，并作为 V3-09B 的写作基准。[来源与页码](docs/v3-04-grammar/sources-teaching-review.md) · [本轮验证](docs/competition/prompt-history/v3-04b-teaching-review/work-summary.md)。
   Windows 定向验证通过 15 条单测、8 条 Chrome 用例、类型检查和生产构建。
 
 - `V3-04B` 从集成检查点 `ade24da` 建立 `codex/v3-grammar-center`，功能提交 `b129e76`，交付新导航、语法中心、冠词整合、题量选择及两节深度样本。八模块 70 点保留，样本仅供隔离演示。下一步是负责人验收教学深度，通过后直接进入 V3-09B。[本轮验证与交接](docs/competition/prompt-history/v3-04b/work-summary.md)。
@@ -57,7 +57,7 @@
 | V3-07  | 品牌开屏                              | V3-01                 | 待启动，`codex/v3-splash`                            | 只在冷启动播放，建议 1–1.5 秒。验证浅色、深色、比赛演示、减少动效、深链和离线，首屏操作无需等待。                                         |
 | V3-08  | 词汇内容试点与成本测算                | V3-04B、V3-06         | 待启动，`codex/v3-content-pilot`                     | 负责人验收词汇原型及双例句，确认分级方法、语言审核、各级词量及内容包策略。                                                                |
 | V3-09A | 词汇与双例句生产                      | V3-08、生产授权       | 待启动，`codex/v3-lexicon-content`                   | 达到审批的各级目标，ID 检查、来源、原稿、语言审核、双例句覆盖和审核门槛均达标。                                                           |
-| V3-09B | 语法内容生产                          | V3-04B 样本通过       | 待启动，`codex/v3-grammar-content`                   | 达到审批的八模块知识点和题型覆盖，检查链接、原创性和人工审核，完成内容轮次验收。                                                          |
+| V3-09B | 语法内容生产                          | V3-04B 样本通过       | 课程与题库完成，待人工审核                           | 达到审批的八模块知识点和题型覆盖，检查链接、原创性和人工审核，完成内容轮次验收。                                                          |
 | V3-10  | 国赛版集成与发布验收                  | V3-07、V3-09A、V3-09B | 待启动，`codex/v3-release-candidate`                 | 完整回归、生产包与旧版升级验证、内容清单及材料交接。单独记录本地候选、GitHub 和线上状态。                                                 |
 
 V3-02 与 V3-03 可以分别推进，V3-07 可以独立安排。V3-09A 和 V3-09B 依据锁定的知识点 ID 和内容索引协作，涉及同一文件、归档登记和内容合并时串行。任务拆分与并行安排由真实依赖决定，默认每个会话独立使用一个 Agent。

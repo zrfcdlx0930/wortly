@@ -1,0 +1,372 @@
+import { unit } from './unit'
+
+export default [
+  unit(
+    'paired-comparison',
+    [
+      'https://grammis.ids-mannheim.de/systematische-grammatik/366',
+      'https://static.dw.com/downloads/62770652/nicos-weg-b1-e11-l1-lehrerhandreichung-und-uebungen.pdf#page=3',
+    ],
+    {
+      start:
+        '「收集的数据越多，分析就越可靠」说的是两种变化的关联，不只是 A 比 B 大一点。je … desto … 或 je … umso … 让两段比较同时呈现，适合分析趋势和解释取舍。',
+      rule: 'je 半句通常按从句顺序，变位动词置末。desto/umso 和紧随的比较短语合成独立主句的首位，变位动词紧跟。两段一般分别使用比较级。如果趋向相反，可以写 je mehr …, desto weniger …。用逗号分隔两半。',
+      chart: [
+        '拆成两个比较单位',
+        ['部分', '位置规则', '例'],
+        [
+          ['变化条件', 'je + 比较部分 + 从句末动词', 'Je länger du wartest,'],
+          [
+            '相关变化',
+            'desto + 比较部分 + 主句变位',
+            'desto schwieriger wird die Planung.',
+          ],
+          [
+            '趋向相反',
+            'mehr / weniger 分别用于两半',
+            'Je mehr Leute fahren, desto weniger Platz bleibt.',
+          ],
+        ],
+      ],
+      method:
+        '先找两个随着对方变化的量，分别转换比较级。je 之后把伴随被比较数量的名词一起提前，如 Je mehr Daten；末端放相应变位动词。desto 之后把整个比较短语当一个成分，如 desto weniger Zeit，然后放主句变位。',
+      examples: [
+        [
+          'Je häufiger wir üben, desto sicherer sprechen wir.',
+          '我们练得越勤，说得就越有把握。',
+          '第一段衡量练习频率，用 häufiger，变位 üben 在末。',
+          'desto sicherer 整体首位，sprechen 紧接。',
+        ],
+        [
+          'Je teurer der Strom wird, umso weniger Geld bleibt im Haushalt.',
+          '电价越高，家里剩下的钱就越少。',
+          '一个方面往上，另一个往下，teurer 对应 weniger。',
+          'umso 可替代 desto，bleibt 跟在整个比较短语后。',
+        ],
+        [
+          'Je früher, desto besser.',
+          '越早越好。',
+          '这是语境清楚时的固定省略。',
+          '完整句可补动词，如 Je früher wir beginnen, desto besser klappt es.',
+        ],
+      ],
+      pitfalls:
+        '在比较普通高低时用 als，不把 als 放在两个比较从句之间。je 半句不采用通常主句的 V2，避免 *Je länger wartest du。完整教学语序中 desto 部分的比较短语后直接接变位。',
+      recap:
+        '先定两个可变因素，再左右分别用比较级。左从句末位，右比较短语在首位。',
+    },
+    [
+      [
+        'c01',
+        '哪项表达两个程度联动？',
+        'Je mehr wir lesen, desto mehr verstehen wir.',
+        'Wir lesen mehr als gestern.',
+        'Wir lesen so viel wie gestern.',
+        'je … desto 关联两端变化。',
+      ],
+      [
+        'c02',
+        '哪项在标准完整句中可替代 desto？',
+        'umso',
+        'weil',
+        'als',
+        'je … umso 也是比例关系结构。',
+      ],
+      [
+        'c03',
+        '哪项前半语序正确？',
+        'Je früher der Bus kommt, …',
+        'Je früher kommt der Bus, …',
+        'Je der Bus früher kommt, …（比较短语作引导）',
+        'je 加比较短语，变位动词末置。',
+      ],
+      [
+        'f04',
+        'Je lauter die Musik wird, ___ weniger höre ich.（使用 desto）',
+        'desto',
+        'desto 引出主句关联变化。',
+      ],
+      [
+        'f05',
+        '___ länger wir warten, umso später wird es.（首词）',
+        'Je',
+        'je 连接左半。',
+      ],
+      [
+        'f06',
+        'Je ___ der Weg ist, desto weniger Zeit brauchen wir.（kurz，比较级）',
+        'kürzer',
+        '变音并加 -er。',
+      ],
+      [
+        'f07',
+        'Je öfter er das übt, desto ___ klappt es.（gut，比较级）',
+        'besser',
+        'gut 比较级是 besser。',
+      ],
+      [
+        'f08',
+        'Je mehr Besucher kommen, desto weniger Platz ___.（bleiben）',
+        'bleibt',
+        '主语 Platz 单数，desto 加比较短语整体先行。',
+      ],
+      [
+        'f09',
+        'Je leiser du ___, desto schlechter höre ich dich.（sprechen）',
+        'sprichst',
+        'je 半句的变位动词放末。',
+      ],
+      [
+        'f10',
+        'Je wärmer es ___, desto lieber gehen wir raus.（werden）',
+        'wird',
+        'es 对应 wird，在从句末。',
+      ],
+      [
+        'f11',
+        'Je weiter der Bus fährt, desto ___ wird die Fahrt.（teuer）',
+        'teurer',
+        'teuer 比较级 teurer。',
+      ],
+      [
+        'f12',
+        'Je mehr Geld wir sparen, ___ früher können wir losfahren.（可用等义连接项）',
+        ['desto', 'umso'],
+        '二者都可引右半。',
+      ],
+      [
+        'c13',
+        '完整句中 „desto weniger Zeit“ 之后通常紧接？',
+        '主句变位动词',
+        '主语再动词',
+        '第二个 je',
+        '比较短语全部占主句第一成分。',
+      ],
+      [
+        'c14',
+        '哪项表示反向变化？',
+        'Je mehr Aufgaben dazukommen, desto weniger Zeit bleibt.',
+        'Je mehr wir haben, desto größer wird die Menge.',
+        'Wir haben weniger Zeit als früher.',
+        'mehr 增加与 weniger 减少对应。',
+      ],
+      [
+        'o15',
+        '以 Je 开头排「我们开始越早，就越快结束」，使用 desto。',
+        [
+          'je früher',
+          'wir',
+          'beginnen,',
+          'desto schneller',
+          'sind',
+          'wir',
+          'fertig.',
+        ],
+        'beginnen 从句尾，sind 紧接 desto 比较短语。',
+      ],
+      [
+        'o16',
+        '以 Je 开头排「包越重，路对我越艰难」。主句的 für mich 置于末尾。',
+        [
+          'je schwerer',
+          'die Tasche',
+          'wird,',
+          'desto schwieriger',
+          'wird',
+          'der Weg',
+          'für mich.',
+        ],
+        '比较短语整体首位，两个 wird 分别位于相应动词位置。',
+      ],
+    ],
+  ),
+  unit(
+    'subordinate-method-result',
+    [
+      'https://grammis.ids-mannheim.de/systematische-grammatik/366',
+      'https://grammis.ids-mannheim.de/progr%40mm/6770',
+      'https://grammis.ids-mannheim.de/konnektoren/406996',
+      'https://bfu.goethe.de/b2_mod_2MX6/schreiben.php',
+    ],
+    {
+      start:
+        '「借由降低温度节省能源」解释如何做。「温度太低，导致结冰」交代发生了什么后果。说明文里常需要在这两层关系之间切换，indem 和 sodass 对应不同提问。',
+      rule: 'indem 从句说明主句的手段或方式，可问 Wie?/Wodurch?。sodass（也写 so dass）从句呈现由前段事实引起的结果，通常在主句后。两者动词均在从句末。so …, dass 可把程度词固定在主句，后面说后果。',
+      chart: [
+        '按关系区分',
+        ['需要什么', '形式', '例'],
+        [
+          [
+            '手段或方式',
+            'indem',
+            'Wir sparen Strom, indem wir das Licht ausschalten.',
+          ],
+          [
+            '实际后果',
+            'sodass / so dass',
+            'Es fror, sodass die Leitung platzte.',
+          ],
+          [
+            '达到某程度以至于',
+            'so …, dass',
+            'Es war so kalt, dass Eis entstand.',
+          ],
+          ['目的对照', 'damit', 'Wir lüften, damit sich die Luft verbessert.'],
+        ],
+      ],
+      method:
+        '用一个问题替换连接词测试。若可顺畅回答「怎么做到的」，选 indem，把方法写进从句。若能换成「因此出现了什么」，选 sodass。若是某人想达成但尚未保证的目标，另用 damit。最后核对程度词何处、逗号及末位。',
+      examples: [
+        [
+          'Lea spart Platz, indem sie die Unterlagen scannt.',
+          '莉娅通过扫描文件节省空间。',
+          '扫描是她采取的措施，回答如何省空间。',
+          'indem 从句末 scannt。',
+        ],
+        [
+          'Der Drucker war defekt, sodass wir das Formular später abgaben.',
+          '打印机坏了，因此我们晚些才交表。',
+          '故障是前因，晚交是后果。',
+          '过去式 abgaben 在从句末一体书写。',
+        ],
+        [
+          'Die Anleitung war so klar, dass niemand nachfragen musste.',
+          '说明写得如此清楚，大家都无需追问。',
+          'so 在主句修饰 klar，表示程度。',
+          '后果由 dass 补足，情态 musste 末置。',
+        ],
+      ],
+      pitfalls:
+        '写 so …, dass 时 so 与 dass 不在同一位置。标为结果的题不要误套 um … zu，这是目的。indem 可能与原因改写接近，但重点是手段如何实施；题设应用明确动作来避免两种关系都成立。',
+      recap:
+        '问「怎样做到」「结果是什么」或「为何去做」来选关系，最后检查连接词和动词末尾。',
+    },
+    [
+      [
+        'c01',
+        '通过对比数据发现错误，强调方法。',
+        'indem wir die Daten vergleichen',
+        'sodass wir die Daten vergleichen',
+        'obwohl die Daten vergleichbar sind',
+        '方法回答如何发现，用 indem。',
+      ],
+      [
+        'c02',
+        '设备故障导致不能使用，明确陈述结果。',
+        'sodass niemand sie benutzen konnte',
+        'damit niemand sie benutzen konnte',
+        'indem niemand sie benutzen konnte',
+        '非预期结果由 sodass 引出。',
+      ],
+      [
+        'c03',
+        '哪项表达目的，未宣称已经实现？',
+        'damit alle die Rechnung verstehen',
+        'sodass alle sie verstanden haben',
+        'indem wir jede Position prüften',
+        'damit 给目标。',
+      ],
+      [
+        'f04',
+        'Wir vermeiden Fehler, ___ wir die Liste zweimal prüfen.（通过何种手段）',
+        'indem',
+        '两次核对是措施。',
+      ],
+      [
+        'f05',
+        'Die Tür klemmte, ___ wir den Nebeneingang benutzen mussten.（结果；任一标准拼写）',
+        ['sodass', 'so dass'],
+        '实际替代入口是结果，两种拼写均正确。',
+      ],
+      [
+        'f06',
+        'Es war so laut, ___ wir die Durchsage nicht hörten.（结果）',
+        'dass',
+        'so 修饰 laut，连接处写 dass。',
+      ],
+      [
+        'f07',
+        'Sie prüft das Gerät, indem sie ein Messkabel ___.（anschließen）',
+        'anschließt',
+        '可分变位合写在从句末。',
+      ],
+      [
+        'f08',
+        'Der Bus fiel aus, sodass wir ein Taxi nehmen ___.（过去时，müssen）',
+        'mussten',
+        '变位情态在结果从句末。',
+      ],
+      [
+        'f09',
+        'Die Anzeige ist ___ klein, dass viele sie nicht lesen.（表程度）',
+        'so',
+        'so 放在形容词前。',
+      ],
+      [
+        'f10',
+        'Wir erklären die Schritte, ___ alle sie befolgen können.（目标，不保证结果）',
+        'damit',
+        '适合目的表达。',
+      ],
+      [
+        'f11',
+        'Die Firma senkt den Verbrauch, indem sie alte Geräte ___.（abschalten）',
+        'abschaltet',
+        '从句末端合写 abschaltet。',
+      ],
+      [
+        'c12',
+        '哪句中的从句用于说明所采用的措施？',
+        'Wir gewinnen Zeit, indem wir digital unterschreiben.',
+        'Die Leitung war gestört, sodass der Termin ausfiel.',
+        'Wir sprechen langsam, damit alle folgen können.',
+        '数字签署是节省时间的手段。',
+      ],
+      [
+        'c13',
+        '怎样理解 „Es fror, sodass die Leitung platzte.“？',
+        '结冰是原因，管道爆裂是后果',
+        '管道爆裂是防冻的手段',
+        '说的是让管道爆裂的目的',
+        'sodass 从句标实际后果。',
+      ],
+      [
+        'f14',
+        'Der Fluss trat über die Ufer, ___ mehrere Straßen gesperrt wurden.（报告后果）',
+        ['sodass', 'so dass'],
+        '后果结构两种写法都接受。',
+      ],
+      [
+        'o15',
+        '以 Wir 开头排「我们通过数字发送票据节省纸张」，用 indem，手段在末。',
+        [
+          'wir',
+          'sparen',
+          'Papier,',
+          'indem',
+          'wir',
+          'die Belege',
+          'digital',
+          'verschicken.',
+        ],
+        'indem 从句解释方法，verschicken 在末。',
+      ],
+      [
+        'o16',
+        '以 Die Datei 开头排「文件太大，以至于加载不了」，主句用 so groß，后接 dass。',
+        [
+          'die Datei',
+          'war',
+          'so groß,',
+          'dass',
+          'sie',
+          'nicht',
+          'geladen',
+          'werden',
+          'konnte.',
+        ],
+        'so 修饰主句形容词，konnte 在从句末。',
+      ],
+    ],
+  ),
+]

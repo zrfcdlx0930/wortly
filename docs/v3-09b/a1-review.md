@@ -4,32 +4,34 @@
 
 ## 知识点清单
 
-| 模块 | 知识点 | ID | 选择 | 填空 | 语序 | 合计 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 名词与冠词 | 名词词性与定冠词 | noun-gender | 5 | 4 | 1 | 10 |
-| 名词与冠词 | 不定冠词和 kein | articles-indefinite | 5 | 7 | 1 | 13 |
-| 名词与冠词 | 常见复数与复数冠词 | noun-plural | 4 | 7 | 1 | 12 |
-| 名词与冠词 | 直接宾语与第四格冠词 | noun-accusative | 4 | 7 | 1 | 12 |
-| 动词与变位 | 动词现在时变位 | present-conjugation | 4 | 9 | 3 | 16 |
-| 动词与变位 | sein、haben 与常见词干变化 | present-irregular | 4 | 9 | 1 | 14 |
-| 动词与变位 | 常用可分动词 | separable-verbs | 4 | 7 | 2 | 13 |
-| 动词与变位 | 情态动词的基本用法 | modal-basics | 4 | 9 | 1 | 14 |
-| 形容词及词尾变化 | 表语形容词 | adjective-predicative | 5 | 6 | 1 | 12 |
-| 代词 | 主格人称代词与敬称 | pronoun-subject | 4 | 7 | 1 | 12 |
-| 代词 | 第四格人称代词 | pronoun-accusative | 4 | 7 | 1 | 12 |
-| 代词 | 物主限定词 | possessive | 4 | 8 | 1 | 13 |
-| 介词与格 | 日常时间介词 | preposition-time | 4 | 7 | 1 | 12 |
-| 介词与格 | 常用地点和方向搭配 | preposition-place | 5 | 6 | 1 | 12 |
-| 介词与格 | 常用第四格介词 | preposition-acc | 4 | 7 | 1 | 12 |
-| 时态 | 现在时的时间参照 | present-time-reference | 6 | 5 | 1 | 12 |
-| 句子与语序 | 陈述句第二位与句首变化 | main-clause-v2 | 5 | 6 | 3 | 14 |
-| 句子与语序 | 是非问句与疑问词问句 | direct-questions | 5 | 6 | 2 | 13 |
-| 句子与语序 | nicht 的常见位置 | sentence-negation | 4 | 6 | 2 | 12 |
-| 句子与语序 | 主句的动词框架 | sentence-bracket | 5 | 5 | 2 | 12 |
+| 模块             | 知识点                     | ID                     | 选择 | 填空 | 语序 | 合计 |
+| ---------------- | -------------------------- | ---------------------- | ---- | ---- | ---- | ---- |
+| 名词与冠词       | 名词词性与定冠词           | noun-gender            | 5    | 4    | 1    | 10   |
+| 名词与冠词       | 不定冠词和 kein            | articles-indefinite    | 5    | 7    | 1    | 13   |
+| 名词与冠词       | 常见复数与复数冠词         | noun-plural            | 4    | 7    | 1    | 12   |
+| 名词与冠词       | 直接宾语与第四格冠词       | noun-accusative        | 4    | 7    | 1    | 12   |
+| 动词与变位       | 动词现在时变位             | present-conjugation    | 4    | 9    | 3    | 16   |
+| 动词与变位       | sein、haben 与常见词干变化 | present-irregular      | 4    | 9    | 1    | 14   |
+| 动词与变位       | 常用可分动词               | separable-verbs        | 4    | 7    | 2    | 13   |
+| 动词与变位       | 情态动词的基本用法         | modal-basics           | 4    | 9    | 1    | 14   |
+| 形容词及词尾变化 | 表语形容词                 | adjective-predicative  | 5    | 6    | 1    | 12   |
+| 代词             | 主格人称代词与敬称         | pronoun-subject        | 4    | 7    | 1    | 12   |
+| 代词             | 第四格人称代词             | pronoun-accusative     | 4    | 7    | 1    | 12   |
+| 代词             | 物主限定词                 | possessive             | 4    | 8    | 1    | 13   |
+| 介词与格         | 日常时间介词               | preposition-time       | 4    | 7    | 1    | 12   |
+| 介词与格         | 常用地点和方向搭配         | preposition-place      | 5    | 6    | 1    | 12   |
+| 介词与格         | 常用第四格介词             | preposition-acc        | 4    | 7    | 1    | 12   |
+| 时态             | 现在时的时间参照           | present-time-reference | 6    | 5    | 1    | 12   |
+| 句子与语序       | 陈述句第二位与句首变化     | main-clause-v2         | 5    | 6    | 3    | 14   |
+| 句子与语序       | 是非问句与疑问词问句       | direct-questions       | 5    | 6    | 2    | 13   |
+| 句子与语序       | nicht 的常见位置           | sentence-negation      | 4    | 6    | 2    | 12   |
+| 句子与语序       | 主句的动词框架             | sentence-bracket       | 5    | 5    | 2    | 12   |
 
 ## 名词词性与定冠词
 
 版本 `1.0.0` · `noun-gender` · v3-04b-teaching-review-pending
+
+负责人已确认此样本体验。正式发布待授权。
 
 试读路径 `/#/grammar/demo/noun-gender`
 
@@ -49,12 +51,12 @@
 
 **记单词时先记这些形式**
 
-| 类别 | 主语形式的定冠词 | 记忆示例 |
-| --- | --- | --- |
-| 阳性（maskulin） | der | der Stuhl｜椅子 |
-| 阴性（feminin） | die | die Tür｜门 |
-| 中性（neutral） | das | das Fenster｜窗户 |
-| 复数（Plural） | die | die Fenster｜多扇窗户 |
+| 类别             | 主语形式的定冠词 | 记忆示例              |
+| ---------------- | ---------------- | --------------------- |
+| 阳性（maskulin） | der              | der Stuhl｜椅子       |
+| 阴性（feminin）  | die              | die Tür｜门           |
+| 中性（neutral）  | das              | das Fenster｜窗户     |
+| 复数（Plural）   | die              | die Fenster｜多扇窗户 |
 
 > 复数是一种数量，不是第四种词性。die Tür 是阴性单数，die Fenster 是复数。看到 die 时，连着名词和句意一起判断。
 
@@ -83,12 +85,12 @@
 
 **几个可用的构词线索**
 
-| 线索 | 常见词性 | 怎么辨认 |
-| --- | --- | --- |
-| -ung、-heit、-keit | die | die Rechnung（账单）、die Freiheit（自由）、die Möglichkeit（可能性） |
-| 指小的 -chen、-lein | das | das Hündchen（小狗）、das Büchlein（小册子） |
-| 表示星期或月份的名称 | der | der Dienstag（周二）、der April（四月） |
-| 只看到字母 -e | 先查词典 | die Tasche、der Käse、das Ende 都以 -e 结尾 |
+| 线索                 | 常见词性 | 怎么辨认                                                              |
+| -------------------- | -------- | --------------------------------------------------------------------- |
+| -ung、-heit、-keit   | die      | die Rechnung（账单）、die Freiheit（自由）、die Möglichkeit（可能性） |
+| 指小的 -chen、-lein  | das      | das Hündchen（小狗）、das Büchlein（小册子）                          |
+| 表示星期或月份的名称 | der      | der Dienstag（周二）、der April（四月）                               |
+| 只看到字母 -e        | 先查词典 | die Tasche、der Käse、das Ende 都以 -e 结尾                           |
 
 **Die Balkontür ist zu. Das Mädchen wartet im Flur.**
 阳台门关着。那个女孩在走廊里等。
@@ -104,12 +106,12 @@
 
 **定冠词如何随格与单复数变化**
 
-| 格 | 阳性 | 阴性 | 中性 | 复数 |
-| --- | --- | --- | --- | --- |
-| 第一格 · 主语 | der | die | das | die |
-| 第四格 · 常见直接宾语 | den | die | das | die |
-| 第三格 · 如 mit 后 | dem | der | dem | den |
-| 第二格 · 如表示所属 | des | der | des | der |
+| 格                    | 阳性 | 阴性 | 中性 | 复数 |
+| --------------------- | ---- | ---- | ---- | ---- |
+| 第一格 · 主语         | der  | die  | das  | die  |
+| 第四格 · 常见直接宾语 | den  | die  | das  | die  |
+| 第三格 · 如 mit 后    | dem  | der  | dem  | den  |
+| 第二格 · 如表示所属   | des  | der  | des  | der  |
 
 **Der Stift liegt hier. Ich nehme den Stift.**
 这支笔在这里。我拿这支笔。
@@ -130,11 +132,11 @@
 
 **看看是哪里判错了**
 
-| 常见错误 | 怎么改 | 错在哪里 |
-| --- | --- | --- |
-| 把 das Mädchen 说成 die Mädchen（指一个女孩） | 主语用 das Mädchen | 根据人的性别猜了词性。die Mädchen 可以表示复数。 |
-| 在 Ich nehme ___ Stift. 里填 der | 填 den | 只背了词典形式，没看 Stift 是动作的直接对象。 |
-| 见到 die Bücher 就把 Buch 记成阴性 | 记 das Buch，复数 die Bücher | 把复数冠词当成了单数词性。 |
+| 常见错误                                      | 怎么改                       | 错在哪里                                         |
+| --------------------------------------------- | ---------------------------- | ------------------------------------------------ |
+| 把 das Mädchen 说成 die Mädchen（指一个女孩） | 主语用 das Mädchen           | 根据人的性别猜了词性。die Mädchen 可以表示复数。 |
+| 在 Ich nehme ___ Stift. 里填 der              | 填 den                       | 只背了词典形式，没看 Stift 是动作的直接对象。    |
+| 见到 die Bücher 就把 Buch 记成阴性            | 记 das Buch，复数 die Bücher | 把复数冠词当成了单数词性。                       |
 
 ### 总结与分步练习
 
@@ -144,22 +146,24 @@
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| noun-article-identify-neuter @ 1.0.0 | 「这扇窗开着」：___ Fenster ist offen.（窗户是中性名词） | Die ／ Das ／ Der | Das | Fenster 是中性单数，这里作主语，所以用 das。句首首字母大写。 |
-| noun-article-recognize-plural @ 1.0.0 | Die Tassen sind sauber.（这些杯子是干净的。）这里的 Die 表示什么？ | 只表示阴性单数 ／ 表示复数主语 ／ 表示中性单数 | 表示复数主语 | Tassen 是 Tasse 的复数，sind 也与复数主语一致。这里 die 是复数定冠词。 |
-| noun-article-known-object @ 1.0.0 | 你们正在一个房间里，听者知道你指哪个窗户。「请把那扇窗关上」：Mach bitte ___ Fenster zu. | ein ／ die ／ das | das | 听者能辨认那扇窗，用定冠词。Fenster 在这里是中性第四格，形式和第一格一样，都是 das。 |
-| noun-article-compound @ 1.0.0 | 选择正确的词典形式。已知 der Balkon（阳台）和 die Tür（门）。 | die Balkontür ／ das Balkontür ／ der Balkontür | die Balkontür | Balkontür 是一种门，中心名词是最后的 Tür，所以整词用 die。 |
-| noun-article-same-spelling @ 1.0.0 | See 在下面这句指「湖」。哪一项正确？ ___ See liegt hinter dem Dorf. | Das ／ Die ／ Der | Der | 湖是 der See，海是 die See。这里先按词义选名词，再用阳性单数的主语形式 Der。 |
-| noun-article-suffix @ 1.0.0 | Wo ist ___ Rechnung?（那张账单在哪里？填定冠词。） | — | die | Rechnung 的 -ung 是构词后缀，这个名词是阴性。Rechnung 是问句主语，所以用 die。 |
-| noun-article-accusative @ 1.0.0 | Der Rucksack steht hier. Ich hole ___ Rucksack.（我去拿这个背包。填定冠词。） | — | den | Rucksack 是阳性单数，在第二句是 hole 的直接对象，用第四格 den。 |
-| noun-article-dative @ 1.0.0 | Mira telefoniert mit ___ Lehrerin.（米拉在和那位女老师打电话。填定冠词。） | — | der | Lehrerin 是阴性单数。mit 后用第三格，阴性第三格的定冠词是 der。 |
-| noun-article-known-plural @ 1.0.0 | Auf dem Tisch stehen zwei Gläser. ___ Gläser sind leer.（那些杯子是空的。填定冠词。） | — | Die | 第二句继续谈刚刚提到的杯子，用定冠词。Gläser 是复数主语，所以在句首写 Die。 |
-| noun-article-order @ 1.0.0 | 排成「这把钥匙在这里」。让表示钥匙的短语作句首主语。 | hier. ／ liegt ／ der ／ Schlüssel | Der Schlüssel liegt hier. | Schlüssel 是阳性单数。作主语时定冠词用 der，并紧跟名词组成 Der Schlüssel。liegt 放在这个句子成分之后。 |
+| 题目及版本                            | 题设                                                                                     | 选项或词块                                      | 标准答案                  | 题解                                                                                                   |
+| ------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------------------------------------- | ------------------------- | ------------------------------------------------------------------------------------------------------ |
+| noun-article-identify-neuter @ 1.0.0  | 「这扇窗开着」：___ Fenster ist offen.（窗户是中性名词）                                 | Die ／ Das ／ Der                               | Das                       | Fenster 是中性单数，这里作主语，所以用 das。句首首字母大写。                                           |
+| noun-article-recognize-plural @ 1.0.0 | Die Tassen sind sauber.（这些杯子是干净的。）这里的 Die 表示什么？                       | 只表示阴性单数 ／ 表示复数主语 ／ 表示中性单数  | 表示复数主语              | Tassen 是 Tasse 的复数，sind 也与复数主语一致。这里 die 是复数定冠词。                                 |
+| noun-article-known-object @ 1.0.0     | 你们正在一个房间里，听者知道你指哪个窗户。「请把那扇窗关上」：Mach bitte ___ Fenster zu. | ein ／ die ／ das                               | das                       | 听者能辨认那扇窗，用定冠词。Fenster 在这里是中性第四格，形式和第一格一样，都是 das。                   |
+| noun-article-compound @ 1.0.0         | 选择正确的词典形式。已知 der Balkon（阳台）和 die Tür（门）。                            | die Balkontür ／ das Balkontür ／ der Balkontür | die Balkontür             | Balkontür 是一种门，中心名词是最后的 Tür，所以整词用 die。                                             |
+| noun-article-same-spelling @ 1.0.0    | See 在下面这句指「湖」。哪一项正确？ ___ See liegt hinter dem Dorf.                      | Das ／ Die ／ Der                               | Der                       | 湖是 der See，海是 die See。这里先按词义选名词，再用阳性单数的主语形式 Der。                           |
+| noun-article-suffix @ 1.0.0           | Wo ist ___ Rechnung?（那张账单在哪里？填定冠词。）                                       | —                                               | die                       | Rechnung 的 -ung 是构词后缀，这个名词是阴性。Rechnung 是问句主语，所以用 die。                         |
+| noun-article-accusative @ 1.0.0       | Der Rucksack steht hier. Ich hole ___ Rucksack.（我去拿这个背包。填定冠词。）            | —                                               | den                       | Rucksack 是阳性单数，在第二句是 hole 的直接对象，用第四格 den。                                        |
+| noun-article-dative @ 1.0.0           | Mira telefoniert mit ___ Lehrerin.（米拉在和那位女老师打电话。填定冠词。）               | —                                               | der                       | Lehrerin 是阴性单数。mit 后用第三格，阴性第三格的定冠词是 der。                                        |
+| noun-article-known-plural @ 1.0.0     | Auf dem Tisch stehen zwei Gläser. ___ Gläser sind leer.（那些杯子是空的。填定冠词。）    | —                                               | Die                       | 第二句继续谈刚刚提到的杯子，用定冠词。Gläser 是复数主语，所以在句首写 Die。                            |
+| noun-article-order @ 1.0.0            | 排成「这把钥匙在这里」。让表示钥匙的短语作句首主语。                                     | hier. ／ liegt ／ der ／ Schlüssel              | Der Schlüssel liegt hier. | Schlüssel 是阳性单数。作主语时定冠词用 der，并紧跟名词组成 Der Schlüssel。liegt 放在这个句子成分之后。 |
 
 ## 不定冠词和 kein
 
 版本 `1.0.0` · `articles-indefinite` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/articles-indefinite`
 
@@ -175,10 +179,10 @@
 
 **第一格与第四格**
 
-| 格与用途 | 阳性 | 阴性 | 中性 | 复数 |
-| --- | --- | --- | --- | --- |
-| 第一格 | ein / kein | eine / keine | ein / kein | — / keine |
-| 第四格 | einen / keinen | eine / keine | ein / kein | — / keine |
+| 格与用途 | 阳性           | 阴性         | 中性       | 复数      |
+| -------- | -------------- | ------------ | ---------- | --------- |
+| 第一格   | ein / kein     | eine / keine | ein / kein | — / keine |
+| 第四格   | einen / keinen | eine / keine | ein / kein | — / keine |
 
 ### 一步一步判断
 
@@ -212,25 +216,27 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-articles-indefinite-c01 @ 1.0.0 | 初次介绍一只钟。Im Zimmer steht ___ Uhr.（阴性） | eine ／ ein ／ die | eine | 首次引入的阴性单数主语用 eine。 |
-| course-articles-indefinite-c02 @ 1.0.0 | 表示「这里没有公交站」。Hier ist ___ Haltestelle.（阴性） | kein ／ eine ／ keine | keine | 否定一个阴性名词，第一格用 keine。 |
-| course-articles-indefinite-c03 @ 1.0.0 | 首次询问有没有一把剪刀。Ich brauche ___ Schere. | die ／ eine ／ ein | eine | Schere 为阴性，第四格仍为 eine。 |
-| course-articles-indefinite-f04 @ 1.0.0 | Nora sucht ___ Stift.（随便一支，der Stift） | — | einen | Stift 为阳性，sucht 的对象用第四格 einen。 |
-| course-articles-indefinite-f05 @ 1.0.0 | Ich finde ___ Schlüssel.（一把也没找到，阳性单数） | — | keinen | 第四格阳性否定形式是 keinen。 |
-| course-articles-indefinite-f06 @ 1.0.0 | Dort ist ___ Schild.（那儿有一块告示牌，das Schild） | — | ein | 单数中性主语用 ein。 |
-| course-articles-indefinite-f07 @ 1.0.0 | Für das Rezept haben wir ___ Eier.（一个鸡蛋也没有） | — | keine | Eier 是复数，否定用 keine。 |
-| course-articles-indefinite-f08 @ 1.0.0 | Zum Frühstück trinke ich ___ Milch.（不喝牛奶） | — | keine | Milch 是阴性物质名词，此处用 keine 否定牛奶。 |
-| course-articles-indefinite-c09 @ 1.0.0 | Ich nehme ___ Teller, egal welchen.（不指定哪一个） | den ／ einen ／ keinen | einen | Teller 阳性第四格，不指定哪一个用 einen。 |
-| course-articles-indefinite-c10 @ 1.0.0 | 「我不买这件外套」怎样说？ | Ich kaufe diese Jacke nicht. ／ Ich kaufe keine Jacke. ／ Ich kaufe nicht Jacke. | Ich kaufe diese Jacke nicht. | 否定购买特指物品的动作，保留 diese Jacke。 |
-| course-articles-indefinite-f11 @ 1.0.0 | Eine Katze sitzt vor der Tür. ___ Katze ist schwarz.（第二次指同一只） | — | Die | 第二句同一只猫已知，阴性主语用 die，句首大写。 |
-| course-articles-indefinite-f12 @ 1.0.0 | Im Büro stehen ___ Stühle.（没有椅子，复数） | — | keine | 第一格复数否定形式仍为 keine。 |
-| course-articles-indefinite-o13 @ 1.0.0 | 以 Wir 开头，排成「我们今天不买西红柿」。把 heute 放在购买对象前。 | kaufen ／ heute ／ keine Tomaten. ／ wir | Wir kaufen heute keine Tomaten. | Tomaten 是复数，用 keine 表示不买这类东西。 |
+| 题目及版本                             | 题设                                                                   | 选项或词块                                                                       | 标准答案                        | 题解                                           |
+| -------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------- | ---------------------------------------------- |
+| course-articles-indefinite-c01 @ 1.0.0 | 初次介绍一只钟。Im Zimmer steht ___ Uhr.（阴性）                       | eine ／ ein ／ die                                                               | eine                            | 首次引入的阴性单数主语用 eine。                |
+| course-articles-indefinite-c02 @ 1.0.0 | 表示「这里没有公交站」。Hier ist ___ Haltestelle.（阴性）              | kein ／ eine ／ keine                                                            | keine                           | 否定一个阴性名词，第一格用 keine。             |
+| course-articles-indefinite-c03 @ 1.0.0 | 首次询问有没有一把剪刀。Ich brauche ___ Schere.                        | die ／ eine ／ ein                                                               | eine                            | Schere 为阴性，第四格仍为 eine。               |
+| course-articles-indefinite-f04 @ 1.0.0 | Nora sucht ___ Stift.（随便一支，der Stift）                           | —                                                                                | einen                           | Stift 为阳性，sucht 的对象用第四格 einen。     |
+| course-articles-indefinite-f05 @ 1.0.0 | Ich finde ___ Schlüssel.（一把也没找到，阳性单数）                     | —                                                                                | keinen                          | 第四格阳性否定形式是 keinen。                  |
+| course-articles-indefinite-f06 @ 1.0.0 | Dort ist ___ Schild.（那儿有一块告示牌，das Schild）                   | —                                                                                | ein                             | 单数中性主语用 ein。                           |
+| course-articles-indefinite-f07 @ 1.0.0 | Für das Rezept haben wir ___ Eier.（一个鸡蛋也没有）                   | —                                                                                | keine                           | Eier 是复数，否定用 keine。                    |
+| course-articles-indefinite-f08 @ 1.0.0 | Zum Frühstück trinke ich ___ Milch.（不喝牛奶）                        | —                                                                                | keine                           | Milch 是阴性物质名词，此处用 keine 否定牛奶。  |
+| course-articles-indefinite-c09 @ 1.0.0 | Ich nehme ___ Teller, egal welchen.（不指定哪一个）                    | den ／ einen ／ keinen                                                           | einen                           | Teller 阳性第四格，不指定哪一个用 einen。      |
+| course-articles-indefinite-c10 @ 1.0.0 | 「我不买这件外套」怎样说？                                             | Ich kaufe diese Jacke nicht. ／ Ich kaufe keine Jacke. ／ Ich kaufe nicht Jacke. | Ich kaufe diese Jacke nicht.    | 否定购买特指物品的动作，保留 diese Jacke。     |
+| course-articles-indefinite-f11 @ 1.0.0 | Eine Katze sitzt vor der Tür. ___ Katze ist schwarz.（第二次指同一只） | —                                                                                | Die                             | 第二句同一只猫已知，阴性主语用 die，句首大写。 |
+| course-articles-indefinite-f12 @ 1.0.0 | Im Büro stehen ___ Stühle.（没有椅子，复数）                           | —                                                                                | keine                           | 第一格复数否定形式仍为 keine。                 |
+| course-articles-indefinite-o13 @ 1.0.0 | 以 Wir 开头，排成「我们今天不买西红柿」。把 heute 放在购买对象前。     | kaufen ／ heute ／ keine Tomaten. ／ wir                                         | Wir kaufen heute keine Tomaten. | Tomaten 是复数，用 keine 表示不买这类东西。    |
 
 ## 常见复数与复数冠词
 
 版本 `1.0.0` · `noun-plural` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/noun-plural`
 
@@ -246,14 +252,14 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 **常见复数形态**
 
-| 变化 | 单数 | 复数 |
-| --- | --- | --- |
-| -e | der Tag | die Tage |
-| -er 和变音 | das Buch | die Bücher |
-| -n 或 -en | die Blume / die Tür | die Blumen / die Türen |
-| -s | das Foto | die Fotos |
-| 不加词尾 | der Schlüssel | die Schlüssel |
-| 只变音 | der Apfel | die Äpfel |
+| 变化       | 单数                | 复数                   |
+| ---------- | ------------------- | ---------------------- |
+| -e         | der Tag             | die Tage               |
+| -er 和变音 | das Buch            | die Bücher             |
+| -n 或 -en  | die Blume / die Tür | die Blumen / die Türen |
+| -s         | das Foto            | die Fotos              |
+| 不加词尾   | der Schlüssel       | die Schlüssel          |
+| 只变音     | der Apfel           | die Äpfel              |
 
 ### 一步一步判断
 
@@ -287,24 +293,26 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-noun-plural-c01 @ 1.0.0 | 选择 das Foto 的复数。 | die Fotos ／ die Fotoen ／ die Föter | die Fotos | Foto 的惯用复数是 Fotos。 |
-| course-noun-plural-c02 @ 1.0.0 | 在 Die Tür ist offen. 中，Die 是什么？ | 复数冠词 ／ 中性单数冠词 ／ 阴性单数冠词 | 阴性单数冠词 | Tür 是单数，ist 也对应单数。 |
-| course-noun-plural-c03 @ 1.0.0 | 选择 der Schlüssel 的定指复数。 | der Schlüssel ／ die Schlüssel ／ die Schlüsseln | die Schlüssel | Schlüssel 复数名词形式相同，第一格复数冠词换 die。 |
-| course-noun-plural-f04 @ 1.0.0 | Ich brauche drei ___.（das Heft，练习本） | — | Hefte | Heft 的复数加 -e。 |
-| course-noun-plural-f05 @ 1.0.0 | Wir sehen zwei ___.（die Blume，花） | — | Blumen | 词尾 -e 的 Blume 复数加 -n。 |
-| course-noun-plural-f06 @ 1.0.0 | Im Korb liegen vier ___.（der Apfel，苹果） | — | Äpfel | Apfel 变音成 Äpfel，不另加词尾。 |
-| course-noun-plural-f07 @ 1.0.0 | Ich lese zwei ___.（das Buch，书） | — | Bücher | Buch 的复数是 Bücher，含变音和 -er。 |
-| course-noun-plural-f08 @ 1.0.0 | ___ Pakete sind da.（那几件包裹到了，填定冠词） | — | Die | Pakete 为复数主语，定冠词 die 在句首大写。 |
-| course-noun-plural-f09 @ 1.0.0 | Heute sind drei ___ frei.（das Zimmer，房间） | — | Zimmer | Zimmer 单复数名词形式相同。 |
-| course-noun-plural-f10 @ 1.0.0 | Auf dem Tisch stehen sechs ___.（das Glas，玻璃杯） | — | Gläser | Glas 的复数为 Gläser，有变音和 -er。 |
-| course-noun-plural-c11 @ 1.0.0 | 哪一句说的是几扇相同的窗户？ | Das Fenster ist neu. ／ Die Tür ist neu. ／ Die Fenster sind neu. | Die Fenster sind neu. | Fenster 形式相同，die 和 sind 一起标明复数。 |
-| course-noun-plural-o12 @ 1.0.0 | 排成「这几支笔都在这里」。以表示笔的名词短语开头。 | sind ／ hier. ／ die Stifte | Die Stifte sind hier. | Stifte 为复数，die Stifte 作主语，动词用 sind。 |
+| 题目及版本                     | 题设                                                | 选项或词块                                                        | 标准答案              | 题解                                               |
+| ------------------------------ | --------------------------------------------------- | ----------------------------------------------------------------- | --------------------- | -------------------------------------------------- |
+| course-noun-plural-c01 @ 1.0.0 | 选择 das Foto 的复数。                              | die Fotos ／ die Fotoen ／ die Föter                              | die Fotos             | Foto 的惯用复数是 Fotos。                          |
+| course-noun-plural-c02 @ 1.0.0 | 在 Die Tür ist offen. 中，Die 是什么？              | 复数冠词 ／ 中性单数冠词 ／ 阴性单数冠词                          | 阴性单数冠词          | Tür 是单数，ist 也对应单数。                       |
+| course-noun-plural-c03 @ 1.0.0 | 选择 der Schlüssel 的定指复数。                     | der Schlüssel ／ die Schlüssel ／ die Schlüsseln                  | die Schlüssel         | Schlüssel 复数名词形式相同，第一格复数冠词换 die。 |
+| course-noun-plural-f04 @ 1.0.0 | Ich brauche drei ___.（das Heft，练习本）           | —                                                                 | Hefte                 | Heft 的复数加 -e。                                 |
+| course-noun-plural-f05 @ 1.0.0 | Wir sehen zwei ___.（die Blume，花）                | —                                                                 | Blumen                | 词尾 -e 的 Blume 复数加 -n。                       |
+| course-noun-plural-f06 @ 1.0.0 | Im Korb liegen vier ___.（der Apfel，苹果）         | —                                                                 | Äpfel                 | Apfel 变音成 Äpfel，不另加词尾。                   |
+| course-noun-plural-f07 @ 1.0.0 | Ich lese zwei ___.（das Buch，书）                  | —                                                                 | Bücher                | Buch 的复数是 Bücher，含变音和 -er。               |
+| course-noun-plural-f08 @ 1.0.0 | ___ Pakete sind da.（那几件包裹到了，填定冠词）     | —                                                                 | Die                   | Pakete 为复数主语，定冠词 die 在句首大写。         |
+| course-noun-plural-f09 @ 1.0.0 | Heute sind drei ___ frei.（das Zimmer，房间）       | —                                                                 | Zimmer                | Zimmer 单复数名词形式相同。                        |
+| course-noun-plural-f10 @ 1.0.0 | Auf dem Tisch stehen sechs ___.（das Glas，玻璃杯） | —                                                                 | Gläser                | Glas 的复数为 Gläser，有变音和 -er。               |
+| course-noun-plural-c11 @ 1.0.0 | 哪一句说的是几扇相同的窗户？                        | Das Fenster ist neu. ／ Die Tür ist neu. ／ Die Fenster sind neu. | Die Fenster sind neu. | Fenster 形式相同，die 和 sind 一起标明复数。       |
+| course-noun-plural-o12 @ 1.0.0 | 排成「这几支笔都在这里」。以表示笔的名词短语开头。  | sind ／ hier. ／ die Stifte                                       | Die Stifte sind hier. | Stifte 为复数，die Stifte 作主语，动词用 sind。    |
 
 ## 直接宾语与第四格冠词
 
 版本 `1.0.0` · `noun-accusative` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/noun-accusative`
 
@@ -320,12 +328,12 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 **从主语形式换到直接对象形式**
 
-| 名词 | 第一格 | 第四格 |
-| --- | --- | --- |
-| 阳性 | der Mantel / ein Mantel | den Mantel / einen Mantel |
-| 阴性 | die Tasche / eine Tasche | die Tasche / eine Tasche |
-| 中性 | das Paket / ein Paket | das Paket / ein Paket |
-| 复数 | die Stifte | die Stifte |
+| 名词 | 第一格                   | 第四格                    |
+| ---- | ------------------------ | ------------------------- |
+| 阳性 | der Mantel / ein Mantel  | den Mantel / einen Mantel |
+| 阴性 | die Tasche / eine Tasche | die Tasche / eine Tasche  |
+| 中性 | das Paket / ein Paket    | das Paket / ein Paket     |
+| 复数 | die Stifte               | die Stifte                |
 
 ### 一步一步判断
 
@@ -359,24 +367,26 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-noun-accusative-c01 @ 1.0.0 | Lina repariert ___ Radio.（定指，das Radio） | das ／ den ／ dem | das | Radio 是中性单数，第四格定冠词 das。 |
-| course-noun-accusative-c02 @ 1.0.0 | Paul trägt ___ Mantel.（定指，阳性） | der ／ dem ／ den | den | tragen 的对象阳性单数，第四格用 den。 |
-| course-noun-accusative-c03 @ 1.0.0 | Den Kaffee trinkt Ben. 谁喝咖啡？ | 无法判断 ／ Ben ／ Kaffee | Ben | 咖啡带阳性第四格 den，Ben 是主语。 |
-| course-noun-accusative-f04 @ 1.0.0 | Am Bahnhof suche ich ___ Ausgang.（定指，der Ausgang） | — | den | Ausgang 为阳性，是 suchen 的直接对象。 |
-| course-noun-accusative-f05 @ 1.0.0 | Tina braucht ___ Koffer.（不定指，der Koffer） | — | einen | 阳性第四格不定冠词为 einen。 |
-| course-noun-accusative-f06 @ 1.0.0 | Sie bestellt ___ Suppe.（不定指，die Suppe） | — | eine | 阴性第四格形式为 eine。 |
-| course-noun-accusative-f07 @ 1.0.0 | Er öffnet ___ Fenster am Ende des Flurs.（定指，das Fenster） | — | das | 中性第四格定冠词和第一格一样。 |
-| course-noun-accusative-f08 @ 1.0.0 | Das ist ___ Computer.（不定指，der Computer） | — | ein | sein 后的名词说明主语是什么，用第一格 ein。 |
-| course-noun-accusative-f09 @ 1.0.0 | Wir besuchen ___ Nachbarn.（指那位男邻居，der Nachbar） | — | den | besuchen 要直接对象，阳性第四格 den。 |
-| course-noun-accusative-f10 @ 1.0.0 | Samira zeichnet ___ Häuser auf diesem Foto.（定指，复数） | — | die | 第四格复数定冠词 die，不因看起来像阴性而改变。 |
-| course-noun-accusative-c11 @ 1.0.0 | Ich helfe dem Mann. dem 表示什么？ | 第四格阳性 ／ 第一格阳性 ／ helfen 的第三格搭配 | helfen 的第三格搭配 | helfen 要求第三格，这里是 dem。 |
-| course-noun-accusative-o12 @ 1.0.0 | 排成「那块蛋糕我今天买」，以蛋糕短语开头，副词 heute 放句末。 | kaufe ／ ich ／ heute. ／ den Kuchen | Den Kuchen kaufe ich heute. | Kuchen 是直接对象用 den，kaufe 在第二位，主语 ich 在后。 |
+| 题目及版本                         | 题设                                                          | 选项或词块                                      | 标准答案                    | 题解                                                     |
+| ---------------------------------- | ------------------------------------------------------------- | ----------------------------------------------- | --------------------------- | -------------------------------------------------------- |
+| course-noun-accusative-c01 @ 1.0.0 | Lina repariert ___ Radio.（定指，das Radio）                  | das ／ den ／ dem                               | das                         | Radio 是中性单数，第四格定冠词 das。                     |
+| course-noun-accusative-c02 @ 1.0.0 | Paul trägt ___ Mantel.（定指，阳性）                          | der ／ dem ／ den                               | den                         | tragen 的对象阳性单数，第四格用 den。                    |
+| course-noun-accusative-c03 @ 1.0.0 | Den Kaffee trinkt Ben. 谁喝咖啡？                             | 无法判断 ／ Ben ／ Kaffee                       | Ben                         | 咖啡带阳性第四格 den，Ben 是主语。                       |
+| course-noun-accusative-f04 @ 1.0.0 | Am Bahnhof suche ich ___ Ausgang.（定指，der Ausgang）        | —                                               | den                         | Ausgang 为阳性，是 suchen 的直接对象。                   |
+| course-noun-accusative-f05 @ 1.0.0 | Tina braucht ___ Koffer.（不定指，der Koffer）                | —                                               | einen                       | 阳性第四格不定冠词为 einen。                             |
+| course-noun-accusative-f06 @ 1.0.0 | Sie bestellt ___ Suppe.（不定指，die Suppe）                  | —                                               | eine                        | 阴性第四格形式为 eine。                                  |
+| course-noun-accusative-f07 @ 1.0.0 | Er öffnet ___ Fenster am Ende des Flurs.（定指，das Fenster） | —                                               | das                         | 中性第四格定冠词和第一格一样。                           |
+| course-noun-accusative-f08 @ 1.0.0 | Das ist ___ Computer.（不定指，der Computer）                 | —                                               | ein                         | sein 后的名词说明主语是什么，用第一格 ein。              |
+| course-noun-accusative-f09 @ 1.0.0 | Wir besuchen ___ Nachbarn.（指那位男邻居，der Nachbar）       | —                                               | den                         | besuchen 要直接对象，阳性第四格 den。                    |
+| course-noun-accusative-f10 @ 1.0.0 | Samira zeichnet ___ Häuser auf diesem Foto.（定指，复数）     | —                                               | die                         | 第四格复数定冠词 die，不因看起来像阴性而改变。           |
+| course-noun-accusative-c11 @ 1.0.0 | Ich helfe dem Mann. dem 表示什么？                            | 第四格阳性 ／ 第一格阳性 ／ helfen 的第三格搭配 | helfen 的第三格搭配         | helfen 要求第三格，这里是 dem。                          |
+| course-noun-accusative-o12 @ 1.0.0 | 排成「那块蛋糕我今天买」，以蛋糕短语开头，副词 heute 放句末。 | kaufe ／ ich ／ heute. ／ den Kuchen            | Den Kuchen kaufe ich heute. | Kuchen 是直接对象用 den，kaufe 在第二位，主语 ich 在后。 |
 
 ## 动词现在时变位
 
 版本 `3.0.0` · `present-conjugation` · v3-04b-teaching-review-pending
+
+负责人已确认此样本体验。正式发布待授权。
 
 试读路径 `/#/grammar/demo/present-conjugation`
 
@@ -406,14 +416,14 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 **lernen 的六组人称变化**
 
-| 主语 | 加什么 | 拼出的形式 |
-| --- | --- | --- |
-| ich（我） | -e | lerne |
-| du（你） | -st | lernst |
-| er / sie / es（他／她／它） | -t | lernt |
-| wir（我们） | -en | lernen |
-| ihr（你们） | -t | lernt |
-| sie / Sie（他们／您、您们） | -en | lernen |
+| 主语                        | 加什么 | 拼出的形式 |
+| --------------------------- | ------ | ---------- |
+| ich（我）                   | -e     | lerne      |
+| du（你）                    | -st    | lernst     |
+| er / sie / es（他／她／它） | -t     | lernt      |
+| wir（我们）                 | -en    | lernen     |
+| ihr（你们）                 | -t     | lernt      |
+| sie / Sie（他们／您、您们） | -en    | lernen     |
 
 **Heute lerne ich mit Mila.**
 今天我和米拉一起学习。
@@ -432,12 +442,12 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 **同一个主语 ich，动词形式不变**
 
-| 句型 | 例句 | 看哪里 |
-| --- | --- | --- |
-| 陈述 | Ich lerne heute Deutsch. | Ich 占第一位，lerne 占第二位 |
-| 时间在句首 | Am Montag lerne ich Deutsch. | Am Montag 作为一整个时间成分占第一位 |
-| 一般问句 | Lerne ich heute Deutsch? | 动词在句首，可用「是／否」回答 |
-| 常见疑问词问句 | Wann lerne ich Deutsch? | Wann 占第一位，动词占第二位 |
+| 句型           | 例句                         | 看哪里                               |
+| -------------- | ---------------------------- | ------------------------------------ |
+| 陈述           | Ich lerne heute Deutsch.     | Ich 占第一位，lerne 占第二位         |
+| 时间在句首     | Am Montag lerne ich Deutsch. | Am Montag 作为一整个时间成分占第一位 |
+| 一般问句       | Lerne ich heute Deutsch?     | 动词在句首，可用「是／否」回答       |
+| 常见疑问词问句 | Wann lerne ich Deutsch?      | Wann 占第一位，动词占第二位          |
 
 > 第二位指第二个句子成分。Am Montag 有两个单词，但整体回答「什么时候」，算一个成分。提到天气时即使找不到行动者，也可以用 es 作语法主语，例如 Es regnet.（下雨了。）
 
@@ -445,12 +455,12 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 **标准书面语中的常见形式**
 
-| 先看什么 | 怎么变 | 例子 |
-| --- | --- | --- |
-| 部分规则词干结尾为 -t 或 -d | du、er/sie/es、ihr 的词尾前多一个 e，方便读出相邻的辅音 | du arbeitest、sie redet、ihr wartet |
-| 词干结尾为 s、ss、ß、z、x 等 | du 的词尾用 -t，避免再叠一个 s 音 | du reist、du tanzt |
-| 原形以 -eln 结尾 | 如 sammeln，去掉 -n 得词干。ich 的常见标准形式省掉词干中的 e | ich sammle、wir sammeln |
-| 部分动词会换词干元音 | 常见于 du 与 er/sie/es。其他人称通常用原词干 | du fährst、er liest、ihr fahrt |
+| 先看什么                     | 怎么变                                                       | 例子                                |
+| ---------------------------- | ------------------------------------------------------------ | ----------------------------------- |
+| 部分规则词干结尾为 -t 或 -d  | du、er/sie/es、ihr 的词尾前多一个 e，方便读出相邻的辅音      | du arbeitest、sie redet、ihr wartet |
+| 词干结尾为 s、ss、ß、z、x 等 | du 的词尾用 -t，避免再叠一个 s 音                            | du reist、du tanzt                  |
+| 原形以 -eln 结尾             | 如 sammeln，去掉 -n 得词干。ich 的常见标准形式省掉词干中的 e | ich sammle、wir sammeln             |
+| 部分动词会换词干元音         | 常见于 du 与 er/sie/es。其他人称通常用原词干                 | du fährst、er liest、ihr fahrt      |
 
 **Arbeitest du heute im Café?**
 你今天在咖啡馆上班吗？
@@ -462,14 +472,14 @@ ein 只和单数搭配。说「买一些梨」可用 Wir kaufen Birnen. 表示�
 
 **两个高频动词**
 
-| 主语 | sein（是） | haben（有） |
-| --- | --- | --- |
-| ich | bin | habe |
-| du | bist | hast |
-| er / sie / es | ist | hat |
-| wir | sind | haben |
-| ihr | seid | habt |
-| sie / Sie | sind | haben |
+| 主语          | sein（是） | haben（有） |
+| ------------- | ---------- | ----------- |
+| ich           | bin        | habe        |
+| du            | bist       | hast        |
+| er / sie / es | ist        | hat         |
+| wir           | sind       | haben       |
+| ihr           | seid       | habt        |
+| sie / Sie     | sind       | haben       |
 
 **Fährst du mit dem Bus? Ja, aber meine Freunde fahren mit dem Zug.**
 你坐公交吗？是的，不过我朋友们坐火车。
@@ -485,12 +495,12 @@ sie 在句中既可指「她」，也可指「他们」。Mia lernt. → Sie ler
 
 **用错时回到哪一步**
 
-| 写成了什么 | 正确形式 | 先检查什么 |
-| --- | --- | --- |
-| Du lernt heute. | Du lernst heute. | du 是「你」，用 -st |
-| Morgen ich lerne. | Morgen lerne ich. | 变位正确，位置要调到第二个成分 |
+| 写成了什么        | 正确形式           | 先检查什么                       |
+| ----------------- | ------------------ | -------------------------------- |
+| Du lernt heute.   | Du lernst heute.   | du 是「你」，用 -st              |
+| Morgen ich lerne. | Morgen lerne ich.  | 变位正确，位置要调到第二个成分   |
 | Du arbeitst hier. | Du arbeitest hier. | 规则词干 arbeit- 的尾部需要 -est |
-| Ihr fährt morgen. | Ihr fahrt morgen. | ihr 用原词干 fahr- |
+| Ihr fährt morgen. | Ihr fahrt morgen.  | ihr 用原词干 fahr-               |
 
 ### 做题前快速回顾
 
@@ -498,28 +508,30 @@ sie 在句中既可指「她」，也可指「他们」。Mia lernt. → Sie ler
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| verb-choice @ 1.0.0 | Lena ___ heute Deutsch.（lernen） | lernst ／ lernt ／ lernen | lernt | Lena 相当于第三人称单数 sie。lernen 去掉 -en 后加 -t，得到 lernt。 |
-| verb-fill @ 1.0.0 | Ich (1) ___ Deutsch und wir (2) ___ zusammen.（lernen） | — | lerne；lernen | ich 用 -e，wir 用 -en，因此填 lerne 和 lernen。 |
-| verb-order @ 1.0.0 | 用词块表达「今天我学习德语」。 | Deutsch. ／ lerne ／ heute ／ ich | Heute lerne ich Deutsch. ／ Ich lerne heute Deutsch. | Heute 和 Ich 都可以占第一位，lerne 都是第二个句子成分。此题句末标点已给出。 |
-| verb-repeat @ 1.0.0 | 按「我今天学习，你今天也学习」的顺序排列，主语开头。 | auch ／ du ／ heute ／ Ich ／ . ／ lerne ／ und ／ lernst ／ heute | Ich lerne heute und du lernst heute auch. | ich 跟 lerne，du 跟 lernst。两个 heute 表面形式相同，可以互换相同词块。 |
-| depth-verb-plural @ 1.0.0 | Lea und Ben ___ in Bonn.（wohnen） | wohnt ／ wohnst ／ wohnen | wohnen | Lea und Ben 是复数主语，相当于 sie，所以加 -en。wohnt 可跟单数 Lea 搭配。 |
-| depth-verb-polite @ 1.0.0 | 对一位顾客用敬称：Wo ___ Sie?（wohnen） | wohnst ／ wohnen ／ wohnt | wohnen | 礼貌称呼 Sie 即使只指一位，仍与 -en 形式搭配。wohnst 要配 du。 |
-| depth-verb-three @ 1.0.0 | Mila fragt zwei Freunde: „___ ihr heute Fußball?“（spielen） | Spielt ／ Spielst ／ Spielen | Spielt | ihr 是非正式称呼多个人，spiel- 加 -t。这是一般问句，动词放句首并大写。 |
-| depth-verb-learn-du @ 1.0.0 | Du ___ jeden Abend Deutsch.（lernen） | — | lernst | 主语 du 对应 -st，lern- + -st 得 lernst。 |
-| depth-verb-pronoun @ 1.0.0 | Mia ist neu hier. Sie ___ in unserer Straße.（wohnen） | — | wohnt | Sie 承接前句的 Mia，指「她」。所以用 -t，不能因为句首的 S 大写就当作敬称。 |
-| depth-verb-d-stem @ 1.0.0 | Ihr ___ sehr leise.（reden） | — | redet | 主语是 ihr。red- 末尾有 d，标准形式在 -t 前加 e，得到 redet。 |
-| depth-verb-s-stem @ 1.0.0 | Du ___ morgen nach Wien.（reisen） | — | reist | reis- 末尾已有 s，du 形式只再加 -t，避免重叠出另一个 s。 |
-| depth-verb-eln @ 1.0.0 | Wir ___ alte Fotos.（sammeln） | — | sammeln | 主语 wir。sammeln 去掉末尾 -n 得 sammel-，再加 -n。ich sammle 的缩减不用于 wir。 |
-| depth-verb-vowel @ 1.0.0 | Am Samstag ___ du mit dem Bus.（fahren） | — | fährst | fahren 的 du 形式用变过元音的 fähr-，再加 -st。句首时间不影响主语 du。 |
-| depth-verb-sein @ 1.0.0 | Wir ___ heute im Café.（sein） | — | sind | sein 要单独记人称变化。wir 用 sind，ist 用于第三人称单数。 |
-| depth-verb-haben @ 1.0.0 | Nora ___ morgen Zeit.（haben） | — | hat | Nora 相当于 sie（她），用 haben 的第三人称单数形式 hat。 |
-| depth-verb-time-first @ 1.0.0 | 把「你明天在咖啡馆等」排成陈述句，以 Morgen 开头。 | im Café. ／ du ／ morgen ／ wartest | Morgen wartest du im Café. | Morgen 占第一位，变位动词 wartest 占第二位，主语是 du。warten 的 du 形式在 -st 前加 e。 |
+| 题目及版本                    | 题设                                                         | 选项或词块                                                         | 标准答案                                             | 题解                                                                                    |
+| ----------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| verb-choice @ 1.0.0           | Lena ___ heute Deutsch.（lernen）                            | lernst ／ lernt ／ lernen                                          | lernt                                                | Lena 相当于第三人称单数 sie。lernen 去掉 -en 后加 -t，得到 lernt。                      |
+| verb-fill @ 1.0.0             | Ich (1) ___ Deutsch und wir (2) ___ zusammen.（lernen）      | —                                                                  | lerne；lernen                                        | ich 用 -e，wir 用 -en，因此填 lerne 和 lernen。                                         |
+| verb-order @ 1.0.0            | 用词块表达「今天我学习德语」。                               | Deutsch. ／ lerne ／ heute ／ ich                                  | Heute lerne ich Deutsch. ／ Ich lerne heute Deutsch. | Heute 和 Ich 都可以占第一位，lerne 都是第二个句子成分。此题句末标点已给出。             |
+| verb-repeat @ 1.0.0           | 按「我今天学习，你今天也学习」的顺序排列，主语开头。         | auch ／ du ／ heute ／ Ich ／ . ／ lerne ／ und ／ lernst ／ heute | Ich lerne heute und du lernst heute auch.            | ich 跟 lerne，du 跟 lernst。两个 heute 表面形式相同，可以互换相同词块。                 |
+| depth-verb-plural @ 1.0.0     | Lea und Ben ___ in Bonn.（wohnen）                           | wohnt ／ wohnst ／ wohnen                                          | wohnen                                               | Lea und Ben 是复数主语，相当于 sie，所以加 -en。wohnt 可跟单数 Lea 搭配。               |
+| depth-verb-polite @ 1.0.0     | 对一位顾客用敬称：Wo ___ Sie?（wohnen）                      | wohnst ／ wohnen ／ wohnt                                          | wohnen                                               | 礼貌称呼 Sie 即使只指一位，仍与 -en 形式搭配。wohnst 要配 du。                          |
+| depth-verb-three @ 1.0.0      | Mila fragt zwei Freunde: „___ ihr heute Fußball?“（spielen） | Spielt ／ Spielst ／ Spielen                                       | Spielt                                               | ihr 是非正式称呼多个人，spiel- 加 -t。这是一般问句，动词放句首并大写。                  |
+| depth-verb-learn-du @ 1.0.0   | Du ___ jeden Abend Deutsch.（lernen）                        | —                                                                  | lernst                                               | 主语 du 对应 -st，lern- + -st 得 lernst。                                               |
+| depth-verb-pronoun @ 1.0.0    | Mia ist neu hier. Sie ___ in unserer Straße.（wohnen）       | —                                                                  | wohnt                                                | Sie 承接前句的 Mia，指「她」。所以用 -t，不能因为句首的 S 大写就当作敬称。              |
+| depth-verb-d-stem @ 1.0.0     | Ihr ___ sehr leise.（reden）                                 | —                                                                  | redet                                                | 主语是 ihr。red- 末尾有 d，标准形式在 -t 前加 e，得到 redet。                           |
+| depth-verb-s-stem @ 1.0.0     | Du ___ morgen nach Wien.（reisen）                           | —                                                                  | reist                                                | reis- 末尾已有 s，du 形式只再加 -t，避免重叠出另一个 s。                                |
+| depth-verb-eln @ 1.0.0        | Wir ___ alte Fotos.（sammeln）                               | —                                                                  | sammeln                                              | 主语 wir。sammeln 去掉末尾 -n 得 sammel-，再加 -n。ich sammle 的缩减不用于 wir。        |
+| depth-verb-vowel @ 1.0.0      | Am Samstag ___ du mit dem Bus.（fahren）                     | —                                                                  | fährst                                               | fahren 的 du 形式用变过元音的 fähr-，再加 -st。句首时间不影响主语 du。                  |
+| depth-verb-sein @ 1.0.0       | Wir ___ heute im Café.（sein）                               | —                                                                  | sind                                                 | sein 要单独记人称变化。wir 用 sind，ist 用于第三人称单数。                              |
+| depth-verb-haben @ 1.0.0      | Nora ___ morgen Zeit.（haben）                               | —                                                                  | hat                                                  | Nora 相当于 sie（她），用 haben 的第三人称单数形式 hat。                                |
+| depth-verb-time-first @ 1.0.0 | 把「你明天在咖啡馆等」排成陈述句，以 Morgen 开头。           | im Café. ／ du ／ morgen ／ wartest                                | Morgen wartest du im Café.                           | Morgen 占第一位，变位动词 wartest 占第二位，主语是 du。warten 的 du 形式在 -st 前加 e。 |
 
 ## sein、haben 与常见词干变化
 
 版本 `1.0.0` · `present-irregular` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/present-irregular`
 
@@ -535,14 +547,14 @@ sein 和 haben 按整组记。lesen 一类现在时词干变化常集中在 du �
 
 **三组现在时**
 
-| 主语 | sein | haben | lesen |
-| --- | --- | --- | --- |
-| ich | bin | habe | lese |
-| du | bist | hast | liest |
-| er / sie / es | ist | hat | liest |
-| wir | sind | haben | lesen |
-| ihr | seid | habt | lest |
-| sie / Sie | sind | haben | lesen |
+| 主语          | sein | haben | lesen |
+| ------------- | ---- | ----- | ----- |
+| ich           | bin  | habe  | lese  |
+| du            | bist | hast  | liest |
+| er / sie / es | ist  | hat   | liest |
+| wir           | sind | haben | lesen |
+| ihr           | seid | habt  | lest  |
+| sie / Sie     | sind | haben | lesen |
 
 ### 一步一步判断
 
@@ -576,26 +588,28 @@ ihr seid 最后是 d。seit 则是另一个词，常译作「自从」。礼貌 
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-present-irregular-c01 @ 1.0.0 | 您是新来的吗？用敬称。___ Sie neu hier? | Sind ／ Bist ／ Ist | Sind | 敬称 Sie 配 sind，疑问句句首大写。 |
-| course-present-irregular-c02 @ 1.0.0 | 选择你们有。 | ihr haben ／ ihr hat ／ ihr habt | ihr habt | ihr 的 haben 形式是 habt。 |
-| course-present-irregular-c03 @ 1.0.0 | 哪一句表示「他读报」？ | Er lesen die Zeitung. ／ Er liest die Zeitung. ／ Er lest die Zeitung. | Er liest die Zeitung. | 第三人称单数用 liest。 |
-| course-present-irregular-f04 @ 1.0.0 | Ich ___ noch müde.（sein） | — | bin | ich 对应 bin。 |
-| course-present-irregular-f05 @ 1.0.0 | Du ___ heute frei.（sein） | — | bist | du 对应 bist。 |
-| course-present-irregular-f06 @ 1.0.0 | Ihr ___ schon im Bus.（sein） | — | seid | ihr 的 sein 形式写 seid。 |
-| course-present-irregular-f07 @ 1.0.0 | Das Kind ___ einen Ball.（haben） | — | hat | Das Kind 是第三人称单数，用 hat。 |
-| course-present-irregular-f08 @ 1.0.0 | Du ___ doch eine Minute.（haben） | — | hast | du 的 haben 形式为 hast。 |
-| course-present-irregular-f09 @ 1.0.0 | Am Freitag ___ Lea nach Köln.（fahren） | — | fährt | Lea 是单数，相当于 sie，词干换成 fähr-。 |
-| course-present-irregular-f10 @ 1.0.0 | Und ihr? Wann ___ ihr nach Köln?（fahren） | — | fahrt | ihr 用原词干 fahr-，词尾 -t。 |
-| course-present-irregular-f11 @ 1.0.0 | Paul ___ mit seiner Schwester.（sprechen） | — | spricht | Paul 是单数，sprechen 的 e 变 i，再用 -t。 |
-| course-present-irregular-f12 @ 1.0.0 | Wir ___ gleich mit der Ärztin.（sprechen） | — | sprechen | wir 的形式保留 sprech- 和 -en。 |
-| course-present-irregular-c13 @ 1.0.0 | 哪一项是正确的日程回复？ | Wir haben morgen Zeit. ／ Wir hat morgen Zeit. ／ Wir habt morgen Zeit. | Wir haben morgen Zeit. | 主语 wir，使用 haben。 |
-| course-present-irregular-o14 @ 1.0.0 | 以 Morgen 开头排成「我们明天在家」，地点放句末。 | sind ／ wir ／ zu Hause. ／ morgen | Morgen sind wir zu Hause. | Morgen 占第一位，wir 的 sein 形式 sind 放第二位。 |
+| 题目及版本                           | 题设                                             | 选项或词块                                                              | 标准答案                  | 题解                                              |
+| ------------------------------------ | ------------------------------------------------ | ----------------------------------------------------------------------- | ------------------------- | ------------------------------------------------- |
+| course-present-irregular-c01 @ 1.0.0 | 您是新来的吗？用敬称。___ Sie neu hier?          | Sind ／ Bist ／ Ist                                                     | Sind                      | 敬称 Sie 配 sind，疑问句句首大写。                |
+| course-present-irregular-c02 @ 1.0.0 | 选择你们有。                                     | ihr haben ／ ihr hat ／ ihr habt                                        | ihr habt                  | ihr 的 haben 形式是 habt。                        |
+| course-present-irregular-c03 @ 1.0.0 | 哪一句表示「他读报」？                           | Er lesen die Zeitung. ／ Er liest die Zeitung. ／ Er lest die Zeitung.  | Er liest die Zeitung.     | 第三人称单数用 liest。                            |
+| course-present-irregular-f04 @ 1.0.0 | Ich ___ noch müde.（sein）                       | —                                                                       | bin                       | ich 对应 bin。                                    |
+| course-present-irregular-f05 @ 1.0.0 | Du ___ heute frei.（sein）                       | —                                                                       | bist                      | du 对应 bist。                                    |
+| course-present-irregular-f06 @ 1.0.0 | Ihr ___ schon im Bus.（sein）                    | —                                                                       | seid                      | ihr 的 sein 形式写 seid。                         |
+| course-present-irregular-f07 @ 1.0.0 | Das Kind ___ einen Ball.（haben）                | —                                                                       | hat                       | Das Kind 是第三人称单数，用 hat。                 |
+| course-present-irregular-f08 @ 1.0.0 | Du ___ doch eine Minute.（haben）                | —                                                                       | hast                      | du 的 haben 形式为 hast。                         |
+| course-present-irregular-f09 @ 1.0.0 | Am Freitag ___ Lea nach Köln.（fahren）          | —                                                                       | fährt                     | Lea 是单数，相当于 sie，词干换成 fähr-。          |
+| course-present-irregular-f10 @ 1.0.0 | Und ihr? Wann ___ ihr nach Köln?（fahren）       | —                                                                       | fahrt                     | ihr 用原词干 fahr-，词尾 -t。                     |
+| course-present-irregular-f11 @ 1.0.0 | Paul ___ mit seiner Schwester.（sprechen）       | —                                                                       | spricht                   | Paul 是单数，sprechen 的 e 变 i，再用 -t。        |
+| course-present-irregular-f12 @ 1.0.0 | Wir ___ gleich mit der Ärztin.（sprechen）       | —                                                                       | sprechen                  | wir 的形式保留 sprech- 和 -en。                   |
+| course-present-irregular-c13 @ 1.0.0 | 哪一项是正确的日程回复？                         | Wir haben morgen Zeit. ／ Wir hat morgen Zeit. ／ Wir habt morgen Zeit. | Wir haben morgen Zeit.    | 主语 wir，使用 haben。                            |
+| course-present-irregular-o14 @ 1.0.0 | 以 Morgen 开头排成「我们明天在家」，地点放句末。 | sind ／ wir ／ zu Hause. ／ morgen                                      | Morgen sind wir zu Hause. | Morgen 占第一位，wir 的 sein 形式 sind 放第二位。 |
 
 ## 常用可分动词
 
 版本 `1.0.0` · `separable-verbs` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/separable-verbs`
 
@@ -611,11 +625,11 @@ ihr seid 最后是 d。seit 则是另一个词，常译作「自从」。礼貌 
 
 **同一个动词如何摆放**
 
-| 场景 | 变位部分 | 末端 |
-| --- | --- | --- |
-| 陈述句 | Ich stehe um sieben | auf. |
-| 是非问句 | Stehst du um sieben | auf? |
-| 带情态动词 | Ich muss um sieben | aufstehen. |
+| 场景       | 变位部分            | 末端       |
+| ---------- | ------------------- | ---------- |
+| 陈述句     | Ich stehe um sieben | auf.       |
+| 是非问句   | Stehst du um sieben | auf?       |
+| 带情态动词 | Ich muss um sieben  | aufstehen. |
 
 ### 一步一步判断
 
@@ -649,25 +663,27 @@ ihr seid 最后是 d。seit 则是另一个词，常译作「自从」。礼貌 
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-separable-verbs-c01 @ 1.0.0 | 「我七点起床」，按普通主句。 | Ich stehe um sieben auf. ／ Ich aufstehe um sieben. ／ Ich stehe um sieben aufstehen. | Ich stehe um sieben auf. | 普通句中 stehe 在前，末端用 auf。 |
-| course-separable-verbs-c02 @ 1.0.0 | 哪一句使用了情态动词和正确原形？ | Wir können heute kaufen ein. ／ Wir einkaufen können heute. ／ Wir können heute einkaufen. | Wir können heute einkaufen. | können 负责变位，einkaufen 保持原形。 |
-| course-separable-verbs-c03 @ 1.0.0 | Ich besuche Mia. 该拆 be 吗？ | 拆为 suche … an ／ 不拆，besuchen 不可分 ／ 拆为 suche … be | 不拆，besuchen 不可分 | be- 通常是不分开的前缀。 |
-| course-separable-verbs-f04 @ 1.0.0 | Nora macht das Fenster ___.（zumachen，关上） | — | zu | zumachen 自身变位时把 zu 放到右侧。 |
-| course-separable-verbs-f05 @ 1.0.0 | Der Bus fährt um neun ___.（abfahren） | — | ab | abfahren 拆为 fährt … ab。 |
-| course-separable-verbs-f06 @ 1.0.0 | Wann ___ dein Zug an?（ankommen） | — | kommt | 主语 dein Zug 是单数，kommen 变 kommt。 |
-| course-separable-verbs-f07 @ 1.0.0 | Ich hole dich am Rathaus ___.（abholen） | — | ab | holen 负责变位，ab 是可分前缀。 |
-| course-separable-verbs-f08 @ 1.0.0 | Samira will dich später ___.（zurückrufen） | — | zurückrufen | will 已经变位，zurückrufen 用整词原形。 |
-| course-separable-verbs-f09 @ 1.0.0 | Heute ___ wir das Licht aus.（ausmachen） | — | machen | 主语 wir，用 machen；aus 已给。 |
-| course-separable-verbs-f10 @ 1.0.0 | ___ ihr morgen mit?（mitkommen；写句首动词） | — | Kommt | 是非问句用 ihr 对应的 Kommt 打头。 |
-| course-separable-verbs-c11 @ 1.0.0 | 哪一句是以 weil 开头的正确片段？ | weil sie morgen ruft an ／ weil sie an ruft morgen ／ weil sie morgen anruft | weil sie morgen anruft | weil 从句动词在末，可分前缀和变位部分一起写。 |
-| course-separable-verbs-o12 @ 1.0.0 | 以 Heute 开头排成「今天我八点起床」，时间短语放在 ich 之后。 | stehe ／ ich ／ um acht ／ auf. ／ heute | Heute stehe ich um acht auf. | stehe 占第二个成分，auf 在右侧。 |
-| course-separable-verbs-o13 @ 1.0.0 | 排一般问句「你们明天来接我吗？」用 ihr，把 mich 放在 morgen 前。 | ihr ／ mich ／ morgen ／ ab? ／ holt | Holt ihr mich morgen ab? | 一般问句变位动词 Holt 在首位，ab 在右侧。 |
+| 题目及版本                         | 题设                                                             | 选项或词块                                                                                 | 标准答案                     | 题解                                          |
+| ---------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------- | --------------------------------------------- |
+| course-separable-verbs-c01 @ 1.0.0 | 「我七点起床」，按普通主句。                                     | Ich stehe um sieben auf. ／ Ich aufstehe um sieben. ／ Ich stehe um sieben aufstehen.      | Ich stehe um sieben auf.     | 普通句中 stehe 在前，末端用 auf。             |
+| course-separable-verbs-c02 @ 1.0.0 | 哪一句使用了情态动词和正确原形？                                 | Wir können heute kaufen ein. ／ Wir einkaufen können heute. ／ Wir können heute einkaufen. | Wir können heute einkaufen.  | können 负责变位，einkaufen 保持原形。         |
+| course-separable-verbs-c03 @ 1.0.0 | Ich besuche Mia. 该拆 be 吗？                                    | 拆为 suche … an ／ 不拆，besuchen 不可分 ／ 拆为 suche … be                                | 不拆，besuchen 不可分        | be- 通常是不分开的前缀。                      |
+| course-separable-verbs-f04 @ 1.0.0 | Nora macht das Fenster ___.（zumachen，关上）                    | —                                                                                          | zu                           | zumachen 自身变位时把 zu 放到右侧。           |
+| course-separable-verbs-f05 @ 1.0.0 | Der Bus fährt um neun ___.（abfahren）                           | —                                                                                          | ab                           | abfahren 拆为 fährt … ab。                    |
+| course-separable-verbs-f06 @ 1.0.0 | Wann ___ dein Zug an?（ankommen）                                | —                                                                                          | kommt                        | 主语 dein Zug 是单数，kommen 变 kommt。       |
+| course-separable-verbs-f07 @ 1.0.0 | Ich hole dich am Rathaus ___.（abholen）                         | —                                                                                          | ab                           | holen 负责变位，ab 是可分前缀。               |
+| course-separable-verbs-f08 @ 1.0.0 | Samira will dich später ___.（zurückrufen）                      | —                                                                                          | zurückrufen                  | will 已经变位，zurückrufen 用整词原形。       |
+| course-separable-verbs-f09 @ 1.0.0 | Heute ___ wir das Licht aus.（ausmachen）                        | —                                                                                          | machen                       | 主语 wir，用 machen；aus 已给。               |
+| course-separable-verbs-f10 @ 1.0.0 | ___ ihr morgen mit?（mitkommen；写句首动词）                     | —                                                                                          | Kommt                        | 是非问句用 ihr 对应的 Kommt 打头。            |
+| course-separable-verbs-c11 @ 1.0.0 | 哪一句是以 weil 开头的正确片段？                                 | weil sie morgen ruft an ／ weil sie an ruft morgen ／ weil sie morgen anruft               | weil sie morgen anruft       | weil 从句动词在末，可分前缀和变位部分一起写。 |
+| course-separable-verbs-o12 @ 1.0.0 | 以 Heute 开头排成「今天我八点起床」，时间短语放在 ich 之后。     | stehe ／ ich ／ um acht ／ auf. ／ heute                                                   | Heute stehe ich um acht auf. | stehe 占第二个成分，auf 在右侧。              |
+| course-separable-verbs-o13 @ 1.0.0 | 排一般问句「你们明天来接我吗？」用 ihr，把 mich 放在 morgen 前。 | ihr ／ mich ／ morgen ／ ab? ／ holt                                                       | Holt ihr mich morgen ab?     | 一般问句变位动词 Holt 在首位，ab 在右侧。     |
 
 ## 情态动词的基本用法
 
 版本 `1.0.0` · `modal-basics` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/modal-basics`
 
@@ -683,14 +699,14 @@ ihr seid 最后是 d。seit 则是另一个词，常译作「自从」。礼貌 
 
 **从意思选情态动词**
 
-| 说明 | 原形 | ich / du / er |
-| --- | --- | --- |
-| 能力或可能 | können | kann / kannst / kann |
-| 许可 | dürfen | darf / darfst / darf |
-| 必要性 | müssen | muss / musst / muss |
+| 说明           | 原形   | ich / du / er        |
+| -------------- | ------ | -------------------- |
+| 能力或可能     | können | kann / kannst / kann |
+| 许可           | dürfen | darf / darfst / darf |
+| 必要性         | müssen | muss / musst / muss  |
 | 他人建议或要求 | sollen | soll / sollst / soll |
-| 意愿 | wollen | will / willst / will |
-| 喜好 | mögen | mag / magst / mag |
+| 意愿           | wollen | will / willst / will |
+| 喜好           | mögen  | mag / magst / mag    |
 
 ### 一步一步判断
 
@@ -724,26 +740,28 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-modal-basics-c01 @ 1.0.0 | 表示「会骑车」的能力，用哪项？ | kann ／ darf ／ soll | kann | 能力首先用 können，ich 形式 kann。 |
-| course-modal-basics-c02 @ 1.0.0 | 规定不许在此拍照。Man ___ hier nicht fotografieren. | muss ／ will ／ darf | darf | nicht dürfen 是不允许。 |
-| course-modal-basics-c03 @ 1.0.0 | 「今天没必要等」语义对应哪一项？ | Du sollst heute nicht warten. ／ Du musst heute nicht warten. ／ Du darfst heute nicht warten. | Du musst heute nicht warten. | nicht müssen 表示没有必要。 |
-| course-modal-basics-f04 @ 1.0.0 | Ich ___ morgen sehr früh aufstehen.（müssen） | — | muss | ich 对应 muss，不加 -e。 |
-| course-modal-basics-f05 @ 1.0.0 | Du ___ doch gut zeichnen.（können） | — | kannst | du 用 kannst。 |
-| course-modal-basics-f06 @ 1.0.0 | Ihr ___ bitte im Flur warten.（sollen） | — | sollt | ihr 用 sollt。 |
-| course-modal-basics-f07 @ 1.0.0 | ___ Sie hier parken?（dürfen，按敬称写成句首） | — | Dürfen | 敬称 Sie 配 dürfen，一般问句在句首大写。 |
-| course-modal-basics-f08 @ 1.0.0 | Wir ___ heute zusammen kochen.（wollen） | — | wollen | wir 用 wollen，不用 will。 |
-| course-modal-basics-f09 @ 1.0.0 | Mia kann schon sehr gut ___.（lesen） | — | lesen | 主句 kann 已变位，lesen 保留原形。 |
-| course-modal-basics-f10 @ 1.0.0 | Ich muss dich später ___.（anrufen） | — | anrufen | 与 muss 同用时整词原形放后。 |
-| course-modal-basics-f11 @ 1.0.0 | Ich ___ bitte ein Glas Wasser.（表示礼貌点单，用 möchten 的 ich 形式） | — | möchte | möchte 表当下礼貌愿望。 |
-| course-modal-basics-f12 @ 1.0.0 | Lina ___ keinen schwarzen Kaffee.（mögen，喜好） | — | mag | 第三人称单数用 mag，后面可以直接放名词。 |
-| course-modal-basics-c13 @ 1.0.0 | 护士嘱咐病人多休息。Ich ___ mich ausruhen, sagt die Pflegekraft. | soll ／ darf ／ kann | soll | 这里转述别人给的要求，用 sollen。 |
-| course-modal-basics-o14 @ 1.0.0 | 以 Heute 开头排成「今天你们可以在这里玩」，地点紧接主语。 | dürft ／ ihr ／ hier ／ spielen. ／ heute | Heute dürft ihr hier spielen. | 允许用 dürfen，ihr 变为 dürft，动作原形放末。 |
+| 题目及版本                      | 题设                                                                   | 选项或词块                                                                                     | 标准答案                      | 题解                                          |
+| ------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------- | --------------------------------------------- |
+| course-modal-basics-c01 @ 1.0.0 | 表示「会骑车」的能力，用哪项？                                         | kann ／ darf ／ soll                                                                           | kann                          | 能力首先用 können，ich 形式 kann。            |
+| course-modal-basics-c02 @ 1.0.0 | 规定不许在此拍照。Man ___ hier nicht fotografieren.                    | muss ／ will ／ darf                                                                           | darf                          | nicht dürfen 是不允许。                       |
+| course-modal-basics-c03 @ 1.0.0 | 「今天没必要等」语义对应哪一项？                                       | Du sollst heute nicht warten. ／ Du musst heute nicht warten. ／ Du darfst heute nicht warten. | Du musst heute nicht warten.  | nicht müssen 表示没有必要。                   |
+| course-modal-basics-f04 @ 1.0.0 | Ich ___ morgen sehr früh aufstehen.（müssen）                          | —                                                                                              | muss                          | ich 对应 muss，不加 -e。                      |
+| course-modal-basics-f05 @ 1.0.0 | Du ___ doch gut zeichnen.（können）                                    | —                                                                                              | kannst                        | du 用 kannst。                                |
+| course-modal-basics-f06 @ 1.0.0 | Ihr ___ bitte im Flur warten.（sollen）                                | —                                                                                              | sollt                         | ihr 用 sollt。                                |
+| course-modal-basics-f07 @ 1.0.0 | ___ Sie hier parken?（dürfen，按敬称写成句首）                         | —                                                                                              | Dürfen                        | 敬称 Sie 配 dürfen，一般问句在句首大写。      |
+| course-modal-basics-f08 @ 1.0.0 | Wir ___ heute zusammen kochen.（wollen）                               | —                                                                                              | wollen                        | wir 用 wollen，不用 will。                    |
+| course-modal-basics-f09 @ 1.0.0 | Mia kann schon sehr gut ___.（lesen）                                  | —                                                                                              | lesen                         | 主句 kann 已变位，lesen 保留原形。            |
+| course-modal-basics-f10 @ 1.0.0 | Ich muss dich später ___.（anrufen）                                   | —                                                                                              | anrufen                       | 与 muss 同用时整词原形放后。                  |
+| course-modal-basics-f11 @ 1.0.0 | Ich ___ bitte ein Glas Wasser.（表示礼貌点单，用 möchten 的 ich 形式） | —                                                                                              | möchte                        | möchte 表当下礼貌愿望。                       |
+| course-modal-basics-f12 @ 1.0.0 | Lina ___ keinen schwarzen Kaffee.（mögen，喜好）                       | —                                                                                              | mag                           | 第三人称单数用 mag，后面可以直接放名词。      |
+| course-modal-basics-c13 @ 1.0.0 | 护士嘱咐病人多休息。Ich ___ mich ausruhen, sagt die Pflegekraft.       | soll ／ darf ／ kann                                                                           | soll                          | 这里转述别人给的要求，用 sollen。             |
+| course-modal-basics-o14 @ 1.0.0 | 以 Heute 开头排成「今天你们可以在这里玩」，地点紧接主语。              | dürft ／ ihr ／ hier ／ spielen. ／ heute                                                      | Heute dürft ihr hier spielen. | 允许用 dürfen，ihr 变为 dürft，动作原形放末。 |
 
 ## 表语形容词
 
 版本 `1.0.0` · `adjective-predicative` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/adjective-predicative`
 
@@ -759,11 +777,11 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 **同一状态词，两种位置**
 
-| 表达任务 | 例子 | 考察位置 |
-| --- | --- | --- |
-| 说明东西怎样 | Die Prüfung ist schwer. | schwer 在 ist 后，表语 |
-| 说明东西变怎样 | Die Aufgaben werden schwer. | schwer 在 werden 后，表语 |
-| 限定是哪类东西 | eine schwere Prüfung | schwere 在名词前，修饰 Prüfung |
+| 表达任务       | 例子                        | 考察位置                       |
+| -------------- | --------------------------- | ------------------------------ |
+| 说明东西怎样   | Die Prüfung ist schwer.     | schwer 在 ist 后，表语         |
+| 说明东西变怎样 | Die Aufgaben werden schwer. | schwer 在 werden 后，表语      |
+| 限定是哪类东西 | eine schwere Prüfung        | schwere 在名词前，修饰 Prüfung |
 
 ### 一步一步判断
 
@@ -797,24 +815,26 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-adjective-predicative-c01 @ 1.0.0 | 房间明亮。Der Raum ist ___.（hell） | hell ／ heller（比较级） ／ helle | hell | 表语用原形 hell。 |
-| course-adjective-predicative-c02 @ 1.0.0 | 哪一句的 kalt 是表语？ | Das kalte Wasser steht hier. ／ Ich trinke kaltes Wasser. ／ Das Wasser ist kalt. | Das Wasser ist kalt. | 在 ist 后独立说明水的状态，是表语。 |
-| course-adjective-predicative-c03 @ 1.0.0 | 哪一句说明温度发生变化？ | Der Tee ist kalt. ／ Der Tee wird kalt. ／ Der Tee bleibt kalt. | Der Tee wird kalt. | werden 表示变得怎样。 |
-| course-adjective-predicative-f04 @ 1.0.0 | Die Fenster sind ___.（offen，开着） | — | offen | 主语复数改变 sind，形容词不加复数尾。 |
-| course-adjective-predicative-f05 @ 1.0.0 | Die Milch bleibt ___.（frisch） | — | frisch | bleiben 后的表语仍用 frisch。 |
-| course-adjective-predicative-f06 @ 1.0.0 | Das Kind ist ___.（müde） | — | müde | müde 自带词尾字母 e，这里使用原形。 |
-| course-adjective-predicative-f07 @ 1.0.0 | Im Herbst werden die Tage ___.（kühl，使用原级） | — | kühl | werden 连结主语和新状态，kühl 不变格。 |
-| course-adjective-predicative-f08 @ 1.0.0 | Der Bus ist ___.（voll） | — | voll | voll 描述汽车状态，用原形。 |
-| course-adjective-predicative-f09 @ 1.0.0 | Meine Jacke ist ___.（nass） | — | nass | sein 后的 nass 是表语。 |
-| course-adjective-predicative-c10 @ 1.0.0 | 两张票都贵，哪句正确？ | Die Karten sind teuer. ／ Die Karten ist teuer. ／ Die Karten sind teure. | Die Karten sind teuer. | 复数选 sind，状态词用 teuer。 |
-| course-adjective-predicative-c11 @ 1.0.0 | 为什么 „Das ist ein guter Plan.“ 写 guter？ | ist 要求形容词都加 -er ／ Plan 是复数 ／ 它在 Plan 前修饰名词 | 它在 Plan 前修饰名词 | guter 是名词前定语，不是独立表语。 |
-| course-adjective-predicative-o12 @ 1.0.0 | 以 Die Schuhe 开头排成「这些鞋很轻」，sehr 紧挨形容词。 | sind ／ sehr leicht. ／ die Schuhe | Die Schuhe sind sehr leicht. | Schuhe 是复数，动词 sind，形容词 leicht 用原形。 |
+| 题目及版本                               | 题设                                                    | 选项或词块                                                                        | 标准答案                     | 题解                                             |
+| ---------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------ |
+| course-adjective-predicative-c01 @ 1.0.0 | 房间明亮。Der Raum ist ___.（hell）                     | hell ／ heller（比较级） ／ helle                                                 | hell                         | 表语用原形 hell。                                |
+| course-adjective-predicative-c02 @ 1.0.0 | 哪一句的 kalt 是表语？                                  | Das kalte Wasser steht hier. ／ Ich trinke kaltes Wasser. ／ Das Wasser ist kalt. | Das Wasser ist kalt.         | 在 ist 后独立说明水的状态，是表语。              |
+| course-adjective-predicative-c03 @ 1.0.0 | 哪一句说明温度发生变化？                                | Der Tee ist kalt. ／ Der Tee wird kalt. ／ Der Tee bleibt kalt.                   | Der Tee wird kalt.           | werden 表示变得怎样。                            |
+| course-adjective-predicative-f04 @ 1.0.0 | Die Fenster sind ___.（offen，开着）                    | —                                                                                 | offen                        | 主语复数改变 sind，形容词不加复数尾。            |
+| course-adjective-predicative-f05 @ 1.0.0 | Die Milch bleibt ___.（frisch）                         | —                                                                                 | frisch                       | bleiben 后的表语仍用 frisch。                    |
+| course-adjective-predicative-f06 @ 1.0.0 | Das Kind ist ___.（müde）                               | —                                                                                 | müde                         | müde 自带词尾字母 e，这里使用原形。              |
+| course-adjective-predicative-f07 @ 1.0.0 | Im Herbst werden die Tage ___.（kühl，使用原级）        | —                                                                                 | kühl                         | werden 连结主语和新状态，kühl 不变格。           |
+| course-adjective-predicative-f08 @ 1.0.0 | Der Bus ist ___.（voll）                                | —                                                                                 | voll                         | voll 描述汽车状态，用原形。                      |
+| course-adjective-predicative-f09 @ 1.0.0 | Meine Jacke ist ___.（nass）                            | —                                                                                 | nass                         | sein 后的 nass 是表语。                          |
+| course-adjective-predicative-c10 @ 1.0.0 | 两张票都贵，哪句正确？                                  | Die Karten sind teuer. ／ Die Karten ist teuer. ／ Die Karten sind teure.         | Die Karten sind teuer.       | 复数选 sind，状态词用 teuer。                    |
+| course-adjective-predicative-c11 @ 1.0.0 | 为什么 „Das ist ein guter Plan.“ 写 guter？             | ist 要求形容词都加 -er ／ Plan 是复数 ／ 它在 Plan 前修饰名词                     | 它在 Plan 前修饰名词         | guter 是名词前定语，不是独立表语。               |
+| course-adjective-predicative-o12 @ 1.0.0 | 以 Die Schuhe 开头排成「这些鞋很轻」，sehr 紧挨形容词。 | sind ／ sehr leicht. ／ die Schuhe                                                | Die Schuhe sind sehr leicht. | Schuhe 是复数，动词 sind，形容词 leicht 用原形。 |
 
 ## 主格人称代词与敬称
 
 版本 `1.0.0` · `pronoun-subject` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/pronoun-subject`
 
@@ -830,12 +850,12 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 **主语人称及一个变位例**
 
-| 说的是谁 | 代词 | 与 wohnen 搭配 |
-| --- | --- | --- |
-| 我 / 我们 | ich / wir | ich wohne / wir wohnen |
-| 你 / 你们（熟人） | du / ihr | du wohnst / ihr wohnt |
-| 他、她、它 | er / sie / es | er / sie / es wohnt |
-| 他们 / 您、您们 | sie / Sie | sie / Sie wohnen |
+| 说的是谁          | 代词          | 与 wohnen 搭配         |
+| ----------------- | ------------- | ---------------------- |
+| 我 / 我们         | ich / wir     | ich wohne / wir wohnen |
+| 你 / 你们（熟人） | du / ihr      | du wohnst / ihr wohnt  |
+| 他、她、它        | er / sie / es | er / sie / es wohnt    |
+| 他们 / 您、您们   | sie / Sie     | sie / Sie wohnen       |
 
 ### 一步一步判断
 
@@ -869,24 +889,26 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-pronoun-subject-c01 @ 1.0.0 | 对两位熟人说「你们在这儿住」。用哪个主语？ | ihr ／ du ／ sie | ihr | 非正式称呼多个听话者用 ihr。 |
-| course-pronoun-subject-c02 @ 1.0.0 | 上一句说 die Lampe，下一句回指这盏灯用？ | es ／ er ／ sie | sie | Lampe 是阴性单数。 |
-| course-pronoun-subject-c03 @ 1.0.0 | 对一位陌生人用正式称呼。Wie heißen ___? | ihr ／ Sie ／ sie | Sie | 正式称呼句中照样大写 Sie。 |
-| course-pronoun-subject-f04 @ 1.0.0 | Für mich allein: ___ wohne in Bonn.（填主语） | — | Ich | 说话者只代表自己，句首 Ich。 |
-| course-pronoun-subject-f05 @ 1.0.0 | Mara und ich lernen zusammen. ___ lernen heute im Park.（继续指这两人） | — | Wir | 说话者也在团体内，用 wir。 |
-| course-pronoun-subject-f06 @ 1.0.0 | Das Fahrrad ist neu. Ist ___ teuer?（回指自行车） | — | es | Fahrrad 中性单数，代词 es。 |
-| course-pronoun-subject-f07 @ 1.0.0 | Der Computer ist alt, aber ___ funktioniert.（继续指电脑） | — | er | 阳性单数用 er。 |
-| course-pronoun-subject-f08 @ 1.0.0 | Zwei Kinder warten dort. Heute bleiben ___ hier.（填句中的代词） | — | sie | 第三人称复数在句中写 sie。 |
-| course-pronoun-subject-f09 @ 1.0.0 | Ein Mann sagt zu seiner Freundin: Wo wohnst ___?（一位熟人） | — | du | 直接与一位关系亲近的人说话用 du。 |
-| course-pronoun-subject-f10 @ 1.0.0 | Guten Morgen, Frau Song. Arbeiten ___ heute hier? | — | Sie | 正式称呼一位，形式 Sie。 |
-| course-pronoun-subject-c11 @ 1.0.0 | Mila wohnt hier. Was meint Sie in „Sie arbeitet im Café.“? | 他们 ／ 对陌生人的您 ／ 她，指 Mila | 她，指 Mila | 前文是一个人，arbeitet 也为单数。 |
-| course-pronoun-subject-o12 @ 1.0.0 | 以 Ihr 开头排「你们今天在家住」的陈述句，地点最后。 | wohnt ／ heute ／ zu Hause. ／ ihr | Ihr wohnt heute zu Hause. | ihr 需要 -t 形式 wohnt。 |
+| 题目及版本                         | 题设                                                                    | 选项或词块                          | 标准答案                  | 题解                              |
+| ---------------------------------- | ----------------------------------------------------------------------- | ----------------------------------- | ------------------------- | --------------------------------- |
+| course-pronoun-subject-c01 @ 1.0.0 | 对两位熟人说「你们在这儿住」。用哪个主语？                              | ihr ／ du ／ sie                    | ihr                       | 非正式称呼多个听话者用 ihr。      |
+| course-pronoun-subject-c02 @ 1.0.0 | 上一句说 die Lampe，下一句回指这盏灯用？                                | es ／ er ／ sie                     | sie                       | Lampe 是阴性单数。                |
+| course-pronoun-subject-c03 @ 1.0.0 | 对一位陌生人用正式称呼。Wie heißen ___?                                 | ihr ／ Sie ／ sie                   | Sie                       | 正式称呼句中照样大写 Sie。        |
+| course-pronoun-subject-f04 @ 1.0.0 | Für mich allein: ___ wohne in Bonn.（填主语）                           | —                                   | Ich                       | 说话者只代表自己，句首 Ich。      |
+| course-pronoun-subject-f05 @ 1.0.0 | Mara und ich lernen zusammen. ___ lernen heute im Park.（继续指这两人） | —                                   | Wir                       | 说话者也在团体内，用 wir。        |
+| course-pronoun-subject-f06 @ 1.0.0 | Das Fahrrad ist neu. Ist ___ teuer?（回指自行车）                       | —                                   | es                        | Fahrrad 中性单数，代词 es。       |
+| course-pronoun-subject-f07 @ 1.0.0 | Der Computer ist alt, aber ___ funktioniert.（继续指电脑）              | —                                   | er                        | 阳性单数用 er。                   |
+| course-pronoun-subject-f08 @ 1.0.0 | Zwei Kinder warten dort. Heute bleiben ___ hier.（填句中的代词）        | —                                   | sie                       | 第三人称复数在句中写 sie。        |
+| course-pronoun-subject-f09 @ 1.0.0 | Ein Mann sagt zu seiner Freundin: Wo wohnst ___?（一位熟人）            | —                                   | du                        | 直接与一位关系亲近的人说话用 du。 |
+| course-pronoun-subject-f10 @ 1.0.0 | Guten Morgen, Frau Song. Arbeiten ___ heute hier?                       | —                                   | Sie                       | 正式称呼一位，形式 Sie。          |
+| course-pronoun-subject-c11 @ 1.0.0 | Mila wohnt hier. Was meint Sie in „Sie arbeitet im Café.“?              | 他们 ／ 对陌生人的您 ／ 她，指 Mila | 她，指 Mila               | 前文是一个人，arbeitet 也为单数。 |
+| course-pronoun-subject-o12 @ 1.0.0 | 以 Ihr 开头排「你们今天在家住」的陈述句，地点最后。                     | wohnt ／ heute ／ zu Hause. ／ ihr  | Ihr wohnt heute zu Hause. | ihr 需要 -t 形式 wohnt。          |
 
 ## 第四格人称代词
 
 版本 `1.0.0` · `pronoun-accusative` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/pronoun-accusative`
 
@@ -902,12 +924,12 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 **从主语代词到第四格**
 
-| 主语形式 | 第四格 | 用在句子里 |
-| --- | --- | --- |
-| ich / du | mich / dich | Sie sieht mich. / Ich sehe dich. |
+| 主语形式      | 第四格         | 用在句子里                                     |
+| ------------- | -------------- | ---------------------------------------------- |
+| ich / du      | mich / dich    | Sie sieht mich. / Ich sehe dich.               |
 | er / sie / es | ihn / sie / es | Ich finde ihn. / Ich suche sie. / Ich hole es. |
-| wir / ihr | uns / euch | Mia besucht uns. / Ich frage euch. |
-| sie / Sie | sie / Sie | Wir kennen sie. / Ich rufe Sie an. |
+| wir / ihr     | uns / euch     | Mia besucht uns. / Ich frage euch.             |
+| sie / Sie     | sie / Sie      | Wir kennen sie. / Ich rufe Sie an.             |
 
 ### 一步一步判断
 
@@ -941,24 +963,26 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-pronoun-accusative-c01 @ 1.0.0 | Der Schal ist teuer. Ich kaufe ___ trotzdem. | ihn ／ er ／ ihm | ihn | Schal 阳性，kaufen 的直接对象用 ihn。 |
-| course-pronoun-accusative-c02 @ 1.0.0 | 将 „du“ 改为第四格来做宾语。 | dir ／ du ／ dich | dich | du 的第四格是 dich。 |
-| course-pronoun-accusative-c03 @ 1.0.0 | 给两位好友打电话。Ich rufe ___ an. | Sie ／ euch ／ ihr | euch | ihr 的第四格 euch。 |
-| course-pronoun-accusative-f04 @ 1.0.0 | Ich warte vor der Tür. Siehst du ___ schon?（指我） | — | mich | ich 对应第四格 mich。 |
-| course-pronoun-accusative-f05 @ 1.0.0 | Das Paket ist fertig. Bitte hol ___ ab.（其为中性） | — | es | das Paket 中性，第四格 es。 |
-| course-pronoun-accusative-f06 @ 1.0.0 | Die Lampe steht im Flur. Ich hole ___ gleich. | — | sie | die Lampe 为阴性，第四格 sie。 |
-| course-pronoun-accusative-f07 @ 1.0.0 | Wir kommen um acht. Kannst du ___ abholen?（指我们） | — | uns | wir 的第四格是 uns。 |
-| course-pronoun-accusative-f08 @ 1.0.0 | Frau Aydin, darf ich ___ kurz stören?（敬称） | — | Sie | 正式称呼第四格 Sie，句中大写。 |
-| course-pronoun-accusative-f09 @ 1.0.0 | Die Karten sind hier. Ich brauche ___ heute Abend.（指这些票） | — | sie | 复数人称代词的第四格是 sie。 |
-| course-pronoun-accusative-f10 @ 1.0.0 | Ich mag ___ sehr, Alex.（对一位熟人说话） | — | dich | 直接称呼一位熟人，第四格用 dich。 |
-| course-pronoun-accusative-c11 @ 1.0.0 | Ich helfe ihm. 为什么不用 ihn？ | ihn 只能指物 ／ ihm 是主语 ／ helfen 要求第三格 | helfen 要求第三格 | 格看动词搭配，helfen 后用 ihm。 |
-| course-pronoun-accusative-o12 @ 1.0.0 | 以 Morgen 开头排成「我明天给你打电话」，对一位熟人，分离前缀放句尾。 | rufe ／ ich ／ dich ／ an. ／ morgen | Morgen rufe ich dich an. | anrufen 的对象用第四格，du 变 dich。 |
+| 题目及版本                            | 题设                                                                 | 选项或词块                                      | 标准答案                 | 题解                                  |
+| ------------------------------------- | -------------------------------------------------------------------- | ----------------------------------------------- | ------------------------ | ------------------------------------- |
+| course-pronoun-accusative-c01 @ 1.0.0 | Der Schal ist teuer. Ich kaufe ___ trotzdem.                         | ihn ／ er ／ ihm                                | ihn                      | Schal 阳性，kaufen 的直接对象用 ihn。 |
+| course-pronoun-accusative-c02 @ 1.0.0 | 将 „du“ 改为第四格来做宾语。                                         | dir ／ du ／ dich                               | dich                     | du 的第四格是 dich。                  |
+| course-pronoun-accusative-c03 @ 1.0.0 | 给两位好友打电话。Ich rufe ___ an.                                   | Sie ／ euch ／ ihr                              | euch                     | ihr 的第四格 euch。                   |
+| course-pronoun-accusative-f04 @ 1.0.0 | Ich warte vor der Tür. Siehst du ___ schon?（指我）                  | —                                               | mich                     | ich 对应第四格 mich。                 |
+| course-pronoun-accusative-f05 @ 1.0.0 | Das Paket ist fertig. Bitte hol ___ ab.（其为中性）                  | —                                               | es                       | das Paket 中性，第四格 es。           |
+| course-pronoun-accusative-f06 @ 1.0.0 | Die Lampe steht im Flur. Ich hole ___ gleich.                        | —                                               | sie                      | die Lampe 为阴性，第四格 sie。        |
+| course-pronoun-accusative-f07 @ 1.0.0 | Wir kommen um acht. Kannst du ___ abholen?（指我们）                 | —                                               | uns                      | wir 的第四格是 uns。                  |
+| course-pronoun-accusative-f08 @ 1.0.0 | Frau Aydin, darf ich ___ kurz stören?（敬称）                        | —                                               | Sie                      | 正式称呼第四格 Sie，句中大写。        |
+| course-pronoun-accusative-f09 @ 1.0.0 | Die Karten sind hier. Ich brauche ___ heute Abend.（指这些票）       | —                                               | sie                      | 复数人称代词的第四格是 sie。          |
+| course-pronoun-accusative-f10 @ 1.0.0 | Ich mag ___ sehr, Alex.（对一位熟人说话）                            | —                                               | dich                     | 直接称呼一位熟人，第四格用 dich。     |
+| course-pronoun-accusative-c11 @ 1.0.0 | Ich helfe ihm. 为什么不用 ihn？                                      | ihn 只能指物 ／ ihm 是主语 ／ helfen 要求第三格 | helfen 要求第三格        | 格看动词搭配，helfen 后用 ihm。       |
+| course-pronoun-accusative-o12 @ 1.0.0 | 以 Morgen 开头排成「我明天给你打电话」，对一位熟人，分离前缀放句尾。 | rufe ／ ich ／ dich ／ an. ／ morgen            | Morgen rufe ich dich an. | anrufen 的对象用第四格，du 变 dich。  |
 
 ## 物主限定词
 
 版本 `1.0.0` · `possessive` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/possessive`
 
@@ -974,12 +998,12 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 **用 mein 演示两格**
 
-| 被拥有物品 | 作主语 | 作直接对象 |
-| --- | --- | --- |
-| 阳性 | mein Rucksack | meinen Rucksack |
-| 阴性 | meine Tasche | meine Tasche |
-| 中性 | mein Handy | mein Handy |
-| 复数 | meine Stifte | meine Stifte |
+| 被拥有物品 | 作主语        | 作直接对象      |
+| ---------- | ------------- | --------------- |
+| 阳性       | mein Rucksack | meinen Rucksack |
+| 阴性       | meine Tasche  | meine Tasche    |
+| 中性       | mein Handy    | mein Handy      |
+| 复数       | meine Stifte  | meine Stifte    |
 
 ### 一步一步判断
 
@@ -1013,25 +1037,27 @@ nicht müssen 表示没必要，nicht dürfen 表示不许。Ich muss heute nich
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-possessive-c01 @ 1.0.0 | 皮娅在找她的阳性单数 Koffer。填词。Pia sucht ___ Koffer. | ihren ／ sein ／ ihr | ihren | 所有者 Pia → ihr；阳性第四格加 -en。 |
-| course-possessive-c02 @ 1.0.0 | 「我们的两把钥匙」，作主语。 | unser Schlüssel ／ unsere Schlüsseln ／ unsere Schlüssel | unsere Schlüssel | 复数主格名词前用 unsere。 |
-| course-possessive-c03 @ 1.0.0 | 请问阁下，这是您的包吗？Ist das ___ Tasche, Frau Klein? | deine ／ Ihre ／ ihre | Ihre | 敬称词干 Ihr，阴性加 -e。 |
-| course-possessive-f04 @ 1.0.0 | Ich finde ___ Handy nicht.（我的，das Handy） | — | mein | 中性第四格无尾。 |
-| course-possessive-f05 @ 1.0.0 | Luca trägt ___ Mantel.（他的，阳性） | — | seinen | er 对应 sein，阳性第四格加 -en。 |
-| course-possessive-f06 @ 1.0.0 | Das Kind hat ___ Buch dabei.（孩子自己的，das Buch） | — | sein | das Kind 对应 es → sein，中性第四格无尾。 |
-| course-possessive-f07 @ 1.0.0 | Ist das ___ Zimmer?（你们两位的，对熟人） | — | euer | ihr 对应 euer，中性单数主格无尾。 |
-| course-possessive-f08 @ 1.0.0 | Wo sind ___ Schuhe?（你们两位的，对熟人） | — | eure | ihr 的物主词干 euer 加 -e 常为 eure。 |
-| course-possessive-f09 @ 1.0.0 | Die Nachbarn verkaufen ___ Fahrrad.（他们的） | — | ihr | 复数所有者 sie 用 ihr，中性第四格无尾。 |
-| course-possessive-f10 @ 1.0.0 | Hast du ___ Stift dabei?（你自己的，阳性） | — | deinen | du → dein，阳性第四格需 -en。 |
-| course-possessive-f11 @ 1.0.0 | ___ Wohnung ist klein.（我们的，阴性，填句首） | — | Unsere | wir → unser，阴性第一格写 Unsere。 |
-| course-possessive-c12 @ 1.0.0 | Ben sucht seine Tasche. seine 能否说明包的所有者是女性？ | 能，sein 指一位女士 ／ 不能，-e 来自 Tasche ／ 能，-e 表示女性所有者 | 不能，-e 来自 Tasche | Ben 对应词干 sein，-e 根据阴性名词 Tasche。 |
-| course-possessive-o13 @ 1.0.0 | 排成「我今天要用我的背包」。以 Ich 开头，heute 紧跟动词。 | brauche ／ heute ／ meinen Rucksack. ／ ich | Ich brauche heute meinen Rucksack. | 所有者我用 mein，Rucksack 是阳性第四格，加 -en。 |
+| 题目及版本                    | 题设                                                      | 选项或词块                                                           | 标准答案                           | 题解                                             |
+| ----------------------------- | --------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------- | ------------------------------------------------ |
+| course-possessive-c01 @ 1.0.0 | 皮娅在找她的阳性单数 Koffer。填词。Pia sucht ___ Koffer.  | ihren ／ sein ／ ihr                                                 | ihren                              | 所有者 Pia → ihr；阳性第四格加 -en。             |
+| course-possessive-c02 @ 1.0.0 | 「我们的两把钥匙」，作主语。                              | unser Schlüssel ／ unsere Schlüsseln ／ unsere Schlüssel             | unsere Schlüssel                   | 复数主格名词前用 unsere。                        |
+| course-possessive-c03 @ 1.0.0 | 请问阁下，这是您的包吗？Ist das ___ Tasche, Frau Klein?   | deine ／ Ihre ／ ihre                                                | Ihre                               | 敬称词干 Ihr，阴性加 -e。                        |
+| course-possessive-f04 @ 1.0.0 | Ich finde ___ Handy nicht.（我的，das Handy）             | —                                                                    | mein                               | 中性第四格无尾。                                 |
+| course-possessive-f05 @ 1.0.0 | Luca trägt ___ Mantel.（他的，阳性）                      | —                                                                    | seinen                             | er 对应 sein，阳性第四格加 -en。                 |
+| course-possessive-f06 @ 1.0.0 | Das Kind hat ___ Buch dabei.（孩子自己的，das Buch）      | —                                                                    | sein                               | das Kind 对应 es → sein，中性第四格无尾。        |
+| course-possessive-f07 @ 1.0.0 | Ist das ___ Zimmer?（你们两位的，对熟人）                 | —                                                                    | euer                               | ihr 对应 euer，中性单数主格无尾。                |
+| course-possessive-f08 @ 1.0.0 | Wo sind ___ Schuhe?（你们两位的，对熟人）                 | —                                                                    | eure                               | ihr 的物主词干 euer 加 -e 常为 eure。            |
+| course-possessive-f09 @ 1.0.0 | Die Nachbarn verkaufen ___ Fahrrad.（他们的）             | —                                                                    | ihr                                | 复数所有者 sie 用 ihr，中性第四格无尾。          |
+| course-possessive-f10 @ 1.0.0 | Hast du ___ Stift dabei?（你自己的，阳性）                | —                                                                    | deinen                             | du → dein，阳性第四格需 -en。                    |
+| course-possessive-f11 @ 1.0.0 | ___ Wohnung ist klein.（我们的，阴性，填句首）            | —                                                                    | Unsere                             | wir → unser，阴性第一格写 Unsere。               |
+| course-possessive-c12 @ 1.0.0 | Ben sucht seine Tasche. seine 能否说明包的所有者是女性？  | 能，sein 指一位女士 ／ 不能，-e 来自 Tasche ／ 能，-e 表示女性所有者 | 不能，-e 来自 Tasche               | Ben 对应词干 sein，-e 根据阴性名词 Tasche。      |
+| course-possessive-o13 @ 1.0.0 | 排成「我今天要用我的背包」。以 Ich 开头，heute 紧跟动词。 | brauche ／ heute ／ meinen Rucksack. ／ ich                          | Ich brauche heute meinen Rucksack. | 所有者我用 mein，Rucksack 是阳性第四格，加 -en。 |
 
 ## 日常时间介词
 
 版本 `1.0.0` · `preposition-time` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/preposition-time`
 
@@ -1047,13 +1073,13 @@ am 是 an dem，常接星期、日期和一天中的一段时间。um 常接钟�
 
 **约时间时选哪一种**
 
-| 要说的时间 | 形式 | 示例 |
-| --- | --- | --- |
-| 星期、日期或一般时段 | am | am Freitag / am zweiten Mai / am Nachmittag |
-| 钟点 | um | um acht Uhr |
-| 月份、季节 | im | im September / im Frühling |
-| 起止 | von … bis … | von neun bis zwölf |
-| 常用固定搭配 | in der | in der Nacht |
+| 要说的时间           | 形式        | 示例                                        |
+| -------------------- | ----------- | ------------------------------------------- |
+| 星期、日期或一般时段 | am          | am Freitag / am zweiten Mai / am Nachmittag |
+| 钟点                 | um          | um acht Uhr                                 |
+| 月份、季节           | im          | im September / im Frühling                  |
+| 起止                 | von … bis … | von neun bis zwölf                          |
+| 常用固定搭配         | in der      | in der Nacht                                |
 
 ### 一步一步判断
 
@@ -1087,24 +1113,26 @@ am 是 an dem，常接星期、日期和一天中的一段时间。um 常接钟�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-preposition-time-c01 @ 1.0.0 | 约在星期四，用哪种短语？ | am Donnerstag ／ im Donnerstag ／ um Donnerstag | am Donnerstag | 星期前用 am。 |
-| course-preposition-time-c02 @ 1.0.0 | 「在十一月」怎样说？ | am November ／ um November ／ im November | im November | 月份前用 im。 |
-| course-preposition-time-c03 @ 1.0.0 | 「在九点整」选哪项？ | im neun Uhr ／ um neun Uhr ／ am neun Uhr | um neun Uhr | 具体钟点使用 um。 |
-| course-preposition-time-f04 @ 1.0.0 | Treffen wir uns ___ Samstag?（星期六） | — | am | 星期搭配 am。 |
-| course-preposition-time-f05 @ 1.0.0 | Der Film beginnt ___ halb acht.（七点半） | — | um | halb acht 仍是一个钟点。 |
-| course-preposition-time-f06 @ 1.0.0 | Wir fahren ___ Sommer ans Meer. | — | im | 季节 Sommer 与 im 搭配。 |
-| course-preposition-time-f07 @ 1.0.0 | Der Termin ist ___ dritten Juli.（7月3日） | — | am | 日期用 am，加对应的序数形式。 |
-| course-preposition-time-f08 @ 1.0.0 | Das Büro ist ___ acht bis zwölf offen.（从八点） | — | von | von 给出时段起点。 |
-| course-preposition-time-f09 @ 1.0.0 | Wir warten bis ___ Uhr.（一直等到十一点，数字拼写） | — | elf | bis 给止点，这里直接接 elf Uhr。 |
-| course-preposition-time-f10 @ 1.0.0 | Die Straßen sind ___ der Nacht ruhig.（夜里） | — | in | 固定搭配 in der Nacht。 |
-| course-preposition-time-c11 @ 1.0.0 | 哪个是自然的日程表达？ | Am morgen öffnet der Laden spät.（指明天） ／ Um morgen öffnet der Laden spät. ／ Morgen öffnet der Laden spät. | Morgen öffnet der Laden spät. | morgen 表明天时不用介词。 |
-| course-preposition-time-o12 @ 1.0.0 | 以 Am Dienstag 开头排「周二我十点工作」，钟点放句末。 | arbeite ／ ich ／ um zehn. ／ am Dienstag | Am Dienstag arbeite ich um zehn. | 星期用 am，钟点用 um，变位放第二个成分。 |
+| 题目及版本                          | 题设                                                  | 选项或词块                                                                                                      | 标准答案                         | 题解                                     |
+| ----------------------------------- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------- | ---------------------------------------- |
+| course-preposition-time-c01 @ 1.0.0 | 约在星期四，用哪种短语？                              | am Donnerstag ／ im Donnerstag ／ um Donnerstag                                                                 | am Donnerstag                    | 星期前用 am。                            |
+| course-preposition-time-c02 @ 1.0.0 | 「在十一月」怎样说？                                  | am November ／ um November ／ im November                                                                       | im November                      | 月份前用 im。                            |
+| course-preposition-time-c03 @ 1.0.0 | 「在九点整」选哪项？                                  | im neun Uhr ／ um neun Uhr ／ am neun Uhr                                                                       | um neun Uhr                      | 具体钟点使用 um。                        |
+| course-preposition-time-f04 @ 1.0.0 | Treffen wir uns ___ Samstag?（星期六）                | —                                                                                                               | am                               | 星期搭配 am。                            |
+| course-preposition-time-f05 @ 1.0.0 | Der Film beginnt ___ halb acht.（七点半）             | —                                                                                                               | um                               | halb acht 仍是一个钟点。                 |
+| course-preposition-time-f06 @ 1.0.0 | Wir fahren ___ Sommer ans Meer.                       | —                                                                                                               | im                               | 季节 Sommer 与 im 搭配。                 |
+| course-preposition-time-f07 @ 1.0.0 | Der Termin ist ___ dritten Juli.（7月3日）            | —                                                                                                               | am                               | 日期用 am，加对应的序数形式。            |
+| course-preposition-time-f08 @ 1.0.0 | Das Büro ist ___ acht bis zwölf offen.（从八点）      | —                                                                                                               | von                              | von 给出时段起点。                       |
+| course-preposition-time-f09 @ 1.0.0 | Wir warten bis ___ Uhr.（一直等到十一点，数字拼写）   | —                                                                                                               | elf                              | bis 给止点，这里直接接 elf Uhr。         |
+| course-preposition-time-f10 @ 1.0.0 | Die Straßen sind ___ der Nacht ruhig.（夜里）         | —                                                                                                               | in                               | 固定搭配 in der Nacht。                  |
+| course-preposition-time-c11 @ 1.0.0 | 哪个是自然的日程表达？                                | Am morgen öffnet der Laden spät.（指明天） ／ Um morgen öffnet der Laden spät. ／ Morgen öffnet der Laden spät. | Morgen öffnet der Laden spät.    | morgen 表明天时不用介词。                |
+| course-preposition-time-o12 @ 1.0.0 | 以 Am Dienstag 开头排「周二我十点工作」，钟点放句末。 | arbeite ／ ich ／ um zehn. ／ am Dienstag                                                                       | Am Dienstag arbeite ich um zehn. | 星期用 am，钟点用 um，变位放第二个成分。 |
 
 ## 常用地点和方向搭配
 
 版本 `1.0.0` · `preposition-place` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/preposition-place`
 
@@ -1120,13 +1148,13 @@ nach 多接无冠词城市、国家或方向，也用于 nach Hause。zu 常接�
 
 **日常路线的常见表达**
 
-| 要表达 | 例子 | 说明 |
-| --- | --- | --- |
-| 去无冠词城市 | nach Bonn | 没有冠词 |
-| 去找某个人 | zu Mia | zu 接目的地 |
-| 去某个机构 | zum Rathaus / zur Post | 名词前的第三格冠词缩合 |
-| 在某人那里 | bei Mia / beim Arzt | bei dem → beim |
-| 到家 / 在家 | nach Hause / zu Hause | 一组固定搭配 |
+| 要表达       | 例子                   | 说明                   |
+| ------------ | ---------------------- | ---------------------- |
+| 去无冠词城市 | nach Bonn              | 没有冠词               |
+| 去找某个人   | zu Mia                 | zu 接目的地            |
+| 去某个机构   | zum Rathaus / zur Post | 名词前的第三格冠词缩合 |
+| 在某人那里   | bei Mia / beim Arzt    | bei dem → beim         |
+| 到家 / 在家  | nach Hause / zu Hause  | 一组固定搭配           |
 
 ### 一步一步判断
 
@@ -1160,24 +1188,26 @@ nach 不是所有「去」的答案。国家名若惯有冠词，例如 die Schw
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-preposition-place-c01 @ 1.0.0 | 从家去柏林市，用哪项？ | nach Berlin ／ zu Berlin ／ bei Berlin | nach Berlin | 前往通常不带冠词的城市，用 nach。 |
-| course-preposition-place-c02 @ 1.0.0 | 人在朋友诺拉家。Ich bin ___. | zu Nora ／ nach Nora ／ bei Nora | bei Nora | 表示在某人那里用 bei。 |
-| course-preposition-place-c03 @ 1.0.0 | 已经在家，怎样说？ | bei Hause ／ zu Hause ／ nach Hause | zu Hause | 当前位置固定说 zu Hause。 |
-| course-preposition-place-f04 @ 1.0.0 | Nach der Arbeit gehe ich ___ Hause.（回家） | — | nach | nach Hause 表方向。 |
-| course-preposition-place-f05 @ 1.0.0 | Wir fahren ___ München.（前往慕尼黑） | — | nach | 城市前用 nach。 |
-| course-preposition-place-f06 @ 1.0.0 | Timo ist gerade ___ der Ärztin.（在女医生那里） | — | bei | 位置用 bei，此处 der 是阴性第三格。 |
-| course-preposition-place-f07 @ 1.0.0 | Ich gehe ___ Zahnarzt.（去看牙医，用 zu 和冠词的缩合） | — | zum | zu dem 合为 zum。 |
-| course-preposition-place-f08 @ 1.0.0 | Kommst du ___ Lea?（来莉娅这里，强调去找人） | — | zu | 前往某人所在地用 zu。 |
-| course-preposition-place-f09 @ 1.0.0 | Sie fährt ___ Post.（去邮局，用 zu 和冠词的缩合） | — | zur | zu der 合为 zur。 |
-| course-preposition-place-c10 @ 1.0.0 | 去瑞士，哪种搭配符合通常用法？ | in die Schweiz ／ nach Schweiz ／ bei die Schweiz | in die Schweiz | Schweiz 带定冠词，方向说 in die Schweiz。 |
-| course-preposition-place-c11 @ 1.0.0 | 哪句明确强调「走进店里面」？ | Ich bin beim Laden. ／ Ich stehe im Laden. ／ Ich gehe in den Laden hinein. | Ich gehe in den Laden hinein. | hinein 强调进入，使用 in den Laden。 |
-| course-preposition-place-o12 @ 1.0.0 | 排成「接下来我要去找安娜」，以 Danach 开头，地点放句末。 | gehe ／ ich ／ zu Anna. ／ danach | Danach gehe ich zu Anna. | zu Anna 是去找人，gehe 在第二位。 |
+| 题目及版本                           | 题设                                                     | 选项或词块                                                                  | 标准答案                      | 题解                                      |
+| ------------------------------------ | -------------------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------- | ----------------------------------------- |
+| course-preposition-place-c01 @ 1.0.0 | 从家去柏林市，用哪项？                                   | nach Berlin ／ zu Berlin ／ bei Berlin                                      | nach Berlin                   | 前往通常不带冠词的城市，用 nach。         |
+| course-preposition-place-c02 @ 1.0.0 | 人在朋友诺拉家。Ich bin ___.                             | zu Nora ／ nach Nora ／ bei Nora                                            | bei Nora                      | 表示在某人那里用 bei。                    |
+| course-preposition-place-c03 @ 1.0.0 | 已经在家，怎样说？                                       | bei Hause ／ zu Hause ／ nach Hause                                         | zu Hause                      | 当前位置固定说 zu Hause。                 |
+| course-preposition-place-f04 @ 1.0.0 | Nach der Arbeit gehe ich ___ Hause.（回家）              | —                                                                           | nach                          | nach Hause 表方向。                       |
+| course-preposition-place-f05 @ 1.0.0 | Wir fahren ___ München.（前往慕尼黑）                    | —                                                                           | nach                          | 城市前用 nach。                           |
+| course-preposition-place-f06 @ 1.0.0 | Timo ist gerade ___ der Ärztin.（在女医生那里）          | —                                                                           | bei                           | 位置用 bei，此处 der 是阴性第三格。       |
+| course-preposition-place-f07 @ 1.0.0 | Ich gehe ___ Zahnarzt.（去看牙医，用 zu 和冠词的缩合）   | —                                                                           | zum                           | zu dem 合为 zum。                         |
+| course-preposition-place-f08 @ 1.0.0 | Kommst du ___ Lea?（来莉娅这里，强调去找人）             | —                                                                           | zu                            | 前往某人所在地用 zu。                     |
+| course-preposition-place-f09 @ 1.0.0 | Sie fährt ___ Post.（去邮局，用 zu 和冠词的缩合）        | —                                                                           | zur                           | zu der 合为 zur。                         |
+| course-preposition-place-c10 @ 1.0.0 | 去瑞士，哪种搭配符合通常用法？                           | in die Schweiz ／ nach Schweiz ／ bei die Schweiz                           | in die Schweiz                | Schweiz 带定冠词，方向说 in die Schweiz。 |
+| course-preposition-place-c11 @ 1.0.0 | 哪句明确强调「走进店里面」？                             | Ich bin beim Laden. ／ Ich stehe im Laden. ／ Ich gehe in den Laden hinein. | Ich gehe in den Laden hinein. | hinein 强调进入，使用 in den Laden。      |
+| course-preposition-place-o12 @ 1.0.0 | 排成「接下来我要去找安娜」，以 Danach 开头，地点放句末。 | gehe ／ ich ／ zu Anna. ／ danach                                           | Danach gehe ich zu Anna.      | zu Anna 是去找人，gehe 在第二位。         |
 
 ## 常用第四格介词
 
 版本 `1.0.0` · `preposition-acc` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/preposition-acc`
 
@@ -1193,13 +1223,13 @@ für 可表给谁、为了什么或适用对象，durch 常指出穿过何处，
 
 **小介词和第四格搭配**
 
-| 介词 | 典型问法 | 短语 |
-| --- | --- | --- |
-| für | 给谁或给什么 | für den Besuch |
-| durch | 穿过哪里 | durch den Tunnel |
-| ohne | 没有什么 | ohne einen Plan / ohne Zucker |
+| 介词  | 典型问法         | 短语                             |
+| ----- | ---------------- | -------------------------------- |
+| für   | 给谁或给什么     | für den Besuch                   |
+| durch | 穿过哪里         | durch den Tunnel                 |
+| ohne  | 没有什么         | ohne einen Plan / ohne Zucker    |
 | gegen | 反对什么、约几点 | gegen den Vorschlag / gegen acht |
-| um | 围绕什么、几点 | um den Block / um acht |
+| um    | 围绕什么、几点   | um den Block / um acht           |
 
 ### 一步一步判断
 
@@ -1233,24 +1263,26 @@ für 可表给谁、为了什么或适用对象，durch 常指出穿过何处，
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-preposition-acc-c01 @ 1.0.0 | 给这位老师（der Lehrer）：für ___ Lehrer。 | den ／ dem ／ der | den | für 要求第四格，阳性定冠词 den。 |
-| course-preposition-acc-c02 @ 1.0.0 | 「不带你」，直接与一位熟人说，用哪项？ | ohne dir ／ ohne du ／ ohne dich | ohne dich | ohne 后用第四格 dich。 |
-| course-preposition-acc-c03 @ 1.0.0 | 穿过隧道，用哪项？ | für den Tunnel ／ durch den Tunnel ／ durch dem Tunnel | durch den Tunnel | 路径关系用 durch，阳性用 den。 |
-| course-preposition-acc-f04 @ 1.0.0 | Das Geschenk ist ___ Tom.（送给汤姆） | — | für | 给谁用 für。 |
-| course-preposition-acc-f05 @ 1.0.0 | Wir gehen durch ___ Tür neben dem Aufzug.（定指，阴性） | — | die | durch 要第四格，阴性用 die。 |
-| course-preposition-acc-f06 @ 1.0.0 | Ich bestelle Tee ___ Milch.（不加奶） | — | ohne | ohne 表不含某物。 |
-| course-preposition-acc-f07 @ 1.0.0 | Wer ist gegen ___ Plan?（反对这个计划，阳性） | — | den | gegen 后用第四格 den。 |
-| course-preposition-acc-f08 @ 1.0.0 | Die Kinder laufen um ___ Baum.（绕着这棵树，阳性） | — | den | um 后第四格。 |
-| course-preposition-acc-f09 @ 1.0.0 | Das ist für ___.（给我，代词） | — | mich | ich 的第四格是 mich。 |
-| course-preposition-acc-f10 @ 1.0.0 | Nora kommt gegen ___ Uhr.（大约七点，拼一位数） | — | sieben | gegen 表约略时间，直接修饰钟点。 |
-| course-preposition-acc-c11 @ 1.0.0 | 约八点到，想明确「约」，用哪项？ | um genau acht ／ bis genau acht ／ gegen acht | gegen acht | gegen 可表示约略。 |
-| course-preposition-acc-o12 @ 1.0.0 | 以 Wir 开头排成「我们现在穿过公园」，路径放句末。 | gehen ／ jetzt ／ durch den Park. ／ wir | Wir gehen jetzt durch den Park. | durch 指路径，Park 是阳性第四格 den。 |
+| 题目及版本                         | 题设                                                    | 选项或词块                                             | 标准答案                        | 题解                                  |
+| ---------------------------------- | ------------------------------------------------------- | ------------------------------------------------------ | ------------------------------- | ------------------------------------- |
+| course-preposition-acc-c01 @ 1.0.0 | 给这位老师（der Lehrer）：für ___ Lehrer。              | den ／ dem ／ der                                      | den                             | für 要求第四格，阳性定冠词 den。      |
+| course-preposition-acc-c02 @ 1.0.0 | 「不带你」，直接与一位熟人说，用哪项？                  | ohne dir ／ ohne du ／ ohne dich                       | ohne dich                       | ohne 后用第四格 dich。                |
+| course-preposition-acc-c03 @ 1.0.0 | 穿过隧道，用哪项？                                      | für den Tunnel ／ durch den Tunnel ／ durch dem Tunnel | durch den Tunnel                | 路径关系用 durch，阳性用 den。        |
+| course-preposition-acc-f04 @ 1.0.0 | Das Geschenk ist ___ Tom.（送给汤姆）                   | —                                                      | für                             | 给谁用 für。                          |
+| course-preposition-acc-f05 @ 1.0.0 | Wir gehen durch ___ Tür neben dem Aufzug.（定指，阴性） | —                                                      | die                             | durch 要第四格，阴性用 die。          |
+| course-preposition-acc-f06 @ 1.0.0 | Ich bestelle Tee ___ Milch.（不加奶）                   | —                                                      | ohne                            | ohne 表不含某物。                     |
+| course-preposition-acc-f07 @ 1.0.0 | Wer ist gegen ___ Plan?（反对这个计划，阳性）           | —                                                      | den                             | gegen 后用第四格 den。                |
+| course-preposition-acc-f08 @ 1.0.0 | Die Kinder laufen um ___ Baum.（绕着这棵树，阳性）      | —                                                      | den                             | um 后第四格。                         |
+| course-preposition-acc-f09 @ 1.0.0 | Das ist für ___.（给我，代词）                          | —                                                      | mich                            | ich 的第四格是 mich。                 |
+| course-preposition-acc-f10 @ 1.0.0 | Nora kommt gegen ___ Uhr.（大约七点，拼一位数）         | —                                                      | sieben                          | gegen 表约略时间，直接修饰钟点。      |
+| course-preposition-acc-c11 @ 1.0.0 | 约八点到，想明确「约」，用哪项？                        | um genau acht ／ bis genau acht ／ gegen acht          | gegen acht                      | gegen 可表示约略。                    |
+| course-preposition-acc-o12 @ 1.0.0 | 以 Wir 开头排成「我们现在穿过公园」，路径放句末。       | gehen ／ jetzt ／ durch den Park. ／ wir               | Wir gehen jetzt durch den Park. | durch 指路径，Park 是阳性第四格 den。 |
 
 ## 现在时的时间参照
 
 版本 `1.0.0` · `present-time-reference` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/present-time-reference`
 
@@ -1266,11 +1298,11 @@ Präsens 指现在时词形，可描述此刻发生的事、当前状态、反�
 
 **四种常读到的情景**
 
-| 情景 | 线索 | 例子 |
-| --- | --- | --- |
-| 此刻 | gerade / jetzt | Ich koche gerade. |
-| 习惯 | jeden / oft / immer | Ich koche oft. |
-| 事实 | 通常不需日期 | Eis ist kalt. |
+| 情景 | 线索                   | 例子                        |
+| ---- | ---------------------- | --------------------------- |
+| 此刻 | gerade / jetzt         | Ich koche gerade.           |
+| 习惯 | jeden / oft / immer    | Ich koche oft.              |
+| 事实 | 通常不需日期           | Eis ist kalt.               |
 | 安排 | morgen / nächste Woche | Morgen kochen wir zusammen. |
 
 ### 一步一步判断
@@ -1305,24 +1337,26 @@ am Morgen 是「在早晨」，morgen 是「明天」，Morgen 还可能只是�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-present-time-reference-c01 @ 1.0.0 | Ich telefoniere gerade. 描述哪种时间？ | 正在打电话 ／ 明天的安排 ／ 每周习惯 | 正在打电话 | gerade 指此刻。 |
-| course-present-time-reference-c02 @ 1.0.0 | Wir treffen uns morgen. 描述哪种情景？ | 昨天发生过 ／ 物理常识 ／ 未来安排 | 未来安排 | morgen 指明天，现在时可描述安排。 |
-| course-present-time-reference-c03 @ 1.0.0 | Immer dienstags schwimmt er. 主要线索？ | 眼下正在游 ／ 每周重复 ／ 一个明确的将来日 | 每周重复 | immer dienstags 表示每周二都做。 |
-| course-present-time-reference-f04 @ 1.0.0 | 请用一个词明确「现在」。Ich komme ___.（jetzt 或 gerade 中选 jetzt） | — | jetzt | jetzt 标明眼下。 |
-| course-present-time-reference-f05 @ 1.0.0 | ___ fährt Lea nach Hamburg.（明天，置于句首） | — | Morgen | morgen 意为明天，放句首大写。 |
-| course-present-time-reference-f06 @ 1.0.0 | Wir ___ uns morgen vor der Schule.（现在时，treffen） | — | treffen | 将来时间明确，主语 wir 可用现在时 treffen。 |
-| course-present-time-reference-f07 @ 1.0.0 | Jeden Freitag ___ Mia um sechs.（aufstehen：只填变位部分，末尾另有 auf） | — | steht | jeden Freitag 是重复，Mia 用 steht … auf。 |
-| course-present-time-reference-f08 @ 1.0.0 | Nächste Woche ___ der Unterricht.（现在时，beginnen） | — | beginnt | 时间短语标明将来，课程单数用 beginnt。 |
-| course-present-time-reference-c09 @ 1.0.0 | 哪个短语说的是「每个星期日」？ | am kommenden Sonntag ／ jeden Sonntag ／ nächsten Sonntag | jeden Sonntag | jeden 表每一个，对应习惯。 |
-| course-present-time-reference-c10 @ 1.0.0 | 哪句通常可理解为一般事实？ | Wasser gefriert bei null Grad Celsius. ／ Ich stehe gerade am Fenster. ／ Morgen ziehe ich um. | Wasser gefriert bei null Grad Celsius. | 第一句描述通常条件下的物理现象。 |
-| course-present-time-reference-c11 @ 1.0.0 | 故事里单纯说「昨天买了牛奶」，哪个是常用口语时态？ | Ich kaufe morgen Milch. ／ Ich kaufe gerade Milch. ／ Ich habe gestern Milch gekauft. | Ich habe gestern Milch gekauft. | 已完成的昨天事件口语常用完成时。 |
-| course-present-time-reference-o12 @ 1.0.0 | 以 Nächste Woche 开头排「下周课程开始」，把主语放在动词后。 | beginnt ／ der Kurs. ／ nächste Woche | Nächste Woche beginnt der Kurs. | 时间短语是第一个成分，动词仍用现在时。 |
+| 题目及版本                                | 题设                                                                 | 选项或词块                                                                                     | 标准答案                               | 题解                                        |
+| ----------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------- |
+| course-present-time-reference-c01 @ 1.0.0 | Ich telefoniere gerade. 描述哪种时间？                               | 正在打电话 ／ 明天的安排 ／ 每周习惯                                                           | 正在打电话                             | gerade 指此刻。                             |
+| course-present-time-reference-c02 @ 1.0.0 | Wir treffen uns morgen. 描述哪种情景？                               | 昨天发生过 ／ 物理常识 ／ 未来安排                                                             | 未来安排                               | morgen 指明天，现在时可描述安排。           |
+| course-present-time-reference-c03 @ 1.0.0 | Immer dienstags schwimmt er. 主要线索？                              | 眼下正在游 ／ 每周重复 ／ 一个明确的将来日                                                     | 每周重复                               | immer dienstags 表示每周二都做。            |
+| course-present-time-reference-f04 @ 1.0.0 | 请用一个词明确「现在」。Ich komme ___.（jetzt 或 gerade 中选 jetzt） | —                                                                                              | jetzt                                  | jetzt 标明眼下。                            |
+| course-present-time-reference-f05 @ 1.0.0 | ___ fährt Lea nach Hamburg.（明天，置于句首）                        | —                                                                                              | Morgen                                 | morgen 意为明天，放句首大写。               |
+| course-present-time-reference-f06 @ 1.0.0 | Wir ___ uns morgen vor der Schule.（现在时，treffen）                | —                                                                                              | treffen                                | 将来时间明确，主语 wir 可用现在时 treffen。 |
+| course-present-time-reference-f07 @ 1.0.0 | Jeden Freitag ___ Mia um sechs auf.（aufstehen，只填变位部分）       | —                                                                                              | steht                                  | jeden Freitag 是重复，Mia 用 steht … auf。  |
+| course-present-time-reference-f08 @ 1.0.0 | Nächste Woche ___ der Unterricht.（现在时，beginnen）                | —                                                                                              | beginnt                                | 时间短语标明将来，课程单数用 beginnt。      |
+| course-present-time-reference-c09 @ 1.0.0 | 哪个短语说的是「每个星期日」？                                       | am kommenden Sonntag ／ jeden Sonntag ／ nächsten Sonntag                                      | jeden Sonntag                          | jeden 表每一个，对应习惯。                  |
+| course-present-time-reference-c10 @ 1.0.0 | 哪句通常可理解为一般事实？                                           | Wasser gefriert bei null Grad Celsius. ／ Ich stehe gerade am Fenster. ／ Morgen ziehe ich um. | Wasser gefriert bei null Grad Celsius. | 第一句描述通常条件下的物理现象。            |
+| course-present-time-reference-c11 @ 1.0.0 | 故事里单纯说「昨天买了牛奶」，哪个是常用口语时态？                   | Ich kaufe morgen Milch. ／ Ich kaufe gerade Milch. ／ Ich habe gestern Milch gekauft.          | Ich habe gestern Milch gekauft.        | 已完成的昨天事件口语常用完成时。            |
+| course-present-time-reference-o12 @ 1.0.0 | 以 Nächste Woche 开头排「下周课程开始」，把主语放在动词后。          | beginnt ／ der Kurs. ／ nächste Woche                                                          | Nächste Woche beginnt der Kurs.        | 时间短语是第一个成分，动词仍用现在时。      |
 
 ## 陈述句第二位与句首变化
 
 版本 `2.0.0` · `main-clause-v2` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/main-clause-v2`
 
@@ -1338,12 +1372,12 @@ am Morgen 是「在早晨」，morgen 是「明天」，Morgen 还可能只是�
 
 **换入口但守住第二位**
 
-| 首位 | 变位动词 | 后续 |
-| --- | --- | --- |
-| Ich | warte | heute im Foyer. |
-| Nach dem Kurs | warte | ich im Foyer. |
-| Im Foyer | wartet | Nora nach dem Kurs. |
-| Den Schlüssel | hat | Mara.（强调钥匙） |
+| 首位          | 变位动词 | 后续                |
+| ------------- | -------- | ------------------- |
+| Ich           | warte    | heute im Foyer.     |
+| Nach dem Kurs | warte    | ich im Foyer.       |
+| Im Foyer      | wartet   | Nora nach dem Kurs. |
+| Den Schlüssel | hat      | Mara.（强调钥匙）   |
 
 ### 一步一步判断
 
@@ -1377,26 +1411,28 @@ am Morgen 是「在早晨」，morgen 是「明天」，Morgen 还可能只是�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| v2-choice @ 1.0.0 | 哪一句以时间成分开头，并保持正确的陈述句语序？ | Am Dienstag fährt Jana nach Bonn. ／ Am Dienstag Jana fährt nach Bonn. ／ Am Dienstag nach Bonn Jana fährt. | Am Dienstag fährt Jana nach Bonn. | Am Dienstag 合在一起占第一位。fährt 在第二位，主语 Jana 排在后面。 |
-| v2-fill @ 1.0.0 | Am Nachmittag ___ Paul im Laden.（用 arbeiten 的现在时） | — | arbeitet | Paul 是第三人称单数，arbeiten 用 arbeitet。开头的 Am Nachmittag 只占一个成分。 |
-| v2-order @ 1.0.0 | 用词块表达「今晚我们做汤」。主语或时间成分均可放在句首。 | Suppe. ／ kochen ／ heute Abend ／ wir | Heute Abend kochen wir Suppe. ／ Wir kochen heute Abend Suppe. | Heute Abend 与 Wir 都可以作为第一成分，kochen 在两个答案中都居第二位。 |
-| course-main-clause-v2-c01 @ 1.0.0 | 把 Nach dem Essen 放句首后的标准形式？ | Nach dem Essen lernt Mia Deutsch. ／ Nach dem Essen Mia lernt Deutsch. ／ Nach dem lernt Essen Mia Deutsch. | Nach dem Essen lernt Mia Deutsch. | 时间短语不能拆，完整时间后紧接 lernt。 |
-| course-main-clause-v2-c02 @ 1.0.0 | Am frühen Abend liest Leo. 第一成分是什么？ | Am ／ Am frühen ／ Am frühen Abend | Am frühen Abend | 三个词合成一组回答什么时候。 |
-| course-main-clause-v2-c03 @ 1.0.0 | Das Paket holt Lea ab. 动词左端是什么？ | Paket ／ holt ／ ab | holt | holt 是按 Lea 变位的部分，ab 位于右端。 |
-| course-main-clause-v2-f04 @ 1.0.0 | Heute ___ ich im Büro.（arbeiten） | — | arbeite | Heute 占第一位，ich 的 arbeite 立即跟随。 |
-| course-main-clause-v2-f05 @ 1.0.0 | Nach dem Training ___ wir Wasser.（trinken） | — | trinken | 整个时间短语之后使用和 wir 对应的 trinken。 |
-| course-main-clause-v2-f06 @ 1.0.0 | Dieses Heft ___ Ada.（brauchen） | — | braucht | 提前的是对象，主语 Ada 决定单数 braucht。 |
-| course-main-clause-v2-f07 @ 1.0.0 | Im Park ___ die Kinder.（spielen） | — | spielen | 主语是复数 die Kinder，变位用 spielen。 |
-| course-main-clause-v2-c08 @ 1.0.0 | 哪句正确体现地点先行？ | Neben dem Bahnhof er wartet. ／ Neben wartet dem Bahnhof er. ／ Neben dem Bahnhof wartet er. | Neben dem Bahnhof wartet er. | 地点短语整体作首成分。 |
-| course-main-clause-v2-f09 @ 1.0.0 | Am Dienstag ___ Paul um sechs an.（ankommen，只填变位部分） | — | kommt | Paul 为单数，kommt 第二，an 后置。 |
-| course-main-clause-v2-o10 @ 1.0.0 | 排成「今天我在图书馆读书」，以 Heute 开头，把地点放句尾。 | lese ／ ich ／ in der Bibliothek. ／ heute | Heute lese ich in der Bibliothek. | 时间开头后必须 lese，再接 ich。 |
-| course-main-clause-v2-o11 @ 1.0.0 | 以 Nach dem Kurs 开头排「课后我们必须学习」，保留两个动词。 | müssen ／ wir ／ lernen. ／ nach dem Kurs | Nach dem Kurs müssen wir lernen. | 变位部分 müssen 在第二个成分，原形 lernen 末尾。 |
+| 题目及版本                        | 题设                                                        | 选项或词块                                                                                                  | 标准答案                                                       | 题解                                                                           |
+| --------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| v2-choice @ 1.0.0                 | 哪一句以时间成分开头，并保持正确的陈述句语序？              | Am Dienstag fährt Jana nach Bonn. ／ Am Dienstag Jana fährt nach Bonn. ／ Am Dienstag nach Bonn Jana fährt. | Am Dienstag fährt Jana nach Bonn.                              | Am Dienstag 合在一起占第一位。fährt 在第二位，主语 Jana 排在后面。             |
+| v2-fill @ 1.0.0                   | Am Nachmittag ___ Paul im Laden.（用 arbeiten 的现在时）    | —                                                                                                           | arbeitet                                                       | Paul 是第三人称单数，arbeiten 用 arbeitet。开头的 Am Nachmittag 只占一个成分。 |
+| v2-order @ 1.0.0                  | 用词块表达「今晚我们做汤」。主语或时间成分均可放在句首。    | Suppe. ／ kochen ／ heute Abend ／ wir                                                                      | Heute Abend kochen wir Suppe. ／ Wir kochen heute Abend Suppe. | Heute Abend 与 Wir 都可以作为第一成分，kochen 在两个答案中都居第二位。         |
+| course-main-clause-v2-c01 @ 1.0.0 | 把 Nach dem Essen 放句首后的标准形式？                      | Nach dem Essen lernt Mia Deutsch. ／ Nach dem Essen Mia lernt Deutsch. ／ Nach dem lernt Essen Mia Deutsch. | Nach dem Essen lernt Mia Deutsch.                              | 时间短语不能拆，完整时间后紧接 lernt。                                         |
+| course-main-clause-v2-c02 @ 1.0.0 | Am frühen Abend liest Leo. 第一成分是什么？                 | Am ／ Am frühen ／ Am frühen Abend                                                                          | Am frühen Abend                                                | 三个词合成一组回答什么时候。                                                   |
+| course-main-clause-v2-c03 @ 1.0.0 | Das Paket holt Lea ab. 动词左端是什么？                     | Paket ／ holt ／ ab                                                                                         | holt                                                           | holt 是按 Lea 变位的部分，ab 位于右端。                                        |
+| course-main-clause-v2-f04 @ 1.0.0 | Heute ___ ich im Büro.（arbeiten）                          | —                                                                                                           | arbeite                                                        | Heute 占第一位，ich 的 arbeite 立即跟随。                                      |
+| course-main-clause-v2-f05 @ 1.0.0 | Nach dem Training ___ wir Wasser.（trinken）                | —                                                                                                           | trinken                                                        | 整个时间短语之后使用和 wir 对应的 trinken。                                    |
+| course-main-clause-v2-f06 @ 1.0.0 | Dieses Heft ___ Ada.（brauchen）                            | —                                                                                                           | braucht                                                        | 提前的是对象，主语 Ada 决定单数 braucht。                                      |
+| course-main-clause-v2-f07 @ 1.0.0 | Im Park ___ die Kinder.（spielen）                          | —                                                                                                           | spielen                                                        | 主语是复数 die Kinder，变位用 spielen。                                        |
+| course-main-clause-v2-c08 @ 1.0.0 | 哪句正确体现地点先行？                                      | Neben dem Bahnhof er wartet. ／ Neben wartet dem Bahnhof er. ／ Neben dem Bahnhof wartet er.                | Neben dem Bahnhof wartet er.                                   | 地点短语整体作首成分。                                                         |
+| course-main-clause-v2-f09 @ 1.0.0 | Am Dienstag ___ Paul um sechs an.（ankommen，只填变位部分） | —                                                                                                           | kommt                                                          | Paul 为单数，kommt 第二，an 后置。                                             |
+| course-main-clause-v2-o10 @ 1.0.0 | 排成「今天我在图书馆读书」，以 Heute 开头，把地点放句尾。   | lese ／ ich ／ in der Bibliothek. ／ heute                                                                  | Heute lese ich in der Bibliothek.                              | 时间开头后必须 lese，再接 ich。                                                |
+| course-main-clause-v2-o11 @ 1.0.0 | 以 Nach dem Kurs 开头排「课后我们必须学习」，保留两个动词。 | müssen ／ wir ／ lernen. ／ nach dem Kurs                                                                   | Nach dem Kurs müssen wir lernen.                               | 变位部分 müssen 在第二个成分，原形 lernen 末尾。                               |
 
 ## 是非问句与疑问词问句
 
 版本 `1.0.0` · `direct-questions` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/direct-questions`
 
@@ -1412,13 +1448,13 @@ am Morgen 是「在早晨」，morgen 是「明天」，Morgen 还可能只是�
 
 **两种句型和常见疑问词**
 
-| 需要什么 | 句首 | 从句子观察 |
-| --- | --- | --- |
-| 是 / 否 | Kommst | Kommst du morgen? |
-| 时间 | Wann | Wann kommst du? |
+| 需要什么    | 句首       | 从句子观察                    |
+| ----------- | ---------- | ----------------------------- |
+| 是 / 否     | Kommst     | Kommst du morgen?             |
+| 时间        | Wann       | Wann kommst du?               |
 | 位置 / 方向 | Wo / Wohin | Wo bist du? / Wohin gehst du? |
-| 人作主语 | Wer | Wer wartet draußen? |
-| 方法或状态 | Wie | Wie kommst du zur Arbeit? |
+| 人作主语    | Wer        | Wer wartet draußen?           |
+| 方法或状态  | Wie        | Wie kommst du zur Arbeit?     |
 
 ### 一步一步判断
 
@@ -1452,25 +1488,27 @@ Wo 问已在何处，wohin 问要去何处。Wer 问的是谁做事，Wen 可以
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-direct-questions-c01 @ 1.0.0 | 「你今天工作吗？」选标准一般问句。 | Arbeitest du heute? ／ Heute du arbeitest? ／ Du arbeitest heute.（普通陈述） | Arbeitest du heute? | 一般问句动词在第一位。 |
-| course-direct-questions-c02 @ 1.0.0 | 想知道对方去哪里，选哪个疑问词？ | Wo ／ Woher ／ Wohin | Wohin | Wohin 指运动的方向终点。 |
-| course-direct-questions-c03 @ 1.0.0 | 问题要问「谁在等」。 | Wer er wartet? ／ Wer wartet? ／ Wen wartet? | Wer wartet? | wer 同时作主语，无需再加代词。 |
-| course-direct-questions-f04 @ 1.0.0 | ___ beginnt der Film?（问什么时候） | — | Wann | 时间用 Wann，句首大写。 |
-| course-direct-questions-f05 @ 1.0.0 | ___ bist du gerade?（问目前位置） | — | Wo | 当前位置用 Wo。 |
-| course-direct-questions-f06 @ 1.0.0 | ___ kommt dieser Käse?（问来源「从哪里」） | — | Woher | 来源用 Woher。 |
-| course-direct-questions-f07 @ 1.0.0 | ___ du heute frei?（sein，一般问句） | — | Bist | du 的 sein 形式 Bist 放首位。 |
-| course-direct-questions-f08 @ 1.0.0 | ___ rufst du an?（问你给谁打电话，第四格） | — | Wen | anrufen 的对象用第四格 Wen。 |
-| course-direct-questions-f09 @ 1.0.0 | Wann ___ der Zug an?（ankommen，只填变位部分） | — | kommt | Wann 占首位，kommt 第二位，an 在右侧。 |
-| course-direct-questions-c10 @ 1.0.0 | Kommst du nicht? 如果你确实会来，用哪项？ | Doch, ich komme. ／ Nein, ich komme nicht. ／ Nein, ich komme.（标准简短回应） | Doch, ich komme. | doch 反驳问句里的否定。 |
-| course-direct-questions-c11 @ 1.0.0 | ___ kommst du zur Uni? – Mit dem Bus. | Wer ／ Wann ／ Wie | Wie | 答案是交通方式，问题用 Wie。 |
-| course-direct-questions-o12 @ 1.0.0 | 排成「明天您必须工作吗？」用 Sie，时间放在主语后。 | Sie ／ morgen ／ arbeiten? ／ müssen | Müssen Sie morgen arbeiten? | 一般问句先放变位的 Müssen，再主语，原形在后。 |
-| course-direct-questions-o13 @ 1.0.0 | 排成「你们星期几出发？」以 Wann 开头，最后放分离前缀。 | fahrt ／ ihr ／ ab? ／ wann | Wann fahrt ihr ab? | 疑问成分 Wann 第一，fahrt 第二，ab 最后。 |
+| 题目及版本                          | 题设                                                   | 选项或词块                                                                     | 标准答案                    | 题解                                          |
+| ----------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------ | --------------------------- | --------------------------------------------- |
+| course-direct-questions-c01 @ 1.0.0 | 「你今天工作吗？」选标准一般问句。                     | Arbeitest du heute? ／ Heute du arbeitest? ／ Du arbeitest heute.（普通陈述）  | Arbeitest du heute?         | 一般问句动词在第一位。                        |
+| course-direct-questions-c02 @ 1.0.0 | 想知道对方去哪里，选哪个疑问词？                       | Wo ／ Woher ／ Wohin                                                           | Wohin                       | Wohin 指运动的方向终点。                      |
+| course-direct-questions-c03 @ 1.0.0 | 问题要问「谁在等」。                                   | Wer er wartet? ／ Wer wartet? ／ Wen wartet?                                   | Wer wartet?                 | wer 同时作主语，无需再加代词。                |
+| course-direct-questions-f04 @ 1.0.0 | ___ beginnt der Film?（问什么时候）                    | —                                                                              | Wann                        | 时间用 Wann，句首大写。                       |
+| course-direct-questions-f05 @ 1.0.0 | ___ bist du gerade?（问目前位置）                      | —                                                                              | Wo                          | 当前位置用 Wo。                               |
+| course-direct-questions-f06 @ 1.0.0 | ___ kommt dieser Käse?（问来源「从哪里」）             | —                                                                              | Woher                       | 来源用 Woher。                                |
+| course-direct-questions-f07 @ 1.0.0 | ___ du heute frei?（sein，一般问句）                   | —                                                                              | Bist                        | du 的 sein 形式 Bist 放首位。                 |
+| course-direct-questions-f08 @ 1.0.0 | ___ rufst du an?（问你给谁打电话，第四格）             | —                                                                              | Wen                         | anrufen 的对象用第四格 Wen。                  |
+| course-direct-questions-f09 @ 1.0.0 | Wann ___ der Zug an?（ankommen，只填变位部分）         | —                                                                              | kommt                       | Wann 占首位，kommt 第二位，an 在右侧。        |
+| course-direct-questions-c10 @ 1.0.0 | Kommst du nicht? 如果你确实会来，用哪项？              | Doch, ich komme. ／ Nein, ich komme nicht. ／ Nein, ich komme.（标准简短回应） | Doch, ich komme.            | doch 反驳问句里的否定。                       |
+| course-direct-questions-c11 @ 1.0.0 | ___ kommst du zur Uni? – Mit dem Bus.                  | Wer ／ Wann ／ Wie                                                             | Wie                         | 答案是交通方式，问题用 Wie。                  |
+| course-direct-questions-o12 @ 1.0.0 | 排成「明天您必须工作吗？」用 Sie，时间放在主语后。     | Sie ／ morgen ／ arbeiten? ／ müssen                                           | Müssen Sie morgen arbeiten? | 一般问句先放变位的 Müssen，再主语，原形在后。 |
+| course-direct-questions-o13 @ 1.0.0 | 排成「你们星期几出发？」以 Wann 开头，最后放分离前缀。 | fahrt ／ ihr ／ ab? ／ wann                                                    | Wann fahrt ihr ab?          | 疑问成分 Wann 第一，fahrt 第二，ab 最后。     |
 
 ## nicht 的常见位置
 
 版本 `1.0.0` · `sentence-negation` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/sentence-negation`
 
@@ -1486,12 +1524,12 @@ Wo 问已在何处，wohin 问要去何处。Wer 问的是谁做事，Wen 可以
 
 **常见的 nicht 位置**
 
-| 任务 | 例句 | 对应部分 |
-| --- | --- | --- |
-| 普通动作否定 | Ich kaufe das Brot nicht. | 整件买面包的事不发生 |
-| 有句末原形 | Ich kann heute nicht kommen. | nicht 在原形 kommen 前 |
-| 描述状态 | Das Licht ist nicht hell. | 描述用的 hell 在 nicht 后 |
-| 纠正时间 | Nicht heute, sondern morgen. | 只纠正所说时间 |
+| 任务         | 例句                         | 对应部分                  |
+| ------------ | ---------------------------- | ------------------------- |
+| 普通动作否定 | Ich kaufe das Brot nicht.    | 整件买面包的事不发生      |
+| 有句末原形   | Ich kann heute nicht kommen. | nicht 在原形 kommen 前    |
+| 描述状态     | Das Licht ist nicht hell.    | 描述用的 hell 在 nicht 后 |
+| 纠正时间     | Nicht heute, sondern morgen. | 只纠正所说时间            |
 
 ### 一步一步判断
 
@@ -1525,24 +1563,26 @@ nicht 不是放在动词前的一般规则。*Ich nicht kaufe das Brot 不符合
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-sentence-negation-c01 @ 1.0.0 | 「灯不亮」对应哪项？ | Das Licht ist nicht hell. ／ Das Licht nicht ist hell. ／ Das Licht ist hell kein. | Das Licht ist nicht hell. | 表语 hell 放在 nicht 后。 |
-| course-sentence-negation-c02 @ 1.0.0 | 要纠正日期而不是取消，哪句合适？ | Ich komme am Freitag nicht und auch nicht am Samstag. ／ Ich komme am Freitag nicht. ／ Ich komme nicht am Freitag, sondern am Samstag. | Ich komme nicht am Freitag, sondern am Samstag. | 前一种明确否定周五并替换为周六。 |
-| course-sentence-negation-c03 @ 1.0.0 | 指定的外套不买，哪项合适？ | Ich nicht kaufe diese Jacke. ／ Ich kaufe diese Jacke nicht. ／ Ich kaufe keine Jacke. | Ich kaufe diese Jacke nicht. | 保留确定对象，把动作否定。 |
-| course-sentence-negation-f04 @ 1.0.0 | Nora kann heute ___ kommen.（不能来） | — | nicht | nicht 放句末原形 kommen 前。 |
-| course-sentence-negation-f05 @ 1.0.0 | Diese Suppe ist ___ heiß.（不热） | — | nicht | 用 nicht 否定表语 heiß。 |
-| course-sentence-negation-f06 @ 1.0.0 | Er ruft heute ___ an.（不打电话） | — | nicht | 可分前缀 an 放在 nicht 后。 |
-| course-sentence-negation-f07 @ 1.0.0 | Nicht im Bus, ___ im Zug.（而是在火车上） | — | sondern | sondern 接被否定部分的替换。 |
-| course-sentence-negation-f08 @ 1.0.0 | Wir haben ___ Zucker.（没有糖，der Zucker） | — | keinen | 第四格阳性，用 keinen 否定糖的有无。 |
-| course-sentence-negation-f09 @ 1.0.0 | Ich kenne den Mann ___.（不认识这位男士） | — | nicht | 保留已知对象后，用 nicht 否定认识。 |
-| course-sentence-negation-c10 @ 1.0.0 | 哪句否定的是地点？ | Sie arbeitet nicht im Büro, sondern zu Hause. ／ Sie arbeitet heute nicht. ／ Sie hat keine Arbeit. | Sie arbeitet nicht im Büro, sondern zu Hause. | nicht 紧贴 im Büro，后面给另一个地点。 |
-| course-sentence-negation-o11 @ 1.0.0 | 排成「我今天不去购物」，以 Heute 开头、nicht 否定整个 einkaufen。 | kaufe ／ ich ／ nicht ／ ein. ／ heute | Heute kaufe ich nicht ein. | einkaufen 拆为 kaufe … ein，nicht 在前缀前。 |
-| course-sentence-negation-o12 @ 1.0.0 | 排成「孩子还不累」，以 Das Kind 作首位，noch 紧接动词。 | ist ／ noch ／ nicht ／ müde. ／ das Kind | Das Kind ist noch nicht müde. | noch nicht 表「还不」，后接表语 müde。 |
+| 题目及版本                           | 题设                                                              | 选项或词块                                                                                                                              | 标准答案                                        | 题解                                         |
+| ------------------------------------ | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | -------------------------------------------- |
+| course-sentence-negation-c01 @ 1.0.0 | 「灯不亮」对应哪项？                                              | Das Licht ist nicht hell. ／ Das Licht nicht ist hell. ／ Das Licht ist hell kein.                                                      | Das Licht ist nicht hell.                       | 表语 hell 放在 nicht 后。                    |
+| course-sentence-negation-c02 @ 1.0.0 | 要纠正日期而不是取消，哪句合适？                                  | Ich komme am Freitag nicht und auch nicht am Samstag. ／ Ich komme am Freitag nicht. ／ Ich komme nicht am Freitag, sondern am Samstag. | Ich komme nicht am Freitag, sondern am Samstag. | 前一种明确否定周五并替换为周六。             |
+| course-sentence-negation-c03 @ 1.0.0 | 指定的外套不买，哪项合适？                                        | Ich nicht kaufe diese Jacke. ／ Ich kaufe diese Jacke nicht. ／ Ich kaufe keine Jacke.                                                  | Ich kaufe diese Jacke nicht.                    | 保留确定对象，把动作否定。                   |
+| course-sentence-negation-f04 @ 1.0.0 | Nora kann heute ___ kommen.（不能来）                             | —                                                                                                                                       | nicht                                           | nicht 放句末原形 kommen 前。                 |
+| course-sentence-negation-f05 @ 1.0.0 | Diese Suppe ist ___ heiß.（不热）                                 | —                                                                                                                                       | nicht                                           | 用 nicht 否定表语 heiß。                     |
+| course-sentence-negation-f06 @ 1.0.0 | Er ruft heute ___ an.（不打电话）                                 | —                                                                                                                                       | nicht                                           | 可分前缀 an 放在 nicht 后。                  |
+| course-sentence-negation-f07 @ 1.0.0 | Nicht im Bus, ___ im Zug.（而是在火车上）                         | —                                                                                                                                       | sondern                                         | sondern 接被否定部分的替换。                 |
+| course-sentence-negation-f08 @ 1.0.0 | Wir haben ___ Zucker.（没有糖，der Zucker）                       | —                                                                                                                                       | keinen                                          | 第四格阳性，用 keinen 否定糖的有无。         |
+| course-sentence-negation-f09 @ 1.0.0 | Ich kenne den Mann ___.（不认识这位男士）                         | —                                                                                                                                       | nicht                                           | 保留已知对象后，用 nicht 否定认识。          |
+| course-sentence-negation-c10 @ 1.0.0 | 哪句否定的是地点？                                                | Sie arbeitet nicht im Büro, sondern zu Hause. ／ Sie arbeitet heute nicht. ／ Sie hat keine Arbeit.                                     | Sie arbeitet nicht im Büro, sondern zu Hause.   | nicht 紧贴 im Büro，后面给另一个地点。       |
+| course-sentence-negation-o11 @ 1.0.0 | 排成「我今天不去购物」，以 Heute 开头、nicht 否定整个 einkaufen。 | kaufe ／ ich ／ nicht ／ ein. ／ heute                                                                                                  | Heute kaufe ich nicht ein.                      | einkaufen 拆为 kaufe … ein，nicht 在前缀前。 |
+| course-sentence-negation-o12 @ 1.0.0 | 排成「孩子还不累」，以 Das Kind 作首位，noch 紧接动词。           | ist ／ noch ／ nicht ／ müde. ／ das Kind                                                                                               | Das Kind ist noch nicht müde.                   | noch nicht 表「还不」，后接表语 müde。       |
 
 ## 主句的动词框架
 
 版本 `1.0.0` · `sentence-bracket` · v3-09b-pending-language-review
+
+本轮语言自校与程序验证已完成，等待负责人审核。
 
 试读路径 `/#/grammar/demo/sentence-bracket`
 
@@ -1558,11 +1598,11 @@ Ich muss morgen früh … 听到 muss，还不知道必须做什么。德语常�
 
 **左端和右端来自什么**
 
-| 组法 | 左端 | 中间 | 右端 |
-| --- | --- | --- | --- |
-| 可分动词 | ruft | sie morgen | an |
-| 情态动词加动作 | muss | er heute | arbeiten |
-| 完成时预览 | hat | sie gestern | angerufen |
+| 组法           | 左端 | 中间        | 右端      |
+| -------------- | ---- | ----------- | --------- |
+| 可分动词       | ruft | sie morgen  | an        |
+| 情态动词加动作 | muss | er heute    | arbeiten  |
+| 完成时预览     | hat  | sie gestern | angerufen |
 
 ### 一步一步判断
 
@@ -1596,17 +1636,17 @@ Ich muss morgen früh … 听到 muss，还不知道必须做什么。德语常�
 
 ### 练习与题解
 
-| 题目及版本 | 题设 | 选项或词块 | 标准答案 | 题解 |
-| --- | --- | --- | --- | --- |
-| course-sentence-bracket-c01 @ 1.0.0 | Ich muss morgen arbeiten. 左端是哪项？ | muss ／ morgen ／ arbeiten | muss | muss 负责变位。 |
-| course-sentence-bracket-c02 @ 1.0.0 | Wo ruft sie dich an? 右端是哪项？ | ruft ／ dich ／ an | an | anrufen 自身变位时前缀留在右端。 |
-| course-sentence-bracket-c03 @ 1.0.0 | 哪句使用整词原形？ | Wir können räumen heute auf. ／ Wir können heute aufräumen. ／ Wir können heute räumen auf. | Wir können heute aufräumen. | 情态词已变位，动作不拆。 |
-| course-sentence-bracket-f04 @ 1.0.0 | Mia ___ heute früh auf.（aufstehen，填左端） | — | steht | 主语 Mia 单数，steht 负责变位。 |
-| course-sentence-bracket-f05 @ 1.0.0 | Ich kaufe am Samstag ___.（einkaufen，填右端） | — | ein | 可分前缀 ein 后置。 |
-| course-sentence-bracket-f06 @ 1.0.0 | Morgen wollen wir früh ___.（aufstehen，填右端） | — | aufstehen | wollen 变位时，动作在后保留整词。 |
-| course-sentence-bracket-f07 @ 1.0.0 | Wann ___ du mich ab?（abholen，填左端） | — | holst | du 的 holen 形式 holst 为左端。 |
-| course-sentence-bracket-f08 @ 1.0.0 | Er muss die Nachricht heute ___.（abschicken，填右端） | — | abschicken | muss 已经变位，右端用完整原形。 |
-| course-sentence-bracket-c09 @ 1.0.0 | 变位动词为 mag 的是哪项？ | Mia macht zu. ／ Mia mag den Kuchen. ／ Mia kann kommen. | Mia mag den Kuchen. | 第一句的 mag 自己变位，句子不要求额外的右端。 |
-| course-sentence-bracket-c10 @ 1.0.0 | 在框架 „Er hat den Brief geschrieben.“ 中，右端是什么？ | geschrieben ／ hat ／ den Brief | geschrieben | 完成时由变位助动词和末端分词组成。 |
-| course-sentence-bracket-o11 @ 1.0.0 | 排成「每天我们六点起床」，以 Jeden Tag 开头，把钟点放在 wir 后。 | stehen ／ wir ／ um sechs ／ auf. ／ jeden Tag | Jeden Tag stehen wir um sechs auf. | aufstehen 变位后形成 stehen … auf。 |
-| course-sentence-bracket-o12 @ 1.0.0 | 排成「马拉今晚要准备晚饭」，以 Mara 开头用 muss，时间紧随变位动词。 | muss ／ heute Abend ／ das Essen ／ vorbereiten. ／ Mara | Mara muss heute Abend das Essen vorbereiten. | muss 左端，vorbereiten 以整词原形在右端。 |
+| 题目及版本                          | 题设                                                                | 选项或词块                                                                                  | 标准答案                                     | 题解                                          |
+| ----------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------- | --------------------------------------------- |
+| course-sentence-bracket-c01 @ 1.0.0 | Ich muss morgen arbeiten. 左端是哪项？                              | muss ／ morgen ／ arbeiten                                                                  | muss                                         | muss 负责变位。                               |
+| course-sentence-bracket-c02 @ 1.0.0 | Wo ruft sie dich an? 右端是哪项？                                   | ruft ／ dich ／ an                                                                          | an                                           | anrufen 自身变位时前缀留在右端。              |
+| course-sentence-bracket-c03 @ 1.0.0 | 哪句使用整词原形？                                                  | Wir können räumen heute auf. ／ Wir können heute aufräumen. ／ Wir können heute räumen auf. | Wir können heute aufräumen.                  | 情态词已变位，动作不拆。                      |
+| course-sentence-bracket-f04 @ 1.0.0 | Mia ___ heute früh auf.（aufstehen，填左端）                        | —                                                                                           | steht                                        | 主语 Mia 单数，steht 负责变位。               |
+| course-sentence-bracket-f05 @ 1.0.0 | Ich kaufe am Samstag ___.（einkaufen，填右端）                      | —                                                                                           | ein                                          | 可分前缀 ein 后置。                           |
+| course-sentence-bracket-f06 @ 1.0.0 | Morgen wollen wir früh ___.（aufstehen，填右端）                    | —                                                                                           | aufstehen                                    | wollen 变位时，动作在后保留整词。             |
+| course-sentence-bracket-f07 @ 1.0.0 | Wann ___ du mich ab?（abholen，填左端）                             | —                                                                                           | holst                                        | du 的 holen 形式 holst 为左端。               |
+| course-sentence-bracket-f08 @ 1.0.0 | Er muss die Nachricht heute ___.（abschicken，填右端）              | —                                                                                           | abschicken                                   | muss 已经变位，右端用完整原形。               |
+| course-sentence-bracket-c09 @ 1.0.0 | 变位动词为 mag 的是哪项？                                           | Mia macht zu. ／ Mia mag den Kuchen. ／ Mia kann kommen.                                    | Mia mag den Kuchen.                          | 第一句的 mag 自己变位，句子不要求额外的右端。 |
+| course-sentence-bracket-c10 @ 1.0.0 | 在框架 „Er hat den Brief geschrieben.“ 中，右端是什么？             | geschrieben ／ hat ／ den Brief                                                             | geschrieben                                  | 完成时由变位助动词和末端分词组成。            |
+| course-sentence-bracket-o11 @ 1.0.0 | 排成「每天我们六点起床」，以 Jeden Tag 开头，把钟点放在 wir 后。    | stehen ／ wir ／ um sechs ／ auf. ／ jeden Tag                                              | Jeden Tag stehen wir um sechs auf.           | aufstehen 变位后形成 stehen … auf。           |
+| course-sentence-bracket-o12 @ 1.0.0 | 排成「马拉今晚要准备晚饭」，以 Mara 开头用 muss，时间紧随变位动词。 | muss ／ heute Abend ／ das Essen ／ vorbereiten. ／ Mara                                    | Mara muss heute Abend das Essen vorbereiten. | muss 左端，vorbereiten 以整词原形在右端。     |
