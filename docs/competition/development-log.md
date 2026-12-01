@@ -416,7 +416,7 @@
 - [实际工作摘要](prompt-history/v3-09b-handoff/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09b-handoff/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：603cdbf。
 
 ## 本地归档事件
 
@@ -970,3 +970,4 @@
 - 2026-12-01T11:25:24.706Z · git_commit · v3-09b · 62d705a7e10d0c6740b3cd20bfe86c7efcbdcfca
 - 2026-12-01T14:32:37.138Z · stage_started · v3-09b-handoff
 - 2026-12-01T14:34:34.375Z · visible_messages_captured · v3-09b-handoff
+- 2026-12-01T14:36:20.593Z · git_commit · v3-09b-handoff · 603cdbfb41ec8e2bdd4d169cc798d2c744f124d4
