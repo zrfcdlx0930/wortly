@@ -4,7 +4,7 @@
 
 ## 当前状态
 
-- V3-09B 已按负责人确认的三节样本开工。集成工作树从 `bd61a53` 建立 `codex/v3-grammar-content`，A1 已完成 20 点 252 题并通过定向验证。新课程在隔离演示中试读。各等级的进度、出处和审阅稿见[课程交接](docs/v3-09b/README.md)。
+- V3-09B 已按负责人确认的三节样本开工。集成工作树从 `bd61a53` 建立 `codex/v3-grammar-content`，A1、A2 已完成 38 点 499 题并通过定向验证。新课程在隔离演示中试读。各等级的进度、出处和审阅稿见[课程交接](docs/v3-09b/README.md)。
 
 - V3-04B 人工验收修订从 `e5a90f5` 开始，分支 `codex/v3-grammar-teaching-review`。统一语法子页返回入口，新增「名词词性与定冠词」完整样本及 10 题，补足动词与形容词两节的术语、判断步骤和错因。三节修订样本等待复验，通过后进入 V3-09B。[来源与页码](docs/v3-04-grammar/sources-teaching-review.md) · [本轮验证](docs/competition/prompt-history/v3-04b-teaching-review/work-summary.md)。
   Windows 定向验证通过 15 条单测、8 条 Chrome 用例、类型检查和生产构建。

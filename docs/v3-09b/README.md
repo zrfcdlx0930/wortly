@@ -5,7 +5,7 @@
 | 等级 | 已完成知识点 | 可练题量 | 审阅材料                         |
 | ---- | -----------: | -------: | -------------------------------- |
 | A1   |        20/20 |      252 | [讲解、题目与题解](a1-review.md) |
-| A2   |         0/18 |        — | 下一批                           |
+| A2   |        18/18 |      247 | [讲解、题目与题解](a2-review.md) |
 | B1   |         0/21 |        — | 待生产                           |
 | B2   |         0/11 |        — | 待生产                           |
 
@@ -18,6 +18,9 @@
 - **A1 名词和代词。** §1 第 9–11 页、§3 第 18–19、21–22 页、§4 第 27 页、§5 第 30 页、§14 第 70 页。核对冠词替换、直接对象、人称和物主形态。[歌德学院语法](https://www.goethe.de/ins/de/de/prf/grm.html) · [Duden 变格](https://www.duden.de/deklination) · [IDS grammis 物主限定词](https://grammis.ids-mannheim.de/systematische-grammatik/373)
 - **A1 动词、表语和句子。** §6 第 34、35、37、41–42 页、§7 第 43 页、§17 第 93–96 页、§18 第 100–101 页、§22 第 126–127 页、§39 第 213 页、§63 第 324 页。核对变位和句框、问句、否定位置及现在时参照。[IDS grammis 形容词形态](https://grammis.ids-mannheim.de/kontrastive-grammatik/3627) · [DW Nicos Weg A1 语法索引，第 1–4 页](https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf)
 - **A1 介词。** §58 第 283–286 页、§59 第 287、289–292 页、§60 第 294、296 页。核对常用四格介词、约时和地点缩合。[DW Nicos Weg A1 语法索引，第 3–4 页](https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf#page=3)
+
+- **A2 冠词、代词和名词。** §1 第 9–10 页、§4 第 27 页、§14 第 70–73 页、§36 第 194–195 页、§37 第 199–200 页。核对人称第三格、名词第三格及复数尾、指示词和不定人称表达。[歌德学院语法](https://www.goethe.de/ins/de/de/prf/grm.html) · [IDS grammis 不定代词](https://grammis.ids-mannheim.de/kontrastive-grammatik/3810)
+- **A2 谓语、介词、句子。** §7 第 43 页、§8 第 47–49 页、§9 第 50 页、§10 第 55–56 页、§12 第 63–64 页、§16 第 83 页、§18 第 100–101 页、§22 第 126–127 页、§23 第 135–136 页、§25 第 149 页、§27 第 158–159 页、§31 第 170 页、§40 第 224–226 页、§53 第 258–259 页、§54 第 263–264 页、§59 第 287–292 页、§60 第 294–297 页、§63 第 325 页。核对前缀、完成时、从句和比较、礼貌问句、空间格。[DW Nicos Weg A2](https://static.dw.com/downloads/59838099/grammatikuebersicht-nicos-weg-a2.pdf) · [IDS grammis 完成时助动词](https://grammis.ids-mannheim.de/kontrastive-grammatik/4186) · [IDS grammis 比较级 als 与 wie](https://grammis.ids-mannheim.de/fragen/134)
 
 ## 怎样接续
 

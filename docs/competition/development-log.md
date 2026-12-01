@@ -408,7 +408,7 @@
 - [实际工作摘要](prompt-history/v3-09b/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09b/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：6a3d662。
 
 ## 本地归档事件
 
@@ -954,3 +954,4 @@
 - 2026-11-30T15:20:13.531Z · stage_started · v3-09b
 - 2026-12-01T01:55:23.339Z · followup_captured · v3-09b
 - 2026-12-01T01:57:10.198Z · visible_messages_captured · v3-09b
+- 2026-12-01T01:59:29.004Z · git_commit · v3-09b · 6a3d6625d6ba2046f5c5aa13395cc671d4ab7aff
