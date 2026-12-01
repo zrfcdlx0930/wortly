@@ -1,3 +1,11 @@
+import b1Nouns from './b1-nouns'
+import b1Verbs from './b1-verbs'
+import b1Adjectives from './b1-adjectives'
+import b1Pronouns from './b1-pronouns'
+import b1Prepositions from './b1-prepositions'
+import b1Tenses from './b1-tenses'
+import b1Sentences from './b1-sentences'
+import b1Advanced from './b1-advanced'
 import a2Nouns from './a2-nouns'
 import a2Verbs from './a2-verbs'
 import a2Description from './a2-description'
@@ -24,6 +32,14 @@ export const productionUnits = [
   ...a2Prepositions,
   ...a2Tenses,
   ...a2Sentences,
+  ...b1Nouns,
+  ...b1Verbs,
+  ...b1Adjectives,
+  ...b1Pronouns,
+  ...b1Prepositions,
+  ...b1Tenses,
+  ...b1Sentences,
+  ...b1Advanced,
 ]
 
-export const completedGrammarLevels = ['A1', 'A2'] as const
+export const completedGrammarLevels = ['A1', 'A2', 'B1'] as const

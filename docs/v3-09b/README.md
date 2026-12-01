@@ -6,7 +6,7 @@
 | ---- | -----------: | -------: | -------------------------------- |
 | A1   |        20/20 |      252 | [讲解、题目与题解](a1-review.md) |
 | A2   |        18/18 |      247 | [讲解、题目与题解](a2-review.md) |
-| B1   |         0/21 |        — | 待生产                           |
+| B1   |        21/21 |      312 | [讲解、题目与题解](b1-review.md) |
 | B2   |         0/11 |        — | 待生产                           |
 
 上表只统计完成并校验的等级。其余等级已有的历史试点仍可在演示里查看。新题为原创，结构、重复和判分已定向校验，人工语言审核待进行。
@@ -21,6 +21,9 @@
 
 - **A2 冠词、代词和名词。** §1 第 9–10 页、§4 第 27 页、§14 第 70–73 页、§36 第 194–195 页、§37 第 199–200 页。核对人称第三格、名词第三格及复数尾、指示词和不定人称表达。[歌德学院语法](https://www.goethe.de/ins/de/de/prf/grm.html) · [IDS grammis 不定代词](https://grammis.ids-mannheim.de/kontrastive-grammatik/3810)
 - **A2 谓语、介词、句子。** §7 第 43 页、§8 第 47–49 页、§9 第 50 页、§10 第 55–56 页、§12 第 63–64 页、§16 第 83 页、§18 第 100–101 页、§22 第 126–127 页、§23 第 135–136 页、§25 第 149 页、§27 第 158–159 页、§31 第 170 页、§40 第 224–226 页、§53 第 258–259 页、§54 第 263–264 页、§59 第 287–292 页、§60 第 294–297 页、§63 第 325 页。核对前缀、完成时、从句和比较、礼貌问句、空间格。[DW Nicos Weg A2](https://static.dw.com/downloads/59838099/grammatikuebersicht-nicos-weg-a2.pdf) · [IDS grammis 完成时助动词](https://grammis.ids-mannheim.de/kontrastive-grammatik/4186) · [IDS grammis 比较级 als 与 wie](https://grammis.ids-mannheim.de/fragen/134)
+
+- **B1 变格、补足与代词。** §2 第 13 页、§15 第 76–77 页、§16 第 83 页、§35 第 181–185 页、§39 第 213、216–220 页中的规则页、§43 第 235 页、§44 第 237 页。核对弱变、固定搭配、形容词补足和关系代词的内外判断。[IDS grammis 关系从句](https://grammis.ids-mannheim.de/terminologie/611) · [Duden 不定式逗号](https://www.duden.de/sprachwissen/rechtschreibregeln/komma)
+- **B1 从句、语序和时态。** §19 第 108–109 页、§21 第 122 页、§22 第 127–128 页、§26 第 150、152–154 页、§28 第 161–162 页、§30 第 166–167 页、§32 第 174 页、§33 第 176 页、§34 第 179 页、§53 第 258–259 页、§54 第 263–264 页、§61 第 304–305 页、§63 第 324–325 页。核对完成时参照、假设、条件、让步、目的和主句对象顺序。[DW Nicos Weg B1](https://static.dw.com/downloads/59838242/grammatikuebersicht-nicos-weg-b1.pdf) · [IDS grammis 时态术语](https://grammis.ids-mannheim.de/pdf/sgt/verzeichnis%20grammatischer%20fachausdruecke%2017-06-2019.pdf#page=22)
 
 ## 怎样接续
 

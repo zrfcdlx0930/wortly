@@ -36,3 +36,12 @@ test('A2 第二分词讲解与短轮练习使用新题', async ({ page }) => {
     page.locator('.grammar-question').getByRole('status'),
   ).toContainText('回答正确')
 })
+
+test('B1 关系代词扩课保留旧题并公开完整讲解', async ({ page }) => {
+  await page.goto('/#/grammar/demo/relative-nom-acc?level=B1')
+  await expect(
+    page.getByRole('table', { name: '性数来自先行词，格来自从句' }),
+  ).toBeVisible()
+  await page.getByRole('link', { name: '直接练习' }).click()
+  await expect(page.getByRole('radio', { name: /全部（18 题）/ })).toBeVisible()
+})
