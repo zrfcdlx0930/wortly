@@ -2,6 +2,8 @@ import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { describe, expect, it } from 'vitest'
 import { findEntry } from '../../domain/lexicon/catalog'
+import { exampleSetSchema } from '../../domain/lexicon/example-sets'
+import pilot from '../../content/lexicon/v3-pilot.json'
 import { WordCard } from './WordCard'
 
 describe('均衡候选词库新增动词', () => {
@@ -50,6 +52,36 @@ describe('均衡候选词库新增动词', () => {
 })
 
 describe('不同词性的分层词卡', () => {
+  it('双例句由浅到深，各自紧跟译文和朗读入口，独立于原词条', async () => {
+    const exampleSet = exampleSetSchema.parse(pilot.samples[0]?.exampleSet)
+    const entry = findEntry(exampleSet.wordId)!
+    const user = userEvent.setup()
+    const { rerender } = render(
+      <WordCard entry={entry} exampleSet={exampleSet} />,
+    )
+    await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
+    const section = screen.getByRole('region', { name: '例句 · Beispiele' })
+    expect(
+      within(section)
+        .getAllByRole('button')
+        .map((button) => button.getAttribute('aria-label')),
+    ).toEqual(
+      [exampleSet.basic, exampleSet.advanced].map(
+        ({ de }) => `朗读德语：${de}`,
+      ),
+    )
+    for (const { de, zh } of [exampleSet.basic, exampleSet.advanced])
+      expect(
+        within(section).getByText(de).nextElementSibling,
+      ).toHaveTextContent(zh)
+    expect(section).not.toHaveTextContent(/基础例句|进阶例句/)
+    rerender(<WordCard entry={entry} />)
+    expect(within(section).getAllByRole('button')).toHaveLength(1)
+    expect(
+      within(section).queryByText(exampleSet.advanced.de),
+    ).not.toBeInTheDocument()
+  })
+
   it.each(['preview', 'learning', 'learning-demo'] as const)(
     '%s词卡正反面均在德语词旁提供独立朗读入口',
     async (usage) => {

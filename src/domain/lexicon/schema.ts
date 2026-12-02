@@ -6,7 +6,9 @@ const text = z.string().trim().min(1, '不能为空')
 const version = z
   .string()
   .regex(/^\d+\.\d+\.\d+$/, '需使用 major.minor.patch 内容版本')
-const entryId = z.string().regex(/^wl-\d{4}$/, 'ID 需为稳定的 wl-0001 格式')
+export const lexiconEntryIdSchema = z
+  .string()
+  .regex(/^wl-\d{4}$/, 'ID 需为稳定的 wl-0001 格式')
 const provided = <S extends z.ZodType>(value: S) =>
   z.object({ state: z.literal('provided'), value }).strict()
 const pending = <S extends z.ZodType>(value: S) =>
@@ -32,7 +34,7 @@ export type ContentField<T> =
 
 const source = z
   .object({
-    type: z.enum(['ai-draft', 'dictionary-reference']),
+    type: z.enum(['ai-draft', 'dictionary-reference', 'level-reference']),
     title: text,
     url: z.httpUrl().optional(),
     recordedAt: z.iso.datetime().optional(),
@@ -47,10 +49,7 @@ const source = z
   })
   .strict()
   .superRefine((value, ctx) => {
-    if (
-      value.type === 'dictionary-reference' &&
-      (!value.url || !value.recordedAt)
-    )
+    if (value.type !== 'ai-draft' && (!value.url || !value.recordedAt))
       ctx.addIssue({
         code: 'custom',
         message: '参考来源需记录实际URL与来源记录创建时间',
@@ -99,8 +98,10 @@ const review = z
         message: '发布需独立授权且无未处理核实项',
       })
   })
+export const bilingualExampleSchema = z.object({ de: text, zh: text }).strict()
+
 const base = {
-  id: entryId,
+  id: lexiconEntryIdSchema,
   lemma: text,
   meaningsZh: z.array(text).min(1),
   cefr: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']),
@@ -115,7 +116,8 @@ const base = {
     .strict(),
   review,
   sources: z.array(source).min(1),
-  examples: z.array(z.object({ de: text, zh: text }).strict()).min(1),
+  examples: z.array(bilingualExampleSchema).min(1),
+  collocations: z.array(bilingualExampleSchema).min(1).optional(),
 }
 const article = z.enum(['der', 'die', 'das'])
 const gender = z.enum(['masculine', 'feminine', 'neuter'])
@@ -159,6 +161,7 @@ const verb = z
       .object({
         infinitive: text,
         present: fieldSchema(presentSchema),
+        past: z.object({ preterite: text, perfect: text }).strict().optional(),
         usage: fieldSchema(text),
       })
       .strict(),
@@ -201,6 +204,19 @@ const preposition = z
   })
   .strict()
 
+const conjunction = z
+  .object({
+    ...base,
+    partOfSpeech: z.literal('conjunction'),
+    grammar: z
+      .object({
+        kind: z.enum(['coordinating', 'subordinating']),
+        usage: fieldSchema(text),
+      })
+      .strict(),
+  })
+  .strict()
+
 export const entrySchema = z
   .discriminatedUnion('partOfSpeech', [
     noun,
@@ -208,6 +224,7 @@ export const entrySchema = z
     adjective,
     adverb,
     preposition,
+    conjunction,
   ])
   .superRefine((entry, ctx) => {
     if (
@@ -238,6 +255,9 @@ export const entrySchema = z
       })
   })
 export type LexiconEntry = z.infer<typeof entrySchema>
+export const lexiconLemmaKey = (lemma: string) =>
+  lemma.trim().normalize('NFC').toLocaleLowerCase('de-DE')
+
 export const lexiconSchema = z
   .object({
     schemaVersion: z.literal(1),
@@ -285,7 +305,7 @@ export function validateLexicon(
   for (const entry of parsed.data.entries) {
     if (ids.has(entry.id)) errors.push(`${entry.id}：ID重复，拒绝静默覆盖`)
     ids.add(entry.id)
-    const normalized = entry.lemma.normalize('NFC').toLocaleLowerCase('de-DE')
+    const normalized = lexiconLemmaKey(entry.lemma)
     if (lemmas.has(normalized))
       errors.push(`${entry.id}：德语原形重复（忽略大小写与Unicode组合形式）`)
     lemmas.add(normalized)

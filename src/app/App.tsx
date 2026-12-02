@@ -21,6 +21,9 @@ const ReviewPage = lazy(() => import('../features/review/ReviewPage'))
 const StudyPage = lazy(() => import('../features/review/StudyPage'))
 const GenderPage = lazy(() => import('../features/gender/GenderPage'))
 const GrammarPage = lazy(() => import('../features/grammar/GrammarPage'))
+const VocabularySamplePage = import.meta.env.DEV
+  ? lazy(() => import('../features/lexicon/VocabularySamplePage'))
+  : null
 
 const navigation = [
   { to: '/', label: '词汇学习', icon: House },
@@ -31,6 +34,8 @@ const navigation = [
 export function App() {
   const location = useLocation()
   const scope =
+    (import.meta.env.DEV &&
+      /^\/words\/samples(?:\/|$)/.test(location.pathname)) ||
     /^\/(learn|review|reinforce|study|gender|grammar|settings|records)\/demo(?:\/|$)/.test(
       location.pathname,
     )
@@ -156,6 +161,16 @@ function AppShell() {
           <Route path="/settings/demo" element={<SettingsPage />} />
           <Route path="/records/demo" element={<RecordsPage />} />
           <Route path="/demo" element={<DemoPage />} />
+          {VocabularySamplePage && (
+            <Route
+              path="/words/samples/:wordId?"
+              element={
+                <Suspense fallback={<p role="status">正在打开词汇样本…</p>}>
+                  <VocabularySamplePage />
+                </Suspense>
+              }
+            />
+          )}
           <Route path="/words/:wordId" element={<PreviewPage />} />
           {['/grammar', '/grammar/demo']
             .flatMap((base) => [

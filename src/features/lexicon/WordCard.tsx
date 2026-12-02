@@ -1,9 +1,11 @@
 import { useId, useState } from 'react'
 import type { ReactNode } from 'react'
 import { ArrowClockwise } from '@phosphor-icons/react'
+import { Link } from 'react-router-dom'
 import { Button } from '../../components/ui'
 import { FlipCardSurface } from '../../components/FlipCardSurface'
 import type { ContentField, LexiconEntry } from '../../domain/lexicon/schema'
+import type { ExampleSet } from '../../domain/lexicon/example-sets'
 import { partOfSpeechLabel } from './labels'
 import { SpeechButton } from '../speech/Speech'
 
@@ -97,6 +99,18 @@ function Grammar({ entry }: { entry: LexiconEntry }) {
               </dl>
             )}
           />
+          {entry.grammar.past && (
+            <dl className="word-facts">
+              <div>
+                <dt>过去时</dt>
+                <dd lang="de">{entry.grammar.past.preterite}</dd>
+              </div>
+              <div>
+                <dt>完成时</dt>
+                <dd lang="de">{entry.grammar.past.perfect}</dd>
+              </div>
+            </dl>
+          )}
           <p>
             <FieldValue field={entry.grammar.usage} render={(value) => value} />
           </p>
@@ -105,8 +119,13 @@ function Grammar({ entry }: { entry: LexiconEntry }) {
     case 'adjective':
     case 'adverb':
     case 'preposition':
+    case 'conjunction':
       return (
         <p>
+          {entry.partOfSpeech === 'conjunction' &&
+            (entry.grammar.kind === 'coordinating'
+              ? '并列连词。'
+              : '从属连词。')}
           <FieldValue field={entry.grammar.usage} render={(value) => value} />
         </p>
       )
@@ -117,20 +136,29 @@ export function WordCard({
   entry,
   usage = 'preview',
   flipped,
+  defaultFlipped = false,
   onFlip,
   disabled = false,
   hideFrontAnswers = false,
+  exampleSet,
+  grammarLinks,
 }: {
   entry: LexiconEntry
   usage?: 'preview' | 'learning' | 'learning-demo'
   flipped?: boolean
+  defaultFlipped?: boolean
   onFlip?: () => void
   disabled?: boolean
   hideFrontAnswers?: boolean
+  exampleSet?: ExampleSet
+  grammarLinks?: readonly { id: string; title: string; to: string }[]
 }) {
-  const [localBack, setBack] = useState(false)
+  const [localBack, setBack] = useState(defaultFlipped)
   const back = flipped ?? localBack
   const contentId = useId()
+  const examples = exampleSet
+    ? [exampleSet.basic, exampleSet.advanced]
+    : entry.examples
   const requestFlip = onFlip ?? (() => setBack((value) => !value))
   const face = (faceBack: boolean) => (
     <>
@@ -148,7 +176,7 @@ export function WordCard({
         <span className="draft-badge">
           {usage === 'learning-demo'
             ? '隔离夹具 · 未审核'
-            : entry.review.status === 'draft'
+            : (exampleSet?.review.status ?? entry.review.status) === 'draft'
               ? 'draft · 待正式确认'
               : entry.review.status === 'reviewed'
                 ? 'reviewed · 未发布'
@@ -244,18 +272,41 @@ export function WordCard({
                 </div>
               </dl>
             )}
-            <div className="preview-examples">
-              {entry.examples.map((example) => (
-                <div key={example.de}>
-                  <p lang="de">{example.de}</p>
-                  <p>{example.zh}</p>
+            <section className="preview-examples" aria-label="例句 · Beispiele">
+              <h4>
+                例句 · <span lang="de">Beispiele</span>
+              </h4>
+              {examples.map((example) => (
+                <div className="word-example" key={example.de}>
+                  <div className="word-example-text">
+                    <p lang="de">{example.de}</p>
+                    <p>{example.zh}</p>
+                  </div>
+                  {back && <SpeechButton text={example.de} compact />}
                 </div>
               ))}
-            </div>
+            </section>
             <details className="grammar">
               <summary>看看基础语法</summary>
               <div className="grammar-body">
                 <Grammar entry={entry} />
+                {entry.collocations && (
+                  <>
+                    <h4>常用搭配</h4>
+                    <ul className="word-collocations">
+                      {entry.collocations.map(({ de, zh }) => (
+                        <li key={de}>
+                          {german(de)} · {zh}
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                {grammarLinks?.map(({ id, title, to }) => (
+                  <Link className="word-grammar-link" key={id} to={to}>
+                    {title}
+                  </Link>
+                ))}
               </div>
             </details>
           </div>
@@ -294,6 +345,9 @@ export function WordCard({
             {entry.review.status === 'published' &&
               '本版本依据项目负责人独立核验声明及发布决定；未登记第三方专家核验。'}
           </p>
+          {exampleSet && (
+            <p>双例句版本 {exampleSet.exampleSetVersion} · 草稿待语言审核。</p>
+          )}
           {entry.review.pendingChecks.length > 0 && (
             <ul>
               {entry.review.pendingChecks.map((note) => (

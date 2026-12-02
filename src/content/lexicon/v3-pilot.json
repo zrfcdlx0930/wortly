@@ -1,0 +1,1540 @@
+{
+  "schemaVersion": 1,
+  "samples": [
+    {
+      "collocations": [
+        {
+          "de": "einen Apfel essen",
+          "zh": "吃一个苹果"
+        },
+        {
+          "de": "ein Kilo Äpfel",
+          "zh": "一公斤苹果"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0001",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0001-basic",
+          "de": "Der Apfel liegt auf dem Tisch.",
+          "zh": "苹果在桌子上。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["preposition-dat"]
+        },
+        "advanced": {
+          "id": "wl-0001-advanced",
+          "de": "Ich kaufe zwei Äpfel auf dem Markt.",
+          "zh": "我在市场买两个苹果。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["noun-plural"]
+        }
+      }
+    },
+    {
+      "collocations": [
+        {
+          "de": "zur Schule gehen",
+          "zh": "去学校"
+        },
+        {
+          "de": "zu Fuß gehen",
+          "zh": "步行"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0006",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0006-basic",
+          "de": "Ich gehe heute zur Schule.",
+          "zh": "我今天去学校。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["main-clause-v2"]
+        },
+        "advanced": {
+          "id": "wl-0006-advanced",
+          "de": "Nach dem Essen gehen wir zu Fuß nach Hause.",
+          "zh": "吃过饭后，我们步行回家。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["main-clause-v2"]
+        }
+      }
+    },
+    {
+      "collocations": [
+        {
+          "de": "ein kleines Zimmer",
+          "zh": "一间小房间"
+        },
+        {
+          "de": "klein, aber hell",
+          "zh": "小但明亮"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0008",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0008-basic",
+          "de": "Mein Zimmer ist klein.",
+          "zh": "我的房间很小。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["adjective-predicative"]
+        },
+        "advanced": {
+          "id": "wl-0008-advanced",
+          "de": "Wir wohnen in einer kleinen Wohnung, aber sie ist hell.",
+          "zh": "我们住在一套小公寓里，不过房子很明亮。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["adjective-endings"]
+        }
+      }
+    },
+    {
+      "collocations": [
+        {
+          "de": "mit dem Bus",
+          "zh": "乘公交车"
+        },
+        {
+          "de": "mit meiner Schwester",
+          "zh": "和我姐姐或妹妹一起"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0009",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0009-basic",
+          "de": "Ich fahre mit dem Bus.",
+          "zh": "我乘公交车。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["preposition-dat"]
+        },
+        "advanced": {
+          "id": "wl-0009-advanced",
+          "de": "Am Samstag fahre ich mit meiner Schwester in die Stadt.",
+          "zh": "星期六，我和姐姐一起乘车进城。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["main-clause-v2", "preposition-dat"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "und",
+        "partOfSpeech": "conjunction",
+        "cefr": "A1",
+        "themeId": "greetings",
+        "meaningsZh": ["和；并且"],
+        "grammar": {
+          "kind": "coordinating",
+          "usage": {
+            "state": "provided",
+            "value": "连接同类词语或并列主句；连接主句时，后一主句保留原来的语序。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat A1 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/en/A1_SD1_Wortliste_02.pdf#page=24",
+            "recordedAt": "2026-12-01T16:32:56.371Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "Brot und Käse",
+          "zh": "面包和奶酪"
+        },
+        {
+          "de": "lesen und schreiben",
+          "zh": "读和写"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0241",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0241-basic",
+          "de": "Ich mag Tee und Kaffee.",
+          "zh": "我喜欢茶和咖啡。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["coordinators"]
+        },
+        "advanced": {
+          "id": "wl-0241-advanced",
+          "de": "Am Samstag kaufe ich ein und mein Bruder kocht.",
+          "zh": "星期六我去买东西，我哥哥做饭。",
+          "difficultyLevel": "A1",
+          "grammarPointIds": ["coordinators", "main-clause-v2"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "Umzug",
+        "partOfSpeech": "noun",
+        "cefr": "A2",
+        "themeId": "home",
+        "meaningsZh": ["搬家；迁居"],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "der"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "masculine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Umzüge"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "这里说的是搬家。复数词干元音变为 ü。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat A2 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf#page=28",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "den Umzug planen",
+          "zh": "安排搬家"
+        },
+        {
+          "de": "beim Umzug helfen",
+          "zh": "帮忙搬家"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0242",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0242-basic",
+          "de": "Der Umzug ist am Freitag.",
+          "zh": "星期五搬家。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["present-time-reference"]
+        },
+        "advanced": {
+          "id": "wl-0242-advanced",
+          "de": "Kannst du mir beim Umzug helfen?",
+          "zh": "你能帮我搬家吗？",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["preposition-dat"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "vereinbaren",
+        "partOfSpeech": "verb",
+        "cefr": "A2",
+        "themeId": "life",
+        "meaningsZh": ["约定；商定"],
+        "grammar": {
+          "infinitive": "vereinbaren",
+          "present": {
+            "state": "provided",
+            "value": {
+              "ich": "vereinbare",
+              "du": "vereinbarst",
+              "erSieEs": "vereinbart",
+              "wir": "vereinbaren",
+              "ihr": "vereinbart",
+              "sieSie": "vereinbaren"
+            }
+          },
+          "past": {
+            "preterite": "vereinbarte",
+            "perfect": "hat vereinbart"
+          },
+          "usage": {
+            "state": "provided",
+            "value": "这里表示商定事项，后接第四格宾语；ver- 不可分，过去分词不加 ge-。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat A2 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf#page=28",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "einen Termin vereinbaren",
+          "zh": "约定时间"
+        },
+        {
+          "de": "ein Treffen vereinbaren",
+          "zh": "约定见面"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0243",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0243-basic",
+          "de": "Wir vereinbaren morgen einen Termin.",
+          "zh": "我们明天约个时间。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["noun-accusative"]
+        },
+        "advanced": {
+          "id": "wl-0243-advanced",
+          "de": "Ich habe mit der Werkstatt einen Termin für Freitag vereinbart.",
+          "zh": "我和维修店约好了星期五。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["perfect-participle", "inseparable-verbs"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "dringend",
+        "partOfSpeech": "adjective",
+        "cefr": "A2",
+        "themeId": "life",
+        "meaningsZh": ["紧急的；迫切的"],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "可以放在名词前作定语，也可以作表语。作状语时常译为“急需”或“务必”。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat A2 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf#page=12",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "eine dringende Nachricht",
+          "zh": "一条紧急消息"
+        },
+        {
+          "de": "dringend Hilfe brauchen",
+          "zh": "急需帮助"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0244",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0244-basic",
+          "de": "Die Nachricht ist dringend.",
+          "zh": "这条消息很紧急。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["adjective-predicative"]
+        },
+        "advanced": {
+          "id": "wl-0244-advanced",
+          "de": "Ich muss noch eine dringende E-Mail schreiben, bevor ich nach Hause gehe.",
+          "zh": "回家前，我还得写一封紧急邮件。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["adjective-endings", "subordinate-time"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "deshalb",
+        "partOfSpeech": "adverb",
+        "cefr": "A2",
+        "themeId": "greetings",
+        "meaningsZh": ["因此；所以"],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "表示前文事实带来的结果。位于后一主句句首时，变位动词紧跟其后。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat A2 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf#page=12",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "deshalb zu Hause bleiben",
+          "zh": "因此留在家里"
+        },
+        {
+          "de": "und deshalb",
+          "zh": "所以也就……"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0245",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0245-basic",
+          "de": "Der Aufzug ist kaputt. Deshalb müssen wir die Kisten selbst nach oben tragen.",
+          "zh": "电梯坏了，所以我们得自己把箱子搬上楼。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["main-clause-v2"]
+        },
+        "advanced": {
+          "id": "wl-0245-advanced",
+          "de": "Der Aufzug ist kaputt. Deshalb müssen wir die Kisten in den dritten Stock tragen.",
+          "zh": "电梯坏了，所以我们得把箱子搬到四楼。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["sentence-bracket", "main-clause-v2"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "gegenüber",
+        "partOfSpeech": "preposition",
+        "cefr": "A2",
+        "themeId": "city",
+        "meaningsZh": ["在……对面"],
+        "grammar": {
+          "governs": {
+            "state": "provided",
+            "value": ["dative"]
+          },
+          "usage": {
+            "state": "provided",
+            "value": "表示位置时搭配第三格，可放在名词短语之前或之后。也可用 gegenüber von + 第三格。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat A2 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A2_Wortliste.pdf#page=16",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "gegenüber der Schule",
+          "zh": "在学校对面"
+        },
+        {
+          "de": "dem Rathaus gegenüber",
+          "zh": "在市政厅对面"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0246",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0246-basic",
+          "de": "Das Café liegt gegenüber der Schule.",
+          "zh": "咖啡馆在学校对面。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["preposition-place", "preposition-dat"]
+        },
+        "advanced": {
+          "id": "wl-0246-advanced",
+          "de": "Dem Rathaus gegenüber gibt es eine Bäckerei, die auch sonntags geöffnet ist.",
+          "zh": "市政厅对面有一家面包店，周日也营业。",
+          "difficultyLevel": "A2",
+          "grammarPointIds": ["main-clause-v2", "preposition-dat"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "Voraussetzung",
+        "partOfSpeech": "noun",
+        "cefr": "B1",
+        "themeId": "life",
+        "meaningsZh": ["前提；必备条件"],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Voraussetzungen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "常用 Voraussetzung für + 第四格 表示某事的前提，也可接 dass 从句。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat B1 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf#page=95",
+            "recordedAt": "2026-12-01T16:32:56.372Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "eine Voraussetzung erfüllen",
+          "zh": "满足一项条件"
+        },
+        {
+          "de": "die Voraussetzung für eine Teilnahme",
+          "zh": "参加的前提条件"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0247",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0247-basic",
+          "de": "Ein Führerschein ist eine Voraussetzung für die Stelle.",
+          "zh": "持有驾照是应聘这一职位的条件之一。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["preposition-acc"]
+        },
+        "advanced": {
+          "id": "wl-0247-advanced",
+          "de": "Eine Voraussetzung für die Teilnahme ist, dass du dich bis Freitag anmeldest.",
+          "zh": "参加的条件之一是最晚在星期五报名。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["subordinate-basics", "verb-reflexive"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "zustimmen",
+        "partOfSpeech": "verb",
+        "cefr": "B1",
+        "themeId": "life",
+        "meaningsZh": ["同意；赞同"],
+        "grammar": {
+          "infinitive": "zustimmen",
+          "present": {
+            "state": "provided",
+            "value": {
+              "ich": "stimme zu",
+              "du": "stimmst zu",
+              "erSieEs": "stimmt zu",
+              "wir": "stimmen zu",
+              "ihr": "stimmt zu",
+              "sieSie": "stimmen zu"
+            }
+          },
+          "past": {
+            "preterite": "stimmte zu",
+            "perfect": "hat zugestimmt"
+          },
+          "usage": {
+            "state": "provided",
+            "value": "可分动词。被同意的人、意见或方案用第三格。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat B1 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf#page=102",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "einem Vorschlag zustimmen",
+          "zh": "同意一个提议"
+        },
+        {
+          "de": "jemandem in einem Punkt zustimmen",
+          "zh": "在某一点上赞同某人"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0248",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0248-basic",
+          "de": "Ich stimme dir zu.",
+          "zh": "我同意你的看法。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["separable-verbs", "pronoun-dative"]
+        },
+        "advanced": {
+          "id": "wl-0248-advanced",
+          "de": "Ich kann dem Vorschlag zustimmen, wenn die Kosten vorher geklärt werden.",
+          "zh": "如果费用事先弄清楚，我可以同意这个提议。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": [
+            "subordinate-condition-concession",
+            "passive-process"
+          ]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "zuverlässig",
+        "partOfSpeech": "adjective",
+        "cefr": "B1",
+        "themeId": "life",
+        "meaningsZh": ["可靠的；可信赖的"],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "可形容人、设备或信息来源，也可作状语。比较级 zuverlässiger，最高级 am zuverlässigsten。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat B1 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf#page=102",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "eine zuverlässige Quelle",
+          "zh": "可靠的来源"
+        },
+        {
+          "de": "zuverlässig funktionieren",
+          "zh": "运行可靠"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0249",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0249-basic",
+          "de": "Unsere neue Kollegin ist sehr zuverlässig.",
+          "zh": "我们的新同事很可靠。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["adjective-predicative"]
+        },
+        "advanced": {
+          "id": "wl-0249-advanced",
+          "de": "Für den Bericht brauchen wir eine zuverlässigere Quelle, die wir selbst überprüfen können.",
+          "zh": "为了写这份报告，我们需要一个更可靠、能由我们自己核实的来源。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["adjective-comparison", "relative-nom-acc"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "allerdings",
+        "partOfSpeech": "adverb",
+        "cefr": "B1",
+        "themeId": "greetings",
+        "meaningsZh": ["不过；然而（补充限制）"],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "作连接副词时常对前一句作补充或限制；位于句首时后接变位动词，也可置于句中。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat B1 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf#page=17",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "allerdings nur unter bestimmten Bedingungen",
+          "zh": "不过只在特定条件下"
+        },
+        {
+          "de": "allerdings noch offen",
+          "zh": "不过还未确定"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0250",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0250-basic",
+          "de": "Der Kurs ist kostenlos. Allerdings sind die Plätze begrenzt.",
+          "zh": "课程免费，不过名额有限。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["main-clause-v2"]
+        },
+        "advanced": {
+          "id": "wl-0250-advanced",
+          "de": "Die Stelle klingt interessant. Ich weiß allerdings noch nicht, ob ich auch am Wochenende arbeiten müsste.",
+          "zh": "这个职位听起来不错。不过，我还不知道周末是否也得上班。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["indirect-questions"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "obwohl",
+        "partOfSpeech": "conjunction",
+        "cefr": "B1",
+        "themeId": "greetings",
+        "meaningsZh": ["虽然；尽管"],
+        "grammar": {
+          "kind": "subordinating",
+          "usage": {
+            "state": "provided",
+            "value": "引导让步从句，变位动词放在从句末尾；让步从句置于句首时，主句紧接变位动词。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Goethe-Zertifikat B1 Wortliste",
+            "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf#page=68",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "考试范围参考。项目独立撰写中文释义、例句和搭配，整表再分发许可未取得。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "obwohl es regnet",
+          "zh": "虽然在下雨"
+        },
+        {
+          "de": "obwohl es anders geplant war",
+          "zh": "尽管原本另有安排"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0251",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0251-basic",
+          "de": "Ich gehe spazieren, obwohl es regnet.",
+          "zh": "虽然下雨，我还是去散步。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": ["subordinate-condition-concession"]
+        },
+        "advanced": {
+          "id": "wl-0251-advanced",
+          "de": "Obwohl der Zug ausgefallen ist, sind wir noch rechtzeitig zur Besprechung gekommen.",
+          "zh": "尽管列车停运了，我们还是及时赶到了会议。",
+          "difficultyLevel": "B1",
+          "grammarPointIds": [
+            "subordinate-condition-concession",
+            "perfect-auxiliary"
+          ]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "Umsetzung",
+        "partOfSpeech": "noun",
+        "cefr": "B2",
+        "themeId": "life",
+        "meaningsZh": ["实施；落实"],
+        "grammar": {
+          "article": {
+            "state": "provided",
+            "value": "die"
+          },
+          "gender": {
+            "state": "provided",
+            "value": "feminine"
+          },
+          "plural": {
+            "state": "provided",
+            "value": "die Umsetzungen"
+          },
+          "formNote": {
+            "state": "provided",
+            "value": "这里指把计划、规定或想法付诸实施。谈单项实施过程时通常用单数。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "DAFlex 德语教材与分级读物词频",
+            "url": "https://cental.uclouvain.be/cefrlex/daflex/",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "按 CEFR 分级的接受性词频，仅用于选词参照。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Leipzig Corpora Collection 德语新闻语料",
+            "url": "https://cls.wortschatz-leipzig.de/en/deu_news_2024_300K",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对词形在语料中的使用情况。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "die Umsetzung eines Plans",
+          "zh": "落实计划"
+        },
+        {
+          "de": "bei der Umsetzung helfen",
+          "zh": "协助实施"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0252",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0252-basic",
+          "de": "An der Umsetzung arbeiten drei Teams.",
+          "zh": "三个团队正在推进实施工作。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["verb-preposition"]
+        },
+        "advanced": {
+          "id": "wl-0252-advanced",
+          "de": "Bei der Umsetzung des neuen Konzepts stellte sich heraus, dass zusätzliche Schulungen nötig waren.",
+          "zh": "实施新方案时，大家发现还需要额外培训。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["noun-genitive", "subordinate-basics"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "beeinträchtigen",
+        "partOfSpeech": "verb",
+        "cefr": "B2",
+        "themeId": "life",
+        "meaningsZh": ["妨碍；损害；对……造成不利影响"],
+        "grammar": {
+          "infinitive": "beeinträchtigen",
+          "present": {
+            "state": "provided",
+            "value": {
+              "ich": "beeinträchtige",
+              "du": "beeinträchtigst",
+              "erSieEs": "beeinträchtigt",
+              "wir": "beeinträchtigen",
+              "ihr": "beeinträchtigt",
+              "sieSie": "beeinträchtigen"
+            }
+          },
+          "past": {
+            "preterite": "beeinträchtigte",
+            "perfect": "hat beeinträchtigt"
+          },
+          "usage": {
+            "state": "provided",
+            "value": "这里后接第四格，表示造成负面影响。be- 不可分，过去分词不加 ge-。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "DAFlex 德语教材与分级读物词频",
+            "url": "https://cental.uclouvain.be/cefrlex/daflex/",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "按 CEFR 分级的接受性词频，仅用于选词参照。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Leipzig Corpora Collection 德语新闻语料",
+            "url": "https://cls.wortschatz-leipzig.de/en/deu_news_2024_300K",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对词形在语料中的使用情况。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "die Konzentration beeinträchtigen",
+          "zh": "影响注意力"
+        },
+        {
+          "de": "den Verkehr erheblich beeinträchtigen",
+          "zh": "严重影响交通"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0253",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0253-basic",
+          "de": "Der Lärm beeinträchtigt meine Konzentration.",
+          "zh": "噪声影响了我的注意力。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["noun-accusative"]
+        },
+        "advanced": {
+          "id": "wl-0253-advanced",
+          "de": "Durch die Bauarbeiten wird der Busverkehr so stark beeinträchtigt, dass mehrere Linien umgeleitet werden müssen.",
+          "zh": "施工严重影响了公交运行，导致多条线路不得不改道。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["subordinate-method-result", "passive-modal"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "nachvollziehbar",
+        "partOfSpeech": "adjective",
+        "cefr": "B2",
+        "themeId": "life",
+        "meaningsZh": ["可以理解的；可以追溯或核查的"],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "既可用于人的反应，也可用于理由和过程。比较级 nachvollziehbarer，最高级 am nachvollziehbarsten。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "DAFlex 德语教材与分级读物词频",
+            "url": "https://cental.uclouvain.be/cefrlex/daflex/",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "按 CEFR 分级的接受性词频，仅用于选词参照。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Leipzig Corpora Collection 德语新闻语料",
+            "url": "https://cls.wortschatz-leipzig.de/en/deu_news_2024_300K",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对词形在语料中的使用情况。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "eine nachvollziehbare Begründung",
+          "zh": "说得通的理由"
+        },
+        {
+          "de": "etwas nachvollziehbar dokumentieren",
+          "zh": "把某事记录得可追溯"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0254",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0254-basic",
+          "de": "Deine Reaktion ist nachvollziehbar.",
+          "zh": "你的反应可以理解。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["adjective-predicative"]
+        },
+        "advanced": {
+          "id": "wl-0254-advanced",
+          "de": "Die vom Ausschuss genannten Gründe sind nur dann nachvollziehbar, wenn die Berechnungen offengelegt werden.",
+          "zh": "只有公开计算过程，委员会给出的理由才容易理解。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["participle-attributes", "passive-process"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "infolgedessen",
+        "partOfSpeech": "adverb",
+        "cefr": "B2",
+        "themeId": "greetings",
+        "meaningsZh": ["因此；由此（常见于书面语）"],
+        "grammar": {
+          "usage": {
+            "state": "provided",
+            "value": "承接上一句或分句说明结果，常见于书面语；句首使用时，后面紧接变位动词。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "DAFlex 德语教材与分级读物词频",
+            "url": "https://cental.uclouvain.be/cefrlex/daflex/",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "按 CEFR 分级的接受性词频，仅用于选词参照。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Leipzig Corpora Collection 德语新闻语料",
+            "url": "https://cls.wortschatz-leipzig.de/en/deu_news_2024_300K",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对词形在语料中的使用情况。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "infolgedessen ausfallen",
+          "zh": "因此取消"
+        },
+        {
+          "de": "infolgedessen angepasst werden",
+          "zh": "因此作出调整"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0255",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0255-basic",
+          "de": "Die Brücke war gesperrt. Infolgedessen fiel die Busverbindung aus.",
+          "zh": "桥梁封闭了，因此这条公交线路停运了。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["main-clause-v2"]
+        },
+        "advanced": {
+          "id": "wl-0255-advanced",
+          "de": "Das Labor konnte die Messwerte nicht überprüfen. Infolgedessen musste der bereits veröffentlichte Bericht korrigiert werden.",
+          "zh": "实验室无法核实测量数据，因此已经发表的报告不得不更正。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["passive-modal", "participle-attributes"]
+        }
+      }
+    },
+    {
+      "entry": {
+        "lemma": "angesichts",
+        "partOfSpeech": "preposition",
+        "cefr": "B2",
+        "themeId": "life",
+        "meaningsZh": ["鉴于；考虑到"],
+        "grammar": {
+          "governs": {
+            "state": "provided",
+            "value": ["genitive"]
+          },
+          "usage": {
+            "state": "provided",
+            "value": "书面语中后接第二格，说明判断或行动所依据的情势。"
+          }
+        },
+        "contentVersion": "1.0.0",
+        "origin": {
+          "kind": "ai-generated",
+          "tool": "Codex",
+          "createdAt": "2026-12-01T16:29:29.486Z"
+        },
+        "review": {
+          "status": "draft",
+          "pendingChecks": ["人工核对分级、释义、词形、搭配及两条德中例句。"]
+        },
+        "sources": [
+          {
+            "type": "ai-draft",
+            "title": "Wortly V3 词汇原创样本",
+            "use": "original-draft",
+            "license": {
+              "status": "pending",
+              "note": "候选词条与双例句待人工审核及发布授权。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "DAFlex 德语教材与分级读物词频",
+            "url": "https://cental.uclouvain.be/cefrlex/daflex/",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "按 CEFR 分级的接受性词频，仅用于选词参照。"
+            }
+          },
+          {
+            "type": "level-reference",
+            "title": "Leipzig Corpora Collection 德语新闻语料",
+            "url": "https://cls.wortschatz-leipzig.de/en/deu_news_2024_300K",
+            "recordedAt": "2026-12-01T16:29:29.486Z",
+            "use": "reference-only",
+            "license": {
+              "status": "not-assessed",
+              "note": "仅核对词形在语料中的使用情况。"
+            }
+          }
+        ]
+      },
+      "collocations": [
+        {
+          "de": "angesichts der Lage",
+          "zh": "鉴于目前的形势"
+        },
+        {
+          "de": "angesichts steigender Kosten",
+          "zh": "鉴于成本不断上涨"
+        }
+      ],
+      "exampleSet": {
+        "wordId": "wl-0256",
+        "exampleSetVersion": "1.0.0",
+        "review": {
+          "status": "draft"
+        },
+        "basic": {
+          "id": "wl-0256-basic",
+          "de": "Angesichts der Hitze bleiben wir drinnen.",
+          "zh": "鉴于房租大幅上涨，该协会呼吁增加居民负担得起的住房。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["preposition-genitive"]
+        },
+        "advanced": {
+          "id": "wl-0256-advanced",
+          "de": "Angesichts der stark gestiegenen Mieten forderte der Verein, mehr bezahlbaren Wohnraum zu schaffen.",
+          "zh": "鉴于房租大幅上涨，该协会呼吁增加可负担住房。",
+          "difficultyLevel": "B2",
+          "grammarPointIds": ["participle-attributes", "verb-infinitive"]
+        }
+      }
+    }
+  ]
+}

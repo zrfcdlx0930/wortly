@@ -6,6 +6,7 @@ export const partOfSpeechNames = {
   adjective: '形容词',
   adverb: '副词',
   preposition: '介词',
+  conjunction: '连词',
 } as const
 
 export function partOfSpeechLabel(entry: LexiconEntry): string {

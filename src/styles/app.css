@@ -1925,16 +1925,77 @@ select {
   margin: 18px 0;
   text-align: left;
 }
-.preview-examples > div + div {
-  margin-top: 14px;
+.preview-examples h4 {
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  font-weight: 800;
 }
-.preview-examples p:first-child {
+.word-example {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: 8px;
+}
+.word-example + .word-example {
+  margin-top: 12px;
+}
+.word-example-text p[lang='de'] {
   font-size: 1.0625rem;
 }
-.preview-examples p + p {
-  font-size: 0.8125rem;
+.word-example-text p + p {
+  font-size: 0.875rem;
   color: var(--color-muted);
-  margin-top: 4px;
+  margin-top: 2px;
+}
+.word-example > .speech-control-compact {
+  display: contents;
+}
+.word-example .speech-button {
+  min-width: 44px;
+  padding: 0;
+  background: transparent;
+}
+.word-example > .speech-control-compact > p {
+  grid-column: 1 / -1;
+  max-width: none;
+}
+.word-grammar-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 8px;
+  color: var(--color-brand-deep);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.word-collocations {
+  list-style: none;
+  padding-inline-start: 0;
+}
+.vocabulary-sample-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+.vocabulary-sample-words {
+  margin-block: 4px 8px;
+}
+.vocabulary-sample-words [aria-current] {
+  background: var(--color-brand-soft);
+  border-radius: 10px;
+  font-weight: 800;
+  text-decoration: none;
+}
+.vocabulary-sample-card {
+  max-width: 920px;
+}
+@media (max-width: 600px) {
+  .vocabulary-sample-card .word-identity {
+    margin-block: 12px 16px;
+  }
+  .vocabulary-sample-card .word-identity h2 {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+  }
 }
 .conjugation-grid {
   display: grid;

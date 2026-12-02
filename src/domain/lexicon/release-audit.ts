@@ -113,8 +113,14 @@ function requiredFacts(entry: LexiconEntry): Record<string, string | string[]> {
   )
     return { governs: entry.grammar.governs.value }
   return {
-    partOfSpeechLabel:
-      entry.partOfSpeech === 'adjective' ? 'Adjektiv' : 'Adverb',
+    partOfSpeechLabel: {
+      noun: 'Substantiv',
+      verb: 'Verb',
+      adjective: 'Adjektiv',
+      adverb: 'Adverb',
+      preposition: 'Präposition',
+      conjunction: 'Konjunktion',
+    }[entry.partOfSpeech],
   }
 }
 function observedMatches(

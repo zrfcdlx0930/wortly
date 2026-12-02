@@ -3,22 +3,31 @@ import { LearningContext } from '../learning/context'
 import { Button } from '../../components/ui'
 import { SpeakerHigh } from '@phosphor-icons/react'
 import { germanVoices } from './voices'
-export function SpeechButton({ text }: { text: string }) {
+export function SpeechButton({
+  text,
+  compact = false,
+}: {
+  text: string
+  compact?: boolean
+}) {
   const learning = useContext(LearningContext)
   return (
     <SpeechPlayer
       key={text}
       text={text}
       voiceURI={learning?.preferences?.voiceURI ?? null}
+      compact={compact}
     />
   )
 }
 function SpeechPlayer({
   text,
   voiceURI,
+  compact,
 }: {
   text: string
   voiceURI: string | null
+  compact: boolean
 }) {
   const [message, setMessage] = useState(''),
     [phase, setPhase] = useState<'idle' | 'preparing' | 'playing'>('idle'),
@@ -31,10 +40,11 @@ function SpeechPlayer({
     () => () => {
       active.current++
       busy.current = false
+      const wasSpeaking = utteranceRef.current !== null
       utteranceRef.current = null
       if (timer.current) clearTimeout(timer.current)
       try {
-        if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()
+        if (wasSpeaking) speechSynthesis.cancel()
       } catch {
         /* 系统语音取消失败不影响卸载。 */
       }
@@ -123,7 +133,11 @@ function SpeechPlayer({
     }
   }
   return (
-    <div className="speech-control">
+    <div
+      className={
+        compact ? 'speech-control speech-control-compact' : 'speech-control'
+      }
+    >
       <Button
         variant="quiet"
         className="speech-button"
@@ -139,7 +153,7 @@ function SpeechPlayer({
         }}
       >
         <SpeakerHigh size={20} aria-hidden="true" />
-        <span>
+        <span className={compact ? 'sr-only' : undefined}>
           {phase === 'preparing'
             ? '准备中'
             : phase === 'playing'
