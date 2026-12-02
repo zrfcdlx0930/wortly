@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "stageId": "v3-vocabulary-pilot",
-  "capturedAt": "2026-12-02T14:10:31.417Z",
-  "contentHead": "0131806f0c49af3610f9249c8b1b516a5e97a910",
+  "capturedAt": "2026-12-02T14:15:02.855Z",
+  "contentHead": "25f766bb7abf2d4acbee7b3afbd54a67c5c7146f",
   "evidenceFiles": [
     {
       "file": "docs/competition/acceptance.md",
@@ -21,8 +21,8 @@
     },
     {
       "file": "docs/competition/development-log.md",
-      "sha256": "434b47c0a99ecadc554c90e4b361ffaf4a1274bb139d95072d862c19af9af522",
-      "gitBlobOid": "ba2d49e326b5f4957f3c264531090bb0ee0c7852"
+      "sha256": "38dbd6bb147df1c8ac768fc5b2b46537b0c9c1e7a20a4103d9743b21bade17bc",
+      "gitBlobOid": "9b08057cb820df639af4684d053732a0b796255b"
     },
     {
       "file": "docs/competition/events.jsonl",
@@ -31,13 +31,13 @@
     },
     {
       "file": "docs/competition/evidence-index.md",
-      "sha256": "c53bdc38249ec2543a03bc538a133c9e7ed5c2d6c39d7b49dc2b4a49f37e003f",
-      "gitBlobOid": "253becf84be9c3e3913cfc1d2a2840f8186fcb99"
+      "sha256": "2f01768e8546df78a53015633d9f3ade19f6eb9fb7aedc3e9bd5176be4ee2171",
+      "gitBlobOid": "a44dfec84666e1090ebde36bb5f2abe715127e21"
     },
     {
       "file": "docs/competition/git-milestones.md",
-      "sha256": "496708c6a0b8fcd625602456a316e1b2b52818b6c74cf64dd926fb2137fd5c8b",
-      "gitBlobOid": "f1a633de07c3af5a3db51909724e53e5641f345e"
+      "sha256": "47c456b9974d99faf80088e6a6f2b72f8af4c491c3bc4417c112124c8650ce42",
+      "gitBlobOid": "f2a52aa1cb0a8ff91bb429da483df60553b9c125"
     },
     {
       "file": "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.integrity.json",
@@ -1611,12 +1611,12 @@
     },
     {
       "file": "docs/competition/prompt-history/v3-vocabulary-pilot/follow-up-2026-12-02T14-04-54-150Z.integrity.json",
-      "sha256": "d7912fd4022eba61437b9936555a4e9ec5fd02880d28a083719e9f20d3efa66c",
-      "gitBlobOid": "ab60b645a444e794601f1a9d5a935e903bb7a05b"
+      "sha256": "9eb86d7549f1e2f6e6c9dc8ec82207d82c1cd1bce0fdad630ed430eb2c9d21d9",
+      "gitBlobOid": "376103b33c88cf9698ff5db135d610aedb957849"
     },
     {
       "file": "docs/competition/prompt-history/v3-vocabulary-pilot/follow-up-2026-12-02T14-04-54-150Z.txt",
-      "sha256": "dd30adf9b849d5a3633403f42ea7872dcc54d262308b956ba1b622bee4ec93be",
+      "sha256": "34b05e59bff682c5c43dae22ff21991c9c0576bb556be0e443b2bbb6a4f921f0",
       "gitBlobOid": "188c0d5e7331242c77885f30aad637df51584677"
     },
     {
@@ -1641,8 +1641,8 @@
     },
     {
       "file": "docs/competition/prompt-history/v3-vocabulary-pilot/work-summary.md",
-      "sha256": "ccf08538578980e1bf2add877df384f4cbf3d11cea9aaa92d0d5e9bbfa9777fe",
-      "gitBlobOid": "09d00eb2eb766f56f7616478f36d0800a2aff86f"
+      "sha256": "f9288738d897ab5c7eeda8bc95961bbf0ae3562005eb26fb8682b21039aa5d8f",
+      "gitBlobOid": "faf239ed67826c8d97e378b9627a4f471bd035aa"
     },
     {
       "file": "docs/competition/README.md",
@@ -6111,7 +6111,7 @@
     },
     {
       "file": "docs/competition/test-results/2026-12-01T16-29-48-890Z-typecheck.log",
-      "sha256": "43e30976e1dff6558767dc216559e2352065b52979d55c3d517b68fd8e968a84",
+      "sha256": "a2a67898b9835f46a4812a07d93fd229d2d8d847e626aa3cf8999eb3ac20109f",
       "gitBlobOid": "f98c19459fb5f541b32b5d28f6d7c07360fdd79f"
     },
     {

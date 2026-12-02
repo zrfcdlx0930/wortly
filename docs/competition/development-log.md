@@ -424,7 +424,7 @@
 - [实际工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md)
 - [原始 Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：0131806。
+- 已关联提交：0131806、25f766b。
 
 ## 本地归档事件
 
