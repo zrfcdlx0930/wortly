@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-09b-handoff",
+  "currentStage": "v3-vocabulary-pilot",
   "stages": [
     {
       "id": "foundation",
@@ -2129,6 +2129,53 @@
         "docs/competition/prompt-history/v3-09b-handoff/original-prompt.txt"
       ],
       "reportRefs": [],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-vocabulary-pilot",
+      "phase": "Wortly-V3.0",
+      "title": "A1–B2 词汇与双例句样本",
+      "module": "词汇",
+      "coreIteration": true,
+      "allowedPaths": [
+        "TASKS.md",
+        "src/app/App.tsx",
+        "src/content/lexicon/v3-pilot.json",
+        "src/domain/lexicon/schema.ts",
+        "src/domain/lexicon/example-sets.ts",
+        "src/domain/lexicon/example-sets.test.ts",
+        "src/domain/lexicon/release-audit.ts",
+        "src/features/lexicon/WordCard.tsx",
+        "src/features/lexicon/WordCard.test.tsx",
+        "src/features/lexicon/labels.ts",
+        "src/features/lexicon/VocabularySamplePage.tsx",
+        "src/features/speech/Speech.tsx",
+        "src/styles/app.css",
+        "docs/v3-vocabulary/README.md",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/stages.json",
+        "docs/competition/prompt-history/v3-vocabulary-pilot/",
+        "docs/competition/checkpoints/v3-vocabulary-pilot.json",
+        "docs/competition/test-results/2026-12-01T16-29-48-890Z-typecheck.json",
+        "docs/competition/test-results/2026-12-01T16-29-48-890Z-typecheck.log",
+        "docs/competition/test-results/2026-12-01T16-33-06-210Z-build.json",
+        "docs/competition/test-results/2026-12-01T16-33-06-210Z-build.log",
+        "docs/competition/test-results/2026-12-02T14-02-34-697Z-build.json",
+        "docs/competition/test-results/2026-12-02T14-02-34-697Z-build.log"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-vocabulary-pilot/original-prompt.txt",
+        "docs/competition/prompt-history/v3-vocabulary-pilot/follow-up-2026-12-02T14-04-54-150Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-01T16-29-48-890Z-typecheck.json",
+        "docs/competition/test-results/2026-12-01T16-33-06-210Z-build.json",
+        "docs/competition/test-results/2026-12-02T14-02-34-697Z-build.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

@@ -2,13 +2,13 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-09b-handoff。
+当前阶段：Wortly-V3.0；当前归档任务：v3-vocabulary-pilot。
 
-索引覆盖的内容提交：603cdbfb41ec8e2bdd4d169cc798d2c744f124d4。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：0131806f0c49af3610f9249c8b1b516a5e97a910。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
-- 核心功能迭代候选：13/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 核心功能迭代候选：14/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
 - 已确认完整原始 Prompt 链：0/至少 3 次。
 - Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
 - README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
@@ -69,6 +69,7 @@
 - **语法中心人工验收修订**： [Prompt](prompt-history/v3-04b-teaching-review/original-prompt.txt) · [工作摘要](prompt-history/v3-04b-teaching-review/work-summary.md) · [可见消息](prompt-history/v3-04b-teaching-review/visible-messages-2026-11-30T15-06-39-228Z.md) · 待手动导出
 - **分级语法课程与原创题库生产**： [Prompt](prompt-history/v3-09b/original-prompt.txt) · [工作摘要](prompt-history/v3-09b/work-summary.md) · [可见消息](prompt-history/v3-09b/visible-messages-2026-12-01T01-57-10-193Z.md) · 待手动导出
 - **四级语法成果集成与验收交接**： [Prompt](prompt-history/v3-09b-handoff/original-prompt.txt) · [工作摘要](prompt-history/v3-09b-handoff/work-summary.md) · [可见消息](prompt-history/v3-09b-handoff/visible-messages-2026-12-01T14-34-34-371Z.md) · 待手动导出
+- **A1–B2 词汇与双例句样本**： [Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt) · [工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md) · [可见消息](prompt-history/v3-vocabulary-pilot/visible-messages-2026-12-02T14-06-30-764Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -516,6 +517,9 @@
 - [typecheck](test-results/2026-11-30T10-09-55-693Z-typecheck.json)：退出码 0，2026-11-30T10:09:55.693Z，15082ms；[原始输出](test-results/2026-11-30T10-09-55-693Z-typecheck.log)
 - [typecheck](test-results/2026-11-30T15-08-28-003Z-typecheck.json)：退出码 0，2026-11-30T15:08:28.003Z，10449ms；[原始输出](test-results/2026-11-30T15-08-28-003Z-typecheck.log)
 - [typecheck](test-results/2026-12-01T11-23-23-760Z-typecheck.json)：退出码 0，2026-12-01T11:23:23.760Z，10863ms；[原始输出](test-results/2026-12-01T11-23-23-760Z-typecheck.log)
+- [typecheck](test-results/2026-12-01T16-29-48-890Z-typecheck.json)：退出码 2，2026-12-01T16:29:48.890Z，12498ms；[原始输出](test-results/2026-12-01T16-29-48-890Z-typecheck.log)
+- [build](test-results/2026-12-01T16-33-06-210Z-build.json)：退出码 0，2026-12-01T16:33:06.210Z，15781ms；[原始输出](test-results/2026-12-01T16-33-06-210Z-build.log)
+- [build](test-results/2026-12-02T14-02-34-697Z-build.json)：退出码 0，2026-12-02T14:02:34.697Z，21253ms；[原始输出](test-results/2026-12-02T14-02-34-697Z-build.log)
 
 ## 快速入口
 

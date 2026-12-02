@@ -549,3 +549,10 @@
 {"recordedAt":"2026-12-01T14:32:37.138Z","type":"stage_started","stageId":"v3-09b-handoff","startHead":"de1abd4c3f11cb4f459a3a5735043baf12550e3c"}
 {"recordedAt":"2026-12-01T14:34:34.375Z","type":"visible_messages_captured","stageId":"v3-09b-handoff"}
 {"recordedAt":"2026-12-01T14:36:20.593Z","type":"git_commit","hash":"603cdbfb41ec8e2bdd4d169cc798d2c744f124d4","stageId":"v3-09b-handoff"}
+{"recordedAt":"2026-12-01T16:24:04.915Z","type":"stage_started","stageId":"v3-vocabulary-pilot","startHead":"951a7cd2e5517bc687178680018b4952e495ae1d"}
+{"recordedAt":"2026-12-01T16:30:01.400Z","type":"test_recorded","stageId":"v3-vocabulary-pilot","profile":"typecheck","exitCode":2}
+{"recordedAt":"2026-12-01T16:33:22.001Z","type":"test_recorded","stageId":"v3-vocabulary-pilot","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-02T14:02:55.958Z","type":"test_recorded","stageId":"v3-vocabulary-pilot","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-02T14:04:54.157Z","type":"followup_captured","stageId":"v3-vocabulary-pilot"}
+{"recordedAt":"2026-12-02T14:06:30.767Z","type":"visible_messages_captured","stageId":"v3-vocabulary-pilot"}
+{"recordedAt":"2026-12-02T14:08:10.569Z","type":"git_commit","hash":"0131806f0c49af3610f9249c8b1b516a5e97a910","stageId":"v3-vocabulary-pilot"}

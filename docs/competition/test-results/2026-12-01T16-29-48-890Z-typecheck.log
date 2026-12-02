@@ -1,0 +1,11 @@
+
+> wortly@2.1.0 typecheck
+> tsc -b
+
+src/domain/lexicon/example-sets.test.ts(38,48): error TS2345: Argument of type '{ de: string; zh: string; } | undefined' is not assignable to parameter of type 'object | any[]'.
+  Type 'undefined' is not assignable to type 'object | any[]'.
+src/domain/lexicon/example-sets.test.ts(47,5): error TS2532: Object is possibly 'undefined'.
+src/domain/lexicon/example-sets.test.ts(50,5): error TS2532: Object is possibly 'undefined'.
+src/domain/lexicon/example-sets.test.ts(51,7): error TS2532: Object is possibly 'undefined'.
+src/domain/lexicon/example-sets.test.ts(54,5): error TS2532: Object is possibly 'undefined'.
+src/features/lexicon/VocabularySamplePage.tsx(41,10): error TS2741: Property 'description' is missing in type '{ title: string; }' but required in type '{ title: string; description: string; children?: ReactNode; }'.

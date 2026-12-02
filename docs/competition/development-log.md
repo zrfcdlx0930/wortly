@@ -416,7 +416,15 @@
 - [实际工作摘要](prompt-history/v3-09b-handoff/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09b-handoff/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：603cdbf。
+- 已关联提交：603cdbf、951a7cd。
+
+## v3-vocabulary-pilot · A1–B2 词汇与双例句样本
+
+- 阶段：Wortly-V3.0；模块：词汇。
+- [实际工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md)
+- [原始 Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：0131806。
 
 ## 本地归档事件
 
@@ -971,3 +979,10 @@
 - 2026-12-01T14:32:37.138Z · stage_started · v3-09b-handoff
 - 2026-12-01T14:34:34.375Z · visible_messages_captured · v3-09b-handoff
 - 2026-12-01T14:36:20.593Z · git_commit · v3-09b-handoff · 603cdbfb41ec8e2bdd4d169cc798d2c744f124d4
+- 2026-12-01T16:24:04.915Z · stage_started · v3-vocabulary-pilot
+- 2026-12-01T16:30:01.400Z · test_recorded · v3-vocabulary-pilot
+- 2026-12-01T16:33:22.001Z · test_recorded · v3-vocabulary-pilot
+- 2026-12-02T14:02:55.958Z · test_recorded · v3-vocabulary-pilot
+- 2026-12-02T14:04:54.157Z · followup_captured · v3-vocabulary-pilot
+- 2026-12-02T14:06:30.767Z · visible_messages_captured · v3-vocabulary-pilot
+- 2026-12-02T14:08:10.569Z · git_commit · v3-vocabulary-pilot · 0131806f0c49af3610f9249c8b1b516a5e97a910
