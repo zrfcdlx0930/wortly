@@ -46,7 +46,7 @@ describe('均衡候选词库新增动词', () => {
       expect(
         screen.queryByText('复数', { exact: true }),
       ).not.toBeInTheDocument()
-      expect(screen.getAllByText('published').length).toBeGreaterThan(0)
+      expect(screen.queryByText('来源与审核说明')).not.toBeInTheDocument()
     },
   )
 })
@@ -106,7 +106,7 @@ describe('不同词性的分层词卡', () => {
     const user = userEvent.setup()
     render(<WordCard entry={findEntry('wl-0001')!} />)
     const front = within(screen.getByRole('group', { name: '词卡正面' }))
-    expect(front.getByText('published')).toBeVisible()
+    expect(front.getByText('名词 · A1')).toBeVisible()
     expect(front.getByText('der')).toBeVisible()
     expect(screen.getByText('苹果')).not.toBeVisible()
     await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
@@ -143,13 +143,10 @@ describe('不同词性的分层词卡', () => {
     await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
     expect(screen.getByText('日常表示『水』时通常不用复数')).toBeVisible()
     expect(screen.queryByText(/Wässer/)).not.toBeInTheDocument()
-    const summary = screen.getByText('复数教学范围与待核说明')
-    await user.click(summary)
-    expect(screen.getByText('不适用', { exact: true })).toBeVisible()
-    expect(screen.getByText(/特殊用法保留内部审核记录/)).toBeVisible()
-    expect(screen.queryByText(/Wässer/)).not.toBeInTheDocument()
-    await user.click(summary)
-    expect(screen.getByText(/特殊用法保留内部审核记录/)).not.toBeVisible()
+    expect(screen.queryByText('复数教学范围与待核说明')).not.toBeInTheDocument()
+    expect(
+      screen.queryByText(/特殊用法保留内部审核记录/),
+    ).not.toBeInTheDocument()
   })
   it('没有展示提示的待核字段仍使用原来的安全显示', async () => {
     const user = userEvent.setup()
@@ -163,7 +160,9 @@ describe('不同词性的分层词卡', () => {
     entry.review = { status: 'draft', pendingChecks: ['合成安全夹具'] }
     render(<WordCard entry={entry} />)
     await user.click(screen.getByRole('button', { name: '翻卡查看释义' }))
-    expect(screen.getByText('待核实', { exact: true })).toBeVisible()
-    expect(screen.getByText(/合成待核字段/)).toBeVisible()
+    expect(screen.getByText('暂无资料', { exact: true })).toBeVisible()
+    expect(
+      screen.queryByText(/合成待核字段|合成安全夹具/),
+    ).not.toBeInTheDocument()
   })
 })

@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-vocabulary-pilot。
+当前阶段：Wortly-V3.0；当前归档任务：v3-09a。
 
-索引覆盖的内容提交：25f766bb7abf2d4acbee7b3afbd54a67c5c7146f。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：57055c9e745d25c8775fac3b6e242752f1015502。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -70,6 +70,7 @@
 - **分级语法课程与原创题库生产**： [Prompt](prompt-history/v3-09b/original-prompt.txt) · [工作摘要](prompt-history/v3-09b/work-summary.md) · [可见消息](prompt-history/v3-09b/visible-messages-2026-12-01T01-57-10-193Z.md) · 待手动导出
 - **四级语法成果集成与验收交接**： [Prompt](prompt-history/v3-09b-handoff/original-prompt.txt) · [工作摘要](prompt-history/v3-09b-handoff/work-summary.md) · [可见消息](prompt-history/v3-09b-handoff/visible-messages-2026-12-01T14-34-34-371Z.md) · 待手动导出
 - **A1–B2 词汇与双例句样本**： [Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt) · [工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md) · [可见消息](prompt-history/v3-vocabulary-pilot/visible-messages-2026-12-02T14-06-30-764Z.md) · 待手动导出
+- **分级词库与双例句生产**： [Prompt](prompt-history/v3-09a/original-prompt.txt) · [工作摘要](prompt-history/v3-09a/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

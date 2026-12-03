@@ -217,6 +217,20 @@ const conjunction = z
   })
   .strict()
 
+const functionWord = z
+  .object({
+    ...base,
+    partOfSpeech: z.enum([
+      'pronoun',
+      'determiner',
+      'numeral',
+      'interjection',
+      'particle',
+    ]),
+    grammar: z.object({ usage: fieldSchema(text) }).strict(),
+  })
+  .strict()
+
 export const entrySchema = z
   .discriminatedUnion('partOfSpeech', [
     noun,
@@ -225,6 +239,7 @@ export const entrySchema = z
     adverb,
     preposition,
     conjunction,
+    functionWord,
   ])
   .superRefine((entry, ctx) => {
     if (

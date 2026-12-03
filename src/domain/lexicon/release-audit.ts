@@ -120,6 +120,11 @@ function requiredFacts(entry: LexiconEntry): Record<string, string | string[]> {
       adverb: 'Adverb',
       preposition: 'Präposition',
       conjunction: 'Konjunktion',
+      pronoun: 'Pronomen',
+      determiner: 'Artikelwort',
+      numeral: 'Numerale',
+      interjection: 'Interjektion',
+      particle: 'Partikel',
     }[entry.partOfSpeech],
   }
 }

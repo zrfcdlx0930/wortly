@@ -35,7 +35,7 @@ export function App() {
   const location = useLocation()
   const scope =
     (import.meta.env.DEV &&
-      /^\/words\/samples(?:\/|$)/.test(location.pathname)) ||
+      /^\/words\/(samples|vocabulary)(?:\/|$)/.test(location.pathname)) ||
     /^\/(learn|review|reinforce|study|gender|grammar|settings|records)\/demo(?:\/|$)/.test(
       location.pathname,
     )
@@ -167,6 +167,16 @@ function AppShell() {
               element={
                 <Suspense fallback={<p role="status">正在打开词汇样本…</p>}>
                   <VocabularySamplePage />
+                </Suspense>
+              }
+            />
+          )}
+          {VocabularySamplePage && (
+            <Route
+              path="/words/vocabulary/:wordId?"
+              element={
+                <Suspense fallback={<p role="status">正在打开词汇预览…</p>}>
+                  <VocabularySamplePage production />
                 </Suspense>
               }
             />

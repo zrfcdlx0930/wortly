@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { studyLevelSchema } from '../lexicon/study-levels'
+import { studyLevelSchema } from '../lexicon/study-levels.ts'
 
 const text = z.string().trim().min(1)
 export const grammarId = z.string().regex(/^[a-z][a-z0-9-]{0,79}$/)

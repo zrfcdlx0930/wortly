@@ -219,8 +219,8 @@ export default function GrammarPage({
           </Link>
         </PageHeading>
         <p className="demo-notice">
-          <span className="demo-label">教学样本</span>
-          讲解供验收。分步练习使用演示记录。
+          <span className="demo-label">演示练习</span>
+          分步练习使用独立的演示进度。
         </p>
         <Explanation point={nounGenderLesson} />
         <Link
@@ -402,7 +402,7 @@ export default function GrammarPage({
           )}
         </PageHeading>
         {scope === 'demo' && (
-          <DemoNotice>课程讲解与练习供验收，进度保存在独立演示库。</DemoNotice>
+          <DemoNotice>练习进度保存在演示模式中。</DemoNotice>
         )}
         {alert}
         {practice ? (

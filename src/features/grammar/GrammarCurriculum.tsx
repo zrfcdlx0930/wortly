@@ -120,9 +120,7 @@ export function GrammarCurriculum({
       <ArrowRight size={18} aria-hidden="true" />
     </Link>
   )
-  const notice = demo && (
-    <DemoNotice>课程样本供验收。练习进度保存在独立演示库。</DemoNotice>
-  )
+  const notice = demo && <DemoNotice>练习进度保存在演示模式中。</DemoNotice>
 
   if (weakPage) {
     const errors = current.attempts
@@ -291,7 +289,7 @@ export function GrammarCurriculum({
                       </Link>
                     )}
                     {!article && !available && (
-                      <span className="grammar-unavailable">待发布</span>
+                      <span className="grammar-unavailable">暂未开放</span>
                     )}
                   </div>
                 </li>

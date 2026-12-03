@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 test('A1 新课在演示里用现有讲解、判分和备份边界', async ({ page }) => {
   await page.goto('/#/grammar/modules/nouns?level=A1')
   const item = page.getByRole('listitem').filter({ hasText: '不定冠词和 kein' })
-  await expect(item).toContainText('待发布')
+  await expect(item).toContainText('暂未开放')
   await page.getByRole('link', { name: '体验本模块样本' }).click()
   await item.getByRole('link', { name: '查看讲解' }).click()
   await expect(
@@ -21,7 +21,7 @@ test('A1 新课在演示里用现有讲解、判分和备份边界', async ({ pa
     page.locator('.grammar-question').getByRole('status'),
   ).toContainText('回答正确')
   await page.goto('/#/grammar/modules/nouns?level=A1')
-  await expect(item).toContainText('待发布')
+  await expect(item).toContainText('暂未开放')
 })
 
 test('A2 第二分词讲解与短轮练习使用新题', async ({ page }) => {

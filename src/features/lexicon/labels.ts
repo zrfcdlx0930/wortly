@@ -7,6 +7,11 @@ export const partOfSpeechNames = {
   adverb: '副词',
   preposition: '介词',
   conjunction: '连词',
+  pronoun: '代词',
+  determiner: '限定词',
+  numeral: '数词',
+  interjection: '感叹词',
+  particle: '小品词',
 } as const
 
 export function partOfSpeechLabel(entry: LexiconEntry): string {

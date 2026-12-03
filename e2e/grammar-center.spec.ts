@@ -48,7 +48,7 @@ test('语法是一级导航，正式目录标发布状态，键盘可筛选与�
   const present = page
     .getByRole('listitem')
     .filter({ hasText: '动词现在时变位' })
-  await expect(present.getByText('待发布')).toBeVisible()
+  await expect(present.getByText('暂未开放')).toBeVisible()
   await expect(present.getByRole('link')).toHaveCount(0)
   await expect(page.getByRole('heading', { name: '反身动词' })).toHaveCount(0)
   await page.getByRole('link', { name: '体验本模块样本' }).click()
@@ -148,7 +148,7 @@ test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习',
     '#/grammar/modules/nouns?level=A1',
   )
   await expect(toModule.locator('svg')).toHaveCount(1)
-  await expect(page.getByText('教学样本', { exact: true })).toBeVisible()
+  await expect(page.getByText('演示练习', { exact: true })).toBeVisible()
   await expect(
     page
       .getByRole('table', { name: '定冠词如何随格与单复数变化' })

@@ -72,16 +72,7 @@ export function ThemePage() {
                     {partOfSpeechLabel(entry)} · {entry.meaningsZh.join('；')}
                   </p>
                 </div>
-                <div className="entry-row-meta">
-                  <span className="draft-badge">
-                    {entry.review.status === 'draft'
-                      ? 'draft · 待正式确认'
-                      : entry.review.status === 'reviewed'
-                        ? 'reviewed · 未发布'
-                        : 'published'}
-                  </span>
-                  <ArrowRight size={20} aria-hidden="true" />
-                </div>
+                <ArrowRight size={20} aria-hidden="true" />
               </Link>
             </li>
           ))}

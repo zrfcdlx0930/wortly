@@ -37,26 +37,29 @@ function FieldValue<T>({
   render: (value: T) => ReactNode
 }) {
   if (field.state === 'provided') return <>{render(field.value)}</>
-  const label = {
-    missing: '缺失',
-    'pending-verification': '待核实',
-    'not-applicable': '不适用',
-    'no-form': '无此形式',
-  }[field.state]
-  return (
-    <span className="field-status">
-      <strong>{label}</strong>
-      {field.state === 'pending-verification' &&
-        field.candidate !== undefined && (
-          <span className="field-candidate">
-            候选：{render(field.candidate)}
-          </span>
-        )}
-      <span>{field.reason}</span>
-    </span>
-  )
+  if (field.state === 'no-form') return <>无此形式</>
+  if (field.state === 'not-applicable') return <>不适用</>
+  return <>暂无资料</>
 }
 const german = (value: string) => <span lang="de">{value}</span>
+
+// 这些文案只供展示，已发布词条及其审核快照保持原样。
+const teachingNotes: Record<string, string> = {
+  'wl-0001': '复数有变音 ä，记忆时把冠词和名词一起读。',
+  'wl-0002': '复数有变音 ü 和词尾 -er。',
+  'wl-0003': '这里表示住宅，复数有变音和词尾 -er。',
+  'wl-0004': '这里表示日常饮用的水。',
+  'wl-0006': 'zur Schule gehen 表示去学校，zur 是 zu der 的缩合。',
+  'wl-0008': '在 ist klein 中作表语。放到名词前时要按格、性和数加词尾。',
+  'wl-0009': '表示交通方式或陪伴时，mit 后的名词短语用第三格。',
+  'wl-0034': '可以指普通朋友，也可以指男朋友，具体看语境。',
+  'wl-0049': '这里指火车，复数是 Züge。',
+  'wl-0050': '使用德国标准拼写 ß，复数是 Straßen。',
+  'wl-0065': 'Hausaufgaben machen 表示做作业，Hausaufgaben 是复数。',
+  'wl-0077': '这里泛指音乐，日常用法通常为单数。',
+  'wl-0079': '这里指电影，复数是 Filme。',
+  'wl-0080': 'gern 修饰动词，表示喜欢做某事。gerne 也是常见写法。',
+}
 
 function Grammar({ entry }: { entry: LexiconEntry }) {
   switch (entry.partOfSpeech) {
@@ -74,7 +77,7 @@ function Grammar({ entry }: { entry: LexiconEntry }) {
             <p>
               <FieldValue
                 field={entry.grammar.formNote}
-                render={(value) => value}
+                render={(value) => teachingNotes[entry.id] ?? value}
               />
             </p>
           )}
@@ -112,7 +115,10 @@ function Grammar({ entry }: { entry: LexiconEntry }) {
             </dl>
           )}
           <p>
-            <FieldValue field={entry.grammar.usage} render={(value) => value} />
+            <FieldValue
+              field={entry.grammar.usage}
+              render={(value) => teachingNotes[entry.id] ?? value}
+            />
           </p>
         </>
       )
@@ -120,13 +126,21 @@ function Grammar({ entry }: { entry: LexiconEntry }) {
     case 'adverb':
     case 'preposition':
     case 'conjunction':
+    case 'pronoun':
+    case 'determiner':
+    case 'numeral':
+    case 'interjection':
+    case 'particle':
       return (
         <p>
           {entry.partOfSpeech === 'conjunction' &&
             (entry.grammar.kind === 'coordinating'
               ? '并列连词。'
               : '从属连词。')}
-          <FieldValue field={entry.grammar.usage} render={(value) => value} />
+          <FieldValue
+            field={entry.grammar.usage}
+            render={(value) => teachingNotes[entry.id] ?? value}
+          />
         </p>
       )
   }
@@ -165,22 +179,6 @@ export function WordCard({
       <div className="word-card-meta">
         <span>
           {partOfSpeechLabel(entry)} · {entry.cefr}
-          {usage === 'learning'
-            ? ''
-            : usage === 'learning-demo'
-              ? '夹具'
-              : entry.review.status === 'published'
-                ? ''
-                : '候选'}
-        </span>
-        <span className="draft-badge">
-          {usage === 'learning-demo'
-            ? '隔离夹具 · 未审核'
-            : (exampleSet?.review.status ?? entry.review.status) === 'draft'
-              ? 'draft · 待正式确认'
-              : entry.review.status === 'reviewed'
-                ? 'reviewed · 未发布'
-                : 'published'}
         </span>
       </div>
       <div className="word-identity">
@@ -188,7 +186,7 @@ export function WordCard({
           <span className="article">
             {entry.grammar.article.state === 'provided'
               ? german(entry.grammar.article.value)
-              : '冠词待核实'}
+              : '冠词暂无资料'}
           </span>
         )}
         <div className="word-heading-row">
@@ -228,18 +226,7 @@ export function WordCard({
                 <div>
                   <dt>复数</dt>
                   <dd>
-                    {entry.grammar.pluralDisplayNote ? (
-                      <>
-                        <p>{entry.grammar.pluralDisplayNote}</p>
-                        <details className="entry-sources">
-                          <summary>复数教学范围与待核说明</summary>
-                          <FieldValue
-                            field={entry.grammar.plural}
-                            render={german}
-                          />
-                        </details>
-                      </>
-                    ) : (
+                    {entry.grammar.pluralDisplayNote ?? (
                       <FieldValue
                         field={entry.grammar.plural}
                         render={german}
@@ -317,7 +304,7 @@ export function WordCard({
   return (
     <FlipCardSurface
       className={`word-card lexicon-word-card ${usage !== 'preview' ? 'learning-word-card' : ''}`}
-      label={`${usage === 'preview' ? (entry.review.status === 'published' ? '' : '候选') : '学习'}词卡：${entry.lemma}`}
+      label={`词卡：${entry.lemma}`}
       contentId={contentId}
       front={face(false)}
       reverse={face(true)}
@@ -336,46 +323,6 @@ export function WordCard({
         <ArrowClockwise size={18} aria-hidden="true" />
         {back ? '回到正面' : '翻卡查看释义'}
       </Button>
-      <details className="entry-sources">
-        <summary>来源与审核说明</summary>
-        <div>
-          <p>
-            内容版本 {entry.contentVersion} · {entry.id}
-            。自动校验不等于人工语言审核。
-            {entry.review.status === 'published' &&
-              '本版本依据项目负责人独立核验声明及发布决定；未登记第三方专家核验。'}
-          </p>
-          {exampleSet && (
-            <p>双例句版本 {exampleSet.exampleSetVersion} · 草稿待语言审核。</p>
-          )}
-          {entry.review.pendingChecks.length > 0 && (
-            <ul>
-              {entry.review.pendingChecks.map((note) => (
-                <li key={note}>{note}</li>
-              ))}
-            </ul>
-          )}
-          {entry.sources.map((source) => (
-            <div className="source-record" key={source.title}>
-              {source.url ? (
-                <a href={source.url} target="_blank" rel="noreferrer">
-                  {source.title}（需联网）
-                </a>
-              ) : (
-                <strong>{source.title}</strong>
-              )}
-              <p>
-                {source.license.status === 'permission-recorded'
-                  ? '许可有记录'
-                  : source.license.status === 'pending'
-                    ? '发布授权待确认'
-                    : '参考许可未评估'}
-                ：{source.license.note}
-              </p>
-            </div>
-          ))}
-        </div>
-      </details>
     </FlipCardSurface>
   )
 }

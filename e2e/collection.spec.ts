@@ -21,7 +21,7 @@ test('许可原文可从设置打开并在生产缓存后离线读取', async ({
   await expect(page.locator('body')).toContainText('SIL OPEN FONT LICENSE')
 })
 
-test('八主题200个稳定ID不重复；80已发布与120草稿预览隔离', async ({ page }) => {
+test('八主题200个稳定ID不重复，词汇列表隐藏审计状态', async ({ page }) => {
   const ids = new Set<string>()
   for (const theme of [
     'greetings',
@@ -36,11 +36,8 @@ test('八主题200个稳定ID不重复；80已发布与120草稿预览隔离', a
     await page.goto(`/#/library/${theme}`)
     const words = candidates.entries.filter((entry) => entry.themeId === theme)
     await expect(page.locator('.entry-list li')).toHaveCount(words.length)
-    await expect(page.locator('.draft-badge')).toHaveCount(words.length)
-    await expect(page.locator('.draft-badge')).toHaveText(
-      words.map((word) =>
-        word.review.status === 'published' ? 'published' : 'draft · 待正式确认',
-      ),
+    await expect(page.locator('.entry-list')).not.toContainText(
+      /published|reviewed|待正式确认/,
     )
     for (const href of await page
       .locator('.entry-link')

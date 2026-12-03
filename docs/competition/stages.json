@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-vocabulary-pilot",
+  "currentStage": "v3-09a",
   "stages": [
     {
       "id": "foundation",
@@ -2176,6 +2176,50 @@
         "docs/competition/test-results/2026-12-01T16-33-06-210Z-build.json",
         "docs/competition/test-results/2026-12-02T14-02-34-697Z-build.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-09a",
+      "phase": "Wortly-V3.0",
+      "title": "分级词库与双例句生产",
+      "module": "词汇",
+      "coreIteration": false,
+      "allowedPaths": [
+        "PRODUCT.md",
+        "TASKS.md",
+        "docs/v3-vocabulary/",
+        "docs/v3-04-grammar/authoring.md",
+        "src/app/App.tsx",
+        "src/content/lexicon/production/",
+        "src/domain/lexicon/",
+        "src/domain/grammar/catalog.ts",
+        "src/features/lexicon/",
+        "src/features/grammar/GrammarPage.tsx",
+        "src/features/grammar/GrammarCurriculum.tsx",
+        "src/styles/app.css",
+        "src/styles/flip-card.css",
+        "e2e/collection.spec.ts",
+        "e2e/lexicon.spec.ts",
+        "e2e/v21-lexicon.spec.ts",
+        "e2e/grammar-production.spec.ts",
+        "scripts/validate-vocabulary.mjs",
+        "package.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/stages.json",
+        "docs/competition/prompt-history/v3-09a/",
+        "docs/competition/checkpoints/v3-09a.json",
+        "docs/competition/test-results/",
+        "e2e/grammar-center.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-09a/original-prompt.txt",
+        "docs/competition/prompt-history/v3-09a/follow-up-2026-12-03T02-22-33-218Z.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

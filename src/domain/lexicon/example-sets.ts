@@ -1,13 +1,13 @@
 import { z } from 'zod'
-import { grammarId } from '../grammar/catalog'
-import { studyLevels } from './study-levels'
+import { grammarId } from '../grammar/catalog.ts'
+import { studyLevels } from './study-levels.ts'
 import {
   bilingualExampleSchema,
   lexiconEntryIdSchema,
   lexiconLemmaKey,
   validateLexicon,
-} from './schema'
-import type { LexiconEntry } from './schema'
+} from './schema.ts'
+import type { LexiconEntry } from './schema.ts'
 
 const example = bilingualExampleSchema.extend({
   id: z.string().regex(/^wl-\d{4}-(basic|advanced)$/),

@@ -17,14 +17,8 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
       await page.goto('/#/words/' + id)
       const card = page.getByRole('article', { name: '词卡：' + lemma })
       await page.getByRole('button', { name: '翻卡查看释义' }).click()
-      await expect(
-        card
-          .getByRole('group', { name: '词卡背面' })
-          .getByText('published', { exact: true }),
-      ).toBeVisible()
+      await expect(card).not.toContainText(/来源与审核说明|published|内部审核/)
       await expect(page.getByText(note, { exact: false })).toBeVisible()
-      await page.getByText('复数教学范围与待核说明').click()
-      await expect(page.getByText('不适用', { exact: true })).toBeVisible()
       await expect(page.locator('.field-candidate')).toHaveCount(0)
       await expect(card).not.toContainText(
         /Wässer|Milche|Milchen|Musiken|Sporte/,
@@ -95,11 +89,8 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(page).toHaveURL(/#\/words\/wl-0001\?theme=food$/)
   await expect(page.getByText('词库浏览', { exact: true })).toBeVisible()
   await expect(
-    page
-      .getByRole('article', { name: '词卡：Apfel' })
-      .getByRole('group', { name: '词卡正面' })
-      .getByText('published', { exact: true }),
-  ).toBeVisible()
+    page.getByRole('article', { name: '词卡：Apfel' }),
+  ).not.toContainText(/published|来源与审核说明/)
   const flip = page.getByRole('button', { name: '翻卡查看释义' })
   await flip.focus()
   await page.keyboard.press('Enter')
@@ -119,13 +110,7 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await expect(page.getByText('日常表示『水』时通常不用复数')).toBeVisible()
   await expect(page.locator('.field-candidate')).not.toBeVisible()
-  const pluralDetails = page.getByText('复数教学范围与待核说明')
-  await pluralDetails.focus()
-  await page.keyboard.press('Space')
-  await expect(page.getByText('不适用', { exact: true })).toBeVisible()
-  await expect(page.locator('.field-candidate')).toHaveCount(0)
-  await page.keyboard.press('Space')
-  await expect(page.locator('.field-candidate')).not.toBeVisible()
+  await expect(page.getByText('复数教学范围与待核说明')).toHaveCount(0)
   await page.getByRole('link', { name: '上一个词', exact: true }).click()
   await expect(page.getByRole('button', { name: '翻卡查看释义' })).toBeVisible()
 
@@ -192,12 +177,6 @@ for (const [width, height] of [
         grammar: true,
       },
       { route: '/words/wl-0004', name: 'pending-field', back: true },
-      {
-        route: '/words/wl-0004',
-        name: 'pending-details',
-        back: true,
-        pluralDetails: true,
-      },
     ]
     for (const state of states) {
       await page.goto(`/#${state.route}`)
@@ -214,8 +193,6 @@ for (const [width, height] of [
       if (state.back)
         await page.getByRole('button', { name: '翻卡查看释义' }).click()
       if (state.grammar) await page.getByText('看看基础语法').click()
-      if (state.pluralDetails)
-        await page.getByText('复数教学范围与待核说明').click()
       const bounds = await page.evaluate(() => ({
         documentWidth: document.documentElement.scrollWidth,
         available: document.documentElement.clientWidth,
