@@ -5,6 +5,7 @@ import { compileVocabularyBatch } from './batch.ts'
 import { a1 } from './a1.ts'
 import { a1Extension } from './a1-extension.ts'
 import { a2 } from './a2.ts'
+import { a2Study } from './a2-study.ts'
 import { a2Services } from './a2-services.ts'
 import { a2Daily } from './a2-daily.ts'
 import { a2Extension } from './a2-extension.ts'
@@ -24,6 +25,7 @@ export const vocabularyBatches = [
   a2Extension,
   a2Daily,
   a2Services,
+  a2Study,
   b1,
   b1Extension,
   b1Situations,
