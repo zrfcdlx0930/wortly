@@ -9,6 +9,7 @@ import { a2Services } from './a2-services.ts'
 import { a2Daily } from './a2-daily.ts'
 import { a2Extension } from './a2-extension.ts'
 import { b1 } from './b1.ts'
+import { b1Social } from './b1-social.ts'
 import { b1Situations } from './b1-situations.ts'
 import { b1Extension } from './b1-extension.ts'
 import { b2 } from './b2.ts'
@@ -25,6 +26,7 @@ export const vocabularyBatches = [
   b1,
   b1Extension,
   b1Situations,
+  b1Social,
   b2,
   b2Extension,
   b2Topics,
