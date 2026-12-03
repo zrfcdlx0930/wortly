@@ -5,10 +5,11 @@ import { compileVocabularyBatch } from './batch.ts'
 import { a1 } from './a1.ts'
 import { a1Extension } from './a1-extension.ts'
 import { a2 } from './a2.ts'
+import { a2Extension } from './a2-extension.ts'
 import { b1 } from './b1.ts'
 import { b2 } from './b2.ts'
 
-export const vocabularyBatches = [a1, a1Extension, a2, b1, b2]
+export const vocabularyBatches = [a1, a1Extension, a2, a2Extension, b1, b2]
 
 export function validateVocabularyProduction(
   baseline: readonly LexiconEntry[],
