@@ -432,7 +432,7 @@
 - [实际工作摘要](prompt-history/v3-09a/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09a/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6b9a124、ea7b0b8、1271d68、ddea3e8、a6bc16e、675afab、75df3b4、f64f23d、9484f0e、749126d。
+- 已关联提交：6b9a124、ea7b0b8、1271d68、ddea3e8、a6bc16e、675afab、75df3b4、f64f23d、9484f0e、749126d、73b3b28。
 
 ## 本地归档事件
 
@@ -1009,3 +1009,4 @@
 - 2026-12-03T10:40:49.042Z · followup_captured · v3-09a
 - 2026-12-03T10:45:38.943Z · git_commit · v3-09a · 9484f0e7e73b9d3230f7d743a320789611e5994c
 - 2026-12-03T10:50:27.934Z · git_commit · v3-09a · 749126de3bba77549616ad742bf7f6c3f9bf6424
+- 2026-12-03T10:55:17.606Z · git_commit · v3-09a · 73b3b280348c8cdf1ceb8a2194d288b82388b6a3
