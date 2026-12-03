@@ -3,8 +3,9 @@ import { validateVocabularyPilot } from '../../../domain/lexicon/example-sets.ts
 import type { LexiconEntry } from '../../../domain/lexicon/schema.ts'
 import { compileVocabularyBatch } from './batch.ts'
 import { a1 } from './a1.ts'
+import { a2 } from './a2.ts'
 
-export const vocabularyBatches = [a1]
+export const vocabularyBatches = [a1, a2]
 
 export function validateVocabularyProduction(
   baseline: readonly LexiconEntry[],
