@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-09a。
 
-索引覆盖的内容提交：1271d6823aa0764cb168aabc4b23505a01347ea7。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ddea3e8192a336e121f8b707e50dd3c85ca459d6。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -70,7 +70,7 @@
 - **分级语法课程与原创题库生产**： [Prompt](prompt-history/v3-09b/original-prompt.txt) · [工作摘要](prompt-history/v3-09b/work-summary.md) · [可见消息](prompt-history/v3-09b/visible-messages-2026-12-01T01-57-10-193Z.md) · 待手动导出
 - **四级语法成果集成与验收交接**： [Prompt](prompt-history/v3-09b-handoff/original-prompt.txt) · [工作摘要](prompt-history/v3-09b-handoff/work-summary.md) · [可见消息](prompt-history/v3-09b-handoff/visible-messages-2026-12-01T14-34-34-371Z.md) · 待手动导出
 - **A1–B2 词汇与双例句样本**： [Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt) · [工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md) · [可见消息](prompt-history/v3-vocabulary-pilot/visible-messages-2026-12-02T14-06-30-764Z.md) · 待手动导出
-- **分级词库与双例句生产**： [Prompt](prompt-history/v3-09a/original-prompt.txt) · [工作摘要](prompt-history/v3-09a/work-summary.md) · 可见消息待保存 · 待手动导出
+- **分级词库与双例句生产**： [Prompt](prompt-history/v3-09a/original-prompt.txt) · [工作摘要](prompt-history/v3-09a/work-summary.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-03T02-38-52-038Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -521,6 +521,7 @@
 - [typecheck](test-results/2026-12-01T16-29-48-890Z-typecheck.json)：退出码 2，2026-12-01T16:29:48.890Z，12498ms；[原始输出](test-results/2026-12-01T16-29-48-890Z-typecheck.log)
 - [build](test-results/2026-12-01T16-33-06-210Z-build.json)：退出码 0，2026-12-01T16:33:06.210Z，15781ms；[原始输出](test-results/2026-12-01T16-33-06-210Z-build.log)
 - [build](test-results/2026-12-02T14-02-34-697Z-build.json)：退出码 0，2026-12-02T14:02:34.697Z，21253ms；[原始输出](test-results/2026-12-02T14-02-34-697Z-build.log)
+- [build](test-results/2026-12-03T02-39-15-607Z-build.json)：退出码 0，2026-12-03T02:39:15.607Z，13195ms；[原始输出](test-results/2026-12-03T02-39-15-607Z-build.log)
 
 ## 快速入口
 

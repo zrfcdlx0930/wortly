@@ -2184,7 +2184,7 @@
       "phase": "Wortly-V3.0",
       "title": "分级词库与双例句生产",
       "module": "词汇",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "PRODUCT.md",
         "TASKS.md",
@@ -2219,7 +2219,9 @@
         "docs/competition/prompt-history/v3-09a/original-prompt.txt",
         "docs/competition/prompt-history/v3-09a/follow-up-2026-12-03T02-22-33-218Z.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-03T02-39-15-607Z-build.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }
