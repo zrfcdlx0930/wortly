@@ -14,6 +14,7 @@ import { b1Situations } from './b1-situations.ts'
 import { b1Extension } from './b1-extension.ts'
 import { b2 } from './b2.ts'
 import { b2Topics } from './b2-topics.ts'
+import { b2Discourse } from './b2-discourse.ts'
 import { b2Extension } from './b2-extension.ts'
 
 export const vocabularyBatches = [
@@ -30,6 +31,7 @@ export const vocabularyBatches = [
   b2,
   b2Extension,
   b2Topics,
+  b2Discourse,
 ]
 
 export function validateVocabularyProduction(
