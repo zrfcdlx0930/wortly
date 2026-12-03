@@ -1,3 +1,4 @@
+import { b2Operations } from './b2-operations.ts'
 import { b1Reference } from './b1-reference.ts'
 import { b1Discussion } from './b1-discussion.ts'
 import { curriculumPoints } from '../../grammar/curriculum.ts'
@@ -38,6 +39,7 @@ export const vocabularyBatches = [
   b2Extension,
   b2Topics,
   b2Discourse,
+  b2Operations,
 ]
 
 export function validateVocabularyProduction(
