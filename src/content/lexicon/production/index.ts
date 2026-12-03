@@ -1,3 +1,4 @@
+import { b1Discussion } from './b1-discussion.ts'
 import { curriculumPoints } from '../../grammar/curriculum.ts'
 import { validateVocabularyPilot } from '../../../domain/lexicon/example-sets.ts'
 import type { LexiconEntry } from '../../../domain/lexicon/schema.ts'
@@ -30,6 +31,7 @@ export const vocabularyBatches = [
   b1Extension,
   b1Situations,
   b1Social,
+  b1Discussion,
   b2,
   b2Extension,
   b2Topics,
