@@ -1,3 +1,4 @@
+import { b2NuancedLanguage } from './b2-nuanced-language.ts'
 import { b2EducationEnvironment } from './b2-education-environment.ts'
 import { b2MediaMobility } from './b2-media-mobility.ts'
 import { b2UseCases } from './b2-use-cases.ts'
@@ -46,6 +47,7 @@ export const vocabularyBatches = [
   b2UseCases,
   b2MediaMobility,
   b2EducationEnvironment,
+  b2NuancedLanguage,
 ]
 
 export function validateVocabularyProduction(
