@@ -1,3 +1,4 @@
+import { b2CoreCompletion } from './b2-core-completion.ts'
 import { b2NuancedLanguage } from './b2-nuanced-language.ts'
 import { b2EducationEnvironment } from './b2-education-environment.ts'
 import { b2MediaMobility } from './b2-media-mobility.ts'
@@ -48,6 +49,7 @@ export const vocabularyBatches = [
   b2MediaMobility,
   b2EducationEnvironment,
   b2NuancedLanguage,
+  b2CoreCompletion,
 ]
 
 export function validateVocabularyProduction(

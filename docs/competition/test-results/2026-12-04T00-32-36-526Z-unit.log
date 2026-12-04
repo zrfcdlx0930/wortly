@@ -1,0 +1,17 @@
+
+> wortly@2.1.0 test
+> vitest run
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  40 passed (40)
+      Tests  254 passed (254)
+   Start at  09:32:37
+   Duration  15.62s (import 53%, environment 25%, tests 15%, setup 5%, transform 2%)
+
+Environment  jsdom was created 40 times · 53.23s total, 25% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+

@@ -1,0 +1,51 @@
+
+> wortly@2.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@2.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：200 条；draft 0，reviewed 0，published 200。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+
+> wortly@2.1.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+<script src="./appearance-init.js"> in "/index.html" can't be bundled without type="module" attribute
+✓ 4774 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                         0.48 kB
+dist/index.html                                                   0.96 kB │ gzip:   0.54 kB
+dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2     27.90 kB
+dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2         31.07 kB
+dist/assets/GrammarBackLink-9fqytKmr.css                          0.22 kB │ gzip:   0.17 kB
+dist/assets/GrammarPage-DMZc9zi9.css                              8.82 kB │ gzip:   1.89 kB
+dist/assets/index-CF0LF93N.css                                   62.43 kB │ gzip:  13.09 kB
+dist/assets/GrammarBackLink-CFdJISji.js                           0.27 kB │ gzip:   0.22 kB
+dist/assets/XCircle.es-NpMZkps9.js                                2.46 kB │ gzip:   0.79 kB
+dist/assets/StudyPage--oIEnL8y.js                                 3.62 kB │ gzip:   1.61 kB
+dist/assets/workbox-window.prod.es5-Bd17z0YL.js                   5.65 kB │ gzip:   2.20 kB
+dist/assets/GenderPage-ClBnHcnR.js                                7.00 kB │ gzip:   3.01 kB
+dist/assets/ReviewPage-BWNkz2zu.js                                8.69 kB │ gzip:   3.56 kB
+dist/assets/LearningPage-C1GALM8c.js                             11.41 kB │ gzip:   4.15 kB
+dist/assets/GrammarPage-5L_AvxJC.js                              45.81 kB │ gzip:  13.85 kB
+dist/assets/index-C_InsFLE.js                                   754.62 kB │ gzip: 259.22 kB
+dist/assets/LearningStatus-DDD9Smee.js                        1,288.83 kB │ gzip: 124.63 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 661ms
+
+PWA v2.0.0
+mode      generateSW
+precache  32 entries (2247.14 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-9c191d2f.js
