@@ -440,7 +440,7 @@
 - [实际工作摘要](prompt-history/v3-09a-handoff/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09a-handoff/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：8a78732。
 
 ## 本地归档事件
 
@@ -1038,3 +1038,5 @@
 - 2026-12-04T14:42:25.812Z · stage_started · v3-09a-handoff
 - 2026-12-04T14:42:51.259Z · test_recorded · v3-09a-handoff
 - 2026-12-04T14:43:55.896Z · test_recorded · v3-09a-handoff
+- 2026-12-04T14:48:27.917Z · visible_messages_captured · v3-09a-handoff
+- 2026-12-04T14:49:59.174Z · git_commit · v3-09a-handoff · 8a787329a3b6e5f874a01a8684170dda74ef6aa6

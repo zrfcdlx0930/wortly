@@ -593,3 +593,4 @@
 {"recordedAt":"2026-12-04T14:42:51.259Z","type":"test_recorded","stageId":"v3-09a-handoff","profile":"typecheck","exitCode":0}
 {"recordedAt":"2026-12-04T14:43:55.896Z","type":"test_recorded","stageId":"v3-09a-handoff","profile":"lexicon","exitCode":0}
 {"recordedAt":"2026-12-04T14:48:27.917Z","type":"visible_messages_captured","stageId":"v3-09a-handoff"}
+{"recordedAt":"2026-12-04T14:49:59.174Z","type":"git_commit","hash":"8a787329a3b6e5f874a01a8684170dda74ef6aa6","stageId":"v3-09a-handoff"}
