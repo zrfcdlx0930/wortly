@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-09a",
+  "currentStage": "v3-09a-handoff",
   "stages": [
     {
       "id": "foundation",
@@ -2226,6 +2226,39 @@
         "docs/competition/test-results/2026-12-03T02-39-15-607Z-build.json",
         "docs/competition/test-results/2026-12-04T00-32-36-526Z-unit.json",
         "docs/competition/test-results/2026-12-04T00-33-50-320Z-build.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-09a-handoff",
+      "phase": "Wortly-V3.0",
+      "title": "V3-09A 词库本地集成与人工审核交接",
+      "module": "词库集成与审核准备",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "docs/v3-vocabulary/review.md",
+        "docs/competition/checkpoints/v3-09a-handoff.json",
+        "docs/competition/development-log.md",
+        "docs/competition/evidence-index.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-09a-handoff/",
+        "docs/competition/stages.json",
+        "docs/competition/test-results/2026-12-04T14-42-42-244Z-typecheck.json",
+        "docs/competition/test-results/2026-12-04T14-42-42-244Z-typecheck.log",
+        "docs/competition/test-results/2026-12-04T14-43-55-022Z-lexicon.json",
+        "docs/competition/test-results/2026-12-04T14-43-55-022Z-lexicon.log",
+        "scripts/export-vocabulary-review.mjs",
+        "src/styles/app.css"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-09a-handoff/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-04T14-42-42-244Z-typecheck.json",
+        "docs/competition/test-results/2026-12-04T14-43-55-022Z-lexicon.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

@@ -1,0 +1,6 @@
+
+> wortly@2.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：200 条；draft 0，reviewed 0，published 200。
+自动校验不等于语言审核。AI草稿只能进入内容预览。

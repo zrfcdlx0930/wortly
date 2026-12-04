@@ -589,3 +589,7 @@
 {"recordedAt":"2026-12-04T00:34:03.016Z","type":"test_recorded","stageId":"v3-09a","profile":"build","exitCode":0}
 {"recordedAt":"2026-12-04T00:34:45.832Z","type":"visible_messages_captured","stageId":"v3-09a"}
 {"recordedAt":"2026-12-04T00:35:26.726Z","type":"git_commit","hash":"c4c67df85aac056e423959f5edc2fc5221e22d9f","stageId":"v3-09a"}
+{"recordedAt":"2026-12-04T14:42:25.812Z","type":"stage_started","stageId":"v3-09a-handoff","startHead":"a31373692a92e49d80df5d336c4433646cc42508"}
+{"recordedAt":"2026-12-04T14:42:51.259Z","type":"test_recorded","stageId":"v3-09a-handoff","profile":"typecheck","exitCode":0}
+{"recordedAt":"2026-12-04T14:43:55.896Z","type":"test_recorded","stageId":"v3-09a-handoff","profile":"lexicon","exitCode":0}
+{"recordedAt":"2026-12-04T14:48:27.917Z","type":"visible_messages_captured","stageId":"v3-09a-handoff"}

@@ -432,7 +432,15 @@
 - [实际工作摘要](prompt-history/v3-09a/work-summary.md)
 - [原始 Prompt](prompt-history/v3-09a/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6b9a124、ea7b0b8、1271d68、ddea3e8、a6bc16e、675afab、75df3b4、f64f23d、9484f0e、749126d、73b3b28、9727d40、70d659d、131de7b、b39f8f8、0746ee4、5a7294e、653f171、b33a59d、f456923、faad52c、c351d07、c4c67df。
+- 已关联提交：6b9a124、ea7b0b8、1271d68、ddea3e8、a6bc16e、675afab、75df3b4、f64f23d、9484f0e、749126d、73b3b28、9727d40、70d659d、131de7b、b39f8f8、0746ee4、5a7294e、653f171、b33a59d、f456923、faad52c、c351d07、c4c67df、a313736。
+
+## v3-09a-handoff · V3-09A 词库本地集成与人工审核交接
+
+- 阶段：Wortly-V3.0；模块：词库集成与审核准备。
+- [实际工作摘要](prompt-history/v3-09a-handoff/work-summary.md)
+- [原始 Prompt](prompt-history/v3-09a-handoff/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1027,3 +1035,6 @@
 - 2026-12-04T00:34:03.016Z · test_recorded · v3-09a
 - 2026-12-04T00:34:45.832Z · visible_messages_captured · v3-09a
 - 2026-12-04T00:35:26.726Z · git_commit · v3-09a · c4c67df85aac056e423959f5edc2fc5221e22d9f
+- 2026-12-04T14:42:25.812Z · stage_started · v3-09a-handoff
+- 2026-12-04T14:42:51.259Z · test_recorded · v3-09a-handoff
+- 2026-12-04T14:43:55.896Z · test_recorded · v3-09a-handoff

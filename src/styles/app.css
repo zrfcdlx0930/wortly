@@ -1989,6 +1989,11 @@ select {
 .vocabulary-sample-card {
   max-width: 920px;
 }
+/* 展开语法后固定点击位置，避免鼠标倾斜把链接移出指针。 */
+.vocabulary-sample-card .flip3d-scene:has(.grammar[open]) {
+  transform: none;
+  transition: none;
+}
 .vocabulary-review-picker {
   display: grid;
   gap: 8px;
