@@ -1,3 +1,4 @@
+import { b2MediaMobility } from './b2-media-mobility.ts'
 import { b2UseCases } from './b2-use-cases.ts'
 import { b2Operations } from './b2-operations.ts'
 import { b1Reference } from './b1-reference.ts'
@@ -42,6 +43,7 @@ export const vocabularyBatches = [
   b2Discourse,
   b2Operations,
   b2UseCases,
+  b2MediaMobility,
 ]
 
 export function validateVocabularyProduction(
