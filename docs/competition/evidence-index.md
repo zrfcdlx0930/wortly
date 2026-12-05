@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-09a-handoff。
+当前阶段：Wortly-V3.0；当前归档任务：v3-07。
 
-索引覆盖的内容提交：8a787329a3b6e5f874a01a8684170dda74ef6aa6。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：9f98693e4bbb22520a76f1078efff0ef71922426。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -72,6 +72,7 @@
 - **A1–B2 词汇与双例句样本**： [Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt) · [工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md) · [可见消息](prompt-history/v3-vocabulary-pilot/visible-messages-2026-12-02T14-06-30-764Z.md) · 待手动导出
 - **分级词库与双例句生产**： [Prompt](prompt-history/v3-09a/original-prompt.txt) · [工作摘要](prompt-history/v3-09a/work-summary.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-03T02-38-52-038Z.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-04T00-34-45-828Z.md) · 待手动导出
 - **V3-09A 词库本地集成与人工审核交接**： [Prompt](prompt-history/v3-09a-handoff/original-prompt.txt) · [工作摘要](prompt-history/v3-09a-handoff/work-summary.md) · [可见消息](prompt-history/v3-09a-handoff/visible-messages-2026-12-04T14-48-27-912Z.md) · 待手动导出
+- **品牌开屏**： [Prompt](prompt-history/v3-07/original-prompt.txt) · [工作摘要](prompt-history/v3-07/work-summary.md) · [可见消息](prompt-history/v3-07/visible-messages-2026-12-05T13-24-03-573Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -527,6 +528,8 @@
 - [build](test-results/2026-12-04T00-33-50-320Z-build.json)：退出码 0，2026-12-04T00:33:50.320Z，12690ms；[原始输出](test-results/2026-12-04T00-33-50-320Z-build.log)
 - [typecheck](test-results/2026-12-04T14-42-42-244Z-typecheck.json)：退出码 0，2026-12-04T14:42:42.244Z，9010ms；[原始输出](test-results/2026-12-04T14-42-42-244Z-typecheck.log)
 - [lexicon](test-results/2026-12-04T14-43-55-022Z-lexicon.json)：退出码 0，2026-12-04T14:43:55.022Z，868ms；[原始输出](test-results/2026-12-04T14-43-55-022Z-lexicon.log)
+- [build](test-results/2026-12-05T13-16-33-345Z-build.json)：退出码 0，2026-12-05T13:16:33.345Z，14272ms；[原始输出](test-results/2026-12-05T13-16-33-345Z-build.log)
+- [build](test-results/2026-12-05T13-21-18-760Z-build.json)：退出码 0，2026-12-05T13:21:18.760Z，12465ms；[原始输出](test-results/2026-12-05T13-21-18-760Z-build.log)
 
 ## 快速入口
 

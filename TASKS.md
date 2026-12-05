@@ -4,6 +4,8 @@
 
 ## 当前状态
 
+- V3-07 品牌开屏已完成本地实现与定向验证，分支 `codex/v3-splash`，基线 `d7e705e`，功能提交 `9f98693`。等待负责人体验。[本轮验证](docs/competition/prompt-history/v3-07/verification.md)
+
 - V3-09A 已通过负责人产品体验及抽样验收。`codex/v3-integration` 从 `57055c9` 快进到生产归档检查点 `a313736`，保留内容提交 `c4c67df`、原分批历史及 V3-09B 语法成果。四级共 4,000 词及 8,000 组德中例句。3,800 个新增词条及 4,000 套双例句仍待逐项语言复核与独立发布授权。 [审阅说明](docs/v3-vocabulary/review.md) · [验证与交接](docs/competition/prompt-history/v3-09a-handoff/work-summary.md)
 
 - V3-09B 已集成。负责人已完成产品体验及抽样验收。集成分支 `codex/v3-integration` 从 `bd61a53` 快进到内容交接点 `de1abd4`，保留 70 个知识点、996 道题及现有审核记录。课程继续通过隔离演示审阅，逐项语言审核和正式发布授权仍待完成。[课程清单与来源](docs/v3-09b/README.md) · [本轮交接记录](docs/competition/prompt-history/v3-09b-handoff/work-summary.md)。
@@ -56,7 +58,7 @@
 | V3-04  | SW/数据库兼容验收、课程目录与原创试点 | V3-02、V3-03          | 已完成，实际 `codex/v3-grammar-storage`               | 用旧生产 SW 实测 v4 → v5、旧标签、备份与回退。交付八模块 A1–B2 目录、建议规模、写作规范与四级独立样本。目录和规模待人工确认。             |
 | V3-04B | 语法中心产品体验与教学深度升级        | V3-04 `ade24da`       | 功能完成，实际 `codex/v3-grammar-center`，样本待验收  | 三个一级导航入口、五档等级筛选与八模块、真实进度、冠词深链与原会话、题量选择、两节完整讲解与足量练习。原 V3-05 的语法中心范围已并入。     |
 | V3-06  | 双例句和知识点链接                    | V3-02、V3-04B         | 样本实现，实际 `codex/v3-integration`                 | 独立版本的双例句贯通词卡、语法演示讲解及练习入口，覆盖旧例句回退、稳定 ID 和数据校验。                                                    |
-| V3-07  | 品牌开屏                              | V3-01                 | 待启动，建议 `codex/v3-splash`                        | 只在冷启动播放，建议 1–1.5 秒。验证浅色、深色、比赛演示、减少动效、深链和离线，首屏操作无需等待。                                         |
+| V3-07  | 品牌开屏                              | V3-01                 | 本地实现完成，`codex/v3-splash`，待人工验收                        | 只在冷启动播放，建议 1–1.5 秒。验证浅色、深色、比赛演示、减少动效、深链和离线，首屏操作无需等待。                                         |
 | V3-08  | 词汇内容试点                          | V3-04B、V3-06         | 负责人已通过人工体验验收，实际 `codex/v3-integration` | 验收分级、双例句、词形、搭配、知识点链接和交互。来源与使用范围、分级和去重规则已记录。                                                    |
 | V3-09A | 词汇与双例句生产                      | V3-08 样本通过        | 已集成本地，产品抽样验收通过，逐项语言审核待办        | 以各级产品词量为目标，逐批检查 ID、来源、去重和双例句覆盖，按真实语言审核及独立发布授权登记可发布范围。                                   |
 | V3-09B | 语法内容生产                          | V3-04B 样本通过       | 已集成，产品抽样验收通过                              | 达到审批的八模块知识点和题型覆盖，检查链接、原创性和人工审核，完成内容轮次验收。                                                          |
@@ -93,6 +95,7 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 | V3-03            | `codex/v3-grammar-engine`，实际基点 `ebf354f`，功能 `9512d5a)。                 | [62 条定向单测、6 条 Chrome 定向用例](docs/competition/prompt-history/v3-03/work-summary.md#真实验证)，[生产构建及类型检查](docs/competition/test-results/2026-11-30T01-39-04-512Z-build.json)。                                                                                                                          | 单 Agent，子 Agent 0。实际 Token 增量、模型调用次数及具体模型未知。                         | 人工验收、真实旧版 Service Worker 升级、完整生产覆盖留待对应阶段。                                                                           |
 | V3-04            | `codex/v3-grammar-storage`，基点 `8b34cd3`，功能 `a7dfc64`。                    | [两条 Chrome 定向用例与 16 条单测](docs/competition/prompt-history/v3-04/work-summary.md#真实验证)，[真实升级记录](docs/v3-04-grammar/upgrade-result.json)，[类型检查](docs/competition/test-results/2026-11-30T09-41-21-451Z-typecheck.json)。                                                                           | 单 Agent，子 Agent 0。实际 Token 增量、调用次数及具体模型未知。                             | 学员试学数据、课程覆盖、题量与正式发布待确认。                                                                                               |
 | V3-04B           | `codex/v3-grammar-center`，基点 `ade24da`，功能 `b129e76`。                     | 33 条定向单测、17 条 Chrome 定向用例、类型检查、定向 ESLint、生产构建。[验证记录](docs/competition/prompt-history/v3-04b/work-summary.md#真实验证)                                                                                                                                                                        | 单 Agent，子 Agent 0。Token 增量、调用次数及模型未知。                                      | 两节样本在演示中待人工验收。                                                                                                                 |
+| V3-07 | `codex/v3-splash@9f98693`，基线 `d7e705e` | 14 项 Chrome 定向回归、生产构建、真实 SW 更新与断网重开。[本轮验证](docs/competition/prompt-history/v3-07/verification.md) | 单 Agent，子 Agent 0。具体模型版本、模型调用次数和 Token 用量未知。 | 待负责人体验。完整原始对话待导出。 |
 | 其余待启动任务   | 尚未创建                                                                        | 未运行                                                                                                                                                                                                                                                                                                                    | 未启动                                                                                      | 以每行依赖为准。                                                                                                                             |
 
 源代码定位以 `master@add8472` 为准，可用 `git show add8472:src/domain/backup/model.ts` 等只读核对。关键文件为 `src/domain/lexicon/schema.ts`、`src/domain/learning/engine.ts`、`src/domain/review/queries.ts`、`src/domain/review/fsrs.ts`、`src/domain/gender/model.ts`、`src/storage/learning-repository.ts`、`src/domain/backup/model.ts`、`src/app/App.tsx` 和 `vite.config.ts`。历史材料定位为 `668aa23:docs/v21-final-materials/`。
@@ -141,7 +144,13 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 - 四级共 4000 个独立词条和 8000 组德中例句。A1 650（含原 200 个稳定 ID）、A2 650、B1 1100、B2 1600。原词既有发布记录和 FSRS 兼容路径沿用；3800 个新增候选及旧词增补的内容等待逐项语言复核。词卡和语法界面的审计资料依统一产品标准移到项目内部。 [编写规范](docs/v3-vocabulary/authoring.md)
 - 内容提交 `c4c67df`，生产归档检查点及本地快进落点 `a313736`。生产分支仍指向 `a313736`，语法知识点与题库继续使用原内容版本。 [分级生产记录](docs/v3-vocabulary/production.md) · [生产阶段归档](docs/competition/prompt-history/v3-09a/work-summary.md) · [本次集成验证](docs/competition/prompt-history/v3-09a-handoff/work-summary.md)
 - 审阅材料按 50 词分成 A1 13 批、A2 13 批、B1 22 批、B2 32 批。下一次人工审核按批记录问题、修订和复核结论，并据实确认发布范围。 [审阅操作](docs/v3-vocabulary/review.md)
-- V3-07 品牌开屏仍待启动。本地分支、提交、源码和阶段归档均未找到实现或验收记录。后续按原定冷启动、浅色与深色、演示、减少动效、深链和离线条件验收。
+- V3-07 品牌开屏从本轮交接检查点 `d7e705e` 单独实施，当前验收记录见[本轮验证](docs/competition/prompt-history/v3-07/verification.md)。
 - V3-10 仍待启动。依赖达成并获后续授权后，核对词汇与语法双方逐项审核及可发布范围，再执行完整回归、生产包和旧版升级验收。本轮只更新本地集成与交接。
 
 完整原始对话待手动导出。
+
+## V3-07 人工验收
+
+- [完整动效本机预览](http://127.0.0.1:4198/) 模拟启动稍慢的场景，按 F5 重播。
+- [真实启动本机预览](http://127.0.0.1:4197/) 运行生产构建，界面就绪时提前淡出。可在设置里切换浅色或深色，返回首页后刷新体验。
+- 等待负责人确认开屏节奏、字标可读性和交接体验。

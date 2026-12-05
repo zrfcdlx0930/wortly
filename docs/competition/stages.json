@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-09a-handoff",
+  "currentStage": "v3-07",
   "stages": [
     {
       "id": "foundation",
@@ -2259,6 +2259,41 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-04T14-42-42-244Z-typecheck.json",
         "docs/competition/test-results/2026-12-04T14-43-55-022Z-lexicon.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-07",
+      "phase": "Wortly-V3.0",
+      "title": "品牌开屏",
+      "module": "V3-07",
+      "coreIteration": true,
+      "allowedPaths": [
+        "index.html",
+        "src/main.tsx",
+        "src/styles/startup-splash.css",
+        "e2e/startup-splash.spec.ts",
+        "TASKS.md",
+        "src/app/App.tsx",
+        "docs/competition/checkpoints/v3-07.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-07/",
+        "docs/competition/stages.json",
+        "docs/competition/test-results/2026-12-05T13-16-33-345Z-build.json",
+        "docs/competition/test-results/2026-12-05T13-16-33-345Z-build.log",
+        "docs/competition/test-results/2026-12-05T13-21-18-760Z-build.json",
+        "docs/competition/test-results/2026-12-05T13-21-18-760Z-build.log"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-07/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-05T13-16-33-345Z-build.json",
+        "docs/competition/test-results/2026-12-05T13-21-18-760Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

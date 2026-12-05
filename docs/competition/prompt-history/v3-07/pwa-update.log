@@ -1,0 +1,4 @@
+Chrome 158.0.8127.89
+navigation #/records
+navigation #/records
+PASS: d7e705e → V3-07，真实 SW 手工更新后保留记录深链和 B1，断网再次冷启成功

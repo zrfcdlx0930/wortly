@@ -1,0 +1,28 @@
+2026-12-05T13:22:30.3832356+00:00
+[WebServer] (node:48972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 14 tests using 2 workers
+
+(node:47724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:28704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › e2e\appearance.spec.ts:65:1 › 首次浅色、主动跟随系统、手动优先、刷新/新页持久化和离线 (2.1s)
+  ok  2 [chromium] › e2e\appearance.spec.ts:6:1 › 主应用加载前正确应用浅色默认与既有选择，非法值回退浅色 (2.5s)
+  ok  3 [chromium] › e2e\grammar-center.spec.ts:4:1 › 语法是一级导航，正式目录标发布状态，键盘可筛选与访问八模块 (2.3s)
+  ok  4 [chromium] › e2e\grammar-center.spec.ts:62:1 › 深色窄屏可读四格变化表，题量与会话固定，练习进度按模式隔离 (3.7s)
+  ok  6 [chromium] › e2e\grammar-center.spec.ts:228:1 › 桌面两节修订样本保留旧路径并呈现新增判断步骤 (916ms)
+  ok  5 [chromium] › e2e\grammar-center.spec.ts:127:1 › 窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习 (4.0s)
+  ok  8 [chromium] › e2e\learning.spec.ts:250:1 › 原生双击和另一页面同时作答，唯一事件和分数均只有一份 (1.7s)
+  ok  9 [chromium] › e2e\startup-splash.spec.ts:11:3 › 应用脚本未到达时，1440px light 开屏按时退出 (1.3s)
+  ok 10 [chromium] › e2e\startup-splash.spec.ts:11:3 › 应用脚本未到达时，320px dark 开屏按时退出 (1.2s)
+生产首页就绪 299 ms
+  ok 11 [chromium] › e2e\startup-splash.spec.ts:52:1 › 正式首页就绪即交接，切级、站内导航与演示学习不重播 (1.2s)
+  ok 12 [chromium] › e2e\startup-splash.spec.ts:107:3 › 不依赖缓存的减少动效路径 › 减少动态效果直接打开深链，运行时开启减少效果也立即结束 (691ms)
+  ok 13 [chromium] › e2e\startup-splash.spec.ts:124:1 › 冷启动过程中离开文档或使用键盘会结束开屏 (531ms)
+  ok  7 [chromium] › e2e\learning.spec.ts:198:1 › 词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环 (9.2s)
+  ok 14 [chromium] › e2e\startup-splash.spec.ts:144:1 › 已缓存后断网，新标签冷启动正式和演示深链 (2.0s)
+
+  14 passed (19.9s)
+exit=0 2026-12-05T13:22:51.5934889+00:00
