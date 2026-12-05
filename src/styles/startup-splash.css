@@ -1,0 +1,102 @@
+@import './fonts.css';
+
+/* 首次绘制就跟随首屏外观脚本，应用样式到位后使用同一组语义色。 */
+.startup-splash {
+  --splash-canvas: #f5f6f4;
+  --splash-ink: #172b3a;
+  --splash-accent: #043253;
+  --splash-ease: cubic-bezier(0.2, 0.75, 0.25, 1);
+
+  display: none;
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 170ms ease-out;
+}
+
+:root[data-theme='dark'] .startup-splash {
+  --splash-canvas: #101923;
+  --splash-ink: #e6edf3;
+  --splash-accent: #9bc6e6;
+}
+
+.startup-splash--ready {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .startup-splash {
+    display: block;
+  }
+
+  .startup-splash__frame {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: clamp(0.875rem, 3vmin, 1.375rem);
+    background: var(--color-canvas, var(--splash-canvas));
+    color: var(--color-ink, var(--splash-ink));
+    animation: startup-splash-exit 1240ms var(--splash-ease) both;
+  }
+
+  .startup-splash__frame img {
+    display: block;
+    width: clamp(4rem, 16vmin, 6rem);
+    height: auto;
+    animation: startup-splash-mark 430ms var(--splash-ease) both;
+  }
+
+  .startup-splash__name {
+    font-family: 'Nunito Sans Variable', sans-serif;
+    font-size: clamp(2rem, 7vmin, 3rem);
+    font-weight: 900;
+    line-height: 1.06;
+    letter-spacing: -0.033em;
+    animation: startup-splash-wordmark 420ms var(--splash-ease) 120ms both;
+  }
+
+  .startup-splash__name span {
+    color: var(--color-brand-deep, var(--splash-accent));
+  }
+}
+
+@keyframes startup-splash-mark {
+  from {
+    opacity: 0.45;
+    transform: scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes startup-splash-wordmark {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 25% 0);
+    transform: translateY(0.19em);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes startup-splash-exit {
+  0%,
+  66% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
