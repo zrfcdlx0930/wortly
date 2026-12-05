@@ -448,7 +448,7 @@
 - [实际工作摘要](prompt-history/v3-07/work-summary.md)
 - [原始 Prompt](prompt-history/v3-07/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9f98693。
+- 已关联提交：9f98693、002988e。
 
 ## 本地归档事件
 
@@ -1053,3 +1053,4 @@
 - 2026-12-05T13:21:31.231Z · test_recorded · v3-07
 - 2026-12-05T13:23:27.320Z · git_commit · v3-07 · 9f98693e4bbb22520a76f1078efff0ef71922426
 - 2026-12-05T13:24:03.577Z · visible_messages_captured · v3-07
+- 2026-12-05T13:25:58.479Z · git_commit · v3-07 · 002988e5b87350af3502577fc861636a197f9613
