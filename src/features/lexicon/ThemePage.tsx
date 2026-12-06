@@ -2,6 +2,7 @@ import { ArrowLeft, ArrowRight } from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router-dom'
 import { PageHeading } from '../../components/ui'
 import { catalog, previewEntries } from '../../domain/lexicon/catalog'
+import { isFormalStudyWord } from '../../domain/lexicon/schema'
 import {
   defaultStudyLevel,
   wordsAtLevel,
@@ -33,12 +34,9 @@ export function ThemePage() {
   const words = wordsAtLevel(previewEntries, level).filter(
     (entry) => !theme || entry.themeId === theme.id,
   )
-  const candidates = words.filter(
-    (entry) => entry.review.status !== 'published',
-  ).length
-  const published = words.filter(
-    (entry) => entry.review.status === 'published',
-  ).length
+  const published = words.filter(isFormalStudyWord).length
+  const candidates = words.length - published
+  const local = words.some((entry) => entry.localCandidate)
   return (
     <>
       <Link to="/library" className="back-link">
@@ -47,10 +45,10 @@ export function ThemePage() {
       </Link>
       <PageHeading
         title={theme?.name ?? '全部词汇'}
-        description={`${level} · ${theme?.description ?? '词库'} · ${candidates}个候选 / ${published}个已发布`}
+        description={`${level} · ${theme?.description ?? '词库'} · ${local ? `${published} 个可学习` : `${candidates}个候选 / ${published}个已发布`}`}
       />
       {words.length > 0 && (
-        <ContentPreviewNotice published={candidates === 0} />
+        <ContentPreviewNotice published={candidates === 0} local={local} />
       )}
       {words.length ? (
         <ul className="entry-list">

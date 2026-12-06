@@ -8,21 +8,26 @@ import {
   previewEntries,
 } from '../../domain/lexicon/catalog'
 import { themes } from '../../domain/themes'
+import { isFormalStudyWord } from '../../domain/lexicon/schema'
 import { WordCard } from './WordCard'
 
 export function ContentPreviewNotice({
   published = false,
+  local = false,
 }: {
   published?: boolean
+  local?: boolean
 }) {
   return (
     <p className="content-preview-notice">
       <span className="demo-label">
         {published ? '词库浏览' : '内容预览模式'}
       </span>
-      {published
-        ? '已发布词条可进入正式学习；仅浏览不会增加学习记录。'
-        : '未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。'}
+      {local && published
+        ? '本地候选词条可进入学习和复习；浏览词卡不会增加学习记录。'
+        : published
+          ? '已发布词条可进入正式学习；仅浏览不会增加学习记录。'
+          : '未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。'}
     </p>
   )
 }
@@ -63,10 +68,13 @@ export function PreviewPage() {
         返回{activeTheme?.name ?? '词汇列表'}
       </Link>
       <PageHeading
-        title={entry.review.status === 'published' ? '德语词卡' : '候选词卡'}
+        title={isFormalStudyWord(entry) ? '德语词卡' : '候选词卡'}
         description={`${activeTheme?.name ?? '全部词汇'} · 浏览位置 ${index + 1} / ${words.length}`}
       />
-      <ContentPreviewNotice published={entry.review.status === 'published'} />
+      <ContentPreviewNotice
+        published={isFormalStudyWord(entry)}
+        local={entry.localCandidate}
+      />
       <div className="preview-layout">
         <WordCard key={entry.id} entry={entry} />
         <nav className="preview-controls" aria-label="候选词浏览">

@@ -19,6 +19,7 @@ import {
   dimensions,
 } from '../learning/model'
 import type { LearningScope, LearningState } from '../learning/model'
+import { isFormalStudyWord } from '../lexicon/schema'
 import type { LexiconEntry } from '../lexicon/schema'
 import { defaultStudyLevel, studyLevelSchema } from '../lexicon/study-levels'
 import type { StudyLevel } from '../lexicon/study-levels'
@@ -243,6 +244,7 @@ export function validateBackup(
       b.catalog.map((word) => [word.id, word.contentVersion]),
     ),
     ids = references(b.payload)
+  const catalogById = new Map(catalog.map((word) => [word.id, word]))
   const { formatVersion: inputVersion, storageVersion: inputStorage } =
     input as { formatVersion: number; storageVersion: number }
   assertGrammarProgress(b.payload.grammar, scope, grammarCatalogs[scope])
@@ -264,7 +266,7 @@ export function validateBackup(
     problems.push('当前演示未启用该等级的测试样本')
   const nouns = genderPool(catalog, scope)
   for (const event of gender.events) {
-    const word = catalog.find((word) => word.id === event.wordId)
+    const word = catalogById.get(event.wordId)
     if (manifest.get(event.wordId) !== event.contentVersion)
       problems.push('词性事件内容版本不匹配')
     if (
@@ -297,12 +299,12 @@ export function validateBackup(
   const allowed = (id: string) =>
     scope === 'real' ? /^wl-\d{4}$/.test(id) : /^fixture-wl-\d{4}$/.test(id)
   for (const id of ids) {
-    const word = catalog.find((entry) => entry.id === id)
+    const word = catalogById.get(id)
     if (!allowed(id) || (!word && purpose === 'restore'))
       problems.push(`未知或跨模式词条：${id}`)
     else if (purpose === 'restore' && word?.contentVersion !== manifest.get(id))
       problems.push(`${id}词条版本不兼容，不会丢弃记录`)
-    else if (scope === 'real' && word?.review.status !== 'published')
+    else if (scope === 'real' && (!word || !isFormalStudyWord(word)))
       warnings.push(`${id}当前未发布，保留历史但不能正式学习/复习`)
   }
   for (const id of manifest.keys())
@@ -349,14 +351,13 @@ export function validateBackup(
         purpose === 'restore' &&
         scope === 'real' &&
         session.phase !== 'complete' &&
-        Object.keys(session.versions).some(
-          (id) =>
-            catalog.find((entry) => entry.id === id)?.review.status !==
-            'published',
-        )
+        Object.keys(session.versions).some((id) => {
+          const word = catalogById.get(id)
+          return !word || !isFormalStudyWord(word)
+        })
       )
         problems.push(
-          '未完成正式会话引用未发布词条，需匹配的已发布词库才能恢复',
+          '未完成正式会话含不可用于学习的词条，需匹配的词库才能恢复',
         )
       for (const [id, v] of Object.entries(session.versions)) version(id, v)
       if ((session.phase === 'complete') !== !!session.finishedAt)

@@ -3,7 +3,12 @@ import { Link } from 'react-router-dom'
 import { PageHeading } from '../components/ui'
 import { ThemeIcon } from '../components/ThemeIcon'
 import { themes } from '../domain/themes'
-import { catalog, previewEntries } from '../domain/lexicon/catalog'
+import {
+  catalog,
+  formalStudyEntries,
+  previewEntries,
+} from '../domain/lexicon/catalog'
+import { isFormalStudyWord } from '../domain/lexicon/schema'
 import { defaultStudyLevel, wordsAtLevel } from '../domain/lexicon/study-levels'
 import { useLearning } from '../features/learning/context'
 import {
@@ -18,9 +23,9 @@ export function LibraryPage() {
   if (!ready || error) return <LearningStorageStatus />
   const level = snapshot?.selectedLevel ?? defaultStudyLevel
   const words = wordsAtLevel(previewEntries, level)
-  const published = words.filter(
-    (entry) => entry.review.status === 'published',
-  ).length
+  const published = words.filter(isFormalStudyWord).length
+  const local = words.some((entry) => entry.localCandidate)
+  const availableLabel = local ? '个可学习' : '个已发布'
   if (!catalog.ok)
     return (
       <section className="empty-page">
@@ -37,7 +42,11 @@ export function LibraryPage() {
     <div className="library-page">
       <PageHeading
         title="把德语，放进生活。"
-        description={`8 个日常主题 · ${words.length - published} 个候选 / ${published} 个已发布`}
+        description={
+          local
+            ? `${level} ${published} 词 · A1–B2 共 ${formalStudyEntries.length} 词`
+            : `8 个日常主题 · ${words.length - published} 个候选 / ${published} 个已发布`
+        }
       >
         <StudyLevelSelector />
         <Link className="button button-primary" to="/library/all">
@@ -47,15 +56,16 @@ export function LibraryPage() {
       </PageHeading>
       {message && <LearningSaveStatus />}
       {words.length > 0 && (
-        <ContentPreviewNotice published={published === words.length} />
+        <ContentPreviewNotice
+          published={published === words.length}
+          local={local}
+        />
       )}
       {words.length === 0 && <p role="status">{level} 暂无已发布词条。</p>}
       <div className="library-grid">
         {themes.map((theme, i) => {
           const themeWords = words.filter((entry) => entry.themeId === theme.id)
-          const published = themeWords.filter(
-            (entry) => entry.review.status === 'published',
-          ).length
+          const published = themeWords.filter(isFormalStudyWord).length
           const candidates = themeWords.length - published
           return (
             <article className="theme-card" key={theme.id}>
@@ -78,11 +88,13 @@ export function LibraryPage() {
                 </p>
                 <p className="theme-description">{theme.description}</p>
                 <div className="theme-counts">
-                  <span>
-                    <strong>{candidates}</strong> 个候选
-                  </span>
+                  {!local && (
+                    <span>
+                      <strong>{candidates}</strong> 个候选
+                    </span>
+                  )}
                   <span className="published-count">
-                    <strong>{published}</strong> 个已发布
+                    <strong>{published}</strong> {availableLabel}
                   </span>
                 </div>
                 <span className="theme-browse">

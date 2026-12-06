@@ -269,7 +269,12 @@ export const entrySchema = z
         message: '动词原形与lemma应一致，不自动猜测或改写',
       })
   })
-export type LexiconEntry = z.infer<typeof entrySchema>
+export type LexiconEntry = z.infer<typeof entrySchema> & {
+  localCandidate?: true
+}
+
+export const isFormalStudyWord = (word: LexiconEntry) =>
+  word.review.status === 'published' || word.localCandidate === true
 export const lexiconLemmaKey = (lemma: string) =>
   lemma.trim().normalize('NFC').toLocaleLowerCase('de-DE')
 

@@ -50,17 +50,24 @@ export async function verifyDeployedBuild(url, files) {
 
 async function main() {
   const [url, ...extra] = process.argv.slice(2)
-  if (extra.length)
-    throw Error('用法：npm run release:verify -- [站点首页地址]')
-  const reportPath = '.competition-local/releases/release-check.json'
-  const report = JSON.parse(readFileSync(reportPath, 'utf8'))
+  if (extra.length || (url?.startsWith('--') && url !== '--local-vocabulary'))
+    throw Error(
+      '用法：npm run release:verify -- [--local-vocabulary 或站点首页地址]',
+    )
+  const local = url === '--local-vocabulary'
+  const reportName = local
+    ? 'local-vocabulary-check.json'
+    : 'release-check.json'
+  const report = JSON.parse(
+    readFileSync(path.join('.competition-local/releases', reportName), 'utf8'),
+  )
   if (
-    report.edition !== 'standard' ||
+    report.edition !== (local ? 'local-vocabulary' : 'standard') ||
     sha256(readFileSync(report.zip)) !== report.zipSha256
   )
     throw Error('生产 ZIP 与发布清单不匹配，请重新运行 npm run build:release')
   console.log(`德语生产 ZIP 校验通过：${report.zip}（${report.buildId}）`)
-  if (url) {
+  if (url && !local) {
     await verifyDeployedBuild(url, report.files)
     console.log(
       `站点首页、应用清单、版本、Service Worker 与入口脚本验证通过：${url}`,

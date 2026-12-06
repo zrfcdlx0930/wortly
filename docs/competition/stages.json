@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-10-acceptance",
+  "currentStage": "v3-10-vocabulary-candidate",
   "stages": [
     {
       "id": "foundation",
@@ -2358,6 +2358,46 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-06T13-44-54-485Z-archive.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-10-vocabulary-candidate",
+      "phase": "Wortly-V3.0",
+      "title": "V3-10 四级正式学习本地候选",
+      "module": "分级词库",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "docs/v3-vocabulary/review.md",
+        "docs/competition/prompt-history/v3-10-vocabulary-candidate/",
+        "docs/competition/checkpoints/v3-10-vocabulary-candidate.json",
+        "docs/competition/test-results/",
+        "docs/competition/stages.json",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "scripts/prepare-release.mjs",
+        "scripts/verify-release.mjs",
+        "src/main.tsx",
+        "src/domain/lexicon/schema.ts",
+        "src/domain/lexicon/catalog.ts",
+        "src/domain/lexicon/local-candidate.test.ts",
+        "src/content/lexicon/production/local-candidate.ts",
+        "src/domain/learning/catalog-policy.ts",
+        "src/domain/gender/model.ts",
+        "src/domain/backup/model.ts",
+        "src/features/learning/catalog.ts",
+        "src/pages/LibraryPage.tsx",
+        "src/features/lexicon/PreviewPage.tsx",
+        "src/features/lexicon/ThemePage.tsx"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-10-vocabulary-candidate/original-prompt.txt",
+        "docs/competition/prompt-history/v3-10-vocabulary-candidate/follow-up-2026-12-06T14-06-06-750Z.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

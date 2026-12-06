@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import type { LearningScope } from '../learning/model'
+import { isFormalStudyWord } from '../lexicon/schema'
 import type { LexiconEntry } from '../lexicon/schema'
 import { instantSchema } from '../review/model'
 
@@ -154,7 +155,7 @@ export function genderPool(
       genders[w.grammar.article.value] === w.grammar.gender.value &&
       w.meaningsZh.length > 0 &&
       (scope === 'real'
-        ? w.review.status === 'published' && /^wl-\d{4}$/.test(w.id)
+        ? isFormalStudyWord(w) && /^wl-\d{4}$/.test(w.id)
         : /^fixture-wl-\d{4}$/.test(w.id)),
   )
 }

@@ -608,3 +608,6 @@
 {"recordedAt":"2026-12-06T13:43:16.254Z","type":"visible_messages_captured","stageId":"v3-10-acceptance"}
 {"recordedAt":"2026-12-06T13:45:28.826Z","type":"test_recorded","stageId":"v3-10-acceptance","profile":"archive","exitCode":0}
 {"recordedAt":"2026-12-06T13:52:14.845Z","type":"git_commit","hash":"72568b79adbc05770d35cb561f2cf4bbfc03b533","stageId":"v3-10-acceptance"}
+{"recordedAt":"2026-12-06T14:04:08.940Z","type":"stage_started","stageId":"v3-10-vocabulary-candidate","startHead":"b215429f4d19254c6d752e823896fefbf03066d6"}
+{"recordedAt":"2026-12-06T14:06:06.755Z","type":"followup_captured","stageId":"v3-10-vocabulary-candidate"}
+{"recordedAt":"2026-12-06T23:21:52.427Z","type":"visible_messages_captured","stageId":"v3-10-vocabulary-candidate"}

@@ -1,3 +1,4 @@
+import { isFormalStudyWord } from '../lexicon/schema'
 import type { LexiconEntry } from '../lexicon/schema'
 import type { LearningScope } from './model'
 
@@ -7,7 +8,7 @@ export function eligiblePool(
 ): LexiconEntry[] {
   return pool.filter((word) =>
     scope === 'real'
-      ? word.review.status === 'published' && /^wl-\d{4}$/.test(word.id)
+      ? isFormalStudyWord(word) && /^wl-\d{4}$/.test(word.id)
       : word.id.startsWith('fixture-') && word.review.status === 'draft',
   )
 }

@@ -1,6 +1,6 @@
 /// <reference types="vite/client" />
 
-import { publishedLexicon } from '../../domain/lexicon/catalog'
+import { formalStudyEntries } from '../../domain/lexicon/catalog'
 import demoContent from '../../content/lexicon/demo-fixtures.json'
 import { validateLexicon } from '../../domain/lexicon/schema'
 import type { LexiconEntry } from '../../domain/lexicon/schema'
@@ -34,5 +34,5 @@ export function learningLevelMemberships(scope: LearningScope) {
 }
 
 export function learningPool(scope: LearningScope): readonly LexiconEntry[] {
-  return scope === 'real' ? publishedLexicon : previewPool
+  return scope === 'real' ? formalStudyEntries : previewPool
 }

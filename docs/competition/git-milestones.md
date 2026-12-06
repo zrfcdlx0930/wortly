@@ -194,3 +194,4 @@
 | 12511fa3ebef8a33240f66aa4200cc0b84da0d38 | 2026-12-06T22:27:51+09:00 | docs(release): 冻结 Cloudflare 德语生产包核对证据 | 生产打包与部署验收 | [Prompt](prompt-history/v3-cloudflare-release-check/original-prompt.txt) | 尚未关联；不等于已验证 |
 | 28b84bab878020475479d5f763c5bc94462f3430 | 2026-12-06T22:41:29+09:00 | merge(v3): 整合已验收开屏与德语生产打包 | 国赛候选版本 | [Prompt](prompt-history/v3-10-acceptance/original-prompt.txt) | [报告](test-results/2026-12-06T13-44-54-485Z-archive.json) |
 | 72568b79adbc05770d35cb561f2cf4bbfc03b533 | 2026-12-06T22:52:10+09:00 | docs(v3): 登记负责人验收和合并候选回归结果 | 国赛候选版本 | [Prompt](prompt-history/v3-10-acceptance/original-prompt.txt) | [报告](test-results/2026-12-06T13-44-54-485Z-archive.json) |
+| b215429f4d19254c6d752e823896fefbf03066d6 | 2026-12-06T22:54:34+09:00 | docs(v3): 冻结 V3-10 国赛候选证据 | 国赛候选版本 | [Prompt](prompt-history/v3-10-acceptance/original-prompt.txt) | [报告](test-results/2026-12-06T13-44-54-485Z-archive.json) |

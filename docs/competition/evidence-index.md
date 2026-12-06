@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-10-acceptance。
+当前阶段：Wortly-V3.0；当前归档任务：v3-10-vocabulary-candidate。
 
-索引覆盖的内容提交：72568b79adbc05770d35cb561f2cf4bbfc03b533。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：b215429f4d19254c6d752e823896fefbf03066d6。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -75,6 +75,7 @@
 - **Cloudflare Pages 德语生产包核对**： [Prompt](prompt-history/v3-cloudflare-release-check/original-prompt.txt) · [工作摘要](prompt-history/v3-cloudflare-release-check/work-summary.md) · [可见消息](prompt-history/v3-cloudflare-release-check/visible-messages-2026-12-06T13-22-25-633Z.md) · 待手动导出
 - **品牌开屏**： [Prompt](prompt-history/v3-07/original-prompt.txt) · [工作摘要](prompt-history/v3-07/work-summary.md) · [可见消息](prompt-history/v3-07/visible-messages-2026-12-05T13-24-03-573Z.md) · 待手动导出
 - **V3-10 负责人验收与本地封板归档**： [Prompt](prompt-history/v3-10-acceptance/original-prompt.txt) · [工作摘要](prompt-history/v3-10-acceptance/work-summary.md) · [可见消息](prompt-history/v3-10-acceptance/visible-messages-2026-12-06T13-43-16-251Z.md) · 待手动导出
+- **V3-10 四级正式学习本地候选**： [Prompt](prompt-history/v3-10-vocabulary-candidate/original-prompt.txt) · [工作摘要](prompt-history/v3-10-vocabulary-candidate/work-summary.md) · [可见消息](prompt-history/v3-10-vocabulary-candidate/visible-messages-2026-12-06T23-21-52-424Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

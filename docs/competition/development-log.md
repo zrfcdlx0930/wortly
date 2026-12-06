@@ -464,7 +464,15 @@
 - [实际工作摘要](prompt-history/v3-10-acceptance/work-summary.md)
 - [原始 Prompt](prompt-history/v3-10-acceptance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：28b84ba、72568b7。
+- 已关联提交：28b84ba、72568b7、b215429。
+
+## v3-10-vocabulary-candidate · V3-10 四级正式学习本地候选
+
+- 阶段：Wortly-V3.0；模块：分级词库。
+- [实际工作摘要](prompt-history/v3-10-vocabulary-candidate/work-summary.md)
+- [原始 Prompt](prompt-history/v3-10-vocabulary-candidate/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1078,3 +1086,6 @@
 - 2026-12-06T13:43:16.254Z · visible_messages_captured · v3-10-acceptance
 - 2026-12-06T13:45:28.826Z · test_recorded · v3-10-acceptance
 - 2026-12-06T13:52:14.845Z · git_commit · v3-10-acceptance · 72568b79adbc05770d35cb561f2cf4bbfc03b533
+- 2026-12-06T14:04:08.940Z · stage_started · v3-10-vocabulary-candidate
+- 2026-12-06T14:06:06.755Z · followup_captured · v3-10-vocabulary-candidate
+- 2026-12-06T23:21:52.427Z · visible_messages_captured · v3-10-vocabulary-candidate

@@ -72,7 +72,12 @@ export function writeSiteZip(root, target, now = new Date()) {
   fs.writeFileSync(target, Buffer.concat([...chunks, centralBytes, end]))
 }
 
-function prepare() {
+async function prepare() {
+  const args = process.argv.slice(2)
+  const local = args[0] === '--local-vocabulary'
+  if (args.length !== Number(local))
+    throw Error('用法：npm run build:release -- [--local-vocabulary]')
+  const edition = local ? 'local-vocabulary' : 'standard'
   const catalog = JSON.parse(
     fs.readFileSync('src/content/lexicon/candidates.json', 'utf8'),
   )
@@ -81,7 +86,12 @@ function prepare() {
   )
   const words = publishedEntries(catalog, registry)
   if (words.length !== 200 || words.length !== catalog.entries.length)
-    throw Error('V2.1正式包必须有200个校验通过的published词条')
+    throw Error('基础正式目录必须有 200 个校验通过的词条')
+  const localVocabulary = local
+    ? (
+        await import('../src/content/lexicon/production/local-candidate.ts')
+      ).buildLocalVocabulary(words)
+    : null
   const sources = ['src', 'public']
     .flatMap((folder) => files(folder).map((name) => folder + '/' + name))
     .concat([
@@ -98,10 +108,14 @@ function prepare() {
     ])
     .sort()
   const sourceDigest = sha(
-    sources.map((file) => file + ':' + sha(fs.readFileSync(file))).join('\n'),
+    [
+      edition,
+      ...sources.map((file) => file + ':' + sha(fs.readFileSync(file))),
+    ].join('\n'),
   )
   const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
-  const buildId = `wortly-v${version}-${sourceDigest.slice(0, 10)}`
+  const idPrefix = local ? 'wortly-local-vocabulary' : 'wortly'
+  const buildId = `${idPrefix}-v${version}-${sourceDigest.slice(0, 10)}`
   if (!process.env.npm_execpath) throw Error('请运行npm run build:release')
   const built = spawnSync(
     process.execPath,
@@ -112,6 +126,7 @@ function prepare() {
       env: {
         ...process.env,
         WORTLY_FRIENDS_BUILD: '0',
+        VITE_WORTLY_LOCAL_VOCABULARY: local ? '1' : '0',
         VITE_APP_BUILD: buildId,
       },
     },
@@ -123,7 +138,7 @@ function prepare() {
   const directoryPrefix = path.resolve(root, buildId)
   if (!directoryPrefix.startsWith(root + path.sep)) throw Error('输出越界')
   const info = {
-    edition: 'standard',
+    edition,
     version,
     buildId,
     builtAt: new Date().toISOString(),
@@ -133,6 +148,10 @@ function prepare() {
     }).trim(),
     sourceDigest,
     published: words.length,
+    ...(localVocabulary && {
+      studyWords: localVocabulary.entries.length,
+      wordsByLevel: localVocabulary.byLevel,
+    }),
     topics: 8,
     deployed: false,
   }
@@ -141,19 +160,30 @@ function prepare() {
     JSON.stringify(info, null, 2) + '\n',
   )
   const inspected = inspectBuild('dist', false)
+  if (local) {
+    const chunks = inspected.files.filter(({ file }) =>
+      /^assets\/local-candidate-.*\.js$/.test(file),
+    )
+    const worker = fs.readFileSync('dist/sw.js', 'utf8')
+    if (!chunks.length || chunks.some(({ file }) => !worker.includes(file)))
+      throw Error('本地候选词库资源未进入离线预缓存')
+  }
   const directory = fs.mkdtempSync(directoryPrefix + '-')
   fs.cpSync('dist', directory, { recursive: true })
   const zip = directory + '.zip'
   writeSiteZip(directory, zip)
   const report = {
+    ...inspected,
     ...info,
     directory: path.relative('.', directory).replaceAll('\\', '/'),
     zip: path.relative('.', zip).replaceAll('\\', '/'),
     zipSha256: sha(fs.readFileSync(zip)),
-    ...inspected,
   }
   fs.writeFileSync(
-    '.competition-local/releases/release-check.json',
+    path.join(
+      root,
+      local ? 'local-vocabulary-check.json' : 'release-check.json',
+    ),
     JSON.stringify(report, null, 2) + '\n',
   )
   console.log(
@@ -161,7 +191,7 @@ function prepare() {
       buildId,
       directory: report.directory,
       zip: report.zip,
-      published: words.length,
+      studyWords: localVocabulary?.entries.length ?? words.length,
       deployed: false,
     }),
   )
@@ -170,10 +200,8 @@ if (
   process.argv[1] &&
   import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href
 ) {
-  try {
-    prepare()
-  } catch (error) {
+  prepare().catch((error) => {
     console.error(error.message)
     process.exitCode = 1
-  }
+  })
 }
