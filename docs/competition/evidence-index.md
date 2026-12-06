@@ -2,13 +2,13 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-cloudflare-release-check。
+当前阶段：Wortly-V3.0；当前归档任务：v3-10-acceptance。
 
-索引覆盖的内容提交：c539bba5c40d50b9de0dde2c641692b0a444021e。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：28b84bab878020475479d5f763c5bc94462f3430。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
-- 核心功能迭代候选：15/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 核心功能迭代候选：16/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
 - 已确认完整原始 Prompt 链：0/至少 3 次。
 - Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
 - README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
@@ -73,6 +73,8 @@
 - **分级词库与双例句生产**： [Prompt](prompt-history/v3-09a/original-prompt.txt) · [工作摘要](prompt-history/v3-09a/work-summary.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-03T02-38-52-038Z.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-04T00-34-45-828Z.md) · 待手动导出
 - **V3-09A 词库本地集成与人工审核交接**： [Prompt](prompt-history/v3-09a-handoff/original-prompt.txt) · [工作摘要](prompt-history/v3-09a-handoff/work-summary.md) · [可见消息](prompt-history/v3-09a-handoff/visible-messages-2026-12-04T14-48-27-912Z.md) · 待手动导出
 - **Cloudflare Pages 德语生产包核对**： [Prompt](prompt-history/v3-cloudflare-release-check/original-prompt.txt) · [工作摘要](prompt-history/v3-cloudflare-release-check/work-summary.md) · [可见消息](prompt-history/v3-cloudflare-release-check/visible-messages-2026-12-06T13-22-25-633Z.md) · 待手动导出
+- **品牌开屏**： [Prompt](prompt-history/v3-07/original-prompt.txt) · [工作摘要](prompt-history/v3-07/work-summary.md) · [可见消息](prompt-history/v3-07/visible-messages-2026-12-05T13-24-03-573Z.md) · 待手动导出
+- **V3-10 负责人验收与本地封板归档**： [Prompt](prompt-history/v3-10-acceptance/original-prompt.txt) · [工作摘要](prompt-history/v3-10-acceptance/work-summary.md) · [可见消息](prompt-history/v3-10-acceptance/visible-messages-2026-12-06T13-43-16-251Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -528,6 +530,9 @@
 - [build](test-results/2026-12-04T00-33-50-320Z-build.json)：退出码 0，2026-12-04T00:33:50.320Z，12690ms；[原始输出](test-results/2026-12-04T00-33-50-320Z-build.log)
 - [typecheck](test-results/2026-12-04T14-42-42-244Z-typecheck.json)：退出码 0，2026-12-04T14:42:42.244Z，9010ms；[原始输出](test-results/2026-12-04T14-42-42-244Z-typecheck.log)
 - [lexicon](test-results/2026-12-04T14-43-55-022Z-lexicon.json)：退出码 0，2026-12-04T14:43:55.022Z，868ms；[原始输出](test-results/2026-12-04T14-43-55-022Z-lexicon.log)
+- [build](test-results/2026-12-05T13-16-33-345Z-build.json)：退出码 0，2026-12-05T13:16:33.345Z，14272ms；[原始输出](test-results/2026-12-05T13-16-33-345Z-build.log)
+- [build](test-results/2026-12-05T13-21-18-760Z-build.json)：退出码 0，2026-12-05T13:21:18.760Z，12465ms；[原始输出](test-results/2026-12-05T13-21-18-760Z-build.log)
+- [archive](test-results/2026-12-06T13-44-54-485Z-archive.json)：退出码 0，2026-12-06T13:44:54.485Z，34332ms；[原始输出](test-results/2026-12-06T13-44-54-485Z-archive.log)
 
 ## 快速入口
 

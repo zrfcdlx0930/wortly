@@ -1,0 +1,5 @@
+
+> wortly@2.1.0 licenses:check
+> node scripts/license-inventory.mjs
+
+docs/phase05/dependency-licenses.json缺失或与实际安装文件不一致，请重新生成核对

@@ -1,0 +1,12 @@
+{
+  "name": "licenses",
+  "command": [
+    "npm",
+    "run",
+    "licenses:check"
+  ],
+  "startedAt": "2026-12-06T13:42:34.1489099Z",
+  "endedAt": "2026-12-06T13:42:35.1234722Z",
+  "exitCode": 1,
+  "head": "28b84bab878020475479d5f763c5bc94462f3430"
+}

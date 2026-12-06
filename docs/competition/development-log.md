@@ -448,7 +448,23 @@
 - [实际工作摘要](prompt-history/v3-cloudflare-release-check/work-summary.md)
 - [原始 Prompt](prompt-history/v3-cloudflare-release-check/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：c539bba。
+- 已关联提交：c539bba、12511fa。
+
+## v3-07 · 品牌开屏
+
+- 阶段：Wortly-V3.0；模块：V3-07。
+- [实际工作摘要](prompt-history/v3-07/work-summary.md)
+- [原始 Prompt](prompt-history/v3-07/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：9f98693、002988e、82ced37。
+
+## v3-10-acceptance · V3-10 负责人验收与本地封板归档
+
+- 阶段：Wortly-V3.0；模块：国赛候选版本。
+- [实际工作摘要](prompt-history/v3-10-acceptance/work-summary.md)
+- [原始 Prompt](prompt-history/v3-10-acceptance/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：28b84ba。
 
 ## 本地归档事件
 
@@ -1051,3 +1067,13 @@
 - 2026-12-06T13:18:16.579Z · stage_started · v3-cloudflare-release-check
 - 2026-12-06T13:22:25.636Z · visible_messages_captured · v3-cloudflare-release-check
 - 2026-12-06T13:24:38.116Z · git_commit · v3-cloudflare-release-check · c539bba5c40d50b9de0dde2c641692b0a444021e
+- 2026-12-06T13:38:03.442Z · stage_started · v3-10-acceptance
+- 2026-12-05T13:13:28.527Z · stage_started · v3-07
+- 2026-12-05T13:16:47.623Z · test_recorded · v3-07
+- 2026-12-05T13:21:31.231Z · test_recorded · v3-07
+- 2026-12-05T13:23:27.320Z · git_commit · v3-07 · 9f98693e4bbb22520a76f1078efff0ef71922426
+- 2026-12-05T13:24:03.577Z · visible_messages_captured · v3-07
+- 2026-12-05T13:25:58.479Z · git_commit · v3-07 · 002988e5b87350af3502577fc861636a197f9613
+- 2026-12-06T13:41:31.336Z · git_commit · v3-10-acceptance · 28b84bab878020475479d5f763c5bc94462f3430
+- 2026-12-06T13:43:16.254Z · visible_messages_captured · v3-10-acceptance
+- 2026-12-06T13:45:28.826Z · test_recorded · v3-10-acceptance

@@ -1,0 +1,8 @@
+{
+  "head": "28b84bab878020475479d5f763c5bc94462f3430",
+  "startedAt": "2026-12-06T13:47:12.4352488Z",
+  "endedAt": "2026-12-06T13:48:23.4649697Z",
+  "exitCode": 1,
+  "command": "npm run test:e2e -- e2e/distribution.spec.ts e2e/published.spec.ts e2e/v3-10-upgrade-observation.spec.ts --workers=2 --output=test-results-v3-10-retry",
+  "upgradeObservationChanged": "仅在隔离测试副本把离线语法首页标题从「选择知识点」改为「语法学习 · 课程演示」"
+}

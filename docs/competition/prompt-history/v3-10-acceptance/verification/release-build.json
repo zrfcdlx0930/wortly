@@ -1,0 +1,171 @@
+{
+  "edition": "standard",
+  "version": "2.1.0",
+  "buildId": "wortly-v2.1.0-f5540631ac",
+  "builtAt": "2026-12-06T13:42:28.295Z",
+  "sourceCommit": "28b84bab878020475479d5f763c5bc94462f3430",
+  "sourceDigest": "f5540631ac1ae46446c74d9f4a50b1f14c76bf200f7ec59ec1c60ca3e9cd3b8e",
+  "published": 200,
+  "topics": 8,
+  "deployed": false,
+  "directory": ".competition-local/releases/wortly-v2.1.0-f5540631ac-R3h3fs",
+  "zip": ".competition-local/releases/wortly-v2.1.0-f5540631ac-R3h3fs.zip",
+  "zipSha256": "3f5e3651d5d19ad7326d6c55b87dfc91b7fc5beef400a2c6d1412d1054676606",
+  "files": [
+    {
+      "file": "_headers",
+      "bytes": 148,
+      "sha256": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741"
+    },
+    {
+      "file": "appearance-init.js",
+      "bytes": 726,
+      "sha256": "6121030c0c2a2599bca9a0b112b228a81d761cb28d356759394b6875f31687d2"
+    },
+    {
+      "file": "assets/GenderPage-BFkNwZ7t.js",
+      "bytes": 7007,
+      "sha256": "87491aed2a73eed21f723263d53a8ffd1994194eb912c4c3cdc7edd79541a687"
+    },
+    {
+      "file": "assets/GrammarBackLink-9fqytKmr.css",
+      "bytes": 223,
+      "sha256": "e7dfdbb6945b4dbbebadafbf3e253a17be87504f97f87473e9558c5277751f5e"
+    },
+    {
+      "file": "assets/GrammarBackLink-CFdJISji.js",
+      "bytes": 271,
+      "sha256": "23a19a923bdf41a94151238346454eb9570cae9c617ff174b5ef4aecc44f322d"
+    },
+    {
+      "file": "assets/GrammarPage-5cdKJcoc.js",
+      "bytes": 45816,
+      "sha256": "c78a824b463ca3e0bc4d4e3cfbe983058c525880b5b54c34c16e6918b27eded0"
+    },
+    {
+      "file": "assets/GrammarPage-DMZc9zi9.css",
+      "bytes": 8829,
+      "sha256": "9e8eb8fdfab1cdb4f0666baa883f208987c91621ceb2e100a39c2d6e10b2eaac"
+    },
+    {
+      "file": "assets/LearningPage-BUyFPASm.js",
+      "bytes": 11418,
+      "sha256": "c0b6f4372e45fe5812a7af8b49d27fcbab06b2ca6ffc7b8b470e4ee392b5fba4"
+    },
+    {
+      "file": "assets/LearningStatus-DDD9Smee.js",
+      "bytes": 1288836,
+      "sha256": "d128693233b8c2cabaf2b8ec1bc97562b2f664268dad95bd95598bf9151cf7c7"
+    },
+    {
+      "file": "assets/ReviewPage-C6g4iVer.js",
+      "bytes": 8695,
+      "sha256": "68dc2544dfa2da4a162d34ef2ea0cdab4f4175459501f0507420662e86d2f2cf"
+    },
+    {
+      "file": "assets/StudyPage-DialcT3m.js",
+      "bytes": 3623,
+      "sha256": "cd437231180015aa9efd0967648a849278a70ce514a662e1127a63ff99d73ce4"
+    },
+    {
+      "file": "assets/XCircle.es-NpMZkps9.js",
+      "bytes": 2462,
+      "sha256": "12763fd6a7bf1da64ca11012608f15bf2f6ab3548a1759a9b6c22c03e7e306c0"
+    },
+    {
+      "file": "assets/index--F5wNReO.js",
+      "bytes": 754763,
+      "sha256": "c22061ae395cedebbe705d23baa660672cd11c6dd1da1dc685a5b27458f90707"
+    },
+    {
+      "file": "assets/index-CLf6LfQ9.css",
+      "bytes": 64041,
+      "sha256": "3ea7eccf87a548048bdfa79dd2d2a026567561e4150d1bd455d8892c175ff951"
+    },
+    {
+      "file": "assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2",
+      "bytes": 27908,
+      "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e"
+    },
+    {
+      "file": "assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+      "bytes": 31076,
+      "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d"
+    },
+    {
+      "file": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "bytes": 5653,
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9"
+    },
+    {
+      "file": "icons/apple-touch-icon.png",
+      "bytes": 4716,
+      "sha256": "9edbe3ad543700c27e8e2179cc88951ecc92001eec9c89e2423c0f572bc84faf"
+    },
+    {
+      "file": "icons/icon-192.png",
+      "bytes": 5007,
+      "sha256": "21495d018ae680ef0409e7dea1eeb415bdecdeb9ed58c8bf27514f3db8d89c79"
+    },
+    {
+      "file": "icons/icon-512.png",
+      "bytes": 16429,
+      "sha256": "28af869fc6487e8627b6504ce9e099b0a7701ec9d4b13bde0f345b2f869a8d37"
+    },
+    {
+      "file": "icons/maskable-512.png",
+      "bytes": 13953,
+      "sha256": "1592d6bda91956a3f831660774295e1c0917b7c992cc87da2b460625398269ee"
+    },
+    {
+      "file": "icons/wortly.svg",
+      "bytes": 407,
+      "sha256": "d6ef7a173641f481fe723402cb29250f5a39b575f689939d606aa587886989b9"
+    },
+    {
+      "file": "index.html",
+      "bytes": 2721,
+      "sha256": "8c81891c37ec718ac25c927f78168132c6a5c28f8837b2dbbd507c7b2a9517ff"
+    },
+    {
+      "file": "licenses/Nunito-Sans-OFL.txt",
+      "bytes": 4526,
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "licenses/Phosphor-MIT.txt",
+      "bytes": 1071,
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "licenses/THIRD-PARTY-NOTICES.txt",
+      "bytes": 33915,
+      "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4"
+    },
+    {
+      "file": "manifest.webmanifest",
+      "bytes": 488,
+      "sha256": "385ddcaaa4a1502c6097d4079283167c67eaed07167aec42074cf4e5e17c6db6"
+    },
+    {
+      "file": "release-info.json",
+      "bytes": 336,
+      "sha256": "e041eb29f61348e6992e9444cbbcf0d4125bbdc999665c660aa489bcf384715c"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 2972,
+      "sha256": "2a749efc0de3790c9113811362663f50626e35859aeac3ada64723895141c05c"
+    },
+    {
+      "file": "test-guide.txt",
+      "bytes": 2906,
+      "sha256": "20c08848624c2baf8c0fc069df96b254fde825478de43daeb55a65a0a2c468af"
+    },
+    {
+      "file": "workbox-9c191d2f.js",
+      "bytes": 15112,
+      "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37"
+    }
+  ]
+}

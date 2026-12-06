@@ -1,0 +1,12 @@
+{
+  "name": "lexicon-v3",
+  "command": [
+    "npm",
+    "run",
+    "lexicon:validate-v3"
+  ],
+  "startedAt": "2026-12-06T13:42:33.2933045Z",
+  "endedAt": "2026-12-06T13:42:34.0796396Z",
+  "exitCode": 0,
+  "head": "28b84bab878020475479d5f763c5bc94462f3430"
+}

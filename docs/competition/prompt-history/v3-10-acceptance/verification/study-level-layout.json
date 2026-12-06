@@ -1,0 +1,60 @@
+[
+  {
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "first": {
+      "height": 768,
+      "cardY": 182.6875,
+      "notices": []
+    },
+    "firstOpen": {
+      "height": 768,
+      "cardY": 244.6875,
+      "notices": [
+        "页面已缓存，现在可以离线打开。知道了",
+        "页面已缓存，现在可以离线打开。"
+      ]
+    },
+    "cached": {
+      "height": 768,
+      "cardY": 182.6875,
+      "notices": []
+    },
+    "cachedOpen": {
+      "height": 768,
+      "cardY": 182.6875,
+      "notices": []
+    }
+  },
+  {
+    "viewport": {
+      "width": 320,
+      "height": 740
+    },
+    "first": {
+      "height": 1386,
+      "cardY": 257.375,
+      "notices": []
+    },
+    "firstOpen": {
+      "height": 1448,
+      "cardY": 319.375,
+      "notices": [
+        "页面已缓存，现在可以离线打开。知道了",
+        "页面已缓存，现在可以离线打开。"
+      ]
+    },
+    "cached": {
+      "height": 1386,
+      "cardY": 257.375,
+      "notices": []
+    },
+    "cachedOpen": {
+      "height": 1386,
+      "cardY": 257.375,
+      "notices": []
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "head": "28b84bab878020475479d5f763c5bc94462f3430",
+  "buildId": "wortly-v2.1.0-f5540631ac",
+  "startedAt": "2026-12-06T13:43:43.8420560Z",
+  "endedAt": "2026-12-06T13:51:08.1737351Z",
+  "exitCode": 1,
+  "command": "npm run test:e2e -- --workers=4",
+  "legacyWorker": "FA03DFFE12F8F91A26250AEC3AD09252C4F7EC0840340D9D17E46F1F297B2B61"
+}

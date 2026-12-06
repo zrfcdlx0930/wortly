@@ -2355,7 +2355,9 @@
       "prompts": [
         "docs/competition/prompt-history/v3-10-acceptance/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-06T13-44-54-485Z-archive.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

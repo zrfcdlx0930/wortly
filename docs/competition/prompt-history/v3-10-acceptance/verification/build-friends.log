@@ -1,0 +1,56 @@
+
+> wortly@2.1.0 build:friends
+> node scripts/prepare-distribution.mjs
+
+
+> wortly@2.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build --outDir [PROJECT_ROOT]/.competition-local\v3-10-browser-check\.competition-local\releases\friends-site
+
+
+> wortly@2.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：200 条；draft 0，reviewed 0，published 200。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+
+> wortly@2.1.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+<script src="./appearance-init.js"> in "/index.html" can't be bundled without type="module" attribute
+✓ 4774 modules transformed.
+rendering chunks...
+computing gzip size...
+.competition-local/releases/friends-site/manifest.webmanifest                                         0.52 kB
+.competition-local/releases/friends-site/index.html                                                   2.72 kB │ gzip:   1.10 kB
+.competition-local/releases/friends-site/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2     27.90 kB
+.competition-local/releases/friends-site/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2         31.07 kB
+.competition-local/releases/friends-site/assets/GrammarBackLink-9fqytKmr.css                          0.22 kB │ gzip:   0.17 kB
+.competition-local/releases/friends-site/assets/GrammarPage-DMZc9zi9.css                              8.82 kB │ gzip:   1.89 kB
+.competition-local/releases/friends-site/assets/index-CLf6LfQ9.css                                   64.04 kB │ gzip:  13.52 kB
+.competition-local/releases/friends-site/assets/GrammarBackLink-CFdJISji.js                           0.27 kB │ gzip:   0.22 kB
+.competition-local/releases/friends-site/assets/XCircle.es-NpMZkps9.js                                2.46 kB │ gzip:   0.79 kB
+.competition-local/releases/friends-site/assets/StudyPage-Bnbc5F3j.js                                 3.62 kB │ gzip:   1.61 kB
+.competition-local/releases/friends-site/assets/workbox-window.prod.es5-Bd17z0YL.js                   5.65 kB │ gzip:   2.20 kB
+.competition-local/releases/friends-site/assets/GenderPage-Cwzkhc28.js                                7.00 kB │ gzip:   3.01 kB
+.competition-local/releases/friends-site/assets/ReviewPage-DerECP5C.js                                8.69 kB │ gzip:   3.56 kB
+.competition-local/releases/friends-site/assets/LearningPage-D563WgZF.js                             11.41 kB │ gzip:   4.15 kB
+.competition-local/releases/friends-site/assets/GrammarPage-DCxYSwUb.js                              45.81 kB │ gzip:  13.85 kB
+.competition-local/releases/friends-site/assets/index-BQxnH9CE.js                                   754.76 kB │ gzip: 259.29 kB
+.competition-local/releases/friends-site/assets/LearningStatus-DDD9Smee.js                        1,288.83 kB │ gzip: 124.63 kB
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.28s
+
+PWA v2.0.0
+mode      generateSW
+precache  32 entries (2250.57 KiB)
+files generated
+  .competition-local/releases/friends-site/sw.js
+  .competition-local/releases/friends-site/workbox-9c191d2f.js
+{"buildId":"friends-28b84ba-29a48d65a3","directory":".competition-local/releases/friends-site","files":31,"deployed":false}

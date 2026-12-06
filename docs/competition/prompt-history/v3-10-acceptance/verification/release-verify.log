@@ -1,0 +1,5 @@
+
+> wortly@2.1.0 release:verify
+> node scripts/verify-release.mjs
+
+德语生产 ZIP 校验通过：.competition-local/releases/wortly-v2.1.0-f5540631ac-R3h3fs.zip（wortly-v2.1.0-f5540631ac）

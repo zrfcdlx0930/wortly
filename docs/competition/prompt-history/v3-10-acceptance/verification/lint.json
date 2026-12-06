@@ -1,0 +1,12 @@
+{
+  "name": "lint",
+  "command": [
+    "npm",
+    "run",
+    "lint"
+  ],
+  "startedAt": "2026-12-06T13:42:24.9706229Z",
+  "endedAt": "2026-12-06T13:42:33.2298508Z",
+  "exitCode": 0,
+  "head": "28b84bab878020475479d5f763c5bc94462f3430"
+}

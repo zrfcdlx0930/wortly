@@ -1,0 +1,46 @@
+
+> wortly@2.1.0 test:e2e
+> playwright test e2e/distribution.spec.ts e2e/published.spec.ts e2e/v3-10-upgrade-observation.spec.ts --workers=2 --output=test-results-v3-10-retry
+
+[WebServer] (node:51724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 2 workers
+
+(node:66556) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:62912) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [chromium] › e2e\distribution.spec.ts:254:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (2.8s)
+  ok 3 [chromium] › e2e\published.spec.ts:102:1 › 200词正式入口：5词、性别错题、刷新、真实FSRS、正式备份及演示隔离 (10.8s)
+  ok 4 [chromium] › e2e\published.spec.ts:220:1 › 真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话 (10.7s)
+  ok 5 [chromium] › e2e\v3-10-upgrade-observation.spec.ts:141:1 › 真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线重开与回退保护 (17.5s)
+  x  1 [chromium] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (1.0m)
+(node:54172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 6 [chromium] › e2e\distribution.spec.ts:195:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (6.8s)
+
+
+  1) [chromium] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ────────────────
+
+    Test timeout of 60000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results-v3-10-retry\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results-v3-10-retry\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chromium\error-context.md
+
+    Error Context: test-results-v3-10-retry\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results-v3-10-retry\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results-v3-10-retry\distribution-朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\distribution.spec.ts:67:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 ─────────────────
+  5 passed (1.2m)

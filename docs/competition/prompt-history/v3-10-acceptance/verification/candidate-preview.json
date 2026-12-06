@@ -1,0 +1,15 @@
+{
+  "origin": "http://127.0.0.1:4200/",
+  "buildId": "wortly-v2.1.0-f5540631ac",
+  "sourceCommit": "28b84bab878020475479d5f763c5bc94462f3430",
+  "filesChecked": 31,
+  "mismatches": [],
+  "hasSplash": true,
+  "replayOverride": false,
+  "manifest": {
+    "name": "Wortly · 德语词汇学习",
+    "lang": "zh-CN",
+    "id": "./",
+    "startUrl": "./"
+  }
+}
