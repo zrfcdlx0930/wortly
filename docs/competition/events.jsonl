@@ -597,3 +597,10 @@
 {"recordedAt":"2026-12-06T13:18:16.579Z","type":"stage_started","stageId":"v3-cloudflare-release-check","startHead":"d7e705e22d990e7d4c66354a284e00c98aa0113f"}
 {"recordedAt":"2026-12-06T13:22:25.636Z","type":"visible_messages_captured","stageId":"v3-cloudflare-release-check"}
 {"recordedAt":"2026-12-06T13:24:38.116Z","type":"git_commit","hash":"c539bba5c40d50b9de0dde2c641692b0a444021e","stageId":"v3-cloudflare-release-check"}
+{"recordedAt":"2026-12-06T13:38:03.442Z","type":"stage_started","stageId":"v3-10-acceptance","startHead":"12511fa3ebef8a33240f66aa4200cc0b84da0d38"}
+{"recordedAt":"2026-12-05T13:13:28.527Z","type":"stage_started","stageId":"v3-07","startHead":"d7e705e22d990e7d4c66354a284e00c98aa0113f"}
+{"recordedAt":"2026-12-05T13:16:47.623Z","type":"test_recorded","stageId":"v3-07","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-05T13:21:31.231Z","type":"test_recorded","stageId":"v3-07","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-05T13:23:27.320Z","type":"git_commit","hash":"9f98693e4bbb22520a76f1078efff0ef71922426","stageId":"v3-07"}
+{"recordedAt":"2026-12-05T13:24:03.577Z","type":"visible_messages_captured","stageId":"v3-07"}
+{"recordedAt":"2026-12-05T13:25:58.479Z","type":"git_commit","hash":"002988e5b87350af3502577fc861636a197f9613","stageId":"v3-07"}

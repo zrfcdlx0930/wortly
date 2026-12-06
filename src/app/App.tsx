@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useRef } from 'react'
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef } from 'react'
 import { BookOpen, ChartBar, House, GearSix } from '@phosphor-icons/react'
 import { Link, Route, Routes, useLocation, useMatch } from 'react-router-dom'
 import { HomePage } from '../pages/HomePage'
@@ -68,6 +68,13 @@ function AppShell() {
     /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(
       location.pathname,
     ) || /^\/grammar\/.+\/(practice|gender)$/.test(location.pathname)
+
+  useLayoutEffect(() => {
+    if (ready)
+      document
+        .getElementById('startup-splash')
+        ?.classList.add('startup-splash--ready')
+  }, [ready])
 
   useEffect(() => {
     const names: Record<string, string> = {

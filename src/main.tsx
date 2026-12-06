@@ -1,7 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { HashRouter } from 'react-router-dom'
-import './styles/fonts.css'
 import '../tailwind.css'
 import './styles/app.css'
 import { App } from './app/App'

@@ -1,0 +1,90 @@
+{
+  "baseline": {
+    "samples": [
+      {
+        "fcp": 924,
+        "ready": 984
+      },
+      {
+        "fcp": 840,
+        "ready": 956
+      },
+      {
+        "fcp": 868,
+        "ready": 983
+      },
+      {
+        "fcp": 844,
+        "ready": 966
+      },
+      {
+        "fcp": 884,
+        "ready": 990
+      },
+      {
+        "fcp": 808,
+        "ready": 919
+      },
+      {
+        "fcp": 864,
+        "ready": 980
+      },
+      {
+        "fcp": 808,
+        "ready": 919
+      },
+      {
+        "fcp": 872,
+        "ready": 988
+      }
+    ],
+    "median": {
+      "fcp": 864,
+      "ready": 980
+    }
+  },
+  "candidate": {
+    "samples": [
+      {
+        "fcp": 180,
+        "ready": 1060
+      },
+      {
+        "fcp": 136,
+        "ready": 1002
+      },
+      {
+        "fcp": 128,
+        "ready": 1028
+      },
+      {
+        "fcp": 144,
+        "ready": 1075
+      },
+      {
+        "fcp": 128,
+        "ready": 1067
+      },
+      {
+        "fcp": 136,
+        "ready": 1024
+      },
+      {
+        "fcp": 128,
+        "ready": 1020
+      },
+      {
+        "fcp": 128,
+        "ready": 946
+      },
+      {
+        "fcp": 128,
+        "ready": 1034
+      }
+    ],
+    "median": {
+      "fcp": 128,
+      "ready": 1028
+    }
+  }
+}
