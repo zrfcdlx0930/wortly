@@ -1,0 +1,58 @@
+
+> wortly@2.1.0 build:release
+> node scripts/prepare-release.mjs --local-vocabulary
+
+
+> wortly@2.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@2.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：200 条；draft 0，reviewed 0，published 200。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+
+> wortly@2.1.0 typecheck
+> tsc -b
+
+vite v8.3.4 building client environment for production...
+transforming...
+<script src="./appearance-init.js"> in "/index.html" can't be bundled without type="module" attribute
+✓ 4802 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/manifest.webmanifest                                         0.48 kB
+dist/index.html                                                   2.79 kB │ gzip:   1.12 kB
+dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2     27.90 kB
+dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2         31.07 kB
+dist/assets/GrammarBackLink-9fqytKmr.css                          0.22 kB │ gzip:   0.17 kB
+dist/assets/GrammarPage-DMZc9zi9.css                              8.82 kB │ gzip:   1.89 kB
+dist/assets/index-CLf6LfQ9.css                                   64.04 kB │ gzip:  13.52 kB
+dist/assets/GrammarBackLink-CgX13O4s.js                           0.27 kB │ gzip:   0.22 kB
+dist/assets/XCircle.es-1utxnNE6.js                                2.46 kB │ gzip:   0.79 kB
+dist/assets/StudyPage-BppvEa13.js                                 3.61 kB │ gzip:   1.61 kB
+dist/assets/workbox-window.prod.es5-Bd17z0YL.js                   5.65 kB │ gzip:   2.20 kB
+dist/assets/GenderPage-I7Qjb38g.js                                7.00 kB │ gzip:   3.02 kB
+dist/assets/ReviewPage-BvH0bNG0.js                                8.69 kB │ gzip:   3.56 kB
+dist/assets/LearningPage-pI2qA-DM.js                             11.44 kB │ gzip:   4.18 kB
+dist/assets/GrammarPage-BpuK1Qj1.js                              45.80 kB │ gzip:  13.86 kB
+dist/assets/schema-C9EsTfpJ.js                                  102.64 kB │ gzip:  30.25 kB
+dist/assets/index-DU3vkj_i.js                                   755.17 kB │ gzip: 259.58 kB
+dist/assets/LearningStatus-C2akOmfb.js                        1,186.42 kB │ gzip:  95.18 kB
+dist/assets/local-candidate-TziR5gkI.js                       1,421.78 kB │ gzip: 553.68 kB
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 702ms
+
+PWA v2.0.0
+mode      generateSW
+precache  34 entries (3639.75 KiB)
+files generated
+  dist/sw.js
+  dist/workbox-9c191d2f.js
+{"buildId":"wortly-local-vocabulary-v2.1.0-f2995b4bf0","directory":".competition-local/releases/wortly-local-vocabulary-v2.1.0-f2995b4bf0-nPEhV8","zip":".competition-local/releases/wortly-local-vocabulary-v2.1.0-f2995b4bf0-nPEhV8.zip","studyWords":4000,"deployed":false}

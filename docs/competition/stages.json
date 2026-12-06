@@ -2397,7 +2397,9 @@
         "docs/competition/prompt-history/v3-10-vocabulary-candidate/original-prompt.txt",
         "docs/competition/prompt-history/v3-10-vocabulary-candidate/follow-up-2026-12-06T14-06-06-750Z.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-06T23-26-18-979Z-typecheck.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

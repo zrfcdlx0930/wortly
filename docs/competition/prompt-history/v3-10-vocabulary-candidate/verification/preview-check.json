@@ -1,0 +1,26 @@
+{
+  "origin": "http://127.0.0.1:4201/",
+  "new": {
+    "edition": "local-vocabulary",
+    "version": "2.1.0",
+    "buildId": "wortly-local-vocabulary-v2.1.0-f2995b4bf0",
+    "builtAt": "2026-12-06T23:25:46.228Z",
+    "sourceCommit": "c6d13dc25ce0a2a05e4b00164bec4b7fc85c6a4d",
+    "sourceDigest": "f2995b4bf0ea33569267c9e5915f0dc131eabc52e9ef5ae4df0d82665b67cb0a",
+    "published": 200,
+    "studyWords": 4000,
+    "wordsByLevel": {
+      "A1": 650,
+      "A2": 650,
+      "B1": 1100,
+      "B2": 1600
+    },
+    "topics": 8,
+    "deployed": false
+  },
+  "oldPreview": {
+    "origin": "http://127.0.0.1:4200/",
+    "published": 200,
+    "buildId": "wortly-v2.1.0-f5540631ac"
+  }
+}

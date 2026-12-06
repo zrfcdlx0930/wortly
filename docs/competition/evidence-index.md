@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-10-vocabulary-candidate。
 
-索引覆盖的内容提交：b215429f4d19254c6d752e823896fefbf03066d6。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：c6d13dc25ce0a2a05e4b00164bec4b7fc85c6a4d。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -534,6 +534,7 @@
 - [build](test-results/2026-12-05T13-16-33-345Z-build.json)：退出码 0，2026-12-05T13:16:33.345Z，14272ms；[原始输出](test-results/2026-12-05T13-16-33-345Z-build.log)
 - [build](test-results/2026-12-05T13-21-18-760Z-build.json)：退出码 0，2026-12-05T13:21:18.760Z，12465ms；[原始输出](test-results/2026-12-05T13-21-18-760Z-build.log)
 - [archive](test-results/2026-12-06T13-44-54-485Z-archive.json)：退出码 0，2026-12-06T13:44:54.485Z，34332ms；[原始输出](test-results/2026-12-06T13-44-54-485Z-archive.log)
+- [typecheck](test-results/2026-12-06T23-26-18-979Z-typecheck.json)：退出码 0，2026-12-06T23:26:18.979Z，7731ms；[原始输出](test-results/2026-12-06T23-26-18-979Z-typecheck.log)
 
 ## 快速入口
 

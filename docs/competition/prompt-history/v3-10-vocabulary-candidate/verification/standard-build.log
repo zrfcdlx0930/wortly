@@ -1,0 +1,38 @@
+vite v8.3.4 building client environment for production...
+transforming...
+<script src="./appearance-init.js"> in "/index.html" can't be bundled without type="module" attribute
+✓ 4802 modules transformed.
+rendering chunks...
+computing gzip size...
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/manifest.webmanifest                                         0.48 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/index.html                                                   2.72 kB │ gzip:   1.10 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2     27.90 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2         31.07 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/GrammarBackLink-9fqytKmr.css                          0.22 kB │ gzip:   0.17 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/GrammarPage-DMZc9zi9.css                              8.82 kB │ gzip:   1.89 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/index-CLf6LfQ9.css                                   64.04 kB │ gzip:  13.52 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/GrammarBackLink-D90k8pNt.js                           0.27 kB │ gzip:   0.22 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/XCircle.es-15QNeUKn.js                                2.46 kB │ gzip:   0.79 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/StudyPage-B8DJ1yoc.js                                 3.62 kB │ gzip:   1.61 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/workbox-window.prod.es5-Bd17z0YL.js                   5.65 kB │ gzip:   2.20 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/GenderPage-D0rDRXde.js                                7.01 kB │ gzip:   3.02 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/ReviewPage-DsTawsqT.js                                8.69 kB │ gzip:   3.56 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/LearningPage-D3_CTCBb.js                             11.42 kB │ gzip:   4.16 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/GrammarPage-C5GJqJ5f.js                              45.81 kB │ gzip:  13.86 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/index-CIvdNF_t.js                                   754.88 kB │ gzip: 259.43 kB
+.competition-local/inbox/v3-10-vocabulary-tests/standard-dist/assets/LearningStatus--Ewk3xog.js                        1,288.83 kB │ gzip: 124.63 kB
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 733ms
+
+PWA v2.0.0
+mode      generateSW
+precache  32 entries (2250.70 KiB)
+files generated
+  .competition-local/inbox/v3-10-vocabulary-tests/standard-dist/sw.js
+  .competition-local/inbox/v3-10-vocabulary-tests/standard-dist/workbox-9c191d2f.js
+普通包确认无本地候选词库分包。

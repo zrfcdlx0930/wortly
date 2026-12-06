@@ -472,7 +472,7 @@
 - [实际工作摘要](prompt-history/v3-10-vocabulary-candidate/work-summary.md)
 - [原始 Prompt](prompt-history/v3-10-vocabulary-candidate/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：c6d13dc。
 
 ## 本地归档事件
 
@@ -1089,3 +1089,5 @@
 - 2026-12-06T14:04:08.940Z · stage_started · v3-10-vocabulary-candidate
 - 2026-12-06T14:06:06.755Z · followup_captured · v3-10-vocabulary-candidate
 - 2026-12-06T23:21:52.427Z · visible_messages_captured · v3-10-vocabulary-candidate
+- 2026-12-06T23:25:07.872Z · git_commit · v3-10-vocabulary-candidate · c6d13dc25ce0a2a05e4b00164bec4b7fc85c6a4d
+- 2026-12-06T23:26:26.717Z · test_recorded · v3-10-vocabulary-candidate

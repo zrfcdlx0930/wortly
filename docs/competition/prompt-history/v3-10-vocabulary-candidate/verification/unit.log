@@ -1,0 +1,12 @@
+
+> wortly@2.1.0 test
+> vitest run src/domain/lexicon src/domain/learning src/domain/review src/domain/gender src/domain/backup src/storage src/features/lexicon/WordCard.test.tsx tests/release-package.test.mjs
+
+
+ RUN  v5.0.5 [PRIVATE_PATH]
+
+
+ Test Files  16 passed (16)
+      Tests  121 passed (121)
+   Start at  08:24:42
+   Duration  7.75s (environment 51%, import 22%, transform 10%, setup 10%, tests 7%)

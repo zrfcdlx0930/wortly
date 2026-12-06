@@ -1,0 +1,25 @@
+{
+  "buildId": "wortly-local-vocabulary-v2.1.0-f2995b4bf0",
+  "sourceDigest": "f2995b4bf0ea33569267c9e5915f0dc131eabc52e9ef5ae4df0d82665b67cb0a",
+  "assetHashesCompared": 33,
+  "priorBuild": "wortly-v2.1.0-f5540631ac",
+  "levelCounts": {
+    "A1": 650,
+    "A2": 650,
+    "B1": 1100,
+    "B2": 1600
+  },
+  "b2Learned": [
+    "wl-0252",
+    "wl-0253",
+    "wl-0254",
+    "wl-0255",
+    "wl-0256"
+  ],
+  "b2ReviewLogs": 1,
+  "b2BackupRoundTrip": true,
+  "demoRejectsFormalBackup": true,
+  "b2OfflineReload": true,
+  "oldBackupRestoredCards": 5,
+  "oldBackupRestoredRatings": 1
+}

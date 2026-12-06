@@ -611,3 +611,5 @@
 {"recordedAt":"2026-12-06T14:04:08.940Z","type":"stage_started","stageId":"v3-10-vocabulary-candidate","startHead":"b215429f4d19254c6d752e823896fefbf03066d6"}
 {"recordedAt":"2026-12-06T14:06:06.755Z","type":"followup_captured","stageId":"v3-10-vocabulary-candidate"}
 {"recordedAt":"2026-12-06T23:21:52.427Z","type":"visible_messages_captured","stageId":"v3-10-vocabulary-candidate"}
+{"recordedAt":"2026-12-06T23:25:07.872Z","type":"git_commit","hash":"c6d13dc25ce0a2a05e4b00164bec4b7fc85c6a4d","stageId":"v3-10-vocabulary-candidate"}
+{"recordedAt":"2026-12-06T23:26:26.717Z","type":"test_recorded","stageId":"v3-10-vocabulary-candidate","profile":"typecheck","exitCode":0}

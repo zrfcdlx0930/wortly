@@ -11,3 +11,15 @@
 构建命令为 `npm run build:release -- --local-vocabulary`，ZIP 验证为 `npm run release:verify -- --local-vocabulary`。专用本地候选清单记录 4,000 个可学习词和 200 个原已发布词。从 200 词旧版导出的备份仍可在本地候选恢复。备份包含 4,000 词版新增词条记录时，应在同一候选或兼容目录里恢复。
 
 单 Agent，子 Agent 0。具体模型、调用次数和 Token 用量未知。完整对话待手动导出。
+
+## 实际构建与验证
+
+- Windows PowerShell、Node 24.20.0、npm 11.19.0。正式候选源码为 `c6d13dc`，构建标识为 `wortly-local-vocabulary-v2.1.0-f2995b4bf0`。ZIP 与清单的 SHA-256 一致。预览地址为 [4,000 词词库](http://127.0.0.1:4201/#/library)，首次进入按当前等级显示词量，页面同时显示四级总数。 [候选包清单](verification/release-build.json) · [预览核对](verification/preview-check.json)
+- 定向 Vitest 16 个文件、121 项通过，覆盖稳定 ID、等级范围、学习／复习、备份与存储并发、词卡及打包校验。修改范围 ESLint、TypeScript 和 Vite 生产构建通过。普通构建无本地候选词库分包，原 4200 构建仍显示 200 个已发布词。 [定向测试](verification/unit.log) · [类型检查](../../test-results/2026-12-06T23-26-18-979Z-typecheck.json) · [候选构建](verification/build.log) · [普通构建核对](verification/standard-build.log)
+- Playwright Chromium 核对 33 个包内文件的真实 HTTP 响应、四级词量和 4,000 个唯一 ID。B2 词卡显示双例句，完成 5 个 B2 新词并进行一次 FSRS 评分，完整恢复备份后卡片一致。正式备份在演示库被拒绝，断网重开仍有 1,600 个 B2 词。用原正式 200 词生产包生成的备份实测在新包恢复 5 张卡和 1 次评分，进度、卡片和评分日志一致。 [浏览器结果](verification/browser-result.json) · [浏览器日志](verification/browser.log)
+- 首轮浏览器测试发现，旧代码的在途会话恢复检查要求词条为公开发布态，拒绝本地候选会话。把恢复校验统一到现有正式学习资格判断，并添加在途 B2 会话备份回归。修复后候选包自己的备份及旧包备份均通过实测。 [首轮失败记录](verification/browser-first.log)
+- 本轮按词库模块运行定向回归。上一候选的全量回归与未验证环境见 [原封板报告](../v3-10-acceptance/work-summary.md)。新增词库约 1.42 MB 单独分包，已纳入 34 项预缓存。当前本地候选待负责人复验，本轮无推送、上传、部署或正式发布。
+
+## 恢复与交接
+
+本地封板标签为 `wortly-v3-10-rc2`。本机预览使用新的端口，浏览器按来源分开保存进度。若需要带旧预览的学习记录验收，可在旧入口导出 JSON 后到新入口恢复。构建清单记录 ZIP 路径及哈希。
