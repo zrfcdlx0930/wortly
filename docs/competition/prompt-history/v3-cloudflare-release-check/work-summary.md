@@ -16,3 +16,4 @@
 - Windows PowerShell、Node.js 24.20.0、npm 11.19.0。运行 `npm test -- tests/release-package.test.mjs --reporter=verbose`，4 项通过，覆盖标准/朋友包身份、错误语言和对应线上资源的通过与拒绝。修改范围内的 ESLint、Prettier 和 Git 差异检查均通过。
 - `npm run build:release` 和 `npm run release:verify` 通过。真实 ZIP 根目录应用清单为「Wortly · 德语词汇学习」，`lang` 是 `zh-CN`，`id` 和 `start_url` 均为 `./`。ZIP 文件名集合与生成记录一致，正式词库为 200 词。构建仍有既有分包体积和 appearance-init.js 提示。
 - 对旧公开地址运行 `npm run release:verify -- https://wortly.pages.dev/`，本地 ZIP 通过，线上应用清单哈希不匹配，命令以退出码 1 拒绝。真实 Cloudflare 预览和生产部署成功的路径待下次上传时核验。
+- 从修正提交 `c539bba` 重新生成正式测试 ZIP，构建标识 `wortly-v2.1.0-cd5c467adb`。解开 ZIP 逐项核对清单，31 个文件哈希一致。ZIP 的 SHA-256 为 `6163d1012dd1efb8d59cbb5e22b0c24ee33ee78a76e395022b170a8b0ba37c1a`。

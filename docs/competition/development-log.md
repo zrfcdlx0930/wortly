@@ -448,7 +448,7 @@
 - [实际工作摘要](prompt-history/v3-cloudflare-release-check/work-summary.md)
 - [原始 Prompt](prompt-history/v3-cloudflare-release-check/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：c539bba。
 
 ## 本地归档事件
 
@@ -1050,3 +1050,4 @@
 - 2026-12-04T14:49:59.174Z · git_commit · v3-09a-handoff · 8a787329a3b6e5f874a01a8684170dda74ef6aa6
 - 2026-12-06T13:18:16.579Z · stage_started · v3-cloudflare-release-check
 - 2026-12-06T13:22:25.636Z · visible_messages_captured · v3-cloudflare-release-check
+- 2026-12-06T13:24:38.116Z · git_commit · v3-cloudflare-release-check · c539bba5c40d50b9de0dde2c641692b0a444021e
