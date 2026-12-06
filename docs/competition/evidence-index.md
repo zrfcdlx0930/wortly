@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-09a-handoff。
+当前阶段：Wortly-V3.0；当前归档任务：v3-cloudflare-release-check。
 
-索引覆盖的内容提交：8a787329a3b6e5f874a01a8684170dda74ef6aa6。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：d7e705e22d990e7d4c66354a284e00c98aa0113f。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -72,6 +72,7 @@
 - **A1–B2 词汇与双例句样本**： [Prompt](prompt-history/v3-vocabulary-pilot/original-prompt.txt) · [工作摘要](prompt-history/v3-vocabulary-pilot/work-summary.md) · [可见消息](prompt-history/v3-vocabulary-pilot/visible-messages-2026-12-02T14-06-30-764Z.md) · 待手动导出
 - **分级词库与双例句生产**： [Prompt](prompt-history/v3-09a/original-prompt.txt) · [工作摘要](prompt-history/v3-09a/work-summary.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-03T02-38-52-038Z.md) · [可见消息](prompt-history/v3-09a/visible-messages-2026-12-04T00-34-45-828Z.md) · 待手动导出
 - **V3-09A 词库本地集成与人工审核交接**： [Prompt](prompt-history/v3-09a-handoff/original-prompt.txt) · [工作摘要](prompt-history/v3-09a-handoff/work-summary.md) · [可见消息](prompt-history/v3-09a-handoff/visible-messages-2026-12-04T14-48-27-912Z.md) · 待手动导出
+- **Cloudflare Pages 德语生产包核对**： [Prompt](prompt-history/v3-cloudflare-release-check/original-prompt.txt) · [工作摘要](prompt-history/v3-cloudflare-release-check/work-summary.md) · [可见消息](prompt-history/v3-cloudflare-release-check/visible-messages-2026-12-06T13-22-25-633Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

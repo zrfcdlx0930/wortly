@@ -1,9 +1,12 @@
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect, vi } from 'vitest'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
+import { createHash } from 'node:crypto'
 import { crc32 } from 'node:zlib'
+import { assertBuildIdentity } from '../scripts/prepare-distribution.mjs'
 import { writeSiteZip } from '../scripts/prepare-release.mjs'
+import { verifyDeployedBuild } from '../scripts/verify-release.mjs'
 
 describe('正式静态包ZIP', () => {
   it('ZIP根目录有index.html，CRC/长度与实际文件相符，无外层目录', () => {
@@ -42,6 +45,97 @@ describe('正式静态包ZIP', () => {
       fs.rmdirSync(path.join(root, 'assets'))
       fs.unlinkSync(path.join(root, 'index.html'))
       fs.rmdirSync(root)
+    }
+  })
+})
+
+describe('Cloudflare 德语生产包核对', () => {
+  const html = '<html lang="zh-CN"><title>Wortly · 德语词汇学习</title></html>'
+  const manifest = {
+    name: 'Wortly · 德语词汇学习',
+    lang: 'zh-CN',
+    display: 'standalone',
+    id: './',
+    start_url: './',
+    scope: './',
+  }
+
+  it('接受中文界面的德语生产包，拒绝同名英语版本和语言标识错误', () => {
+    expect(() => assertBuildIdentity(html, manifest)).not.toThrow()
+    expect(() =>
+      assertBuildIdentity(html, {
+        ...manifest,
+        name: 'wortly – Englisch lernen',
+        lang: 'de',
+        start_url: '/learn',
+      }),
+    ).toThrow('应用清单身份、语言或启动路径不匹配')
+    expect(() =>
+      assertBuildIdentity(html.replace('zh-CN', 'de'), manifest),
+    ).toThrow('首页标题或语言不符合 Wortly 德语学习应用')
+    expect(() =>
+      assertBuildIdentity(
+        html.replace('德语词汇学习', '英语词汇学习'),
+        manifest,
+      ),
+    ).toThrow('首页标题或语言不符合 Wortly 德语学习应用')
+  })
+
+  it('保持朋友包的安装身份和启动路径', () => {
+    const friends = {
+      ...manifest,
+      name: 'Wortly · 朋友测试版',
+      id: './?edition=friends',
+      start_url: './#/competition',
+    }
+    expect(() => assertBuildIdentity(html, friends, true)).not.toThrow()
+    expect(() => assertBuildIdentity(html, friends)).toThrow('应用清单')
+  })
+
+  it('验证指定域名和发布文件，拒绝应用清单或实际入口脚本不一致', async () => {
+    const assets = new Map([
+      ['/', html],
+      ['/manifest.webmanifest', JSON.stringify(manifest)],
+      ['/release-info.json', '{"buildId":"build-1"}'],
+      ['/sw.js', 'worker-1'],
+      ['/assets/index-build.js', 'entry-1'],
+    ])
+    const files = Array.from(assets, ([url, body]) => ({
+      file: url === '/' ? 'index.html' : url.slice(1),
+      sha256: createHash('sha256').update(body).digest('hex'),
+    }))
+    const fetchAsset = vi.fn(
+      async (url) => new Response(assets.get(url.pathname)),
+    )
+    vi.stubGlobal('fetch', fetchAsset)
+    try {
+      await expect(
+        verifyDeployedBuild('http://wrong.pages.dev', files),
+      ).rejects.toThrow('HTTPS')
+      expect(fetchAsset).not.toHaveBeenCalled()
+      await expect(
+        verifyDeployedBuild('https://preview.pages.dev/', files),
+      ).resolves.toBeUndefined()
+      expect(fetchAsset).toHaveBeenCalledTimes(5)
+      expect(
+        fetchAsset.mock.calls.every(
+          ([url]) => url.host === 'preview.pages.dev',
+        ),
+      ).toBe(true)
+      assets.set(
+        '/manifest.webmanifest',
+        '{"name":"wortly – Englisch lernen","lang":"de"}',
+      )
+      await expect(
+        verifyDeployedBuild('https://preview.pages.dev/', files),
+      ).rejects.toThrow('manifest.webmanifest')
+      assets.set('/manifest.webmanifest', JSON.stringify(manifest))
+      assets.delete('/assets/index-build.js')
+      await expect(
+        verifyDeployedBuild('https://preview.pages.dev/', files),
+      ).rejects.toThrow('assets/index-build.js')
+    } finally {
+      vi.unstubAllGlobals()
     }
   })
 })

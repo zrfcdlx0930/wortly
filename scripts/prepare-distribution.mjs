@@ -15,6 +15,24 @@ function files(root, prefix = '') {
     })
     .sort()
 }
+export function assertBuildIdentity(html, manifest, friends = false) {
+  const standardName = 'Wortly · 德语词汇学习'
+  if (
+    html.match(/<title>([^<]+)<\/title>/i)?.[1] !== standardName ||
+    html.match(/<html\b[^>]*\slang="([^"]+)"/i)?.[1] !== 'zh-CN'
+  )
+    throw Error('首页标题或语言不符合 Wortly 德语学习应用')
+  if (
+    manifest.name !== (friends ? 'Wortly · 朋友测试版' : standardName) ||
+    manifest.lang !== 'zh-CN' ||
+    manifest.display !== 'standalone' ||
+    manifest.scope !== './' ||
+    manifest.id !== (friends ? './?edition=friends' : './') ||
+    manifest.start_url !== (friends ? './#/competition' : './')
+  )
+    throw Error('应用清单身份、语言或启动路径不匹配')
+}
+
 export function inspectBuild(directory, friends = false) {
   const root = path.resolve(directory)
   const names = files(root)
@@ -48,15 +66,7 @@ export function inspectBuild(directory, friends = false) {
       ),
     ),
   )
-  if (
-    manifest.name !==
-      (friends ? 'Wortly · 朋友测试版' : 'Wortly · 德语词汇学习') ||
-    manifest.display !== 'standalone' ||
-    manifest.scope !== './' ||
-    manifest.id !== (friends ? './?edition=friends' : './') ||
-    manifest.start_url !== (friends ? './#/competition' : './')
-  )
-    throw Error('Manifest身份或启动路径不匹配')
+  assertBuildIdentity(html, manifest, friends)
   for (const [ref] of [...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(
     (match) => [match[1]],
   )) {

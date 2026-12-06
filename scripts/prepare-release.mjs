@@ -120,8 +120,8 @@ function prepare() {
     throw built.error ?? Error('正式构建失败')
   const root = path.resolve('.competition-local/releases')
   fs.mkdirSync(root, { recursive: true })
-  const directory = path.resolve(root, buildId)
-  if (!directory.startsWith(root + path.sep)) throw Error('输出越界')
+  const directoryPrefix = path.resolve(root, buildId)
+  if (!directoryPrefix.startsWith(root + path.sep)) throw Error('输出越界')
   const info = {
     edition: 'standard',
     version,
@@ -141,6 +141,7 @@ function prepare() {
     JSON.stringify(info, null, 2) + '\n',
   )
   const inspected = inspectBuild('dist', false)
+  const directory = fs.mkdtempSync(directoryPrefix + '-')
   fs.cpSync('dist', directory, { recursive: true })
   const zip = directory + '.zip'
   writeSiteZip(directory, zip)

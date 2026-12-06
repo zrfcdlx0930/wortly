@@ -40,7 +40,8 @@
     "lexicon:register-table": "node scripts/generate-review-register.mjs",
     "licenses:generate": "node scripts/license-inventory.mjs --write",
     "licenses:check": "node scripts/license-inventory.mjs",
-    "build:release": "node scripts/prepare-release.mjs"
+    "build:release": "node scripts/prepare-release.mjs",
+    "release:verify": "node scripts/verify-release.mjs"
   },
   "dependencies": {
     "@fontsource-variable/nunito-sans": "5.3.0",

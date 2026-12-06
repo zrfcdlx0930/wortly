@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-09a-handoff",
+  "currentStage": "v3-cloudflare-release-check",
   "stages": [
     {
       "id": "foundation",
@@ -2260,6 +2260,36 @@
         "docs/competition/test-results/2026-12-04T14-42-42-244Z-typecheck.json",
         "docs/competition/test-results/2026-12-04T14-43-55-022Z-lexicon.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-cloudflare-release-check",
+      "phase": "Wortly-V3.0",
+      "title": "Cloudflare Pages 德语生产包核对",
+      "module": "生产打包与部署验收",
+      "coreIteration": false,
+      "allowedPaths": [
+        "README.md",
+        "TASKS.md",
+        "docs/public-release/cloudflare-upload.md",
+        "package.json",
+        "scripts/prepare-distribution.mjs",
+        "scripts/prepare-release.mjs",
+        "scripts/verify-release.mjs",
+        "tests/release-package.test.mjs",
+        "docs/competition/checkpoints/v3-cloudflare-release-check.json",
+        "docs/competition/development-log.md",
+        "docs/competition/evidence-index.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/git-milestones.md",
+        "docs/competition/prompt-history/v3-cloudflare-release-check/",
+        "docs/competition/stages.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-cloudflare-release-check/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

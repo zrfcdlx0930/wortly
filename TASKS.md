@@ -4,6 +4,8 @@
 
 ## 当前状态
 
+- Cloudflare Pages 上传前用生产 ZIP 校验，先在预览地址核对德语应用与构建文件哈希，再以同一 ZIP 更新已确认的生产项目。公开旧地址当前返回同名英语学习应用，先在控制台确认德语项目对应的生产域名。 [上传与验收](docs/public-release/cloudflare-upload.md)
+
 - V3-09A 已通过负责人产品体验及抽样验收。`codex/v3-integration` 从 `57055c9` 快进到生产归档检查点 `a313736`，保留内容提交 `c4c67df`、原分批历史及 V3-09B 语法成果。四级共 4,000 词及 8,000 组德中例句。3,800 个新增词条及 4,000 套双例句仍待逐项语言复核与独立发布授权。 [审阅说明](docs/v3-vocabulary/review.md) · [验证与交接](docs/competition/prompt-history/v3-09a-handoff/work-summary.md)
 
 - V3-09B 已集成。负责人已完成产品体验及抽样验收。集成分支 `codex/v3-integration` 从 `bd61a53` 快进到内容交接点 `de1abd4`，保留 70 个知识点、996 道题及现有审核记录。课程继续通过隔离演示审阅，逐项语言审核和正式发布授权仍待完成。[课程清单与来源](docs/v3-09b/README.md) · [本轮交接记录](docs/competition/prompt-history/v3-09b-handoff/work-summary.md)。
