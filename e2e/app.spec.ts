@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import type { Page } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { mkdir } from 'node:fs/promises'
 
@@ -38,6 +39,149 @@ test('三个主导航、设置与返回', async ({ page }) => {
   expect(errors).toEqual([])
 })
 
+async function observePageEntrances(page: Page, pauseOn = '') {
+  await page.addInitScript((pausedPage) => {
+    const paths: string[] = []
+    Object.assign(window, { entrancePaths: paths })
+    const original = Element.prototype.animate
+    Element.prototype.animate = function (frames, options) {
+      const animation = original.call(this, frames, options)
+      if (animation.id === 'page-entrance') {
+        const path = window.location.hash.split('?')[0]!
+        paths.push(path)
+        if (path === pausedPage) {
+          animation.pause()
+          animation.currentTime = 70
+        }
+      }
+      return animation
+    }
+  }, pauseOn)
+  return () =>
+    page.evaluate(() => Reflect.get(window, 'entrancePaths') as string[])
+}
+
+test.describe('站内页面转场', () => {
+  test.use({ serviceWorkers: 'block' })
+
+  test('页面转场等待懒加载，覆盖导航、内页和历史，筛选保持当前页', async ({
+    page,
+  }, testInfo) => {
+    const played = await observePageEntrances(page, '#/grammar')
+    let releaseChunk!: () => void
+    const loading = new Promise<void>((resolve) => {
+      releaseChunk = resolve
+    })
+    await page.route('**/assets/GrammarPage-*.js', async (route) => {
+      await loading
+      await route.continue()
+    })
+    await page.goto('/#/')
+    const nav = page.getByRole('navigation', { name: '主导航' })
+    await expect(
+      page.getByRole('heading', { name: 'Hallo，今天也见面了。' }),
+    ).toBeVisible()
+    expect(await played()).toEqual([])
+    const fetched = page.waitForRequest(/\/assets\/GrammarPage-.*\.js$/)
+    await nav.getByRole('link', { name: '语法学习' }).press('Enter')
+    await fetched
+    expect(await played()).toEqual([])
+    releaseChunk()
+
+    await expect(
+      page.getByRole('heading', { name: '语法学习', exact: true }),
+    ).toBeVisible()
+    await expect.poll(played).toEqual(['#/grammar'])
+    const content = page.locator('.route-content')
+    const frame = await content.evaluate((element) => {
+      const style = getComputedStyle(element)
+      return {
+        opacity: Number(style.opacity),
+        y: new DOMMatrixReadOnly(style.transform).m42,
+      }
+    })
+    expect(frame.opacity).toBeGreaterThan(0.3)
+    expect(frame.opacity).toBeLessThan(1)
+    expect(frame.y).toBeGreaterThan(0)
+    await page.screenshot({
+      path: testInfo.outputPath('grammar-page-entering.png'),
+    })
+    await content.evaluate((element) =>
+      element
+        .getAnimations()
+        .find((animation) => animation.id === 'page-entrance')
+        ?.finish(),
+    )
+
+    const filter = page.getByRole('button', { name: 'A1', exact: true })
+    await filter.click()
+    await expect(filter).toHaveAttribute('aria-pressed', 'true')
+    expect(await played()).toEqual(['#/grammar'])
+    const verbs = page
+      .getByRole('region', { name: '语法模块' })
+      .getByRole('link', { name: /^动词与变位/ })
+    await verbs.click()
+    await expect.poll(played).toEqual(['#/grammar', '#/grammar/modules/verbs'])
+    await page.goBack()
+    await expect
+      .poll(played)
+      .toEqual(['#/grammar', '#/grammar/modules/verbs', '#/grammar'])
+    await content.evaluate((element) =>
+      element
+        .getAnimations()
+        .find((animation) => animation.id === 'page-entrance')
+        ?.finish(),
+    )
+    await page.goForward()
+    await expect
+      .poll(played)
+      .toEqual([
+        '#/grammar',
+        '#/grammar/modules/verbs',
+        '#/grammar',
+        '#/grammar/modules/verbs',
+      ])
+    await page.getByRole('link', { name: '设置', exact: true }).click()
+    await expect.poll(played).toContain('#/settings')
+    await expect(page.locator('#main-content')).toBeFocused()
+  })
+
+  test('窄屏演示转场保留进度入口并及时响应减少动态效果', async ({
+    page,
+  }, testInfo) => {
+    await page.setViewportSize({ width: 320, height: 740 })
+    await page.addInitScript(() =>
+      localStorage.setItem('wortly-appearance-v1', 'dark'),
+    )
+    const played = await observePageEntrances(page, '#/learn/demo')
+    await page.goto('/#/competition')
+    await page.getByRole('link', { name: '隔离学习演示' }).click()
+    await expect(page).toHaveURL(/#\/learn\/demo$/)
+    await expect(
+      page.getByRole('button', { name: '开始本组学习' }),
+    ).toBeVisible()
+    await expect.poll(played).toEqual(['#/learn/demo'])
+    await page.screenshot({
+      path: testInfo.outputPath('demo-page-entering-dark.png'),
+    })
+
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    const content = page.locator('.route-content')
+    await expect(content).toHaveCSS('transform', 'none')
+    await expect(content).toHaveCSS('opacity', '1')
+    await page.getByRole('button', { name: '开始本组学习' }).click()
+    await expect(
+      page.getByRole('button', { name: '翻卡查看释义' }),
+    ).toBeVisible()
+    expect(await played()).toEqual(['#/learn/demo'])
+    await page.goBack()
+    await expect(
+      page.getByRole('heading', { name: '比赛与开发演示' }),
+    ).toBeVisible()
+    expect(await played()).toEqual(['#/learn/demo'])
+    await expect(content).toHaveCSS('opacity', '1')
+  })
+})
 test('底栏胶囊随路由拉伸、回弹和浏览器历史定位', async ({ page }) => {
   await page.goto('/#/library')
   const nav = page.getByRole('navigation', { name: '主导航' })

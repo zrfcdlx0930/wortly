@@ -163,3 +163,8 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 从下拉选择器检查点 `1ed1940` 建立 `codex/v3-rubber-nav`。三个主导航入口共用随实际路由定位的弹性胶囊，支持点击与拖动，沿用现有链接和模式边界。
 - [本地预览](http://127.0.0.1:4204/#/)包含本轮底栏与上轮下拉。验证与交接见 [阶段记录](docs/competition/prompt-history/v3-rubber-nav/work-summary.md)。
+
+## V3 站内页面切换动效
+
+- 从底栏动效检查点 `5199d85` 创建 `codex/v3-page-transitions`。站内路由共用上移淡入，保留原路由、学习数据、开屏和键盘焦点。
+- [本地预览](http://127.0.0.1:4206/#/)可验收一级导航、内页、设置及历史前进后退。验证与交接见 [阶段记录](docs/competition/prompt-history/v3-page-transitions/work-summary.md)。

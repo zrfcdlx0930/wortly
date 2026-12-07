@@ -1,7 +1,9 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef } from 'react'
+import type { RefObject } from 'react'
 import { GearSix } from '@phosphor-icons/react'
 import { Link, Route, Routes, useLocation } from 'react-router-dom'
 import { BottomNav } from './BottomNav'
+import { RouteEntrance } from './RouteEntrance'
 import { HomePage } from '../pages/HomePage'
 import { LibraryPage } from '../pages/LibraryPage'
 import { RecordsPage } from '../pages/RecordsPage'
@@ -26,26 +28,28 @@ const VocabularySamplePage = import.meta.env.DEV
   ? lazy(() => import('../features/lexicon/VocabularySamplePage'))
   : null
 
+const vocabularySamplePath = /^\/words\/(?:samples|vocabulary)(?:\/|$)/
+
 export function App() {
-  const location = useLocation()
+  const { pathname } = useLocation()
+  const previousPath = useRef(pathname)
   const scope =
-    (import.meta.env.DEV &&
-      /^\/words\/(samples|vocabulary)(?:\/|$)/.test(location.pathname)) ||
+    (import.meta.env.DEV && vocabularySamplePath.test(pathname)) ||
     /^\/(learn|review|reinforce|study|gender|grammar|settings|records)\/demo(?:\/|$)/.test(
-      location.pathname,
+      pathname,
     )
       ? 'demo'
       : 'real'
   return (
     <LearningProvider key={scope} scope={scope}>
-      <AppShell />
+      <AppShell previousPath={previousPath} />
     </LearningProvider>
   )
 }
 
-function AppShell() {
-  const location = useLocation()
-  const { ready, snapshot, scope } = useLearning()
+function AppShell({ previousPath }: { previousPath: RefObject<string> }) {
+  const { pathname } = useLocation()
+  const { ready, error, snapshot, scope } = useLearning()
   const genderRoutes = [
     '/gender',
     '/gender/demo',
@@ -53,12 +57,29 @@ function AppShell() {
     '/grammar/demo/modules/nouns/gender',
   ]
   const mainRef = useRef<HTMLElement>(null)
-  const isDemo =
-    location.pathname === '/demo' || location.pathname.startsWith('/words/')
+  const isDemo = pathname === '/demo' || pathname.startsWith('/words/')
   const isLearning =
-    /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(
-      location.pathname,
-    ) || /^\/grammar\/.+\/(practice|gender)$/.test(location.pathname)
+    /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(pathname) ||
+    /^\/grammar\/.+\/(practice|gender)$/.test(pathname)
+
+  const isGrammar = /^\/grammar(?:\/|$)/.test(pathname)
+  const waitsForLearning =
+    pathname === '/' ||
+    isLearning ||
+    isGrammar ||
+    /^\/(records|settings)(?:\/|$)/.test(pathname)
+  const loadingPage = vocabularySamplePath.test(pathname) ? (
+    <p role="status">正在打开词汇样本…</p>
+  ) : (
+    <PageHeading
+      title={
+        isGrammar && !genderRoutes.includes(pathname)
+          ? '正在打开语法中心'
+          : '正在打开学习页面'
+      }
+      description="请稍候。"
+    />
+  )
 
   useLayoutEffect(() => {
     if (ready)
@@ -89,18 +110,18 @@ function AppShell() {
       '/settings/demo': '隔离演示设置',
       '/records/demo': '隔离演示记录',
     }
-    const name = location.pathname.startsWith('/grammar/')
+    const name = pathname.startsWith('/grammar/')
       ? '语法中心'
-      : location.pathname.startsWith('/words/')
+      : pathname.startsWith('/words/')
         ? '候选词卡'
-        : location.pathname.startsWith('/library/')
+        : pathname.startsWith('/library/')
           ? '主题内容预览'
-          : (names[location.pathname] ?? '页面未找到')
+          : (names[pathname] ?? '页面未找到')
     document.title = `${name} · Wortly`
     mainRef.current?.focus({ preventScroll: true })
     mainRef.current?.scrollTo(0, 0)
     window.scrollTo(0, 0)
-  }, [location.pathname])
+  }, [pathname])
 
   return (
     <>
@@ -144,134 +165,107 @@ function AppShell() {
       <main
         id="main-content"
         aria-busy={!ready}
-        className={`main-content ${isDemo ? 'demo-main' : ''} ${isLearning ? 'learning-main' : ''} ${location.pathname.startsWith('/words/') ? 'preview-main' : ''}`}
+        className={`main-content ${isDemo ? 'demo-main' : ''} ${isLearning ? 'learning-main' : ''} ${pathname.startsWith('/words/') ? 'preview-main' : ''}`}
         tabIndex={-1}
         ref={mainRef}
       >
         <PwaNotice />
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/library" element={<LibraryPage />} />
-          <Route path="/library/:themeId" element={<ThemePage />} />
-          <Route path="/records" element={<RecordsPage />} />
-          <Route path="/settings" element={<SettingsPage />} />
-          <Route path="/competition" element={<CompetitionPage />} />
-          <Route path="/settings/demo" element={<SettingsPage />} />
-          <Route path="/records/demo" element={<RecordsPage />} />
-          <Route path="/demo" element={<DemoPage />} />
-          {VocabularySamplePage && (
-            <Route
-              path="/words/samples/:wordId?"
-              element={
-                <Suspense fallback={<p role="status">正在打开词汇样本…</p>}>
-                  <VocabularySamplePage />
-                </Suspense>
-              }
-            />
-          )}
-          {VocabularySamplePage && (
-            <Route
-              path="/words/vocabulary/:wordId?"
-              element={
-                <Suspense fallback={<p role="status">正在打开词汇预览…</p>}>
-                  <VocabularySamplePage production />
-                </Suspense>
-              }
-            />
-          )}
-          <Route path="/words/:wordId" element={<PreviewPage />} />
-          {['/grammar', '/grammar/demo']
-            .flatMap((base) => [
-              base,
-              base + '/weak',
-              base + '/modules/:moduleId',
-              base + '/:pointId',
-              base + '/:pointId/practice',
-            ])
-            .map((path) => (
-              <Route
-                key={path}
-                path={path}
-                element={
-                  <Suspense
-                    fallback={
-                      <PageHeading
-                        title="正在打开语法中心"
-                        description="请稍候。"
-                      />
+        <Suspense fallback={loadingPage}>
+          <RouteEntrance
+            pathname={pathname}
+            previousPath={previousPath}
+            ready={ready || Boolean(error) || !waitsForLearning}
+          >
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/library" element={<LibraryPage />} />
+              <Route path="/library/:themeId" element={<ThemePage />} />
+              <Route path="/records" element={<RecordsPage />} />
+              <Route path="/settings" element={<SettingsPage />} />
+              <Route path="/competition" element={<CompetitionPage />} />
+              <Route path="/settings/demo" element={<SettingsPage />} />
+              <Route path="/records/demo" element={<RecordsPage />} />
+              <Route path="/demo" element={<DemoPage />} />
+              {VocabularySamplePage && (
+                <Route
+                  path="/words/samples/:wordId?"
+                  element={<VocabularySamplePage />}
+                />
+              )}
+              {VocabularySamplePage && (
+                <Route
+                  path="/words/vocabulary/:wordId?"
+                  element={<VocabularySamplePage production />}
+                />
+              )}
+              <Route path="/words/:wordId" element={<PreviewPage />} />
+              {['/grammar', '/grammar/demo']
+                .flatMap((base) => [
+                  base,
+                  base + '/weak',
+                  base + '/modules/:moduleId',
+                  base + '/:pointId',
+                  base + '/:pointId/practice',
+                ])
+                .map((path) => (
+                  <Route
+                    key={path}
+                    path={path}
+                    element={
+                      <GrammarPage practice={path.endsWith('/practice')} />
                     }
-                  >
-                    <GrammarPage practice={path.endsWith('/practice')} />
-                  </Suspense>
+                  />
+                ))}
+              {['/learn', '/learn/demo', ...genderRoutes].map((path) => (
+                <Route
+                  key={path}
+                  path={path}
+                  element={
+                    genderRoutes.includes(path) ? (
+                      <GenderPage />
+                    ) : (
+                      <LearningPage />
+                    )
+                  }
+                />
+              ))}
+              {[
+                '/review',
+                '/review/demo',
+                '/reinforce',
+                '/reinforce/demo',
+                '/study',
+                '/study/demo',
+              ].map((path) => (
+                <Route
+                  key={path}
+                  path={path}
+                  element={
+                    path.startsWith('/study') ? (
+                      <StudyPage />
+                    ) : (
+                      <ReviewPage
+                        mode={
+                          path.startsWith('/reinforce') ? 'reinforce' : 'review'
+                        }
+                      />
+                    )
+                  }
+                />
+              ))}
+              <Route
+                path="*"
+                element={
+                  <section className="empty-page">
+                    <h1>这页还没有单词</h1>
+                    <p>你访问的页面不存在，回到首页继续探索吧。</p>
+                    <BackLink />
+                  </section>
                 }
               />
-            ))}
-          {['/learn', '/learn/demo', ...genderRoutes].map((path) => (
-            <Route
-              key={path}
-              path={path}
-              element={
-                <Suspense
-                  fallback={
-                    <PageHeading
-                      title="正在打开学习页面"
-                      description="请稍候。"
-                    />
-                  }
-                >
-                  {genderRoutes.includes(path) ? (
-                    <GenderPage />
-                  ) : (
-                    <LearningPage />
-                  )}
-                </Suspense>
-              }
-            />
-          ))}
-          {[
-            '/review',
-            '/review/demo',
-            '/reinforce',
-            '/reinforce/demo',
-            '/study',
-            '/study/demo',
-          ].map((path) => (
-            <Route
-              key={path}
-              path={path}
-              element={
-                <Suspense
-                  fallback={
-                    <PageHeading
-                      title="正在打开学习页面"
-                      description="请稍候。"
-                    />
-                  }
-                >
-                  {path.startsWith('/study') ? (
-                    <StudyPage />
-                  ) : (
-                    <ReviewPage
-                      mode={
-                        path.startsWith('/reinforce') ? 'reinforce' : 'review'
-                      }
-                    />
-                  )}
-                </Suspense>
-              }
-            />
-          ))}
-          <Route
-            path="*"
-            element={
-              <section className="empty-page">
-                <h1>这页还没有单词</h1>
-                <p>你访问的页面不存在，回到首页继续探索吧。</p>
-                <BackLink />
-              </section>
-            }
-          />
-        </Routes>
+            </Routes>
+          </RouteEntrance>
+        </Suspense>
       </main>
       {!isDemo && !isLearning && <BottomNav demo={scope === 'demo'} />}
     </>
