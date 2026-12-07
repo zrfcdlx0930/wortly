@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { test, expect } from '@playwright/test'
 import type { Page } from '@playwright/test'
 import { spawnSync } from 'node:child_process'
@@ -173,7 +174,10 @@ test('独立生产构建：离线已发布结构夹具学习/复习→完整备�
   expect(original.scope).toBe('real')
   expect(original.payload.state.reviewLogs).toHaveLength(1)
   expect(original.payload.state.weakness['wl-9901'].gender.active).toBe(true)
-  await page.getByLabel('每日新词', { exact: true }).selectOption('20')
+  await chooseOption(
+    page.getByLabel('每日新词', { exact: true }),
+    '20 个词 / 天',
+  )
   await page.getByLabel('选择JSON备份').setInputFiles(backupFile)
   await expect(page.getByRole('region', { name: '备份恢复预览' })).toBeVisible()
   await expect(
@@ -256,7 +260,7 @@ test('正常生产构建：演示备份恢复与正式文件/统计隔离，异�
   await dismiss(page)
   await page.getByRole('link', { name: '演示备份与设置' }).click()
   const goal = page.getByLabel('演示每日新词目标', { exact: true })
-  await goal.selectOption('5')
+  await chooseOption(goal, '5 个词 / 天')
   await expect(goal).toBeEnabled()
   const downloadPromise = page.waitForEvent('download')
   await page.getByRole('button', { name: '导出备份' }).click()
@@ -266,7 +270,7 @@ test('正常生产构建：演示备份恢复与正式文件/统计隔离，异�
   const backup = JSON.parse(await readFile(file, 'utf8'))
   expect(backup.scope).toBe('demo')
   expect(backup.payload.state.goal).toBe(5)
-  await goal.selectOption('20')
+  await chooseOption(goal, '20 个词 / 天')
   await expect(goal).toBeEnabled()
   await page.getByLabel('选择JSON备份').setInputFiles(file)
   await page.getByLabel('我确认用此备份完整覆盖当前模式的数据').check()
@@ -295,7 +299,7 @@ test('正常生产构建：演示备份恢复与正式文件/统计隔离，异�
   await page.getByRole('button', { name: '确认完整恢复' }).click()
   await expect(page.getByText('恢复完成', { exact: false })).toBeVisible()
   await page.reload()
-  await expect(goal).toHaveValue('5')
+  await expect(goal).toHaveText('5 个词 / 天')
   await page.goto('/#/settings')
   await dismiss(page)
   await page.getByLabel('选择JSON备份').setInputFiles(file)
@@ -306,7 +310,9 @@ test('正常生产构建：演示备份恢复与正式文件/统计隔离，异�
     buffer: Buffer.from('{broken'),
   })
   await expect(page.getByRole('alert')).toContainText('JSON')
-  await expect(page.getByLabel('每日新词', { exact: true })).toHaveValue('10')
+  await expect(page.getByLabel('每日新词', { exact: true })).toHaveText(
+    '10 个词 / 天',
+  )
   await page.goto('/#/records')
   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
 })

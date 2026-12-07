@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { test, expect } from '@playwright/test'
 import type { Page } from '@playwright/test'
 import type { LearningState } from '../src/domain/learning/model'
@@ -15,7 +16,7 @@ async function mockSpeech(page: Page, german = true, delayed = false) {
       target.speechCalls = []
       const voices = [
         { name: '测试中文', voiceURI: 'zh', lang: 'zh-CN', localService: true },
-        ...(german
+        ...(german && !sessionStorage.getItem('hide-test-german-voices')
           ? [
               {
                 name: '测试奥地利德语',
@@ -70,6 +71,22 @@ async function mockSpeech(page: Page, german = true, delayed = false) {
     { german, delayed },
   )
 }
+
+test('德语声音下拉可保存设备偏好并显示不可用的已保存声音', async ({ page }) => {
+  await mockSpeech(page)
+  await page.goto('/#/settings')
+  const voice = page.getByRole('combobox', { name: '德语声音' })
+  await expect(voice).toHaveText('自动选择（本地德语优先）')
+  await chooseOption(voice, '测试奥地利德语 · 本地')
+  await expect(voice).toHaveText('测试奥地利德语 · 本地')
+  await page.evaluate(() =>
+    sessionStorage.setItem('hide-test-german-voices', '1'),
+  )
+  await page.reload()
+  await expect(voice).toHaveText('已保存声音（当前不可用）')
+  await chooseOption(voice, '自动选择（本地德语优先）')
+  await expect(voice).toHaveText('自动选择（本地德语优先）')
+})
 
 for (const width of [1366, 320, 390]) {
   test(`${width}px 延迟语音即时反馈、防重入且不改变词卡与进度`, async ({

@@ -16,15 +16,13 @@
     -webkit-font-smoothing: antialiased;
   }
   button,
-  input,
-  select {
+  input {
     font: inherit;
     accent-color: var(--color-brand-deep);
   }
   button,
   a,
-  summary,
-  select {
+  summary {
     -webkit-tap-highlight-color: transparent;
     touch-action: manipulation;
   }
@@ -693,14 +691,6 @@
   display: block;
   font-size: 0.8125rem;
   margin-bottom: 8px;
-}
-select {
-  background: var(--color-secondary);
-  padding: 12px 15px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  color: var(--color-muted);
-  max-width: 100%;
 }
 .disabled-toggle {
   display: flex;
@@ -1566,6 +1556,7 @@ select {
   color: var(--color-brand-deep);
 }
 .goal-control {
+  --glide-trigger-bg: var(--color-surface);
   margin-top: 18px;
 }
 .study-level-control {
@@ -1576,118 +1567,6 @@ select {
 }
 .study-level-control .field-label {
   margin: 0;
-}
-.goal-control select {
-  width: 100%;
-  min-height: 48px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 10px 14px;
-  background: var(--color-surface);
-  color: var(--color-ink);
-  font: inherit;
-}
-.study-level-trigger {
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
-  width: 76px;
-  min-height: 44px;
-  padding: 6px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-control);
-  background: var(--color-surface);
-  color: var(--color-brand-deep);
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-.study-level-trigger:focus-visible {
-  outline: 2px solid var(--focus);
-  outline-offset: 3px;
-}
-.study-level-trigger[aria-expanded='true'] {
-  border-color: var(--control-border);
-}
-.study-level-trigger[aria-disabled='true'] {
-  color: var(--disabled-ink);
-  cursor: wait;
-}
-.study-level-trigger svg {
-  transition: rotate var(--duration) var(--ease);
-}
-.study-level-trigger[aria-expanded='true'] svg {
-  rotate: 180deg;
-}
-.study-level-menu {
-  --closed-offset: -4px;
-  position: fixed;
-  z-index: 100;
-  margin: 0;
-  padding: 6px;
-  width: min(14rem, calc(100vw - 24px));
-  max-height: calc(100dvh - 24px);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-color: var(--scroll-thumb) transparent;
-  list-style: none;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-control);
-  background: var(--color-surface);
-  color: var(--color-ink);
-  box-shadow: var(--shadow-card), var(--shadow-action);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  translate: 0 var(--closed-offset);
-  transition:
-    opacity var(--duration) var(--ease),
-    translate var(--duration) var(--ease),
-    visibility 0s linear var(--duration);
-}
-.study-level-menu[data-side='above'] {
-  --closed-offset: 4px;
-}
-.study-level-menu[data-open] {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  translate: 0 0;
-  transition-delay: 0s;
-}
-.study-level-menu [role='option'] {
-  display: grid;
-  grid-template-columns: 1.75rem minmax(0, 1fr) 1rem;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: 44px;
-  padding: 4px 10px;
-  border-radius: calc(var(--radius-control) - 4px);
-  font-size: 0.9375rem;
-  line-height: 1.45;
-  cursor: pointer;
-  user-select: none;
-}
-.study-level-menu [role='option'] strong,
-.study-level-menu [role='option'] svg {
-  color: var(--color-brand-deep);
-}
-.study-level-menu [aria-selected='true'] {
-  background: var(--color-brand-soft);
-}
-.study-level-menu [data-active]:not([aria-selected='true']) {
-  background: var(--surface-hover);
-  outline: 1px solid var(--control-border);
-  outline-offset: -1px;
-}
-@media (hover: hover) {
-  .study-level-trigger:hover:not([aria-disabled='true']) {
-    border-color: var(--control-border);
-  }
-  .study-level-menu [role='option']:hover:not([aria-selected='true']) {
-    background: var(--surface-hover);
-  }
 }
 .goal-control > p {
   color: var(--color-muted);
@@ -2603,10 +2482,6 @@ select {
   gap: 6px;
   margin-top: 8px;
 }
-.voice-select select {
-  max-width: 100%;
-  min-width: 0;
-}
 .speech-control {
   margin: 0;
   max-width: 100%;
@@ -2838,12 +2713,6 @@ select {
   background: var(--color-secondary);
   color: var(--color-brand-deep);
   cursor: pointer;
-}
-.setting-section select {
-  color: var(--color-ink);
-}
-.setting-section select:disabled {
-  color: var(--color-muted);
 }
 @keyframes speech-start {
   from {

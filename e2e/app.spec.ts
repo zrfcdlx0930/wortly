@@ -31,7 +31,7 @@ test('三个主导航、设置与返回', async ({ page }) => {
   ).toBeEnabled()
   await expect(
     page.getByRole('combobox', { name: '每日新词', exact: true }),
-  ).toHaveValue('10')
+  ).toHaveText('10 个词 / 天')
   await expect(page.getByRole('button', { name: '导出备份' })).toBeEnabled()
   await page.getByRole('link', { name: '返回学习首页' }).click()
   await expect(page.locator('a[href$="/demo"]')).toHaveCount(0)

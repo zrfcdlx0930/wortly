@@ -153,3 +153,8 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 - 自动化记录含正式构建、版本与哈希、单测、浏览器复验以及独立 v4 → v5 升级。失败项、未验证环境和剩余发布条件见[封板报告](docs/competition/prompt-history/v3-10-acceptance/work-summary.md)。新增词汇、双例句、语法的逐项审核权限沿用既有记录。GitHub 推送、Cloudflare 部署和正式发布待分别授权。
 
 完整原始对话待手动导出。
+
+## V3 下拉选择器动效
+
+- 从四级本地候选 `6a3f75a` 创建 `codex/v3-glide-select`。学习等级、外观主题、每日新词和德语声音共用下拉动效，沿用原保存接口和正式／演示边界。
+- 在 [四级词库](http://127.0.0.1:4202/#/library)和 [设置](http://127.0.0.1:4202/#/settings)验收。变更、实际验证及未验证项见 [阶段记录](docs/competition/prompt-history/v3-glide-select/work-summary.md)。

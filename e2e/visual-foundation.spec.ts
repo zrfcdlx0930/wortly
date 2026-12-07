@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import sharp from 'sharp'
@@ -16,7 +17,7 @@ for (const width of [1366, 320, 390]) {
     for (const mode of ['light', 'dark'] as const) {
       await page.goto('/#/settings')
       const choice = page.getByRole('combobox', { name: '主题', exact: true })
-      await choice.selectOption(mode)
+      await chooseOption(choice, mode === 'dark' ? '深色' : '浅色')
       await page.goto('/#/')
       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await expect(page.locator('html')).toHaveCSS(
@@ -137,9 +138,10 @@ test('品牌SVG、派生PWA图标及浏览器栏颜色一致，安装身份不�
     .toBuffer({ resolveWithObject: true })
   expect([...data.subarray(0, 4)]).toEqual([4, 50, 83, 255])
   await page.goto('/#/settings')
-  await page
-    .getByRole('combobox', { name: '主题', exact: true })
-    .selectOption('dark')
+  await chooseOption(
+    page.getByRole('combobox', { name: '主题', exact: true }),
+    '深色',
+  )
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',
     '#101923',

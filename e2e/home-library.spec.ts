@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { readFileSync } from 'node:fs'
@@ -20,9 +21,10 @@ for (const [width, height] of [
     await page.emulateMedia({ reducedMotion: 'reduce' })
     for (const mode of ['light', 'dark'] as const) {
       await page.goto('/#/settings')
-      await page
-        .getByRole('combobox', { name: '主题', exact: true })
-        .selectOption(mode)
+      await chooseOption(
+        page.getByRole('combobox', { name: '主题', exact: true }),
+        mode === 'dark' ? '深色' : '浅色',
+      )
       await page.goto('/#/')
       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await expect(

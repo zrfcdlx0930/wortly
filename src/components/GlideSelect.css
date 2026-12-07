@@ -1,0 +1,162 @@
+.glide-select {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--control-border);
+  border-radius: 10px;
+  background: var(--glide-trigger-bg, var(--color-secondary));
+  color: var(--color-ink);
+  text-align: start;
+}
+
+.glide-select[data-compact] {
+  --glide-trigger-bg: var(--color-surface);
+  width: 76px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-color: var(--border);
+  border-radius: var(--radius-control);
+  color: var(--color-brand-deep);
+  font-weight: 700;
+}
+
+.glide-select[aria-expanded='true'] {
+  border-color: var(--control-border);
+  background: var(--color-brand-soft);
+}
+
+.glide-select[aria-disabled='true'] {
+  color: var(--disabled-ink);
+  cursor: wait;
+}
+
+.glide-select > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.glide-select-option > span {
+  display: -webkit-box;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-height: 1.35;
+}
+
+.glide-select > svg {
+  flex-shrink: 0;
+  transition: rotate 180ms var(--ease);
+}
+
+.glide-select[aria-expanded='true'] > svg {
+  rotate: 180deg;
+}
+
+@media (hover: hover) {
+  .glide-select:hover:not([aria-disabled='true']) {
+    border-color: var(--focus);
+  }
+}
+
+.glide-select-menu {
+  --glide-row-height: 44px;
+  --glide-ease: cubic-bezier(0.23, 1, 0.32, 1);
+  position: fixed;
+  z-index: 100;
+  margin: 0;
+  padding: 6px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--scroll-thumb) transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-card), var(--shadow-action);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: scale(0.95);
+  transform-origin: top left;
+  transition:
+    opacity 120ms var(--glide-ease),
+    transform 120ms var(--glide-ease),
+    visibility 0s linear 120ms;
+}
+
+.glide-select-menu[data-compact] {
+  transform-origin: top right;
+}
+
+.glide-select-menu[data-side='above'] {
+  transform-origin: bottom left;
+}
+
+.glide-select-menu[data-compact][data-side='above'] {
+  transform-origin: bottom right;
+}
+
+.glide-select-menu[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: none;
+  transition:
+    opacity 180ms var(--glide-ease),
+    transform 180ms var(--glide-ease);
+}
+
+.glide-select-highlight {
+  position: absolute;
+  inset: 6px 6px auto;
+  height: var(--glide-row-height);
+  border-radius: calc(var(--radius-control) - 4px);
+  background: var(--color-brand-soft);
+  pointer-events: none;
+}
+
+.glide-select-menu[data-open='true'] > .glide-select-highlight {
+  transition: transform 220ms var(--glide-ease);
+}
+
+.glide-select-option {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1rem;
+  align-items: center;
+  gap: var(--space-2);
+  height: var(--glide-row-height);
+  padding: 0 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.glide-select-menu[data-compact] .glide-select-option {
+  grid-template-columns: 1.75rem minmax(0, 1fr) 1rem;
+}
+
+.glide-select-option > strong,
+.glide-select-option > svg {
+  color: var(--color-brand-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glide-select > svg,
+  .glide-select-menu,
+  .glide-select-menu[data-open='true'],
+  .glide-select-menu[data-open='true'] > .glide-select-highlight {
+    transition: none;
+  }
+
+  .glide-select-menu {
+    transform: none;
+  }
+}

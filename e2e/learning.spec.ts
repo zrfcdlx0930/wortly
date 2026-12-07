@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { chromium, expect, test } from '@playwright/test'
 import type { BrowserContext, Page } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
@@ -169,10 +170,10 @@ test('正式入口为空，目标切换真实持久化，演示目标不影响�
 }) => {
   await page.goto('/#/settings')
   const goal = page.getByRole('combobox', { name: '每日新词', exact: true })
-  await goal.selectOption('15')
+  await chooseOption(goal, '15 个词 / 天')
   await expect(goal).toBeEnabled()
   await page.reload()
-  await expect(goal).toHaveValue('15')
+  await expect(goal).toHaveText('15 个词 / 天')
   await page.goto('/#/learn')
   await expect(
     page.getByRole('button', { name: '开始本组学习', exact: true }),
@@ -185,14 +186,14 @@ test('正式入口为空，目标切换真实持久化，演示目标不影响�
   await page.getByRole('link', { name: '隔离学习演示', exact: true }).click()
   await page.getByText('学习设置与存储说明', { exact: true }).click()
   const demoGoal = page.getByRole('combobox', { name: '演示每日新词目标' })
-  await expect(demoGoal).toHaveValue('10')
-  await demoGoal.selectOption('5')
+  await expect(demoGoal).toHaveText('10 个词 / 天')
+  await chooseOption(demoGoal, '5 个词 / 天')
   await expect(demoGoal).toBeEnabled()
   await page.reload()
   await page.getByText('学习设置与存储说明', { exact: true }).click()
-  await expect(demoGoal).toHaveValue('5')
+  await expect(demoGoal).toHaveText('5 个词 / 天')
   await page.goto('/#/settings')
-  await expect(goal).toHaveValue('15')
+  await expect(goal).toHaveText('15 个词 / 天')
 })
 
 test('词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环', async ({
@@ -375,9 +376,10 @@ test('持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独
     })
     let page = await browserContext.newPage()
     await page.goto(`${baseURL}/#/settings`)
-    await page
-      .getByRole('combobox', { name: '每日新词', exact: true })
-      .selectOption('15')
+    await chooseOption(
+      page.getByRole('combobox', { name: '每日新词', exact: true }),
+      '15 个词 / 天',
+    )
     await expect(
       page.getByRole('combobox', { name: '每日新词', exact: true }),
     ).toBeEnabled()
@@ -423,7 +425,7 @@ test('持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独
     await page.goto(`${baseURL}/#/settings`)
     await expect(
       page.getByRole('combobox', { name: '每日新词', exact: true }),
-    ).toHaveValue('15')
+    ).toHaveText('15 个词 / 天')
   } finally {
     await browserContext?.close()
     // 只清理本测试在当前项目test-results内创建的专用临时配置目录。

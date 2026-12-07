@@ -46,13 +46,6 @@
   --shadow-card: 0 6px 24px rgb(0 0 0 / 20%);
   --shadow-action: 0 3px 9px rgb(0 0 0 / 18%);
 }
-.appearance-section select {
-  width: 100%;
-  min-height: 48px;
-}
-.setting-section select {
-  border-color: var(--control-border);
-}
 .word-card.feedback-correct,
 .record-stats section:first-child {
   --color-muted: var(--color-brand-deep);

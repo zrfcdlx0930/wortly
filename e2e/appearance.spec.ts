@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { test, expect, chromium } from '@playwright/test'
 import { mkdtemp, mkdir } from 'node:fs/promises'
 import path from 'node:path'
@@ -43,9 +44,10 @@ test('关闭Chromium再打开仍保持主题选择', async ({ baseURL }) => {
   try {
     let page = await context.newPage()
     await page.goto('/#/settings')
-    await page
-      .getByRole('combobox', { name: '主题', exact: true })
-      .selectOption('dark')
+    await chooseOption(
+      page.getByRole('combobox', { name: '主题', exact: true }),
+      '深色',
+    )
     await context.close()
     context = await chromium.launchPersistentContext(profile, {
       baseURL,
@@ -55,7 +57,7 @@ test('关闭Chromium再打开仍保持主题选择', async ({ baseURL }) => {
     await page.goto('/#/settings')
     await expect(
       page.getByRole('combobox', { name: '主题', exact: true }),
-    ).toHaveValue('dark')
+    ).toHaveText('深色')
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   } finally {
     await context.close()
@@ -69,18 +71,18 @@ test('首次浅色、主动跟随系统、手动优先、刷新/新页持久化�
   await page.emulateMedia({ colorScheme: 'dark' })
   await page.goto('/#/settings')
   const select = page.getByRole('combobox', { name: '主题', exact: true })
-  await expect(select).toHaveValue('light')
+  await expect(select).toHaveText('浅色')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
   expect(
     await page.evaluate(() => localStorage.getItem('wortly-appearance-v1')),
   ).toBeNull()
-  await select.selectOption('system')
+  await chooseOption(select, '跟随系统')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await page.emulateMedia({ colorScheme: 'light' })
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
-  await select.selectOption('dark')
+  await chooseOption(select, '深色')
   await page.reload()
-  await expect(select).toHaveValue('dark')
+  await expect(select).toHaveText('深色')
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',
     '#101923',
@@ -89,23 +91,24 @@ test('首次浅色、主动跟随系统、手动优先、刷新/新页持久化�
   await other.emulateMedia({ colorScheme: 'light' })
   await other.goto('/#/settings')
   await expect(other.locator('html')).toHaveAttribute('data-theme', 'dark')
-  await other
-    .getByRole('combobox', { name: '主题', exact: true })
-    .selectOption('light')
+  await chooseOption(
+    other.getByRole('combobox', { name: '主题', exact: true }),
+    '浅色',
+  )
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
-  await select.selectOption('dark')
+  await chooseOption(select, '深色')
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready
   })
   // ready表示已有活动注册，不保证此前打开的文档已经受控；先由活动SW加载文档再断网。
   await page.reload()
-  await expect(select).toHaveValue('dark')
+  await expect(select).toHaveText('深色')
   await expect
     .poll(() => page.evaluate(() => !!navigator.serviceWorker.controller))
     .toBe(true)
   await context.setOffline(true)
   await page.reload()
-  await expect(select).toHaveValue('dark')
+  await expect(select).toHaveText('深色')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
   await context.setOffline(false)
   await other.close()

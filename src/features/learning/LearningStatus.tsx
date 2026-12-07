@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
+import { GlideSelect } from '../../components/GlideSelect'
 import { Button, PageHeading } from '../../components/ui'
 import { goals } from '../../domain/learning/model'
-import type { DailyGoal } from '../../domain/learning/model'
 import { useLearning } from './context'
 export { StudyLevelSelector } from './StudyLevelSelector'
 
@@ -47,31 +47,26 @@ export function LearningSaveStatus() {
     </div>
   )
 }
+const goalOptions = goals.map((goal) => ({
+  value: goal,
+  label: `${goal} 个词 / 天`,
+}))
+
 export function GoalSelector({ id = 'daily-goal' }: { id?: string }) {
   const { data, busy, send, scope } = useLearning()
   return (
     <div className="goal-control">
-      <label className="field-label" htmlFor={id}>
+      <label id={`${id}-label`} className="field-label" htmlFor={id}>
         {scope === 'demo' ? '演示每日新词目标' : '每日新词'}
       </label>
-      <select
+      <GlideSelect
         id={id}
         value={data.goal}
+        options={goalOptions}
         disabled={busy}
-        aria-describedby={`${id}-help`}
-        onChange={(event) => {
-          void send({
-            type: 'set-goal',
-            goal: Number(event.target.value) as DailyGoal,
-          })
-        }}
-      >
-        {goals.map((goal) => (
-          <option key={goal} value={goal}>
-            {goal} 个词 / 天
-          </option>
-        ))}
-      </select>
+        describedBy={`${id}-help`}
+        onChange={(goal) => void send({ type: 'set-goal', goal })}
+      />
       <p id={`${id}-help`}>未开始的小组随目标调整；已开始的小组会保留。</p>
     </div>
   )

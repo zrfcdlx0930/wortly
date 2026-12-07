@@ -1,14 +1,16 @@
 import { useSyncExternalStore } from 'react'
 import { MoonStars } from '@phosphor-icons/react'
-import {
-  setTheme,
-  parseTheme,
-  subscribeTheme,
-  themeMessage,
-  themeSnapshot,
-} from './theme'
+import { GlideSelect } from '../../components/GlideSelect'
+import { setTheme, subscribeTheme, themeMessage, themeSnapshot } from './theme'
+import type { ThemeChoice } from './theme'
+const themeOptions = [
+  { value: 'system', label: '跟随系统' },
+  { value: 'light', label: '浅色' },
+  { value: 'dark', label: '深色' },
+] as const
+
 export function AppearanceSettings() {
-  const choice = useSyncExternalStore(
+  const choice = useSyncExternalStore<ThemeChoice>(
     subscribeTheme,
     themeSnapshot,
     () => 'light',
@@ -20,18 +22,19 @@ export function AppearanceSettings() {
       <div>
         <h2>外观主题</h2>
         <p>首次使用默认浅色，也可选择深色或跟随系统。</p>
-        <label className="field-label" htmlFor="appearance-theme">
+        <label
+          id="appearance-theme-label"
+          className="field-label"
+          htmlFor="appearance-theme"
+        >
           主题
         </label>
-        <select
+        <GlideSelect
           id="appearance-theme"
           value={choice}
-          onChange={(event) => setTheme(parseTheme(event.target.value))}
-        >
-          <option value="system">跟随系统</option>
-          <option value="light">浅色</option>
-          <option value="dark">深色</option>
-        </select>
+          options={themeOptions}
+          onChange={setTheme}
+        />
         <p>此设备外观独立保存，不包含在学习数据备份中。</p>
         {message && <p role="status">{message}</p>}
       </div>

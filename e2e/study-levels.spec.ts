@@ -118,6 +118,9 @@ test('等级浮层键盘选择、外部关闭和首屏布局', async ({ page }, 
   const control = levelControl(page)
   const list = page.getByRole('listbox', { name: '学习等级' })
   await expect(control).toHaveText('A1')
+  await expect(
+    page.getByRole('complementary', { name: '应用缓存提示' }),
+  ).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
   const daily = page.getByRole('region', { name: '今天的几个新朋友' })
   const originalCard = await daily.boundingBox()
@@ -135,11 +138,17 @@ test('等级浮层键盘选择、外部关闭和首屏布局', async ({ page }, 
   await expect(levelOption(page, 'A1').locator('svg')).toBeVisible()
   const report = await new AxeBuilder({ page })
     .include('.study-level-control')
-    .include('.study-level-menu')
+    .include('.glide-select-menu[data-open]')
     .analyze()
   expect(report.violations).toEqual([])
   await page.screenshot({ path: testInfo.outputPath('desktop-light-open.png') })
 
+  const highlight = list.locator('.glide-select-highlight')
+  await levelOption(page, 'B1').hover()
+  await expect(highlight).toHaveCSS('transition-duration', '0.22s')
+  await expect(highlight).toHaveCSS('transform', 'matrix(1, 0, 0, 1, 0, 88)')
+  await expect(levelOption(page, 'A1')).toHaveAttribute('aria-selected', 'true')
+  await control.press('Home')
   await control.press('ArrowDown')
   const a2 = levelOption(page, 'A2')
   await expect(control).toHaveAttribute(
@@ -195,13 +204,16 @@ test.describe('深色触控等级选择器', () => {
     await page.goto('/#/')
     const control = levelControl(page)
     await expect(control).toHaveText('A1')
+    await expect(
+      page.getByRole('complementary', { name: '应用缓存提示' }),
+    ).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
     const before = await pageGeometry(page)
     const list = page.getByRole('listbox', { name: '学习等级' })
     await control.tap()
     await expect(list).toBeVisible()
     await expect(list).toHaveCSS('background-color', 'rgb(23, 36, 49)')
-    await expect(levelOption(page, 'A1')).toHaveCSS(
+    await expect(list.locator('.glide-select-highlight')).toHaveCSS(
       'background-color',
       'rgb(32, 54, 71)',
     )

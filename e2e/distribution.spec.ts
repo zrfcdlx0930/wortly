@@ -1,3 +1,4 @@
+import { chooseOption } from './select-option'
 import { test, expect } from '@playwright/test'
 import { createServer } from 'node:http'
 import type { Server } from 'node:http'
@@ -201,7 +202,10 @@ test('朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正
   await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
   const formalBefore = await snapshot(page, 'wortly-learning-v1')
   await page.goto(origin + '/#/settings/demo')
-  await page.getByLabel('演示每日新词目标', { exact: true }).selectOption('5')
+  await chooseOption(
+    page.getByLabel('演示每日新词目标', { exact: true }),
+    '5 个词 / 天',
+  )
   await expect(
     page.getByLabel('演示每日新词目标', { exact: true }),
   ).toBeEnabled()
@@ -272,8 +276,8 @@ test('首页先收到安装事件，切换设置后保留按钮；朋友入口�
     page.getByRole('status').filter({ hasText: '已取消安装' }),
   ).toBeVisible()
   const theme = page.getByRole('combobox', { name: '主题', exact: true })
-  await expect(theme).toHaveValue('light')
-  await theme.selectOption('system')
+  await expect(theme).toHaveText('浅色')
+  await chooseOption(theme, '跟随系统')
   for (const width of [1366, 390, 320]) {
     await page.setViewportSize({ width, height: width > 400 ? 768 : 844 })
     await page.goto(origin + '/#/competition')
