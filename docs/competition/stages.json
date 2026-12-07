@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-rubber-nav",
+  "currentStage": "v3-page-transitions",
   "stages": [
     {
       "id": "foundation",
@@ -2481,6 +2481,36 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-07T11-53-01-602Z-build.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-page-transitions",
+      "phase": "Wortly-V3.0",
+      "title": "站内页面切换动效",
+      "module": "页面路由",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/app/App.tsx",
+        "src/app/RouteEntrance.tsx",
+        "e2e/app.spec.ts",
+        "TASKS.md",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/stages.json",
+        "docs/competition/prompt-history/v3-page-transitions/",
+        "docs/competition/checkpoints/v3-page-transitions.json",
+        "docs/competition/test-results/2026-12-07T12-22-21-051Z-build.json",
+        "docs/competition/test-results/2026-12-07T12-22-21-051Z-build.log"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-page-transitions/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-07T12-22-21-051Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

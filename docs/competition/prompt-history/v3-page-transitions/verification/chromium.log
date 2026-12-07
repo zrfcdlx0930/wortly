@@ -1,0 +1,24 @@
+[WebServer] (node:68340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 3 workers
+
+(node:57072) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:59608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:68156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\app.spec.ts:149:3 › 站内页面转场 › 窄屏演示转场保留进度入口并及时响应减少动态效果 (1.1s)
+  ok  1 [chromium] › e2e\app.spec.ts:67:3 › 站内页面转场 › 页面转场等待懒加载，覆盖导航、内页和历史，筛选保持当前页 (1.4s)
+  ok  3 [chromium] › e2e\app.spec.ts:6:1 › 三个主导航、设置与返回 (1.6s)
+  ok  5 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.4s)
+  ok  4 [chromium] › e2e\app.spec.ts:185:1 › 底栏胶囊随路由拉伸、回弹和浏览器历史定位 (1.9s)
+  ok  6 [chromium] › e2e\app.spec.ts:392:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (2.8s)
+  ok  7 [chromium] › e2e\grammar-center.spec.ts:4:1 › 语法是一级导航，正式目录标发布状态，键盘可筛选与访问八模块 (2.9s)
+生产首页就绪 236 ms
+  ok  9 [chromium] › e2e\startup-splash.spec.ts:52:1 › 正式首页就绪即交接，切级、站内导航与演示学习不重播 (1.8s)
+  ok 10 [chromium] › e2e\startup-splash.spec.ts:107:3 › 不依赖缓存的减少动效路径 › 减少动态效果直接打开深链，运行时开启减少效果也立即结束 (596ms)
+  ok  8 [chromium] › e2e\grammar-center.spec.ts:62:1 › 深色窄屏可读四格变化表，题量与会话固定，练习进度按模式隔离 (4.9s)
+
+  10 passed (10.3s)

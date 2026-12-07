@@ -488,7 +488,15 @@
 - [实际工作摘要](prompt-history/v3-rubber-nav/work-summary.md)
 - [原始 Prompt](prompt-history/v3-rubber-nav/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：84aea6e。
+- 已关联提交：84aea6e、5199d85。
+
+## v3-page-transitions · 站内页面切换动效
+
+- 阶段：Wortly-V3.0；模块：页面路由。
+- [实际工作摘要](prompt-history/v3-page-transitions/work-summary.md)
+- [原始 Prompt](prompt-history/v3-page-transitions/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：007a33d。
 
 ## 本地归档事件
 
@@ -1117,3 +1125,7 @@
 - 2026-12-07T11:51:04.667Z · visible_messages_captured · v3-rubber-nav
 - 2026-12-07T11:53:14.431Z · test_recorded · v3-rubber-nav
 - 2026-12-07T11:55:18.417Z · git_commit · v3-rubber-nav · 84aea6e914db38d61404deca37c7dc8bfa2fbb17
+- 2026-12-07T12:17:15.897Z · stage_started · v3-page-transitions
+- 2026-12-07T12:20:16.804Z · visible_messages_captured · v3-page-transitions
+- 2026-12-07T12:22:33.965Z · test_recorded · v3-page-transitions
+- 2026-12-07T12:24:49.036Z · git_commit · v3-page-transitions · 007a33d262276ffdd1b0d9d6a20f2f1a01e73aa6

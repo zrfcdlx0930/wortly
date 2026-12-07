@@ -623,3 +623,7 @@
 {"recordedAt":"2026-12-07T11:51:04.667Z","type":"visible_messages_captured","stageId":"v3-rubber-nav"}
 {"recordedAt":"2026-12-07T11:53:14.431Z","type":"test_recorded","stageId":"v3-rubber-nav","profile":"build","exitCode":0}
 {"recordedAt":"2026-12-07T11:55:18.417Z","type":"git_commit","hash":"84aea6e914db38d61404deca37c7dc8bfa2fbb17","stageId":"v3-rubber-nav"}
+{"recordedAt":"2026-12-07T12:17:15.897Z","type":"stage_started","stageId":"v3-page-transitions","startHead":"5199d858277b2f27468f08f5f9b1e77b52b11260"}
+{"recordedAt":"2026-12-07T12:20:16.804Z","type":"visible_messages_captured","stageId":"v3-page-transitions"}
+{"recordedAt":"2026-12-07T12:22:33.965Z","type":"test_recorded","stageId":"v3-page-transitions","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-07T12:24:49.036Z","type":"git_commit","hash":"007a33d262276ffdd1b0d9d6a20f2f1a01e73aa6","stageId":"v3-page-transitions"}

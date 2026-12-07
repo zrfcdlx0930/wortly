@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-rubber-nav。
+当前阶段：Wortly-V3.0；当前归档任务：v3-page-transitions。
 
-索引覆盖的内容提交：84aea6e914db38d61404deca37c7dc8bfa2fbb17。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：007a33d262276ffdd1b0d9d6a20f2f1a01e73aa6。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -78,6 +78,7 @@
 - **V3-10 四级正式学习本地候选**： [Prompt](prompt-history/v3-10-vocabulary-candidate/original-prompt.txt) · [工作摘要](prompt-history/v3-10-vocabulary-candidate/work-summary.md) · [可见消息](prompt-history/v3-10-vocabulary-candidate/visible-messages-2026-12-06T23-21-52-424Z.md) · 待手动导出
 - **四类下拉选择器动效**： [Prompt](prompt-history/v3-glide-select/original-prompt.txt) · [工作摘要](prompt-history/v3-glide-select/work-summary.md) · [可见消息](prompt-history/v3-glide-select/visible-messages-2026-12-07T05-00-27-102Z.md) · 待手动导出
 - **底部导航弹性切换**： [Prompt](prompt-history/v3-rubber-nav/original-prompt.txt) · [工作摘要](prompt-history/v3-rubber-nav/work-summary.md) · [可见消息](prompt-history/v3-rubber-nav/visible-messages-2026-12-07T11-51-04-664Z.md) · 待手动导出
+- **站内页面切换动效**： [Prompt](prompt-history/v3-page-transitions/original-prompt.txt) · [工作摘要](prompt-history/v3-page-transitions/work-summary.md) · [可见消息](prompt-history/v3-page-transitions/visible-messages-2026-12-07T12-20-16-799Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -541,6 +542,7 @@
 - [build](test-results/2026-12-07T04-56-13-982Z-build.json)：退出码 0，2026-12-07T04:56:13.982Z，15989ms；[原始输出](test-results/2026-12-07T04-56-13-982Z-build.log)
 - [build](test-results/2026-12-07T05-02-50-446Z-build.json)：退出码 0，2026-12-07T05:02:50.446Z，10544ms；[原始输出](test-results/2026-12-07T05-02-50-446Z-build.log)
 - [build](test-results/2026-12-07T11-53-01-602Z-build.json)：退出码 0，2026-12-07T11:53:01.602Z，12824ms；[原始输出](test-results/2026-12-07T11-53-01-602Z-build.log)
+- [build](test-results/2026-12-07T12-22-21-051Z-build.json)：退出码 0，2026-12-07T12:22:21.051Z，12909ms；[原始输出](test-results/2026-12-07T12-22-21-051Z-build.log)
 
 ## 快速入口
 
