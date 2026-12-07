@@ -1,0 +1,15 @@
+[WebServer] (node:53504) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 2 workers
+
+(node:51136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\app.spec.ts:41:1 › 底栏胶囊随路由拉伸、回弹和浏览器历史定位 (1.8s)
+  ok 2 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (1.8s)
+  ok 3 [chromium] › e2e\app.spec.ts:90:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.4s)
+  ok 4 [chromium] › e2e\app.spec.ts:248:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (2.6s)
+
+  4 passed (6.7s)

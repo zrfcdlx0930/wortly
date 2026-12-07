@@ -480,7 +480,15 @@
 - [实际工作摘要](prompt-history/v3-glide-select/work-summary.md)
 - [原始 Prompt](prompt-history/v3-glide-select/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：780ab1f。
+- 已关联提交：780ab1f、1ed1940。
+
+## v3-rubber-nav · 底部导航弹性切换
+
+- 阶段：Wortly-V3.0；模块：主导航。
+- [实际工作摘要](prompt-history/v3-rubber-nav/work-summary.md)
+- [原始 Prompt](prompt-history/v3-rubber-nav/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：84aea6e。
 
 ## 本地归档事件
 
@@ -1105,3 +1113,7 @@
 - 2026-12-07T05:00:27.113Z · visible_messages_captured · v3-glide-select
 - 2026-12-07T05:03:00.994Z · test_recorded · v3-glide-select
 - 2026-12-07T05:05:04.901Z · git_commit · v3-glide-select · 780ab1fdaa523d553c73f784a679ef6d8753a671
+- 2026-12-07T11:47:33.483Z · stage_started · v3-rubber-nav
+- 2026-12-07T11:51:04.667Z · visible_messages_captured · v3-rubber-nav
+- 2026-12-07T11:53:14.431Z · test_recorded · v3-rubber-nav
+- 2026-12-07T11:55:18.417Z · git_commit · v3-rubber-nav · 84aea6e914db38d61404deca37c7dc8bfa2fbb17
