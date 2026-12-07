@@ -1,0 +1,15 @@
+
+> wortly@2.1.0 build
+> npm run lexicon:validate && npm run typecheck && vite build
+
+
+> wortly@2.1.0 lexicon:validate
+> node scripts/validate-lexicon.mjs
+
+结构校验通过：200 条；draft 0，reviewed 0，published 200。
+自动校验不等于语言审核。AI草稿只能进入内容预览。
+
+> wortly@2.1.0 typecheck
+> tsc -b
+
+src/features/appearance/AppearanceSettings.tsx(33,11): error TS2322: Type 'string' is not assignable to type 'ThemeChoice'.

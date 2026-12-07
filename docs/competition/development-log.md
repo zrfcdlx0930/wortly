@@ -472,7 +472,15 @@
 - [实际工作摘要](prompt-history/v3-10-vocabulary-candidate/work-summary.md)
 - [原始 Prompt](prompt-history/v3-10-vocabulary-candidate/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：c6d13dc。
+- 已关联提交：c6d13dc、6a3f75a。
+
+## v3-glide-select · 四类下拉选择器动效
+
+- 阶段：Wortly-V3.0；模块：下拉选择器。
+- [实际工作摘要](prompt-history/v3-glide-select/work-summary.md)
+- [原始 Prompt](prompt-history/v3-glide-select/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：780ab1f。
 
 ## 本地归档事件
 
@@ -1091,3 +1099,9 @@
 - 2026-12-06T23:21:52.427Z · visible_messages_captured · v3-10-vocabulary-candidate
 - 2026-12-06T23:25:07.872Z · git_commit · v3-10-vocabulary-candidate · c6d13dc25ce0a2a05e4b00164bec4b7fc85c6a4d
 - 2026-12-06T23:26:26.717Z · test_recorded · v3-10-vocabulary-candidate
+- 2026-12-07T04:51:38.140Z · stage_started · v3-glide-select
+- 2026-12-07T04:55:14.296Z · test_recorded · v3-glide-select
+- 2026-12-07T04:56:29.978Z · test_recorded · v3-glide-select
+- 2026-12-07T05:00:27.113Z · visible_messages_captured · v3-glide-select
+- 2026-12-07T05:03:00.994Z · test_recorded · v3-glide-select
+- 2026-12-07T05:05:04.901Z · git_commit · v3-glide-select · 780ab1fdaa523d553c73f784a679ef6d8753a671

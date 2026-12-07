@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-10-vocabulary-candidate。
+当前阶段：Wortly-V3.0；当前归档任务：v3-glide-select。
 
-索引覆盖的内容提交：c6d13dc25ce0a2a05e4b00164bec4b7fc85c6a4d。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：780ab1fdaa523d553c73f784a679ef6d8753a671。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -76,6 +76,7 @@
 - **品牌开屏**： [Prompt](prompt-history/v3-07/original-prompt.txt) · [工作摘要](prompt-history/v3-07/work-summary.md) · [可见消息](prompt-history/v3-07/visible-messages-2026-12-05T13-24-03-573Z.md) · 待手动导出
 - **V3-10 负责人验收与本地封板归档**： [Prompt](prompt-history/v3-10-acceptance/original-prompt.txt) · [工作摘要](prompt-history/v3-10-acceptance/work-summary.md) · [可见消息](prompt-history/v3-10-acceptance/visible-messages-2026-12-06T13-43-16-251Z.md) · 待手动导出
 - **V3-10 四级正式学习本地候选**： [Prompt](prompt-history/v3-10-vocabulary-candidate/original-prompt.txt) · [工作摘要](prompt-history/v3-10-vocabulary-candidate/work-summary.md) · [可见消息](prompt-history/v3-10-vocabulary-candidate/visible-messages-2026-12-06T23-21-52-424Z.md) · 待手动导出
+- **四类下拉选择器动效**： [Prompt](prompt-history/v3-glide-select/original-prompt.txt) · [工作摘要](prompt-history/v3-glide-select/work-summary.md) · [可见消息](prompt-history/v3-glide-select/visible-messages-2026-12-07T05-00-27-102Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -535,6 +536,9 @@
 - [build](test-results/2026-12-05T13-21-18-760Z-build.json)：退出码 0，2026-12-05T13:21:18.760Z，12465ms；[原始输出](test-results/2026-12-05T13-21-18-760Z-build.log)
 - [archive](test-results/2026-12-06T13-44-54-485Z-archive.json)：退出码 0，2026-12-06T13:44:54.485Z，34332ms；[原始输出](test-results/2026-12-06T13-44-54-485Z-archive.log)
 - [typecheck](test-results/2026-12-06T23-26-18-979Z-typecheck.json)：退出码 0，2026-12-06T23:26:18.979Z，7731ms；[原始输出](test-results/2026-12-06T23-26-18-979Z-typecheck.log)
+- [build](test-results/2026-12-07T04-55-03-975Z-build.json)：退出码 2，2026-12-07T04:55:03.975Z，10316ms；[原始输出](test-results/2026-12-07T04-55-03-975Z-build.log)
+- [build](test-results/2026-12-07T04-56-13-982Z-build.json)：退出码 0，2026-12-07T04:56:13.982Z，15989ms；[原始输出](test-results/2026-12-07T04-56-13-982Z-build.log)
+- [build](test-results/2026-12-07T05-02-50-446Z-build.json)：退出码 0，2026-12-07T05:02:50.446Z，10544ms；[原始输出](test-results/2026-12-07T05-02-50-446Z-build.log)
 
 ## 快速入口
 

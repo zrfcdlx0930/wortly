@@ -1,0 +1,21 @@
+[WebServer] (node:46312) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 3 workers
+
+(node:60364) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:54208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:67744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [chromium] › e2e\app.spec.ts:5:1 › 三个主导航、设置与返回 (1.4s)
+  ok 1 [chromium] › e2e\appearance.spec.ts:37:1 › 关闭Chromium再打开仍保持主题选择 (2.4s)
+  ok 2 [chromium] › e2e\appearance.spec.ts:67:1 › 首次浅色、主动跟随系统、手动优先、刷新/新页持久化和离线 (3.4s)
+  ok 5 [chromium] › e2e\speech.spec.ts:75:1 › 德语声音下拉可保存设备偏好并显示不可用的已保存声音 (1.6s)
+  ok 4 [chromium] › e2e\learning.spec.ts:168:1 › 正式入口为空，目标切换真实持久化，演示目标不影响正式设置 (2.6s)
+  ok 8 [chromium] › e2e\study-levels.spec.ts:200:3 › 深色触控等级选择器 › 窄屏浮层可点按且页面不移动 (1.0s)
+  ok 6 [chromium] › e2e\study-levels.spec.ts:17:1 › 正式等级跨标签同步，空等级不借用样本，切级可继续旧组 (2.5s)
+  ok 7 [chromium] › e2e\study-levels.spec.ts:115:1 › 等级浮层键盘选择、外部关闭和首屏布局 (2.2s)
+
+  8 passed (8.5s)

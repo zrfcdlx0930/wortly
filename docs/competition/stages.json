@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-10-vocabulary-candidate",
+  "currentStage": "v3-glide-select",
   "stages": [
     {
       "id": "foundation",
@@ -2399,6 +2399,57 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-06T23-26-18-979Z-typecheck.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-glide-select",
+      "phase": "Wortly-V3.0",
+      "title": "四类下拉选择器动效",
+      "module": "下拉选择器",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/components/GlideSelect.tsx",
+        "src/components/GlideSelect.css",
+        "src/features/learning/StudyLevelSelector.tsx",
+        "src/features/learning/LearningStatus.tsx",
+        "src/features/appearance/AppearanceSettings.tsx",
+        "src/features/speech/SpeechSettings.tsx",
+        "src/styles/app.css",
+        "src/styles/theme.css",
+        "e2e/select-option.ts",
+        "e2e/app.spec.ts",
+        "e2e/appearance.spec.ts",
+        "e2e/distribution.spec.ts",
+        "e2e/home-library.spec.ts",
+        "e2e/integration.spec.ts",
+        "e2e/learning.spec.ts",
+        "e2e/study-levels.spec.ts",
+        "e2e/visual-foundation.spec.ts",
+        "e2e/speech.spec.ts",
+        "TASKS.md",
+        "docs/competition/development-log.md",
+        "docs/competition/events.jsonl",
+        "docs/competition/evidence-index.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/stages.json",
+        "docs/competition/prompt-history/v3-glide-select/",
+        "docs/competition/checkpoints/v3-glide-select.json",
+        "docs/competition/test-results/2026-12-07T04-55-03-975Z-build.json",
+        "docs/competition/test-results/2026-12-07T04-55-03-975Z-build.log",
+        "docs/competition/test-results/2026-12-07T04-56-13-982Z-build.json",
+        "docs/competition/test-results/2026-12-07T04-56-13-982Z-build.log",
+        "docs/competition/test-results/2026-12-07T05-02-50-446Z-build.json",
+        "docs/competition/test-results/2026-12-07T05-02-50-446Z-build.log"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-glide-select/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-07T04-55-03-975Z-build.json",
+        "docs/competition/test-results/2026-12-07T04-56-13-982Z-build.json",
+        "docs/competition/test-results/2026-12-07T05-02-50-446Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
