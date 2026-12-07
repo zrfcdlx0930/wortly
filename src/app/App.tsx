@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef } from 'react'
-import { BookOpen, ChartBar, House, GearSix } from '@phosphor-icons/react'
-import { Link, Route, Routes, useLocation, useMatch } from 'react-router-dom'
+import { GearSix } from '@phosphor-icons/react'
+import { Link, Route, Routes, useLocation } from 'react-router-dom'
+import { BottomNav } from './BottomNav'
 import { HomePage } from '../pages/HomePage'
 import { LibraryPage } from '../pages/LibraryPage'
 import { RecordsPage } from '../pages/RecordsPage'
@@ -25,12 +26,6 @@ const VocabularySamplePage = import.meta.env.DEV
   ? lazy(() => import('../features/lexicon/VocabularySamplePage'))
   : null
 
-const navigation = [
-  { to: '/', label: '词汇学习', icon: House },
-  { to: '/grammar', label: '语法学习', icon: BookOpen },
-  { to: '/records', label: '学习记录', icon: ChartBar },
-]
-
 export function App() {
   const location = useLocation()
   const scope =
@@ -51,10 +46,6 @@ export function App() {
 function AppShell() {
   const location = useLocation()
   const { ready, snapshot, scope } = useLearning()
-  const isLibrary = useMatch('/library/*')
-  const inGrammar = useMatch('/grammar/*')
-  const inRecords = useMatch('/records/*')
-  const grammarBase = scope === 'demo' ? '/grammar/demo' : '/grammar'
   const genderRoutes = [
     '/gender',
     '/gender/demo',
@@ -282,37 +273,7 @@ function AppShell() {
           />
         </Routes>
       </main>
-      {!isDemo && !isLearning && (
-        <nav className="bottom-nav" aria-label="主导航">
-          {navigation.map(({ to, label, icon: Icon }) => {
-            const active =
-              to === '/grammar'
-                ? inGrammar
-                : to === '/records'
-                  ? inRecords
-                  : isLibrary || location.pathname === '/'
-            const target =
-              scope === 'demo'
-                ? to === '/grammar'
-                  ? grammarBase
-                  : to === '/records'
-                    ? '/records/demo'
-                    : '/learn/demo'
-                : to
-            return (
-              <Link
-                key={to}
-                to={target}
-                aria-current={active ? 'page' : undefined}
-                className={active ? 'nav-item active' : 'nav-item'}
-              >
-                <Icon size={23} aria-hidden="true" />
-                <span>{label}</span>
-              </Link>
-            )
-          })}
-        </nav>
-      )}
+      {!isDemo && !isLearning && <BottomNav demo={scope === 'demo'} />}
     </>
   )
 }

@@ -38,6 +38,104 @@ test('三个主导航、设置与返回', async ({ page }) => {
   expect(errors).toEqual([])
 })
 
+test('底栏胶囊随路由拉伸、回弹和浏览器历史定位', async ({ page }) => {
+  await page.goto('/#/library')
+  const nav = page.getByRole('navigation', { name: '主导航' })
+  const thumb = nav.locator('.bottom-nav-thumb')
+  const words = nav.getByRole('link', { name: '词汇学习' })
+  const records = nav.getByRole('link', { name: '学习记录' })
+  await expect(words).toHaveAttribute('aria-current', 'page')
+  expect(await thumb.evaluate((el) => el.getAnimations().length)).toBe(0)
+
+  await records.click()
+  await expect(records).toHaveAttribute('aria-current', 'page')
+  const peak = await thumb.evaluate((el) => {
+    const animation = el.getAnimations()[0]
+    const frame = (animation?.effect as KeyframeEffect | undefined)
+      ?.getKeyframes()
+      .find((item) => item.offset === 0.36)
+    return frame?.transform
+  })
+  expect(peak).toContain('scaleX(3)')
+  await expect
+    .poll(() => thumb.evaluate((el) => el.getAnimations().length))
+    .toBe(0)
+  const finalBox = await thumb.boundingBox()
+  const linkBox = await records.boundingBox()
+  expect(finalBox!.x).toBeCloseTo(linkBox!.x, 0)
+  expect(finalBox!.width).toBeCloseTo(linkBox!.width, 0)
+
+  await page.goBack()
+  await expect(words).toHaveAttribute('aria-current', 'page')
+  await page.goForward()
+  await expect(records).toHaveAttribute('aria-current', 'page')
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  const grammar = nav.getByRole('link', { name: '语法学习' })
+  await grammar.press('Enter')
+  await expect(grammar).toHaveAttribute('aria-current', 'page')
+  expect(await thumb.evaluate((el) => el.getAnimations().length)).toBe(0)
+  expect((await thumb.boundingBox())!.x).toBeCloseTo(
+    (await grammar.boundingBox())!.x,
+    0,
+  )
+})
+
+test.describe('窄屏深色底栏', () => {
+  test.use({
+    viewport: { width: 320, height: 740 },
+    isMobile: true,
+    hasTouch: true,
+  })
+
+  test('手指可拖动胶囊，松手才切换页面', async ({
+    page,
+    context,
+  }, testInfo) => {
+    await page.addInitScript(() =>
+      localStorage.setItem('wortly-appearance-v1', 'dark'),
+    )
+    await page.goto('/#/grammar')
+    const nav = page.getByRole('navigation', { name: '主导航' })
+    const grammar = nav.getByRole('link', { name: '语法学习' })
+    const records = nav.getByRole('link', { name: '学习记录' })
+    await expect(grammar).toHaveAttribute('aria-current', 'page')
+    const from = (await grammar.boundingBox())!
+    const to = (await records.boundingBox())!
+    const y = Math.round(from.y + from.height / 2)
+    const x = Math.round(from.x + from.width / 2)
+    const client = await context.newCDPSession(page)
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchStart',
+      touchPoints: [{ x, y }],
+    })
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchMove',
+      touchPoints: [{ x: x + 18, y }],
+    })
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchMove',
+      touchPoints: [{ x: Math.round(to.x + to.width / 2), y }],
+    })
+    await expect(grammar).toHaveAttribute('aria-current', 'page')
+    const thumb = nav.locator('.bottom-nav-thumb')
+    expect(Math.abs((await thumb.boundingBox())!.x - to.x)).toBeLessThan(2)
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchEnd',
+      touchPoints: [],
+    })
+    await expect(records).toHaveAttribute('aria-current', 'page')
+    await expect(page).toHaveURL(/#\/records$/)
+    await expect
+      .poll(() => thumb.evaluate((el) => el.getAnimations().length))
+      .toBe(0)
+    await expect(thumb).toHaveCSS('background-color', 'rgb(32, 54, 71)')
+    await nav.screenshot({
+      path: testInfo.outputPath('bottom-nav-dark-mobile.png'),
+    })
+    await nav.getByRole('link', { name: '词汇学习' }).tap()
+    await expect(page).toHaveURL(/#\/$/)
+  })
+})
 test('词卡完整流程、键盘交互与减少动效', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/#/demo')

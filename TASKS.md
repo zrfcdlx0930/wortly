@@ -158,3 +158,8 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 从四级本地候选 `6a3f75a` 创建 `codex/v3-glide-select`。学习等级、外观主题、每日新词和德语声音共用下拉动效，沿用原保存接口和正式／演示边界。
 - 在 [四级词库](http://127.0.0.1:4202/#/library)和 [设置](http://127.0.0.1:4202/#/settings)验收。变更、实际验证及未验证项见 [阶段记录](docs/competition/prompt-history/v3-glide-select/work-summary.md)。
+
+## V3 底部导航弹性切换
+
+- 从下拉选择器检查点 `1ed1940` 建立 `codex/v3-rubber-nav`。三个主导航入口共用随实际路由定位的弹性胶囊，支持点击与拖动，沿用现有链接和模式边界。
+- [本地预览](http://127.0.0.1:4204/#/)包含本轮底栏与上轮下拉。验证与交接见 [阶段记录](docs/competition/prompt-history/v3-rubber-nav/work-summary.md)。
