@@ -204,36 +204,6 @@ export default function GrammarPage({
   }
 
   if (!ready || error) return <LearningStorageStatus />
-  if (scope === 'real' && pointId === nounGenderLesson.id && !practice)
-    return (
-      <div className="learning-page grammar-page grammar-lesson">
-        <GrammarBackLink to={base + '/modules/nouns' + search}>
-          返回名词与冠词
-        </GrammarBackLink>
-        <PageHeading title="名词词性与定冠词" description="A1 · 名词与冠词">
-          <Link
-            className="button button-primary"
-            to={base + '/modules/nouns/gender' + search}
-          >
-            进入词性训练
-          </Link>
-        </PageHeading>
-        <p className="demo-notice">
-          <span className="demo-label">演示练习</span>
-          分步练习使用独立的演示进度。
-        </p>
-        <Explanation point={nounGenderLesson} />
-        <Link
-          className="button button-secondary grammar-lesson-practice"
-          to={
-            '/grammar/demo/noun-gender/practice' +
-            (search ? search + '&setup=1' : '?setup=1')
-          }
-        >
-          前往演示练习
-        </Link>
-      </div>
-    )
   if (pointId && !point)
     return (
       <section className="empty-page">

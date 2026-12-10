@@ -16,7 +16,6 @@ describe('语法数据与统一判分', () => {
     expect(catalog.modules).toHaveLength(8)
     expect(catalog.points).toHaveLength(2)
     expect(catalog.questions).toHaveLength(8)
-    expect(grammarCatalogs.real.questions).toEqual([])
     const extended = structuredClone(catalog)
     extended.points[0]!.level = 'B1'
     extended.points[1]!.level = 'B2'

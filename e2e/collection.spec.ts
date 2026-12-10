@@ -1,9 +1,10 @@
 import { expect, test } from '@playwright/test'
+import { a1ThemeCounts } from './beta-content'
 import AxeBuilder from '@axe-core/playwright'
 import { readFileSync } from 'node:fs'
-const candidates = JSON.parse(
+const legacyCatalog = JSON.parse(
   readFileSync('src/content/lexicon/candidates.json', 'utf8'),
-) as { entries: { themeId: string; review: { status: string } }[] }
+) as { entries: { id: string }[] }
 
 test('许可原文可从设置打开并在生产缓存后离线读取', async ({
   page,
@@ -21,21 +22,13 @@ test('许可原文可从设置打开并在生产缓存后离线读取', async ({
   await expect(page.locator('body')).toContainText('SIL OPEN FONT LICENSE')
 })
 
-test('八主题200个稳定ID不重复，词汇列表隐藏审计状态', async ({ page }) => {
+test('八主题 650 个 A1 ID 唯一，保留 200 个旧 ID，列表隐藏审计状态', async ({
+  page,
+}) => {
   const ids = new Set<string>()
-  for (const theme of [
-    'greetings',
-    'food',
-    'family',
-    'home',
-    'city',
-    'time',
-    'life',
-    'hobbies',
-  ]) {
+  for (const [theme, count] of Object.entries(a1ThemeCounts)) {
     await page.goto(`/#/library/${theme}`)
-    const words = candidates.entries.filter((entry) => entry.themeId === theme)
-    await expect(page.locator('.entry-list li')).toHaveCount(words.length)
+    await expect(page.locator('.entry-list li')).toHaveCount(count)
     await expect(page.locator('.entry-list')).not.toContainText(
       /published|reviewed|待正式确认/,
     )
@@ -49,7 +42,8 @@ test('八主题200个稳定ID不重复，词汇列表隐藏审计状态', async 
       ids.add(id)
     }
   }
-  expect(ids.size).toBe(200)
+  expect(ids.size).toBe(650)
+  expect(legacyCatalog.entries.every(({ id }) => ids.has(id))).toBe(true)
   await page.goto('/#/words/wl-0016')
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await page.getByText('看看基础语法').click()

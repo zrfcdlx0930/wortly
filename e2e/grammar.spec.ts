@@ -18,13 +18,12 @@ async function place(page: Page, words: string[]) {
     await bank.getByRole('button', { name: word, exact: true }).click()
 }
 
-test('语法原型从首页进入，三题型、恢复、立即纠正和两组强化闭环', async ({
+test('正式语法从首页进入，三题型、恢复、立即纠正和两组强化闭环', async ({
   page,
 }, testInfo) => {
   test.setTimeout(90_000)
   await page.goto('/#/')
   await page.getByRole('link', { name: '语法学习', exact: true }).click()
-  await page.getByRole('link', { name: '体验语法样题' }).click()
   await page.getByRole('link', { name: /^动词与变位/ }).click()
   const verb = page.getByRole('listitem').filter({ hasText: '动词现在时变位' })
   await verb.getByRole('link', { name: '查看讲解' }).click()

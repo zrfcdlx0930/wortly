@@ -7,6 +7,7 @@ import {
   catalog,
   formalStudyEntries,
   previewEntries,
+  publishedLexicon,
 } from '../domain/lexicon/catalog'
 import { isFormalStudyWord } from '../domain/lexicon/schema'
 import { defaultStudyLevel, wordsAtLevel } from '../domain/lexicon/study-levels'
@@ -24,8 +25,8 @@ export function LibraryPage() {
   const level = snapshot?.selectedLevel ?? defaultStudyLevel
   const words = wordsAtLevel(previewEntries, level)
   const published = words.filter(isFormalStudyWord).length
-  const local = words.some((entry) => entry.localCandidate)
-  const availableLabel = local ? '个可学习' : '个已发布'
+  const beta = formalStudyEntries.length > publishedLexicon.length
+  const availableLabel = beta ? '个可学习' : '个已发布'
   if (!catalog.ok)
     return (
       <section className="empty-page">
@@ -43,7 +44,7 @@ export function LibraryPage() {
       <PageHeading
         title="把德语，放进生活。"
         description={
-          local
+          beta
             ? `${level} ${published} 词 · A1–B2 共 ${formalStudyEntries.length} 词`
             : `8 个日常主题 · ${words.length - published} 个候选 / ${published} 个已发布`
         }
@@ -56,10 +57,7 @@ export function LibraryPage() {
       </PageHeading>
       {message && <LearningSaveStatus />}
       {words.length > 0 && (
-        <ContentPreviewNotice
-          published={published === words.length}
-          local={local}
-        />
+        <ContentPreviewNotice published={published === words.length} />
       )}
       {words.length === 0 && <p role="status">{level} 暂无已发布词条。</p>}
       <div className="library-grid">
@@ -88,7 +86,7 @@ export function LibraryPage() {
                 </p>
                 <p className="theme-description">{theme.description}</p>
                 <div className="theme-counts">
-                  {!local && (
+                  {!beta && (
                     <span>
                       <strong>{candidates}</strong> 个候选
                     </span>

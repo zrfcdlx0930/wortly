@@ -13,21 +13,17 @@ import { WordCard } from './WordCard'
 
 export function ContentPreviewNotice({
   published = false,
-  local = false,
 }: {
   published?: boolean
-  local?: boolean
 }) {
   return (
     <p className="content-preview-notice">
       <span className="demo-label">
         {published ? '词库浏览' : '内容预览模式'}
       </span>
-      {local && published
-        ? '本地候选词条可进入学习和复习；浏览词卡不会增加学习记录。'
-        : published
-          ? '已发布词条可进入正式学习；仅浏览不会增加学习记录。'
-          : '未发布词条仅供核对，不能进入正式学习；浏览不会增加学习进度。'}
+      {published
+        ? '浏览词卡不会增加学习记录。'
+        : '未发布词条仅供核对，不能进入正式学习。'}
     </p>
   )
 }
@@ -43,7 +39,7 @@ export function PreviewPage() {
           title={catalog.ok ? '没有找到这个词条' : '词库暂时无法加载'}
           description={
             catalog.ok
-              ? '请从主题词库选择一个已有候选词条。'
+              ? '请从主题词库选择一个已有词条。'
               : '内容未通过完整性检查，请稍后重试。'
           }
         />
@@ -71,13 +67,10 @@ export function PreviewPage() {
         title={isFormalStudyWord(entry) ? '德语词卡' : '候选词卡'}
         description={`${activeTheme?.name ?? '全部词汇'} · 浏览位置 ${index + 1} / ${words.length}`}
       />
-      <ContentPreviewNotice
-        published={isFormalStudyWord(entry)}
-        local={entry.localCandidate}
-      />
+      <ContentPreviewNotice published={isFormalStudyWord(entry)} />
       <div className="preview-layout">
         <WordCard key={entry.id} entry={entry} />
-        <nav className="preview-controls" aria-label="候选词浏览">
+        <nav className="preview-controls" aria-label="词汇浏览">
           {previous ? (
             <Link className="button button-secondary" to={href(previous.id)}>
               <ArrowLeft size={18} aria-hidden="true" />

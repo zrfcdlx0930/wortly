@@ -1,3 +1,4 @@
+import { a1ThemeCounts } from './beta-content'
 import { expect, test } from '@playwright/test'
 
 test('完成演示并刷新后，正常页面仍是未开始状态', async ({ page }) => {
@@ -22,7 +23,7 @@ test('完成演示并刷新后，正常页面仍是未开始状态', async ({ pa
   await page.getByRole('link', { name: /^主题词库/ }).click()
   await expect(page.locator('.published-count')).toHaveCount(8)
   await expect(page.locator('.published-count')).toHaveText(
-    [22, 29, 25, 33, 30, 17, 29, 15].map((count) => `${count} 个已发布`),
+    Object.values(a1ThemeCounts).map((count) => `${count} 个可学习`),
   )
 })
 

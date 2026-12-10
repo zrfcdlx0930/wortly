@@ -375,7 +375,7 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
     expect(await snapshot(reopened, 'demo')).toEqual(upgradedDemo)
     await reopened.goto(origin + '/#/grammar/demo')
     await expect(
-      reopened.getByRole('heading', { name: '选择知识点' }),
+      reopened.getByRole('heading', { name: '语法学习 · 课程演示' }),
     ).toBeVisible()
     expect(errors).toEqual([])
     const report = testInfo.outputPath('upgrade-result.json')

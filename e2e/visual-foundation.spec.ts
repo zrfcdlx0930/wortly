@@ -36,10 +36,9 @@ for (const width of [1366, 320, 390]) {
       await page.getByRole('button', { name: '翻卡查看释义' }).click()
       await page.getByText('看看基础语法').click()
       await expect(page.locator('.grammar-body')).toHaveCSS('font-size', '13px')
-      await expect(page.locator('.preview-examples p').last()).toHaveCSS(
-        'font-size',
-        '13px',
-      )
+      await expect(
+        page.locator('.preview-examples .word-example-text p').last(),
+      ).toHaveCSS('font-size', '14px')
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
       expect(
         await page.evaluate(

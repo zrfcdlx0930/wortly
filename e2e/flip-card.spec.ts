@@ -119,7 +119,9 @@ test('桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键
   await grammar.click()
   await expect(card).toHaveAttribute('data-face', 'back')
   await expect(page.locator('.grammar')).toHaveAttribute('open', '')
-  await page.getByRole('button', { name: /^朗读德语/ }).click()
+  await page
+    .getByRole('button', { name: '朗读德语：der Apfel', exact: true })
+    .click()
   await expect(card).toHaveAttribute('data-face', 'back')
   const flip = page.getByRole('button', { name: '回到正面' })
   await flip.focus()
@@ -154,7 +156,9 @@ for (const width of [320, 390])
     await page.getByText('看看基础语法').tap()
     await expect(page.locator('.grammar')).toHaveAttribute('open', '')
     await expect(page.locator('.conjugation-grid')).toBeVisible()
-    await page.getByRole('button', { name: /^朗读德语/ }).tap()
+    await page
+      .getByRole('button', { name: '朗读德语：lernen', exact: true })
+      .tap()
     await expect(page.locator('.flip3d-card')).toHaveAttribute(
       'data-face',
       'back',

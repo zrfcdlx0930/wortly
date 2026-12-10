@@ -51,10 +51,8 @@ describe('V3-04 课程目录和隔离样本', () => {
     ).toBe(776)
   })
 
-  it('正式目录保持独立，旧题目与已验收讲解继续可用', () => {
+  it('正式课程与隔离演示保留原题及已验收讲解', () => {
     const demo = grammarCatalogs.demo
-    expect(grammarCatalogs.real.questions).toEqual([])
-    expect(grammarCatalogs.real.points).toEqual([])
     expect(demo.points.length).toBeGreaterThanOrEqual(7)
     expect(demo.questions.slice(0, 62)).toEqual([
       ...grammarPilot.questions,

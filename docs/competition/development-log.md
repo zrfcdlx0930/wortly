@@ -496,7 +496,15 @@
 - [实际工作摘要](prompt-history/v3-page-transitions/work-summary.md)
 - [原始 Prompt](prompt-history/v3-page-transitions/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：007a33d。
+- 已关联提交：007a33d、8a566e6。
+
+## v3-beta1-release · Wortly V3.0 Beta 1 公开测试发布
+
+- 阶段：Wortly-V3.0；模块：版本冻结、构建、验证及交付。
+- [实际工作摘要](prompt-history/v3-beta1-release/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta1-release/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1129,3 +1137,6 @@
 - 2026-12-07T12:20:16.804Z · visible_messages_captured · v3-page-transitions
 - 2026-12-07T12:22:33.965Z · test_recorded · v3-page-transitions
 - 2026-12-07T12:24:49.036Z · git_commit · v3-page-transitions · 007a33d262276ffdd1b0d9d6a20f2f1a01e73aa6
+- 2026-12-08T12:47:28.491Z · stage_started · v3-beta1-release
+- 2026-12-08T12:49:42.699Z · followup_captured · v3-beta1-release
+- 2026-12-08T12:52:32.316Z · visible_messages_captured · v3-beta1-release

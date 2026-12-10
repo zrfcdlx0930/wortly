@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-page-transitions",
+  "currentStage": "v3-beta1-release",
   "stages": [
     {
       "id": "foundation",
@@ -2512,6 +2512,50 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-07T12-22-21-051Z-build.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta1-release",
+      "phase": "Wortly-V3.0",
+      "title": "Wortly V3.0 Beta 1 公开测试发布",
+      "module": "版本冻结、构建、验证及交付",
+      "coreIteration": false,
+      "allowedPaths": [
+        "README.md",
+        "PRODUCT.md",
+        "TASKS.md",
+        "index.html",
+        "package.json",
+        "package-lock.json",
+        "vite.config.ts",
+        "src/main.tsx",
+        "src/app/",
+        "src/content/lexicon/production/",
+        "src/domain/lexicon/",
+        "src/content/grammar/",
+        "src/domain/grammar/",
+        "src/features/grammar/",
+        "src/features/lexicon/",
+        "src/features/learning/catalog.ts",
+        "src/pages/LibraryPage.tsx",
+        "scripts/prepare-release.mjs",
+        "scripts/verify-release.mjs",
+        "scripts/prepare-distribution.mjs",
+        "docs/v3-beta1/",
+        "docs/v3-09b/README.md",
+        "docs/v3-vocabulary/review.md",
+        "docs/phase05/dependency-licenses.json",
+        "docs/competition/",
+        "tests/",
+        "e2e/",
+        "public/test-guide.txt"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta1-release/original-prompt.txt",
+        "docs/competition/prompt-history/v3-beta1-release/follow-up-2026-12-08T12-49-42-692Z.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

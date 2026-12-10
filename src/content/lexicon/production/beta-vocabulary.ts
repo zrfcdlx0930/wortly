@@ -3,7 +3,7 @@ import type { LexiconEntry } from '../../../domain/lexicon/schema.ts'
 import { wordsAtLevel } from '../../../domain/lexicon/study-levels.ts'
 import { validateVocabularyProduction } from './index.ts'
 
-export function buildLocalVocabulary(baseline: readonly LexiconEntry[]) {
+export function buildBetaVocabulary(baseline: readonly LexiconEntry[]) {
   const result = validateVocabularyProduction(baseline, pilot)
   if (!result.ok) throw Error(result.errors.join('\n'))
 
@@ -18,10 +18,10 @@ export function buildLocalVocabulary(baseline: readonly LexiconEntry[]) {
     samples.size !== 4000 ||
     baseline.some(({ id }) => !samples.has(id))
   ) {
-    throw Error('本地候选必须覆盖原 200 个稳定 ID 和完整 4,000 词')
+    throw Error('Beta 1 词库必须覆盖原 200 个稳定 ID 和完整 4,000 词')
   }
 
-  // 旧词保持正式版顺序与判分字段。增补只写入候选包的展示副本。
+  // 旧词保持正式版顺序与判分字段。增补写入 Beta 1 的展示副本，沿用既有审核记录。
   const oldIds = new Set(baseline.map(({ id }) => id))
   const orderedIds = [
     ...oldIds,
@@ -33,7 +33,7 @@ export function buildLocalVocabulary(baseline: readonly LexiconEntry[]) {
     const { entry, exampleSet } = samples.get(id)!
     return {
       ...entry,
-      ...(!oldIds.has(id) && { localCandidate: true }),
+      ...(!oldIds.has(id) && { betaApproved: true }),
       examples: [exampleSet.basic, exampleSet.advanced].map(({ de, zh }) => ({
         de,
         zh,
@@ -52,6 +52,6 @@ export function buildLocalVocabulary(baseline: readonly LexiconEntry[]) {
     byLevel.B1 !== 1100 ||
     byLevel.B2 !== 1600
   )
-    throw Error('本地候选的等级词量与负责人审核的范围不一致')
+    throw Error('Beta 1 的等级词量与负责人审核的范围不一致')
   return { entries, byLevel }
 }

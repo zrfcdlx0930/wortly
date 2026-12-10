@@ -14,7 +14,7 @@ async function selectLevel(page: Page, level: string) {
   await expect(levelControl(page)).toHaveText(level)
 }
 
-test('正式等级跨标签同步，空等级不借用样本，切级可继续旧组', async ({
+test('正式等级跨标签同步，B2 有独立词量，切级可继续旧组', async ({
   page,
   context,
 }) => {
@@ -28,25 +28,17 @@ test('正式等级跨标签同步，空等级不借用样本，切级可继续�
 
   await selectLevel(page, 'B2')
   await expect(page.getByText('德语 B2', { exact: true })).toBeVisible()
-  await expect(page.getByText('今日尚未开始，先认识几个新词。')).toHaveCount(0)
   await expect(otherLevel).toHaveText('B2')
   await expect(
-    other.getByRole('heading', { name: 'B2 暂无已发布词条。' }),
+    other.getByRole('button', { name: '开始本组学习' }),
   ).toBeVisible()
-  await expect(other.getByRole('button', { name: '开始本组学习' })).toHaveCount(
-    0,
-  )
-  await page.getByRole('link', { name: '查看词库' }).click()
+  await page.getByRole('link', { name: /^主题词库/ }).click()
   await expect(
     page.getByRole('heading', { name: '把德语，放进生活。' }),
   ).toBeVisible()
-  await expect(
-    page.getByText('8 个日常主题 · 0 个候选 / 0 个已发布'),
-  ).toBeVisible()
+  await expect(page.getByText('B2 1600 词 · A1–B2 共 4000 词')).toBeVisible()
   await page.getByRole('link', { name: '查看全部词汇' }).click()
-  await expect(
-    page.getByRole('heading', { name: 'B2 · 暂无词条' }),
-  ).toBeVisible()
+  await expect(page.locator('.entry-list li')).toHaveCount(1600)
 
   await selectLevel(other, 'A1')
   await other.getByRole('button', { name: '开始本组学习' }).click()
@@ -60,9 +52,7 @@ test('正式等级跨标签同步，空等级不借用样本，切级可继续�
   await expect(otherLevel).toHaveText('B1')
   await expect(other.getByText('德语 B1', { exact: true })).toBeVisible()
   await expect(question).toBeVisible()
-  await expect(
-    page.getByRole('heading', { name: 'B1 · 暂无词条' }),
-  ).toBeVisible()
+  await expect(page.locator('.entry-list li')).toHaveCount(1100)
 })
 
 for (const [level, id] of [

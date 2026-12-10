@@ -168,3 +168,9 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 从底栏动效检查点 `5199d85` 创建 `codex/v3-page-transitions`。站内路由共用上移淡入，保留原路由、学习数据、开屏和键盘焦点。
 - [本地预览](http://127.0.0.1:4206/#/)可验收一级导航、内页、设置及历史前进后退。验证与交接见 [阶段记录](docs/competition/prompt-history/v3-page-transitions/work-summary.md)。
+
+## Wortly V3.0 Beta 1 公开测试发布
+
+- 发布分支 `codex/v3-beta1` 继承 `8a566e6` 及 `wortly-v3-10-rc2`。当前任务冻结 `3.0.0-beta.1`，沿用已验收的范围及后续三项交互检查点。
+- 负责人确认 V3-10 人工最终验收完成，并确认整套语法内容可公开、进入正式学习。Beta 1 正式目录包含 4,000 词、8,000 组德中例句、八模块、70 个知识点及 996 题。词条和题目身份沿用，正式与演示各自保存进度。
+- [发布记录、包校验与回滚](docs/v3-beta1/release.md) · [阶段归档与实际测试](docs/competition/prompt-history/v3-beta1-release/work-summary.md)。发布后进入公开测试，反馈经负责人确认后再按新任务修复。

@@ -216,7 +216,10 @@ for (const [width, height] of [
       await expect(
         page.getByRole('button', { name: '开始词性训练', exact: true }),
       ).toBeEnabled()
-      await capture('gender', { '.gender-summary > p': 15, '.back-link': 14 })
+      const back = page.getByRole('link', { name: /返回名词与冠词/ })
+      await expect(back).toBeVisible()
+      expect((await back.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+      await capture('gender', { '.gender-summary > p': 15 })
       await page
         .getByRole('button', { name: '开始词性训练', exact: true })
         .click()

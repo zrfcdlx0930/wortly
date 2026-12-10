@@ -1,3 +1,4 @@
+import { a1ThemeCounts } from './beta-content'
 import { expect, test } from '@playwright/test'
 import type { Page } from '@playwright/test'
 import type { LearningState } from '../src/domain/learning/model'
@@ -99,7 +100,7 @@ async function finishReview(page: Page, scope: 'real' | 'demo') {
   throw Error('正式复习未在有界步骤内结束')
 }
 
-test('200词正式入口：5词、性别错题、刷新、真实FSRS、正式备份及演示隔离', async ({
+test('Beta 1 正式入口：5词、性别错题、刷新、真实FSRS、正式备份及演示隔离', async ({
   page,
   context,
 }) => {
@@ -217,7 +218,7 @@ test('200词正式入口：5词、性别错题、刷新、真实FSRS、正式备
   })
 })
 
-test('真实旧标准版→新80词版本：SW更新保留正式设置、演示FSRS及未完成会话', async ({
+test('真实旧标准版→Beta 1：SW更新保留正式设置、演示FSRS及未完成会话', async ({
   browser,
 }) => {
   test.setTimeout(150000)
@@ -314,10 +315,10 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
     expect(newDemo.memoryCards).toEqual(oldDemo.memoryCards)
     expect(newDemo.weakness).toEqual(oldDemo.weakness)
     expect(newReal.goal).toBe(oldReal.goal)
-    // 更新提示可正常消失；用新版独有的真实80词状态验证已加载新代码。
+    // 更新提示可正常消失；按 Beta 1 的 A1 主题词量验证已加载新代码。
     await page.goto(origin + '/#/library')
     await expect(page.locator('.published-count')).toHaveText(
-      [22, 29, 25, 33, 30, 17, 29, 15].map((count) => `${count} 个已发布`),
+      Object.values(a1ThemeCounts).map((count) => `${count} 个可学习`),
     )
     await page.goto(origin + '/#/learn')
     await ready(page)
@@ -340,7 +341,7 @@ test('真实旧标准版→新80词版本：SW更新保留正式设置、演示F
       JSON.stringify(
         {
           sourceOld: '5aabca7',
-          newPublished: 200,
+          newPublished: 4000,
           realGoalPreserved: newReal.goal,
           demoProgressPreserved: true,
           demoFsrsPreserved: true,

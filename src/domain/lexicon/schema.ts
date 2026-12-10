@@ -270,11 +270,11 @@ export const entrySchema = z
       })
   })
 export type LexiconEntry = z.infer<typeof entrySchema> & {
-  localCandidate?: true
+  betaApproved?: true
 }
 
 export const isFormalStudyWord = (word: LexiconEntry) =>
-  word.review.status === 'published' || word.localCandidate === true
+  word.review.status === 'published' || word.betaApproved === true
 export const lexiconLemmaKey = (lemma: string) =>
   lemma.trim().normalize('NFC').toLocaleLowerCase('de-DE')
 

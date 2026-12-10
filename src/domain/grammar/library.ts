@@ -32,22 +32,25 @@ const productionPoints = new Map(
   ),
 )
 
+export const betaGrammarCatalog = parseGrammarCatalog({
+  modules,
+  points: [
+    ...existingPoints.map((point) => productionPoints.get(point.id) ?? point),
+    ...[...productionPoints.values()].filter(
+      (point) => !existingPoints.some(({ id }) => id === point.id),
+    ),
+  ],
+  questions: [
+    ...grammarPilot.questions,
+    ...grammarCurriculumPilot.questions,
+    ...deepPractice,
+    ...nounGenderPractice,
+    ...productionUnits.flatMap(({ questions }) => questions),
+  ],
+})
+
+// 两种模式读取相同课程内容，进度由各自数据库及备份范围隔离。
 export const grammarCatalogs = {
-  real: parseGrammarCatalog({ modules, points: [], questions: [] }),
-  demo: parseGrammarCatalog({
-    modules,
-    points: [
-      ...existingPoints.map((point) => productionPoints.get(point.id) ?? point),
-      ...[...productionPoints.values()].filter(
-        (point) => !existingPoints.some(({ id }) => id === point.id),
-      ),
-    ],
-    questions: [
-      ...grammarPilot.questions,
-      ...grammarCurriculumPilot.questions,
-      ...deepPractice,
-      ...nounGenderPractice,
-      ...productionUnits.flatMap(({ questions }) => questions),
-    ],
-  }),
+  real: betaGrammarCatalog,
+  demo: betaGrammarCatalog,
 }

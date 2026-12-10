@@ -1,10 +1,7 @@
 import { chooseOption } from './select-option'
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
-import { readFileSync } from 'node:fs'
-const candidates = JSON.parse(
-  readFileSync('src/content/lexicon/candidates.json', 'utf8'),
-) as { entries: { themeId: string }[] }
+import { a1ThemeCounts } from './beta-content'
 
 for (const [width, height] of [
   [320, 844],
@@ -81,24 +78,12 @@ for (const [width, height] of [
       await page.locator('.theme-content-link[href="#/library/food"]').click()
       await expect(page).toHaveURL(/#\/library\/food$/)
       await expect(page.locator('.entry-list > li')).toHaveCount(
-        candidates.entries.filter((entry) => entry.themeId === 'food').length,
+        a1ThemeCounts.food,
       )
       await page.goto('/#/library')
       await expect(page.locator('.theme-card')).toHaveCount(8)
       await expect(page.locator('.published-count')).toHaveText(
-        [
-          'greetings',
-          'food',
-          'family',
-          'home',
-          'city',
-          'time',
-          'life',
-          'hobbies',
-        ].map(
-          (theme) =>
-            `${candidates.entries.filter((entry) => entry.themeId === theme).length} 个已发布`,
-        ),
+        Object.values(a1ThemeCounts).map((count) => `${count} 个可学习`),
       )
       expect(
         await page

@@ -11,10 +11,10 @@ export const publishedLexicon = previewEntries.filter(
 )
 export let formalStudyEntries = publishedLexicon
 
-export async function loadLocalVocabulary() {
-  const { buildLocalVocabulary } =
-    await import('../../content/lexicon/production/local-candidate')
-  const { entries } = buildLocalVocabulary(publishedLexicon)
+export async function loadBetaVocabulary() {
+  const { buildBetaVocabulary } =
+    await import('../../content/lexicon/production/beta-vocabulary')
+  const { entries } = buildBetaVocabulary(publishedLexicon)
   previewEntries = entries
   formalStudyEntries = entries
 }

@@ -380,13 +380,15 @@ test('线上实际V1资源→V2：双库真实迁移、SW更新、离线/重启�
     expect(
       await page.locator('script[type="module"]').getAttribute('src'),
     ).toBe('.' + scriptPath)
-    const cssPath = currentHtml.match(
-      /rel="stylesheet"[^>]*href="([^"]+)"/,
-    )![1]!
-    await expect(page.locator('link[rel="stylesheet"]')).toHaveAttribute(
-      'href',
-      cssPath,
-    )
+    const styles = [
+      ...currentHtml.matchAll(/rel="stylesheet"[^>]*href="([^"]+)"/g),
+    ].map((match) => match[1]!)
+    expect(styles.length).toBeGreaterThan(0)
+    expect(
+      await page
+        .locator('link[rel="stylesheet"]')
+        .evaluateAll((links) => links.map((link) => link.getAttribute('href'))),
+    ).toEqual(styles)
     expect(
       await page.evaluate(() => localStorage.getItem('wortly-appearance-v1')),
     ).toBe('dark')

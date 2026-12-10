@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-test('语法是一级导航，正式目录标发布状态，键盘可筛选与访问八模块', async ({
+test('语法是一级导航，键盘可筛选与访问八个正式模块', async ({
   page,
 }, testInfo) => {
   await page.setViewportSize({ width: 1366, height: 768 })
@@ -48,8 +48,8 @@ test('语法是一级导航，正式目录标发布状态，键盘可筛选与�
   const present = page
     .getByRole('listitem')
     .filter({ hasText: '动词现在时变位' })
-  await expect(present.getByText('暂未开放')).toBeVisible()
-  await expect(present.getByRole('link')).toHaveCount(0)
+  await expect(present.getByRole('link', { name: '查看讲解' })).toBeVisible()
+  await expect(present.getByRole('link', { name: '直接练习' })).toBeVisible()
   await expect(page.getByRole('heading', { name: '反身动词' })).toHaveCount(0)
   await page.getByRole('link', { name: '体验本模块样本' }).click()
   await expect(page.getByText('演示模式', { exact: true })).toBeVisible()
@@ -124,7 +124,7 @@ test('深色窄屏可读四格变化表，题量与会话固定，练习进度�
   ).toContainText('已练 0')
 })
 
-test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习', async ({
+test('窄屏阅读正式冠词课，返回按钮保留筛选与分步练习', async ({
   page,
 }, testInfo) => {
   await page.setViewportSize({ width: 320, height: 740 })
@@ -138,7 +138,11 @@ test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习',
   expect((await toCenter.boundingBox())!.height).toBeGreaterThanOrEqual(44)
   await expect(toCenter).not.toHaveCSS('background-color', 'rgba(0, 0, 0, 0)')
   await expect(toCenter).toHaveAttribute('href', '#/grammar?level=A1')
-  await page.getByRole('link', { name: '查看讲解', exact: true }).click()
+  await page
+    .getByRole('listitem')
+    .filter({ hasText: '名词词性与定冠词' })
+    .getByRole('link', { name: '查看讲解', exact: true })
+    .click()
   const toModule = page.getByRole('link', {
     name: '返回名词与冠词',
     exact: true,
@@ -148,7 +152,7 @@ test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习',
     '#/grammar/modules/nouns?level=A1',
   )
   await expect(toModule.locator('svg')).toHaveCount(1)
-  await expect(page.getByText('演示练习', { exact: true })).toBeVisible()
+  await expect(page.getByRole('link', { name: '进入词性训练' })).toBeVisible()
   await expect(
     page
       .getByRole('table', { name: '定冠词如何随格与单复数变化' })
@@ -167,11 +171,11 @@ test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习',
   await page.screenshot({
     path: testInfo.outputPath('noun-lesson-mobile-dark.png'),
   })
-  await page.getByRole('link', { name: '前往演示练习' }).click()
+  await page.getByRole('link', { name: '开始本课练习' }).click()
   await expect(page).toHaveURL(
-    /grammar\/demo\/noun-gender\/practice\?level=A1&setup=1$/,
+    /grammar\/noun-gender\/practice\?level=A1&setup=1$/,
   )
-  await expect(page.getByText('演示模式', { exact: true })).toBeVisible()
+  await expect(page.getByText('演示模式', { exact: true })).toHaveCount(0)
   await page.getByRole('radio', { name: '全部（10 题）' }).check()
   await page.getByRole('button', { name: '开始练习', exact: true }).click()
   const backFromPractice = page.getByRole('link', {
@@ -201,7 +205,7 @@ test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习',
     if (answer === 'den') {
       await backFromPractice.focus()
       await page.keyboard.press('Enter')
-      await expect(page).toHaveURL(/grammar\/demo\?level=A1$/)
+      await expect(page).toHaveURL(/grammar\?level=A1$/)
       await page.getByRole('link', { name: /^继续学习/ }).click()
       await expect(feedback).toContainText('回答正确')
     }
@@ -219,7 +223,7 @@ test('窄屏阅读冠词样本，返回按钮保留筛选与演示分步练习',
       .getByRole('link', { name: '返回语法中心', exact: true })
       .locator('svg'),
   ).toHaveCount(1)
-  await page.goto('/#/grammar')
+  await page.goto('/#/grammar/demo')
   await expect(page.getByRole('link', { name: /^名词与冠词/ })).toContainText(
     '已练 0',
   )

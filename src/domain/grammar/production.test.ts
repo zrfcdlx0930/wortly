@@ -13,12 +13,12 @@ const normalized = (value: string) =>
     .toLocaleLowerCase('de')
     .replace(/[\p{White_Space}\p{Punctuation}]+/gu, '')
 
-describe('V3-09B 隔离课程', () => {
+describe('Beta 1 正式语法课程', () => {
   it.each(completedGrammarLevels)(
     '%s 目录、课堂讲解、出处和练习全部可用',
     (level) => {
       const expected = curriculumPoints.filter((point) => point.level === level)
-      const catalog = grammarCatalogs.demo
+      const catalog = grammarCatalogs.real
       expect(
         catalog.points
           .filter((point) => point.level === level)
@@ -113,8 +113,10 @@ describe('V3-09B 隔离课程', () => {
     }
   })
 
-  it('内容只进入演示模式，正式目录保持原有发布边界', () => {
-    expect(grammarCatalogs.real.points).toEqual([])
-    expect(grammarCatalogs.real.questions).toEqual([])
+  it('正式课程包含八大模块、70 个知识点和 996 道练习', () => {
+    expect(grammarCatalogs.real.modules).toHaveLength(8)
+    expect(grammarCatalogs.real.points).toHaveLength(70)
+    expect(grammarCatalogs.real.questions).toHaveLength(996)
+    expect(grammarCatalogs.demo).toEqual(grammarCatalogs.real)
   })
 })

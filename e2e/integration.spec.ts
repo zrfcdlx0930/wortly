@@ -175,7 +175,7 @@ test('独立生产构建：离线已发布结构夹具学习/复习→完整备�
   expect(original.payload.state.reviewLogs).toHaveLength(1)
   expect(original.payload.state.weakness['wl-9901'].gender.active).toBe(true)
   await chooseOption(
-    page.getByLabel('每日新词', { exact: true }),
+    page.getByRole('combobox', { name: '每日新词', exact: true }),
     '20 个词 / 天',
   )
   await page.getByLabel('选择JSON备份').setInputFiles(backupFile)
@@ -259,7 +259,10 @@ test('正常生产构建：演示备份恢复与正式文件/统计隔离，异�
   await page.goto('/#/study/demo')
   await dismiss(page)
   await page.getByRole('link', { name: '演示备份与设置' }).click()
-  const goal = page.getByLabel('演示每日新词目标', { exact: true })
+  const goal = page.getByRole('combobox', {
+    name: '演示每日新词目标',
+    exact: true,
+  })
   await chooseOption(goal, '5 个词 / 天')
   await expect(goal).toBeEnabled()
   const downloadPromise = page.waitForEvent('download')
@@ -310,9 +313,9 @@ test('正常生产构建：演示备份恢复与正式文件/统计隔离，异�
     buffer: Buffer.from('{broken'),
   })
   await expect(page.getByRole('alert')).toContainText('JSON')
-  await expect(page.getByLabel('每日新词', { exact: true })).toHaveText(
-    '10 个词 / 天',
-  )
+  await expect(
+    page.getByRole('combobox', { name: '每日新词', exact: true }),
+  ).toHaveText('10 个词 / 天')
   await page.goto('/#/records')
   await expect(page.locator('.record-stats strong')).toHaveText(['0', '0'])
 })

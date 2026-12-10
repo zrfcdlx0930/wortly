@@ -358,7 +358,7 @@ export function GrammarCurriculum({
                   (item) => !level || item.level === level,
                 ).length
               }{' '}
-              个知识点{demo ? '' : ' · 正式课程分批发布'}
+              个知识点
             </p>
           </div>
           {filter}

@@ -1,3 +1,4 @@
+import { a1ThemeCounts } from './beta-content'
 import { expect, test } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { mkdir } from 'node:fs/promises'
@@ -55,10 +56,10 @@ test('07.5范围提示不会确认特殊复数或发布草稿，桌面和窄屏�
       })
     }
     await page.goto('/#/library/time')
-    await expect(page.getByRole('link', { name: /früh/ })).toContainText(
+    await expect(page.getByRole('link', { name: /^früh / })).toContainText(
       '形容词（本例作状语）',
     )
-    await expect(page.getByRole('link', { name: /spät/ })).toContainText(
+    await expect(page.getByRole('link', { name: /^spät / })).toContainText(
       '形容词（本例作状语）',
     )
     await page.goto('/#/words/wl-0073')
@@ -84,7 +85,7 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
       .getByRole('navigation', { name: '主导航' })
       .getByRole('link', { name: '词汇学习' }),
   ).toHaveAttribute('aria-current', 'page')
-  await expect(page.locator('.entry-list li')).toHaveCount(29)
+  await expect(page.locator('.entry-list li')).toHaveCount(a1ThemeCounts.food)
   await page.getByRole('link', { name: /der Apfel/ }).click()
   await expect(page).toHaveURL(/#\/words\/wl-0001\?theme=food$/)
   await expect(page.getByText('词库浏览', { exact: true })).toBeVisible()
@@ -131,7 +132,9 @@ test('真实主题筛选、词性信息与浏览统计隔离', async ({ page }) 
   await expect(page.locator('.word-facts')).toContainText(
     '第三格（Dativ） / 第四格（Akkusativ）',
   )
-  await expect(page.getByText('我把书放进包里。')).toBeVisible()
+  await expect(
+    page.getByText('我把椅子搬到厨房。现在椅子在厨房里。', { exact: true }),
+  ).toBeVisible()
   await page.goto('/#/words/unknown')
   await expect(
     page.getByRole('heading', { name: '没有找到这个词条' }),
@@ -249,7 +252,7 @@ test('缓存后离线加载未访问词条与主题，浏览不持久化统计',
   await context.setOffline(true)
   await page.goto('/#/library/food')
   await page.reload()
-  await expect(page.locator('.entry-list li')).toHaveCount(29)
+  await expect(page.locator('.entry-list li')).toHaveCount(a1ThemeCounts.food)
   await page.goto('/#/words/wl-0005')
   await page.reload()
   await page.getByRole('button', { name: '翻卡查看释义' }).click()

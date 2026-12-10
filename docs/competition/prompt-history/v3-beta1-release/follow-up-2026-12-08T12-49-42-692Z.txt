@@ -1,0 +1,3 @@
+<send_user_message_question_reply>
+[{"questionItemId":"[\"request_user_input_async\",\"call_149dce1df3684ea598e44ec6713ca45a\",0]","question":"仓库仍把新增语法课和题库标为「隔离演示，待语言审核和发布确认」。这次 V3-10 最终验收是否已确认这批内容可随 Beta 1 公开，以及是否继续保留在隔离演示？","answer":"已确认可公开，纳入正式语法学习"}]
+</send_user_message_question_reply>

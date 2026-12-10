@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildLocalVocabulary } from '../../content/lexicon/production/local-candidate'
+import { buildBetaVocabulary } from '../../content/lexicon/production/beta-vocabulary'
 import { publishedLexicon } from './catalog'
 import { eligiblePool } from '../learning/catalog-policy'
 import { applyLearningCommand, dailyPlan } from '../learning/engine'
@@ -8,10 +8,10 @@ import { emptyLearningState } from '../learning/model'
 import { wordsAtLevel } from './study-levels'
 import { demoLearningFixtures } from '../../features/learning/catalog'
 
-const { entries, byLevel } = buildLocalVocabulary(publishedLexicon)
+const { entries, byLevel } = buildBetaVocabulary(publishedLexicon)
 
-describe('四级本地候选', () => {
-  it('四级完整可学习，候选词条不会进入演示池', () => {
+describe('Beta 1 四级词库', () => {
+  it('四级完整可学习，新增词条不会进入演示池', () => {
     expect(byLevel).toEqual({ A1: 650, A2: 650, B1: 1100, B2: 1600 })
     expect(new Set(entries.map(({ id }) => id)).size).toBe(4000)
     expect(eligiblePool(entries, 'real')).toHaveLength(4000)
@@ -46,11 +46,11 @@ describe('四级本地候选', () => {
       entries
         .slice(200)
         .every(
-          (entry) => entry.localCandidate && entry.review.status === 'draft',
+          (entry) => entry.betaApproved && entry.review.status === 'draft',
         ),
     ).toBe(true)
   })
-  it('恢复含 B2 候选词的在途会话，并保留词条版本', () => {
+  it('恢复含 B2 新词的在途会话，并保留词条版本', () => {
     const at = '2026-12-07T01:00:00Z'
     const state = applyLearningCommand(
       emptyLearningState('real'),

@@ -6,6 +6,7 @@ import { spawnSync, execFileSync } from 'node:child_process'
 import { pathToFileURL } from 'node:url'
 import { inspectBuild } from './prepare-distribution.mjs'
 import { publishedEntries } from '../src/domain/lexicon/schema.ts'
+import { buildBetaVocabulary } from '../src/content/lexicon/production/beta-vocabulary.ts'
 
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex')
 function files(root, prefix = '') {
@@ -73,11 +74,8 @@ export function writeSiteZip(root, target, now = new Date()) {
 }
 
 async function prepare() {
-  const args = process.argv.slice(2)
-  const local = args[0] === '--local-vocabulary'
-  if (args.length !== Number(local))
-    throw Error('用法：npm run build:release -- [--local-vocabulary]')
-  const edition = local ? 'local-vocabulary' : 'standard'
+  if (process.argv.length !== 2) throw Error('用法：npm run build:release')
+  const edition = 'standard'
   const catalog = JSON.parse(
     fs.readFileSync('src/content/lexicon/candidates.json', 'utf8'),
   )
@@ -87,11 +85,13 @@ async function prepare() {
   const words = publishedEntries(catalog, registry)
   if (words.length !== 200 || words.length !== catalog.entries.length)
     throw Error('基础正式目录必须有 200 个校验通过的词条')
-  const localVocabulary = local
-    ? (
-        await import('../src/content/lexicon/production/local-candidate.ts')
-      ).buildLocalVocabulary(words)
-    : null
+  const { entries, byLevel } = buildBetaVocabulary(words)
+  const bilingualExamples = entries.reduce(
+    (sum, word) => sum + word.examples.length,
+    0,
+  )
+  if (bilingualExamples !== 8000)
+    throw Error('Beta 1 必须包含 8,000 组德中例句')
   const sources = ['src', 'public']
     .flatMap((folder) => files(folder).map((name) => folder + '/' + name))
     .concat([
@@ -114,8 +114,7 @@ async function prepare() {
     ].join('\n'),
   )
   const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
-  const idPrefix = local ? 'wortly-local-vocabulary' : 'wortly'
-  const buildId = `${idPrefix}-v${version}-${sourceDigest.slice(0, 10)}`
+  const buildId = `wortly-v${version}-${sourceDigest.slice(0, 10)}`
   if (!process.env.npm_execpath) throw Error('请运行npm run build:release')
   const built = spawnSync(
     process.execPath,
@@ -126,7 +125,6 @@ async function prepare() {
       env: {
         ...process.env,
         WORTLY_FRIENDS_BUILD: '0',
-        VITE_WORTLY_LOCAL_VOCABULARY: local ? '1' : '0',
         VITE_APP_BUILD: buildId,
       },
     },
@@ -147,11 +145,11 @@ async function prepare() {
       windowsHide: true,
     }).trim(),
     sourceDigest,
-    published: words.length,
-    ...(localVocabulary && {
-      studyWords: localVocabulary.entries.length,
-      wordsByLevel: localVocabulary.byLevel,
-    }),
+    published: entries.length,
+    legacyWordCount: words.length,
+    studyWords: entries.length,
+    wordsByLevel: byLevel,
+    bilingualExamples,
     topics: 8,
     deployed: false,
   }
@@ -160,14 +158,12 @@ async function prepare() {
     JSON.stringify(info, null, 2) + '\n',
   )
   const inspected = inspectBuild('dist', false)
-  if (local) {
-    const chunks = inspected.files.filter(({ file }) =>
-      /^assets\/local-candidate-.*\.js$/.test(file),
-    )
-    const worker = fs.readFileSync('dist/sw.js', 'utf8')
-    if (!chunks.length || chunks.some(({ file }) => !worker.includes(file)))
-      throw Error('本地候选词库资源未进入离线预缓存')
-  }
+  const chunks = inspected.files.filter(({ file }) =>
+    /^assets\/beta-vocabulary-.*\.js$/.test(file),
+  )
+  const worker = fs.readFileSync('dist/sw.js', 'utf8')
+  if (!chunks.length || chunks.some(({ file }) => !worker.includes(file)))
+    throw Error('Beta 1 词库资源未进入离线预缓存')
   const directory = fs.mkdtempSync(directoryPrefix + '-')
   fs.cpSync('dist', directory, { recursive: true })
   const zip = directory + '.zip'
@@ -177,13 +173,11 @@ async function prepare() {
     ...info,
     directory: path.relative('.', directory).replaceAll('\\', '/'),
     zip: path.relative('.', zip).replaceAll('\\', '/'),
+    zipBytes: fs.statSync(zip).size,
     zipSha256: sha(fs.readFileSync(zip)),
   }
   fs.writeFileSync(
-    path.join(
-      root,
-      local ? 'local-vocabulary-check.json' : 'release-check.json',
-    ),
+    path.join(root, 'release-check.json'),
     JSON.stringify(report, null, 2) + '\n',
   )
   console.log(
@@ -191,7 +185,7 @@ async function prepare() {
       buildId,
       directory: report.directory,
       zip: report.zip,
-      studyWords: localVocabulary?.entries.length ?? words.length,
+      studyWords: entries.length,
       deployed: false,
     }),
   )

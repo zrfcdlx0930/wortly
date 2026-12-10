@@ -203,11 +203,11 @@ test('朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正
   const formalBefore = await snapshot(page, 'wortly-learning-v1')
   await page.goto(origin + '/#/settings/demo')
   await chooseOption(
-    page.getByLabel('演示每日新词目标', { exact: true }),
+    page.getByRole('combobox', { name: '演示每日新词目标', exact: true }),
     '5 个词 / 天',
   )
   await expect(
-    page.getByLabel('演示每日新词目标', { exact: true }),
+    page.getByRole('combobox', { name: '演示每日新词目标', exact: true }),
   ).toBeEnabled()
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready

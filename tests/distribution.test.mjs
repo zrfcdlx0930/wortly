@@ -13,6 +13,7 @@ function fixture() {
     fs.copyFileSync('public/icons/' + name, path.join(root, 'icons', name))
   const manifest = {
     name: 'Wortly · 朋友测试版',
+    lang: 'zh-CN',
     id: './?edition=friends',
     scope: './',
     start_url: './#/competition',
@@ -28,7 +29,7 @@ function fixture() {
   )
   fs.writeFileSync(
     path.join(root, 'index.html'),
-    '<link rel="manifest" href="./manifest.webmanifest"><script src="./app.js"></script>',
+    '<html lang="zh-CN"><title>Wortly · 德语词汇学习</title><link rel="manifest" href="./manifest.webmanifest"><script src="./app.js"></script>',
   )
   fs.writeFileSync(
     path.join(root, 'app.js'),
@@ -62,7 +63,7 @@ describe('生产分发包检查', () => {
   it('接受独立朋友安装身份，拒绝当作正式包验收', () => {
     const { root } = fixture()
     expect(inspectBuild(root, true).edition).toBe('friends')
-    expect(() => inspectBuild(root)).toThrow('Manifest')
+    expect(() => inspectBuild(root)).toThrow('应用清单身份')
   })
   it('拒绝丢失资源和错误图标尺寸', () => {
     const { root, manifest } = fixture()
@@ -88,12 +89,12 @@ describe('生产分发包检查', () => {
     const { root } = fixture()
     fs.writeFileSync(
       path.join(root, 'index.html'),
-      '<script src="https://example.invalid/private.js"></script>',
+      '<html lang="zh-CN"><title>Wortly · 德语词汇学习</title><script src="https://example.invalid/private.js"></script>',
     )
     expect(() => inspectBuild(root, true)).toThrow('包内相对路径')
     fs.writeFileSync(
       path.join(root, 'index.html'),
-      '<script src="./app.js"></script>',
+      '<html lang="zh-CN"><title>Wortly · 德语词汇学习</title><script src="./app.js"></script>',
     )
     fs.writeFileSync(path.join(root, 'sw.js'), 'NavigationRoute index.html')
     expect(() => inspectBuild(root, true)).toThrow('未预缓存')

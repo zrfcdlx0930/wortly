@@ -202,3 +202,4 @@
 | 84aea6e914db38d61404deca37c7dc8bfa2fbb17 | 2026-12-07T20:55:17+09:00 | feat(v3): 为底部主导航加入弹性切换 | 主导航 | [Prompt](prompt-history/v3-rubber-nav/original-prompt.txt) | [报告](test-results/2026-12-07T11-53-01-602Z-build.json) |
 | 5199d858277b2f27468f08f5f9b1e77b52b11260 | 2026-12-07T20:57:50+09:00 | docs(v3): 冻结底栏弹性切换验证证据 | 主导航 | [Prompt](prompt-history/v3-rubber-nav/original-prompt.txt) | [报告](test-results/2026-12-07T11-53-01-602Z-build.json) |
 | 007a33d262276ffdd1b0d9d6a20f2f1a01e73aa6 | 2026-12-07T21:24:47+09:00 | feat(v3): 为站内路由加入页面转场 | 页面路由 | [Prompt](prompt-history/v3-page-transitions/original-prompt.txt) | [报告](test-results/2026-12-07T12-22-21-051Z-build.json) |
+| 8a566e6f6ce3d04ef1ef0951d1789e14db8143ff | 2026-12-07T21:27:38+09:00 | docs(v3): 冻结页面转场验证证据 | 页面路由 | [Prompt](prompt-history/v3-page-transitions/original-prompt.txt) | [报告](test-results/2026-12-07T12-22-21-051Z-build.json) |

@@ -260,7 +260,10 @@ for (const width of [1366, 320, 390]) {
       }
       await page.goto('/#/review/demo')
       await page.getByRole('button', { name: '开始到期复习' }).click()
-      const speech = page.getByRole('button', { name: /^朗读德语/ })
+      const speech = page.getByRole('button', {
+        name: '朗读德语：der Apfel',
+        exact: true,
+      })
       await expect(speech).toBeVisible()
       const recall = await snapshot(page)
       await speech.click()

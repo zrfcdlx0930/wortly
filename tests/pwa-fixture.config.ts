@@ -24,6 +24,8 @@ export default mergeConfig(base, {
           return `
         export const previewEntries = [${JSON.stringify(fixture)}];
         export const publishedLexicon = previewEntries;
+        export const formalStudyEntries = previewEntries;
+        export const loadBetaVocabulary = async () => {};
         export const catalog = {ok:true,entries:previewEntries,warnings:[]};
         export const findEntry = id => previewEntries.find(e=>e.id===id);
         export const entriesForTheme = id => previewEntries.filter(e=>e.themeId===id);
