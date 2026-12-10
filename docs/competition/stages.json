@@ -2549,13 +2549,17 @@
         "docs/competition/",
         "tests/",
         "e2e/",
-        "public/test-guide.txt"
+        "public/test-guide.txt",
+        ".gitattributes"
       ],
       "prompts": [
         "docs/competition/prompt-history/v3-beta1-release/original-prompt.txt",
         "docs/competition/prompt-history/v3-beta1-release/follow-up-2026-12-08T12-49-42-692Z.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-10T13-07-17-601Z-e2e.json",
+        "docs/competition/test-results/2026-12-10T13-12-08-800Z-desktop.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

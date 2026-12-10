@@ -6,9 +6,9 @@
 
 - Cloudflare Pages 上传前用生产 ZIP 校验，先在预览地址核对德语应用与构建文件哈希，再以同一 ZIP 更新已确认的生产项目。公开旧地址当前返回同名英语学习应用，先在控制台确认德语项目对应的生产域名。 [上传与验收](docs/public-release/cloudflare-upload.md)
 
-- V3-09A 已通过负责人产品体验及抽样验收。`codex/v3-integration` 从 `57055c9` 快进到生产归档检查点 `a313736`，保留内容提交 `c4c67df`、原分批历史及 V3-09B 语法成果。四级共 4,000 词及 8,000 组德中例句。负责人确认已完成分级词汇和双例句审核，并授权将四级内容纳入本地候选。对外发布另行授权。 [审核确认与本地候选](docs/competition/prompt-history/v3-10-vocabulary-candidate/work-summary.md) [审阅说明](docs/v3-vocabulary/review.md) · [验证与交接](docs/competition/prompt-history/v3-09a-handoff/work-summary.md)
+- V3-09A 已通过负责人产品体验及抽样验收。`codex/v3-integration` 从 `57055c9` 快进到生产归档检查点 `a313736`，保留内容提交 `c4c67df`、原分批历史及 V3-09B 语法成果。四级共 4,000 词及 8,000 组德中例句。负责人确认已完成分级词汇和双例句审核，并授权将四级内容纳入本地候选。Beta 1 的正式发布见文末发布记录。 [审核确认与本地候选](docs/competition/prompt-history/v3-10-vocabulary-candidate/work-summary.md) [审阅说明](docs/v3-vocabulary/review.md) · [验证与交接](docs/competition/prompt-history/v3-09a-handoff/work-summary.md)
 
-- V3-09B 已集成。负责人已完成产品体验及抽样验收。集成分支 `codex/v3-integration` 从 `bd61a53` 快进到内容交接点 `de1abd4`，保留 70 个知识点、996 道题及现有审核记录。课程继续通过隔离演示审阅，逐项语言审核和正式发布授权仍待完成。[课程清单与来源](docs/v3-09b/README.md) · [本轮交接记录](docs/competition/prompt-history/v3-09b-handoff/work-summary.md)。
+- V3-09B 已集成。负责人已完成产品体验及抽样验收。集成分支 `codex/v3-integration` 从 `bd61a53` 快进到内容交接点 `de1abd4`，保留 70 个知识点、996 道题及现有审核记录。交接时课程通过隔离演示提供。Beta 1 的负责人发布决定见文末。[课程清单与来源](docs/v3-09b/README.md) · [本轮交接记录](docs/competition/prompt-history/v3-09b-handoff/work-summary.md)。
 
 - V3-04B 人工验收修订从 `e5a90f5` 开始，分支 `codex/v3-grammar-teaching-review`。统一语法子页返回入口，新增「名词词性与定冠词」完整样本及 10 题，补足动词与形容词两节的术语、判断步骤和错因。三节修订样本已通过负责人验收，并作为 V3-09B 的写作基准。[来源与页码](docs/v3-04-grammar/sources-teaching-review.md) · [本轮验证](docs/competition/prompt-history/v3-04b-teaching-review/work-summary.md)。
   Windows 定向验证通过 15 条单测、8 条 Chrome 用例、类型检查和生产构建。
@@ -20,7 +20,7 @@
 - `V3-02` 已完成。沿用下文的独立集成工作树，从 `f29f9b2` 建立 `codex/v3-word-levels`。历史审批断言修复 `0483981`，分级学习和备份功能 `2ae0fc5`。本地集成分支以本任务证据检查点为交接起点。
 - A1 保留 200 个原正式词条，A2–B2 当前暂无正式发布词条。三个独立样本及一个跨级引用只在显式开启的本机隔离演示中使用。备份格式 v3 保存等级，v1/v2 导入时默认为 A1。
 - 以下 V3-01 条目保留基线交接时的状态。
-- `V3-01` 已建立本地集成基线。实际工作树为 `C:/Users/lzr13/Documents/ChatGPT/传智杯比赛/.competition-local/worktrees/wortly-v3-integration`，分支为 `codex/v3-integration`。V2.1 基点是 `master@add8472`，三份规划文档的原样导入提交是 `86db794`。
+- `V3-01` 已建立本地集成基线。实际工作树为 `.competition-local/worktrees/wortly-v3-integration`，分支为 `codex/v3-integration`。V2.1 基点是 `master@add8472`，三份规划文档的原样导入提交是 `86db794`。
 - V3-01 通过词库、类型、生产构建和词性路由验证。单测 225 通过、1 失败，已定位到旧 80 词审批测试使用可移动的 `master` 引用。对历史快照的独立比对通过，详情见[本轮验证与归档](docs/competition/prompt-history/v3-01/work-summary.md)。
 - 以下 V3-00 条目保留总规划交接时的状态。
 - `V3-00` 总规划已完成，负责人于 2026-11-29 确认方案及四项产品决定。下一会话的任务为 V3-01，本轮停在规划交付。
@@ -41,9 +41,9 @@
 
 ## 规划文档实际路径
 
-- `C:\Users\lzr13\Documents\ChatGPT\传智杯比赛\PRODUCT.md`
-- `C:\Users\lzr13\Documents\ChatGPT\传智杯比赛\AGENTS.md`
-- `C:\Users\lzr13\Documents\ChatGPT\传智杯比赛\TASKS.md`
+- `PRODUCT.md`
+- `AGENTS.md`
+- `TASKS.md`
 
 ## 分会话实施路线
 

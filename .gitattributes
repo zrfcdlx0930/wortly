@@ -12,3 +12,7 @@ docs/competition/prompt-history/pre-guidance-20261031/original-prompt.txt -text 
 docs/competition/prompt-history/v21-lexicon/original-prompt.txt -text -whitespace
 submission/evidence/ai-dialogues/*.txt -text -whitespace
 submission/evidence/reproduce-*.log -text -whitespace
+
+# 两份历史追问的归档哈希对应 CRLF 原始字节。
+docs/competition/prompt-history/phase04-fsrs/follow-up-2026-10-20T05-09-26-329Z.txt -text -whitespace
+docs/competition/prompt-history/phase05-lexicon/follow-up-2026-10-20T15-05-21-963Z.txt -text -whitespace
