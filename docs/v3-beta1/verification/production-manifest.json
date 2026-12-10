@@ -1,0 +1,195 @@
+{
+  "edition": "standard",
+  "files": [
+    {
+      "file": "_headers",
+      "bytes": 148,
+      "sha256": "44e223d0c5f3b2b8519f0d2296bd5c7446135ee505d6cc31c155c83391370741"
+    },
+    {
+      "file": "appearance-init.js",
+      "bytes": 726,
+      "sha256": "6121030c0c2a2599bca9a0b112b228a81d761cb28d356759394b6875f31687d2"
+    },
+    {
+      "file": "assets/GenderPage-BCtanCmJ.js",
+      "bytes": 7010,
+      "sha256": "d64e92f97aef759fa46107ac0b12387876b220184c7dfd1d16df9d520009c31c"
+    },
+    {
+      "file": "assets/GrammarBackLink-9fqytKmr.css",
+      "bytes": 223,
+      "sha256": "e7dfdbb6945b4dbbebadafbf3e253a17be87504f97f87473e9558c5277751f5e"
+    },
+    {
+      "file": "assets/GrammarBackLink-DqovHfdu.js",
+      "bytes": 270,
+      "sha256": "aeaa5bac9129af32139fb736761cb3ba366fc52750140a717ad141a20a48601d"
+    },
+    {
+      "file": "assets/GrammarPage-DMZc9zi9.css",
+      "bytes": 8829,
+      "sha256": "9e8eb8fdfab1cdb4f0666baa883f208987c91621ceb2e100a39c2d6e10b2eaac"
+    },
+    {
+      "file": "assets/GrammarPage-DbFvtzhJ.js",
+      "bytes": 45020,
+      "sha256": "8550ae6666206bcf4ce4739385003a6b7f3be0e0553c3047456068c4ddc8aa53"
+    },
+    {
+      "file": "assets/LearningPage-CvGbNbTT.js",
+      "bytes": 11450,
+      "sha256": "aa04c3a5e6daf5fd1222c9ee0da1955024894dccaa870cd1b5ecfe694e4c3a67"
+    },
+    {
+      "file": "assets/LearningStatus-DtWxlCzt.css",
+      "bytes": 3066,
+      "sha256": "b28bff280ca3e351fc94e62f5489e8099191c13da64b139d4371a59eca324762"
+    },
+    {
+      "file": "assets/LearningStatus-HFRt2r59.js",
+      "bytes": 1187328,
+      "sha256": "e41b207e15b4855d90fb9d667c39f64daade4847c11ddea42d779a462bbaf901"
+    },
+    {
+      "file": "assets/ReviewPage-BJO-gzDk.js",
+      "bytes": 8693,
+      "sha256": "bf4ae2110bc7e3f57674329926ed65f1d96dd80b5a63a1a343bfef12a9b666a5"
+    },
+    {
+      "file": "assets/StudyPage-CBxhYWmm.js",
+      "bytes": 3617,
+      "sha256": "2092b2983d06e0e005db9b706ab7838b79f93891185b617278c68ac92dda1dd9"
+    },
+    {
+      "file": "assets/XCircle.es-D9ew2QLy.js",
+      "bytes": 2461,
+      "sha256": "e5243a909c9885158bc4e8ca3a24777fcc83567aeb3eeb3295019b9d2366687c"
+    },
+    {
+      "file": "assets/beta-vocabulary-Dy74bLZ2.js",
+      "bytes": 1421773,
+      "sha256": "c34ed7a5d7e8cbe181d8a7e56f6cca07b0e3a54be7b618264a0a0680ef48df6f"
+    },
+    {
+      "file": "assets/index-BaPO2Jk2.js",
+      "bytes": 757792,
+      "sha256": "82e995c555cff821a28aa50b27813181b1c2fcdc57693595d44bc1aabdb0c3cf"
+    },
+    {
+      "file": "assets/index-FnvjV4tM.css",
+      "bytes": 61655,
+      "sha256": "9cd1d37736c97a6be6b0b725fd5e2f76ca141a13f4dbe94464d7af665014c7fa"
+    },
+    {
+      "file": "assets/nunito-sans-latin-ext-wght-normal-DMEAsnHD.woff2",
+      "bytes": 27908,
+      "sha256": "c648ee5bfda70d44b9fb628f4114d1cc4f984d050cbb4881052237ede3638a2e"
+    },
+    {
+      "file": "assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+      "bytes": 31076,
+      "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d"
+    },
+    {
+      "file": "assets/schema-Bhj4Ww1v.js",
+      "bytes": 102645,
+      "sha256": "004e2b8007a4b01f2e244d65e35a2907c6489fe7d271c148b3d830b33c6a2972"
+    },
+    {
+      "file": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+      "bytes": 5653,
+      "sha256": "17bcc17d60dc78f927834b880c39649b03af46fd1f5cdbb8c42c5ae2b515dce9"
+    },
+    {
+      "file": "icons/apple-touch-icon.png",
+      "bytes": 4716,
+      "sha256": "9edbe3ad543700c27e8e2179cc88951ecc92001eec9c89e2423c0f572bc84faf"
+    },
+    {
+      "file": "icons/icon-192.png",
+      "bytes": 5007,
+      "sha256": "21495d018ae680ef0409e7dea1eeb415bdecdeb9ed58c8bf27514f3db8d89c79"
+    },
+    {
+      "file": "icons/icon-512.png",
+      "bytes": 16429,
+      "sha256": "28af869fc6487e8627b6504ce9e099b0a7701ec9d4b13bde0f345b2f869a8d37"
+    },
+    {
+      "file": "icons/maskable-512.png",
+      "bytes": 13953,
+      "sha256": "1592d6bda91956a3f831660774295e1c0917b7c992cc87da2b460625398269ee"
+    },
+    {
+      "file": "icons/wortly.svg",
+      "bytes": 407,
+      "sha256": "d6ef7a173641f481fe723402cb29250f5a39b575f689939d606aa587886989b9"
+    },
+    {
+      "file": "index.html",
+      "bytes": 2901,
+      "sha256": "f15db80239c390d7efbd6d071647f5e5dad2e277dba0f3d5791f30a0abc9be21"
+    },
+    {
+      "file": "licenses/Nunito-Sans-OFL.txt",
+      "bytes": 4526,
+      "sha256": "6632e6c45fcc18cc03909a0a53d84e9775185e06203ff80d6367cf93959b91a8"
+    },
+    {
+      "file": "licenses/Phosphor-MIT.txt",
+      "bytes": 1071,
+      "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+    },
+    {
+      "file": "licenses/THIRD-PARTY-NOTICES.txt",
+      "bytes": 33915,
+      "sha256": "c4e24e7cba9a95b90ae161efc125b6183e4dc8650e2d0ce1e77ca089525d85e4"
+    },
+    {
+      "file": "manifest.webmanifest",
+      "bytes": 497,
+      "sha256": "12fcc1d8993b2ea61ec42607dcbffe4b30a38eb964b7599232f85d953a3a3306"
+    },
+    {
+      "file": "release-info.json",
+      "bytes": 514,
+      "sha256": "a1971a7237ee7fd3023573942b2f58b9b7dfe55c71cfd8756cdd6731353e6113"
+    },
+    {
+      "file": "sw.js",
+      "bytes": 3134,
+      "sha256": "475da2da44facbfe99e7e6f86d280e890cd2c8b1bf29b94768e747af29f63dfa"
+    },
+    {
+      "file": "test-guide.txt",
+      "bytes": 2946,
+      "sha256": "acd4f61add14bd48921419a34151b7c9ba8f22fbeebba1c1a1687efc11ce69e2"
+    },
+    {
+      "file": "workbox-9c191d2f.js",
+      "bytes": 15112,
+      "sha256": "04b086f1b2f4215ee4b659a7bc9c76162894abdb43fa876247bc7c0bd6fd1c37"
+    }
+  ],
+  "version": "3.0.0-beta.1",
+  "buildId": "wortly-v3.0.0-beta.1-3a0a801bdf",
+  "builtAt": "2026-12-10T13:07:16.170Z",
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "sourceDigest": "3a0a801bdf2bc86b1bf5dd3c9d50d0de15e19ccf844b2e6c537571ea0fcf9293",
+  "published": 4000,
+  "legacyWordCount": 200,
+  "studyWords": 4000,
+  "wordsByLevel": {
+    "A1": 650,
+    "A2": 650,
+    "B1": 1100,
+    "B2": 1600
+  },
+  "bilingualExamples": 8000,
+  "topics": 8,
+  "deployed": false,
+  "zip": "wortly-v3.0.0-beta.1-3a0a801bdf-gGSa9X.zip",
+  "zipBytes": 3796867,
+  "zipSha256": "e4a967bc7707235b4cbc880516b5873b196508c00b2a6ae4c29dd22b88f9bd8f"
+}

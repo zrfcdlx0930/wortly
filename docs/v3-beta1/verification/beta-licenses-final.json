@@ -1,0 +1,7 @@
+{
+  "startedAt": "2026-12-10T13:12:13.4008508Z",
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "endedAt": "2026-12-10T13:12:14.6340253Z",
+  "command": "npm run licenses:check",
+  "exitCode": 0
+}

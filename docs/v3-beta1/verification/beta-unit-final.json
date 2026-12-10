@@ -1,0 +1,7 @@
+{
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "startedAt": "2026-12-10T13:10:35.0108685Z",
+  "exitCode": 0,
+  "endedAt": "2026-12-10T13:11:04.4524412Z",
+  "command": "npm test -- --maxWorkers=5"
+}

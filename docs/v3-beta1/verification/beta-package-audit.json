@@ -1,0 +1,17 @@
+{
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "buildId": "wortly-v3.0.0-beta.1-3a0a801bdf",
+  "version": "3.0.0-beta.1",
+  "zip": "wortly-v3.0.0-beta.1-3a0a801bdf-gGSa9X.zip",
+  "zipBytes": 3796867,
+  "zipSha256": "e4a967bc7707235b4cbc880516b5873b196508c00b2a6ae4c29dd22b88f9bd8f",
+  "zipFiles": 34,
+  "precacheAssetsChecked": 29,
+  "staticFileAllowlist": true,
+  "fileHashesMatch": true,
+  "secretPatternMatches": 0,
+  "packageDeclaresCsp": false,
+  "pwaIdentity": "./",
+  "words": 4000,
+  "examples": 8000
+}

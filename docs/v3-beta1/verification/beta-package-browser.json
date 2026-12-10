@@ -1,0 +1,22 @@
+{
+  "observedAt": "2026-12-10T13:10:12.362Z",
+  "buildId": "wortly-v3.0.0-beta.1-3a0a801bdf",
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "browser": "156.0.8078.4",
+  "httpFilesVerified": 34,
+  "wordsByLevel": {
+    "A1": 650,
+    "A2": 650,
+    "B1": 1100,
+    "B2": 1600
+  },
+  "mobile": {
+    "width": 390,
+    "actual": 390
+  },
+  "offlineWordDeepLink": true,
+  "exampleSpeechButtons": 2,
+  "offlineFormalB2Exercise": true,
+  "demoProgressIsolated": true,
+  "uncaughtErrors": []
+}

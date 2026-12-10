@@ -1,0 +1,7 @@
+{
+  "command": "npm run lint",
+  "exitCode": 0,
+  "endedAt": "2026-12-10T13:10:46.0132278Z",
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "startedAt": "2026-12-10T13:10:35.0357029Z"
+}

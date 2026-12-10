@@ -1,0 +1,33 @@
+
+> wortly@3.0.0-beta.1 test:desktop
+> playwright test --config playwright.distribution.config.ts
+
+[WebServer] (node:55472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:69768) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 16 tests using 1 worker
+
+(node:74016) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chrome] › e2e\distribution.spec.ts:68:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (9.1s)
+  ok  2 [chrome] › e2e\distribution.spec.ts:196:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (8.2s)
+  ok  3 [chrome] › e2e\distribution.spec.ts:258:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (3.8s)
+  ok  4 [chrome] › e2e\integration.spec.ts:127:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (7.2s)
+  ok  5 [chrome] › e2e\integration.spec.ts:256:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (2.8s)
+  ok  6 [chrome] › e2e\integration.spec.ts:324:3 › 320px 恢复预览、长错误文本与键盘确认 (1.5s)
+  ok  7 [chrome] › e2e\integration.spec.ts:324:3 › 390px 恢复预览、长错误文本与键盘确认 (1.5s)
+  ok  8 [chrome] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 (5.1s)
+(node:58608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [msedge] › e2e\distribution.spec.ts:68:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (10.6s)
+  ok 10 [msedge] › e2e\distribution.spec.ts:196:1 › 朋友生产包缓存后离线完成5词、刷新恢复、FSRS评分，正式统计不受影响 (8.2s)
+  ok 11 [msedge] › e2e\distribution.spec.ts:258:1 › 首页先收到安装事件，切换设置后保留按钮；朋友入口键盘与响应式 (3.8s)
+  ok 12 [msedge] › e2e\integration.spec.ts:127:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (7.6s)
+  ok 13 [msedge] › e2e\integration.spec.ts:256:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (3.1s)
+  ok 14 [msedge] › e2e\integration.spec.ts:324:3 › 320px 恢复预览、长错误文本与键盘确认 (1.6s)
+  ok 15 [msedge] › e2e\integration.spec.ts:324:3 › 390px 恢复预览、长错误文本与键盘确认 (1.7s)
+  ok 16 [msedge] › e2e\pwa-native.spec.ts:5:1 › Windows独立临时浏览器资料：真实PWA安装、独立窗口、离线重开与卸载 (10.1s)
+
+  16 passed (1.7m)

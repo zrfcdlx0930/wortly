@@ -1,0 +1,5 @@
+
+> wortly@3.0.0-beta.1 licenses:check
+> node scripts/license-inventory.mjs
+
+许可核对完成：546个已安装包；运行/SW许可原文27份，现有字体和图标许可一致。未安装平台包明确列为未核对。

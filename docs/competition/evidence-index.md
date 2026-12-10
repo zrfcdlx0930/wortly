@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-beta1-release。
 
-索引覆盖的内容提交：8a566e6f6ce3d04ef1ef0951d1789e14db8143ff。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：1cb1d5098b6e21a53126f8d96569929559f6ac81。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -79,7 +79,7 @@
 - **四类下拉选择器动效**： [Prompt](prompt-history/v3-glide-select/original-prompt.txt) · [工作摘要](prompt-history/v3-glide-select/work-summary.md) · [可见消息](prompt-history/v3-glide-select/visible-messages-2026-12-07T05-00-27-102Z.md) · 待手动导出
 - **底部导航弹性切换**： [Prompt](prompt-history/v3-rubber-nav/original-prompt.txt) · [工作摘要](prompt-history/v3-rubber-nav/work-summary.md) · [可见消息](prompt-history/v3-rubber-nav/visible-messages-2026-12-07T11-51-04-664Z.md) · 待手动导出
 - **站内页面切换动效**： [Prompt](prompt-history/v3-page-transitions/original-prompt.txt) · [工作摘要](prompt-history/v3-page-transitions/work-summary.md) · [可见消息](prompt-history/v3-page-transitions/visible-messages-2026-12-07T12-20-16-799Z.md) · 待手动导出
-- **Wortly V3.0 Beta 1 公开测试发布**： [Prompt](prompt-history/v3-beta1-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta1-release/work-summary.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-08T12-52-32-311Z.md) · 待手动导出
+- **Wortly V3.0 Beta 1 公开测试发布**： [Prompt](prompt-history/v3-beta1-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta1-release/work-summary.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-08T12-52-32-311Z.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-10T13-11-38-347Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -544,6 +544,8 @@
 - [build](test-results/2026-12-07T05-02-50-446Z-build.json)：退出码 0，2026-12-07T05:02:50.446Z，10544ms；[原始输出](test-results/2026-12-07T05-02-50-446Z-build.log)
 - [build](test-results/2026-12-07T11-53-01-602Z-build.json)：退出码 0，2026-12-07T11:53:01.602Z，12824ms；[原始输出](test-results/2026-12-07T11-53-01-602Z-build.log)
 - [build](test-results/2026-12-07T12-22-21-051Z-build.json)：退出码 0，2026-12-07T12:22:21.051Z，12909ms；[原始输出](test-results/2026-12-07T12-22-21-051Z-build.log)
+- [e2e](test-results/2026-12-10T13-07-17-601Z-e2e.json)：退出码 0，2026-12-10T13:07:17.601Z，198106ms；[原始输出](test-results/2026-12-10T13-07-17-601Z-e2e.log)
+- [desktop](test-results/2026-12-10T13-12-08-800Z-desktop.json)：退出码 0，2026-12-10T13:12:08.800Z，103240ms；[原始输出](test-results/2026-12-10T13-12-08-800Z-desktop.log)
 
 ## 快速入口
 

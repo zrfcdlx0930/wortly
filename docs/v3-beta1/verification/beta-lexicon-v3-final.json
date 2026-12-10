@@ -1,0 +1,7 @@
+{
+  "startedAt": "2026-12-10T13:12:14.6893350Z",
+  "sourceCommit": "372bac17b3eec82df9e5ae17b93112f884721dc3",
+  "endedAt": "2026-12-10T13:12:15.5452341Z",
+  "command": "npm run lexicon:validate-v3",
+  "exitCode": 0
+}

@@ -504,7 +504,7 @@
 - [实际工作摘要](prompt-history/v3-beta1-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta1-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：372bac1、1cb1d50。
 
 ## 本地归档事件
 
@@ -1140,3 +1140,8 @@
 - 2026-12-08T12:47:28.491Z · stage_started · v3-beta1-release
 - 2026-12-08T12:49:42.699Z · followup_captured · v3-beta1-release
 - 2026-12-08T12:52:32.316Z · visible_messages_captured · v3-beta1-release
+- 2026-12-10T13:06:08.289Z · git_commit · v3-beta1-release · 372bac17b3eec82df9e5ae17b93112f884721dc3
+- 2026-12-10T13:10:35.714Z · test_recorded · v3-beta1-release
+- 2026-12-10T13:11:38.351Z · visible_messages_captured · v3-beta1-release
+- 2026-12-10T13:13:52.045Z · test_recorded · v3-beta1-release
+- 2026-12-10T13:14:49.926Z · git_commit · v3-beta1-release · 1cb1d5098b6e21a53126f8d96569929559f6ac81

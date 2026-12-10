@@ -1,0 +1,10 @@
+{
+  "deployed": false,
+  "cloudflareIdentityVerified": false,
+  "target": "https://wortly.pages.dev/",
+  "start": "2026-12-10T13:15:53.3342667Z",
+  "tlsObserved": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME",
+  "result": 1,
+  "checkMethod": "Windows curl / Node.js HTTPS",
+  "end": "2026-12-10T13:15:58.5989832Z"
+}
