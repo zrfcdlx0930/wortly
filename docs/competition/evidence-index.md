@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-beta1-release。
+当前阶段：Wortly-V3.0；当前归档任务：v3-daily-goals。
 
-索引覆盖的内容提交：1cb1d5098b6e21a53126f8d96569929559f6ac81。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：2b5a9a341f750ef51ad0df0f0b50a1bae50a7141。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -80,6 +80,7 @@
 - **底部导航弹性切换**： [Prompt](prompt-history/v3-rubber-nav/original-prompt.txt) · [工作摘要](prompt-history/v3-rubber-nav/work-summary.md) · [可见消息](prompt-history/v3-rubber-nav/visible-messages-2026-12-07T11-51-04-664Z.md) · 待手动导出
 - **站内页面切换动效**： [Prompt](prompt-history/v3-page-transitions/original-prompt.txt) · [工作摘要](prompt-history/v3-page-transitions/work-summary.md) · [可见消息](prompt-history/v3-page-transitions/visible-messages-2026-12-07T12-20-16-799Z.md) · 待手动导出
 - **Wortly V3.0 Beta 1 公开测试发布**： [Prompt](prompt-history/v3-beta1-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta1-release/work-summary.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-08T12-52-32-311Z.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-10T13-11-38-347Z.md) · 待手动导出
+- **增加每日新词目标并发布 Beta 2**： [Prompt](prompt-history/v3-daily-goals/original-prompt.txt) · [工作摘要](prompt-history/v3-daily-goals/work-summary.md) · [可见消息](prompt-history/v3-daily-goals/visible-messages-2026-12-11T13-51-02-898Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

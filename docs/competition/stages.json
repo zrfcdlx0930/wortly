@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta1-release",
+  "currentStage": "v3-daily-goals",
   "stages": [
     {
       "id": "foundation",
@@ -2560,6 +2560,39 @@
         "docs/competition/test-results/2026-12-10T13-07-17-601Z-e2e.json",
         "docs/competition/test-results/2026-12-10T13-12-08-800Z-desktop.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-daily-goals",
+      "phase": "Wortly-V3.0",
+      "title": "增加每日新词目标并发布 Beta 2",
+      "module": "每日学习目标及发布",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/domain/learning/model.ts",
+        "src/domain/learning/engine.test.ts",
+        "src/storage/backup.test.ts",
+        "src/pages/SettingsPage.tsx",
+        "e2e/daily-goal.spec.ts",
+        "README.md",
+        "PRODUCT.md",
+        "TASKS.md",
+        "package.json",
+        "package-lock.json",
+        "index.html",
+        "vite.config.ts",
+        "public/test-guide.txt",
+        "docs/phase05/dependency-licenses.json",
+        "docs/v3-beta2/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-daily-goals/original-prompt.txt",
+        "docs/competition/prompt-history/v3-daily-goals/follow-up-2026-12-11T12-25-46-169Z.txt",
+        "docs/competition/prompt-history/v3-daily-goals/follow-up-2026-12-11T13-49-16-392Z.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

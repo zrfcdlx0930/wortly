@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v3-daily-goals",
+  "capturedAt": "2026-12-11T13:51:02.898Z",
+  "completeRawConversation": false,
+  "sourceKind": "Codex 桌面当前聊天可见文本，截图文件路径未纳入公开快照",
+  "sourceThreadId": "01a255ad-bbb7-7a10-9b2a-613891168e9e",
+  "sourceInputSha256": "3477605891dda5feaeb93c6fd973ba8bc71247f3687df6f2de40c7f5cc552748",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a26500-7263-7072-8250-16672cc0b8b0",
+      "sourceTurnStartedAt": 1796990857,
+      "text": "我发现一个问题，这个每天的学习目标相对于整个词库的词汇量来说有点少了，能不能做多一点选择\n",
+      "textRedacted": false
+    },
+    {
+      "role": "user",
+      "sourceMessageId": "01a26501-5f8f-7ce1-a911-709bc780b53b",
+      "sourceTurnStartedAt": 1796990857,
+      "text": "做好之后直接发布到网站，同步到GitHub和git上\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_07cddc75fa2e2bce016b1be84536f887d09a79cc018af64a62",
+      "sourceTurnStartedAt": 1796990857,
+      "text": "我会在 Windows PowerShell 中检查每日目标、学习分组和备份校验。我打算在现有档位上增加 25、30、40、50 词／天，默认仍是 10 词。验证通过后，我会提交到 Git、同步 GitHub，再走预览和生产发布。",
+      "textRedacted": false
+    },
+    {
+      "role": "user",
+      "sourceMessageId": "01a26541-223f-71c3-b577-6dba296b2403",
+      "sourceTurnStartedAt": 1796990857,
+      "text": "增加到100词每天\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_07cddc75fa2e2bce016b1bf81de2dc87d09be66819e1ef461b",
+      "sourceTurnStartedAt": 1796990857,
+      "text": "收到，上限改成 100 词／天。我会保留原有四档，新增 25、30、40、50、60、80、100。每日目标提高后，每组仍最多 5 词。我会重点验证手机上能选到 100、设置刷新后保留，以及旧学习记录能正常升级。",
+      "textRedacted": false
+    }
+  ]
+}

@@ -33,7 +33,7 @@ export function SettingsPage() {
           <Flag size={26} aria-hidden="true" />
           <div>
             <h2>每日学习目标</h2>
-            <p>默认10词，可按自己的节奏调整。</p>
+            <p>默认每天 10 词，最多 100 词。每组最多 5 词。</p>
             <GoalSelector />
             <LearningSaveStatus />
           </div>

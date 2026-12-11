@@ -12,14 +12,9 @@ export { dimensions, dimensionNames } from './shared'
 export type { Dimension } from './shared'
 
 export type LearningScope = 'real' | 'demo'
-export const goals = [5, 10, 15, 20] as const
+export const goals = [5, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100] as const
 export type DailyGoal = (typeof goals)[number]
-const goalSchema = z.union([
-  z.literal(5),
-  z.literal(10),
-  z.literal(15),
-  z.literal(20),
-])
+const goalSchema = z.literal(goals)
 const daySchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/)
 const count = z.number().int().nonnegative()
 const dimensionSchema = z.enum(dimensions)

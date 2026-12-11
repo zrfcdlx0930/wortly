@@ -635,3 +635,7 @@
 {"recordedAt":"2026-12-10T13:11:38.351Z","type":"visible_messages_captured","stageId":"v3-beta1-release"}
 {"recordedAt":"2026-12-10T13:13:52.045Z","type":"test_recorded","stageId":"v3-beta1-release","profile":"desktop","exitCode":0}
 {"recordedAt":"2026-12-10T13:14:49.926Z","type":"git_commit","hash":"1cb1d5098b6e21a53126f8d96569929559f6ac81","stageId":"v3-beta1-release"}
+{"recordedAt":"2026-12-11T12:23:30.540Z","type":"stage_started","stageId":"v3-daily-goals","startHead":"2b5a9a341f750ef51ad0df0f0b50a1bae50a7141"}
+{"recordedAt":"2026-12-11T12:25:46.173Z","type":"followup_captured","stageId":"v3-daily-goals"}
+{"recordedAt":"2026-12-11T13:49:16.395Z","type":"followup_captured","stageId":"v3-daily-goals"}
+{"recordedAt":"2026-12-11T13:51:02.901Z","type":"visible_messages_captured","stageId":"v3-daily-goals"}

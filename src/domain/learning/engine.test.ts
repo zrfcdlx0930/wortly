@@ -327,6 +327,24 @@ describe('阶段03学习计划和纯领域状态机', () => {
     state = move(state, { type: 'set-goal', goal: 20 })
     expect(state.plans['2026-10-20']!.wordIds).toHaveLength(10)
   })
+  it('每天可安排 100 个不同的新词，单组仍最多 5 词', () => {
+    const day = '2026-10-20'
+    const pool = previewEntries.slice(0, 120)
+    let state = move(
+      emptyLearningState('real'),
+      { type: 'start', sessionId: 'first' },
+      pool,
+    )
+    const first = state.session!.wordIds
+    state = move(state, { type: 'set-goal', goal: 100 }, pool)
+    expect(state.session!.wordIds).toEqual(first)
+    expect(new Set(state.plans[day]!.wordIds).size).toBe(100)
+    expect(learningStateSchema.parse(state).plans[day]!.goal).toBe(100)
+    state = finishTestGroup(state, pool)
+    state = move(state, { type: 'start', sessionId: 'second' }, pool)
+    expect(state.session!.wordIds).toHaveLength(5)
+    expect(state.session!.wordIds.some((id) => first.includes(id))).toBe(false)
+  })
   it('旧步骤和跨模式命令拒绝计分，词库版本变更不清空会话', () => {
     const state = move(emptyLearningState('real'), {
       type: 'start',

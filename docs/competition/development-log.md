@@ -504,7 +504,15 @@
 - [实际工作摘要](prompt-history/v3-beta1-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta1-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：372bac1、1cb1d50。
+- 已关联提交：372bac1、1cb1d50、2b5a9a3。
+
+## v3-daily-goals · 增加每日新词目标并发布 Beta 2
+
+- 阶段：Wortly-V3.0；模块：每日学习目标及发布。
+- [实际工作摘要](prompt-history/v3-daily-goals/work-summary.md)
+- [原始 Prompt](prompt-history/v3-daily-goals/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1145,3 +1153,7 @@
 - 2026-12-10T13:11:38.351Z · visible_messages_captured · v3-beta1-release
 - 2026-12-10T13:13:52.045Z · test_recorded · v3-beta1-release
 - 2026-12-10T13:14:49.926Z · git_commit · v3-beta1-release · 1cb1d5098b6e21a53126f8d96569929559f6ac81
+- 2026-12-11T12:23:30.540Z · stage_started · v3-daily-goals
+- 2026-12-11T12:25:46.173Z · followup_captured · v3-daily-goals
+- 2026-12-11T13:49:16.395Z · followup_captured · v3-daily-goals
+- 2026-12-11T13:51:02.901Z · visible_messages_captured · v3-daily-goals

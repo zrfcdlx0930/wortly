@@ -22,7 +22,7 @@ export default defineConfig({
         id: friends ? './?edition=friends' : './',
         name: friends ? 'Wortly · 朋友测试版' : 'Wortly · 德语词汇学习',
         short_name: friends ? 'Wortly 体验' : 'Wortly',
-        description: 'Wortly V3.0 Beta 1 · A1–B2 德语词汇与语法。',
+        description: 'Wortly V3.0 Beta 2 · A1–B2 德语词汇与语法。',
         lang: 'zh-CN',
         theme_color: '#F5F6F4',
         background_color: '#F5F6F4',

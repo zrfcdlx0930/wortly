@@ -136,6 +136,35 @@ describe('备份完整覆盖与事务保护', () => {
     expect(await reopen.readSnapshot()).toEqual(restored)
     reopen.close()
   })
+  it('100 词目标和今日计划可备份恢复，保留已评分的词卡', async () => {
+    const { repo, factory, move } = await learned()
+    const original = await repo.readSnapshot()
+    await move({ type: 'set-goal', goal: 100 })
+    const exported = await repo.exportBackup(demoLearningFixtures, testNow)
+    const backup = parseBackup(
+      JSON.stringify(exported),
+      'demo',
+      demoLearningFixtures,
+    ).backup
+    const updated = await repo.load()
+    expect(updated.goal).toBe(100)
+    expect(Object.values(updated.plans)[0]?.goal).toBe(100)
+    await move({ type: 'set-goal', goal: 20 })
+    await repo.restoreBackup(
+      backup,
+      demoLearningFixtures,
+      (await repo.load()).revision,
+    )
+    repo.close()
+    const reopened = new IndexedLearningRepository('demo', factory)
+    const restored = await reopened.readSnapshot()
+    expect(restored.state.goal).toBe(100)
+    expect(restored.state.plans).toEqual(updated.plans)
+    expect(restored.state.progress).toEqual(original.state.progress)
+    expect(restored.state.memoryCards).toEqual(original.state.memoryCards)
+    expect(restored.state.reviewLogs).toEqual(original.state.reviewLogs)
+    reopened.close()
+  })
   it('预览后其他标签页写入则拒绝；事务中途失败回滚所有数据', async () => {
     const { repo, factory } = await learned(),
       backup = await repo.exportBackup(demoLearningFixtures)
