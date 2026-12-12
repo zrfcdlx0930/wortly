@@ -179,3 +179,8 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 负责人确认每日上限 100 词，并授权 GitHub 与网站发布。默认 10 词，每组最多 5 词。复用正式、演示及备份边界。
 - [发布记录](docs/v3-beta2/release.md) · [阶段证据](docs/competition/prompt-history/v3-daily-goals/work-summary.md)
+
+## V3 站内返回按钮统一
+
+- 基于 Beta 2 检查点 `02e94d4` 开工，分支为 `codex/v3-back-buttons`。按语法模块的样式统一全站返回按钮并保留原路由和进度行为。
+- Windows 下生产构建、ESLint、Impeccable 检测和 8 项 Chromium 定向用例通过。 [阶段记录](docs/competition/prompt-history/v3-back-buttons/work-summary.md)

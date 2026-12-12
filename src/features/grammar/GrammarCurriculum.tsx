@@ -12,7 +12,7 @@ import {
   UserCircle,
 } from '@phosphor-icons/react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Button, DemoNotice, PageHeading } from '../../components/ui'
+import { BackLink, Button, DemoNotice, PageHeading } from '../../components/ui'
 import {
   curriculumLevels,
   curriculumPoints,
@@ -24,7 +24,6 @@ import { grammarCatalogs } from '../../domain/grammar/library'
 import { grammarQuestion, pointProgress } from '../../domain/grammar/progress'
 import type { GrammarProgress } from '../../domain/grammar/progress'
 import { useLearning } from '../learning/context'
-import { GrammarBackLink } from './GrammarBackLink'
 
 const moduleDetails = {
   nouns: [Article, '名词的性、数与冠词'],
@@ -111,12 +110,11 @@ export function GrammarCurriculum({
       ))}
     </div>
   )
-  const modeLink = (
-    <Link
-      className="button button-secondary"
-      to={demo ? '/grammar' : '/grammar/demo' + search}
-    >
-      {demo ? '返回正式语法中心' : '体验语法样题'}
+  const modeLink = demo ? (
+    <BackLink to="/grammar">返回正式语法中心</BackLink>
+  ) : (
+    <Link className="button button-secondary" to={'/grammar/demo' + search}>
+      体验语法样题
       <ArrowRight size={18} aria-hidden="true" />
     </Link>
   )
@@ -128,7 +126,7 @@ export function GrammarCurriculum({
       .sort((a, b) => b.sessionNumber - a.sessionNumber || b.step - a.step)
     return (
       <div className="learning-page grammar-page">
-        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+        <BackLink to={base + search}>返回语法中心</BackLink>
         <PageHeading
           title="弱项强化"
           description="用新的练习巩固答错过的规则。"
@@ -200,7 +198,7 @@ export function GrammarCurriculum({
     if (!activeModule)
       return (
         <section className="empty-page">
-          <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+          <BackLink to={base + search}>返回语法中心</BackLink>
           <PageHeading
             title="这个语法模块暂不可用"
             description="返回语法中心，选择其他模块。"
@@ -213,7 +211,7 @@ export function GrammarCurriculum({
     const hasSamples = rows.some(({ id }) => grammarSampleIds.has(id))
     return (
       <div className="grammar-page grammar-module">
-        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+        <BackLink to={base + search}>返回语法中心</BackLink>
         <PageHeading
           title={activeModule.title}
           description={moduleDetails[activeModule.id][1]}

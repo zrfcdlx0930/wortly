@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { PageHeading } from '../components/ui'
+import { BackLink, PageHeading } from '../components/ui'
 import { InstallInfo } from '../components/InstallInfo'
 export function CompetitionPage() {
   return (
@@ -78,9 +78,7 @@ export function CompetitionPage() {
           </p>
         </section>
       </div>
-      <Link className="back-link" to="/">
-        返回正式首页
-      </Link>
+      <BackLink to="/">返回正式首页</BackLink>
     </section>
   )
 }

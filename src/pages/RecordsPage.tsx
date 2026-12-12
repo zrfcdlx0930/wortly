@@ -132,10 +132,10 @@ export function RecordsPage() {
             <Link className="button button-primary" to={`/learn${suffix}`}>
               {scope === 'demo' ? '进入演示学习' : '进入正式学习'}
             </Link>
-            <Link className="back-link" to={`/review${suffix}`}>
+            <Link className="text-link" to={`/review${suffix}`}>
               查看到期复习
             </Link>
-            <Link className="back-link" to={`/reinforce${suffix}`}>
+            <Link className="text-link" to={`/reinforce${suffix}`}>
               薄弱点强化
             </Link>
           </section>

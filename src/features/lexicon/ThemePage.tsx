@@ -1,6 +1,6 @@
-import { ArrowLeft, ArrowRight } from '@phosphor-icons/react'
+import { ArrowRight } from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router-dom'
-import { PageHeading } from '../../components/ui'
+import { BackLink, PageHeading } from '../../components/ui'
 import {
   catalog,
   formalStudyEntries,
@@ -30,9 +30,7 @@ export function ThemePage() {
           title={catalog.ok ? '没有这个主题' : '词库暂时无法加载'}
           description="请返回主题词库选择已有主题。"
         />
-        <Link className="button button-secondary" to="/library">
-          返回主题词库
-        </Link>
+        <BackLink to="/library">返回主题词库</BackLink>
       </section>
     )
   const level = snapshot?.selectedLevel ?? defaultStudyLevel
@@ -44,10 +42,7 @@ export function ThemePage() {
   const beta = formalStudyEntries.length > publishedLexicon.length
   return (
     <>
-      <Link to="/library" className="back-link">
-        <ArrowLeft size={20} aria-hidden="true" />
-        返回主题词库
-      </Link>
+      <BackLink to="/library">返回主题词库</BackLink>
       <PageHeading
         title={theme?.name ?? '全部词汇'}
         description={`${level} · ${theme?.description ?? '词库'} · ${beta ? `${published} 个可学习` : `${candidates}个候选 / ${published}个已发布`}`}
@@ -83,9 +78,7 @@ export function ThemePage() {
       ) : (
         <section className="empty-theme">
           <h2>{level} · 暂无词条</h2>
-          <Link className="button button-secondary" to="/library">
-            返回主题词库
-          </Link>
+          <BackLink to="/library">返回主题词库</BackLink>
         </section>
       )}
     </>

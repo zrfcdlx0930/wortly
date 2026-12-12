@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { CheckCircle, XCircle } from '@phosphor-icons/react'
-import { Button, PageHeading, Progress } from '../../components/ui'
+import { BackLink, Button, PageHeading, Progress } from '../../components/ui'
 import { useLearning } from '../learning/context'
-import { GrammarBackLink } from '../grammar/GrammarBackLink'
 import { LearningStorageStatus } from '../learning/LearningStatus'
 import {
   articles,
@@ -83,7 +82,7 @@ export default function GenderPage() {
   const stats = genderStats(state.events)
   return (
     <div className="learning-page gender-page">
-      <GrammarBackLink
+      <BackLink
         to={
           (scope === 'demo'
             ? '/grammar/demo/modules/nouns'
@@ -91,7 +90,7 @@ export default function GenderPage() {
         }
       >
         返回名词与冠词，保留训练
-      </GrammarBackLink>
+      </BackLink>
       <PageHeading title="Der / Die / Das" description="德语名词词性专项训练" />
       {scope === 'demo' && (
         <p className="demo-notice">

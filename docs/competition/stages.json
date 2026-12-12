@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-daily-goals",
+  "currentStage": "v3-back-buttons",
   "stages": [
     {
       "id": "foundation",
@@ -2595,6 +2595,45 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-11T14-04-33-962Z-e2e.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-back-buttons",
+      "phase": "Wortly-V3.0",
+      "title": "统一站内返回按钮",
+      "module": "站内返回导航",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/components/ui.tsx",
+        "src/styles/app.css",
+        "src/features/grammar/GrammarBackLink.tsx",
+        "src/features/grammar/grammar-back-link.css",
+        "src/features/grammar/GrammarCurriculum.tsx",
+        "src/features/grammar/GrammarPage.tsx",
+        "src/features/gender/GenderPage.tsx",
+        "src/features/card-demo/DemoPage.tsx",
+        "src/features/review/StudyPage.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/learning/LearningStatus.tsx",
+        "src/features/learning/LearningCompletion.tsx",
+        "src/features/lexicon/ThemePage.tsx",
+        "src/features/lexicon/PreviewPage.tsx",
+        "src/features/lexicon/VocabularySamplePage.tsx",
+        "src/pages/LibraryPage.tsx",
+        "src/pages/RecordsPage.tsx",
+        "src/pages/CompetitionPage.tsx",
+        "e2e/back-links.spec.ts",
+        "e2e/ux-refinement.spec.ts",
+        "DESIGN.md",
+        "TASKS.md",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-back-buttons/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

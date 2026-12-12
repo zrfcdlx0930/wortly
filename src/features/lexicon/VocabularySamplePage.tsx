@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { PageHeading } from '../../components/ui'
+import { BackLink, PageHeading } from '../../components/ui'
 import { curriculumPoints } from '../../content/grammar/curriculum'
 import pilot from '../../content/lexicon/v3-pilot.json'
 import { validateVocabularyProduction } from '../../content/lexicon/production'
@@ -125,9 +125,7 @@ export default function VocabularySamplePage({
     return (
       <>
         <PageHeading title="没有找到这个样本" description="请选择现有词条。" />
-        <Link className="back-link" to={path}>
-          返回词汇样本
-        </Link>
+        <BackLink to={path}>返回词汇样本</BackLink>
       </>
     )
   const { entry, exampleSet } = sample

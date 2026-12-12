@@ -664,7 +664,23 @@
   font-size: 0.75rem;
   color: var(--color-muted);
 }
-.back-link {
+.button.back-link {
+  min-height: 44px;
+  width: fit-content;
+  max-width: 100%;
+  margin-block-end: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  justify-content: flex-start;
+  text-align: start;
+}
+
+.back-link svg {
+  flex: none;
+}
+.page-heading > .back-link {
+  margin-block-end: 0;
+}
+.text-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -673,7 +689,7 @@
   min-height: 44px;
   margin-bottom: 16px;
 }
-.back-link:hover {
+.text-link:hover {
   color: var(--color-brand-deep);
 }
 .settings-list {
@@ -1378,7 +1394,7 @@
     margin-top: 0;
     padding: 20px 0 0;
   }
-  .back-link {
+  .text-link {
     margin-bottom: 8px;
   }
   .settings-list {
@@ -2401,7 +2417,7 @@
   .records-page .record-stats section {
     padding-block: 16px;
   }
-  .records-page .record-empty .back-link {
+  .records-page .record-empty .text-link {
     margin-bottom: 8px;
   }
   .demo-main:not(.preview-main) .word-identity {
@@ -2716,7 +2732,7 @@
   min-height: 44px;
   padding-block: var(--space-3);
 }
-.record-empty > .back-link {
+.record-empty > .text-link {
   margin-right: var(--space-4);
 }
 .setting-section > svg {

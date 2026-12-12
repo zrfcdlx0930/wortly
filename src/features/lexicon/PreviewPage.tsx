@@ -1,6 +1,6 @@
 import { ArrowLeft, ArrowRight } from '@phosphor-icons/react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { Button, PageHeading } from '../../components/ui'
+import { BackLink, Button, PageHeading } from '../../components/ui'
 import {
   catalog,
   entriesForTheme,
@@ -43,9 +43,7 @@ export function PreviewPage() {
               : '内容未通过完整性检查，请稍后重试。'
           }
         />
-        <Link className="button button-secondary" to="/library">
-          返回主题词库
-        </Link>
+        <BackLink to="/library">返回主题词库</BackLink>
       </section>
     )
   const activeTheme = themes.find(
@@ -59,10 +57,9 @@ export function PreviewPage() {
     `/words/${id}${activeTheme ? `?theme=${activeTheme.id}` : ''}`
   return (
     <div className="content-preview-page">
-      <Link className="back-link" to={`/library/${activeTheme?.id ?? 'all'}`}>
-        <ArrowLeft size={20} aria-hidden="true" />
+      <BackLink to={`/library/${activeTheme?.id ?? 'all'}`}>
         返回{activeTheme?.name ?? '词汇列表'}
-      </Link>
+      </BackLink>
       <PageHeading
         title={isFormalStudyWord(entry) ? '德语词卡' : '候选词卡'}
         description={`${activeTheme?.name ?? '全部词汇'} · 浏览位置 ${index + 1} / ${words.length}`}

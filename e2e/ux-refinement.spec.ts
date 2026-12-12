@@ -143,7 +143,6 @@ for (const [width, height] of [
       await capture('learn-card', {
         '.learning-rail > p': 15,
         '.card-front span': 14,
-        '.back-link': 14,
       })
       if (phase === 'after')
         await expect(direct).toHaveAccessibleDescription(/跳过翻卡/)

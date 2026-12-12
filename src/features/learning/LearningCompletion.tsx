@@ -1,7 +1,7 @@
 import type { RefObject } from 'react'
 import { ArrowRight, CheckCircle } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { Button, PageHeading, Progress } from '../../components/ui'
+import { BackLink, Button, PageHeading, Progress } from '../../components/ui'
 import { dimensionTotals } from '../../domain/learning/engine'
 import type { LearningState } from '../../domain/learning/model'
 import { useLearning } from './context'
@@ -36,9 +36,7 @@ export function LearningCompletion({
   )
   return (
     <div className="learning-page learning-complete-page">
-      <Link className="back-link" to="/">
-        返回首页，保留进度
-      </Link>
+      <BackLink to="/">返回首页，保留进度</BackLink>
       <PageHeading
         title="本组首次学习完成"
         description={`今日首次学习 ${today} / ${data.goal} 词`}
@@ -125,12 +123,7 @@ export function LearningCompletion({
                 <ArrowRight size={18} aria-hidden="true" />
               </Button>
             ) : (
-              <Link
-                className={`button button-${due ? 'secondary' : 'primary'}`}
-                to="/"
-              >
-                返回学习首页
-              </Link>
+              <BackLink />
             )}
             <Link className="completion-secondary" to="/records">
               {demo ? '查看正式记录（不含演示）' : '查看学习记录'}

@@ -512,7 +512,15 @@
 - [实际工作摘要](prompt-history/v3-daily-goals/work-summary.md)
 - [原始 Prompt](prompt-history/v3-daily-goals/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：51191d3。
+- 已关联提交：51191d3、02e94d4。
+
+## v3-back-buttons · 统一站内返回按钮
+
+- 阶段：Wortly-V3.0；模块：站内返回导航。
+- [实际工作摘要](prompt-history/v3-back-buttons/work-summary.md)
+- [原始 Prompt](prompt-history/v3-back-buttons/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1159,3 +1167,4 @@
 - 2026-12-11T13:51:02.901Z · visible_messages_captured · v3-daily-goals
 - 2026-12-11T14:03:54.178Z · git_commit · v3-daily-goals · 51191d356135eace7c84cd28e226e67f5b463ec6
 - 2026-12-11T14:07:39.198Z · test_recorded · v3-daily-goals
+- 2026-12-12T01:33:08.817Z · stage_started · v3-back-buttons

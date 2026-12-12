@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom'
 import { GlideSelect } from '../../components/GlideSelect'
-import { Button, PageHeading } from '../../components/ui'
+import { BackLink, Button, PageHeading } from '../../components/ui'
 import { goals } from '../../domain/learning/model'
 import { useLearning } from './context'
 export { StudyLevelSelector } from './StudyLevelSelector'
@@ -25,9 +24,7 @@ export function LearningStorageStatus() {
           >
             重试读取
           </Button>
-          <Link className="back-link" to="/">
-            返回学习首页
-          </Link>
+          <BackLink />
         </>
       ) : (
         <p role="status">读取中…</p>

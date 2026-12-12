@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { CheckCircle, XCircle } from '@phosphor-icons/react'
-import { Button, PageHeading, Progress } from '../../components/ui'
+import { BackLink, Button, PageHeading, Progress } from '../../components/ui'
 import { dimensionNames } from '../../domain/learning/model'
 import type { Dimension } from '../../domain/learning/model'
 import { activeFlow, reviewSummary } from '../../domain/review/queries'
@@ -90,9 +90,7 @@ export default function ReviewPage({
     : []
   return (
     <div className="learning-page review-page">
-      <Link className="back-link" to={`/study${suffix}`}>
-        返回今日安排，保留进度
-      </Link>
+      <BackLink to={`/study${suffix}`}>返回今日安排，保留进度</BackLink>
       <PageHeading
         title={complete ? `本组${title}完成` : title}
         description={
@@ -416,9 +414,7 @@ export default function ReviewPage({
               >
                 暂停本组，保留进度
               </Button>
-              <Link className="back-link" to={`/study${suffix}`}>
-                返回今日安排
-              </Link>
+              <BackLink to={`/study${suffix}`}>返回今日安排</BackLink>
             </aside>
           </div>
         </>

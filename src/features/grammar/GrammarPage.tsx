@@ -7,7 +7,13 @@ import {
   useParams,
   useSearchParams,
 } from 'react-router-dom'
-import { Button, DemoNotice, PageHeading, Progress } from '../../components/ui'
+import {
+  BackLink,
+  Button,
+  DemoNotice,
+  PageHeading,
+  Progress,
+} from '../../components/ui'
 import { gradeGrammar } from '../../domain/grammar/grading'
 import type {
   GrammarAnswer,
@@ -29,7 +35,6 @@ import {
   GrammarQuestionForm,
 } from './GrammarQuestionForm'
 import { GrammarCurriculum } from './GrammarCurriculum'
-import { GrammarBackLink } from './GrammarBackLink'
 import { nounGenderLesson } from '../../content/grammar/noun-gender'
 import './grammar.css'
 
@@ -207,7 +212,7 @@ export default function GrammarPage({
   if (pointId && !point)
     return (
       <section className="empty-page">
-        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+        <BackLink to={base + search}>返回语法中心</BackLink>
         <PageHeading
           title="这个语法知识点暂不可用"
           description="请从语法中心选择可练习的内容。"
@@ -226,7 +231,7 @@ export default function GrammarPage({
   if (practice && point && session?.pointId === point.id && !question)
     return (
       <section className="empty-page">
-        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+        <BackLink to={base + search}>返回语法中心</BackLink>
         <PageHeading
           title="练习题目版本不可用"
           description="当前会话和历史记录已保留，请使用包含该题版本的应用继续。"
@@ -247,7 +252,7 @@ export default function GrammarPage({
       )
       return (
         <div className="learning-page grammar-page">
-          <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+          <BackLink to={base + search}>返回语法中心</BackLink>
           <PageHeading title="本组语法练习已结束" description={point.title} />
           <section className="learning-start-panel">
             <h2 ref={title} tabIndex={-1}>
@@ -282,7 +287,7 @@ export default function GrammarPage({
     }
     return (
       <div className="learning-page grammar-page">
-        <GrammarBackLink to={base + search}>返回语法中心</GrammarBackLink>
+        <BackLink to={base + search}>返回语法中心</BackLink>
         <PageHeading
           title={point.title}
           description={
@@ -349,9 +354,9 @@ export default function GrammarPage({
     const continuePath = `${base}/${activePoint}/practice${search}`
     return (
       <div className="learning-page grammar-page grammar-lesson">
-        <GrammarBackLink to={`${base}/modules/${module.id}${search}`}>
+        <BackLink to={`${base}/modules/${module.id}${search}`}>
           返回{module.title}
-        </GrammarBackLink>
+        </BackLink>
         <PageHeading
           title={point.title}
           description={`${point.level} · ${module.title}${sampleSuffix}`}

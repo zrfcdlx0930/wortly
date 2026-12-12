@@ -63,11 +63,17 @@ export function PageHeading({
   )
 }
 
-export function BackLink() {
+export function BackLink({
+  to = '/',
+  children = '返回学习首页',
+}: {
+  to?: string
+  children?: ReactNode
+}) {
   return (
-    <Link className="back-link" to="/">
-      <ArrowLeft aria-hidden="true" size={20} />
-      返回学习首页
+    <Link className="button button-secondary back-link" to={to}>
+      <ArrowLeft size={18} weight="bold" aria-hidden="true" />
+      {children}
     </Link>
   )
 }

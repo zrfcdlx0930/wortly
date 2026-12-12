@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
-import { CheckCircle, XCircle, ArrowLeft } from '@phosphor-icons/react'
+import { CheckCircle, XCircle } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { Button, PageHeading, Progress } from '../../components/ui'
+import { BackLink, Button, PageHeading, Progress } from '../../components/ui'
 import { dailyPlan, learningStats } from '../../domain/learning/engine'
 import { dimensionNames } from '../../domain/learning/model'
 import { WordCard } from '../lexicon/WordCard'
@@ -99,9 +99,7 @@ export default function LearningPage() {
             查看候选词库
           </Link>
         </div>
-        <Link className="back-link" to="/">
-          返回学习首页
-        </Link>
+        <BackLink />
       </section>
     )
   if (session?.phase === 'complete')
@@ -116,10 +114,7 @@ export default function LearningPage() {
     )
   return (
     <div className={`learning-page ${demo ? 'learning-demo-page' : ''}`}>
-      <Link className="back-link" to="/">
-        <ArrowLeft size={18} aria-hidden="true" />
-        返回首页，保留进度
-      </Link>
+      <BackLink to="/">返回首页，保留进度</BackLink>
       <PageHeading
         title={title}
         description={`今日首次学习 ${stats.newWords} / ${data.goal} 词 · 每组最多5个新词`}
@@ -333,9 +328,7 @@ export default function LearningPage() {
           <LearningSaveStatus />
           <p className="learning-retention-note">首次学习完成 ≠ 长期记忆成功</p>
           <LearningOptions />
-          <Link className="back-link" to="/">
-            返回学习首页
-          </Link>
+          <BackLink />
         </aside>
       </div>
     </div>

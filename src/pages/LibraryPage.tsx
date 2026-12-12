@@ -1,6 +1,6 @@
 import { ArrowRight, BookOpen } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { PageHeading } from '../components/ui'
+import { BackLink, PageHeading } from '../components/ui'
 import { ThemeIcon } from '../components/ThemeIcon'
 import { themes } from '../domain/themes'
 import {
@@ -34,9 +34,7 @@ export function LibraryPage() {
           title="词库暂时无法加载"
           description="内容未通过完整性检查，请稍后重试。"
         />
-        <Link to="/" className="button button-secondary">
-          返回学习首页
-        </Link>
+        <BackLink />
       </section>
     )
   return (

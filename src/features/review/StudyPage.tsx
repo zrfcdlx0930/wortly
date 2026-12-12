@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { PageHeading } from '../../components/ui'
+import { BackLink, PageHeading } from '../../components/ui'
 import { useLearning } from '../learning/context'
 import {
   LearningOptions,
@@ -46,9 +46,7 @@ export default function StudyPage() {
   }
   return (
     <div className="learning-page study-page">
-      <Link className="back-link" to="/">
-        返回学习首页
-      </Link>
+      <BackLink />
       <PageHeading
         title={scope === 'demo' ? '隔离复习与强化演示' : '今天，按节奏巩固。'}
         description="先处理到期复习，再学新词，最后强化具体薄弱维度。"
@@ -110,10 +108,10 @@ export default function StudyPage() {
         <div className="study-links">
           {scope === 'demo' && (
             <>
-              <Link className="back-link" to="/settings/demo">
+              <Link className="text-link" to="/settings/demo">
                 演示备份与设置
               </Link>
-              <Link className="back-link" to="/records/demo">
+              <Link className="text-link" to="/records/demo">
                 演示学习记录
               </Link>
             </>
