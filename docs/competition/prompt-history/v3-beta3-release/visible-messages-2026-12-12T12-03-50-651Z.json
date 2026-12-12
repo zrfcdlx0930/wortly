@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v3-beta3-release",
+  "capturedAt": "2026-12-12T12:03:50.651Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天可见文本",
+  "sourceThreadId": "01a255ad-bbb7-7a10-9b2a-613891168e9e",
+  "sourceInputSha256": "0ca0efceb18e77ad9028b4c3502609c15d6a7fae51f759308cfdbaecdc093c22",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a26a20-5162-7d02-a375-f09d9e77a2c9",
+      "sourceTurnStartedAt": 1797076832,
+      "text": "新地址手机能打开了。把之前改的返回按钮和去掉正式语法体验入口的改动也发布到网站，同步到 GitHub，两个网址都保留。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_07cddc75fa2e2bce016b1d37700bec87d080fb7d8b7e82b52e",
+      "sourceTurnStartedAt": 1797076832,
+      "text": "我会在 Windows PowerShell 中从已有的两个改动提交生成 Beta 3。预览通过后，再更新同一个 Wortly Worker 并同步 GitHub。我会分别验证新子域名和原 `workers.dev` 地址。",
+      "textRedacted": false
+    }
+  ]
+}

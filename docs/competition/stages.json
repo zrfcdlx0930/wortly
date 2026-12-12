@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-grammar-entry",
+  "currentStage": "v3-beta3-release",
   "stages": [
     {
       "id": "foundation",
@@ -2652,6 +2652,31 @@
       ],
       "prompts": [
         "docs/competition/prompt-history/v3-grammar-entry/original-prompt.txt"
+      ],
+      "reportRefs": [],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta3-release",
+      "phase": "Wortly-V3.0",
+      "title": "发布 Wortly V3.0 Beta 3",
+      "module": "返回按钮、语法入口与双网址发布",
+      "coreIteration": false,
+      "allowedPaths": [
+        "package.json",
+        "package-lock.json",
+        "index.html",
+        "vite.config.ts",
+        "public/test-guide.txt",
+        "README.md",
+        "TASKS.md",
+        "docs/phase05/dependency-licenses.json",
+        "docs/v3-beta3/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta3-release/original-prompt.txt"
       ],
       "reportRefs": [],
       "commits": [],

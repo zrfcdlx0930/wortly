@@ -189,3 +189,8 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 基于返回按钮检查点 `ce7f2d2`，移除正式语法的两个体验入口。演示从比赛与开发演示进入，各自保存进度。
 - Windows 下生产构建、ESLint 和 9 项 Chromium 定向用例通过。 [阶段记录](docs/competition/prompt-history/v3-grammar-entry/work-summary.md)
+
+## Wortly V3.0 Beta 3 发布
+
+- 发布范围为全站返回按钮和正式语法入口精简。Worker 提供新旧两个访问地址。
+- [版本记录](docs/v3-beta3/release.md) · [归档与验证](docs/competition/prompt-history/v3-beta3-release/work-summary.md)

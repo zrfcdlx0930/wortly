@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-grammar-entry。
+当前阶段：Wortly-V3.0；当前归档任务：v3-beta3-release。
 
-索引覆盖的内容提交：04d04cf6318d5f960e7db27e8dce6005d574b396。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：9febe09be81085376ff51c60508672ef8adf5111。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -83,6 +83,7 @@
 - **增加每日新词目标并发布 Beta 2**： [Prompt](prompt-history/v3-daily-goals/original-prompt.txt) · [工作摘要](prompt-history/v3-daily-goals/work-summary.md) · [可见消息](prompt-history/v3-daily-goals/visible-messages-2026-12-11T13-51-02-898Z.md) · 待手动导出
 - **统一站内返回按钮**： [Prompt](prompt-history/v3-back-buttons/original-prompt.txt) · [工作摘要](prompt-history/v3-back-buttons/work-summary.md) · [可见消息](prompt-history/v3-back-buttons/visible-messages-2026-12-12T01-35-12-997Z.md) · 待手动导出
 - **精简正式语法入口**： [Prompt](prompt-history/v3-grammar-entry/original-prompt.txt) · [工作摘要](prompt-history/v3-grammar-entry/work-summary.md) · [可见消息](prompt-history/v3-grammar-entry/visible-messages-2026-12-12T01-46-01-440Z.md) · 待手动导出
+- **发布 Wortly V3.0 Beta 3**： [Prompt](prompt-history/v3-beta3-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta3-release/work-summary.md) · [可见消息](prompt-history/v3-beta3-release/visible-messages-2026-12-12T12-03-50-651Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

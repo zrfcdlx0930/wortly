@@ -528,7 +528,15 @@
 - [实际工作摘要](prompt-history/v3-grammar-entry/work-summary.md)
 - [原始 Prompt](prompt-history/v3-grammar-entry/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：04d04cf。
+- 已关联提交：04d04cf、9febe09。
+
+## v3-beta3-release · 发布 Wortly V3.0 Beta 3
+
+- 阶段：Wortly-V3.0；模块：返回按钮、语法入口与双网址发布。
+- [实际工作摘要](prompt-history/v3-beta3-release/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta3-release/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1181,3 +1189,5 @@
 - 2026-12-12T01:43:43.255Z · stage_started · v3-grammar-entry
 - 2026-12-12T01:46:01.443Z · visible_messages_captured · v3-grammar-entry
 - 2026-12-12T11:25:43.374Z · git_commit · v3-grammar-entry · 04d04cf6318d5f960e7db27e8dce6005d574b396
+- 2026-12-12T12:01:29.164Z · stage_started · v3-beta3-release
+- 2026-12-12T12:03:50.656Z · visible_messages_captured · v3-beta3-release
