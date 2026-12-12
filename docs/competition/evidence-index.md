@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-back-buttons。
+当前阶段：Wortly-V3.0；当前归档任务：v3-grammar-entry。
 
-索引覆盖的内容提交：9e928cbc060323ee9978c8d0f3c697c2671016d7。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ce7f2d2a1717a43c22b1eb4c14312cf3f14bdbe7。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -82,6 +82,7 @@
 - **Wortly V3.0 Beta 1 公开测试发布**： [Prompt](prompt-history/v3-beta1-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta1-release/work-summary.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-08T12-52-32-311Z.md) · [可见消息](prompt-history/v3-beta1-release/visible-messages-2026-12-10T13-11-38-347Z.md) · 待手动导出
 - **增加每日新词目标并发布 Beta 2**： [Prompt](prompt-history/v3-daily-goals/original-prompt.txt) · [工作摘要](prompt-history/v3-daily-goals/work-summary.md) · [可见消息](prompt-history/v3-daily-goals/visible-messages-2026-12-11T13-51-02-898Z.md) · 待手动导出
 - **统一站内返回按钮**： [Prompt](prompt-history/v3-back-buttons/original-prompt.txt) · [工作摘要](prompt-history/v3-back-buttons/work-summary.md) · [可见消息](prompt-history/v3-back-buttons/visible-messages-2026-12-12T01-35-12-997Z.md) · 待手动导出
+- **精简正式语法入口**： [Prompt](prompt-history/v3-grammar-entry/original-prompt.txt) · [工作摘要](prompt-history/v3-grammar-entry/work-summary.md) · [可见消息](prompt-history/v3-grammar-entry/visible-messages-2026-12-12T01-46-01-440Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

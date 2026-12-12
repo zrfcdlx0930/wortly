@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v3-grammar-entry",
+  "capturedAt": "2026-12-12T01:46:01.440Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天可见文本",
+  "sourceThreadId": "01a255ad-bbb7-7a10-9b2a-613891168e9e",
+  "sourceInputSha256": "b602d52a96a4ec9ad14cb69a7c193850dd9aef408c3d5d4c972f72db5e4099ba",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": "01a267ea-fa0c-7771-a7b3-78ba3d3c6fa1",
+      "sourceTurnStartedAt": 1797039782,
+      "text": "那就把正式语法页面里的「体验本模块样本」和「体验语法样题」去掉吧，正式学习直接看讲解、做练习。演示模式保留在原来的独立入口，别影响已有进度。\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_07cddc75fa2e2bce016b1ca6ab19f087d085bec32db17592fd",
+      "sourceTurnStartedAt": 1797039782,
+      "text": "我会在 Windows PowerShell 中移除正式语法页的两个体验入口，再验证正式讲解、练习和独立演示入口仍能正常打开。已有正式进度和演示进度会继续各自保存。",
+      "textRedacted": false
+    }
+  ]
+}

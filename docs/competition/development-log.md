@@ -520,7 +520,15 @@
 - [实际工作摘要](prompt-history/v3-back-buttons/work-summary.md)
 - [原始 Prompt](prompt-history/v3-back-buttons/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：9e928cb。
+- 已关联提交：9e928cb、ce7f2d2。
+
+## v3-grammar-entry · 精简正式语法入口
+
+- 阶段：Wortly-V3.0；模块：正式语法导航与演示入口。
+- [实际工作摘要](prompt-history/v3-grammar-entry/work-summary.md)
+- [原始 Prompt](prompt-history/v3-grammar-entry/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1170,3 +1178,5 @@
 - 2026-12-12T01:33:08.817Z · stage_started · v3-back-buttons
 - 2026-12-12T01:35:13.004Z · visible_messages_captured · v3-back-buttons
 - 2026-12-12T01:36:58.940Z · git_commit · v3-back-buttons · 9e928cbc060323ee9978c8d0f3c697c2671016d7
+- 2026-12-12T01:43:43.255Z · stage_started · v3-grammar-entry
+- 2026-12-12T01:46:01.443Z · visible_messages_captured · v3-grammar-entry

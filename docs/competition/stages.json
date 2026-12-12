@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-back-buttons",
+  "currentStage": "v3-grammar-entry",
   "stages": [
     {
       "id": "foundation",
@@ -2632,6 +2632,26 @@
       ],
       "prompts": [
         "docs/competition/prompt-history/v3-back-buttons/original-prompt.txt"
+      ],
+      "reportRefs": [],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-grammar-entry",
+      "phase": "Wortly-V3.0",
+      "title": "精简正式语法入口",
+      "module": "正式语法导航与演示入口",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/features/grammar/GrammarCurriculum.tsx",
+        "e2e/grammar-center.spec.ts",
+        "DESIGN.md",
+        "TASKS.md",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-grammar-entry/original-prompt.txt"
       ],
       "reportRefs": [],
       "commits": [],

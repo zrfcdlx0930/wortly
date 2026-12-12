@@ -25,8 +25,7 @@ test('语法是一级导航，键盘可筛选与访问八个正式模块', async
   ).toBeVisible()
   const modules = page.getByRole('region', { name: '语法模块' })
   await expect(modules.getByRole('link')).toHaveCount(8)
-  const samples = page.getByRole('link', { name: '体验语法样题' })
-  await expect(samples).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('link', { name: '体验语法样题' })).toHaveCount(0)
   await expect(modules.getByRole('link').last()).toBeInViewport({ ratio: 1 })
   await expect(
     page.getByRole('heading', { name: '动词现在时变位' }),
@@ -51,10 +50,10 @@ test('语法是一级导航，键盘可筛选与访问八个正式模块', async
   await expect(present.getByRole('link', { name: '查看讲解' })).toBeVisible()
   await expect(present.getByRole('link', { name: '直接练习' })).toBeVisible()
   await expect(page.getByRole('heading', { name: '反身动词' })).toHaveCount(0)
-  await page.getByRole('link', { name: '体验本模块样本' }).click()
-  await expect(page.getByText('演示模式', { exact: true })).toBeVisible()
-  await expect(present.getByRole('link', { name: '查看讲解' })).toBeVisible()
-  await expect(present.getByRole('link', { name: '直接练习' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '体验本模块样本' })).toHaveCount(
+    0,
+  )
+  await expect(page.getByText('演示模式', { exact: true })).toHaveCount(0)
   await page.getByRole('link', { name: '返回语法中心' }).click()
   await expect(a1).toHaveAttribute('aria-pressed', 'true')
 })
@@ -66,7 +65,11 @@ test('深色窄屏可读四格变化表，题量与会话固定，练习进度�
   await page.addInitScript(() =>
     localStorage.setItem('wortly-appearance-v1', 'dark'),
   )
-  await page.goto('/#/grammar/demo')
+  await page.goto('/#/competition')
+  await page.getByRole('link', { name: '语法与冠词演示' }).click()
+  await expect(page).toHaveURL(/#\/grammar\/demo\/modules\/nouns$/)
+  await expect(page.getByText('演示模式', { exact: true })).toBeVisible()
+  await page.getByRole('link', { name: '返回语法中心', exact: true }).click()
   await expect(
     page.getByRole('heading', { name: '语法学习 · 课程演示' }),
   ).toBeVisible()
@@ -118,7 +121,11 @@ test('深色窄屏可读四格变化表，题量与会话固定，练习进度�
     ).toBeVisible()
     if (count !== 24) await page.getByRole('link', { name: '再练一组' }).click()
   }
-  await page.goto('/#/grammar')
+  await page.getByRole('link', { name: '返回语法中心', exact: true }).click()
+  await page
+    .getByRole('link', { name: '返回正式语法中心', exact: true })
+    .click()
+  await expect(page).toHaveURL(/#\/grammar$/)
   await expect(
     page.getByRole('link', { name: /^形容词及词尾变化/ }),
   ).toContainText('已练 0')

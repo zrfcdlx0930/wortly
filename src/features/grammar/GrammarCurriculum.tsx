@@ -20,7 +20,6 @@ import {
 } from '../../content/grammar/curriculum'
 import { genderPool, weakIds } from '../../domain/gender/model'
 import type { GrammarCatalog } from '../../domain/grammar/catalog'
-import { grammarCatalogs } from '../../domain/grammar/library'
 import { grammarQuestion, pointProgress } from '../../domain/grammar/progress'
 import type { GrammarProgress } from '../../domain/grammar/progress'
 import { useLearning } from '../learning/context'
@@ -36,9 +35,6 @@ const moduleDetails = {
   advanced: [TreeStructure, '被动、虚拟式与进阶结构'],
 } as const
 const levels = ['全部', ...curriculumLevels] as const
-const grammarSampleIds = new Set(
-  grammarCatalogs.demo.points.map(({ id }) => id),
-)
 
 type Props = {
   base: string
@@ -109,14 +105,6 @@ export function GrammarCurriculum({
         </Button>
       ))}
     </div>
-  )
-  const modeLink = demo ? (
-    <BackLink to="/grammar">返回正式语法中心</BackLink>
-  ) : (
-    <Link className="button button-secondary" to={'/grammar/demo' + search}>
-      体验语法样题
-      <ArrowRight size={18} aria-hidden="true" />
-    </Link>
   )
   const notice = demo && <DemoNotice>练习进度保存在演示模式中。</DemoNotice>
 
@@ -208,7 +196,6 @@ export function GrammarCurriculum({
     const rows = curriculumPoints.filter(
       (item) => item.moduleId === moduleId && (!level || item.level === level),
     )
-    const hasSamples = rows.some(({ id }) => grammarSampleIds.has(id))
     return (
       <div className="grammar-page grammar-module">
         <BackLink to={base + search}>返回语法中心</BackLink>
@@ -217,17 +204,7 @@ export function GrammarCurriculum({
           description={moduleDetails[activeModule.id][1]}
         />
         {notice}
-        <div className="grammar-module-toolbar">
-          {filter}
-          {!demo && hasSamples && (
-            <Link
-              className="button button-secondary"
-              to={`/grammar/demo/modules/${moduleId}${search}`}
-            >
-              体验本模块样本 <ArrowRight size={18} aria-hidden="true" />
-            </Link>
-          )}
-        </div>
+        <div className="grammar-module-toolbar">{filter}</div>
         {!rows.length ? (
           <p className="learning-start-panel">
             这个模块没有 {level} 知识点，切换等级可查看其他内容。
@@ -310,7 +287,7 @@ export function GrammarCurriculum({
               : '从词尾到语序，学会德语句子是怎么搭成的。'
           }
         >
-          {modeLink}
+          {demo && <BackLink to="/grammar">返回正式语法中心</BackLink>}
         </PageHeading>
       </div>
       {notice}

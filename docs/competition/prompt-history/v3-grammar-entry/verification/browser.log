@@ -1,0 +1,28 @@
+
+> wortly@3.0.0-beta.2 test:e2e
+> playwright test e2e/grammar-center.spec.ts e2e/grammar-production.spec.ts e2e/back-links.spec.ts --reporter=list
+
+[WebServer] (node:94776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 9 tests using 4 workers
+
+(node:89500) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:84332) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:81876) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:81400) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [chromium] › e2e\grammar-center.spec.ts:4:1 › 语法是一级导航，键盘可筛选与访问八个正式模块 (3.1s)
+  ok 3 [chromium] › e2e\back-links.spec.ts:3:1 › 全站返回入口沿用语法按钮样式和各自的链接目标 (4.1s)
+  ok 5 [chromium] › e2e\grammar-center.spec.ts:239:1 › 桌面两节修订样本保留旧路径并呈现新增判断步骤 (1.2s)
+  ok 7 [chromium] › e2e\grammar-production.spec.ts:26:1 › A2 第二分词讲解与短轮练习使用新题 (1.9s)
+  ok 4 [chromium] › e2e\grammar-center.spec.ts:134:1 › 窄屏阅读正式冠词课，返回按钮保留筛选与分步练习 (6.3s)
+  ok 6 [chromium] › e2e\grammar-production.spec.ts:3:1 › A1 正式新课可以练习、刷新恢复，演示进度独立 (3.1s)
+  ok 8 [chromium] › e2e\grammar-production.spec.ts:39:1 › B1 正式关系代词课程保留旧题与完整讲解 (1.3s)
+  ok 9 [chromium] › e2e\grammar-production.spec.ts:48:1 › B2 正式报道课可离线练习 (2.6s)
+  ok 1 [chromium] › e2e\grammar-center.spec.ts:61:1 › 深色窄屏可读四格变化表，题量与会话固定，练习进度按模式隔离 (9.2s)
+
+  9 passed (11.8s)

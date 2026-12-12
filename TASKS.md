@@ -184,3 +184,8 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 基于 Beta 2 检查点 `02e94d4` 开工，分支为 `codex/v3-back-buttons`。按语法模块的样式统一全站返回按钮并保留原路由和进度行为。
 - Windows 下生产构建、ESLint、Impeccable 检测和 8 项 Chromium 定向用例通过。 [阶段记录](docs/competition/prompt-history/v3-back-buttons/work-summary.md)
+
+## V3 正式语法入口精简
+
+- 基于返回按钮检查点 `ce7f2d2`，移除正式语法的两个体验入口。演示从比赛与开发演示进入，各自保存进度。
+- Windows 下生产构建、ESLint 和 9 项 Chromium 定向用例通过。 [阶段记录](docs/competition/prompt-history/v3-grammar-entry/work-summary.md)
