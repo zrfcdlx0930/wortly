@@ -528,7 +528,7 @@
 - [实际工作摘要](prompt-history/v3-grammar-entry/work-summary.md)
 - [原始 Prompt](prompt-history/v3-grammar-entry/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：04d04cf。
 
 ## 本地归档事件
 
@@ -1180,3 +1180,4 @@
 - 2026-12-12T01:36:58.940Z · git_commit · v3-back-buttons · 9e928cbc060323ee9978c8d0f3c697c2671016d7
 - 2026-12-12T01:43:43.255Z · stage_started · v3-grammar-entry
 - 2026-12-12T01:46:01.443Z · visible_messages_captured · v3-grammar-entry
+- 2026-12-12T11:25:43.374Z · git_commit · v3-grammar-entry · 04d04cf6318d5f960e7db27e8dce6005d574b396

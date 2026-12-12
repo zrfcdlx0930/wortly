@@ -210,3 +210,4 @@
 | 02e94d408ad77a8eaae2d15187cdf8c78c9f96ea | 2026-12-11T23:57:25+09:00 | docs(release): 冻结每日目标 Beta 2 验证记录 | 每日学习目标及发布 | [Prompt](prompt-history/v3-daily-goals/original-prompt.txt)、[Prompt](prompt-history/v3-daily-goals/follow-up-2026-12-11T12-25-46-169Z.txt)、[Prompt](prompt-history/v3-daily-goals/follow-up-2026-12-11T13-49-16-392Z.txt) | [报告](test-results/2026-12-11T14-04-33-962Z-e2e.json) |
 | 9e928cbc060323ee9978c8d0f3c697c2671016d7 | 2026-12-12T10:36:57+09:00 | refactor(ui): 统一站内返回按钮 | 站内返回导航 | [Prompt](prompt-history/v3-back-buttons/original-prompt.txt) | 尚未关联；不等于已验证 |
 | ce7f2d2a1717a43c22b1eb4c14312cf3f14bdbe7 | 2026-12-12T10:39:44+09:00 | docs(v3): 冻结全站返回按钮验证证据 | 站内返回导航 | [Prompt](prompt-history/v3-back-buttons/original-prompt.txt) | 尚未关联；不等于已验证 |
+| 04d04cf6318d5f960e7db27e8dce6005d574b396 | 2026-12-12T20:25:41+09:00 | refactor(grammar): 精简正式语法入口 | 正式语法导航与演示入口 | [Prompt](prompt-history/v3-grammar-entry/original-prompt.txt) | 尚未关联；不等于已验证 |
