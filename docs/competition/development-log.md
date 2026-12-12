@@ -520,7 +520,7 @@
 - [实际工作摘要](prompt-history/v3-back-buttons/work-summary.md)
 - [原始 Prompt](prompt-history/v3-back-buttons/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：9e928cb。
 
 ## 本地归档事件
 
@@ -1168,3 +1168,5 @@
 - 2026-12-11T14:03:54.178Z · git_commit · v3-daily-goals · 51191d356135eace7c84cd28e226e67f5b463ec6
 - 2026-12-11T14:07:39.198Z · test_recorded · v3-daily-goals
 - 2026-12-12T01:33:08.817Z · stage_started · v3-back-buttons
+- 2026-12-12T01:35:13.004Z · visible_messages_captured · v3-back-buttons
+- 2026-12-12T01:36:58.940Z · git_commit · v3-back-buttons · 9e928cbc060323ee9978c8d0f3c697c2671016d7

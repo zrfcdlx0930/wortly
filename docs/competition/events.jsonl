@@ -643,3 +643,4 @@
 {"recordedAt":"2026-12-11T14:07:39.198Z","type":"test_recorded","stageId":"v3-daily-goals","profile":"e2e","exitCode":0}
 {"recordedAt":"2026-12-12T01:33:08.817Z","type":"stage_started","stageId":"v3-back-buttons","startHead":"02e94d408ad77a8eaae2d15187cdf8c78c9f96ea"}
 {"recordedAt":"2026-12-12T01:35:13.004Z","type":"visible_messages_captured","stageId":"v3-back-buttons"}
+{"recordedAt":"2026-12-12T01:36:58.940Z","type":"git_commit","hash":"9e928cbc060323ee9978c8d0f3c697c2671016d7","stageId":"v3-back-buttons"}
