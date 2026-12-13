@@ -1,0 +1,13 @@
+{
+  "legacyBuild": "wortly-v3.0.0-beta.3-21e5991134",
+  "filesVerified": 32,
+  "databaseVersions": [
+    5,
+    6
+  ],
+  "fsrsCards": 5,
+  "fsrsRatings": 1,
+  "grammarAttempts": 1,
+  "fourLevelsRestoredOffline": true,
+  "crossModeRejected": true
+}

@@ -536,7 +536,15 @@
 - [实际工作摘要](prompt-history/v3-beta3-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta3-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：e577c6d。
+- 已关联提交：e577c6d、e003db7。
+
+## v3-beta4-stage1 · Beta 4 第一阶段：等级切换与 TTS 优化
+
+- 阶段：Wortly-V3.0；模块：四级新词会话与设备德语朗读。
+- [实际工作摘要](prompt-history/v3-beta4-stage1/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta4-stage1/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：41a84a0、ddfadde。
 
 ## 本地归档事件
 
@@ -1193,3 +1201,14 @@
 - 2026-12-12T12:03:50.656Z · visible_messages_captured · v3-beta3-release
 - 2026-12-12T12:06:07.080Z · git_commit · v3-beta3-release · e577c6dd4cabf9c1da4365afc9a15b6a5a4a11e8
 - 2026-12-12T12:10:20.930Z · test_recorded · v3-beta3-release
+- 2026-12-13T05:38:38.028Z · stage_started · v3-beta4-stage1
+- 2026-12-13T05:41:40.054Z · visible_messages_captured · v3-beta4-stage1
+- 2026-12-13T05:49:11.988Z · test_recorded · v3-beta4-stage1
+- 2026-12-13T05:51:10.257Z · test_recorded · v3-beta4-stage1
+- 2026-12-13T05:53:19.757Z · test_recorded · v3-beta4-stage1
+- 2026-12-13T05:55:27.963Z · test_recorded · v3-beta4-stage1
+- 2026-12-13T06:01:20.069Z · test_recorded · v3-beta4-stage1
+- 2026-12-13T10:14:30.572Z · test_recorded · v3-beta4-stage1
+- 2026-12-13T10:17:05.059Z · visible_messages_captured · v3-beta4-stage1
+- 2026-12-13T10:19:19.245Z · git_commit · v3-beta4-stage1 · 41a84a00e301e679fb1a28edd9b7361add093bd3
+- 2026-12-13T10:19:54.249Z · git_commit · v3-beta4-stage1 · ddfadde3dc72844643d788524cdebdc4860569de

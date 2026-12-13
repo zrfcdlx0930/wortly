@@ -1,0 +1,16 @@
+{
+  "legacyBaseline": "v3.0.0-beta.3 生产归档包",
+  "desktopCDPTouchBaseline": {
+    "passed": 3,
+    "failed": 2
+  },
+  "beta4UnchangedNavTest": {
+    "passed": 2,
+    "failed": 1
+  },
+  "observation": "失败时，浏览器在下一次点按后发出 pointerup 与 touchend，但页面未收到 click。",
+  "backLinkReducedMotionRecheck": {
+    "passed": 6,
+    "failed": 0
+  }
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta3-release",
+  "currentStage": "v3-beta4-stage1",
   "stages": [
     {
       "id": "foundation",
@@ -2680,6 +2680,51 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-12T12-06-56-600Z-e2e.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta4-stage1",
+      "phase": "Wortly-V3.0",
+      "title": "Beta 4 第一阶段：等级切换与 TTS 优化",
+      "module": "四级新词会话与设备德语朗读",
+      "coreIteration": true,
+      "allowedPaths": [
+        "PRODUCT.md",
+        "TASKS.md",
+        "package.json",
+        "package-lock.json",
+        "docs/v3-beta4/",
+        "src/domain/learning/",
+        "src/domain/review/",
+        "src/domain/backup/",
+        "src/storage/",
+        "src/features/learning/",
+        "src/features/review/",
+        "src/features/backup/",
+        "src/features/speech/",
+        "e2e/study-levels.spec.ts",
+        "e2e/speech.spec.ts",
+        "e2e/grammar-upgrade.spec.ts",
+        "e2e/grammar.spec.ts",
+        "e2e/release-audit.spec.ts",
+        "e2e/review.spec.ts",
+        "docs/competition/",
+        "docs/phase05/dependency-licenses.json",
+        "e2e/integration.spec.ts",
+        "e2e/back-links.spec.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta4-stage1/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-13T05-49-04-102Z-typecheck.json",
+        "docs/competition/test-results/2026-12-13T05-51-04-041Z-lint.json",
+        "docs/competition/test-results/2026-12-13T05-53-02-244Z-unit.json",
+        "docs/competition/test-results/2026-12-13T05-55-17-020Z-build.json",
+        "docs/competition/test-results/2026-12-13T05-57-20-875Z-e2e.json",
+        "docs/competition/test-results/2026-12-13T10-10-49-825Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

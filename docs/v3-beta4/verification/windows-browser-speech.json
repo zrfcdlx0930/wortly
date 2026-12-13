@@ -1,0 +1,38 @@
+[
+  {
+    "browser": "Windows Chrome",
+    "version": "158.0.8127.108",
+    "deviceAPI": true,
+    "status": "未找到可用的德语声音。可在系统中添加德语语音。",
+    "nativeGermanVoices": [],
+    "nativeCalls": [],
+    "mockCalls": [
+      [
+        "die Umsetzung",
+        "de-AT"
+      ],
+      [
+        "An der Umsetzung arbeiten drei Teams.",
+        "de-AT"
+      ]
+    ]
+  },
+  {
+    "browser": "Windows WebKit",
+    "version": "27.2",
+    "deviceAPI": false,
+    "status": "当前浏览器不支持朗读。",
+    "nativeGermanVoices": [],
+    "nativeCalls": [],
+    "mockCalls": [
+      [
+        "die Umsetzung",
+        "de-AT"
+      ],
+      [
+        "An der Umsetzung arbeiten drei Teams.",
+        "de-AT"
+      ]
+    ]
+  }
+]

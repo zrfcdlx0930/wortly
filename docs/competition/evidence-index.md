@@ -2,13 +2,13 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-beta3-release。
+当前阶段：Wortly-V3.0；当前归档任务：v3-beta4-stage1。
 
-索引覆盖的内容提交：e577c6dd4cabf9c1da4365afc9a15b6a5a4a11e8。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：ddfadde3dc72844643d788524cdebdc4860569de。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
-- 核心功能迭代候选：16/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 核心功能迭代候选：17/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
 - 已确认完整原始 Prompt 链：0/至少 3 次。
 - Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
 - README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
@@ -84,6 +84,7 @@
 - **统一站内返回按钮**： [Prompt](prompt-history/v3-back-buttons/original-prompt.txt) · [工作摘要](prompt-history/v3-back-buttons/work-summary.md) · [可见消息](prompt-history/v3-back-buttons/visible-messages-2026-12-12T01-35-12-997Z.md) · 待手动导出
 - **精简正式语法入口**： [Prompt](prompt-history/v3-grammar-entry/original-prompt.txt) · [工作摘要](prompt-history/v3-grammar-entry/work-summary.md) · [可见消息](prompt-history/v3-grammar-entry/visible-messages-2026-12-12T01-46-01-440Z.md) · 待手动导出
 - **发布 Wortly V3.0 Beta 3**： [Prompt](prompt-history/v3-beta3-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta3-release/work-summary.md) · [可见消息](prompt-history/v3-beta3-release/visible-messages-2026-12-12T12-03-50-651Z.md) · 待手动导出
+- **Beta 4 第一阶段：等级切换与 TTS 优化**： [Prompt](prompt-history/v3-beta4-stage1/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-stage1/work-summary.md) · [可见消息](prompt-history/v3-beta4-stage1/visible-messages-2026-12-13T05-41-40-050Z.md) · [可见消息](prompt-history/v3-beta4-stage1/visible-messages-2026-12-13T10-17-05-055Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -552,6 +553,12 @@
 - [desktop](test-results/2026-12-10T13-12-08-800Z-desktop.json)：退出码 0，2026-12-10T13:12:08.800Z，103240ms；[原始输出](test-results/2026-12-10T13-12-08-800Z-desktop.log)
 - [e2e](test-results/2026-12-11T14-04-33-962Z-e2e.json)：退出码 0，2026-12-11T14:04:33.962Z，185231ms；[原始输出](test-results/2026-12-11T14-04-33-962Z-e2e.log)
 - [e2e](test-results/2026-12-12T12-06-56-600Z-e2e.json)：退出码 0，2026-12-12T12:06:56.600Z，204324ms；[原始输出](test-results/2026-12-12T12-06-56-600Z-e2e.log)
+- [typecheck](test-results/2026-12-13T05-49-04-102Z-typecheck.json)：退出码 0，2026-12-13T05:49:04.102Z，7880ms；[原始输出](test-results/2026-12-13T05-49-04-102Z-typecheck.log)
+- [lint](test-results/2026-12-13T05-51-04-041Z-lint.json)：退出码 0，2026-12-13T05:51:04.041Z，6212ms；[原始输出](test-results/2026-12-13T05-51-04-041Z-lint.log)
+- [unit](test-results/2026-12-13T05-53-02-244Z-unit.json)：退出码 0，2026-12-13T05:53:02.244Z，17506ms；[原始输出](test-results/2026-12-13T05-53-02-244Z-unit.log)
+- [build](test-results/2026-12-13T05-55-17-020Z-build.json)：退出码 0，2026-12-13T05:55:17.020Z，10938ms；[原始输出](test-results/2026-12-13T05-55-17-020Z-build.log)
+- [e2e](test-results/2026-12-13T05-57-20-875Z-e2e.json)：退出码 1，2026-12-13T05:57:20.875Z，239189ms；[原始输出](test-results/2026-12-13T05-57-20-875Z-e2e.log)
+- [e2e](test-results/2026-12-13T10-10-49-825Z-e2e.json)：退出码 1，2026-12-13T10:10:49.825Z，220733ms；[原始输出](test-results/2026-12-13T10-10-49-825Z-e2e.log)
 
 ## 快速入口
 
