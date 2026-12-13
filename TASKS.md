@@ -194,3 +194,10 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 
 - 发布范围为全站返回按钮和正式语法入口精简。Worker 提供新旧两个访问地址。
 - [版本记录](docs/v3-beta3/release.md) · [归档与验证](docs/competition/prompt-history/v3-beta3-release/work-summary.md)
+
+## Wortly V3.0 Beta 4 第一阶段
+
+- 实际开发分支为 codex/v3-beta4-stage1，以 Beta 3 标签 v3.0.0-beta.3 的 e003db7 为基点。
+- 验收覆盖四级在途组切换、共享目标、跨级复习、Beta 3 数据与备份升级、正式与演示隔离，以及单词和双例句的设备朗读。
+- 停在本地生产预览交接。人工验收后由负责人决定是否开始第二阶段独立语音库。
+- [技术说明与验收清单](docs/v3-beta4/stage1.md) · [协作与测试归档](docs/competition/prompt-history/v3-beta4-stage1/work-summary.md)

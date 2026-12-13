@@ -169,14 +169,14 @@ it('同题跨连接提交只记一次；同场答对不解除弱项，两次后�
   other.close()
 })
 
-it('v3/存储 5 往返、存储 4 旧档补齐、恢复前并发检查和事务失败回滚', async () => {
+it('v3/存储 6 往返、存储 4 旧档补齐、恢复前并发检查和事务失败回滚', async () => {
   const repo = new IndexedLearningRepository('demo', new IDBFactory())
   const session = (await start(repo)).progress
   await answer(repo, session)
   const backup = await repo.exportBackup(pool)
   expect(backup).toMatchObject({
     formatVersion: 3,
-    storageVersion: 5,
+    storageVersion: 6,
     payload: { grammar: { session: { phase: 'feedback' } } },
   })
   expect(() => parseBackup(JSON.stringify(backup), 'real', [])).toThrow(

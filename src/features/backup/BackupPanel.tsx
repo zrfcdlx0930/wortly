@@ -175,7 +175,8 @@ export function BackupPanel() {
             {proposal.backup.payload.grammar.attempts.length} 次。
           </p>
           <p>
-            未完成会话和完整FSRS到期时间、薄弱点、词性训练、设置将一起恢复。当前模式原记录会被完整覆盖，不合并；覆盖前的本机快照在同一事务保留。
+            各等级未完成的小组、FSRS
+            到期时间、薄弱点、词性训练和设置将一并恢复。当前模式的数据会被完整覆盖，覆盖前保留本机快照。
           </p>
           {proposal.warnings.map((warning) => (
             <p key={warning}>{warning}</p>

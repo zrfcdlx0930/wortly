@@ -5,7 +5,8 @@ import { eligiblePool } from './catalog-policy'
 export { eligiblePool } from './catalog-policy'
 import { applyReviewCommand, assertReviewCatalog } from '../review/engine'
 import { ensureMemoryCards, noteDimensionResult } from '../review/state'
-import { dayAtOffset } from '../review/queries'
+import { activeFlow, dayAtOffset } from '../review/queries'
+import { newWordSessions } from './level-sessions'
 import {
   buildQuestion,
   localExplanation,
@@ -39,6 +40,11 @@ export function dailyPlan(
         )
       : []
   const kept = [...new Set([...completed, ...active])]
+  const reserved = new Set(
+    Object.values(state.pausedNewSessions ?? {}).flatMap((session) =>
+      session && session.phase !== 'complete' ? session.wordIds : [],
+    ),
+  )
   const candidates = [
     ...(state.plans[day]?.wordIds ?? []),
     ...words.map((word) => word.id),
@@ -50,6 +56,7 @@ export function dailyPlan(
     if (
       available.has(id) &&
       !kept.includes(id) &&
+      !reserved.has(id) &&
       !state.progress[id]?.firstCompletedAt
     )
       kept.push(id)
@@ -61,15 +68,18 @@ export function assertSessionCatalog(
   pool: readonly LexiconEntry[],
 ) {
   assertReviewCatalog(state, pool)
-  const session = state.session
-  if (!session || session.phase === 'complete') return
-  const available = eligiblePool(pool, state.scope)
-  for (const id of session.wordIds) {
-    const word = available.find((item) => item.id === id)
-    if (!word || session.versions[id] !== word.contentVersion)
-      throw new Error(
-        '词库版本或发布状态已变化，原会话仍保留。请先使用原版本恢复，或等待兼容迁移；不会自动清除进度。',
-      )
+  const available = new Map(
+    eligiblePool(pool, state.scope).map((word) => [word.id, word]),
+  )
+  for (const session of newWordSessions(state)) {
+    if (session.phase === 'complete') continue
+    for (const id of session.wordIds) {
+      const word = available.get(id)
+      if (!word || word.contentVersion !== session.versions[id])
+        throw new Error(
+          '词库版本或发布状态已变化，原会话仍保留。请先使用原版本恢复，或等待兼容迁移；不会自动清除进度。',
+        )
+    }
   }
 }
 function enqueue(
@@ -161,6 +171,49 @@ function scheduleNext(
     })
   }
 }
+function startNewGroup(
+  state: LearningState,
+  plan: ReturnType<typeof dailyPlan>,
+  pool: readonly LexiconEntry[],
+  sessionId: string,
+) {
+  const ids = plan.wordIds
+    .filter((id) => !state.progress[id]?.firstCompletedAt)
+    .slice(0, 5)
+  if (!ids.length) return false
+  state.plans[plan.day] = plan
+  state.session = {
+    id: sessionId,
+    day: plan.day,
+    wordIds: ids,
+    versions: Object.fromEntries(
+      ids.map((id) => [
+        id,
+        pool.find((word) => word.id === id)!.contentVersion,
+      ]),
+    ),
+    phase: 'introduce',
+    task: {
+      wordId: ids[0]!,
+      kind: 'initial',
+      dimension: null,
+      questionIndex: 0,
+    },
+    question: null,
+    feedback: null,
+    back: false,
+    hasRevealed: false,
+    nextIndex: 1,
+    history: [ids[0]!],
+    pending: [],
+    extraUsed: 0,
+    sequence: 0,
+    finishedAt: null,
+    deferredMistakes: 0,
+  }
+  return true
+}
+
 export function applyLearningCommand(
   previous: LearningState,
   command: LearningCommand,
@@ -189,17 +242,31 @@ export function applyLearningCommand(
     throw Error('系统时间早于已保存记录，请校准时间后继续；原数据未改动。')
   if (command.type === 'set-level') {
     if (command.level === level) return previous
-    // 只重排今天未开始的名额，既有会话、记录和卡片维持原样。
+    const pausedNewSessions = { ...previous.pausedNewSessions }
+    const resumed = pausedNewSessions[command.level]
+    delete pausedNewSessions[command.level]
+    if (previous.session) pausedNewSessions[level] = previous.session
+    const switched = {
+      ...previous,
+      revision: previous.revision + 1,
+      session: resumed ?? null,
+      pausedNewSessions,
+      plans: { ...previous.plans },
+    }
     const plan = dailyPlan(
-      previous,
+      switched,
       wordsAtLevel(pool, command.level, memberships),
       command.day,
     )
-    return {
-      ...previous,
-      revision: previous.revision + 1,
-      plans: { ...previous.plans, [command.day]: plan },
-    }
+    switched.plans[command.day] = plan
+    if (
+      command.newSessionId &&
+      !resumed &&
+      !activeFlow(switched) &&
+      startNewGroup(switched, plan, pool, command.newSessionId)
+    )
+      switched.clockCheckpoint = command.at
+    return switched
   }
   const state = structuredClone(ensureMemoryCards(previous, pool))
   if (command.type === 'reset-demo') {
@@ -255,40 +322,7 @@ export function applyLearningCommand(
       wordsAtLevel(pool, level, memberships),
       command.day,
     )
-    const ids = plan.wordIds
-      .filter((id) => !state.progress[id]?.firstCompletedAt)
-      .slice(0, 5)
-    if (!ids.length) return previous
-    state.plans[command.day] = plan
-    state.session = {
-      id: command.sessionId,
-      day: command.day,
-      wordIds: ids,
-      versions: Object.fromEntries(
-        ids.map((id) => [
-          id,
-          pool.find((word) => word.id === id)!.contentVersion,
-        ]),
-      ),
-      phase: 'introduce',
-      task: {
-        wordId: ids[0]!,
-        kind: 'initial',
-        dimension: null,
-        questionIndex: 0,
-      },
-      question: null,
-      feedback: null,
-      back: false,
-      hasRevealed: false,
-      nextIndex: 1,
-      history: [ids[0]!],
-      pending: [],
-      extraUsed: 0,
-      sequence: 0,
-      finishedAt: null,
-      deferredMistakes: 0,
-    }
+    if (!startNewGroup(state, plan, pool, command.sessionId)) return previous
   } else {
     const session = state.session
     if (!session || session.phase === 'complete')

@@ -29,7 +29,6 @@ export function dueCards(
 export function activeFlow(
   state: LearningState,
 ): 'learn' | 'review' | 'reinforce' | null {
-  if (state.session && state.session.phase !== 'complete') return 'learn'
   if (
     state.reviewSession &&
     state.reviewSession.phase !== 'complete' &&
@@ -42,6 +41,7 @@ export function activeFlow(
     !state.reinforcementSession.paused
   )
     return 'reinforce'
+  if (state.session && state.session.phase !== 'complete') return 'learn'
   return null
 }
 export function reviewSummary(

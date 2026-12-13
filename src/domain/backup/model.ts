@@ -19,6 +19,7 @@ import {
   dimensions,
 } from '../learning/model'
 import type { LearningScope, LearningState } from '../learning/model'
+import { newWordSessions } from '../learning/level-sessions'
 import { isFormalStudyWord } from '../lexicon/schema'
 import type { LexiconEntry } from '../lexicon/schema'
 import { defaultStudyLevel, studyLevelSchema } from '../lexicon/study-levels'
@@ -123,16 +124,23 @@ const versionThreeLegacySchema = versionTwoBackupSchema.extend({
     selectedLevel: studyLevelSchema,
   }),
 })
-export const learningStorageVersion = 5 as const
-const currentBackupSchema = versionThreeLegacySchema.extend({
-  storageVersion: z.literal(learningStorageVersion),
+export const learningStorageVersion = 6 as const
+const betaThreeBackupSchema = versionThreeLegacySchema.extend({
+  storageVersion: z.literal(5),
   payload: versionThreeLegacySchema.shape.payload.extend({
     grammar: grammarProgressSchema,
   }),
 })
+const currentBackupSchema = betaThreeBackupSchema.extend({
+  storageVersion: z.literal(learningStorageVersion),
+})
 // 旧格式在入口补齐语法、等级或词性字段，保留所有已有记录。
 export const backupSchema = z.union([
   currentBackupSchema,
+  betaThreeBackupSchema.transform((legacy) => ({
+    ...legacy,
+    storageVersion: learningStorageVersion,
+  })),
   versionThreeLegacySchema.transform((legacy) => ({
     ...legacy,
     storageVersion: learningStorageVersion,
@@ -183,13 +191,13 @@ function references(snapshot: LearningSnapshot): Set<string> {
   add(Object.keys(s.weakness))
   Object.values(s.plans).forEach((plan) => add(plan.wordIds))
   s.groups.forEach((group) => add(group.wordIds))
-  if (s.session) {
-    add(s.session.wordIds)
-    add(Object.keys(s.session.versions))
-    add(s.session.history)
-    add(s.session.pending.map((task) => task.wordId))
-    add([s.session.task.wordId])
-    if (s.session.feedback) add([s.session.feedback.wordId])
+  for (const session of newWordSessions(s)) {
+    add(session.wordIds)
+    add(Object.keys(session.versions))
+    add(session.history)
+    add(session.pending.map((task) => task.wordId))
+    add([session.task.wordId])
+    if (session.feedback) add([session.feedback.wordId])
   }
   if (s.reviewSession) {
     add(s.reviewSession.wordIds)
@@ -248,8 +256,7 @@ export function validateBackup(
   const { formatVersion: inputVersion, storageVersion: inputStorage } =
     input as { formatVersion: number; storageVersion: number }
   assertGrammarProgress(b.payload.grammar, scope, grammarCatalogs[scope])
-  if (inputStorage < learningStorageVersion)
-    warnings.push('旧版备份的语法记录恢复为空。')
+  if (inputStorage < 5) warnings.push('旧版备份的语法记录恢复为空。')
   if (inputVersion === 1)
     warnings.push('旧版备份已兼容转换，词性训练记录恢复为空。')
   if (inputVersion < 3) warnings.push('旧版备份的学习等级默认为 A1。')
@@ -344,7 +351,17 @@ export function validateBackup(
   for (const group of s.groups)
     if (group.wordIds.some((id) => !s.progress[id]?.firstCompletedAt))
       problems.push('已完成组缺少对应首次完成记录')
-  const sessions = [s.session, s.reviewSession, s.reinforcementSession]
+  const newSessions = newWordSessions(s)
+  const reservedWords = newSessions
+    .filter(({ phase }) => phase !== 'complete')
+    .flatMap(({ wordIds }) => wordIds)
+  if (
+    s.pausedNewSessions?.[b.payload.selectedLevel] ||
+    new Set(newSessions.map(({ id }) => id)).size !== newSessions.length ||
+    new Set(reservedWords).size !== reservedWords.length
+  )
+    problems.push('新词会话的等级、会话 ID 或未完成词条重复')
+  const sessions = [...newSessions, s.reviewSession, s.reinforcementSession]
   for (const session of sessions)
     if (session) {
       if (
@@ -363,8 +380,7 @@ export function validateBackup(
       if ((session.phase === 'complete') !== !!session.finishedAt)
         problems.push('会话阶段与完成时间不一致')
     }
-  if (s.session) {
-    const session = s.session
+  for (const session of newSessions) {
     if (
       new Set(session.wordIds).size !== session.wordIds.length ||
       session.nextIndex > session.wordIds.length ||
@@ -394,7 +410,7 @@ export function validateBackup(
     )
       problems.push('题目选项或答案关联无效')
   }
-  checkQuestion(s.session?.question ?? null)
+  for (const session of newSessions) checkQuestion(session.question)
   checkQuestion(s.reinforcementSession?.question ?? null)
   if (s.reinforcementSession) {
     const session = s.reinforcementSession
@@ -539,12 +555,13 @@ export function createBackup(
   at = new Date(),
   id = crypto.randomUUID(),
 ): LearningBackup {
+  const newSessions = newWordSessions(snapshot.state)
   const manifest = [...references(snapshot)].sort().map((id) => ({
     id,
     contentVersion:
       snapshot.state.progress[id]?.contentVersion ??
       snapshot.state.memoryCards[id]?.contentVersion ??
-      snapshot.state.session?.versions[id] ??
+      newSessions.find(({ versions }) => versions[id])?.versions[id] ??
       snapshot.state.reviewSession?.versions[id] ??
       snapshot.state.reinforcementSession?.versions[id] ??
       snapshot.gender?.session?.versions[id] ??

@@ -119,7 +119,7 @@ export default function LearningPage() {
         title={title}
         description={`今日首次学习 ${stats.newWords} / ${data.goal} 词 · 每组最多5个新词`}
       >
-        <StudyLevelSelector />
+        <StudyLevelSelector startGroup />
       </PageHeading>
       {demo && (
         <p className="demo-notice">

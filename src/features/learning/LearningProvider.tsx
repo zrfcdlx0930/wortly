@@ -73,7 +73,7 @@ export function LearningProvider({
   const reload = useCallback(
     () =>
       repository
-        .load(pool)
+        .load(pool, memberships)
         .then(async (state) =>
           repository.readSnapshot
             ? repository.readSnapshot()
@@ -96,7 +96,7 @@ export function LearningProvider({
         .finally(() => {
           if (mounted.current) setReady(true)
         }),
-    [repository, pool, accept, clock],
+    [repository, pool, memberships, accept, clock],
   )
   useEffect(() => {
     mounted.current = true
@@ -149,7 +149,9 @@ export function LearningProvider({
             ? `${scope}:${session.id}:${session.sequence}:${intent.type}`
             : `${scope}:${crypto.randomUUID()}`
         const command = {
-          ...intent,
+          ...(intent.type === 'set-level'
+            ? { type: intent.type, level: intent.level }
+            : intent),
           id,
           scope,
           expectedRevision: data.revision,
@@ -161,6 +163,9 @@ export function LearningProvider({
             intent.type,
           )
             ? { sessionId: `${scope}-session-${crypto.randomUUID()}` }
+            : {}),
+          ...(intent.type === 'set-level' && intent.startGroup
+            ? { newSessionId: scope + '-session-' + crypto.randomUUID() }
             : {}),
           ...((reviewAction || reinforceAction) && session
             ? { sessionId: session.id, sequence: session.sequence }

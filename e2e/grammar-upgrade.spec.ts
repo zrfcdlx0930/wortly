@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os'
 import path from 'node:path'
 import type { LearningState } from '../src/domain/learning/model'
 import type { GenderState } from '../src/domain/gender/model'
+import { emptyGenderState } from '../src/domain/gender/model'
 import type { StoredEvent } from '../src/domain/backup/model'
 
 const legacy = process.env.WORTLY_V4_BUILD
@@ -78,7 +79,7 @@ function business({ state, events, gender, preferences, level }: Snapshot) {
   return {
     state: { ...state, revision: 0 },
     events,
-    gender: gender && { ...gender, revision: 0 },
+    gender: { ...(gender ?? emptyGenderState(state.scope)), revision: 0 },
     preferences: preferences ?? {
       version: 1,
       ttsEnabled: false,
@@ -138,25 +139,7 @@ const entryOf = (html: string) =>
   html.match(/type="module"[^>]*src="([^"]+)"/)![1]!
 const sha = (input: Buffer) => createHash('sha256').update(input).digest('hex')
 
-test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线重开与回退保护', async ({
-  browserName,
-}, testInfo) => {
-  test.skip(
-    !legacy || browserName !== 'chromium',
-    '需指定 V3-02 检出构建后的目录并使用 Chromium',
-  )
-  test.setTimeout(360_000)
-  const oldRoot = path.resolve(legacy!)
-  const oldEntry = entryOf(
-    await readFile(path.join(oldRoot, 'index.html'), 'utf8'),
-  )
-  const newEntry = entryOf(
-    await readFile(path.join(current, 'index.html'), 'utf8'),
-  )
-  const oldWorker = sha(await readFile(path.join(oldRoot, 'sw.js')))
-  const newWorker = sha(await readFile(path.join(current, 'sw.js')))
-  expect(oldEntry).not.toBe(newEntry)
-  expect(oldWorker).not.toBe(newWorker)
+async function serveBuilds(oldRoot: string) {
   let activeRoot = oldRoot
   const server = createServer(async (req, res) => {
     const route = new URL(req.url ?? '/', 'http://localhost').pathname
@@ -191,6 +174,39 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
   const address = server.address()
   if (!address || typeof address === 'string') throw Error('无法确定回环端口')
   const origin = 'http://127.0.0.1:' + address.port
+  return {
+    origin,
+    use: (root: string) => {
+      activeRoot = root
+    },
+    close: () =>
+      new Promise<void>((resolve, reject) => {
+        server.close((error) => (error ? reject(error) : resolve()))
+      }),
+  }
+}
+
+test('真实旧版生产 SW 更新，v4 双库升级、旧标签阻塞、离线重开与回退保护', async ({
+  browserName,
+}, testInfo) => {
+  test.skip(
+    !legacy || browserName !== 'chromium',
+    '需指定 V3-02 检出构建后的目录并使用 Chromium',
+  )
+  test.setTimeout(360_000)
+  const oldRoot = path.resolve(legacy!)
+  const oldEntry = entryOf(
+    await readFile(path.join(oldRoot, 'index.html'), 'utf8'),
+  )
+  const newEntry = entryOf(
+    await readFile(path.join(current, 'index.html'), 'utf8'),
+  )
+  const oldWorker = sha(await readFile(path.join(oldRoot, 'sw.js')))
+  const newWorker = sha(await readFile(path.join(current, 'sw.js')))
+  expect(oldEntry).not.toBe(newEntry)
+  expect(oldWorker).not.toBe(newWorker)
+  const host = await serveBuilds(oldRoot)
+  const { origin } = host
   const profile = await mkdtemp(path.join(tmpdir(), 'wortly-v4-v5-'))
   const openBrowser = () =>
     chromium.launchPersistentContext(profile, {
@@ -299,7 +315,7 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
           open.onerror = () => reject(open.error)
         }),
     )
-    activeRoot = current
+    host.use(current)
     await update(page, newEntry, oldEntry)
     await expect(page.getByText(/旧版Wortly页面/)).toBeVisible()
     await blocker.close()
@@ -307,9 +323,19 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
     if (await retryButton.isVisible()) await retryButton.click()
     await expect(page.getByRole('button', { name: '导出备份' })).toBeEnabled()
     const upgraded = await snapshot(page)
-    expect(upgraded.version).toBe(5)
+    expect(upgraded.version).toBe(6)
     expect(upgraded.grammarAttempts).toEqual([])
-    expect(business(upgraded)).toEqual(business(old))
+    expect(old.state.session?.phase).toBe('complete')
+    const expectedBusiness = {
+      ...business(old),
+      state: {
+        ...old.state,
+        revision: 0,
+        session: null,
+        pausedNewSessions: { A1: old.state.session },
+      },
+    }
+    expect(business(upgraded)).toEqual(expectedBusiness)
     expect(await page.evaluate(() => caches.keys())).not.toEqual([])
     const cached = await page.evaluate(async () =>
       (
@@ -335,7 +361,7 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
       page.getByRole('alert').filter({ hasText: '模式不匹配' }),
     ).toBeVisible()
     const upgradedDemo = await snapshot(page, 'demo')
-    expect(upgradedDemo.version).toBe(5)
+    expect(upgradedDemo.version).toBe(6)
     expect(business(upgradedDemo)).toEqual(business(oldDemo))
     await page.goto(origin + '/#/settings')
     await page.getByLabel('选择JSON备份').setInputFiles({
@@ -350,14 +376,14 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
       page.getByRole('status').filter({ hasText: '恢复完成' }),
     ).toBeVisible()
     const restored = await snapshot(page)
-    expect(business(restored)).toEqual(business(old))
+    expect(business(restored)).toEqual(expectedBusiness)
     expect(restored.state.revision).toBeGreaterThan(upgraded.state.revision)
 
-    activeRoot = oldRoot
+    host.use(oldRoot)
     await update(page, oldEntry, newEntry)
     await expect(page.getByText(/当前应用早于本地数据库版本/)).toBeVisible()
     expect(await snapshot(page)).toEqual(restored)
-    activeRoot = current
+    host.use(current)
     await update(page, newEntry, oldEntry)
     expect(await snapshot(page)).toEqual(restored)
     await context.close()
@@ -408,6 +434,238 @@ test('真实旧版生产 SW 更新，v4 双库迁移、旧标签阻塞、离线�
     })
   } finally {
     await context?.close()
-    await new Promise<void>((resolve) => server.close(() => resolve()))
+    await host.close()
+  }
+})
+
+const betaThree = process.env.WORTLY_BETA3_BUILD
+
+test('真实 Beta 3 到 Beta 4 升级、四级备份与关闭后离线重开', async ({
+  browserName,
+}, testInfo) => {
+  test.skip(
+    !betaThree || browserName !== 'chromium',
+    '需要 Beta 3 发布包与 Windows Chrome',
+  )
+  test.setTimeout(180_000)
+  const oldRoot = path.resolve(betaThree!)
+  const oldRelease = JSON.parse(
+    await readFile(path.join(oldRoot, 'release-info.json'), 'utf8'),
+  )
+  expect(oldRelease).toMatchObject({
+    version: '3.0.0-beta.3',
+    buildId: 'wortly-v3.0.0-beta.3-21e5991134',
+  })
+  const manifest = JSON.parse(
+    await readFile(
+      'docs/v3-beta3/verification/package-verification.json',
+      'utf8',
+    ),
+  ) as {
+    files: { file: string; sha256: string }[]
+  }
+  await Promise.all(
+    manifest.files.map(async ({ file, sha256 }) => {
+      expect(sha(await readFile(path.join(oldRoot, file))), file).toBe(sha256)
+    }),
+  )
+  const oldEntry = entryOf(
+    await readFile(path.join(oldRoot, 'index.html'), 'utf8'),
+  )
+  const newEntry = entryOf(
+    await readFile(path.join(current, 'index.html'), 'utf8'),
+  )
+  expect(newEntry).not.toBe(oldEntry)
+  const host = await serveBuilds(oldRoot)
+  const { origin } = host
+  const profile = await mkdtemp(path.join(tmpdir(), 'wortly-beta3-beta4-'))
+  const open = () =>
+    chromium.launchPersistentContext(profile, {
+      channel: 'chrome',
+      headless: true,
+      acceptDownloads: true,
+    })
+  const errors: string[] = []
+  const button = (page: Page, name: string) =>
+    page.getByRole('button', { name, exact: true })
+  async function select(page: Page, level: string) {
+    const dropdown = page.getByRole('combobox', { name: '学习等级' })
+    await dropdown.click()
+    await page
+      .getByRole('option', { name: new RegExp('^' + level + ' ') })
+      .click()
+    await expect(dropdown).toHaveText(level)
+  }
+  async function download(page: Page) {
+    const pending = page.waitForEvent('download')
+    await button(page, '导出备份').click()
+    return readFile((await (await pending).path())!)
+  }
+  async function restore(page: Page, buffer: Buffer) {
+    await page.getByLabel('选择JSON备份').setInputFiles({
+      name: 'wortly-upgrade.json',
+      mimeType: 'application/json',
+      buffer,
+    })
+    await page.getByLabel('我确认用此备份完整覆盖当前模式的数据').check()
+    await button(page, '确认完整恢复').click()
+    await expect(
+      page.getByRole('status').filter({ hasText: '恢复完成' }),
+    ).toBeVisible()
+  }
+  let context: Awaited<ReturnType<typeof open>> | undefined
+  try {
+    context = await open()
+    const page = await context.newPage()
+    page.on('pageerror', (error) => errors.push(error.message))
+    await page.clock.setFixedTime(time)
+    await page.goto(origin + '/#/learn')
+    await expect(page.locator('script[type="module"]')).toHaveAttribute(
+      'src',
+      oldEntry,
+    )
+    await button(page, '开始本组学习').click()
+    await expect(button(page, '直接测试')).toBeVisible()
+    await finishOldGroup(page)
+    await page.goto(origin + '/#/review')
+    await button(page, '开始到期复习').click()
+    await button(page, '翻卡查看释义').click()
+    await page.getByRole('button', { name: /Good/ }).click()
+    await button(page, '暂停本组，保留进度').click()
+    await page.goto(origin + '/#/grammar/present-conjugation/practice')
+    await button(page, '开始练习').click()
+    await page.getByRole('radio', { name: 'lernt', exact: true }).check()
+    await button(page, '提交答案').click()
+    await expect(
+      page.locator('.grammar-question').getByRole('status'),
+    ).toContainText('回答正确')
+    await page.goto(origin + '/#/learn/demo')
+    await button(page, '开始本组学习').click()
+    await button(page, '直接测试').click()
+    await expect(page.locator('.learning-question-panel')).toBeVisible()
+    const demoBefore = await snapshot(page, 'demo')
+    expect(demoBefore.version).toBe(5)
+    await page.goto(origin + '/#/learn')
+    await select(page, 'B2')
+    await button(page, '学习下一组').click()
+    await button(page, '直接测试').click()
+    const question = page.locator('.learning-question-panel h2')
+    await expect(question).toHaveText('Umsetzung')
+    await select(page, 'A1')
+    await expect(question).toHaveText('Umsetzung')
+    await page.goto(origin + '/#/settings')
+    await expect
+      .poll(() =>
+        page.evaluate(() => navigator.serviceWorker.controller?.state),
+      )
+      .toBe('activated')
+    const old = await snapshot(page)
+    expect(old.version).toBe(5)
+    expect(old.state.reviewLogs).toHaveLength(1)
+    expect(old.grammarAttempts).toHaveLength(1)
+    const oldBackup = await download(page)
+    expect(JSON.parse(oldBackup.toString())).toMatchObject({
+      storageVersion: 5,
+      payload: { selectedLevel: 'A1' },
+    })
+
+    host.use(current)
+    await update(page, newEntry, oldEntry)
+    await expect(button(page, '导出备份')).toBeEnabled()
+    const migrated = await snapshot(page)
+    expect(migrated.version).toBe(6)
+    expect(business(migrated)).toEqual({
+      ...business(old),
+      state: {
+        ...old.state,
+        revision: 0,
+        session: null,
+        pausedNewSessions: { B2: old.state.session },
+      },
+    })
+    expect(migrated.grammarAttempts).toEqual(old.grammarAttempts)
+    await restore(page, oldBackup)
+    const restored = await snapshot(page)
+    expect(business(restored)).toEqual(business(migrated))
+    expect(restored.grammarAttempts).toEqual(old.grammarAttempts)
+
+    await page.goto(origin + '/#/learn')
+    await expect(button(page, '开始本组学习')).toBeVisible()
+    await select(page, 'B2')
+    await expect(question).toHaveText('Umsetzung')
+    expect((await snapshot(page)).state.session).toEqual(old.state.session)
+    for (const level of ['A1', 'A2', 'B1']) {
+      await select(page, level)
+      await expect(page.locator('.word-card-meta').first()).toContainText(level)
+      await button(page, '直接测试').click()
+      await expect(question).toBeVisible()
+    }
+    const all = await snapshot(page)
+    expect(Object.keys(all.state.pausedNewSessions ?? {}).sort()).toEqual([
+      'A1',
+      'A2',
+      'B2',
+    ])
+    await page.goto(origin + '/#/settings')
+    const currentBackup = await download(page)
+    expect(JSON.parse(currentBackup.toString())).toMatchObject({
+      storageVersion: 6,
+      payload: { selectedLevel: 'B1' },
+    })
+    await restore(page, currentBackup)
+    const roundtrip = await snapshot(page)
+    expect(business(roundtrip)).toEqual(business(all))
+    expect(roundtrip.grammarAttempts).toEqual(old.grammarAttempts)
+    await page.goto(origin + '/#/settings/demo')
+    await page.getByLabel('选择JSON备份').setInputFiles({
+      name: 'real.json',
+      mimeType: 'application/json',
+      buffer: currentBackup,
+    })
+    await expect(
+      page.getByRole('alert').filter({ hasText: '模式不匹配' }),
+    ).toBeVisible()
+    const demoAfter = await snapshot(page, 'demo')
+    expect(demoAfter.version).toBe(6)
+    expect(business(demoAfter)).toEqual(business(demoBefore))
+
+    await context.close()
+    context = await open()
+    await context.setOffline(true)
+    const reopened = await context.newPage()
+    await reopened.clock.setFixedTime(time)
+    await reopened.goto(origin + '/#/learn')
+    await expect(reopened.locator('.learning-question-panel')).toBeVisible()
+    expect(await snapshot(reopened)).toEqual(roundtrip)
+    for (const level of ['B2', 'A2', 'A1', 'B1'] as const) {
+      await select(reopened, level)
+      const currentState = (await snapshot(reopened)).state
+      expect(currentState.session).toEqual(
+        level === 'B1'
+          ? roundtrip.state.session
+          : roundtrip.state.pausedNewSessions?.[level],
+      )
+    }
+    expect(errors).toEqual([])
+    await writeFile(
+      testInfo.outputPath('beta3-upgrade.json'),
+      JSON.stringify(
+        {
+          legacyBuild: oldRelease.buildId,
+          filesVerified: manifest.files.length,
+          databaseVersions: [old.version, migrated.version],
+          fsrsCards: Object.keys(old.state.memoryCards).length,
+          fsrsRatings: old.state.reviewLogs.length,
+          grammarAttempts: old.grammarAttempts?.length,
+          fourLevelsRestoredOffline: true,
+          crossModeRejected: true,
+        },
+        null,
+        2,
+      ),
+    )
+  } finally {
+    await context?.close()
+    await host.close()
   }
 })

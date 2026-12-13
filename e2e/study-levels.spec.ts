@@ -14,7 +14,7 @@ async function selectLevel(page: Page, level: string) {
   await expect(levelControl(page)).toHaveText(level)
 }
 
-test('正式等级跨标签同步，B2 有独立词量，切级可继续旧组', async ({
+test('正式等级跨标签同步，B2 有独立词量，切级立即更换词组并恢复各自步骤', async ({
   page,
   context,
 }) => {
@@ -41,18 +41,31 @@ test('正式等级跨标签同步，B2 有独立词量，切级可继续旧组',
   await expect(page.locator('.entry-list li')).toHaveCount(1600)
 
   await selectLevel(other, 'A1')
-  await other.getByRole('button', { name: '开始本组学习' }).click()
   await other.getByRole('button', { name: '直接测试' }).click()
   const question = other.getByRole('heading', { name: 'Apfel', exact: true })
   await expect(question).toBeVisible()
-  await selectLevel(other, 'B1')
-  await expect(otherLevel).toHaveText('B1')
-  await expect(question).toBeVisible()
+  const questions = { A1: 'Apfel', A2: '', B1: '', B2: '' }
+  for (const level of ['B2', 'A2', 'B1'] as const) {
+    await selectLevel(other, level)
+    const card = other.locator('.lexicon-word-card')
+    await expect(card.locator('.word-card-meta').first()).toContainText(level)
+    questions[level] = (await card.locator('h2').first().textContent()) ?? ''
+    await other.getByRole('button', { name: '直接测试' }).click()
+    await expect(other.locator('.learning-question-panel h2')).toHaveText(
+      questions[level],
+    )
+  }
   await other.reload()
   await expect(otherLevel).toHaveText('B1')
   await expect(other.getByText('德语 B1', { exact: true })).toBeVisible()
-  await expect(question).toBeVisible()
   await expect(page.locator('.entry-list li')).toHaveCount(1100)
+  for (const level of ['A1', 'B2', 'A2', 'B1', 'A1'] as const) {
+    await selectLevel(other, level)
+    await expect(other.locator('.learning-question-panel h2')).toHaveText(
+      questions[level],
+    )
+  }
+  await expect(question).toBeVisible()
 })
 
 for (const [level, id] of [
@@ -70,7 +83,6 @@ for (const [level, id] of [
     await expect(
       page.getByText('A2–B2 使用待审核测试样本，只写入独立演示库。'),
     ).toBeVisible()
-    await page.getByRole('button', { name: '开始本组学习' }).click()
     await expect(page.getByRole('button', { name: '直接测试' })).toBeVisible()
     const { names, ids } = await page.evaluate(async () => {
       const names = (await indexedDB.databases()).map(({ name }) => name)

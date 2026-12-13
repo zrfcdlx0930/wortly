@@ -41,7 +41,7 @@ export function LearningCompletion({
         title="本组首次学习完成"
         description={`今日首次学习 ${today} / ${data.goal} 词`}
       >
-        <StudyLevelSelector />
+        <StudyLevelSelector startGroup />
       </PageHeading>
       {demo && (
         <p className="demo-notice">

@@ -143,7 +143,9 @@ export default function ReviewPage({
               <p>
                 下一次复习：{formatReviewTime(summary.nextDue)}（本地时间）。
               </p>
-              <p>先回忆、翻面核对，再按记忆选择评分。系统会安排下次复习。</p>
+              <p>
+                到期词按复习时间跨等级安排。先回忆、翻面核对，再按记忆评分。
+              </p>
             </>
           ) : (
             <>
@@ -241,6 +243,7 @@ export default function ReviewPage({
               {mode === 'review' && word && review!.phase === 'rated' && (
                 <section className="learning-feedback-panel correct">
                   <CheckCircle size={38} aria-hidden="true" />
+                  <p className="learning-task-label">词汇等级 {word.cefr}</p>
                   <h2 lang="de">{word.lemma}</h2>
                   <p role="status">
                     已记录{review!.ratings.at(-1)!.rating}，本次只更新一次调度。

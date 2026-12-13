@@ -74,31 +74,42 @@ describe('分级新词与跨级复习', () => {
     expect(pool.every((entry) => entry.review.status === 'draft')).toBe(true)
   })
 
-  it('切级原子替换未开始的名额，刷新续做，跨级词不重学，复习仍覆盖各级', async () => {
+  it('四级分别开组和续做，跨级词不重学，复习覆盖各级', async () => {
     const factory = new IDBFactory()
     const repo = new IndexedLearningRepository('demo', factory)
     await move(repo, { type: 'start' })
     await move(repo, { type: 'quiz', direct: true })
     const before = await repo.readSnapshot()
-    const switched = await move(repo, { type: 'set-level', level: 'B1' })
-    expect(switched.state).toEqual({
-      ...before.state,
-      revision: before.state.revision + 1,
-      plans: {
-        ...before.state.plans,
-        [day]: {
-          day,
-          goal: 10,
-          wordIds: [...before.state.session!.wordIds, b1!.id],
-        },
-      },
-    })
+    for (const [level, word] of [
+      ['A2', a2!],
+      ['B1', b1!],
+      ['B2', b2!],
+    ] as const) {
+      const switched = await move(repo, {
+        type: 'set-level',
+        level,
+        newSessionId: level,
+      })
+      expect(switched.state.session?.wordIds).toEqual([word.id])
+      expect(switched.state.pausedNewSessions?.A1).toEqual(before.state.session)
+      await move(repo, { type: 'quiz', direct: true })
+    }
+    const all = await repo.readSnapshot()
     repo.close()
     const reopened = new IndexedLearningRepository('demo', factory)
-    const snapshot = await reopened.readSnapshot()
-    expect(snapshot.selectedLevel).toBe('B1')
-    expect(snapshot.events).toEqual(before.events)
-    expect((await reopened.load()).session).toEqual(before.state.session)
+    expect(await reopened.readSnapshot()).toEqual(all)
+    for (const level of ['B1', 'A2', 'B2', 'A1'] as const) {
+      const switched = await move(reopened, {
+        type: 'set-level',
+        level,
+        newSessionId: 'unused',
+      })
+      expect(switched.state.session).toEqual(
+        level === 'B2'
+          ? all.state.session
+          : all.state.pausedNewSessions?.[level],
+      )
+    }
     const completed = await finishGroup(reopened)
     expect(Object.keys(completed.memoryCards)).toHaveLength(5)
 
@@ -111,10 +122,9 @@ describe('分级新词与跨级复习', () => {
       a2!.id,
     ])
     expect(recommendedFlow(a2Switch.state, pool, testNow, newPool('A2'))).toBe(
-      'review',
+      'learn',
     )
-    const next = await move(reopened, { type: 'start' })
-    expect(next.state.session?.wordIds).toEqual([a2!.id])
+    expect(a2Switch.state.session?.wordIds).toEqual([a2!.id])
     const after = await finishGroup(reopened)
     expect(Object.keys(after.memoryCards)).toHaveLength(6)
     expect(dueCards(after, pool, testNow).map((card) => card.wordId)).toEqual([
@@ -163,7 +173,7 @@ describe('分级新词与跨级复习', () => {
     const backup = await repo.exportBackup(pool, testNow)
     expect(backup).toMatchObject({
       formatVersion: 3,
-      storageVersion: 5,
+      storageVersion: 6,
       payload: { selectedLevel: 'B1' },
     })
     expect(() =>

@@ -137,7 +137,13 @@ export const legacyLearningStateSchema = z
   .strict()
 export type LegacyLearningState = z.infer<typeof legacyLearningStateSchema>
 export const learningStateSchema = legacyLearningStateSchema
-  .extend({ schemaVersion: z.literal(2), ...reviewExtensionSchema.shape })
+  .extend({
+    schemaVersion: z.literal(2),
+    ...reviewExtensionSchema.shape,
+    pausedNewSessions: z
+      .partialRecord(studyLevelSchema, sessionSchema)
+      .optional(),
+  })
   .strict()
   .superRefine((state, ctx) => {
     for (const [id, progress] of Object.entries(state.progress)) {
@@ -245,7 +251,12 @@ export const learningCommandSchema = z.discriminatedUnion('type', [
   z.object({ ...meta, type: z.literal('next') }).strict(),
   z.object({ ...meta, type: z.literal('set-goal'), goal: goalSchema }).strict(),
   z
-    .object({ ...meta, type: z.literal('set-level'), level: studyLevelSchema })
+    .object({
+      ...meta,
+      type: z.literal('set-level'),
+      level: studyLevelSchema,
+      newSessionId: z.string().min(1).optional(),
+    })
     .strict(),
   z.object({ ...meta, type: z.literal('reset-demo') }).strict(),
   ...reviewCommands,
@@ -258,7 +269,7 @@ export type LearningIntent =
   | { type: 'answer'; choiceKey: string }
   | { type: 'next' }
   | { type: 'set-goal'; goal: DailyGoal }
-  | { type: 'set-level'; level: StudyLevel }
+  | { type: 'set-level'; level: StudyLevel; startGroup?: boolean }
   | { type: 'reset-demo' }
   | ReviewIntent
 export function localDay(date = new Date()): string {

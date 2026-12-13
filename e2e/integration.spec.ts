@@ -8,6 +8,7 @@ import { readFile, mkdir } from 'node:fs/promises'
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import AxeBuilder from '@axe-core/playwright'
+import { learningStorageVersion } from '../src/domain/backup/model'
 test.describe.configure({ mode: 'serial' })
 
 const parent = path.resolve('test-results/phase06-isolated-builds')
@@ -225,15 +226,16 @@ test('独立生产构建：离线已发布结构夹具学习/复习→完整备�
   })
   // 原生未来数据库版本模拟旧程序遇到新Schema：明确拒绝，不能删库重建。
   await page.evaluate(
-    () =>
+    (futureVersion) =>
       new Promise<void>((resolve, reject) => {
-        const r = indexedDB.open('wortly-learning-v1', 6)
+        const r = indexedDB.open('wortly-learning-v1', futureVersion)
         r.onsuccess = () => {
           r.result.close()
           resolve()
         }
         r.onerror = () => reject(r.error)
       }),
+    learningStorageVersion + 1,
   )
   await page.reload()
   await expect(

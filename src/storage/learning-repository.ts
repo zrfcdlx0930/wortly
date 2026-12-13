@@ -33,6 +33,7 @@ import type {
 import { migrateLearningState } from './learning-migration'
 import { ensureMemoryCards } from '../domain/review/state'
 import { applyLearningCommand } from '../domain/learning/engine'
+import { alignLegacyNewSession } from '../domain/learning/level-sessions'
 import {
   emptyLearningState,
   learningCommandSchema,
@@ -76,7 +77,10 @@ export interface LearningRepository {
     expectedGenderRevision?: number,
     expectedGrammarRevision?: number,
   ): Promise<void>
-  load(pool?: readonly LexiconEntry[]): Promise<LearningState>
+  load(
+    pool?: readonly LexiconEntry[],
+    memberships?: readonly WordLevelMembership[],
+  ): Promise<LearningState>
   execute(
     command: LearningCommand,
     pool: readonly LexiconEntry[],
@@ -120,7 +124,7 @@ export class IndexedLearningRepository implements LearningRepository {
             db.createObjectStore(grammarStores[0])
           if (!db.objectStoreNames.contains(grammarStores[1]))
             db.createObjectStore(grammarStores[1], { keyPath: 'id' })
-          // v2 至 v4 的已有数据无需改写；v1 沿用原转换。
+          // v2 起保留原存储。v6 启动时拿到词库后才归属旧学习组；v1 沿用原转换。
           if (event.oldVersion === 0 || event.oldVersion >= 2) return
           const tx = request.transaction!
           const states = tx.objectStore('state')
@@ -211,21 +215,35 @@ export class IndexedLearningRepository implements LearningRepository {
     return parsed.data
   }
 
-  async load(pool: readonly LexiconEntry[] = []): Promise<LearningState> {
+  async load(
+    pool: readonly LexiconEntry[] = [],
+    memberships: readonly WordLevelMembership[] = [],
+  ): Promise<LearningState> {
     const db = await this.open()
     return new Promise((resolve, reject) => {
       const transaction = db.transaction(
-        'state',
+        pool.length ? ['state', 'preferences'] : 'state',
         pool.length ? 'readwrite' : 'readonly',
       )
       const states = transaction.objectStore('state')
+      const selection = pool.length
+        ? transaction.objectStore('preferences').get(studyLevelKey)
+        : null
       const request = states.get('root')
       let result: LearningState | undefined
       let failure: unknown
       request.onsuccess = () => {
         try {
           const previous = this.parseStored(request.result)
-          result = ensureMemoryCards(previous, pool)
+          const aligned = selection
+            ? alignLegacyNewSession(
+                previous,
+                studyLevelSchema.parse(selection.result ?? defaultStudyLevel),
+                pool,
+                memberships,
+              )
+            : previous
+          result = ensureMemoryCards(aligned, pool)
           if (result !== previous) {
             result.revision++
             states.put(result, 'root')
@@ -293,24 +311,36 @@ export class IndexedLearningRepository implements LearningRepository {
               selection.result === undefined
                 ? defaultStudyLevel
                 : studyLevelSchema.parse(selection.result)
-            const next = applyLearningCommand(
+            const aligned = alignLegacyNewSession(
               previous,
+              level,
+              pool,
+              memberships,
+            )
+            const next = applyLearningCommand(
+              aligned,
               command,
               pool,
               level,
               memberships,
             )
-            if (next === previous) {
+            if (next === aligned) {
               result = { status: 'noop', state: previous }
               return
             }
             learningStateSchema.parse(next)
             states.put(next, 'root')
+            const openedNewGroup =
+              command.type === 'start' ||
+              (command.type === 'set-level' &&
+                command.newSessionId !== undefined &&
+                next.session?.id === command.newSessionId)
             if (command.type === 'set-level') {
               preferences.put(command.level, studyLevelKey)
-              // 设置不作为作答事件保存，旧客户端仍能读取原有事件结构。
-              result = { status: 'applied', state: next }
-              return
+              if (!openedNewGroup) {
+                result = { status: 'applied', state: next }
+                return
+              }
             }
             if (command.type === 'reset-demo') {
               preferences.delete(studyLevelKey)
@@ -392,7 +422,7 @@ export class IndexedLearningRepository implements LearningRepository {
                           ]?.wordId ??
                           null)
                         : flow === 'new'
-                          ? ((command.type === 'start'
+                          ? ((openedNewGroup
                               ? next.session?.task.wordId
                               : previous.session?.task.wordId) ?? null)
                           : null,
@@ -581,7 +611,13 @@ export class IndexedLearningRepository implements LearningRepository {
             },
             `before-restore:${crypto.randomUUID()}`,
           )
-          const restored = structuredClone(backup.payload.state)
+          const restored = structuredClone(
+            alignLegacyNewSession(
+              backup.payload.state,
+              backup.payload.selectedLevel,
+              catalog,
+            ),
+          )
           // revision是本机并发栅栏；学习、FSRS、会话与事件内容不重新计算。
           restored.revision = Math.max(previous.revision, restored.revision) + 1
           states.put(restored, 'root')

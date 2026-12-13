@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test'
 
 test('全站返回入口沿用语法按钮样式和各自的链接目标', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 740 })
+  await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/#/grammar/modules/nouns?level=A1')
   const grammar = page.getByRole('link', { name: '返回语法中心', exact: true })
   const secondary = await grammar.evaluate((link) => {

@@ -92,7 +92,7 @@ describe('词性独立事务、迁移与完整备份', () => {
       const r = factory.open(learningDatabaseNames.demo)
       r.onsuccess = () => resolve(r.result)
     })
-    expect(opened.version).toBe(5)
+    expect(opened.version).toBe(6)
     expect(opened.objectStoreNames.contains('gender')).toBe(true)
     opened.close()
   })
@@ -138,7 +138,7 @@ describe('词性独立事务、迁移与完整备份', () => {
     const before = await repo.readSnapshot(),
       backup = await repo.exportBackup(learningPool('real'))
     expect(backup.formatVersion).toBe(3)
-    expect(backup.storageVersion).toBe(5)
+    expect(backup.storageVersion).toBe(6)
     const parsed = parseBackup(
       JSON.stringify(backup),
       'real',

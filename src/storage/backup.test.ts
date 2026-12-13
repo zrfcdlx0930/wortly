@@ -7,6 +7,7 @@ import {
 import { demoLearningFixtures } from '../features/learning/catalog'
 import {
   defaultPreferences,
+  learningStorageVersion,
   parseBackup,
   validateBackup,
 } from '../domain/backup/model'
@@ -248,7 +249,7 @@ describe('备份完整覆盖与事务保护', () => {
     ).toThrow('JSON')
     repo.close()
   })
-  it('v2升级到v4保留root和events；未来版本只拒绝、不删库', async () => {
+  it('v2 升级保留 root 和 events；未来版本只拒绝、不删库', async () => {
     const factory = new IDBFactory()
     await new Promise<void>((resolve, reject) => {
       const r = factory.open(learningDatabaseNames.real, 2)
@@ -286,7 +287,10 @@ describe('备份完整覆盖与事务保护', () => {
     )
     repo.close()
     await new Promise<void>((resolve) => {
-      const r = factory.open(learningDatabaseNames.real, 6)
+      const r = factory.open(
+        learningDatabaseNames.real,
+        learningStorageVersion + 1,
+      )
       r.onsuccess = () => {
         r.result.close()
         resolve()

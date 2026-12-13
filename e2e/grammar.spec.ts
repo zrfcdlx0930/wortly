@@ -153,7 +153,7 @@ test.describe('窄屏语法练习', () => {
     expect(backup).toMatchObject({
       scope: 'demo',
       formatVersion: 3,
-      storageVersion: 5,
+      storageVersion: 6,
       payload: {
         grammar: {
           session: { pointId: 'adjective-endings', phase: 'feedback' },

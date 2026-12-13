@@ -21,7 +21,11 @@ const levelOptions = studyLevels.map((level) => ({
   label: levelLabels[level],
 }))
 
-export function StudyLevelSelector() {
+export function StudyLevelSelector({
+  startGroup = false,
+}: {
+  startGroup?: boolean
+}) {
   const { scope, snapshot, busy, send } = useLearning()
   const id = useId()
 
@@ -36,7 +40,9 @@ export function StudyLevelSelector() {
         value={snapshot?.selectedLevel ?? defaultStudyLevel}
         options={levelOptions}
         disabled={busy}
-        onChange={(level) => void send({ type: 'set-level', level })}
+        onChange={(level) =>
+          void send({ type: 'set-level', level, startGroup })
+        }
         compact
       />
     </div>
