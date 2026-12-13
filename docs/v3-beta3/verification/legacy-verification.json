@@ -1,0 +1,18 @@
+{
+  "key": "legacy",
+  "url": "https://weathered-base-ac5f.lzr13129794515.workers.dev/",
+  "version": "3.0.0-beta.3",
+  "buildId": "wortly-v3.0.0-beta.3-21e5991134",
+  "checkedAt": "2026-12-13T05:03:33.096Z",
+  "staticResponsesVerified": 31,
+  "retainedCards": 5,
+  "retainedRatings": 1,
+  "retainedEvents": 40,
+  "confirmedGoal": 100,
+  "updatedUsingPrompt": true,
+  "backButton": true,
+  "formalEntries": true,
+  "independentDemo": true,
+  "offlineWord": true,
+  "viewport": 390
+}

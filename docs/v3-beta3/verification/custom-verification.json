@@ -1,0 +1,18 @@
+{
+  "key": "custom",
+  "url": "https://wortly.zrfcdlx.ccwu.cc/",
+  "version": "3.0.0-beta.3",
+  "buildId": "wortly-v3.0.0-beta.3-21e5991134",
+  "checkedAt": "2026-12-13T05:04:16.164Z",
+  "staticResponsesVerified": 31,
+  "retainedCards": 5,
+  "retainedRatings": 1,
+  "retainedEvents": 40,
+  "confirmedGoal": 100,
+  "updatedUsingPrompt": false,
+  "backButton": true,
+  "formalEntries": true,
+  "independentDemo": true,
+  "offlineWord": true,
+  "viewport": 390
+}

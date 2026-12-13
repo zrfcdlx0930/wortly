@@ -536,7 +536,7 @@
 - [实际工作摘要](prompt-history/v3-beta3-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta3-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：e577c6d。
 
 ## 本地归档事件
 
@@ -1191,3 +1191,5 @@
 - 2026-12-12T11:25:43.374Z · git_commit · v3-grammar-entry · 04d04cf6318d5f960e7db27e8dce6005d574b396
 - 2026-12-12T12:01:29.164Z · stage_started · v3-beta3-release
 - 2026-12-12T12:03:50.656Z · visible_messages_captured · v3-beta3-release
+- 2026-12-12T12:06:07.080Z · git_commit · v3-beta3-release · e577c6dd4cabf9c1da4365afc9a15b6a5a4a11e8
+- 2026-12-12T12:10:20.930Z · test_recorded · v3-beta3-release
