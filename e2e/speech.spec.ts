@@ -411,7 +411,7 @@ test('同一张词卡的单词与双例句可独立播放，中断与后台返�
     window.dispatchEvent(new PageTransitionEvent('pagehide')),
   )
   await expect(buttons[2]!).toBeEnabled()
-  await buttons[0]!.press('Enter')
+  await buttons[0]!.click()
   await expect(buttons[0]!).toHaveAttribute('data-state', 'playing')
   await page.evaluate(() => (window as unknown as { fail: () => void }).fail())
   await expect(buttons[0]!).toBeEnabled()
@@ -432,3 +432,68 @@ test('同一张词卡的单词与双例句可独立播放，中断与后台返�
     })),
   )
 })
+
+for (const touch of [false, true]) {
+  test.describe(touch ? '窄屏例句点按' : '桌面例句点击', () => {
+    test.use({
+      viewport: touch
+        ? { width: 390, height: 844 }
+        : { width: 1440, height: 900 },
+      hasTouch: touch,
+      isMobile: touch,
+    })
+
+    test('A1 卡背例句能各自朗读，显式翻卡仍可返回', async ({ page }) => {
+      await mockSpeech(page)
+      await page.goto('/#/learn')
+      await page
+        .getByRole('button', { name: '开始本组学习', exact: true })
+        .click()
+      await page.getByRole('button', { name: '翻卡查看释义' }).click()
+      const card = page.locator('.flip3d-card')
+      const back = card.getByRole('group', { name: '词卡背面' })
+      await expect(back).toBeVisible()
+      await expect(card.locator('.flip3d-rotor')).not.toHaveAttribute(
+        'data-turning',
+        '',
+      )
+      const examples = [
+        'Der Apfel liegt auf dem Tisch.',
+        'Ich kaufe zwei Äpfel auf dem Markt.',
+      ]
+      for (const text of examples) {
+        const speaker = back.getByRole('button', {
+          name: '朗读德语：' + text,
+          exact: true,
+        })
+        const background = await speaker.evaluate(
+          (button) => getComputedStyle(button).backgroundColor,
+        )
+        expect(background).not.toBe('rgba(0, 0, 0, 0)')
+        if (touch) {
+          await speaker.tap()
+        } else {
+          await speaker.hover()
+          await expect(speaker).not.toHaveCSS('background-color', background)
+          const box = await speaker.boundingBox()
+          expect(box?.width).toBeGreaterThanOrEqual(44)
+          await expect(card.locator('.flip3d-scene')).toHaveCSS(
+            'transform',
+            'none',
+          )
+          await speaker.click()
+        }
+        await expect(card).toHaveAttribute('data-face', 'back')
+      }
+      expect(
+        await page.evaluate(() =>
+          (
+            window as unknown as { speechCalls: { text: string }[] }
+          ).speechCalls.map(({ text }) => text),
+        ),
+      ).toEqual(examples)
+      await card.getByRole('button', { name: '回到正面' }).click()
+      await expect(card).toHaveAttribute('data-face', 'front')
+    })
+  })
+}

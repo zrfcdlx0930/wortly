@@ -1869,7 +1869,6 @@
 .word-example .speech-button {
   min-width: 44px;
   padding: 0;
-  background: transparent;
 }
 .word-example > .speech-control-compact > p {
   grid-column: 1 / -1;
@@ -2654,9 +2653,33 @@
 }
 .speech-button {
   min-width: 6.25rem;
-  background: var(--color-secondary);
+  background: color-mix(
+    in srgb,
+    var(--color-brand-deep) 12%,
+    var(--color-secondary)
+  );
+  border: 1px solid
+    color-mix(in srgb, var(--color-brand-deep) 24%, var(--border));
   border-radius: var(--radius-control);
   font-variant-numeric: tabular-nums;
+}
+@media (hover: hover) {
+  .speech-button:hover:not(:disabled) {
+    background: color-mix(
+      in srgb,
+      var(--color-brand-deep) 23%,
+      var(--color-secondary)
+    );
+    border-color: var(--color-brand-deep);
+  }
+}
+.speech-button:active:not(:disabled) {
+  transform: none;
+  background: color-mix(
+    in srgb,
+    var(--color-brand-deep) 29%,
+    var(--color-secondary)
+  );
 }
 .speech-button:disabled[data-state='preparing'],
 .speech-button:disabled[data-state='playing'] {
