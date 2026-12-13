@@ -2665,6 +2665,7 @@
 }
 @media (hover: hover) {
   .speech-button:hover:not(:disabled) {
+    color: var(--color-ink);
     background: color-mix(
       in srgb,
       var(--color-brand-deep) 23%,
@@ -2674,6 +2675,7 @@
   }
 }
 .speech-button:active:not(:disabled) {
+  color: var(--color-ink);
   transform: none;
   background: color-mix(
     in srgb,
