@@ -13,17 +13,25 @@ export function SpeechSettings() {
       runStorage,
     } = useLearning(),
     [voices, setVoices] = useState<SpeechSynthesisVoice[]>(() =>
-      deviceGermanVoices(true),
+      deviceGermanVoices(navigator.onLine),
     ),
     [error, setError] = useState('')
   useEffect(() => {
     if (typeof speechSynthesis === 'undefined') return
-    const update = () => setVoices(deviceGermanVoices(true))
-    speechSynthesis.addEventListener('voiceschanged', update)
-    return () => speechSynthesis.removeEventListener('voiceschanged', update)
+    const update = () => setVoices(deviceGermanVoices(navigator.onLine))
+    speechSynthesis.addEventListener?.('voiceschanged', update)
+    window.addEventListener('online', update)
+    window.addEventListener('offline', update)
+    window.addEventListener('pageshow', update)
+    return () => {
+      speechSynthesis.removeEventListener?.('voiceschanged', update)
+      window.removeEventListener('online', update)
+      window.removeEventListener('offline', update)
+      window.removeEventListener('pageshow', update)
+    }
   }, [])
   const voiceOptions = [
-    { value: '', label: '自动选择（本地德语优先）' },
+    { value: '', label: '自动选择（德国德语优先）' },
     ...voices.map((voice) => ({
       value: voice.voiceURI,
       label: `${voice.name} · ${voice.localService ? '本地' : '可能需联网'}`,
@@ -52,9 +60,7 @@ export function SpeechSettings() {
   }
   return (
     <div>
-      <p>
-        词卡单词旁的扬声器按钮始终可用，点击才朗读，不自动播放。优先本地德语声音、同类声音中优先de-DE；部分声音需联网，离线只尝试本地声音，无声音不影响学习。
-      </p>
+      <p>自动选择优先使用德国德语（de-DE）。离线时使用设备上的德语声音。</p>
       <div className="voice-select">
         <label id={`${id}-label`} htmlFor={id}>
           德语声音

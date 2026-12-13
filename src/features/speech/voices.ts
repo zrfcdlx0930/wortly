@@ -5,12 +5,14 @@ export function germanVoices(
   return voices
     .filter(
       (voice) =>
-        /^de(?:-|$)/i.test(voice.lang) && (online || voice.localService),
+        /^de(?:[-_][a-z0-9]+)*$/i.test(voice.lang.trim()) &&
+        (online || voice.localService),
     )
     .sort(
       (a, b) =>
-        Number(b.localService) - Number(a.localService) ||
-        Number(/^de-DE$/i.test(b.lang)) - Number(/^de-DE$/i.test(a.lang)),
+        Number(/^de[-_]DE$/i.test(b.lang.trim())) -
+          Number(/^de[-_]DE$/i.test(a.lang.trim())) ||
+        Number(b.localService) - Number(a.localService),
     )
 }
 export function deviceGermanVoices(online: boolean): SpeechSynthesisVoice[] {

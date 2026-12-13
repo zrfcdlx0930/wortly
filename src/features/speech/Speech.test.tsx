@@ -94,7 +94,7 @@ describe('可选TTS降级', () => {
     })
     expect(button).toBeEnabled()
     expect(screen.getByRole('status')).toHaveTextContent('未响应')
-    expect(cancel).toHaveBeenCalledTimes(2)
+    expect(cancel).toHaveBeenCalledTimes(1)
     fireEvent.click(button)
     act(() => {
       calls[0]?.onstart?.({} as SpeechSynthesisEvent)
@@ -147,6 +147,8 @@ describe('可选TTS降级', () => {
         text: 'das Wasser',
         lang: 'de-DE',
         voice: local,
+        rate: 0.9,
+        pitch: 1,
       })
       expect(send).not.toHaveBeenCalled()
       expect(runStorage).not.toHaveBeenCalled()
@@ -179,7 +181,12 @@ describe('可选TTS降级', () => {
     const speak = vi.fn(),
       cancel = vi.fn(),
       flip = vi.fn()
-    vi.stubGlobal('speechSynthesis', { getVoices: () => voices, speak, cancel })
+    const engine = Object.assign(new EventTarget(), {
+      getVoices: () => voices,
+      speak,
+      cancel,
+    })
+    vi.stubGlobal('speechSynthesis', engine)
     vi.stubGlobal(
       'SpeechSynthesisUtterance',
       class {
@@ -197,6 +204,9 @@ describe('可选TTS降级', () => {
     )
     expect(speak).not.toHaveBeenCalled()
     voices = [local]
+    act(() => engine.dispatchEvent(new Event('voiceschanged')))
+    expect(screen.getByRole('status')).toHaveTextContent('德语声音已就绪')
+    expect(speak).not.toHaveBeenCalled()
     fireEvent.click(
       screen.getByRole('button', { name: '朗读德语：das Wasser' }),
     )
@@ -208,7 +218,7 @@ describe('可选TTS降级', () => {
     ).toBeEnabled()
     expect(flip).not.toHaveBeenCalled()
   })
-  it.each(['voices', 'cancel', 'constructor'])(
+  it.each(['voices', 'speak', 'constructor'])(
     '设备接口抛异常也不阻塞：%s',
     (where) => {
       vi.stubGlobal('speechSynthesis', {
@@ -216,10 +226,10 @@ describe('可选TTS降级', () => {
           if (where === 'voices') throw new Error('模拟设备限制')
           return [local]
         },
-        cancel: () => {
-          if (where === 'cancel') throw new Error('模拟取消失败')
+        cancel: vi.fn(),
+        speak: () => {
+          if (where === 'speak') throw new Error('模拟播放失败')
         },
-        speak: vi.fn(),
       })
       vi.stubGlobal(
         'SpeechSynthesisUtterance',
@@ -283,7 +293,7 @@ describe('可选TTS降级', () => {
     act(() => {
       utterance?.onerror?.({} as SpeechSynthesisErrorEvent)
     })
-    expect(screen.getByRole('status')).toHaveTextContent('降级为文字')
+    expect(screen.getByRole('status')).toHaveTextContent('德语朗读失败')
     expect(screen.getByRole('button')).toBeEnabled()
   })
 })

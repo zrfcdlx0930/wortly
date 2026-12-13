@@ -76,7 +76,7 @@ test('德语声音下拉可保存设备偏好并显示不可用的已保存声�
   await mockSpeech(page)
   await page.goto('/#/settings')
   const voice = page.getByRole('combobox', { name: '德语声音' })
-  await expect(voice).toHaveText('自动选择（本地德语优先）')
+  await expect(voice).toHaveText('自动选择（德国德语优先）')
   await chooseOption(voice, '测试奥地利德语 · 本地')
   await expect(voice).toHaveText('测试奥地利德语 · 本地')
   await page.evaluate(() =>
@@ -84,8 +84,8 @@ test('德语声音下拉可保存设备偏好并显示不可用的已保存声�
   )
   await page.reload()
   await expect(voice).toHaveText('已保存声音（当前不可用）')
-  await chooseOption(voice, '自动选择（本地德语优先）')
-  await expect(voice).toHaveText('自动选择（本地德语优先）')
+  await chooseOption(voice, '自动选择（德国德语优先）')
+  await expect(voice).toHaveText('自动选择（德国德语优先）')
 })
 
 for (const width of [1366, 320, 390]) {
@@ -317,4 +317,118 @@ test('无德语声音与生产缓存后离线均友好降级，不调用中文�
   )
   await page.getByRole('button', { name: '翻卡查看释义' }).click()
   await expect(page.getByText('水', { exact: true })).toBeVisible()
+})
+
+test('同一张词卡的单词与双例句可独立播放，中断与后台返回不留下错误状态', async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    const calls: {
+      text: string
+      lang: string
+      voice: string | undefined
+      rate: number
+      pitch: number
+    }[] = []
+    let active: SpeechSynthesisUtterance | undefined
+    const local = {
+      name: '测试奥地利德语',
+      voiceURI: 'at',
+      lang: 'de-AT',
+      localService: true,
+    }
+    const german = {
+      name: '测试德国德语',
+      voiceURI: 'de',
+      lang: 'de-DE',
+      localService: false,
+    }
+    const target = window as unknown as {
+      calls: typeof calls
+      fail: () => void
+    }
+    target.calls = calls
+    target.fail = () =>
+      active?.onerror?.({
+        error: 'synthesis-failed',
+      } as SpeechSynthesisErrorEvent)
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', {
+      configurable: true,
+      value: class {
+        constructor(public text: string) {}
+      },
+    })
+    Object.defineProperty(window, 'speechSynthesis', {
+      configurable: true,
+      value: {
+        getVoices: () => [local, german],
+        speak(utterance: SpeechSynthesisUtterance) {
+          if (active) throw Error('前次播放未取消')
+          active = utterance
+          calls.push({
+            text: utterance.text,
+            lang: utterance.lang,
+            voice: utterance.voice?.voiceURI,
+            rate: utterance.rate,
+            pitch: utterance.pitch,
+          })
+          utterance.onstart?.({} as SpeechSynthesisEvent)
+        },
+        cancel() {
+          const old = active
+          active = undefined
+          queueMicrotask(() =>
+            old?.onerror?.({
+              error: 'interrupted',
+            } as SpeechSynthesisErrorEvent),
+          )
+        },
+      },
+    })
+  })
+  await page.goto('/#/learn')
+  await chooseOption(
+    page.getByRole('combobox', { name: '学习等级' }),
+    'B2 中高级应用',
+  )
+  await page.getByRole('button', { name: '翻卡查看释义' }).click()
+  const texts = [
+    'die Umsetzung',
+    'An der Umsetzung arbeiten drei Teams.',
+    'Bei der Umsetzung des neuen Konzepts stellte sich heraus, dass zusätzliche Schulungen nötig waren.',
+  ]
+  const buttons = texts.map((text) =>
+    page.getByRole('button', { name: '朗读德语：' + text, exact: true }),
+  )
+  for (const button of buttons) {
+    await button.click()
+    await expect(button).toHaveAttribute('data-state', 'playing')
+  }
+  await expect(buttons[0]!).toBeEnabled()
+  await expect(buttons[1]!).toBeEnabled()
+  await expect(page.getByText('德语朗读失败', { exact: false })).toHaveCount(0)
+  await page.evaluate(() =>
+    window.dispatchEvent(new PageTransitionEvent('pagehide')),
+  )
+  await expect(buttons[2]!).toBeEnabled()
+  await buttons[0]!.press('Enter')
+  await expect(buttons[0]!).toHaveAttribute('data-state', 'playing')
+  await page.evaluate(() => (window as unknown as { fail: () => void }).fail())
+  await expect(buttons[0]!).toBeEnabled()
+  await expect(
+    page.getByRole('status').filter({ hasText: '德语朗读失败' }),
+  ).toBeVisible()
+  expect(
+    await page.evaluate(
+      () => (window as unknown as { calls: unknown[] }).calls,
+    ),
+  ).toEqual(
+    [...texts, texts[0]].map((text) => ({
+      text,
+      lang: 'de-DE',
+      voice: 'de',
+      rate: 0.9,
+      pitch: 1,
+    })),
+  )
 })
