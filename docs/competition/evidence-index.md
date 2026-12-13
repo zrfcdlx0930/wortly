@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-beta4-stage1。
+当前阶段：Wortly-V3.0；当前归档任务：v3-beta4-speech-click。
 
-索引覆盖的内容提交：ddfadde3dc72844643d788524cdebdc4860569de。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：5755efb997241538ee9daa4a9e6c683bcd50c767。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -85,6 +85,7 @@
 - **精简正式语法入口**： [Prompt](prompt-history/v3-grammar-entry/original-prompt.txt) · [工作摘要](prompt-history/v3-grammar-entry/work-summary.md) · [可见消息](prompt-history/v3-grammar-entry/visible-messages-2026-12-12T01-46-01-440Z.md) · 待手动导出
 - **发布 Wortly V3.0 Beta 3**： [Prompt](prompt-history/v3-beta3-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta3-release/work-summary.md) · [可见消息](prompt-history/v3-beta3-release/visible-messages-2026-12-12T12-03-50-651Z.md) · 待手动导出
 - **Beta 4 第一阶段：等级切换与 TTS 优化**： [Prompt](prompt-history/v3-beta4-stage1/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-stage1/work-summary.md) · [可见消息](prompt-history/v3-beta4-stage1/visible-messages-2026-12-13T05-41-40-050Z.md) · [可见消息](prompt-history/v3-beta4-stage1/visible-messages-2026-12-13T10-17-05-055Z.md) · 待手动导出
+- **Beta 4 修复卡背例句点击导致翻卡**： [Prompt](prompt-history/v3-beta4-speech-click/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-speech-click/work-summary.md) · [可见消息](prompt-history/v3-beta4-speech-click/visible-messages-2026-12-13T10-47-21-237Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -559,6 +560,7 @@
 - [build](test-results/2026-12-13T05-55-17-020Z-build.json)：退出码 0，2026-12-13T05:55:17.020Z，10938ms；[原始输出](test-results/2026-12-13T05-55-17-020Z-build.log)
 - [e2e](test-results/2026-12-13T05-57-20-875Z-e2e.json)：退出码 1，2026-12-13T05:57:20.875Z，239189ms；[原始输出](test-results/2026-12-13T05-57-20-875Z-e2e.log)
 - [e2e](test-results/2026-12-13T10-10-49-825Z-e2e.json)：退出码 1，2026-12-13T10:10:49.825Z，220733ms；[原始输出](test-results/2026-12-13T10-10-49-825Z-e2e.log)
+- [build](test-results/2026-12-13T10-48-09-254Z-build.json)：退出码 0，2026-12-13T10:48:09.254Z，22713ms；[原始输出](test-results/2026-12-13T10-48-09-254Z-build.log)
 
 ## 快速入口
 

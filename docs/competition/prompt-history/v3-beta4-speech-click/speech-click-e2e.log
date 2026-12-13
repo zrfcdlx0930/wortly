@@ -1,0 +1,29 @@
+开始 2026-12-13T10:43:27.5468631Z
+结束 2026-12-13T10:44:11.1158918Z
+退出码 0
+Playwright Chromium e2e/speech.spec.ts e2e/flip-card.spec.ts --workers=2
+
+
+Running 15 tests using 2 workers
+
+(node:108380) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:106064) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\flip-card.spec.ts:60:1 › 桌面真实3D、鼠标倾斜光泽、弹簧关键帧、快速反向与键盘焦点 (5.0s)
+  ok  1 [chromium] › e2e\flip-card.spec.ts:140:3 › 320px触屏自然滚动、展开变位和隐藏面隔离 (5.4s)
+  ok  4 [chromium] › e2e\flip-card.spec.ts:192:1 › 学习演示翻卡只保存展示状态，不作答、不完成新词或产生FSRS评分 (2.9s)
+  ok  3 [chromium] › e2e\flip-card.spec.ts:140:3 › 390px触屏自然滚动、展开变位和隐藏面隔离 (4.9s)
+  ok  5 [chromium] › e2e\speech.spec.ts:75:1 › 德语声音下拉可保存设备偏好并显示不可用的已保存声音 (3.5s)
+  ok  6 [chromium] › e2e\speech.spec.ts:92:3 › 1366px 延迟语音即时反馈、防重入且不改变词卡与进度 (3.1s)
+  ok  7 [chromium] › e2e\speech.spec.ts:92:3 › 320px 延迟语音即时反馈、防重入且不改变词卡与进度 (2.6s)
+  ok  8 [chromium] › e2e\speech.spec.ts:92:3 › 390px 延迟语音即时反馈、防重入且不改变词卡与进度 (2.8s)
+  ok 10 [chromium] › e2e\speech.spec.ts:207:3 › 320px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (9.9s)
+  ok  9 [chromium] › e2e\speech.spec.ts:207:3 › 1366px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (16.5s)
+  ok 12 [chromium] › e2e\speech.spec.ts:284:1 › 无德语声音与生产缓存后离线均友好降级，不调用中文声音 (2.5s)
+  ok 11 [chromium] › e2e\speech.spec.ts:207:3 › 390px 从study演示进入Wasser：默认可朗读、键盘、刷新与存储隔离 (9.4s)
+  ok 13 [chromium] › e2e\speech.spec.ts:322:1 › 同一张词卡的单词与双例句可独立播放，中断与后台返回不留下错误状态 (3.6s)
+  ok 14 [chromium] › e2e\speech.spec.ts:446:5 › 桌面例句点击 › A1 卡背例句能各自朗读，显式翻卡仍可返回 (3.3s)
+  ok 15 [chromium] › e2e\speech.spec.ts:446:5 › 窄屏例句点按 › A1 卡背例句能各自朗读，显式翻卡仍可返回 (2.5s)
+
+  15 passed (42.3s)

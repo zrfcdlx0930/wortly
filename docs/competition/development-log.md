@@ -544,7 +544,15 @@
 - [实际工作摘要](prompt-history/v3-beta4-stage1/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta4-stage1/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：41a84a0、ddfadde。
+- 已关联提交：41a84a0、ddfadde、59a3682。
+
+## v3-beta4-speech-click · Beta 4 修复卡背例句点击导致翻卡
+
+- 阶段：Wortly-V3.0；模块：共享翻面词卡。
+- [实际工作摘要](prompt-history/v3-beta4-speech-click/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta4-speech-click/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：910e75c、5755efb。
 
 ## 本地归档事件
 
@@ -1212,3 +1220,9 @@
 - 2026-12-13T10:17:05.059Z · visible_messages_captured · v3-beta4-stage1
 - 2026-12-13T10:19:19.245Z · git_commit · v3-beta4-stage1 · 41a84a00e301e679fb1a28edd9b7361add093bd3
 - 2026-12-13T10:19:54.249Z · git_commit · v3-beta4-stage1 · ddfadde3dc72844643d788524cdebdc4860569de
+- 2026-12-13T10:39:40.046Z · stage_started · v3-beta4-speech-click
+- 2026-12-13T10:42:25.442Z · followup_captured · v3-beta4-speech-click
+- 2026-12-13T10:46:25.095Z · git_commit · v3-beta4-speech-click · 910e75cb756b0017dddf894d7479d91e96e4a06b
+- 2026-12-13T10:47:21.240Z · visible_messages_captured · v3-beta4-speech-click
+- 2026-12-13T10:48:31.978Z · test_recorded · v3-beta4-speech-click
+- 2026-12-13T15:17:10.591Z · git_commit · v3-beta4-speech-click · 5755efb997241538ee9daa4a9e6c683bcd50c767

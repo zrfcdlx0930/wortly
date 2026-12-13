@@ -24,3 +24,5 @@
 4. 优先在体验者用过的 iPhone 微信内置浏览器复验发音，并用同一设备的 Safari 对比。Android Chrome 同样核对后台返回与离线。若设备列出多种德语语音，分别比较默认和手选音色。
 
 此地址供当前 Windows 本机验收。手机真机试听需要手机能够访问的测试地址。
+
+卡背例句点击修复后，扬声器有独立底色和悬停反馈。点按两条例句时卡片应保持背面。 [后续验收记录](../competition/prompt-history/v3-beta4-speech-click/work-summary.md)

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta4-stage1",
+  "currentStage": "v3-beta4-speech-click",
   "stages": [
     {
       "id": "foundation",
@@ -2725,6 +2725,29 @@
         "docs/competition/test-results/2026-12-13T05-55-17-020Z-build.json",
         "docs/competition/test-results/2026-12-13T05-57-20-875Z-e2e.json",
         "docs/competition/test-results/2026-12-13T10-10-49-825Z-e2e.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta4-speech-click",
+      "phase": "Wortly-V3.0",
+      "title": "Beta 4 修复卡背例句点击导致翻卡",
+      "module": "共享翻面词卡",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/styles/flip-card.css",
+        "e2e/speech.spec.ts",
+        "docs/v3-beta4/stage1.md",
+        "docs/competition/",
+        "src/styles/app.css"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta4-speech-click/original-prompt.txt",
+        "docs/competition/prompt-history/v3-beta4-speech-click/follow-up-2026-12-13T10-42-25-436Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-13T10-48-09-254Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

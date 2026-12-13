@@ -662,3 +662,9 @@
 {"recordedAt":"2026-12-13T10:17:05.059Z","type":"visible_messages_captured","stageId":"v3-beta4-stage1"}
 {"recordedAt":"2026-12-13T10:19:19.245Z","type":"git_commit","hash":"41a84a00e301e679fb1a28edd9b7361add093bd3","stageId":"v3-beta4-stage1"}
 {"recordedAt":"2026-12-13T10:19:54.249Z","type":"git_commit","hash":"ddfadde3dc72844643d788524cdebdc4860569de","stageId":"v3-beta4-stage1"}
+{"recordedAt":"2026-12-13T10:39:40.046Z","type":"stage_started","stageId":"v3-beta4-speech-click","startHead":"59a3682cbf5aa5ef80b68eed95c508a9874f1ecc"}
+{"recordedAt":"2026-12-13T10:42:25.442Z","type":"followup_captured","stageId":"v3-beta4-speech-click"}
+{"recordedAt":"2026-12-13T10:46:25.095Z","type":"git_commit","hash":"910e75cb756b0017dddf894d7479d91e96e4a06b","stageId":"v3-beta4-speech-click"}
+{"recordedAt":"2026-12-13T10:47:21.240Z","type":"visible_messages_captured","stageId":"v3-beta4-speech-click"}
+{"recordedAt":"2026-12-13T10:48:31.978Z","type":"test_recorded","stageId":"v3-beta4-speech-click","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-13T15:17:10.591Z","type":"git_commit","hash":"5755efb997241538ee9daa4a9e6c683bcd50c767","stageId":"v3-beta4-speech-click"}
