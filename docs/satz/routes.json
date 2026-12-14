@@ -1,0 +1,837 @@
+{
+  "started": "2026-12-14T15:12:23.780Z",
+  "version": "158.0.8127.108",
+  "visits": [
+    {
+      "path": "#/library",
+      "title": "把德语，放进生活。",
+      "width": 320
+    },
+    {
+      "path": "#/library/greetings",
+      "title": "你好，世界",
+      "width": 320
+    },
+    {
+      "path": "#/library/food",
+      "title": "吃点什么",
+      "width": 320
+    },
+    {
+      "path": "#/library/family",
+      "title": "家人与朋友",
+      "width": 320
+    },
+    {
+      "path": "#/library/home",
+      "title": "我的小天地",
+      "width": 320
+    },
+    {
+      "path": "#/library/city",
+      "title": "走进城市",
+      "width": 320
+    },
+    {
+      "path": "#/library/time",
+      "title": "时间与数字",
+      "width": 320
+    },
+    {
+      "path": "#/library/life",
+      "title": "日常这件事",
+      "width": 320
+    },
+    {
+      "path": "#/library/hobbies",
+      "title": "喜欢的事",
+      "width": 320
+    },
+    {
+      "path": "#/grammar",
+      "title": "语法学习",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/nouns",
+      "title": "名词与冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/verbs",
+      "title": "动词与变位",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/adjectives",
+      "title": "形容词及词尾变化",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/pronouns",
+      "title": "代词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/prepositions",
+      "title": "介词与格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/tenses",
+      "title": "时态",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/sentences",
+      "title": "句子与语序",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/advanced",
+      "title": "进阶语法",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-gender",
+      "title": "名词词性与定冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-gender/practice?setup=1",
+      "title": "名词词性与定冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modules/nouns/gender",
+      "title": "Der / Die / Das",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/articles-indefinite",
+      "title": "不定冠词和 kein",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/articles-indefinite/practice?setup=1",
+      "title": "不定冠词和 kein",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-plural",
+      "title": "常见复数与复数冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-plural/practice?setup=1",
+      "title": "常见复数与复数冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-accusative",
+      "title": "直接宾语与第四格冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-accusative/practice?setup=1",
+      "title": "直接宾语与第四格冠词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-dative",
+      "title": "第三格冠词与接受者",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-dative/practice?setup=1",
+      "title": "第三格冠词与接受者",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-dative-plural",
+      "title": "复数第三格名词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-dative-plural/practice?setup=1",
+      "title": "复数第三格名词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-weak",
+      "title": "阳性弱变化名词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-weak/practice?setup=1",
+      "title": "阳性弱变化名词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-genitive",
+      "title": "第二格名词短语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/noun-genitive/practice?setup=1",
+      "title": "第二格名词短语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/present-conjugation",
+      "title": "动词现在时变位",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/present-conjugation/practice?setup=1",
+      "title": "动词现在时变位",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/present-irregular",
+      "title": "sein、haben 与常见词干变化",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/present-irregular/practice?setup=1",
+      "title": "sein、haben 与常见词干变化",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/separable-verbs",
+      "title": "常用可分动词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/separable-verbs/practice?setup=1",
+      "title": "常用可分动词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modal-basics",
+      "title": "情态动词的基本用法",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/modal-basics/practice?setup=1",
+      "title": "情态动词的基本用法",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-reflexive",
+      "title": "常用反身动词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-reflexive/practice?setup=1",
+      "title": "常用反身动词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-object-case",
+      "title": "常用动词与宾语格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-object-case/practice?setup=1",
+      "title": "常用动词与宾语格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/inseparable-verbs",
+      "title": "不可分前缀",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/inseparable-verbs/practice?setup=1",
+      "title": "不可分前缀",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-preposition",
+      "title": "动词的固定介词搭配",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-preposition/practice?setup=1",
+      "title": "动词的固定介词搭配",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-infinitive",
+      "title": "带 zu 的不定式补语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-infinitive/practice?setup=1",
+      "title": "带 zu 的不定式补语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-noun-collocation",
+      "title": "常见名动词组合",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/verb-noun-collocation/practice?setup=1",
+      "title": "常见名动词组合",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-predicative",
+      "title": "表语形容词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-predicative/practice?setup=1",
+      "title": "表语形容词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-endings",
+      "title": "定语形容词词尾",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-endings/practice?setup=1",
+      "title": "定语形容词词尾",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-comparison",
+      "title": "比较级和最高级",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-comparison/practice?setup=1",
+      "title": "比较级和最高级",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-paradigms",
+      "title": "三类定语词尾体系",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-paradigms/practice?setup=1",
+      "title": "三类定语词尾体系",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-case",
+      "title": "形容词作表语时的格补足语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-case/practice?setup=1",
+      "title": "形容词作表语时的格补足语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-nominalized",
+      "title": "名词化的形容词与分词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/adjective-nominalized/practice?setup=1",
+      "title": "名词化的形容词与分词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-subject",
+      "title": "主格人称代词与敬称",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-subject/practice?setup=1",
+      "title": "主格人称代词与敬称",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-accusative",
+      "title": "第四格人称代词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-accusative/practice?setup=1",
+      "title": "第四格人称代词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/possessive",
+      "title": "物主限定词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/possessive/practice?setup=1",
+      "title": "物主限定词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-dative",
+      "title": "第三格人称代词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-dative/practice?setup=1",
+      "title": "第三格人称代词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-demonstrative",
+      "title": "常用指示代词和限定词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-demonstrative/practice?setup=1",
+      "title": "常用指示代词和限定词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-indefinite",
+      "title": "man、jemand 和 niemand",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-indefinite/practice?setup=1",
+      "title": "man、jemand 和 niemand",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/relative-nom-acc",
+      "title": "关系代词的主格与第四格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/relative-nom-acc/practice?setup=1",
+      "title": "关系代词的主格与第四格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/relative-dat",
+      "title": "关系代词的第三格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/relative-dat/practice?setup=1",
+      "title": "关系代词的第三格",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-da-wo",
+      "title": "介词副词 da-/wo-",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/pronoun-da-wo/practice?setup=1",
+      "title": "介词副词 da-/wo-",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/relative-prep-genitive",
+      "title": "介词关系从句与 dessen/deren",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/relative-prep-genitive/practice?setup=1",
+      "title": "介词关系从句与 dessen/deren",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-time",
+      "title": "日常时间介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-time/practice?setup=1",
+      "title": "日常时间介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-place",
+      "title": "常用地点和方向搭配",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-place/practice?setup=1",
+      "title": "常用地点和方向搭配",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-acc",
+      "title": "常用第四格介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-acc/practice?setup=1",
+      "title": "常用第四格介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-dat",
+      "title": "常用第三格介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-dat/practice?setup=1",
+      "title": "常用第三格介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/two-way-prepositions",
+      "title": "双向介词的地点与方向",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/two-way-prepositions/practice?setup=1",
+      "title": "双向介词的地点与方向",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-duration",
+      "title": "持续时间与起点搭配",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-duration/practice?setup=1",
+      "title": "持续时间与起点搭配",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-genitive",
+      "title": "常用第二格介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-genitive/practice?setup=1",
+      "title": "常用第二格介词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-register",
+      "title": "书面介词及语体选择",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/preposition-register/practice?setup=1",
+      "title": "书面介词及语体选择",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/present-time-reference",
+      "title": "现在时的时间参照",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/present-time-reference/practice?setup=1",
+      "title": "现在时的时间参照",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/perfect-auxiliary",
+      "title": "现在完成时的助动词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/perfect-auxiliary/practice?setup=1",
+      "title": "现在完成时的助动词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/perfect-participle",
+      "title": "第二分词的常见构成",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/perfect-participle/practice?setup=1",
+      "title": "第二分词的常见构成",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/past-high-frequency",
+      "title": "sein、haben 和情态动词的过去时",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/past-high-frequency/practice?setup=1",
+      "title": "sein、haben 和情态动词的过去时",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/past-narrative",
+      "title": "叙事中的过去时与完成时",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/past-narrative/practice?setup=1",
+      "title": "叙事中的过去时与完成时",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/past-perfect",
+      "title": "过去完成时和先后事件",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/past-perfect/practice?setup=1",
+      "title": "过去完成时和先后事件",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/future-one",
+      "title": "第一将来时的计划与判断",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/future-one/practice?setup=1",
+      "title": "第一将来时的计划与判断",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/future-two",
+      "title": "第二将来时表达推断",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/future-two/practice?setup=1",
+      "title": "第二将来时表达推断",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/main-clause-v2",
+      "title": "陈述句第二位与句首变化",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/main-clause-v2/practice?setup=1",
+      "title": "陈述句第二位与句首变化",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/direct-questions",
+      "title": "是非问句与疑问词问句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/direct-questions/practice?setup=1",
+      "title": "是非问句与疑问词问句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/sentence-negation",
+      "title": "nicht 的常见位置",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/sentence-negation/practice?setup=1",
+      "title": "nicht 的常见位置",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/sentence-bracket",
+      "title": "主句的动词框架",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/sentence-bracket/practice?setup=1",
+      "title": "主句的动词框架",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/coordinators",
+      "title": "常用并列连词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/coordinators/practice?setup=1",
+      "title": "常用并列连词",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-basics",
+      "title": "weil、dass 与从句末位",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-basics/practice?setup=1",
+      "title": "weil、dass 与从句末位",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-time",
+      "title": "als、wenn、bevor 的时间从句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-time/practice?setup=1",
+      "title": "als、wenn、bevor 的时间从句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-condition-concession",
+      "title": "条件与让步从句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-condition-concession/practice?setup=1",
+      "title": "条件与让步从句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/indirect-questions",
+      "title": "间接疑问句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/indirect-questions/practice?setup=1",
+      "title": "间接疑问句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/object-order",
+      "title": "主句宾语的常见次序",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/object-order/practice?setup=1",
+      "title": "主句宾语的常见次序",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/paired-comparison",
+      "title": "je … desto … 关联结构",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/paired-comparison/practice?setup=1",
+      "title": "je … desto … 关联结构",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-method-result",
+      "title": "方式与结果从句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/subordinate-method-result/practice?setup=1",
+      "title": "方式与结果从句",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/polite-request",
+      "title": "礼貌请求的固定表达",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/polite-request/practice?setup=1",
+      "title": "礼貌请求的固定表达",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/passive-process",
+      "title": "过程被动的基本结构",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/passive-process/practice?setup=1",
+      "title": "过程被动的基本结构",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/conditional-second",
+      "title": "第二虚拟式的假设用法",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/conditional-second/practice?setup=1",
+      "title": "第二虚拟式的假设用法",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/infinitive-purpose",
+      "title": "um … zu 与 damit",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/infinitive-purpose/practice?setup=1",
+      "title": "um … zu 与 damit",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/passive-modal",
+      "title": "带情态动词的过程被动",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/passive-modal/practice?setup=1",
+      "title": "带情态动词的过程被动",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/passive-state",
+      "title": "状态被动与过程被动对照",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/passive-state/practice?setup=1",
+      "title": "状态被动与过程被动对照",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/reported-speech",
+      "title": "第一虚拟式与间接引语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/reported-speech/practice?setup=1",
+      "title": "第一虚拟式与间接引语",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/participle-attributes",
+      "title": "分词定语与从句互换",
+      "width": 320
+    },
+    {
+      "path": "#/grammar/participle-attributes/practice?setup=1",
+      "title": "分词定语与从句互换",
+      "width": 320
+    }
+  ],
+  "network": [
+    {
+      "name": "loopback",
+      "status": 200,
+      "secure": true,
+      "sw": true,
+      "hash": true
+    },
+    {
+      "name": "ethernet",
+      "status": 200,
+      "secure": false,
+      "sw": false,
+      "hash": false
+    },
+    {
+      "name": "hotspot",
+      "status": 200,
+      "secure": false,
+      "sw": false,
+      "hash": false
+    }
+  ],
+  "development": [
+    {
+      "path": "words/samples",
+      "title": "词汇样本无法加载",
+      "overflow": false
+    },
+    {
+      "path": "words/vocabulary",
+      "title": "词汇样本无法加载",
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

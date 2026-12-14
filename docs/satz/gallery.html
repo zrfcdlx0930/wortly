@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wortly Satz · 浏览器截图</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px clamp(16px,4vw,64px) 60px;max-width:1680px;background:#f7f4ea;color:#182421;font:15px/1.6 system-ui,sans-serif}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px}header{border-bottom:2px solid;padding-bottom:12px;justify-content:space-between}h1{margin:0;font:bold clamp(32px,5vw,62px)/1 Georgia,serif;letter-spacing:-.06em}i{color:#c33715}button,a{font:inherit;min-height:44px;background:none;color:inherit;border:none;border-radius:4px;padding:10px 15px;font-weight:650;cursor:pointer}button:hover{background:#e7e4d9}a,button[aria-pressed=true]{background:#182421;color:#fff9e6}nav{padding:18px 0}main{display:grid;gap:2vw;align-items:start;grid-template-columns:minmax(0,1fr) minmax(220px,22%)}figure{margin:0;min-width:0}img{display:block;width:100%;border:1px solid #c9c9b9}figcaption{font-size:14px;margin-bottom:6px;color:#535c53}p{margin:22px 0 0}button:focus-visible,a:focus-visible{outline:3px solid #b63818;outline-offset:3px}@media(max-width:780px){main{grid-template-columns:1fr;gap:24px}figure+figure{max-width:390px}nav{gap:2px}button{padding:8px 12px}}
+</style>
+<header><h1>Wortly <i>Satz.</i></h1><a href="http://127.0.0.1:4367/">进入本机学习预览 ↗</a></header>
+<nav aria-label="选择一组截图"></nav>
+<main aria-live="polite"></main>
+<p>Windows Chrome 运行截图。右侧或下方使用触控视口，点击图片查看原尺寸。旧版对照图按比例缩小。</p>
+<script>
+const scenes = [
+ ['词汇学习','1440-home','390-home'],
+ ['语法目录','1440-grammar','390-grammar'],
+ ['主题词库','1440-library','390-library'],
+ ['新词学习','1440-learn','390-learn'],
+ ['词卡背面','1440-back','390-back'],
+ ['语法讲解','1440-lesson','390-lesson'],
+ ['记录与专项','1440-records','390-gender'],
+ ['深色与长词','1366-home','320-long'],
+ ['外观与偏好','1440-settings','320-settings'],
+ ['旧版对照','4365-1366-','4365-390-']
+]
+const nav=document.querySelector('nav')
+const body=document.querySelector('main')
+for(const [name,left,right] of scenes){
+ const button=document.createElement('button')
+ button.textContent=name
+ nav.append(button)
+ button.onclick=()=>{
+ for(const item of nav.children)item.setAttribute('aria-pressed',item===button)
+ body.replaceChildren()
+ for(const [index,id] of [left,right].entries()){
+ const fig=document.createElement('figure'),title=document.createElement('figcaption'),link=document.createElement('a'),image=new Image()
+ const width=id.replace('4365-','').split('-')[0]
+ title.textContent=(index?'触控视口':'电脑端')+' · '+width+' px'
+ link.style='display:block;padding:0;background:none'
+ link.href=image.src='screens/'+id+'.png'
+ image.alt=name+' · '+title.textContent
+ link.append(image)
+ fig.append(title,link)
+ body.append(fig)
+ }
+ }
+}
+nav.firstElementChild.click()
+</script>
+</html>

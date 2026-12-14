@@ -1,0 +1,19 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/ui-layout.spec.ts e2e/app.spec.ts -g 生产 PWA|记录核心信息 --workers=2
+
+[WebServer] (node:110912) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 2 workers
+
+(node:123484) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:114160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\ui-layout.spec.ts:35:3 › 1366x768 首页与记录核心信息完整处于首屏 (1.5s)
+  ok 3 [chromium] › e2e\ui-layout.spec.ts:35:3 › 1440x900 首页与记录核心信息完整处于首屏 (1.3s)
+  ok 4 [chromium] › e2e\ui-layout.spec.ts:35:3 › 1920x1080 首页与记录核心信息完整处于首屏 (1.2s)
+  ok 2 [chromium] › e2e\app.spec.ts:392:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (4.9s)
+
+  4 passed (7.3s)

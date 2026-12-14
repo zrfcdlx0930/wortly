@@ -1,0 +1,16 @@
+[
+  {
+    "path": "words/samples",
+    "title": "词汇样本",
+    "width": 320,
+    "examples": 2,
+    "word": "Umsetzung"
+  },
+  {
+    "path": "words/vocabulary",
+    "title": "词汇预览",
+    "width": 320,
+    "examples": 2,
+    "word": "Umsetzung"
+  }
+]
