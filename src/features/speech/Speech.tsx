@@ -39,6 +39,8 @@ function SpeechPlayer({
     phase: 'idle',
     message: '',
   })
+  const label =
+    phase === 'preparing' ? '准备中' : phase === 'playing' ? '朗读中' : '朗读'
   const active = useRef(false)
   const stop = useRef<(() => void) | undefined>(undefined)
   const statusId = useId()
@@ -67,7 +69,11 @@ function SpeechPlayer({
       <Button
         variant="quiet"
         className="speech-button"
-        aria-label={`朗读德语：${text}`}
+        aria-label={
+          '朗读德语：' +
+          text +
+          (phase === 'idle' || compact ? '' : ' · ' + label)
+        }
         aria-describedby={statusId}
         aria-busy={phase !== 'idle'}
         data-state={phase}
@@ -79,13 +85,7 @@ function SpeechPlayer({
         }}
       >
         <SpeakerHigh size={20} aria-hidden="true" />
-        <span className={compact ? 'sr-only' : undefined}>
-          {phase === 'preparing'
-            ? '准备中'
-            : phase === 'playing'
-              ? '朗读中'
-              : '朗读'}
-        </span>
+        <span className={compact ? 'sr-only' : undefined}>{label}</span>
       </Button>
       <p
         id={statusId}

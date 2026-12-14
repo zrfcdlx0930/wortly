@@ -285,6 +285,7 @@ test('无德语声音与生产缓存后离线均友好降级，不调用中文�
   page,
   context,
 }) => {
+  await page.route('**/*.mp3', (route) => route.abort())
   await mockSpeech(page, false)
   await page.goto('/#/words/wl-0004')
   const button = page.getByRole('button', { name: '朗读德语：das Wasser' })
@@ -322,6 +323,7 @@ test('无德语声音与生产缓存后离线均友好降级，不调用中文�
 test('同一张词卡的单词与双例句可独立播放，中断与后台返回不留下错误状态', async ({
   page,
 }) => {
+  await page.route('**/*.mp3', (route) => route.abort())
   await page.addInitScript(() => {
     const calls: {
       text: string
@@ -398,7 +400,7 @@ test('同一张词卡的单词与双例句可独立播放，中断与后台返�
     'Bei der Umsetzung des neuen Konzepts stellte sich heraus, dass zusätzliche Schulungen nötig waren.',
   ]
   const buttons = texts.map((text) =>
-    page.getByRole('button', { name: '朗读德语：' + text, exact: true }),
+    page.getByRole('button', { name: '朗读德语：' + text }),
   )
   for (const button of buttons) {
     await button.click()
@@ -444,6 +446,7 @@ for (const touch of [false, true]) {
     })
 
     test('A1 卡背例句能各自朗读，显式翻卡仍可返回', async ({ page }) => {
+      await page.route('**/*.mp3', (route) => route.abort())
       await mockSpeech(page)
       await page.goto('/#/learn')
       await page
@@ -483,6 +486,7 @@ for (const touch of [false, true]) {
           )
           await speaker.click()
         }
+        await expect(speaker).toBeEnabled()
         await expect(card).toHaveAttribute('data-face', 'back')
       }
       expect(
