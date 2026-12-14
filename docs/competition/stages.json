@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-satz",
+  "currentStage": "v3-satz-motion",
   "stages": [
     {
       "id": "foundation",
@@ -2845,6 +2845,38 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-14T15-10-18-230Z-e2e.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-satz-motion",
+      "phase": "Wortly-V3.0",
+      "title": "Satz动效与交互反馈",
+      "module": "界面动效",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/main.tsx",
+        "src/styles/",
+        "src/app/",
+        "src/components/",
+        "src/pages/",
+        "src/features/grammar/",
+        "src/features/learning/",
+        "src/features/lexicon/",
+        "src/features/speech/Speech.tsx",
+        "src/features/gender/GenderPage.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "e2e/satz-motion.spec.ts",
+        "TASKS.md",
+        "docs/satz-motion/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-satz-motion/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-14T23-41-53-106Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

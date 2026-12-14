@@ -350,7 +350,7 @@ export function GrammarCurriculum({
                   </span>
                   <h3>{title}</h3>
                   <p>{description}</p>
-                  <span className="grammar-module-card-foot">
+                  <span key={level} className="grammar-module-card-foot">
                     <span>
                       {points.length
                         ? `${points.length} 个知识点 · 已练 ${practiced}`

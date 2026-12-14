@@ -1,0 +1,582 @@
+/* 海报中的光、飞鸟与列车都在数秒内停稳，留出安静的阅读时间。 */
+.replay-sky {
+  position: absolute;
+  inset: 0 0 0 38%;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  cursor: grab;
+}
+.replay-sky:active {
+  cursor: grabbing;
+}
+.replay-sky:focus-visible {
+  outline-offset: -4px;
+}
+.evening-stars,
+.headlight,
+.signal {
+  opacity: 0;
+}
+[data-theme='dark'] .evening-stars,
+[data-theme='dark'] .headlight {
+  opacity: 1;
+}
+[data-theme='dark'] .berlin .swifts {
+  fill: #bed5d7;
+}
+[data-theme='dark'] .berlin .tower-light {
+  color: #ffc790;
+}
+[data-theme='dark'] .berlin .solar-rings {
+  opacity: 0.65;
+}
+[data-theme='dark'] .berlin #windows path {
+  fill: #f4cb79;
+}
+.tower-light {
+  color: var(--vermillion);
+}
+.solar-rings {
+  opacity: 0.82;
+}
+.sunrise,
+.wings,
+.signal {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.wings {
+  transform-origin: 50% 90%;
+}
+.salutation i,
+.chapter::after {
+  display: inline-block;
+  transform-origin: 50% 90%;
+}
+.daily-card > div:first-child {
+  position: relative;
+}
+.daily-card > div:first-child::before,
+.daily-card > div:first-child::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-canvas);
+}
+.home-page .daily-card {
+  --inset: 28px;
+}
+.daily-card > div:first-child::before {
+  left: calc(-8px - var(--inset));
+}
+.daily-card > div:first-child::after {
+  right: calc(-8px - var(--inset));
+}
+.ticket-stamp {
+  position: absolute;
+  left: 45%;
+  bottom: 1px;
+  width: 96px;
+  --punch-scale: 1.45;
+  color: var(--spot);
+  pointer-events: none;
+  opacity: 0.63;
+  transform: translateX(-50%) rotate(-12deg);
+}
+@media (min-width: 1024px) and (max-height: 840px) {
+  .home-page .daily-card {
+    --inset: 22px;
+  }
+  .ticket-stamp {
+    width: 79px;
+  }
+}
+@media (max-width: 640px) {
+  .home-page .daily-card {
+    --inset: 16px;
+  }
+  .ticket-stamp {
+    width: 65px;
+    left: 42%;
+    bottom: 6px;
+  }
+  .replay-sky {
+    left: 46%;
+  }
+}
+.home-page .daily-card {
+  container-type: inline-size;
+}
+@container (width < 305px) or (width < 18em) {
+  .ticket-stamp {
+    display: none;
+  }
+}
+@container (width >= 305px) and (width < 430px) {
+  .ticket-stamp {
+    width: clamp(44px, calc(60cqi - 135px), 60px);
+    --punch-scale: 1.1;
+    left: 41%;
+  }
+}
+.day-dot.done {
+  position: relative;
+}
+.day-dot.done::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 1px dashed currentColor;
+  border-radius: 50%;
+}
+.speech-button[data-state='playing'] .playing-bars rect {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.word-example:has(.speech-button[data-state='playing'])
+  .word-example-text
+  p[lang='de'],
+.word-heading-row:has(.speech-button[data-state='playing']) h2 {
+  text-decoration: underline var(--vermillion) 0.09em;
+  text-underline-offset: 0.19em;
+}
+.learning-completion-panel .completion-symbol {
+  position: relative;
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  outline: 1px dashed currentColor;
+  outline-offset: 3px;
+}
+.learning-completion-panel .completion-symbol::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  pointer-events: none;
+  opacity: 0;
+}
+.learning-feedback-panel,
+.gender-feedback,
+.grammar-feedback {
+  position: relative;
+}
+.learning-feedback-panel::before,
+.gender-feedback::before,
+.grammar-feedback::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--color-success);
+  pointer-events: none;
+}
+.learning-feedback-panel.incorrect::before,
+.gender-feedback[data-result='incorrect']::before,
+.grammar-feedback.grammar-incorrect::before {
+  background: var(--color-error);
+}
+@media (prefers-reduced-motion: reduce) {
+  .replay-sky {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .arrival,
+  .sunrise,
+  .swifts,
+  .sky-streaks {
+    transition: translate 580ms cubic-bezier(0.19, 1.3, 0.29, 1);
+  }
+  .berlin[data-dragging] :is(.arrival, .sunrise, .swifts, .sky-streaks) {
+    transition: none;
+  }
+  .arrival {
+    translate: var(--travel, 0px) 0;
+  }
+  .sunrise {
+    translate: calc(var(--travel, 0px) * 0.09) 0;
+  }
+  .swifts {
+    translate: calc(var(--travel, 0px) * -0.19) 0;
+  }
+  .sky-streaks {
+    translate: calc(var(--travel, 0px) * -0.13) 0;
+  }
+  .arrival {
+    animation: train-arrival 1580ms cubic-bezier(0.22, 0.64, 0.2, 1) backwards;
+  }
+  .sunrise {
+    animation: daybreak 1190ms cubic-bezier(0.24, 0.76, 0.24, 1) backwards;
+  }
+  .sky-streaks {
+    animation: cloud-drift 2800ms var(--ease) backwards;
+  }
+  .swifts {
+    animation: flock 2600ms cubic-bezier(0.25, 0.69, 0.4, 1) backwards;
+  }
+  .wings {
+    animation: wing-beat 560ms ease-in-out 4;
+  }
+  .swifts g:nth-child(2) .wings {
+    animation-delay: 95ms;
+  }
+  .swifts g:nth-child(3) .wings {
+    animation-delay: 180ms;
+  }
+  .signal {
+    animation: broadcast 890ms ease-out 360ms 2;
+  }
+  [data-theme='dark'] .evening-stars use {
+    animation: star-light 1100ms ease-in-out 2;
+  }
+  [data-theme='dark'] .evening-stars use:nth-child(2n) {
+    animation-delay: 420ms;
+  }
+  [data-theme='dark'] .evening-stars use:nth-child(3n) {
+    animation-delay: 780ms;
+  }
+  .salutation h1 span {
+    animation: ink-in 460ms var(--ease);
+  }
+  .salutation i,
+  .chapter::after {
+    animation: full-stop 650ms 110ms backwards;
+  }
+  .ticket-stamp {
+    animation: ticket-punch 420ms cubic-bezier(0.23, 0.78, 0.32, 1.22) 135ms
+      backwards;
+  }
+  .daily-card > .button-primary svg,
+  .home-library-arrow,
+  .side-arrow {
+    transition: translate 220ms var(--ease);
+  }
+  .home-page
+    a:is(:active, :focus-visible)
+    :is(.side-arrow, .home-library-arrow),
+  .daily-card > .button-primary:is(:active, :focus-visible) svg {
+    translate: 3px -3px;
+  }
+  .home-page .review-card:active .section-icon svg {
+    rotate: -45deg;
+  }
+  .home-page .section-icon svg {
+    transition: rotate 200ms var(--ease);
+  }
+  .week-row .day-dot {
+    animation: calendar-mark 340ms var(--ease) backwards;
+    animation-delay: calc(160ms + var(--order, 0) * 42ms);
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(2) {
+    --order: 1;
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(3) {
+    --order: 2;
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(4) {
+    --order: 3;
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(5) {
+    --order: 4;
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(6) {
+    --order: 5;
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(7) {
+    --order: 6;
+  }
+  :is(.week-row, .library-grid, .grammar-module-grid, .learning-choices)
+    > :nth-child(8) {
+    --order: 7;
+  }
+  .grammar-module-card .type-sample,
+  .library-grid .theme-icon {
+    animation: typeset 360ms var(--ease) backwards;
+    animation-delay: calc(40ms + var(--order, 0) * 40ms);
+  }
+  .grammar-module-card-foot > span,
+  .grammar-level-mark,
+  .record-stats strong,
+  .completion-facts dd {
+    display: inline-block;
+    animation: ink-in 320ms var(--ease) backwards;
+  }
+  .grammar-module-card-foot > span {
+    animation-delay: calc(var(--order, 0) * 24ms);
+  }
+  .record-stats section:nth-child(2) strong {
+    animation-delay: 80ms;
+  }
+  .grammar-order-piece {
+    animation: place-token 220ms var(--ease);
+  }
+  .grammar-choices label:has(input:checked) {
+    transition:
+      box-shadow 180ms ease,
+      background-color 180ms ease;
+  }
+  .progress > span {
+    animation: fill-track 530ms var(--ease);
+    transition: transform 420ms var(--ease);
+  }
+  .learning-question-panel .learning-choices > :not(:disabled)::before {
+    animation: calendar-mark 230ms var(--ease) backwards;
+    animation-delay: calc(var(--order, 0) * 38ms);
+  }
+  .learning-choices .button:active:not(:disabled)::before {
+    background: currentColor;
+    box-shadow: 0 0 0 4px var(--paper);
+  }
+  .learning-feedback-panel::before,
+  .gender-feedback::before,
+  .grammar-feedback::before {
+    animation: mark-answer 300ms var(--ease);
+    transform-origin: top;
+  }
+  .learning-completion-panel .completion-symbol {
+    animation: seal 480ms cubic-bezier(0.17, 0.84, 0.26, 1.14) backwards;
+  }
+  .learning-completion-panel .completion-symbol::after {
+    animation: seal-ring 570ms 200ms ease-out;
+  }
+  .learning-completion-panel .completion-symbol svg {
+    animation: none;
+  }
+  .flip3d-face[data-side='back']:not([aria-hidden='true']) .word-example-text {
+    animation: ink-in 280ms 170ms var(--ease) backwards;
+  }
+  .flip3d-face[data-side='back']:not([aria-hidden='true'])
+    .word-example
+    + .word-example
+    .word-example-text {
+    animation-delay: 220ms;
+  }
+  .flip3d-face[data-side='back']:not([aria-hidden='true']) .article {
+    animation: ink-in 300ms 155ms var(--ease) backwards;
+  }
+  .speech-button[data-state='playing'] .playing-bars {
+    animation: none;
+  }
+  .playing-bars rect {
+    animation: reading 500ms ease-in-out infinite alternate;
+  }
+  .playing-bars rect:nth-child(2) {
+    animation-delay: -320ms;
+  }
+  .playing-bars rect:nth-child(3) {
+    animation-delay: -160ms;
+  }
+  .playing-bars rect:nth-child(4) {
+    animation-delay: -410ms;
+  }
+  .playing-bars rect:nth-child(5) {
+    animation-delay: -230ms;
+  }
+  .grammar[open] .grammar-body,
+  .record-details[open] .record-metrics,
+  .completion-details[open] .completion-details-body,
+  .learning-options[open] .learning-options-body {
+    animation: ink-in 240ms var(--ease);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .panorama:has(.replay-sky:hover) .solar-rings {
+    stroke-width: 2;
+  }
+  .daily-card > .button-primary:hover svg,
+  .home-page a:hover :is(.side-arrow, .home-library-arrow) {
+    translate: 3px -3px;
+  }
+  .grammar-module-card:hover .type-sample,
+  .theme-content-link:hover .theme-icon {
+    transform: translateX(5px) rotate(-3deg);
+  }
+  .entry-link svg,
+  .grammar-module-card-foot svg,
+  .grammar-shortcut > svg {
+    transition: translate 240ms var(--ease);
+  }
+  :is(.entry-link, .grammar-module-card, .grammar-shortcut):hover
+    svg:last-child {
+    translate: 4px;
+  }
+}
+@keyframes train-arrival {
+  0% {
+    transform: translateX(675px);
+  }
+  81% {
+    transform: translateX(-6px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes daybreak {
+  from {
+    transform: translateY(135px) scale(0.88);
+  }
+  to {
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes cloud-drift {
+  from {
+    transform: translateX(110px);
+  }
+}
+@keyframes flock {
+  from {
+    transform: translate(-100px, 44px);
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  to {
+    transform: translate(0, 0);
+  }
+}
+@keyframes wing-beat {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.35);
+  }
+}
+@keyframes broadcast {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.6);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(4);
+  }
+}
+@keyframes star-light {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  45% {
+    opacity: 0.15;
+  }
+}
+@keyframes ink-in {
+  from {
+    translate: 0 8px;
+    opacity: 0.35;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+@keyframes full-stop {
+  0% {
+    transform: translateY(-0.6em) scale(0.65);
+    opacity: 0;
+  }
+  48% {
+    transform: translateY(0) scale(1.2, 0.77);
+    opacity: 1;
+  }
+  70% {
+    transform: translateY(-0.12em) scale(0.94, 1.06);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes ticket-punch {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) rotate(-24deg) scale(var(--punch-scale));
+  }
+  64% {
+    opacity: 0.88;
+    transform: translateX(-50%) rotate(-12deg) scale(0.91);
+  }
+  100% {
+    opacity: 0.63;
+    transform: translateX(-50%) rotate(-12deg);
+  }
+}
+@keyframes calendar-mark {
+  from {
+    scale: 0.62;
+    opacity: 0.15;
+  }
+  to {
+    scale: 1;
+    opacity: 1;
+  }
+}
+@keyframes typeset {
+  from {
+    translate: 0 13px;
+    rotate: -6deg;
+    opacity: 0.2;
+  }
+  to {
+    translate: 0 0;
+    rotate: 0deg;
+    opacity: 1;
+  }
+}
+@keyframes place-token {
+  from {
+    transform: translateY(8px) scale(0.92);
+  }
+}
+@keyframes fill-track {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes mark-answer {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes seal {
+  0% {
+    transform: rotate(-22deg) scale(1.55);
+    opacity: 0;
+  }
+  63% {
+    transform: rotate(-9deg) scale(0.88);
+    opacity: 1;
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes seal-ring {
+  from {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.65);
+  }
+}

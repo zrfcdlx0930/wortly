@@ -84,7 +84,29 @@ function SpeechPlayer({
           speak()
         }}
       >
-        <SpeakerHigh size={20} aria-hidden="true" />
+        {phase === 'playing' ? (
+          <svg
+            aria-hidden="true"
+            className="playing-bars"
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+          >
+            {[7, 13, 18, 10, 6].map((height, i) => (
+              <rect
+                key={i}
+                x={i * 4}
+                y={(20 - height) / 2}
+                width="3"
+                height={height}
+                rx="1.5"
+                fill="currentColor"
+              />
+            ))}
+          </svg>
+        ) : (
+          <SpeakerHigh size={20} aria-hidden="true" />
+        )}
         <span className={compact ? 'sr-only' : undefined}>{label}</span>
       </Button>
       <p

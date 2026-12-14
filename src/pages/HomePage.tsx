@@ -84,6 +84,30 @@ export function HomePage() {
         <section className="daily-card" aria-labelledby="daily-title">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
             <h2 id="daily-title">今日新词</h2>
+            <svg
+              key={level}
+              className="ticket-stamp"
+              aria-hidden="true"
+              viewBox="0 0 132 82"
+            >
+              <g fill="none" stroke="currentColor" strokeWidth="1.5">
+                <circle cx="86" cy="41" r="38" strokeWidth="3" />
+                <circle cx="86" cy="41" r="33" strokeDasharray="2 3" />
+                <path
+                  d="M58 34h56L86 25zm3 4h50m-50 17h50M58 59h56M66 39v14m8-14v14m8-14v14m8-14v14m8-14v14m8-14v14"
+                  strokeWidth="3"
+                />
+                <path d="M86 24v-8m-6 2 6 3 6-3m-17 47h22" />
+                {[0, 8, 16].map((y) => (
+                  <path
+                    key={y}
+                    transform={`translate(0 ${y})`}
+                    d="M2 32q11-8 22 0t22 0t16-3"
+                    strokeWidth="2.5"
+                  />
+                ))}
+              </g>
+            </svg>
             <StudyLevelSelector />
           </div>
           {showNewWordIntro && (

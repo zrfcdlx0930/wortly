@@ -576,7 +576,15 @@
 - [实际工作摘要](prompt-history/v3-satz/work-summary.md)
 - [原始 Prompt](prompt-history/v3-satz/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：6b8fa07、0d55bdc。
+- 已关联提交：6b8fa07、0d55bdc、88a6f50。
+
+## v3-satz-motion · Satz动效与交互反馈
+
+- 阶段：Wortly-V3.0；模块：界面动效。
+- [实际工作摘要](prompt-history/v3-satz-motion/work-summary.md)
+- [原始 Prompt](prompt-history/v3-satz-motion/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1266,3 +1274,5 @@
 - 2026-12-14T15:14:39.295Z · test_recorded · v3-satz
 - 2026-12-14T15:15:35.682Z · git_commit · v3-satz · 0d55bdcd5681fba584ab4cd7390bcf860e2fc168
 - 2026-12-14T15:16:23.450Z · visible_messages_captured · v3-satz
+- 2026-12-14T23:36:34.439Z · stage_started · v3-satz-motion
+- 2026-12-14T23:45:28.462Z · test_recorded · v3-satz-motion
