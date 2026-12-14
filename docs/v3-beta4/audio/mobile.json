@@ -1,0 +1,16 @@
+[
+  {
+    "engine": "chromium",
+    "version": "158.0.8127.108",
+    "emulated": "Pixel 7",
+    "overflow": false,
+    "status": "Kerstin · 独立音频播放中。"
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "emulated": "iPhone 13",
+    "overflow": false,
+    "status": "Kerstin · 当前浏览器不支持朗读。"
+  }
+]

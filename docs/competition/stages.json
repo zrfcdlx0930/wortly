@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta4-speech-click",
+  "currentStage": "v3-beta4-audio",
   "stages": [
     {
       "id": "foundation",
@@ -2748,6 +2748,31 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-13T10-48-09-254Z-build.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta4-audio",
+      "phase": "Wortly-V3.0",
+      "title": "独立德语语音库样本及播放",
+      "module": "语音库",
+      "coreIteration": true,
+      "allowedPaths": [
+        "PRODUCT.md",
+        "TASKS.md",
+        "src/features/speech/",
+        "src/features/lexicon/WordCard.tsx",
+        "scripts/audio/",
+        "audio-lab/",
+        "docs/v3-beta4/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta4-audio/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-13T23-41-51-602Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

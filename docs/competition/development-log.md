@@ -552,7 +552,15 @@
 - [实际工作摘要](prompt-history/v3-beta4-speech-click/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta4-speech-click/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：910e75c、5755efb。
+- 已关联提交：910e75c、5755efb、3b0ca31。
+
+## v3-beta4-audio · 独立德语语音库样本及播放
+
+- 阶段：Wortly-V3.0；模块：语音库。
+- [实际工作摘要](prompt-history/v3-beta4-audio/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta4-audio/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：1d84290。
 
 ## 本地归档事件
 
@@ -1226,3 +1234,7 @@
 - 2026-12-13T10:47:21.240Z · visible_messages_captured · v3-beta4-speech-click
 - 2026-12-13T10:48:31.978Z · test_recorded · v3-beta4-speech-click
 - 2026-12-13T15:17:10.591Z · git_commit · v3-beta4-speech-click · 5755efb997241538ee9daa4a9e6c683bcd50c767
+- 2026-12-13T15:26:00.297Z · stage_started · v3-beta4-audio
+- 2026-12-13T23:39:09.116Z · visible_messages_captured · v3-beta4-audio
+- 2026-12-13T23:42:04.937Z · test_recorded · v3-beta4-audio
+- 2026-12-14T04:41:35.724Z · git_commit · v3-beta4-audio · 1d842902afd7c59378c5ba915e7a388e9fee89e7

@@ -668,3 +668,7 @@
 {"recordedAt":"2026-12-13T10:47:21.240Z","type":"visible_messages_captured","stageId":"v3-beta4-speech-click"}
 {"recordedAt":"2026-12-13T10:48:31.978Z","type":"test_recorded","stageId":"v3-beta4-speech-click","profile":"build","exitCode":0}
 {"recordedAt":"2026-12-13T15:17:10.591Z","type":"git_commit","hash":"5755efb997241538ee9daa4a9e6c683bcd50c767","stageId":"v3-beta4-speech-click"}
+{"recordedAt":"2026-12-13T15:26:00.297Z","type":"stage_started","stageId":"v3-beta4-audio","startHead":"3b0ca3167040cd54096c28d3b6d7ebd3fb9d3a53"}
+{"recordedAt":"2026-12-13T23:39:09.116Z","type":"visible_messages_captured","stageId":"v3-beta4-audio"}
+{"recordedAt":"2026-12-13T23:42:04.937Z","type":"test_recorded","stageId":"v3-beta4-audio","profile":"build","exitCode":0}
+{"recordedAt":"2026-12-14T04:41:35.724Z","type":"git_commit","hash":"1d842902afd7c59378c5ba915e7a388e9fee89e7","stageId":"v3-beta4-audio"}
