@@ -2843,7 +2843,9 @@
       "prompts": [
         "docs/competition/prompt-history/v3-satz/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-14T15-10-18-230Z-e2e.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

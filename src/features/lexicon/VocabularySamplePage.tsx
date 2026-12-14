@@ -4,18 +4,19 @@ import { BackLink, PageHeading } from '../../components/ui'
 import { curriculumPoints } from '../../content/grammar/curriculum'
 import pilot from '../../content/lexicon/v3-pilot.json'
 import { validateVocabularyProduction } from '../../content/lexicon/production'
-import { previewEntries } from '../../domain/lexicon/catalog'
+import { publishedLexicon } from '../../domain/lexicon/catalog'
 import { validateVocabularyPilot } from '../../domain/lexicon/example-sets'
 import { studyLevels } from '../../domain/lexicon/study-levels'
 import { WordCard } from './WordCard'
 
 const points = new Map(curriculumPoints.map(({ id, title }) => [id, title]))
+// 样本相对原始词表校验，已合入样本的运行时列表会让草稿与自身冲突。
 const sampleResult = validateVocabularyPilot(
   pilot,
-  previewEntries,
+  publishedLexicon,
   new Set(points.keys()),
 )
-const productionResult = validateVocabularyProduction(previewEntries, pilot)
+const productionResult = validateVocabularyProduction(publishedLexicon, pilot)
 
 type Sample = Extract<typeof sampleResult, { ok: true }>['samples'][number]
 

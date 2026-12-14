@@ -190,7 +190,21 @@ export function WordCard({
           </span>
         )}
         <div className="word-heading-row">
-          <h2 lang="de">{entry.lemma}</h2>
+          <h2
+            lang="de"
+            style={
+              entry.lemma.length > 9
+                ? {
+                    fontSize:
+                      'clamp(1.25rem, ' +
+                      168 / entry.lemma.length +
+                      'cqi, 2.75rem)',
+                  }
+                : undefined
+            }
+          >
+            {entry.lemma}
+          </h2>
           <SpeechButton
             audioKey={
               entry.id +

@@ -215,3 +215,5 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 ## V3 Satz 本地自主设计实验
 
 从 Beta 4 标签 1e4509d 在 codex/v3-satz 独立工作树开发。验收覆盖全路由、多宽度双主题、键盘、触控、减少动效、真实数据链路、音频与离线。对照 Git 确认领域、存储、内容和语音映射零改动。仅交付独立端口本地预览及验证截图，停止于人工体验，不合并、封包、推送或部署。
+
+首笔内容提交 `6b8fa07`，后续修订与最终检查点见本分支 Git 日志。[验收说明及截图](docs/satz/README.md) · [149 项生产配置回归与跳过项](docs/competition/test-results/2026-12-14T15-10-18-230Z-e2e.log) · [3 项开发样本](docs/satz/extra.log) · [路由](docs/satz/tour.json) · [独立音频和离线重播](docs/satz/sound.json)。模型 gpt-6.3-astra（当前会话 read_thread 元数据），子 Agent 0，Token 与模型调用次数未知。手机真机和人工听审待验收。

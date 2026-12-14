@@ -87,9 +87,10 @@ body {
 .brand-dot {
   color: var(--vermillion);
 }
-.print-mark {
-  width: 34px;
-  height: 34px;
+.brand .print-mark {
+  border-radius: 7px;
+  width: 36px;
+  height: 36px;
 }
 .level-tag {
   color: var(--color-ink);
@@ -229,7 +230,7 @@ body {
     font-size: 1.6rem;
     gap: 7px;
   }
-  .print-mark {
+  .brand .print-mark {
     width: 27px;
     height: 27px;
   }
@@ -538,10 +539,10 @@ body {
     height: 60px;
   }
   .panorama {
-    min-height: clamp(158px, 23vh, 196px);
+    min-height: clamp(174px, 26vh, 218px);
   }
   .berlin {
-    width: min(64%, 69vh);
+    width: min(67%, 78vh);
   }
   .salutation {
     padding: 12px 0 14px;
@@ -603,7 +604,7 @@ body {
 }
 @media (max-width: 640px) {
   .panorama {
-    min-height: clamp(162px, 46vw, 204px);
+    min-height: clamp(152px, 42vw, 204px);
     align-items: start;
   }
   .salutation {
@@ -1187,7 +1188,6 @@ body {
     font-size: 1.14rem;
   }
   .theme-card .theme-description {
-    grid-column: 2/4;
     grid-row: 4;
   }
   .theme-card .theme-card-top .muted {
@@ -1293,5 +1293,111 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .bottom-nav .nav-item:active {
     transform: none;
+  }
+}
+
+/* 容器宽度取词头所在栏，避免背面双栏布局误用整屏宽度。 */
+.lexicon-word-card .word-identity {
+  container-type: inline-size;
+  min-width: 0;
+}
+.word-heading-row > h2 {
+  text-align: center;
+}
+.card-front p {
+  text-align: center;
+  text-wrap: balance;
+}
+@media (max-width: 640px) {
+  .chapter {
+    font-size: clamp(2.15rem, 11.8vw, 3.2rem);
+  }
+  .panorama .salutation {
+    padding-top: 12px;
+  }
+  .home-grid {
+    gap: 10px;
+    padding-block: 12px;
+  }
+  .home-page .daily-card {
+    padding-block: 10px;
+    row-gap: 5px;
+  }
+  .home-page .review-card,
+  .home-page .home-library-entry {
+    padding-block: 10px;
+  }
+  .home-page .streak-card {
+    padding-top: 10px;
+  }
+  .week-row {
+    margin-top: 8px;
+  }
+  .week-row > div {
+    gap: 4px;
+  }
+}
+@media (min-width: 1024px) {
+  .records-page .page-heading > div {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 28px;
+    align-items: end;
+  }
+  .records-page .chapter {
+    grid-row: 1/3;
+    margin-bottom: 0;
+  }
+  .records-page .page-heading p {
+    align-self: start;
+  }
+  .records-page .dimension-list {
+    gap: 14px;
+    margin-top: 15px;
+  }
+  .records-page .dimension-empty + .dimension-empty {
+    padding-top: 12px;
+  }
+  .records-page .record-empty {
+    margin-top: 12px;
+  }
+  .records-page .record-empty p {
+    margin-top: 8px;
+  }
+  .records-page .record-empty .button {
+    margin-top: 12px;
+  }
+  .records-page .panel-footnote {
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+  .records-page .weakness-panel {
+    padding-block: 16px;
+  }
+}
+@media (min-width: 1024px) and (max-height: 800px) {
+  .records-page .page-heading {
+    margin-bottom: 8px;
+  }
+  .records-page .initial-state-notice {
+    margin-bottom: 10px;
+  }
+  .records-page .record-empty > .text-link {
+    margin-bottom: 0;
+  }
+  .records-page .record-stats section {
+    padding-block: 12px;
+  }
+}
+@media (min-width: 1024px) and (min-height: 841px) {
+  .home-grid {
+    padding-block: clamp(25px, 4vh, 54px);
+  }
+  .home-page .daily-card {
+    padding-block: 28px;
+    row-gap: 13px;
+  }
+  .home-page .streak-card {
+    padding-top: 24px;
   }
 }
