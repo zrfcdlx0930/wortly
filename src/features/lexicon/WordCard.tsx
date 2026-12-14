@@ -192,6 +192,7 @@ export function WordCard({
         <div className="word-heading-row">
           <h2 lang="de">{entry.lemma}</h2>
           <SpeechButton
+            audioKey={entry.id + '/word'}
             text={
               entry.partOfSpeech === 'noun' &&
               (faceBack || !hideFrontAnswers) &&
@@ -263,13 +264,21 @@ export function WordCard({
               <h4>
                 例句 · <span lang="de">Beispiele</span>
               </h4>
-              {examples.map((example) => (
+              {examples.map((example, index) => (
                 <div className="word-example" key={example.de}>
                   <div className="word-example-text">
                     <p lang="de">{example.de}</p>
                     <p>{example.zh}</p>
                   </div>
-                  {back && <SpeechButton text={example.de} compact />}
+                  {back && (
+                    <SpeechButton
+                      audioKey={
+                        entry.id + (index === 0 ? '/basic' : '/advanced')
+                      }
+                      text={example.de}
+                      compact
+                    />
+                  )}
                 </div>
               ))}
             </section>

@@ -2,18 +2,22 @@ import { useContext, useEffect, useId, useRef, useState } from 'react'
 import { LearningContext } from '../learning/context'
 import { Button } from '../../components/ui'
 import { SpeakerHigh } from '@phosphor-icons/react'
-import { playDeviceSpeech } from './device-speech'
+import { playSpeech } from './library'
+import { clipFor } from './catalog'
 export function SpeechButton({
   text,
   compact = false,
+  audioKey,
 }: {
   text: string
   compact?: boolean
+  audioKey?: string
 }) {
   const learning = useContext(LearningContext)
   return (
     <SpeechPlayer
       key={text}
+      audioKey={audioKey}
       text={text}
       voiceURI={learning?.preferences?.voiceURI ?? null}
       compact={compact}
@@ -24,10 +28,12 @@ function SpeechPlayer({
   text,
   voiceURI,
   compact,
+  audioKey,
 }: {
   text: string
   voiceURI: string | null
   compact: boolean
+  audioKey?: string
 }) {
   const [{ phase, message }, setStatus] = useState({
     phase: 'idle',
@@ -42,10 +48,15 @@ function SpeechPlayer({
     // 同一事件内的重复点按也只启动一次。
     if (active.current) return
     active.current = true
-    stop.current = playDeviceSpeech(text, voiceURI, (status) => {
-      active.current = status.phase !== 'idle'
-      setStatus(status)
-    })
+    stop.current = playSpeech(
+      text,
+      voiceURI,
+      (status) => {
+        active.current = status.phase !== 'idle'
+        setStatus(status)
+      },
+      clipFor(audioKey, text),
+    )
   }
   return (
     <div

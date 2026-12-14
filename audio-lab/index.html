@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>德语试听 · Wortly</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <strong>Wortly<span>.</span></strong
+        ><button id="stop">停止播放</button>
+      </header>
+      <h1>德语范读对比</h1>
+      <nav aria-label="选择等级"></nav>
+      <div class="words" role="group" aria-label="选择词条"></div>
+      <section aria-label="试听内容"></section>
+      <p id="status" role="status">选择同一行的不同声音，比较发音与语调。</p>
+      <details>
+        <summary>离线保存本级样本</summary>
+        <div id="packs" class="controls"></div>
+      </details>
+      <footer>
+        两种独立音色均为 Piper 合成。<button id="clear">清除试听缓存</button>
+      </footer>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
