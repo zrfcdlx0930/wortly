@@ -1,0 +1,14 @@
+Wortly · Kerstin 合成范读
+
+本站为免费德语学习项目。词条和例句由 Piper 1.9.1 在本地合成，使用 rhasspy/piper-voices 的 de_DE-kerstin-low，经德语音素适配和 MP3 编码。合成音频按 CC BY-NC-SA 4.0 提供，转载请保留署名、来源、许可及修改说明，仅限非商业用途，改编作品沿用相同许可。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Kerstin · rhasspy/dataset-voice-kerstin · CC0 1.0
+https://github.com/rhasspy/dataset-voice-kerstin
+https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/kerstin/low/MODEL_CARD
+
+RyanSpeech · Rohan Zandie et al. · CC BY-NC-SA 4.0
+https://www.kaggle.com/datasets/roholazandie/ryanspeech
+https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ryan/low/MODEL_CARD
+
+引擎与模型文件不随网页分发。该音频声明不改变本站源代码、字体或其他素材的许可。

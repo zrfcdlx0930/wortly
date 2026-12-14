@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import { prepareKerstin } from './audio/release.mjs'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
 import { crc32 } from 'node:zlib'
@@ -92,6 +93,7 @@ async function prepare() {
   )
   if (bilingualExamples !== 8000)
     throw Error('Beta 1 必须包含 8,000 组德中例句')
+  const recordings = prepareKerstin(entries)
   const sources = ['src', 'public']
     .flatMap((folder) => files(folder).map((name) => folder + '/' + name))
     .concat([
@@ -104,6 +106,8 @@ async function prepare() {
       'package.json',
       'package-lock.json',
       'scripts/prepare-release.mjs',
+      'scripts/audio/release.mjs',
+      '.competition-local/audio/production.json',
       'scripts/prepare-distribution.mjs',
     ])
     .sort()
@@ -126,6 +130,7 @@ async function prepare() {
         ...process.env,
         WORTLY_FRIENDS_BUILD: '0',
         VITE_APP_BUILD: buildId,
+        VITE_WORTLY_AUDIO_VOICE: 'kerstin',
       },
     },
   )
@@ -135,7 +140,12 @@ async function prepare() {
   fs.mkdirSync(root, { recursive: true })
   const directoryPrefix = path.resolve(root, buildId)
   if (!directoryPrefix.startsWith(root + path.sep)) throw Error('输出越界')
+  fs.mkdirSync('dist/audio/kerstin', { recursive: true })
+  for (const [hash, file] of recordings)
+    fs.copyFileSync(file, 'dist/audio/kerstin/' + hash + '.mp3')
   const info = {
+    voice: 'de_DE-kerstin-low',
+    audioFiles: recordings.size,
     edition,
     version,
     buildId,
@@ -162,6 +172,7 @@ async function prepare() {
     /^assets\/beta-vocabulary-.*\.js$/.test(file),
   )
   const worker = fs.readFileSync('dist/sw.js', 'utf8')
+  if (worker.includes('.mp3')) throw Error('不允许预缓存全库音频')
   if (!chunks.length || chunks.some(({ file }) => !worker.includes(file)))
     throw Error('Beta 1 词库资源未进入离线预缓存')
   const directory = fs.mkdtempSync(directoryPrefix + '-')

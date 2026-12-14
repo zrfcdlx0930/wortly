@@ -1,5 +1,8 @@
-"""仅处理四级试听清单。中断后按文本和音色版本复用已核验文件。"""
+"""默认仅处理试听清单。全库模式只使用 Kerstin。中断后按文本和音色版本复用已核验文件。"""
+import argparse
 import hashlib
+import onnxruntime as ort
+from piper_tts.config import PiperConfig
 import json
 import time
 from pathlib import Path
@@ -16,6 +19,10 @@ class GermanVoice(PiperVoice):
         mapping = self.config.phoneme_id_map
         if "\u0327" not in mapping:
             phonemes = list("".join(phonemes).replace("c\u0327", "ç"))
+            # 德语借词用元音加鼻音近似；成音节 l 展开，去掉 aneinander 中的引擎分隔符。
+            seq = "".join(phonemes)
+            seq = seq.replace("ɑ\u0303", "aŋ").replace("ɔ\u0303", "ɔŋ")
+            phonemes = list(seq.replace("l\u0329", "əl").replace("n1a", "na"))
         missing = set(phonemes).difference(mapping)
         if missing:
             raise ValueError(f"音色缺少音素 {missing!a}")
@@ -25,8 +32,28 @@ root = Path(".competition-local")
 out = root / "audio"
 plan = json.loads((out / "plan.json").read_text("utf8"))
 assert len(plan["sample"]) == 60
+parser = argparse.ArgumentParser()
+parser.add_argument("--kerstin", action="store_true")
+parser.add_argument("--shard", type=int, choices=range(4))
+args = parser.parse_args()
 index = out / "manifest.json"
 voices = ["de_DE-thorsten-medium", "de_DE-kerstin-low"]
+
+
+if args.kerstin:
+    voices = ["de_DE-kerstin-low"]
+    plan["sample"] = json.loads((out / "inventory.json").read_text("utf8"))
+    # 未揭示名词冠词的正面单独合成，避免泄题。
+    bare = []
+    for row in plan["sample"]:
+        if row["slot"] == "word" and row["text"] != row["lemma"]:
+            lemma = row["lemma"]
+            bare.append(dict(row, slot="bare", text=lemma, hash=hashlib.sha256(lemma.encode()).hexdigest()))
+    plan["sample"].extend(bare)
+    index = out / "kerstin.json"
+    if args.shard is not None:
+        plan["sample"] = [item for item in plan["sample"] if int(item["hash"][:2], 16) % 4 == args.shard]
+        index = out / f"part-{args.shard}.json"
 
 
 def digest(data):
@@ -66,8 +93,10 @@ for name in voices:
     revision = digest(json.dumps(info, sort_keys=True).encode())[:16]
     directory = out / revision
     directory.mkdir(exist_ok=True)
-    loaded = PiperVoice.load(str(file))
-    model = GermanVoice(loaded.session, loaded.config)
+    settings = ort.SessionOptions()
+    settings.intra_op_num_threads = 2
+    session = ort.InferenceSession(str(file), settings, providers=["CPUExecutionProvider"])
+    model = GermanVoice(session, PiperConfig.from_dict(json.loads(config.read_text("utf8"))))
     generated = 0
     for item in plan["sample"]:
         key = digest(item["text"].encode())
@@ -84,6 +113,8 @@ for name in voices:
                     publish(path, data)
                     publish(sidecar, json.dumps(meta).encode())
                     generated += 1
+                    if generated % 250 == 0:
+                        print(generated, round(time.monotonic()-started, 1), flush=True)
                     break
                 except (RuntimeError, ValueError, OSError):
                     if attempt == 2:

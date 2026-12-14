@@ -60,7 +60,13 @@ export function SpeechSettings() {
   }
   return (
     <div>
-      <p>自动选择优先使用德国德语（de-DE）。离线时使用设备上的德语声音。</p>
+      <p>
+        词卡优先播放 Kerstin
+        合成的德语范读。以下设置用于音频不可用时的设备朗读。{' '}
+        <a href="./licenses/kerstin.txt" target="_blank" rel="noreferrer">
+          语音来源与许可
+        </a>
+      </p>
       <div className="voice-select">
         <label id={`${id}-label`} htmlFor={id}>
           德语声音

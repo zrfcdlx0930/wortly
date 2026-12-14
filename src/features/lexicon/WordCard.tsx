@@ -192,7 +192,12 @@ export function WordCard({
         <div className="word-heading-row">
           <h2 lang="de">{entry.lemma}</h2>
           <SpeechButton
-            audioKey={entry.id + '/word'}
+            audioKey={
+              entry.id +
+              (entry.partOfSpeech === 'noun' && !faceBack && hideFrontAnswers
+                ? '/bare'
+                : '/word')
+            }
             text={
               entry.partOfSpeech === 'noun' &&
               (faceBack || !hideFrontAnswers) &&

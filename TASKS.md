@@ -207,3 +207,7 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 从第一阶段点击修订检查点 `3b0ca31` 创建 `codex/v3-beta4-audio`。交付 20 词和 40 条例句的双音色本机试听、词卡可选音频源、缓存与回退、增量生成工具和选型报告。两套样本已经完成逐条解码。Windows WebKit 的 MP3 Blob 播放未通过，iOS Safari、微信、Android 真机及德语听审待验收。停止在音色选择，批量生产和发布另行确认。
 
 [试听](http://127.0.0.1:4254/) · [选型与成本](docs/v3-beta4/audio/README.md) · [验证与协作记录](docs/competition/prompt-history/v3-beta4-audio/work-summary.md)
+
+## Beta 4 发布
+
+分支 `codex/v3-beta4-release`，从 `debec22` 继承前两阶段。仅使用本机 Kerstin，交付四级学习、卡背按钮和独立朗读。 [发布、升级与回滚记录](docs/v3-beta4/release.md)

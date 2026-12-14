@@ -39,6 +39,7 @@ export function inspectBuild(directory, friends = false) {
   for (const name of names) {
     if (
       name !== '_headers' &&
+      !/^audio\/kerstin\/[a-f0-9]{64}\.mp3$/.test(name) &&
       !/\.(html|js|css|webmanifest|png|svg|woff2|txt|json)$/.test(name)
     )
       throw Error('非生产资源：' + name)

@@ -1,8 +1,10 @@
-# Wortly V3.0 Beta 3
+# Wortly V3.0 Beta 4
 
 Wortly 是面向中文母语学习者的本地优先德语学习 PWA。公开测试版提供 A1–B2 正式词汇和语法学习，使用时无需注册。
 
-[GitHub 仓库](https://github.com/zrfcdlx0930/wortly) · [打开 Wortly](https://wortly.zrfcdlx.ccwu.cc/) · [原网址](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [发布与站点状态](docs/v3-beta3/release.md) · [任务与交接](TASKS.md) · [AI 协作证据](docs/competition/evidence-index.md)
+[GitHub 仓库](https://github.com/zrfcdlx0930/wortly) · [打开 Wortly](https://wortly.zrfcdlx.ccwu.cc/) · [原网址](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [发布与站点状态](docs/v3-beta4/release.md) · [任务与交接](TASKS.md) · [AI 协作证据](docs/competition/evidence-index.md)
+
+正式发布版使用 Kerstin 本地预生成范读，首次按需获取，后续优先从缓存播放。音频按非商业学习用途提供。 [来源与许可](public/licenses/kerstin.txt)
 
 ## 学习内容
 
@@ -44,7 +46,7 @@ npm run preview -- --port 4173 --strictPort
 
 React 和 TypeScript 构成界面，Vite、Tailwind CSS 和 HashRouter 负责构建、样式和路由。`src/domain` 管理词库、判分、FSRS 和备份校验，`src/storage` 使用原生 IndexedDB 事务及迁移。Workbox 预缓存页面、语法与词汇分包、字体及图标，新 Service Worker 由应用提示用户确认后激活。SpeechSynthesis 使用设备的德语声音。
 
-旧版 200 个词条保留稳定 ID 和学习版本，Beta 3 沿用原站点的正式及演示数据库。换浏览器或设备时可通过备份迁移。提交公开测试反馈时，可记录设备及浏览器、页面、复现步骤和应用版本。学习备份包含个人进度，请保存在本机。
+旧版 200 个词条保留稳定 ID 和学习版本，Beta 4 沿用原站点的正式及演示数据库。换浏览器或设备时可通过备份迁移。提交公开测试反馈时，可记录设备及浏览器、页面、复现步骤和应用版本。学习备份包含个人进度，请保存在本机。
 
 ## 验证与项目记录
 
