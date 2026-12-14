@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta4-audio",
+  "currentStage": "v3-beta4-release",
   "stages": [
     {
       "id": "foundation",
@@ -2773,6 +2773,42 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-13T23-41-51-602Z-build.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta4-release",
+      "phase": "Wortly-V3.0",
+      "title": "Kerstin 全库合成与 Beta 4 发布",
+      "module": "静态音频与发布",
+      "coreIteration": true,
+      "allowedPaths": [
+        "scripts/audio/",
+        "scripts/prepare-release.mjs",
+        "scripts/verify-release.mjs",
+        "src/features/speech/",
+        "src/features/lexicon/WordCard.tsx",
+        "docs/competition/",
+        "docs/v3-beta4/",
+        "TASKS.md",
+        "PRODUCT.md",
+        "README.md",
+        "index.html",
+        "vite.config.ts",
+        "e2e/",
+        "package.json",
+        "public/test-guide.txt",
+        "scripts/prepare-distribution.mjs",
+        "public/licenses/kerstin.txt"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta4-release/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-14T05-25-41-710Z-e2e.json",
+        "docs/competition/test-results/2026-12-14T05-26-44-543Z-e2e.json",
+        "docs/competition/test-results/2026-12-14T05-33-08-465Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

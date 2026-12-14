@@ -1,0 +1,15 @@
+{
+  "url": "https://9c2f556a-weathered-base-ac5f.lzr13129794515.workers.dev/",
+  "buildId": "wortly-v3.0.0-beta.4-6ab0ea06e0",
+  "checkedAt": "2026-12-14T05:36:16.897Z",
+  "browser": "158.0.8127.108",
+  "files": 40,
+  "beacon": false,
+  "mp3": [
+    200,
+    200,
+    200
+  ],
+  "offlineReplay": true,
+  "levelSwitch": true
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://wortly.zrfcdlx.ccwu.cc/",
+  "buildId": "wortly-v3.0.0-beta.4-6ab0ea06e0",
+  "results": [
+    {
+      "slot": "word",
+      "code": 200,
+      "retry": 0
+    },
+    {
+      "slot": "basic",
+      "code": 200,
+      "retry": 0
+    },
+    {
+      "slot": "advanced",
+      "code": 200,
+      "retry": 0
+    }
+  ],
+  "at": "2026-12-14T14:20:54.146Z",
+  "browser": "158.0.8127.108"
+}

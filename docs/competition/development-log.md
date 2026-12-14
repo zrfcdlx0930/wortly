@@ -560,7 +560,15 @@
 - [实际工作摘要](prompt-history/v3-beta4-audio/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta4-audio/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：1d84290。
+- 已关联提交：1d84290、debec22。
+
+## v3-beta4-release · Kerstin 全库合成与 Beta 4 发布
+
+- 阶段：Wortly-V3.0；模块：静态音频与发布。
+- [实际工作摘要](prompt-history/v3-beta4-release/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta4-release/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：ba29bf3、046f016。
 
 ## 本地归档事件
 
@@ -1238,3 +1246,10 @@
 - 2026-12-13T23:39:09.116Z · visible_messages_captured · v3-beta4-audio
 - 2026-12-13T23:42:04.937Z · test_recorded · v3-beta4-audio
 - 2026-12-14T04:41:35.724Z · git_commit · v3-beta4-audio · 1d842902afd7c59378c5ba915e7a388e9fee89e7
+- 2026-12-14T04:52:31.179Z · stage_started · v3-beta4-release
+- 2026-12-14T05:02:15.722Z · visible_messages_captured · v3-beta4-release
+- 2026-12-14T05:24:09.052Z · git_commit · v3-beta4-release · ba29bf398d54e0a2f2f9e19242c21fe0bca2508c
+- 2026-12-14T05:25:43.555Z · test_recorded · v3-beta4-release
+- 2026-12-14T05:30:25.356Z · test_recorded · v3-beta4-release
+- 2026-12-14T05:31:42.619Z · git_commit · v3-beta4-release · 046f01655efa7a3bbc4fe04bcf466e98ba98d2c1
+- 2026-12-14T05:36:47.118Z · test_recorded · v3-beta4-release

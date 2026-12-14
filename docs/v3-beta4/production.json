@@ -1,0 +1,9 @@
+{
+  "worker": "weathered-base-ac5f",
+  "deployment": "cb801b25-6dee-4066-a0bf-f29ed3fbe1be",
+  "version": "9c2f556a-9c04-450c-96df-8809eb0b8242",
+  "prior": "f5e205b4-dc50-4ba5-9e6b-4060f5501e2d",
+  "percent": 100,
+  "created": "2026-12-14T12:54:09.579247Z",
+  "buildId": "wortly-v3.0.0-beta.4-6ab0ea06e0"
+}

@@ -672,3 +672,10 @@
 {"recordedAt":"2026-12-13T23:39:09.116Z","type":"visible_messages_captured","stageId":"v3-beta4-audio"}
 {"recordedAt":"2026-12-13T23:42:04.937Z","type":"test_recorded","stageId":"v3-beta4-audio","profile":"build","exitCode":0}
 {"recordedAt":"2026-12-14T04:41:35.724Z","type":"git_commit","hash":"1d842902afd7c59378c5ba915e7a388e9fee89e7","stageId":"v3-beta4-audio"}
+{"recordedAt":"2026-12-14T04:52:31.179Z","type":"stage_started","stageId":"v3-beta4-release","startHead":"debec2240264f7ff0fa2073e5494164795a7df9a"}
+{"recordedAt":"2026-12-14T05:02:15.722Z","type":"visible_messages_captured","stageId":"v3-beta4-release"}
+{"recordedAt":"2026-12-14T05:24:09.052Z","type":"git_commit","hash":"ba29bf398d54e0a2f2f9e19242c21fe0bca2508c","stageId":"v3-beta4-release"}
+{"recordedAt":"2026-12-14T05:25:43.555Z","type":"test_recorded","stageId":"v3-beta4-release","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-12-14T05:30:25.356Z","type":"test_recorded","stageId":"v3-beta4-release","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-12-14T05:31:42.619Z","type":"git_commit","hash":"046f01655efa7a3bbc4fe04bcf466e98ba98d2c1","stageId":"v3-beta4-release"}
+{"recordedAt":"2026-12-14T05:36:47.118Z","type":"test_recorded","stageId":"v3-beta4-release","profile":"e2e","exitCode":0}

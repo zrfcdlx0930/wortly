@@ -2,13 +2,13 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-beta4-audio。
+当前阶段：Wortly-V3.0；当前归档任务：v3-beta4-release。
 
-索引覆盖的内容提交：1d842902afd7c59378c5ba915e7a388e9fee89e7。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：046f01655efa7a3bbc4fe04bcf466e98ba98d2c1。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
-- 核心功能迭代候选：18/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
+- 核心功能迭代候选：19/至少 3 次；不能把安装 Bug 或归档配置充作新的核心功能。
 - 已确认完整原始 Prompt 链：0/至少 3 次。
 - Git：保留本地原始提交；远程发布状态未在此确认，未经授权不推送。
 - README：提供十分钟复现步骤；新电脑完整计时验收仍待执行。
@@ -87,6 +87,7 @@
 - **Beta 4 第一阶段：等级切换与 TTS 优化**： [Prompt](prompt-history/v3-beta4-stage1/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-stage1/work-summary.md) · [可见消息](prompt-history/v3-beta4-stage1/visible-messages-2026-12-13T05-41-40-050Z.md) · [可见消息](prompt-history/v3-beta4-stage1/visible-messages-2026-12-13T10-17-05-055Z.md) · 待手动导出
 - **Beta 4 修复卡背例句点击导致翻卡**： [Prompt](prompt-history/v3-beta4-speech-click/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-speech-click/work-summary.md) · [可见消息](prompt-history/v3-beta4-speech-click/visible-messages-2026-12-13T10-47-21-237Z.md) · 待手动导出
 - **独立德语语音库样本及播放**： [Prompt](prompt-history/v3-beta4-audio/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-audio/work-summary.md) · [可见消息](prompt-history/v3-beta4-audio/visible-messages-2026-12-13T23-39-09-112Z.md) · 待手动导出
+- **Kerstin 全库合成与 Beta 4 发布**： [Prompt](prompt-history/v3-beta4-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-release/work-summary.md) · [可见消息](prompt-history/v3-beta4-release/visible-messages-2026-12-14T05-02-15-718Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -563,6 +564,9 @@
 - [e2e](test-results/2026-12-13T10-10-49-825Z-e2e.json)：退出码 1，2026-12-13T10:10:49.825Z，220733ms；[原始输出](test-results/2026-12-13T10-10-49-825Z-e2e.log)
 - [build](test-results/2026-12-13T10-48-09-254Z-build.json)：退出码 0，2026-12-13T10:48:09.254Z，22713ms；[原始输出](test-results/2026-12-13T10-48-09-254Z-build.log)
 - [build](test-results/2026-12-13T23-41-51-602Z-build.json)：退出码 0，2026-12-13T23:41:51.602Z，13329ms；[原始输出](test-results/2026-12-13T23-41-51-602Z-build.log)
+- [e2e](test-results/2026-12-14T05-25-41-710Z-e2e.json)：退出码 1，2026-12-14T05:25:41.710Z，1840ms；[原始输出](test-results/2026-12-14T05-25-41-710Z-e2e.log)
+- [e2e](test-results/2026-12-14T05-26-44-543Z-e2e.json)：退出码 1，2026-12-14T05:26:44.543Z，220807ms；[原始输出](test-results/2026-12-14T05-26-44-543Z-e2e.log)
+- [e2e](test-results/2026-12-14T05-33-08-465Z-e2e.json)：退出码 0，2026-12-14T05:33:08.465Z，218648ms；[原始输出](test-results/2026-12-14T05-33-08-465Z-e2e.log)
 
 ## 快速入口
 

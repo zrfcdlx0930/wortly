@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v3-beta4-release",
+  "capturedAt": "2026-12-14T05:02:15.718Z",
+  "completeRawConversation": false,
+  "sourceKind": "当前聊天可见消息摘录，原始对话待手动导出",
+  "sourceThreadId": "01a26dda-6baa-7923-83a7-33cf80dd0962",
+  "sourceInputSha256": "66bf552d3dc89337855fb2e51a8162d9faa09e5ac89c26ce3b7077dab47b626e",
+  "messages": [
+    {
+      "role": "user",
+      "sourceMessageId": null,
+      "sourceTurnStartedAt": null,
+      "text": "我喜欢这个kerstin读的，就只生成这个kerstin的就行，其他要付费的别碰，生成之后连同之前的升级，把整个项目更新到github和云上，发布网站\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": null,
+      "sourceTurnStartedAt": null,
+      "text": "我会在 Windows 上沿用已经验证的 Kerstin 合成环境，核对当前 GitHub 仓库、云端站点和音色许可。你已授权全量生成和发布，我会只用 Kerstin，先确认公开分发条件，再验证升级、备份和线上版本。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": null,
+      "sourceTurnStartedAt": null,
+      "text": "已确认 GitHub 和 Cloudflare 当前都对应 Beta 3。全库合成只使用本地 Kerstin，另补了名词隐藏冠词时的读音，避免翻卡前泄露答案。扫描还发现 25 条文本含模型不支持的音素标记，我已补上转换规则，相关借词会单独列入试听记录。",
+      "textRedacted": false
+    }
+  ]
+}

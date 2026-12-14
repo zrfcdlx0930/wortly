@@ -1,0 +1,22 @@
+{
+  "buildId": "wortly-v3.0.0-beta.4-6ab0ea06e0",
+  "sourceCommit": "046f01655efa7a3bbc4fe04bcf466e98ba98d2c1",
+  "zipSha256": "b64f99d3cec4305dcb09e1fed768690dee444557c29c3e331922efd387da1a42",
+  "zipBytes": 244295193,
+  "voice": "de_DE-kerstin-low",
+  "audioFiles": 13859,
+  "wordsByLevel": {
+    "A1": 650,
+    "A2": 650,
+    "B1": 1100,
+    "B2": 1600
+  },
+  "slots": {
+    "basic": 4000,
+    "advanced": 4000,
+    "word": 4000,
+    "bare": 1881
+  },
+  "files": 13892,
+  "audioBytes": 235395360
+}
