@@ -137,12 +137,16 @@ function AppShell({ previousPath }: { previousPath: RefObject<string> }) {
       </a>
       <header className="app-header">
         <Link className="brand" to="/" aria-label="Wortly 学习首页">
-          <img
-            src={`${import.meta.env.BASE_URL}icons/wortly.svg`}
-            width="36"
-            height="36"
-            alt=""
-          />
+          <svg className="print-mark" viewBox="0 0 48 46" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M1 14h10l6 19 6-16h4l5 16 6-19h9L37 45h-9l-4-12-4 12h-9Z"
+            />
+            <g fill="var(--vermillion)">
+              <circle cx="13" cy="6" r="5" />
+              <circle cx="35" cy="6" r="5" />
+            </g>
+          </svg>
           <span>
             Wortly<span className="brand-dot">.</span>
           </span>

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta4-release",
+  "currentStage": "v3-satz",
   "stages": [
     {
       "id": "foundation",
@@ -2810,6 +2810,40 @@
         "docs/competition/test-results/2026-12-14T05-26-44-543Z-e2e.json",
         "docs/competition/test-results/2026-12-14T05-33-08-465Z-e2e.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-satz",
+      "phase": "Wortly-V3.0",
+      "title": "本地自主设计实验",
+      "module": "前端界面与交互",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/styles/",
+        "src/app/",
+        "src/components/",
+        "src/pages/",
+        "src/features/grammar/",
+        "src/features/lexicon/",
+        "src/features/learning/",
+        "src/features/review/",
+        "src/features/gender/",
+        "src/features/speech/SpeechSettings.tsx",
+        "src/features/backup/BackupPanel.tsx",
+        "src/main.tsx",
+        "index.html",
+        "public/appearance-init.js",
+        "public/icons/",
+        "TASKS.md",
+        "docs/satz/",
+        "e2e/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-satz/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

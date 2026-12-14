@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { ArrowRight } from '@phosphor-icons/react'
 import { Link, useParams } from 'react-router-dom'
 import { BackLink, PageHeading } from '../../components/ui'
@@ -19,6 +20,7 @@ import { ContentPreviewNotice } from './PreviewPage'
 import { partOfSpeechLabel } from './labels'
 
 export function ThemePage() {
+  const [query, setQuery] = useState('')
   const { themeId } = useParams()
   const { snapshot, ready, error } = useLearning()
   if (!ready || error) return <LearningStorageStatus />
@@ -37,6 +39,14 @@ export function ThemePage() {
   const words = wordsAtLevel(previewEntries, level).filter(
     (entry) => !theme || entry.themeId === theme.id,
   )
+  const term = query.trim().toLocaleLowerCase('de')
+  const matches = term
+    ? words.filter(
+        (entry) =>
+          entry.lemma.toLocaleLowerCase('de').includes(term) ||
+          entry.meaningsZh.some((meaning) => meaning.includes(term)),
+      )
+    : words
   const published = words.filter(isFormalStudyWord).length
   const candidates = words.length - published
   const beta = formalStudyEntries.length > publishedLexicon.length
@@ -51,30 +61,44 @@ export function ThemePage() {
         <ContentPreviewNotice published={candidates === 0} />
       )}
       {words.length ? (
-        <ul className="entry-list">
-          {words.map((entry) => (
-            <li key={entry.id}>
-              <Link
-                className="entry-link"
-                to={`/words/${entry.id}${theme ? `?theme=${theme.id}` : ''}`}
-              >
-                <div>
-                  <h2 lang="de">
-                    {entry.partOfSpeech === 'noun' &&
-                    entry.grammar.article.state === 'provided'
-                      ? `${entry.grammar.article.value} `
-                      : ''}
-                    {entry.lemma}
-                  </h2>
-                  <p>
-                    {partOfSpeechLabel(entry)} · {entry.meaningsZh.join('；')}
-                  </p>
-                </div>
-                <ArrowRight size={20} aria-hidden="true" />
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <>
+          <div className="word-search">
+            <input
+              type="search"
+              aria-label="搜索当前词表"
+              placeholder="输入德语单词或中文释义"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+            />
+            <span role="status">
+              {matches.length ? matches.length + ' 词' : '没有匹配的词'}
+            </span>
+          </div>
+          <ul className="entry-list">
+            {matches.map((entry) => (
+              <li key={entry.id}>
+                <Link
+                  className="entry-link"
+                  to={`/words/${entry.id}${theme ? `?theme=${theme.id}` : ''}`}
+                >
+                  <div>
+                    <h2 lang="de">
+                      {entry.partOfSpeech === 'noun' &&
+                      entry.grammar.article.state === 'provided'
+                        ? `${entry.grammar.article.value} `
+                        : ''}
+                      {entry.lemma}
+                    </h2>
+                    <p>
+                      {partOfSpeechLabel(entry)} · {entry.meaningsZh.join('；')}
+                    </p>
+                  </div>
+                  <ArrowRight size={20} aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
       ) : (
         <section className="empty-theme">
           <h2>{level} · 暂无词条</h2>

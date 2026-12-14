@@ -6,7 +6,8 @@ import {
   Check,
 } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
-import { InitialStateNotice, PageHeading, Progress } from '../components/ui'
+import { Berlin } from '../components/Berlin'
+import { Progress } from '../components/ui'
 import { learningStats, dailyPlan } from '../domain/learning/engine'
 import { localDay } from '../domain/learning/model'
 import { useLearning } from '../features/learning/context'
@@ -61,23 +62,28 @@ export function HomePage() {
   })
   return (
     <div className="home-page">
-      <PageHeading
-        title="Hallo，今天也见面了。"
-        description="每天一点德语，让新的世界近一点。"
-      >
-        <span className="welcome-stamp" lang="de">
-          Schön, dass du da bist.
-        </span>
-      </PageHeading>
-      {!Object.keys(data.progress).length && !active && showNewWordIntro && (
-        <InitialStateNotice>
-          先从每日新词开始，也可以按主题浏览词汇。
-        </InitialStateNotice>
-      )}
+      <div className="panorama">
+        <div className="salutation">
+          <time dateTime={day} lang="de">
+            {new Date(day + 'T12:00:00').toLocaleDateString('de-DE', {
+              weekday: 'long',
+              day: 'numeric',
+              month: 'long',
+            })}
+          </time>
+          <h1 aria-label="Hallo，今天也见面了。">
+            <span lang="de">
+              Hallo<i>.</i>
+            </span>
+            今天也见面了。
+          </h1>
+        </div>
+        <Berlin level={level} />
+      </div>
       <div className="home-grid">
         <section className="daily-card" aria-labelledby="daily-title">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-            <h2 id="daily-title">今天的几个新朋友</h2>
+            <h2 id="daily-title">今日新词</h2>
             <StudyLevelSelector />
           </div>
           {showNewWordIntro && (
@@ -85,22 +91,23 @@ export function HomePage() {
           )}
           <div className="daily-count">
             <strong>{stats.newWords}</strong>
-            <span>/ {data.goal} 词 · 今日首次学习</span>
+            <span>/ {data.goal} 词</span>
           </div>
+
+          {(active || stats.newWords > 0 || showNewWordIntro) && (
+            <p className="daily-empty-status initial-state-notice">
+              {active
+                ? '未完成会话已保存，随时继续。'
+                : stats.newWords
+                  ? `今日已完成${stats.newWords}词首次学习`
+                  : '今日尚未开始'}
+            </p>
+          )}
           <Progress
             value={stats.newWords}
             max={data.goal}
             label="今日首次学习进度"
           />
-          {(active || stats.newWords > 0 || showNewWordIntro) && (
-            <p className="daily-empty-status">
-              {active
-                ? '未完成会话已保存，随时继续。'
-                : stats.newWords
-                  ? `今日已完成${stats.newWords}词首次学习`
-                  : '今日尚未开始，先认识几个新词。'}
-            </p>
-          )}
           <Link
             className="button button-primary"
             to={next ? nextPath : '/library'}
@@ -124,7 +131,7 @@ export function HomePage() {
             {stats.newWords >= data.goal
               ? '今日新词目标已完成。'
               : hasNewWords
-                ? `当前计划${plan.wordIds.length}词 · 完成不代表长期掌握`
+                ? `今日计划 ${plan.wordIds.length} 词`
                 : !pool.length
                   ? '暂无已发布词条，正式入口显示空状态。'
                   : newWordPool.length
@@ -151,9 +158,24 @@ export function HomePage() {
               <span className="muted text-sm">
                 {reviews.nextDue
                   ? `下一次：${formatReviewTime(reviews.nextDue)}`
-                  : '暂无到期词 · 点击查看复习计划'}
+                  : '查看复习计划'}
               </span>
             </div>
+            <ArrowUpRight className="side-arrow" size={22} aria-hidden="true" />
+          </Link>
+          <Link className="home-library-entry" to="/library">
+            <span className="section-icon">
+              <Books size={24} aria-hidden="true" />
+            </span>
+            <div>
+              <h2>主题词库</h2>
+              <p>浏览词汇、词卡与例句</p>
+            </div>
+            <ArrowUpRight
+              className="home-library-arrow"
+              size={20}
+              aria-hidden="true"
+            />
           </Link>
           <section
             className="streak-card"
@@ -162,7 +184,7 @@ export function HomePage() {
             <div className="streak-title">
               <Fire size={24} weight="duotone" aria-hidden="true" />
               <h2>
-                一点一滴，连续 <strong>{stats.streak}</strong> 天
+                连续 <strong>{stats.streak}</strong> 天
               </h2>
             </div>
             <div className="week-row">
@@ -185,28 +207,9 @@ export function HomePage() {
                 ),
               )}
             </div>
-            <p>
-              {stats.streak
-                ? '按实际答题日期累计，继续按自己的节奏。'
-                : '还没有连续学习记录，从第一天开始。'}
-            </p>
           </section>
         </div>
       </div>
-      <Link className="home-library-entry" to="/library">
-        <span className="section-icon">
-          <Books size={24} aria-hidden="true" />
-        </span>
-        <div>
-          <h2>主题词库</h2>
-          <p>按生活主题浏览词汇、例句与词卡。</p>
-        </div>
-        <ArrowUpRight
-          className="home-library-arrow"
-          size={20}
-          aria-hidden="true"
-        />
-      </Link>
     </div>
   )
 }

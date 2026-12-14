@@ -568,7 +568,15 @@
 - [实际工作摘要](prompt-history/v3-beta4-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta4-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：ba29bf3、046f016。
+- 已关联提交：ba29bf3、046f016、1e4509d。
+
+## v3-satz · 本地自主设计实验
+
+- 阶段：Wortly-V3.0；模块：前端界面与交互。
+- [实际工作摘要](prompt-history/v3-satz/work-summary.md)
+- [原始 Prompt](prompt-history/v3-satz/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1253,3 +1261,4 @@
 - 2026-12-14T05:30:25.356Z · test_recorded · v3-beta4-release
 - 2026-12-14T05:31:42.619Z · git_commit · v3-beta4-release · 046f01655efa7a3bbc4fe04bcf466e98ba98d2c1
 - 2026-12-14T05:36:47.118Z · test_recorded · v3-beta4-release
+- 2026-12-14T14:54:15.387Z · stage_started · v3-satz

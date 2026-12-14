@@ -38,6 +38,7 @@ export function RecordsPage() {
   return (
     <div className="records-page">
       <PageHeading
+        german="Lernbilanz"
         title="每一步，都留下印记。"
         description="从第一词开始积累，按照自己的节奏慢慢来。"
       />

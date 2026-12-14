@@ -124,7 +124,7 @@ test('等级浮层键盘选择、外部关闭和首屏布局', async ({ page }, 
     page.getByRole('complementary', { name: '应用缓存提示' }),
   ).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
-  const daily = page.getByRole('region', { name: '今天的几个新朋友' })
+  const daily = page.getByRole('region', { name: '今日新词' })
   const originalCard = await daily.boundingBox()
   const originalPage = await pageGeometry(page)
   await control.focus()

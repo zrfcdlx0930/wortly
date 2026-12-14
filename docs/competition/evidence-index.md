@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-beta4-release。
+当前阶段：Wortly-V3.0；当前归档任务：v3-satz。
 
-索引覆盖的内容提交：046f01655efa7a3bbc4fe04bcf466e98ba98d2c1。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：1e4509ddeb99ac198a63702e7fade4134e501b69。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -88,6 +88,7 @@
 - **Beta 4 修复卡背例句点击导致翻卡**： [Prompt](prompt-history/v3-beta4-speech-click/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-speech-click/work-summary.md) · [可见消息](prompt-history/v3-beta4-speech-click/visible-messages-2026-12-13T10-47-21-237Z.md) · 待手动导出
 - **独立德语语音库样本及播放**： [Prompt](prompt-history/v3-beta4-audio/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-audio/work-summary.md) · [可见消息](prompt-history/v3-beta4-audio/visible-messages-2026-12-13T23-39-09-112Z.md) · 待手动导出
 - **Kerstin 全库合成与 Beta 4 发布**： [Prompt](prompt-history/v3-beta4-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-release/work-summary.md) · [可见消息](prompt-history/v3-beta4-release/visible-messages-2026-12-14T05-02-15-718Z.md) · 待手动导出
+- **本地自主设计实验**： [Prompt](prompt-history/v3-satz/original-prompt.txt) · [工作摘要](prompt-history/v3-satz/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

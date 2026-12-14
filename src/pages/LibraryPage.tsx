@@ -40,6 +40,7 @@ export function LibraryPage() {
   return (
     <div className="library-page">
       <PageHeading
+        german="Wortschatz"
         title="把德语，放进生活。"
         description={
           beta

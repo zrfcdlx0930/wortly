@@ -47,7 +47,9 @@ export function PageHeading({
   title,
   description,
   children,
+  german,
 }: {
+  german?: string
   title: string
   description: string
   children?: ReactNode
@@ -55,6 +57,11 @@ export function PageHeading({
   return (
     <div className="page-heading">
       <div>
+        {german && (
+          <span className="chapter" lang="de">
+            {german}
+          </span>
+        )}
         <h1>{title}</h1>
         <p>{description}</p>
       </div>

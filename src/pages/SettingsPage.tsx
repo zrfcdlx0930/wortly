@@ -18,6 +18,7 @@ export function SettingsPage() {
     <>
       <BackLink />
       <PageHeading
+        german="Einstellungen"
         title="按照自己的节奏。"
         description="每日目标、学习记录与语音偏好保存在当前浏览器，可导出JSON备份。"
       />

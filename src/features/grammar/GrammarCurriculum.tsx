@@ -1,16 +1,4 @@
-import {
-  ArrowRight,
-  ArrowsLeftRight,
-  Article,
-  Clock,
-  Compass,
-  Lightning,
-  ListNumbers,
-  Play,
-  TextAa,
-  TreeStructure,
-  UserCircle,
-} from '@phosphor-icons/react'
+import { ArrowRight, ArrowsLeftRight, Play } from '@phosphor-icons/react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { BackLink, Button, DemoNotice, PageHeading } from '../../components/ui'
 import {
@@ -25,14 +13,14 @@ import type { GrammarProgress } from '../../domain/grammar/progress'
 import { useLearning } from '../learning/context'
 
 const moduleDetails = {
-  nouns: [Article, '名词的性、数与冠词'],
-  verbs: [Lightning, '人称变位、助动词与动词搭配'],
-  adjectives: [TextAa, '形容词词尾、比较与最高级'],
-  pronouns: [UserCircle, '用代词指人、指物与回指'],
-  prepositions: [Compass, '地点、方向与介词支配的格'],
-  tenses: [Clock, '现在、过去与将来的表达'],
-  sentences: [ListNumbers, '动词位置、主从句与连接词'],
-  advanced: [TreeStructure, '被动、虚拟式与进阶结构'],
+  nouns: ['der', '名词的性、数与冠词'],
+  verbs: ['ist', '人称变位、助动词与动词搭配'],
+  adjectives: ['-er', '形容词词尾、比较与最高级'],
+  pronouns: ['ich', '用代词指人、指物与回指'],
+  prepositions: ['für', '地点、方向与介词支配的格'],
+  tenses: ['war', '现在、过去与将来的表达'],
+  sentences: ['weil', '动词位置、主从句与连接词'],
+  advanced: ['wäre', '被动、虚拟式与进阶结构'],
 } as const
 const levels = ['全部', ...curriculumLevels] as const
 
@@ -280,6 +268,7 @@ export function GrammarCurriculum({
     <div className="grammar-center">
       <div className="grammar-center-heading">
         <PageHeading
+          german="Grammatik"
           title={demo ? '语法学习 · 课程演示' : '语法学习'}
           description={
             demo
@@ -340,7 +329,7 @@ export function GrammarCurriculum({
         </div>
         <ul className="grammar-module-grid">
           {grammarCurriculum.map(({ id, title }) => {
-            const [Icon, description] = moduleDetails[id]
+            const [type, description] = moduleDetails[id]
             const points = curriculumPoints.filter(
               (item) =>
                 item.moduleId === id && (!level || item.level === level),
@@ -356,8 +345,8 @@ export function GrammarCurriculum({
                   className="grammar-module-card"
                   to={`${base}/modules/${id}${search}`}
                 >
-                  <span className="section-icon">
-                    <Icon size={22} weight="duotone" aria-hidden="true" />
+                  <span className="type-sample" lang="de" aria-hidden="true">
+                    {type}
                   </span>
                   <h3>{title}</h3>
                   <p>{description}</p>

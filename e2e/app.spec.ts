@@ -272,7 +272,7 @@ test.describe('窄屏深色底栏', () => {
     await expect
       .poll(() => thumb.evaluate((el) => el.getAnimations().length))
       .toBe(0)
-    await expect(thumb).toHaveCSS('background-color', 'rgb(32, 54, 71)')
+    await expect(thumb).toHaveCSS('background-color', 'rgb(255, 218, 119)')
     await nav.screenshot({
       path: testInfo.outputPath('bottom-nav-dark-mobile.png'),
     })

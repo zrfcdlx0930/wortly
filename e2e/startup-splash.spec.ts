@@ -5,7 +5,7 @@ const frame = '.startup-splash__frame'
 const appReady = '#main-content[aria-busy="false"]'
 
 for (const [theme, width, height, color] of [
-  ['light', 1440, 900, 'rgb(245, 246, 244)'],
+  ['light', 1440, 900, 'rgb(247, 244, 234)'],
   ['dark', 320, 568, 'rgb(16, 25, 35)'],
 ] as const) {
   test(`应用脚本未到达时，${width}px ${theme} 开屏按时退出`, async ({

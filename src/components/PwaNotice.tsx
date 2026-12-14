@@ -45,6 +45,9 @@ export function PwaNotice({ reload = reloadPage }: { reload?: () => void }) {
   return (
     <aside
       className="pwa-inline"
+      data-cached={
+        offlineReady && online && !needRefresh && !error && !pendingReload
+      }
       aria-label="应用缓存提示"
       data-app-build={import.meta.env.VITE_APP_BUILD ?? 'phase06'}
     >

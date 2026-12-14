@@ -6,6 +6,7 @@ import './styles/app.css'
 import { App } from './app/App'
 import { loadBetaVocabulary } from './domain/lexicon/catalog'
 import './styles/theme.css'
+import './styles/satz.css'
 import { initializeTheme } from './features/appearance/theme'
 import { initializeInstall } from './features/pwa/install'
 

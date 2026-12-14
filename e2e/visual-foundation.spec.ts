@@ -22,11 +22,11 @@ for (const width of [1366, 320, 390]) {
       await expect(page.locator('main')).toHaveAttribute('aria-busy', 'false')
       await expect(page.locator('html')).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(245, 246, 244)' : 'rgb(16, 25, 35)',
+        mode === 'light' ? 'rgb(247, 244, 234)' : 'rgb(16, 25, 35)',
       )
       await expect(page.locator('body')).toHaveCSS(
         'color',
-        mode === 'light' ? 'rgb(23, 43, 58)' : 'rgb(230, 237, 243)',
+        mode === 'light' ? 'rgb(24, 36, 33)' : 'rgb(249, 243, 222)',
       )
       await page.screenshot({
         path: `docs/public-release/screenshots/word-states/${width}-${mode}-home.png`,

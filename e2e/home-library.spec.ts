@@ -10,7 +10,7 @@ for (const [width, height] of [
   [1366, 768],
   [1920, 1080],
 ] as const) {
-  test(`${width}x${height} 普鲁士蓝：双主题、主操作与词库导航`, async ({
+  test(`${width}x${height} Satz：双主题、主操作与词库导航`, async ({
     page,
   }, testInfo) => {
     test.setTimeout(120000)
@@ -37,27 +37,27 @@ for (const [width, height] of [
       await expect(page.locator('.streak-card')).toHaveCount(1)
       await expect(page.locator('html')).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(245, 246, 244)' : 'rgb(16, 25, 35)',
+        mode === 'light' ? 'rgb(247, 244, 234)' : 'rgb(16, 25, 35)',
       )
       const start = page.getByRole('link', { name: '开始学习', exact: true })
       await expect(start).toHaveAttribute('href', '#/learn')
       await expect(start).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(4, 50, 83)' : 'rgb(155, 198, 230)',
+        mode === 'light' ? 'rgb(24, 36, 33)' : 'rgb(255, 218, 119)',
       )
       await expect(start).toHaveCSS(
         'color',
-        mode === 'light' ? 'rgb(255, 255, 255)' : 'rgb(16, 34, 52)',
+        mode === 'light' ? 'rgb(255, 253, 246)' : 'rgb(16, 25, 35)',
       )
       await start.hover()
       await expect(start).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(11, 70, 110)' : 'rgb(179, 215, 239)',
+        mode === 'light' ? 'rgb(50, 76, 65)' : 'rgb(255, 232, 170)',
       )
       await page.mouse.move(1, 1)
       await expect(start).toHaveCSS(
         'background-color',
-        mode === 'light' ? 'rgb(4, 50, 83)' : 'rgb(155, 198, 230)',
+        mode === 'light' ? 'rgb(24, 36, 33)' : 'rgb(255, 218, 119)',
       )
       const button = await start.boundingBox(),
         nav = await page
