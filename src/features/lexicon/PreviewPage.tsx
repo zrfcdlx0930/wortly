@@ -32,7 +32,39 @@ export function ContentPreviewNotice({
 export function PreviewPage() {
   const navigate = useNavigate()
   const start = useRef<{ x: number; y: number } | null>(null)
+  const layout = useRef<HTMLDivElement>(null)
   const controls = useRef<HTMLElement>(null)
+  const { wordId } = useParams()
+  function release() {
+    start.current = null
+    layout.current!.removeAttribute('data-swiping')
+    layout.current!.style.removeProperty('--offset')
+  }
+  useEffect(() => {
+    const list = layout.current
+    if (!list) return
+    // 只拦截横向单指拖动，保留选词、纵向滚动和双指缩放。
+    function drag(event: TouchEvent) {
+      if (!start.current || event.touches.length !== 1 || !event.cancelable)
+        return
+      const finger = event.touches[0]!
+      const dx = finger.clientX - start.current.x
+      if (
+        Math.abs(dx) < 8 ||
+        Math.abs(dx) < 2 * Math.abs(finger.clientY - start.current.y)
+      )
+        return
+      event.preventDefault()
+      const el = layout.current!
+      el.dataset.swiping = ''
+      el.style.setProperty(
+        '--offset',
+        Math.max(-44, Math.min(44, dx * 0.32)) + 'px',
+      )
+    }
+    list.addEventListener('touchmove', drag, { passive: false })
+    return () => list.removeEventListener('touchmove', drag)
+  }, [wordId])
   useEffect(() => {
     function step(event: KeyboardEvent) {
       if (
@@ -57,7 +89,6 @@ export function PreviewPage() {
     document.addEventListener('keydown', step)
     return () => document.removeEventListener('keydown', step)
   }, [])
-  const { wordId } = useParams()
   const [query] = useSearchParams()
   const entry = wordId ? findEntry(wordId) : undefined
   if (!catalog.ok || !entry)
@@ -94,6 +125,7 @@ export function PreviewPage() {
       />
       <ContentPreviewNotice published={isFormalStudyWord(entry)} />
       <div
+        ref={layout}
         className="preview-layout"
         onTouchStart={(event) => {
           const target = event.target as Element
@@ -105,12 +137,10 @@ export function PreviewPage() {
               ? { x: touch.clientX, y: touch.clientY }
               : null
         }}
-        onTouchCancel={() => {
-          start.current = null
-        }}
+        onTouchCancel={release}
         onTouchEnd={(event) => {
           const origin = start.current
-          start.current = null
+          release()
           if (!origin || window.getSelection()?.isCollapsed === false) return
           const touch = event.changedTouches[0]!
           const dx = touch.clientX - origin.x

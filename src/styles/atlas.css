@@ -179,7 +179,6 @@
 }
 .panorama .salutation {
   padding: 20px 3.6%;
-  pointer-events: none;
 }
 .salutation h1 span {
   font-size: clamp(5rem, 9.7vw, 9.4rem);
@@ -1214,5 +1213,50 @@ dialog.atlas-sheet::backdrop {
   }
   .panorama .station span:not(.sr-only) {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .preview-layout .flip3d-scene {
+    translate: var(--offset, 0px) 0;
+    transition:
+      translate 260ms var(--ease),
+      transform 260ms var(--ease);
+  }
+  .preview-layout[data-swiping] .flip3d-scene {
+    transition: none;
+  }
+  .preview-layout .flip3d-card {
+    overflow-x: clip;
+    overflow-clip-margin: 6px;
+  }
+}
+
+/* 缓存通知占一行时收紧留白，不让学习入口或日历挤出首屏。 */
+@media (min-width: 1024px) and (min-height: 851px) and (max-height: 975px) {
+  .main-content:has(.pwa-inline) .home-grid {
+    padding-block: 16px;
+  }
+  .main-content:has(.pwa-inline) .panorama {
+    min-height: 30vh;
+    margin-top: 7px;
+  }
+  .main-content:has(.pwa-inline) .panorama .berlin {
+    width: min(70%, 86vh);
+  }
+}
+
+@media (min-width: 1024px) and (min-height: 841px) and (max-height: 975px) {
+  .main-content:has(.pwa-inline) .records-page .record-stats section {
+    padding-block: 12px;
+  }
+  .main-content:has(.pwa-inline) .records-page .page-heading {
+    padding-block: 0 10px;
+  }
+  .main-content:has(.pwa-inline) .records-page .chapter {
+    font-size: clamp(3rem, 7.5vh, 4.25rem);
+  }
+  .main-content:has(.pwa-inline) .records-page .initial-state-notice {
+    margin-bottom: 10px;
   }
 }

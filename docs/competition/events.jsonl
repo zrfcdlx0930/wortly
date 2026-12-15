@@ -693,3 +693,6 @@
 {"recordedAt":"2026-12-15T04:40:04.788Z","type":"visible_messages_captured","stageId":"v3-satz-motion"}
 {"recordedAt":"2026-12-15T04:41:57.807Z","type":"git_commit","hash":"09a1bf65163010c4bcbbc4228a4386b8dc194f41","stageId":"v3-satz-motion"}
 {"recordedAt":"2026-12-15T05:01:05.337Z","type":"stage_started","stageId":"v3-satz-atlas","startHead":"b673afe090dc31887702bef13bbffbd680482c1b"}
+{"recordedAt":"2026-12-15T09:54:05.723Z","type":"git_commit","hash":"15192a3988c2c8cbe7a461d7f221cc91f596a919","stageId":"v3-satz-atlas"}
+{"recordedAt":"2026-12-15T10:00:04.351Z","type":"test_recorded","stageId":"v3-satz-atlas","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-12-15T10:02:01.613Z","type":"visible_messages_captured","stageId":"v3-satz-atlas"}

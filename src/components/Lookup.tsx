@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import {
   MagnifyingGlass,
   ArrowRight,
@@ -21,7 +21,6 @@ const fold = (value: string) =>
     .replaceAll('ü', 'ue')
 export function Lookup() {
   const [open, setOpen] = useState(false)
-  const location = useLocation()
   useEffect(() => {
     const shortcut = (e: KeyboardEvent) => {
       if (
@@ -37,8 +36,13 @@ export function Lookup() {
       e.preventDefault()
       setOpen(true)
     }
+    const dismiss = () => setOpen(false)
     document.addEventListener('keydown', shortcut)
-    return () => document.removeEventListener('keydown', shortcut)
+    window.addEventListener('popstate', dismiss)
+    return () => {
+      document.removeEventListener('keydown', shortcut)
+      window.removeEventListener('popstate', dismiss)
+    }
   }, [])
   return (
     <>
@@ -55,11 +59,7 @@ export function Lookup() {
         <kbd aria-hidden="true">/</kbd>
       </button>
       {open && (
-        <AtlasSheet
-          key={location.key}
-          title="查词与语法"
-          dismiss={() => setOpen(false)}
-        >
+        <AtlasSheet title="查词与语法" dismiss={() => setOpen(false)}>
           <LookupBody close={() => setOpen(false)} />
         </AtlasSheet>
       )}

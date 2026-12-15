@@ -2908,7 +2908,9 @@
       "prompts": [
         "docs/competition/prompt-history/v3-satz-atlas/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-15T09-55-02-916Z-e2e.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

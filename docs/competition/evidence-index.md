@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-satz-atlas。
 
-索引覆盖的内容提交：b673afe090dc31887702bef13bbffbd680482c1b。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：15192a3988c2c8cbe7a461d7f221cc91f596a919。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -90,7 +90,7 @@
 - **Kerstin 全库合成与 Beta 4 发布**： [Prompt](prompt-history/v3-beta4-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-release/work-summary.md) · [可见消息](prompt-history/v3-beta4-release/visible-messages-2026-12-14T05-02-15-718Z.md) · 待手动导出
 - **本地自主设计实验**： [Prompt](prompt-history/v3-satz/original-prompt.txt) · [工作摘要](prompt-history/v3-satz/work-summary.md) · [可见消息](prompt-history/v3-satz/visible-messages-2026-12-14T15-16-23-446Z.md) · 待手动导出
 - **Satz动效与交互反馈**： [Prompt](prompt-history/v3-satz-motion/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-motion/work-summary.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-48-37-847Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-57-55-426Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-15T04-40-04-784Z.md) · 待手动导出
-- **Satz城市图鉴与学习交互实验**： [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-atlas/work-summary.md) · 可见消息待保存 · 待手动导出
+- **Satz城市图鉴与学习交互实验**： [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-atlas/work-summary.md) · [可见消息](prompt-history/v3-satz-atlas/visible-messages-2026-12-15T10-02-01-609Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -572,6 +572,7 @@
 - [e2e](test-results/2026-12-14T05-33-08-465Z-e2e.json)：退出码 0，2026-12-14T05:33:08.465Z，218648ms；[原始输出](test-results/2026-12-14T05-33-08-465Z-e2e.log)
 - [e2e](test-results/2026-12-14T15-10-18-230Z-e2e.json)：退出码 0，2026-12-14T15:10:18.230Z，261060ms；[原始输出](test-results/2026-12-14T15-10-18-230Z-e2e.log)
 - [e2e](test-results/2026-12-14T23-41-53-106Z-e2e.json)：退出码 0，2026-12-14T23:41:53.106Z，215351ms；[原始输出](test-results/2026-12-14T23-41-53-106Z-e2e.log)
+- [e2e](test-results/2026-12-15T09-55-02-916Z-e2e.json)：退出码 1，2026-12-15T09:55:02.916Z，301428ms；[原始输出](test-results/2026-12-15T09-55-02-916Z-e2e.log)
 
 ## 快速入口
 

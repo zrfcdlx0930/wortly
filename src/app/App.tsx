@@ -160,7 +160,7 @@ function AppShell({ previousPath }: { previousPath: RefObject<string> }) {
             ready &&
             !error &&
             !isLearning &&
-            pathname !== '/demo' && <Lookup key={pathname} />}
+            pathname !== '/demo' && <Lookup />}
           <span className="level-tag">
             {ready
               ? `德语 ${snapshot?.selectedLevel ?? defaultStudyLevel}`

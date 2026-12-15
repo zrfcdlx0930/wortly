@@ -57,6 +57,8 @@ for (const w of [320, 390, 1366]) {
     })
     test('四景切换、外观、日历、搜索、目录与无障碍', async ({ page }) => {
       test.setTimeout(90000)
+      const errors: string[] = []
+      page.on('pageerror', (e) => errors.push(e.message))
       await page.goto('/#/')
       await page.getByRole('button', { name: '知道了' }).tap()
       for (const name of ['Hamburg', 'Köln', 'München', 'Berlin']) {
@@ -106,6 +108,9 @@ for (const w of [320, 390, 1366]) {
       await expect(text).toBeFocused()
       await expect(target).toHaveAttribute('aria-current', 'location')
       await check()
+      await page.getByRole('link', { name: '学习记录', exact: true }).tap()
+      await expect(page.locator('.records-page')).toBeVisible()
+      expect(errors).toEqual([])
       expect(
         await page.evaluate(
           () => document.documentElement.scrollWidth <= innerWidth,
@@ -140,6 +145,10 @@ test('浏览词卡左右滑动换词，点按仍能翻卡', async ({ page, conte
     await expect(page).toHaveURL(sign === -1 ? /wl-0002$/ : /wl-0001$/)
   }
   await face.click({ position: { x: 30, y: 32 } })
+  await expect(page.locator('.preview-layout')).not.toHaveAttribute(
+    'data-swiping',
+    '',
+  )
   await expect(page.locator('.flip3d-card')).toHaveAttribute(
     'data-face',
     'back',

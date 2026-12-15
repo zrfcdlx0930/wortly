@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { RefObject } from 'react'
 import {
   Link,
@@ -51,10 +51,11 @@ function Explanation({ point }: { point: GrammarPoint }) {
   const content = useRef<HTMLElement>(null)
   const [section, select] = useState(0)
   const [expanded, toggle] = useState(false)
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (chapters.length < 2) return
-    const headings = Array.from(content.current!.querySelectorAll('h2'))
-    const scroller = content.current!.closest('main')
+    const lesson = content.current!
+    const headings = Array.from(lesson.querySelectorAll('h2'))
+    const scroller = lesson.closest('main')
     let frame = 0
     function measure() {
       frame = 0
@@ -68,7 +69,7 @@ function Explanation({ point }: { point: GrammarPoint }) {
         : window.innerHeight
       if (
         last.getBoundingClientRect().top < bottom - 52 &&
-        content.current!.getBoundingClientRect().bottom <= bottom + 1
+        lesson.getBoundingClientRect().bottom <= bottom + 1
       )
         index = headings.length - 1
       select(index)

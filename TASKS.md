@@ -231,3 +231,5 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 沿用本地 codex/v3-satz，起点 b673afe。验收四幅可切换城市场景、双语检索及语法跳转、词卡自测和旁路操作、学习日历、章节导航。桌面与触屏检查浅深主题、键盘、减少动效、数据隔离及离线。仅作前端和本地预览实验，不更改词库、评分和存储，不合并、不封包、不推送、不部署。
 
 [图鉴验收与运行实录](docs/satz-atlas/README.md) · [定向浏览器复测](docs/satz-atlas/atlas-retest.log) · [本阶段开发记录](docs/competition/prompt-history/v3-satz-atlas/work-summary.md)。完整回归及修订结果以验收记录和阶段 JSON 实际引用为准。
+
+首笔实现 15192a3，修订内容及检查点见本地分支 Git 记录。[全量初测](docs/competition/test-results/2026-12-15T09-55-02-916Z-e2e.log) 的 3 个失败项已在 [最终专项](docs/satz-atlas/atlas-final-pw.log) 复核通过。额外的 3 项隔离样本单独通过。
