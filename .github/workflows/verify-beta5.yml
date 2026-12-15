@@ -8,6 +8,10 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24.20.0
+          package-manager-cache: false
       - name: 从公开标签检出并验证站点哈希
         shell: pwsh
         run: |
