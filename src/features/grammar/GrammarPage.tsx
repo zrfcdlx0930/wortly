@@ -45,65 +45,155 @@ type GrammarIntent<C extends GrammarCommand = GrammarCommand> =
     : never
 
 function Explanation({ point }: { point: GrammarPoint }) {
+  const chapters = point.blocks.flatMap((block, i) =>
+    block.kind === 'heading' ? [{ i, text: block.text }] : [],
+  )
+  const content = useRef<HTMLElement>(null)
+  const [section, select] = useState(0)
+  const [expanded, toggle] = useState(false)
+  useEffect(() => {
+    if (chapters.length < 2) return
+    const headings = Array.from(content.current!.querySelectorAll('h2'))
+    const scroller = content.current!.closest('main')
+    let frame = 0
+    function measure() {
+      frame = 0
+      const top = Math.max(scroller?.getBoundingClientRect().top ?? 0, 0) + 100
+      let index = 0
+      for (let i = 1; i < headings.length; i++)
+        if (headings[i]!.getBoundingClientRect().top <= top) index = i
+      const last = headings.at(-1)!
+      const bottom = scroller
+        ? Math.min(window.innerHeight, scroller.getBoundingClientRect().bottom)
+        : window.innerHeight
+      if (
+        last.getBoundingClientRect().top < bottom - 52 &&
+        content.current!.getBoundingClientRect().bottom <= bottom + 1
+      )
+        index = headings.length - 1
+      select(index)
+    }
+    function onScroll() {
+      if (!frame) frame = requestAnimationFrame(measure)
+    }
+    window.addEventListener('scroll', onScroll, true)
+    return () => {
+      window.removeEventListener('scroll', onScroll, true)
+      cancelAnimationFrame(frame)
+    }
+  }, [chapters.length])
   return (
-    <section
-      className="learning-start-panel grammar-explanation"
-      aria-label="语法讲解"
-    >
-      {point.blocks.map((block, index) => {
-        if (block.kind === 'heading') return <h2 key={index}>{block.text}</h2>
-        if (block.kind === 'text') return <p key={index}>{block.text}</p>
-        if (block.kind === 'tip')
+    <div className="lesson-columns">
+      {chapters.length > 1 && (
+        <nav
+          className="chapter-index"
+          aria-label="本课目录"
+          data-open={expanded}
+        >
+          <button
+            type="button"
+            className="index-toggle"
+            aria-expanded={expanded}
+            onClick={() => toggle(!expanded)}
+          >
+            目录 <span>{chapters[section]?.text}</span>
+            <b>
+              {section + 1} / {chapters.length}
+            </b>
+          </button>
+          <div className="chapter-items">
+            {chapters.map(({ i, text }, n) => (
+              <button
+                key={i}
+                type="button"
+                aria-current={n === section ? 'location' : undefined}
+                onClick={() => {
+                  toggle(false)
+                  const heading = content.current!.querySelectorAll('h2')[n]!
+                  heading.focus({ preventScroll: true })
+                  heading.scrollIntoView({
+                    block: 'start',
+                    behavior: window.matchMedia(
+                      '(prefers-reduced-motion: reduce)',
+                    ).matches
+                      ? 'instant'
+                      : 'smooth',
+                  })
+                  select(n)
+                }}
+              >
+                <b>{String(n + 1).padStart(2, '0')}</b>
+                <span>{text}</span>
+              </button>
+            ))}
+          </div>
+        </nav>
+      )}
+      <section
+        ref={content}
+        className="learning-start-panel grammar-explanation"
+        aria-label="语法讲解"
+      >
+        {point.blocks.map((block, index) => {
+          if (block.kind === 'heading')
+            return (
+              <h2 key={index} tabIndex={-1}>
+                {block.text}
+              </h2>
+            )
+          if (block.kind === 'text') return <p key={index}>{block.text}</p>
+          if (block.kind === 'tip')
+            return (
+              <p key={index} className="grammar-lesson-tip">
+                {block.text}
+              </p>
+            )
+          if (block.kind === 'example')
+            return (
+              <blockquote key={index}>
+                <strong lang="de">{block.de}</strong>
+                <p>{block.zh}</p>
+                {block.steps && (
+                  <ol>
+                    {block.steps.map((step) => (
+                      <li key={step}>{step}</li>
+                    ))}
+                  </ol>
+                )}
+              </blockquote>
+            )
           return (
-            <p key={index} className="grammar-lesson-tip">
-              {block.text}
-            </p>
-          )
-        if (block.kind === 'example')
-          return (
-            <blockquote key={index}>
-              <strong lang="de">{block.de}</strong>
-              <p>{block.zh}</p>
-              {block.steps && (
-                <ol>
-                  {block.steps.map((step) => (
-                    <li key={step}>{step}</li>
+            <table key={index}>
+              <caption>{block.title ?? '变化表'}</caption>
+              <thead>
+                <tr>
+                  {block.columns.map((column) => (
+                    <th scope="col" key={column}>
+                      {column}
+                    </th>
                   ))}
-                </ol>
-              )}
-            </blockquote>
-          )
-        return (
-          <table key={index}>
-            <caption>{block.title ?? '变化表'}</caption>
-            <thead>
-              <tr>
-                {block.columns.map((column) => (
-                  <th scope="col" key={column}>
-                    {column}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {block.rows.map((row, rowIndex) => (
-                <tr key={rowIndex}>
-                  {row.map((cell, cellIndex) =>
-                    cellIndex === 0 ? (
-                      <th scope="row" key={cellIndex}>
-                        {cell}
-                      </th>
-                    ) : (
-                      <td key={cellIndex}>{cell}</td>
-                    ),
-                  )}
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        )
-      })}
-    </section>
+              </thead>
+              <tbody>
+                {block.rows.map((row, rowIndex) => (
+                  <tr key={rowIndex}>
+                    {row.map((cell, cellIndex) =>
+                      cellIndex === 0 ? (
+                        <th scope="row" key={cellIndex}>
+                          {cell}
+                        </th>
+                      ) : (
+                        <td key={cellIndex}>{cell}</td>
+                      ),
+                    )}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )
+        })}
+      </section>
+    </div>
   )
 }
 
@@ -402,7 +492,7 @@ export default function GrammarPage({
           )
         ) : (
           <>
-            <Explanation point={point} />
+            <Explanation key={point.id} point={point} />
             {point.id === nounGenderLesson.id && (
               <div className="grammar-actions grammar-lesson-practice">
                 <Link

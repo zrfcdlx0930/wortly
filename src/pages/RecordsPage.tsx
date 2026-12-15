@@ -1,3 +1,4 @@
+import { StudyCalendar } from '../components/StudyCalendar'
 import { CheckCircle, Plant } from '@phosphor-icons/react'
 import { InitialStateNotice, PageHeading } from '../components/ui'
 import { Link } from 'react-router-dom'
@@ -41,7 +42,9 @@ export function RecordsPage() {
         german="Lernbilanz"
         title="每一步，都留下印记。"
         description="从第一词开始积累，按照自己的节奏慢慢来。"
-      />
+      >
+        <StudyCalendar />
+      </PageHeading>
       {scope === 'demo' && (
         <p className="demo-notice">
           <span className="demo-label">隔离演示记录</span>

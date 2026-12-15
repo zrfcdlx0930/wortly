@@ -1,5 +1,6 @@
+import { useEffect, useRef } from 'react'
 import { ArrowLeft, ArrowRight } from '@phosphor-icons/react'
-import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { BackLink, Button, PageHeading } from '../../components/ui'
 import {
   catalog,
@@ -29,6 +30,33 @@ export function ContentPreviewNotice({
 }
 
 export function PreviewPage() {
+  const navigate = useNavigate()
+  const start = useRef<{ x: number; y: number } | null>(null)
+  const controls = useRef<HTMLElement>(null)
+  useEffect(() => {
+    function step(event: KeyboardEvent) {
+      if (
+        event.altKey ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.isComposing ||
+        event.defaultPrevented ||
+        document.querySelector('dialog[open]')
+      )
+        return
+      if (event.key === 'ArrowLeft')
+        controls.current
+          ?.querySelector<HTMLAnchorElement>('a:first-child')
+          ?.click()
+      if (event.key === 'ArrowRight')
+        controls.current
+          ?.querySelector<HTMLAnchorElement>('a:last-child')
+          ?.click()
+    }
+    document.addEventListener('keydown', step)
+    return () => document.removeEventListener('keydown', step)
+  }, [])
   const { wordId } = useParams()
   const [query] = useSearchParams()
   const entry = wordId ? findEntry(wordId) : undefined
@@ -65,11 +93,44 @@ export function PreviewPage() {
         description={`${activeTheme?.name ?? '全部词汇'} · 浏览位置 ${index + 1} / ${words.length}`}
       />
       <ContentPreviewNotice published={isFormalStudyWord(entry)} />
-      <div className="preview-layout">
+      <div
+        className="preview-layout"
+        onTouchStart={(event) => {
+          const target = event.target as Element
+          const touch = event.touches[0]!
+          start.current =
+            event.touches.length === 1 &&
+            target.closest('.flip3d-face') &&
+            !target.closest('button,a,details')
+              ? { x: touch.clientX, y: touch.clientY }
+              : null
+        }}
+        onTouchCancel={() => {
+          start.current = null
+        }}
+        onTouchEnd={(event) => {
+          const origin = start.current
+          start.current = null
+          if (!origin || window.getSelection()?.isCollapsed === false) return
+          const touch = event.changedTouches[0]!
+          const dx = touch.clientX - origin.x
+          if (
+            Math.abs(dx) < 65 ||
+            Math.abs(dx) < Math.abs(touch.clientY - origin.y) * 2
+          )
+            return
+          const dest = dx < 0 ? next : previous
+          if (dest) void navigate(href(dest.id))
+        }}
+      >
         <WordCard key={entry.id} entry={entry} />
-        <nav className="preview-controls" aria-label="词汇浏览">
+        <nav ref={controls} className="preview-controls" aria-label="词汇浏览">
           {previous ? (
-            <Link className="button button-secondary" to={href(previous.id)}>
+            <Link
+              aria-keyshortcuts="ArrowLeft"
+              className="button button-secondary"
+              to={href(previous.id)}
+            >
               <ArrowLeft size={18} aria-hidden="true" />
               上一个词
             </Link>
@@ -79,7 +140,11 @@ export function PreviewPage() {
             </Button>
           )}
           {next ? (
-            <Link className="button button-primary" to={href(next.id)}>
+            <Link
+              aria-keyshortcuts="ArrowRight"
+              className="button button-primary"
+              to={href(next.id)}
+            >
               下一个词
               <ArrowRight size={18} aria-hidden="true" />
             </Link>

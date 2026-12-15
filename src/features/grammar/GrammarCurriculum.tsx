@@ -276,6 +276,54 @@ export function GrammarCurriculum({
               : '从词尾到语序，学会德语句子是怎么搭成的。'
           }
         >
+          {!demo && (
+            <svg
+              viewBox="0 0 330 130"
+              className="typewriter-art"
+              aria-hidden="true"
+            >
+              <circle cx="222" cy="60" r="53" fill="var(--sun)" />
+              <g stroke="currentColor" strokeWidth="3" strokeLinejoin="round">
+                <path
+                  fill="none"
+                  d="M21 118h299M58 111h34m104-57 80-8v-8h14v10l-92 20"
+                />
+                <g className="paper-sheet">
+                  <path fill="var(--color-surface)" d="M100 68V7h103v61z" />
+                  <path
+                    strokeWidth="2"
+                    d="M113 19h53m-53 7h81m-81 7h66m-66 7h28"
+                  />
+                </g>
+                <path
+                  fill="var(--roof)"
+                  d="M79 55h146v19l22 29v14H56v-14l23-29z"
+                />
+                <path
+                  d="M60 53h185m-173 12h158m-110 2q31 34 62 0"
+                  fill="none"
+                  strokeWidth="7"
+                />
+                <path fill="var(--paper)" d="M77 84h148l13 20H64z" />
+                {[0, 1, 2].map((n) => (
+                  <path
+                    key={n}
+                    d={`M${82 - n * 3} ${89 + n * 5}h${140 + n * 6}`}
+                    strokeDasharray="7 3"
+                  />
+                ))}
+                <path
+                  d="M49 44h13v12H49zm195 0h14v12h-14zM116 110h71"
+                  fill="currentColor"
+                />
+              </g>
+              <path
+                d="M26 39h30M2 47h40M283 85h31M278 91h48"
+                stroke="currentColor"
+                strokeWidth="2"
+              />
+            </svg>
+          )}
           {demo && <BackLink to="/grammar">返回正式语法中心</BackLink>}
         </PageHeading>
       </div>
@@ -350,6 +398,24 @@ export function GrammarCurriculum({
                   </span>
                   <h3>{title}</h3>
                   <p>{description}</p>
+                  {points.length > 0 && (
+                    <span
+                      key={level + '-ticks'}
+                      className="module-ticks"
+                      aria-hidden="true"
+                    >
+                      {points.map((item) => (
+                        <i
+                          key={item.id}
+                          data-practiced={
+                            progress.has(item.id) ||
+                            (item.id === 'noun-gender' &&
+                              Boolean(gender?.events.length))
+                          }
+                        />
+                      ))}
+                    </span>
+                  )}
                   <span key={level} className="grammar-module-card-foot">
                     <span>
                       {points.length

@@ -1,6 +1,6 @@
 import { useId, useState } from 'react'
 import type { ReactNode } from 'react'
-import { ArrowClockwise } from '@phosphor-icons/react'
+import { ArrowClockwise, Eye, EyeSlash } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { Button } from '../../components/ui'
 import { FlipCardSurface } from '../../components/FlipCardSurface'
@@ -168,6 +168,8 @@ export function WordCard({
   grammarLinks?: readonly { id: string; title: string; to: string }[]
 }) {
   const [localBack, setBack] = useState(defaultFlipped)
+  const [mask, setMask] = useState(false)
+  const [revealed, setRevealed] = useState<number[]>([])
   const back = flipped ?? localBack
   const contentId = useId()
   const examples = exampleSet
@@ -279,15 +281,42 @@ export function WordCard({
                 </div>
               </dl>
             )}
-            <section className="preview-examples" aria-label="例句 · Beispiele">
+            <div className="translation-header">
               <h4>
                 例句 · <span lang="de">Beispiele</span>
               </h4>
+              <button
+                type="button"
+                className="atlas-link"
+                aria-pressed={mask}
+                onClick={() => {
+                  setMask((v) => !v)
+                  setRevealed([])
+                }}
+              >
+                {mask ? <Eye size={16} /> : <EyeSlash size={16} />}
+                {mask ? '显示译文' : '遮住译文'}
+              </button>
+            </div>
+            <section className="preview-examples" aria-label="例句 · Beispiele">
               {examples.map((example, index) => (
                 <div className="word-example" key={example.de}>
                   <div className="word-example-text">
                     <p lang="de">{example.de}</p>
-                    <p>{example.zh}</p>
+                    {mask && !revealed.includes(index) ? (
+                      <button
+                        type="button"
+                        className="reveal-line"
+                        aria-label={`揭开第${index + 1}句译文`}
+                        onClick={() =>
+                          setRevealed((items) => [...items, index])
+                        }
+                      >
+                        点按查看译文
+                      </button>
+                    ) : (
+                      <p>{example.zh}</p>
+                    )}
                   </div>
                   {back && (
                     <SpeechButton

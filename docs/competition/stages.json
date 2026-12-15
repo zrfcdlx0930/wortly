@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-satz-motion",
+  "currentStage": "v3-satz-atlas",
   "stages": [
     {
       "id": "foundation",
@@ -2879,6 +2879,36 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-14T23-41-53-106Z-e2e.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-satz-atlas",
+      "phase": "Wortly-V3.0",
+      "title": "Satz城市图鉴与学习交互实验",
+      "module": "前端呈现和学习操作",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/main.tsx",
+        "src/app/",
+        "src/components/",
+        "src/pages/",
+        "src/styles/",
+        "src/features/lexicon/",
+        "src/features/learning/",
+        "src/features/grammar/",
+        "src/features/review/",
+        "src/features/appearance/",
+        "e2e/satz-atlas.spec.ts",
+        "e2e/satz-motion.spec.ts",
+        "TASKS.md",
+        "docs/satz-atlas/",
+        "docs/competition/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-satz-atlas/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

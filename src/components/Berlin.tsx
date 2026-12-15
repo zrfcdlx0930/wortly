@@ -1,10 +1,19 @@
+import { Skyline } from './Skyline'
 import { useRef, useState } from 'react'
 import type { PointerEvent } from 'react'
 import type { StudyLevel } from '../domain/lexicon/study-levels'
 
 // 外层负责进站，内层定位等级。重播场景不会触发学习命令。
 const stops = { A1: 0, A2: 74, B1: 152, B2: 230 }
-export function Berlin({ level }: { level: StudyLevel }) {
+export function Berlin({
+  level,
+  city,
+  cityName,
+}: {
+  level: StudyLevel
+  city: number
+  cityName: string
+}) {
   const [replay, setReplay] = useState(0)
   const scene = useRef<SVGSVGElement>(null)
   const drag = useRef<{
@@ -134,6 +143,11 @@ export function Berlin({ level }: { level: StudyLevel }) {
           </g>
         </defs>
         <g fill="currentColor">
+          <g className="atlas-clouds" fill="var(--cloud)">
+            <path d="M236 113h-146c14-6 33-5 43-9 9-14 22-17 32-10 9-24 45-24 52 4 14-2 24 5 31 10l46 5z" />
+            <path d="M582 94h265l-31-6q-10-13-31-10-16-44-54-19-28-7-39 19-22-2-37 10z" />
+            <path d="M307 68h135l-26-4q-15-24-35-5-15-7-25 4z" />
+          </g>
           <g className="evening-stars" fill="#fff4c9">
             {[
               [193, 138],
@@ -188,6 +202,11 @@ export function Berlin({ level }: { level: StudyLevel }) {
             ))}
           </g>
           <path
+            className="distant-hill"
+            d="M75 290Q214 128 354 178T650 151Q764 108 920 180V310H75Z"
+            fill="var(--hill)"
+          />
+          <path
             fill="var(--far)"
             d="M71 300v-36h20v-45h25v-15h14v15h20v-29h7v-25h6v25h25v19h22v-34h40v27h60v-21h20v-21h17v12h20v19h55v-27h32v20h20v-23h64v25h51v-30h13v-23h4v23h10v-36h5v36h19v21h90v-58h46v34h24v-18h56v34h56v131z"
           />
@@ -196,70 +215,75 @@ export function Berlin({ level }: { level: StudyLevel }) {
             d="M80 285v-37h33v-23h88v-24h37v22h79v-35h25v12h42v55h367v-90h70v-31h79v166H80z"
             opacity=".45"
           />
-          {/* 电视塔与教堂穹顶 */}
-          <path d="M487 237 494 88h6l8 149zM495 83l1-69h2l2 69z" />
-          <path
-            d="M496 21h2v8h-2zm-1 13h4v7h-4zm-1 14h6v7h-6z"
-            fill="var(--sun)"
-          />
-          <g className="tower-light" fill="var(--vermillion)">
-            <circle cx="497" cy="14" r="3" />
-            <circle
-              className="signal"
-              key={level}
-              cx="497"
-              cy="14"
-              r="5"
-              strokeWidth="1.8"
-              fill="none"
-              stroke="currentColor"
-            />
-          </g>
-          <circle cx="497" cy="89" r="20" />
-          <path
-            d="M479 83h36l2 4h-40zm1 11h34l-1 2h-32zm13 13 4 2v82h-6z"
-            fill="var(--sky)"
-          />
-          <path d="M487 68h20v4h-20zm3-8h14v3h-14zm-3 50h20v3h-20z" />
-          <g transform="translate(344 0)">
-            <path d="M-68 240v-72h5q-4-9 7-19l2-13 2 13q10 9 7 19h6v-9h6q-3-28 27-39v-8l5-6 1-14 1 14 5 6v8q30 11 27 39h6v9h6q-3-9 7-19l2-13 2 13q11 10 7 19h5v72z" />
-            <path
-              fill="var(--sky)"
-              d="M-32 157h64v3h-64zm3 6h58v3h-58zm-36 6h22v2h-22zm108 0h22v2H43zm-68-15q0-22 22-32-17 9-17 32zm16 0q0-21 8-32-5 14-5 32z"
-            />
-            {[-54, -24, -12, 0, 12, 24, 54].map((x) => (
+          {city === 0 ? (
+            <>
+              <path d="M487 237 494 88h6l8 149zM495 83l1-69h2l2 69z" />
               <path
-                key={x}
-                transform={`translate(${x} 0)`}
+                d="M496 21h2v8h-2zm-1 13h4v7h-4zm-1 14h6v7h-6z"
+                fill="var(--sun)"
+              />
+              <g className="tower-light" fill="var(--vermillion)">
+                <circle cx="497" cy="14" r="3" />
+                <circle
+                  className="signal"
+                  key={level}
+                  cx="497"
+                  cy="14"
+                  r="5"
+                  strokeWidth="1.8"
+                  fill="none"
+                  stroke="currentColor"
+                />
+              </g>
+              <circle cx="497" cy="89" r="20" />
+              <path
+                d="M479 83h36l2 4h-40zm1 11h34l-1 2h-32zm13 13 4 2v82h-6z"
                 fill="var(--sky)"
-                d="M-3 188v-12a3 3 0 0 1 6 0v12Z"
               />
-            ))}
-          </g>
-          {[
-            [129, 220, 43],
-            [183, 192, 55],
-            [234, 209, 44],
-            [394, 188, 64],
-            [533, 170, 49],
-            [657, 147, 54],
-            [718, 173, 64],
-            [795, 121, 54],
-            [850, 138, 53],
-          ].map(([x, y, w]) => (
-            <g key={x} transform={`translate(${x} ${y})`}>
-              <path
-                d={`M0 0l9-16h${w! - 16}l9 16H0V90h${w}V0m-14-8v-15h6v15z`}
-              />
-              <rect
-                width={w! - 9}
-                height="82"
-                x="5"
-                y="4"
-                fill="url(#windows)"
-              />
-            </g>
-          ))}
+              <path d="M487 68h20v4h-20zm3-8h14v3h-14zm-3 50h20v3h-20z" />
+              <g transform="translate(344 0)">
+                <path d="M-68 240v-72h5q-4-9 7-19l2-13 2 13q10 9 7 19h6v-9h6q-3-28 27-39v-8l5-6 1-14 1 14 5 6v8q30 11 27 39h6v9h6q-3-9 7-19l2-13 2 13q11 10 7 19h5v72z" />
+                <path
+                  fill="var(--sky)"
+                  d="M-32 157h64v3h-64zm3 6h58v3h-58zm-36 6h22v2h-22zm108 0h22v2H43zm-68-15q0-22 22-32-17 9-17 32zm16 0q0-21 8-32-5 14-5 32z"
+                />
+                {[-54, -24, -12, 0, 12, 24, 54].map((x) => (
+                  <path
+                    key={x}
+                    transform={`translate(${x} 0)`}
+                    fill="var(--sky)"
+                    d="M-3 188v-12a3 3 0 0 1 6 0v12Z"
+                  />
+                ))}
+              </g>
+              {[
+                [129, 220, 43],
+                [183, 192, 55],
+                [234, 209, 44],
+                [394, 188, 64],
+                [533, 170, 49],
+                [657, 147, 54],
+                [718, 173, 64],
+                [795, 121, 54],
+                [850, 138, 53],
+              ].map(([x, y, w]) => (
+                <g key={x} transform={`translate(${x} ${y})`}>
+                  <path
+                    d={`M0 0l9-16h${w! - 16}l9 16H0V90h${w}V0m-14-8v-15h6v15z`}
+                  />
+                  <rect
+                    width={w! - 9}
+                    height="82"
+                    x="5"
+                    y="4"
+                    fill="url(#windows)"
+                  />
+                </g>
+              ))}
+            </>
+          ) : (
+            <Skyline city={city} />
+          )}
           <g transform="rotate(-3 450 230)">
             <path d="M75 247H950v64H75z" fill="var(--sky)" />
             <g className="arrival">
@@ -330,7 +354,7 @@ export function Berlin({ level }: { level: StudyLevel }) {
       <button
         className="replay-sky"
         type="button"
-        aria-label="重播柏林列车进站动画"
+        aria-label={`重播${cityName}列车进站动画`}
         title="点按重播，横向拖动列车"
         onPointerDown={(event) => {
           if (!event.isPrimary || event.button !== 0) return

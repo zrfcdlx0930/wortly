@@ -1,0 +1,1218 @@
+/* 城市图鉴。纸、天空与地平线只在插画范围内换色。 */
+:root {
+  --roof: #367568;
+  --atlas-line: #b0b5a9;
+}
+:root[data-theme='dark'] {
+  --roof: #78aeb1;
+  --atlas-line: #516575;
+}
+.atlas-icon,
+.lookup-trigger,
+.atlas-link,
+.station,
+.month-days button,
+.reveal-line,
+.chapter-index button {
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  font-weight: 780;
+  cursor: pointer;
+}
+.atlas-icon,
+.header-right .icon-button {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+.atlas-icon:hover,
+.icon-button:hover,
+.atlas-link:hover,
+.month-days button:enabled:hover,
+.lookup-trigger:hover {
+  background: var(--color-secondary);
+}
+.header-right {
+  gap: 5px;
+}
+.header-right .level-tag {
+  margin-inline: 12px 8px;
+}
+.lookup-trigger {
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 5px 8px 5px 15px;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--color-muted);
+}
+.lookup-trigger kbd {
+  font: 700 14px/24px var(--font-sans);
+  border-radius: 5px;
+  background: var(--color-secondary);
+  min-width: 24px;
+}
+.theme-switch svg + svg,
+[data-theme='dark'] .theme-switch svg:first-child {
+  display: none;
+}
+[data-theme='dark'] .theme-switch svg + svg {
+  display: block;
+}
+@media (max-width: 720px) {
+  .lookup-trigger {
+    width: 44px;
+    padding: 0;
+    border: none;
+    color: inherit;
+  }
+  .lookup-trigger :is(span, kbd) {
+    display: none;
+  }
+  .header-right {
+    gap: 0;
+  }
+  .header-right .level-tag {
+    margin-inline: 5px;
+    font-size: 0.8rem;
+  }
+  .header-right .lookup-trigger {
+    order: 1;
+  }
+  .header-right :is(.icon-button, .theme-switch) {
+    order: 2;
+  }
+  .brand {
+    white-space: nowrap;
+  }
+}
+@media (max-width: 420px) {
+  .app-header:has(.lookup-trigger) .level-tag {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .app-header {
+    height: auto;
+    min-height: calc(62px + env(safe-area-inset-top));
+    flex-wrap: wrap;
+    padding-block: calc(6px + env(safe-area-inset-top)) 6px;
+  }
+}
+.home-page .panorama {
+  --sky: #dceadf;
+  --cloud: #fff9e8;
+  --hill: #b0c7b8;
+  --far: #89a99b;
+  --glass: #fff5d8;
+  background: linear-gradient(
+    105deg,
+    var(--sky) 28%,
+    color-mix(in srgb, var(--sky) 42%, var(--color-canvas))
+  );
+  min-height: clamp(240px, 34vh, 360px);
+  border-bottom: 3px solid var(--color-ink);
+  margin-top: 14px;
+}
+.home-page .panorama[data-city='1'] {
+  --sky: #d1e4ec;
+  --hill: #9fbdce;
+  --far: #81aabd;
+  --sun: #ed7242;
+  --roof: #4e8697;
+}
+.home-page .panorama[data-city='2'] {
+  --sky: #f5dfc8;
+  --hill: #e7a477;
+  --far: #be856c;
+  --sun: #d84221;
+}
+.home-page .panorama[data-city='3'] {
+  --sky: #d5e5ef;
+  --hill: #89aaac;
+  --far: #7da296;
+  --sun: #ff9b45;
+  --roof: #628b99;
+}
+[data-theme='dark'] .home-page .panorama {
+  --sky: #233b4e;
+  --cloud: #486176;
+  --hill: #456782;
+  --far: #557b89;
+  --glass: #ffd89a;
+  --sun: #ff8e56;
+  background: linear-gradient(105deg, #192a3b 12%, var(--sky));
+}
+[data-theme='dark'] .home-page .panorama[data-city='1'] {
+  --sky: #204661;
+  --sun: #ffc167;
+}
+[data-theme='dark'] .home-page .panorama[data-city='2'] {
+  --sky: #563947;
+  --hill: #865560;
+  --far: #a27570;
+  --sun: #ff8063;
+}
+[data-theme='dark'] .home-page .panorama[data-city='3'] {
+  --sky: #274445;
+  --far: #537d73;
+  --roof: #549387;
+  --sun: #fbab50;
+}
+.panorama .berlin {
+  width: min(72%, 99vh);
+  color: #162928;
+}
+[data-theme='dark'] .panorama .berlin {
+  --glass: #ffd069;
+  --sky: #84a4af;
+  color: #0b141c;
+}
+.panorama .salutation {
+  padding: 20px 3.6%;
+  pointer-events: none;
+}
+.salutation h1 span {
+  font-size: clamp(5rem, 9.7vw, 9.4rem);
+  margin: 0.02em 0 0.05em -0.04em;
+}
+.panorama .salutation time {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+}
+.station {
+  pointer-events: auto;
+  gap: 7px;
+  padding: 0 6px 0 0;
+  line-height: 1;
+  position: relative;
+  font-size: 0.94rem;
+}
+.station b {
+  font-weight: 950;
+  font-size: 1.08em;
+}
+.station span {
+  font-weight: 600;
+}
+.station svg:first-child {
+  color: var(--spot);
+}
+.station svg:last-child {
+  opacity: 0.8;
+  margin-left: 4px;
+}
+.station:hover b {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.panorama::after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(currentColor 0.54px, transparent 0.8px) 0 0/4px
+    4px;
+  opacity: 0.067;
+  z-index: 2;
+}
+.home-page .daily-card {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0 4px,
+    rgba(70, 50, 20, 0.028) 4px 5px
+  );
+  border-radius: 3px;
+}
+.home-page .daily-card h2 {
+  font-family: var(--font-sans);
+  font-weight: 950;
+}
+.home-page .daily-count strong {
+  font-family: var(--letter);
+  font-style: italic;
+  font-weight: bold;
+}
+.home-page .daily-card > .button {
+  border-radius: 4px;
+}
+.home-page .daily-card > .progress {
+  height: 9px;
+}
+.home-page .home-side {
+  grid-template-rows: 1fr 1fr auto;
+}
+.home-page .review-card,
+.home-page .home-library-entry {
+  gap: 15px;
+}
+.home-page .home-side .section-icon,
+.streak-title > svg {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  padding: 8px;
+  border-radius: 50%;
+  background: var(--color-brand-soft);
+  color: var(--color-ink);
+  display: grid;
+  place-items: center;
+}
+.home-page .home-library-entry .section-icon {
+  background: var(--color-reward-soft);
+}
+.streak-title > svg {
+  color: var(--spot);
+  background: var(--color-error-soft);
+}
+.atlas-link {
+  font-size: 0.88rem;
+  color: var(--color-brand-deep);
+  padding: 0 8px;
+  border-radius: 4px;
+}
+.calendar-trigger {
+  margin-left: auto;
+}
+.home-page .streak-card {
+  padding-top: 12px;
+}
+.home-page .week-row {
+  margin-top: 8px;
+}
+.week-row .day-dot {
+  width: 32px;
+  height: 32px;
+}
+.home-page .home-side .review-card p strong {
+  font-family: var(--letter);
+  font-size: 2.4rem;
+}
+@media (min-width: 1024px) and (max-height: 850px) {
+  .home-page .panorama {
+    min-height: clamp(175px, 28vh, 232px);
+    margin-top: 9px;
+  }
+  .panorama .berlin {
+    width: min(68%, 82vh);
+  }
+  .panorama .salutation {
+    padding-block: 10px 6px;
+  }
+  .salutation h1 span {
+    font-size: clamp(5rem, 13.5vh, 7rem);
+  }
+  .home-page .daily-card {
+    padding-block: 14px;
+  }
+  .home-page .streak-card {
+    padding: 6px 0;
+  }
+  .home-page .week-row {
+    margin-top: 3px;
+  }
+  .week-row > div {
+    gap: 3px;
+  }
+  .home-page .home-grid {
+    padding-block: 16px;
+  }
+}
+@media (max-width: 1023px) {
+  .home-page .panorama {
+    min-height: clamp(182px, 28vw, 244px);
+  }
+  .panorama .berlin {
+    width: 70%;
+  }
+  .panorama .salutation {
+    padding-block: 12px 8px;
+  }
+  .salutation h1 span {
+    font-size: 9.5vw;
+  }
+  .panorama .salutation time {
+    font-size: 0.72rem;
+  }
+}
+@media (max-width: 640px) {
+  .home-page .panorama {
+    margin-top: 10px;
+    min-height: clamp(190px, 49vw, 254px);
+  }
+  .panorama .salutation {
+    padding: 13px 14px 0;
+  }
+  .panorama .salutation time {
+    font-size: 0.66rem;
+    letter-spacing: 0.045em;
+  }
+  .salutation h1 span {
+    font-size: clamp(3.35rem, 14.5vw, 5.2rem);
+  }
+  .station {
+    font-size: 0.8rem;
+    gap: 4px;
+  }
+  .station svg:last-child {
+    margin-left: 1px;
+  }
+  .panorama .berlin {
+    width: 106%;
+    right: -24%;
+  }
+  .home-page .replay-sky {
+    left: 42%;
+  }
+  .home-page .home-side .section-icon,
+  .streak-title > svg {
+    width: 33px;
+    height: 33px;
+    padding: 6px;
+  }
+  .home-page .section-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+  .home-page .review-card,
+  .home-page .home-library-entry {
+    gap: 10px;
+    padding-block: 9px;
+  }
+  .home-page .home-side .review-card p strong {
+    font-size: 1.65rem;
+  }
+  .home-page .streak-card {
+    padding-top: 4px;
+  }
+  .home-page .week-row {
+    margin-top: 2px;
+  }
+  .home-page .home-side {
+    grid-template-rows: auto;
+  }
+  .home-page .daily-card {
+    row-gap: 5px;
+  }
+  .calendar-trigger {
+    padding-inline: 3px;
+  }
+  .week-row .day-dot {
+    width: 28px;
+    height: 28px;
+  }
+}
+@media (max-width: 365px) {
+  .home-page .home-side .section-icon,
+  .streak-title > svg {
+    width: 28px;
+    height: 28px;
+    padding: 4px;
+  }
+  .home-page .review-card,
+  .home-page .home-library-entry {
+    gap: 7px;
+  }
+  .home-page .review-card p {
+    white-space: nowrap;
+  }
+  .review-card > div:nth-child(2) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .home-page .streak-title {
+    gap: 7px;
+  }
+}
+/* 词典和日历共用原生模态窗口，桌面居中，触屏靠下。 */
+html:has(.atlas-sheet[open]),
+body:has(.atlas-sheet[open]) .main-content {
+  overflow: hidden;
+}
+dialog.atlas-sheet {
+  width: min(600px, calc(100% - 32px));
+  max-width: none;
+  max-height: 90dvh;
+  overflow: hidden;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  box-shadow: 0 18px 80px #1019234d;
+  color: var(--color-ink);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--color-canvas);
+}
+dialog.atlas-sheet::backdrop {
+  background: rgba(10, 22, 24, 0.55);
+}
+.sheet-body {
+  max-height: 88dvh;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 16px 26px 24px;
+}
+.sheet-body > header,
+.sheet-row,
+.translation-header,
+.month-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.sheet-body > header {
+  margin-bottom: 14px;
+}
+.sheet-body > header h2 {
+  font-size: 1.23rem;
+  letter-spacing: -0.03em;
+}
+.sheet-body > header h2::before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: var(--vermillion);
+  margin-right: 9px;
+  border-radius: 50%;
+}
+.sheet-body > header button {
+  margin-right: -10px;
+}
+.lookup-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--control-border);
+  background: var(--color-surface);
+  gap: 10px;
+  padding: 0 12px;
+  border-radius: 5px;
+}
+.lookup-input:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.lookup-input input {
+  min-width: 0;
+  flex: 1;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 48px;
+  border: none;
+  background: none;
+  color: inherit;
+  outline: none;
+}
+.lookup-input input::placeholder {
+  color: var(--color-muted);
+}
+.lookup-content,
+.calendar-content {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  min-height: 0;
+  margin-top: 12px;
+  padding: 4px;
+  scrollbar-width: thin;
+}
+.lookup-content {
+  max-height: min(46dvh, 380px);
+}
+.lookup-total,
+.quick-word .sheet-row,
+.calendar-content .sheet-row {
+  font-size: 0.89rem;
+  color: var(--color-muted);
+}
+.lookup-total {
+  padding: 6px 0;
+}
+.lookup-list > a,
+.day-reading > a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid var(--border);
+  padding: 13px 4px;
+  min-height: 48px;
+}
+.lookup-list > a > span,
+.day-reading > a span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lookup-list > a svg,
+.day-reading > a svg {
+  flex: none;
+}
+.lookup-list > a svg:first-child {
+  color: var(--spot);
+}
+.lookup-list small {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--color-muted);
+}
+.lookup-list b[lang='de'],
+.day-reading > a b {
+  font: 700 1.23rem/1.34 var(--letter);
+  overflow-wrap: anywhere;
+}
+.lookup-list em {
+  font-weight: 800;
+  font-size: 0.82rem;
+  font-style: normal;
+}
+.lookup-list > a:focus-visible,
+.lookup-list > a:hover,
+.day-reading > a:hover {
+  background: var(--color-brand-soft);
+  outline-offset: -2px;
+}
+.quick-word {
+  padding: 10px 20px 16px;
+  background: var(--color-surface);
+  border-top: 4px solid var(--vermillion);
+}
+.quick-lemma {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.quick-lemma strong {
+  font: 700 clamp(2rem, 4vw, 3.25rem)/1.16 var(--letter);
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+.quick-word blockquote {
+  border-top: 1px dashed var(--border);
+  padding-top: 14px;
+  margin: 16px 0 8px;
+}
+.quick-word blockquote span {
+  font: 700 1.18rem/1.55 var(--letter);
+  overflow-wrap: anywhere;
+}
+.quick-word blockquote p {
+  color: var(--color-muted);
+}
+.quick-word > .atlas-link {
+  padding-left: 0;
+  color: var(--spot);
+}
+.quick-word .speech-control-compact .speech-button {
+  min-width: 44px;
+  padding: 8px;
+}
+.month-control {
+  background: var(--paper);
+  color: var(--ticket-ink);
+  min-height: 55px;
+  margin-bottom: 8px;
+  padding-inline: 6px;
+}
+.atlas-icon:disabled,
+.month-days button:disabled {
+  color: var(--disabled-ink);
+  opacity: 0.48;
+  cursor: default;
+}
+.month-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+}
+.month-days span {
+  text-align: center;
+  font-size: 0.83rem;
+  color: var(--color-muted);
+  padding-block: 4px;
+}
+.month-days button {
+  border-radius: 4px;
+  position: relative;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0;
+  min-width: 0;
+}
+.month-days button[data-active='true']::after {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--spot);
+  bottom: 4px;
+}
+.month-days button[aria-pressed='true'] {
+  background: var(--color-brand);
+  color: var(--action-ink);
+}
+.month-days button[aria-pressed='true']::after {
+  background: currentColor;
+}
+.calendar-content .sheet-row {
+  border-block: 1px solid var(--border);
+  margin-block: 10px 16px;
+}
+.day-reading > p {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+.day-reading h3 {
+  margin-bottom: 6px;
+}
+.day-reading > a b {
+  max-width: 52%;
+}
+@media (max-width: 640px) {
+  dialog.atlas-sheet {
+    inset: auto 0 var(--keyboard, 0px);
+    width: 100%;
+    margin: 0;
+    border-radius: 18px 18px 0 0;
+    max-height: 94dvh;
+  }
+  .sheet-body {
+    padding: 10px 16px calc(18px + env(safe-area-inset-bottom));
+    max-height: min(92dvh, var(--sheet-height, 92dvh));
+  }
+  .sheet-body > header {
+    margin-bottom: 8px;
+  }
+  .lookup-content {
+    max-height: min(57dvh, 460px);
+  }
+  .lookup-list > a {
+    gap: 8px;
+  }
+  .quick-word {
+    padding-inline: 14px;
+  }
+  .month-days {
+    gap: 1px;
+  }
+}
+@media (max-height: 500px) {
+  .sheet-body {
+    padding-block: 6px;
+  }
+  .sheet-body > header {
+    margin-bottom: 2px;
+  }
+  .lookup-content {
+    margin-top: 4px;
+  }
+}
+/* 章节与词卡 */
+.grammar-center-heading .page-heading:has(.typewriter-art) {
+  position: relative;
+}
+.typewriter-art {
+  width: clamp(160px, 24vw, 318px);
+  max-width: 38%;
+  align-self: end;
+  margin-right: 4%;
+  color: var(--color-ink);
+}
+.typewriter-art .paper-sheet {
+  transform-origin: center;
+}
+.grammar-module-card .module-ticks {
+  display: flex;
+  gap: 3px;
+  height: 4px;
+  margin-top: 10px;
+}
+.module-ticks i {
+  flex: 1;
+  background: var(--border);
+}
+.module-ticks i[data-practiced='true'] {
+  background: var(--color-success);
+}
+.grammar-module-grid .grammar-module-card .type-sample {
+  width: fit-content;
+  position: relative;
+}
+.type-sample::after {
+  content: '';
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.grammar-module-card:is(:focus-visible, :active, :hover) .type-sample::after {
+  transform: scaleX(1);
+}
+.grammar-lesson.grammar-page:has(.chapter-index) {
+  max-width: 1100px;
+}
+.lesson-columns:has(.chapter-index) {
+  display: grid;
+  grid-template-columns: minmax(180px, 23%) minmax(0, 1fr);
+  gap: 36px;
+}
+.chapter-index {
+  position: sticky;
+  top: 8px;
+  align-self: start;
+  padding-top: 14px;
+  max-height: calc(100dvh - 200px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  z-index: 3;
+}
+.chapter-index .index-toggle {
+  display: none;
+}
+.chapter-items button {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  padding: 10px 6px;
+  font-size: 0.88rem;
+  text-align: left;
+  align-items: baseline;
+  justify-content: start;
+  border-top: 1px solid var(--border);
+  color: var(--color-muted);
+  line-height: 1.6;
+  outline-offset: -2px;
+}
+.chapter-items button b {
+  font: italic bold 1.1rem/1.2 var(--letter);
+  color: var(--spot);
+}
+.chapter-items button:is([aria-current], :hover, :focus-visible) {
+  color: var(--color-ink);
+  background: var(--color-brand-soft);
+}
+.grammar-page .grammar-explanation h2 {
+  scroll-margin-top: 16px;
+}
+.grammar-page .grammar-explanation h2:focus-visible {
+  outline-offset: 1px;
+}
+.grammar-page .grammar-explanation h2:focus {
+  border-color: var(--vermillion);
+}
+.grammar-page .grammar-explanation {
+  min-width: 0;
+}
+.grammar-explanation p,
+.grammar-explanation blockquote {
+  overflow-wrap: anywhere;
+}
+.grammar-lesson .grammar-explanation > p {
+  font-size: 1rem;
+  max-width: 71ch;
+}
+.word-card .preview-examples {
+  margin-top: 4px;
+}
+.translation-header h4 {
+  margin: 0;
+  font-size: 0.93rem;
+}
+.translation-header .atlas-link {
+  font-size: 0.82rem;
+  padding: 0 4px;
+}
+.translation-header {
+  margin-block: -7px 4px;
+}
+.preview-layout .flip3d-face {
+  touch-action: pan-y pinch-zoom;
+}
+.reveal-line {
+  min-height: 36px;
+  margin-top: 4px;
+  width: 100%;
+  font-size: 0.82rem;
+  background: var(--color-secondary);
+  color: var(--color-brand-deep);
+  border-radius: 4px;
+}
+.reveal-line::before {
+  content: '';
+  width: 32px;
+  height: 9px;
+  background: repeating-linear-gradient(
+    -45deg,
+    currentColor 0 1px,
+    transparent 1px 4px
+  );
+  opacity: 0.5;
+}
+@media (min-width: 1024px) {
+  .grammar-lesson:has(.chapter-index) .grammar-lesson-practice {
+    margin-left: calc(23% + 36px);
+  }
+  .preview-main:has(.content-preview-page) {
+    padding-top: 10px;
+  }
+  .preview-controls {
+    padding: 14px 0 0 22px;
+    border-left: 1px dashed var(--border);
+  }
+  .word-card .card-front {
+    min-height: 118px;
+  }
+  .preview-layout .word-identity h2 {
+    font-size: clamp(2.6rem, 5vw, 4.6rem);
+  }
+}
+@media (min-width: 1024px) and (max-height: 840px) {
+  .typewriter-art {
+    width: 185px;
+  }
+  .grammar-module-card .module-ticks {
+    margin-top: 5px;
+    height: 3px;
+  }
+  .grammar-center .grammar-module-card {
+    padding-block: 6px;
+  }
+  .grammar-center .grammar-module-card h3 {
+    margin-top: 5px;
+  }
+  .records-page .page-heading .calendar-trigger {
+    flex: none;
+  }
+}
+@media (max-width: 900px) {
+  .lesson-columns:has(.chapter-index) {
+    display: block;
+  }
+  .chapter-index {
+    background: var(--color-canvas);
+    padding: 3px 0;
+    top: 0;
+    max-height: min(62dvh, 410px);
+    overflow: auto;
+  }
+  .chapter-index .index-toggle {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 12px;
+    width: 100%;
+    background: var(--color-brand-soft);
+    font-size: 0.86rem;
+  }
+  .chapter-index .index-toggle span {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .chapter-index:not([data-open='true']) .chapter-items {
+    display: none;
+  }
+  .grammar-page .grammar-explanation h2 {
+    scroll-margin-top: 60px;
+  }
+  .records-page .page-heading .calendar-trigger {
+    border: 1px solid var(--border);
+    margin: 0;
+  }
+}
+@media (max-width: 640px) {
+  .typewriter-art {
+    max-width: 31%;
+    margin: 0;
+    position: absolute;
+    right: 0;
+    top: 27%;
+  }
+  .grammar-center .page-heading:has(.typewriter-art) .chapter {
+    font-size: clamp(2rem, 10vw, 3.65rem);
+  }
+  .grammar-center .page-heading:has(.typewriter-art) p {
+    max-width: 65%;
+  }
+  .grammar-center .grammar-module-card-foot {
+    line-height: 1.45;
+  }
+  .records-page .record-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .records-page .record-stats section {
+    padding: 14px 10px;
+  }
+  .records-page .record-stats h2 {
+    font-size: 0.88rem;
+  }
+  .records-page .record-stats p {
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+  .records-page .record-stats strong {
+    font-size: clamp(1.65rem, 8vw, 2.7rem);
+    overflow-wrap: anywhere;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .theme-switch svg {
+    animation: orbit 0.36s var(--ease);
+  }
+  .station svg:last-child {
+    transition: rotate 0.38s var(--ease);
+  }
+  .station:hover svg:last-child,
+  .station:active svg:last-child {
+    rotate: 180deg;
+  }
+  .atlas-clouds {
+    animation: cloud-drift 2700ms var(--ease);
+  }
+  .home-page .panorama {
+    transition: background-color 0.42s;
+  }
+  .atlas-sheet[open] {
+    animation: open-sheet 0.32s var(--ease);
+  }
+  .atlas-sheet[open]::backdrop {
+    animation: backdrop-in 0.22s ease;
+  }
+  .quick-word,
+  .day-reading,
+  .chapter-index[data-open='true'] .chapter-items,
+  .translation-header ~ .word-example .word-example-text p + p {
+    animation: ink-in 240ms var(--ease);
+  }
+  .typewriter-art .paper-sheet {
+    animation: carriage 800ms steps(4, end);
+  }
+  .type-sample::after {
+    transition: transform 280ms var(--ease);
+  }
+  .module-ticks {
+    animation: fill-track 0.35s var(--ease);
+    transform-origin: left;
+  }
+}
+@keyframes orbit {
+  from {
+    transform: rotate(-85deg) scale(0.65);
+  }
+}
+@keyframes open-sheet {
+  from {
+    translate: 0 24px;
+    opacity: 0.4;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes carriage {
+  from {
+    transform: translateY(30px);
+  }
+}
+
+/* 主题邮票与行程入口 */
+.library-page .theme-card .theme-icon {
+  display: block;
+  width: 64px;
+  height: 72px;
+  max-height: none;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  filter: drop-shadow(0 1px 1px #08221439);
+  color: #82b7a6;
+}
+.library-page .theme-card:nth-child(4n + 2) .theme-icon {
+  color: #ffd264;
+}
+.library-page .theme-card:nth-child(4n + 3) .theme-icon {
+  color: #a7c8dc;
+}
+.library-page .theme-card:nth-child(4n + 4) .theme-icon {
+  color: #f8b09a;
+}
+.library-page .theme-card .theme-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  mask:
+    radial-gradient(circle at 0 50%, transparent 1.8px, #000 2px) 0 0/100% 8px,
+    radial-gradient(circle at 100% 50%, transparent 1.8px, #000 2px) 0 0/100%
+      8px,
+    radial-gradient(circle at 50% 0, transparent 1.8px, #000 2px) 0 0/8px 100%,
+    radial-gradient(circle at 50% 100%, transparent 1.8px, #000 2px) 0 0/8px
+      100%;
+  mask-composite: intersect;
+}
+.library-page .theme-content-link {
+  padding-inline: 8px;
+}
+.theme-card .theme-counts {
+  grid-row: 1;
+  align-self: center;
+}
+.theme-card .theme-card-top .muted {
+  grid-row: 2;
+}
+.theme-card .theme-german {
+  overflow-wrap: anywhere;
+}
+.home-page .daily-card > .ticket-plan {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: -9px 0;
+  justify-self: center;
+  padding-inline: 8px;
+}
+.home-page .daily-card > .ticket-plan:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home-page .daily-count strong,
+.home-page .home-side .review-card p strong {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  font-style: normal;
+}
+.home-page .streak-title .atlas-sheet h2 {
+  font-size: 1.15rem;
+}
+.month-days button[aria-pressed='true']:enabled:hover {
+  color: var(--action-ink);
+  background: var(--brand-hover);
+}
+.month-control .atlas-icon:hover {
+  background: transparent;
+  outline: 1px solid currentColor;
+}
+.month-control .atlas-icon:disabled {
+  color: var(--ticket-ink);
+}
+.lookup-content:has(.lookup-list) {
+  height: min(46dvh, 380px);
+}
+.lookup-content .quick-word .speech-button {
+  border-radius: 50%;
+}
+@media (min-width: 1024px) {
+  .grammar-center .grammar-module-card {
+    padding-block: 10px;
+  }
+  .grammar-center-heading .page-heading {
+    padding-bottom: 12px;
+  }
+  .grammar-center .grammar-module-card h3 {
+    margin-top: 4px;
+  }
+  .grammar-center .grammar-center-toolbar {
+    margin-bottom: 8px;
+  }
+  .grammar-center .grammar-module-card .type-sample {
+    font-size: 2.65rem;
+  }
+}
+@media (min-width: 1024px) and (max-height: 840px) {
+  .grammar-center .grammar-module-card {
+    padding-block: 5px;
+  }
+  .grammar-center-heading .page-heading {
+    padding-bottom: 6px;
+  }
+  .grammar-center .grammar-module-card .type-sample {
+    font-size: 2rem;
+  }
+  .library-page .theme-card .theme-icon {
+    height: 56px;
+    width: 50px;
+  }
+}
+@media (max-width: 900px) {
+  .chapter-index {
+    overflow: visible;
+    max-height: none;
+  }
+  .chapter-index .chapter-items {
+    background: var(--color-canvas);
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    max-height: min(48dvh, 380px);
+    overflow-y: auto;
+    border-bottom: 2px solid var(--color-ink);
+    box-shadow: 0 14px 14px #18242118;
+  }
+}
+@media (max-width: 640px) {
+  .library-page .theme-card .theme-icon {
+    height: 54px;
+    width: 48px;
+  }
+  .library-page .theme-content-link {
+    padding-inline: 2px;
+    gap: 2px 10px;
+  }
+  .theme-card .theme-browse {
+    grid-row: 3;
+  }
+  .theme-card .theme-description {
+    grid-row: 3;
+  }
+  .station {
+    padding-right: 3px;
+    font-size: 0.78rem;
+  }
+  .home-page .daily-card > .ticket-plan {
+    margin-bottom: -6px;
+  }
+  .panorama .salutation {
+    padding-top: 9px;
+  }
+  .home-page .panorama {
+    min-height: clamp(184px, 47vw, 244px);
+  }
+}
+@media (max-width: 365px) {
+  .library-page .theme-card .theme-icon {
+    height: 45px;
+    width: 40px;
+  }
+  .panorama .station span:not(.sr-only) {
+    display: none;
+  }
+}

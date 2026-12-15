@@ -1,5 +1,9 @@
+import { StudyCalendar } from '../components/StudyCalendar'
+import { useState } from 'react'
 import {
   ArrowUpRight,
+  MapPin,
+  ArrowsLeftRight,
   Books,
   Fire,
   ArrowClockwise,
@@ -24,7 +28,17 @@ import {
 } from '../domain/review/queries'
 import { formatReviewTime } from '../features/review/format'
 
+const cities = [
+  ['Berlin', '柏林'],
+  ['Hamburg', '汉堡'],
+  ['Köln', '科隆'],
+  ['München', '慕尼黑'],
+] as const
+
 export function HomePage() {
+  const [city, setCity] = useState(0)
+  const [name, zh] = cities[city]!
+
   const {
     data,
     pool,
@@ -62,7 +76,7 @@ export function HomePage() {
   })
   return (
     <div className="home-page">
-      <div className="panorama">
+      <div className="panorama" data-city={city}>
         <div className="salutation">
           <time dateTime={day} lang="de">
             {new Date(day + 'T12:00:00').toLocaleDateString('de-DE', {
@@ -75,10 +89,23 @@ export function HomePage() {
             <span lang="de">
               Hallo<i>.</i>
             </span>
-            今天也见面了。
           </h1>
+          <button
+            type="button"
+            className="station"
+            title="切换城市插画"
+            onClick={() => setCity((city + 1) % cities.length)}
+          >
+            <MapPin size={17} weight="fill" aria-hidden="true" />
+            <b lang="de">{name}</b>
+            <span>{zh}</span>
+            <span className="sr-only">
+              切换城市插画，下一站{cities[(city + 1) % cities.length]![1]}
+            </span>
+            <ArrowsLeftRight size={15} aria-hidden="true" />
+          </button>
         </div>
-        <Berlin level={level} />
+        <Berlin key={name} level={level} city={city} cityName={zh} />
       </div>
       <div className="home-grid">
         <section className="daily-card" aria-labelledby="daily-title">
@@ -168,7 +195,7 @@ export function HomePage() {
                         : '查看词库'}
             <ArrowUpRight size={20} aria-hidden="true" />
           </Link>
-          <span className="demo-caption">
+          <Link to="/study" className="demo-caption ticket-plan">
             {stats.newWords >= data.goal
               ? '今日新词目标已完成。'
               : hasNewWords
@@ -178,7 +205,8 @@ export function HomePage() {
                   : newWordPool.length
                     ? '当前等级的新词已学完。'
                     : `${level} 暂无已发布词条。`}
-          </span>
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
           {message && <LearningSaveStatus />}
           <div className="home-learning-links">
             {reviews.due > 0 && hasNewWords && (
@@ -227,6 +255,7 @@ export function HomePage() {
               <h2>
                 连续 <strong>{stats.streak}</strong> 天
               </h2>
+              <StudyCalendar />
             </div>
             <div className="week-row">
               {['一', '二', '三', '四', '五', '六', '日'].map(

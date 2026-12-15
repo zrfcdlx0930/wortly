@@ -8,6 +8,7 @@ import { loadBetaVocabulary } from './domain/lexicon/catalog'
 import './styles/theme.css'
 import './styles/satz.css'
 import './styles/satz-motion.css'
+import './styles/atlas.css'
 import { initializeTheme } from './features/appearance/theme'
 import { initializeInstall } from './features/pwa/install'
 

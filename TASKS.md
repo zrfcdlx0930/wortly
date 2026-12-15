@@ -225,3 +225,9 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 [动效实录与复验](docs/satz-motion/README.md) · [全量回归](docs/competition/test-results/2026-12-14T23-41-53-106Z-e2e.log) · [最终窄屏修订复测](docs/satz-motion/motion-after.log)。全量 151 项通过，3 项开发样本按配置跳过。邮戳宽度调整后 7 项定向复跑通过。实际提交和交互边界见上述复验记录。
 
 追加按钮微交互。限定在主行动、返回与翻卡、语法筛选以及设置图标。手指落点、鼠标离开回弹、禁用、快速点按、键盘和减少动效均应可验证。按钮尺寸、点击目标和学习命令维持原样。
+
+## V3 Satz Atlas · 图鉴与学习操作
+
+沿用本地 codex/v3-satz，起点 b673afe。验收四幅可切换城市场景、双语检索及语法跳转、词卡自测和旁路操作、学习日历、章节导航。桌面与触屏检查浅深主题、键盘、减少动效、数据隔离及离线。仅作前端和本地预览实验，不更改词库、评分和存储，不合并、不封包、不推送、不部署。
+
+[图鉴验收与运行实录](docs/satz-atlas/README.md) · [定向浏览器复测](docs/satz-atlas/atlas-retest.log) · [本阶段开发记录](docs/competition/prompt-history/v3-satz-atlas/work-summary.md)。完整回归及修订结果以验收记录和阶段 JSON 实际引用为准。

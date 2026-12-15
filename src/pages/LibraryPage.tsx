@@ -71,13 +71,11 @@ export function LibraryPage() {
                   <span className={`theme-icon theme-tone-${i % 3}`}>
                     <ThemeIcon name={theme.icon} />
                   </span>
-                  <span className="muted text-sm">
-                    {published > 0
-                      ? '可以开始学习'
-                      : candidates
-                        ? '待正式确认'
-                        : '暂无词条'}
-                  </span>
+                  {!published && (
+                    <span className="muted text-sm">
+                      {candidates ? '待正式确认' : '暂无词条'}
+                    </span>
+                  )}
                 </div>
                 <h2>{theme.name}</h2>
                 <p className="theme-german" lang="de">

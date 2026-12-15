@@ -1,6 +1,8 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef } from 'react'
 import type { RefObject } from 'react'
-import { GearSix } from '@phosphor-icons/react'
+import { Lookup } from '../components/Lookup'
+import { setTheme } from '../features/appearance/theme'
+import { GearSix, Moon, Sun } from '@phosphor-icons/react'
 import { Link, Route, Routes, useLocation } from 'react-router-dom'
 import { BottomNav } from './BottomNav'
 import { RouteEntrance } from './RouteEntrance'
@@ -154,11 +156,32 @@ function AppShell({ previousPath }: { previousPath: RefObject<string> }) {
           </span>
         </Link>
         <div className="header-right">
+          {scope === 'real' &&
+            ready &&
+            !error &&
+            !isLearning &&
+            pathname !== '/demo' && <Lookup key={pathname} />}
           <span className="level-tag">
             {ready
               ? `德语 ${snapshot?.selectedLevel ?? defaultStudyLevel}`
               : '德语'}
           </span>
+          <button
+            type="button"
+            className="atlas-icon theme-switch"
+            title="切换深浅外观"
+            aria-label="切换深浅外观"
+            onClick={() =>
+              setTheme(
+                document.documentElement.dataset.theme === 'dark'
+                  ? 'light'
+                  : 'dark',
+              )
+            }
+          >
+            <Moon size={21} aria-hidden="true" />
+            <Sun size={22} aria-hidden="true" />
+          </button>
           <Link
             className="icon-button"
             to={scope === 'demo' ? '/settings/demo' : '/settings'}
