@@ -102,3 +102,101 @@ test.describe('柏林版画触控', () => {
       .toBeGreaterThan(0)
   })
 })
+
+test('主按钮内的箭头跟随鼠标、离开回位，键盘入口保持原位', async ({ page }) => {
+  await page.goto('/#/')
+  await page.getByRole('button', { name: '知道了' }).click()
+  const action = page.getByRole('link', { name: '开始学习', exact: true })
+  const arrow = action.locator('svg')
+  const original = (await action.boundingBox())!
+  await page.mouse.move(original.x + 20, original.y + 28)
+  await expect
+    .poll(() =>
+      arrow.evaluate((el) => parseFloat(getComputedStyle(el).translate)),
+    )
+    .toBeLessThan(-4)
+  await page.mouse.move(original.x + original.width - 20, original.y + 28)
+  await expect
+    .poll(() =>
+      arrow.evaluate((el) => parseFloat(getComputedStyle(el).translate)),
+    )
+    .toBeGreaterThan(4)
+  expect(await action.boundingBox()).toEqual(original)
+  await page.mouse.move(1, 1)
+  await expect
+    .poll(() =>
+      arrow.evaluate((el) =>
+        Math.abs(parseFloat(getComputedStyle(el).translate) || 0),
+      ),
+    )
+    .toBeLessThan(0.1)
+  await action.press('Enter')
+  const start = page.getByRole('button', { name: '开始本组学习', exact: true })
+  await start.press('Enter')
+  const quiz = page.getByRole('button', { name: '开始基础测验', exact: true })
+  await expect(quiz).toBeDisabled()
+  expect(
+    await quiz.evaluate((el) => getComputedStyle(el, '::before').display),
+  ).toBe('none')
+  const flip = page.locator('.flip-button')
+  await flip.press('Enter')
+  await expect(flip).toHaveAttribute('aria-expanded', 'true')
+  await expect(flip.locator('svg')).toHaveCSS('rotate', '180deg')
+  await expect(quiz).toBeEnabled()
+})
+
+test.describe('触控墨圈', () => {
+  test.use({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+  })
+  test('墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈', async ({
+    page,
+    context,
+  }) => {
+    await page.goto('/#/grammar')
+    await page.getByRole('button', { name: '知道了' }).tap()
+    const level = page.getByRole('button', { name: 'A2', exact: true })
+    await level.scrollIntoViewIfNeeded()
+    const box = (await level.boundingBox())!
+    const client = await context.newCDPSession(page)
+    const x = Math.round(box.x + 11),
+      y = Math.round(box.y + 20)
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchStart',
+      touchPoints: [{ x, y }],
+    })
+    const ink = () =>
+      level.evaluate((el) => getComputedStyle(el, '::before').clipPath)
+    await expect.poll(ink).toContain('18px')
+    expect(
+      await level.evaluate((el) =>
+        parseFloat(getComputedStyle(el).getPropertyValue('--ink-x')),
+      ),
+    ).toBeCloseTo(x - box.x, 0)
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchEnd',
+      touchPoints: [],
+    })
+    await expect(level).toHaveAttribute('aria-pressed', 'true')
+    await expect.poll(ink).toContain('125%')
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchStart',
+      touchPoints: [{ x, y }],
+    })
+    await expect(level).toHaveAttribute('data-ink-press', '')
+    await client.send('Input.dispatchTouchEvent', {
+      type: 'touchCancel',
+      touchPoints: [],
+    })
+    await expect(level).not.toHaveAttribute('data-ink-press', '')
+    await expect.poll(ink).toContain('125%')
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await expect.poll(ink).toBe('none')
+    await page.getByRole('button', { name: 'B1', exact: true }).tap()
+    await expect(
+      page.getByRole('button', { name: 'B1', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+  })
+})

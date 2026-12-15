@@ -686,3 +686,8 @@
 {"recordedAt":"2026-12-14T15:16:23.450Z","type":"visible_messages_captured","stageId":"v3-satz"}
 {"recordedAt":"2026-12-14T23:36:34.439Z","type":"stage_started","stageId":"v3-satz-motion","startHead":"88a6f50f65390fa083e83b8bc3915d0369768b81"}
 {"recordedAt":"2026-12-14T23:45:28.462Z","type":"test_recorded","stageId":"v3-satz-motion","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-12-14T23:47:48.225Z","type":"git_commit","hash":"0d55b28eb2599b4be8aa95e98356e5bf95fad702","stageId":"v3-satz-motion"}
+{"recordedAt":"2026-12-14T23:48:37.851Z","type":"visible_messages_captured","stageId":"v3-satz-motion"}
+{"recordedAt":"2026-12-14T23:51:21.070Z","type":"followup_captured","stageId":"v3-satz-motion"}
+{"recordedAt":"2026-12-14T23:57:55.429Z","type":"visible_messages_captured","stageId":"v3-satz-motion"}
+{"recordedAt":"2026-12-15T04:40:04.788Z","type":"visible_messages_captured","stageId":"v3-satz-motion"}

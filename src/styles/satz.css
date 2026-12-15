@@ -206,8 +206,12 @@ body {
 .nav-item:not(.active):hover {
   background: #394941;
 }
-.bottom-nav .nav-item:active {
-  transform: scale(0.96);
+/* 点击始终落在链接上，收缩图标时不移动触控边界。 */
+.nav-item > * {
+  pointer-events: none;
+}
+.bottom-nav .nav-item:active > svg {
+  transform: scale(0.9);
 }
 @media (min-width: 1024px) {
   .main-content {
@@ -1291,7 +1295,7 @@ body {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .bottom-nav .nav-item:active {
+  .bottom-nav .nav-item:active > svg {
     transform: none;
   }
 }

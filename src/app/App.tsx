@@ -57,6 +57,11 @@ function AppShell({ previousPath }: { previousPath: RefObject<string> }) {
     '/grammar/demo/modules/nouns/gender',
   ]
   const mainRef = useRef<HTMLElement>(null)
+  const pressed = useRef<HTMLElement | null>(null)
+  function releaseInk() {
+    pressed.current?.removeAttribute('data-ink-press')
+    pressed.current = null
+  }
   const isDemo = pathname === '/demo' || pathname.startsWith('/words/')
   const isLearning =
     /^\/(learn|review|reinforce|study|gender)(?:\/|$)/.test(pathname) ||
@@ -169,6 +174,29 @@ function AppShell({ previousPath }: { previousPath: RefObject<string> }) {
         className={`main-content ${isDemo ? 'demo-main' : ''} ${isLearning ? 'learning-main' : ''} ${pathname.startsWith('/words/') ? 'preview-main' : ''}`}
         tabIndex={-1}
         ref={mainRef}
+        onPointerDownCapture={(event) => {
+          if (
+            !event.isPrimary ||
+            event.button !== 0 ||
+            !(event.target instanceof Element)
+          )
+            return
+          const control = event.target.closest<HTMLElement>(
+            '.button-primary, .back-link, .flip-button, .grammar-levels .button',
+          )
+          if (!control || control.matches(':disabled')) return
+          // 移动浏览器不一定及时设置 :active。只标记触点，不捕获手势或改变点击目标。
+          if (event.pointerType !== 'mouse') {
+            pressed.current = control
+            control.dataset.inkPress = ''
+          }
+          const box = control.getBoundingClientRect()
+          control.style.setProperty('--ink-x', event.clientX - box.left + 'px')
+          control.style.setProperty('--ink-y', event.clientY - box.top + 'px')
+        }}
+        onPointerUpCapture={releaseInk}
+        onPointerCancelCapture={releaseInk}
+        onLostPointerCapture={releaseInk}
       >
         <PwaNotice />
         <Suspense fallback={loadingPage}>

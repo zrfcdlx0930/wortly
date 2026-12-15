@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-satz-motion。
 
-索引覆盖的内容提交：88a6f50f65390fa083e83b8bc3915d0369768b81。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：0d55b28eb2599b4be8aa95e98356e5bf95fad702。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -89,7 +89,7 @@
 - **独立德语语音库样本及播放**： [Prompt](prompt-history/v3-beta4-audio/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-audio/work-summary.md) · [可见消息](prompt-history/v3-beta4-audio/visible-messages-2026-12-13T23-39-09-112Z.md) · 待手动导出
 - **Kerstin 全库合成与 Beta 4 发布**： [Prompt](prompt-history/v3-beta4-release/original-prompt.txt) · [工作摘要](prompt-history/v3-beta4-release/work-summary.md) · [可见消息](prompt-history/v3-beta4-release/visible-messages-2026-12-14T05-02-15-718Z.md) · 待手动导出
 - **本地自主设计实验**： [Prompt](prompt-history/v3-satz/original-prompt.txt) · [工作摘要](prompt-history/v3-satz/work-summary.md) · [可见消息](prompt-history/v3-satz/visible-messages-2026-12-14T15-16-23-446Z.md) · 待手动导出
-- **Satz动效与交互反馈**： [Prompt](prompt-history/v3-satz-motion/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-motion/work-summary.md) · 可见消息待保存 · 待手动导出
+- **Satz动效与交互反馈**： [Prompt](prompt-history/v3-satz-motion/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-motion/work-summary.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-48-37-847Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-57-55-426Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-15T04-40-04-784Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

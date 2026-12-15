@@ -1,5 +1,5 @@
 import { BookOpen, ChartBar, House } from '@phosphor-icons/react'
-import { useLayoutEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import type { PointerEvent } from 'react'
 import { Link, useMatch, useNavigate } from 'react-router-dom'
 
@@ -36,11 +36,27 @@ export function BottomNav({ demo }: { demo: boolean }) {
   const atHome = useMatch('/')
   const active = inGrammar ? 1 : inRecords ? 2 : inLibrary || atHome ? 0 : -1
 
+  const navRef = useRef<HTMLElement>(null)
   const thumbRef = useRef<HTMLSpanElement>(null)
   const previousSlot = useRef(active)
   const animationRef = useRef<Animation>(null)
   const drag = useRef<Drag>(null)
   const releasedTransform = useRef<string>(null)
+
+  useEffect(() => {
+    const nav = navRef.current!
+    // 只在横拖已经接管时取消浏览器的惯性手势，避免它吞掉紧接着的点按。
+    function onTouchMove(event: TouchEvent) {
+      if (
+        drag.current?.moving &&
+        event.touches.length === 1 &&
+        event.cancelable
+      )
+        event.preventDefault()
+    }
+    nav.addEventListener('touchmove', onTouchMove, { passive: false })
+    return () => nav.removeEventListener('touchmove', onTouchMove)
+  }, [])
 
   useLayoutEffect(() => {
     const thumb = thumbRef.current!
@@ -166,6 +182,7 @@ export function BottomNav({ demo }: { demo: boolean }) {
 
   return (
     <nav
+      ref={navRef}
       className="bottom-nav"
       aria-label="主导航"
       onPointerMove={moveDrag}

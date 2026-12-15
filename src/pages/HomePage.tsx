@@ -135,6 +135,23 @@ export function HomePage() {
           <Link
             className="button button-primary"
             to={next ? nextPath : '/library'}
+            onPointerMove={(event) => {
+              if (event.pointerType !== 'mouse' || event.buttons) return
+              const link = event.currentTarget
+              const box = link.getBoundingClientRect()
+              link.style.setProperty(
+                '--arrow-x',
+                ((event.clientX - box.left) / box.width - 0.5) * 14 + 'px',
+              )
+              link.style.setProperty(
+                '--arrow-y',
+                ((event.clientY - box.top) / box.height - 0.5) * 9 + 'px',
+              )
+            }}
+            onPointerLeave={(event) => {
+              event.currentTarget.style.removeProperty('--arrow-x')
+              event.currentTarget.style.removeProperty('--arrow-y')
+            }}
           >
             {active === 'review'
               ? '继续复习'

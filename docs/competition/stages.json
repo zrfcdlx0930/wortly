@@ -2873,7 +2873,8 @@
         "docs/competition/"
       ],
       "prompts": [
-        "docs/competition/prompt-history/v3-satz-motion/original-prompt.txt"
+        "docs/competition/prompt-history/v3-satz-motion/original-prompt.txt",
+        "docs/competition/prompt-history/v3-satz-motion/follow-up-2026-12-14T23-51-21-066Z.txt"
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-14T23-41-53-106Z-e2e.json"

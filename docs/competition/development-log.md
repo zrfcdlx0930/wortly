@@ -584,7 +584,7 @@
 - [实际工作摘要](prompt-history/v3-satz-motion/work-summary.md)
 - [原始 Prompt](prompt-history/v3-satz-motion/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：0d55b28。
 
 ## 本地归档事件
 
@@ -1276,3 +1276,8 @@
 - 2026-12-14T15:16:23.450Z · visible_messages_captured · v3-satz
 - 2026-12-14T23:36:34.439Z · stage_started · v3-satz-motion
 - 2026-12-14T23:45:28.462Z · test_recorded · v3-satz-motion
+- 2026-12-14T23:47:48.225Z · git_commit · v3-satz-motion · 0d55b28eb2599b4be8aa95e98356e5bf95fad702
+- 2026-12-14T23:48:37.851Z · visible_messages_captured · v3-satz-motion
+- 2026-12-14T23:51:21.070Z · followup_captured · v3-satz-motion
+- 2026-12-14T23:57:55.429Z · visible_messages_captured · v3-satz-motion
+- 2026-12-15T04:40:04.788Z · visible_messages_captured · v3-satz-motion
