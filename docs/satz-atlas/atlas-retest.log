@@ -1,0 +1,67 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/home-library.spec.ts e2e/satz-atlas.spec.ts --workers=3 --output=.competition-local/atlas-retest --reporter=list
+
+
+Running 10 tests using 3 workers
+
+(node:118608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:115388) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:76848) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 [chromium] › e2e\home-library.spec.ts:13:3 › 320x844 Satz：双主题、主操作与词库导航 (6.2s)
+  ok  2 [chromium] › e2e\home-library.spec.ts:13:3 › 1280x720 Satz：双主题、主操作与词库导航 (6.4s)
+  ok  1 [chromium] › e2e\home-library.spec.ts:13:3 › 390x844 Satz：双主题、主操作与词库导航 (6.6s)
+  ok  4 [chromium] › e2e\home-library.spec.ts:13:3 › 1366x768 Satz：双主题、主操作与词库导航 (5.7s)
+  ok  5 [chromium] › e2e\home-library.spec.ts:13:3 › 1920x1080 Satz：双主题、主操作与词库导航 (5.8s)
+  x   6 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (8.5s)
+(node:114896) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  7 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 320 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (4.4s)
+  ok  8 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 390 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (4.3s)
+  ok 10 [chromium] › e2e\satz-atlas.spec.ts:117:1 › 浏览词卡左右滑动换词，点按仍能翻卡 (2.2s)
+  ok  9 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 1366 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (3.6s)
+
+
+  1) [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 ───────────────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('dialog').getByRole('link').first()
+    Expected substring: "Apfel"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" getByRole('dialog').getByRole('link').first() with timeout 5000ms
+      - waiting for getByRole('dialog').getByRole('link').first()
+
+
+      39 |   await page.keyboard.press('/')
+      40 |   await input.fill('苹果')
+    > 41 |   await expect(panel.getByRole('link').first()).toContainText('Apfel')
+         |                                                 ^
+      42 |   await input.press('Escape')
+      43 |   await expect(panel).toHaveCount(0)
+      44 |   await page.goto('/#/learn')
+        at [PROJECT_ROOT]/e2e\satz-atlas.spec.ts:41:49
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-retest\satz-atlas-跨级查词不切级，键盘进入词卡，遮译逐句揭开-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-retest\satz-atlas-跨级查词不切级，键盘进入词卡，遮译逐句揭开-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-retest\satz-atlas-跨级查词不切级，键盘进入词卡，遮译逐句揭开-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-retest\satz-atlas-跨级查词不切级，键盘进入词卡，遮译逐句揭开-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 ────────────────────────────────
+  9 passed (21.0s)

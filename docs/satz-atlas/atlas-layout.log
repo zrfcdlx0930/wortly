@@ -1,0 +1,65 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/study-levels.spec.ts e2e/ui-layout.spec.ts e2e/satz-atlas.spec.ts --reporter=list --workers=3 --output=.competition-local/atlas-layout
+
+
+Running 16 tests using 3 workers
+
+(node:110948) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:125932) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:120516) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.8s)
+  ok  1 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 390 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (5.8s)
+  ok  3 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 320 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (5.9s)
+  ok  5 [chromium] › e2e\satz-atlas.spec.ts:117:1 › 浏览词卡左右滑动换词，点按仍能翻卡 (2.8s)
+  -   7 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 A2 隔离样本进入新词组
+  -   8 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B1 隔离样本进入新词组
+  -   9 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B2 隔离样本进入新词组
+  ok  4 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 1366 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (5.6s)
+  ok 11 [chromium] › e2e\study-levels.spec.ts:202:3 › 深色触控等级选择器 › 窄屏浮层可点按且页面不移动 (2.4s)
+  ok 10 [chromium] › e2e\study-levels.spec.ts:117:1 › 等级浮层键盘选择、外部关闭和首屏布局 (4.5s)
+  ok 12 [chromium] › e2e\ui-layout.spec.ts:4:1 › 完成演示并刷新后，正常页面仍是未开始状态 (4.1s)
+  ok 13 [chromium] › e2e\ui-layout.spec.ts:35:3 › 1366x768 首页与记录核心信息完整处于首屏 (2.4s)
+  ok  6 [chromium] › e2e\study-levels.spec.ts:17:1 › 正式等级跨标签同步，B2 有独立词量，切级立即更换词组并恢复各自步骤 (12.5s)
+  ok 15 [chromium] › e2e\ui-layout.spec.ts:35:3 › 1920x1080 首页与记录核心信息完整处于首屏 (2.7s)
+  x  14 [chromium] › e2e\ui-layout.spec.ts:35:3 › 1440x900 首页与记录核心信息完整处于首屏 (3.1s)
+  ok 16 [chromium] › e2e\ui-layout.spec.ts:73:1 › 低窗口、200% 等效视口与放大字体下保留完整可滚动内容 (8.0s)
+
+
+  1) [chromium] › e2e\ui-layout.spec.ts:35:3 › 1440x900 首页与记录核心信息完整处于首屏 ────────────────────────────
+
+    Error: expect(received).toBeLessThanOrEqual(expected)
+
+    Expected: <= 814
+    Received:    815.0625
+
+      61 |       })
+      62 |       expect(bounds.scroll).toBeLessThanOrEqual(bounds.available + 1)
+    > 63 |       expect(bounds.contentBottom).toBeLessThanOrEqual(bounds.mainBottom)
+         |                                    ^
+      64 |       expect(bounds.navTop).toBeGreaterThanOrEqual(bounds.mainBottom)
+      65 |       if (width === 1366)
+      66 |         await page.screenshot({
+        at [PROJECT_ROOT]/e2e\ui-layout.spec.ts:63:36
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-layout\ui-layout-1440x900-首页与记录核心信息完整处于首屏-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-layout\ui-layout-1440x900-首页与记录核心信息完整处于首屏-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-layout\ui-layout-1440x900-首页与记录核心信息完整处于首屏-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-layout\ui-layout-1440x900-首页与记录核心信息完整处于首屏-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\ui-layout.spec.ts:35:3 › 1440x900 首页与记录核心信息完整处于首屏 ─────────────────────────────
+  3 skipped
+  12 passed (28.1s)

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wortly Atlas · 城市图鉴与学习实录</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:22px clamp(16px,4vw,68px) 54px;max-width:1680px;background:#f7f4ea;color:#182421;font:15px/1.6 system-ui,sans-serif}
+header,nav,.player{display:flex;flex-wrap:wrap;align-items:center;gap:8px}header{justify-content:space-between;border-bottom:1px solid;padding-bottom:14px}h1{margin:0;font:bold clamp(32px,5vw,62px)/1 Georgia,serif;letter-spacing:-.06em}i{color:#b13417}a,button{font:inherit;font-weight:700;color:inherit;display:inline-flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none;border:none;background:none;border-radius:5px;padding:8px 14px;cursor:pointer}button:hover{background:#e4e5d8}button[aria-pressed="true"],header a{background:#182421;color:#fff9e6}nav{margin:17px 0;gap:4px}.player{padding:8px 0 16px;color:#565f55;font-size:14px}#play{background:#ffda77;color:#182421}button:focus-visible,a:focus-visible{outline:3px solid #ad3216;outline-offset:3px}main{display:grid;gap:2vw;align-items:start;grid-template-columns:minmax(0,1fr) minmax(225px,23%)}figure{margin:0;min-width:0}img,video{width:100%;height:auto;border:1px solid #bfc0ae;display:block}figcaption{font-size:.89rem;margin-bottom:7px}figure a{padding:0;width:100%}footer{margin-top:22px;padding:12px 0;border-top:1px solid #bfc0ae;color:#565f55}[hidden]{display:none!important}@media(max-width:760px){main{display:flex;flex-direction:column-reverse;align-items:center;gap:22px}figure{width:100%}figure+figure{max-width:390px}button,a{padding:8px 11px}nav{margin:12px 0}}
+</style>
+<header><h1>Wortly <i>Atlas.</i></h1><a href="http://127.0.0.1:4367/">进入本地实验 ↗</a></header>
+<nav aria-label="切换实录或截图"></nav>
+<section class="player"><button id="play">一起播放</button><button id="reset">回到开头</button>两段独立的浏览器录屏，未录制声音。</section>
+<main>
+<figure><figcaption>桌面 · 1440 × 900</figcaption><video src="desktop.webm" poster="desktop-berlin.png" preload="metadata" controls playsinline></video></figure>
+<figure><figcaption>触控视口 · 390 × 844</figcaption><video src="mobile.webm" poster="mobile-berlin.png" preload="metadata" controls playsinline></video></figure>
+</main>
+<footer>点地名换风景，拖列车看视差。用放大镜查词与语法，或在电脑上按 / 。点截图查看原始尺寸。</footer>
+<script>
+const scenes={movie:'操作实录',berlin:'柏林',hamburg:'汉堡',koln:'科隆',munich:'慕尼黑',night:'夜景',word:'随手翻',search:'查词',mask:'遮译',read:'朗读',library:'邮票词库',grammar:'语法',lesson:'讲解',chapter:'章节跳转',records:'记录',calendar:'日历'}
+const nav=document.querySelector('nav')
+const player=document.querySelector('.player')
+const videos=[...document.querySelectorAll('video')]
+const play=document.querySelector('#play')
+function sync(){play.textContent=videos.some(v=>!v.paused)?'全部暂停':'一起播放'}
+for(const v of videos)for(const ev of ['play','pause','ended'])v.addEventListener(ev,sync)
+play.onclick=()=>{const pause=videos.some(v=>!v.paused);for(const v of videos)pause?v.pause():v.play()}
+document.querySelector('#reset').onclick=()=>{for(const v of videos){v.pause();v.currentTime=0}}
+for(const [key,name] of Object.entries(scenes)){
+ const btn=document.createElement('button')
+ btn.textContent=name
+ btn.onclick=()=>{
+  for(const item of nav.children)item.setAttribute('aria-pressed',item===btn)
+  player.hidden=key!=='movie'
+  videos.forEach((video,index)=>{
+   video.pause()
+   video.hidden=player.hidden
+   const figure=video.parentElement
+   figure.querySelector('a')?.remove()
+   if(player.hidden){
+    const link=document.createElement('a')
+    const img=new Image()
+    link.href=img.src=(index?'mobile':'desktop')+'-'+key+'.png'
+    img.alt=name+' · '+figure.querySelector('figcaption').textContent
+    link.append(img)
+    figure.append(link)
+   }
+  })
+ }
+ nav.append(btn)
+}
+nav.firstElementChild.click()
+</script>
+</html>

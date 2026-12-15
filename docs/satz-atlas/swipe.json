@@ -1,0 +1,46 @@
+{
+  "browser": "159.0.8154.59",
+  "start": "2026-12-15T09:57:46.660Z",
+  "checks": [
+    {
+      "width": 390,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 320,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 390,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 320,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 390,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 320,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 390,
+      "shift": "-44px",
+      "returned": true
+    },
+    {
+      "width": 320,
+      "shift": "-44px",
+      "returned": true
+    }
+  ]
+}

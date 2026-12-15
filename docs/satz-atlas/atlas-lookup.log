@@ -1,0 +1,33 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/satz-atlas.spec.ts:4 --repeat-each=8 --workers=2 --reporter=list --output=.competition-local/atlas-lookup
+
+
+Running 8 tests using 2 workers
+
+(node:118744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:114584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.9s)
+  ok 2 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.9s)
+(node:114640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:123180) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.2s)
+  ok 4 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.2s)
+(node:123232) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:100756) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.4s)
+  ok 6 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.4s)
+(node:109200) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:122632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.4s)
+  ok 8 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.4s)
+
+  8 passed (17.4s)

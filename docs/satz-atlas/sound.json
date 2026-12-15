@@ -1,0 +1,79 @@
+{
+  "started": "2026-12-15T10:04:27.330Z",
+  "plays": [
+    {
+      "offline": false,
+      "title": "朗读德语：der Apfel",
+      "label": "独立音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": false,
+      "title": "朗读德语：Der Apfel liegt auf dem Tisch.",
+      "label": "独立音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": false,
+      "title": "朗读德语：Ich kaufe zwei Äpfel auf dem Markt.",
+      "label": "独立音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": true,
+      "title": "朗读德语：der Apfel",
+      "label": "缓存音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": true,
+      "title": "朗读德语：Der Apfel liegt auf dem Tisch.",
+      "label": "缓存音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": true,
+      "title": "朗读德语：Ich kaufe zwei Äpfel auf dem Markt.",
+      "label": "缓存音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    }
+  ],
+  "metrics": [
+    {
+      "width": 390,
+      "ready": 1436,
+      "frames": 99,
+      "p50": 8.300000000000182,
+      "over33ms": 0,
+      "max": 16.600000000000364,
+      "train": "matrix(1, 0, 0, 1, 230, 0)"
+    },
+    {
+      "width": 1440,
+      "ready": 899,
+      "frames": 99,
+      "p50": 8.300000000000182,
+      "over33ms": 0,
+      "max": 16.699999999999818,
+      "train": "matrix(1, 0, 0, 1, 230, 0)"
+    }
+  ],
+  "network": [
+    [
+      200,
+      "b26c70854f18cfa1f4cce4cacc6f7287d4b529d41123a96e6801def8c2d46bb4.mp3"
+    ],
+    [
+      200,
+      "823ad2ae90aac29d4e9035cdf379917c826cc328e4c30eb2a0b2278b1fd33504.mp3"
+    ],
+    [
+      200,
+      "293dbfbbe719c6cf74a162aa3761adce6d01eac5257386aa60f53c81f2abb751.mp3"
+    ]
+  ],
+  "counts": {
+    "uniqueFiles": 13859,
+    "slots": 13881
+  }
+}

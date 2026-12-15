@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-15T10:02:08.365Z",
+  "version": "159.0.8154.59",
+  "screens": [
+    {
+      "id": "mobile",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "marks": {
+        "berlin": 3.7,
+        "hamburg": 5.5,
+        "koln": 7.4,
+        "munich": 9.2,
+        "night": 10,
+        "word": 11.1,
+        "search": 13.5,
+        "mask": 15.9,
+        "read": 16.9,
+        "library": 22.8,
+        "grammar": 23.7,
+        "lesson": 25.2,
+        "chapter": 27.1,
+        "records": 28,
+        "calendar": 28.9
+      },
+      "errors": [],
+      "overflow": []
+    },
+    {
+      "id": "desktop",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "marks": {
+        "berlin": 3.4,
+        "hamburg": 5.4,
+        "koln": 7.4,
+        "munich": 9.5,
+        "night": 10.4,
+        "word": 11.1,
+        "search": 13.7,
+        "mask": 16.4,
+        "read": 17.7,
+        "library": 23.2,
+        "grammar": 24.3,
+        "lesson": 26.2,
+        "chapter": 27.5,
+        "records": 28.6,
+        "calendar": 29.7
+      },
+      "errors": [],
+      "overflow": []
+    }
+  ]
+}

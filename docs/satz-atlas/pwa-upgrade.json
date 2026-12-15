@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-15T10:04:20.412Z",
+  "before": {
+    "build": "./assets/index-B-1GWLT_.js",
+    "level": "B2",
+    "lookup": false,
+    "online": true
+  },
+  "after": {
+    "build": "./assets/index-CwyUscmi.js",
+    "level": "B2",
+    "lookup": true,
+    "online": true
+  },
+  "offlineWord": "Umsetzung",
+  "offline": {
+    "build": "./assets/index-CwyUscmi.js",
+    "level": "B2",
+    "lookup": true,
+    "online": false
+  }
+}

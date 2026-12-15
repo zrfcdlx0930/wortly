@@ -592,7 +592,7 @@
 - [实际工作摘要](prompt-history/v3-satz-atlas/work-summary.md)
 - [原始 Prompt](prompt-history/v3-satz-atlas/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：15192a3。
+- 已关联提交：15192a3、126bbbc。
 
 ## 本地归档事件
 
@@ -1294,3 +1294,4 @@
 - 2026-12-15T09:54:05.723Z · git_commit · v3-satz-atlas · 15192a3988c2c8cbe7a461d7f221cc91f596a919
 - 2026-12-15T10:00:04.351Z · test_recorded · v3-satz-atlas
 - 2026-12-15T10:02:01.613Z · visible_messages_captured · v3-satz-atlas
+- 2026-12-15T10:04:11.931Z · git_commit · v3-satz-atlas · 126bbbc8aa3fd33541db8cb2b0adc5fecc05cd98

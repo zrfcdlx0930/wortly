@@ -1,0 +1,410 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/satz-atlas.spec.ts e2e/home-library.spec.ts e2e/grammar-center.spec.ts e2e/satz-motion.spec.ts --output=.competition-local/atlas-first --reporter=list --workers=3
+
+
+Running 18 tests using 3 workers
+
+(node:118048) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:112840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:116936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 [chromium] › e2e\grammar-center.spec.ts:4:1 › 语法是一级导航，键盘可筛选与访问八个正式模块 (2.5s)
+  ok  4 [chromium] › e2e\grammar-center.spec.ts:239:1 › 桌面两节修订样本保留旧路径并呈现新增判断步骤 (1.0s)
+  ok  1 [chromium] › e2e\grammar-center.spec.ts:134:1 › 窄屏阅读正式冠词课，返回按钮保留筛选与分步练习 (5.6s)
+  x   5 [chromium] › e2e\home-library.spec.ts:13:3 › 320x844 Satz：双主题、主操作与词库导航 (2.1s)
+(node:110320) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\grammar-center.spec.ts:61:1 › 深色窄屏可读四格变化表，题量与会话固定，练习进度按模式隔离 (6.7s)
+  x   6 [chromium] › e2e\home-library.spec.ts:13:3 › 390x844 Satz：双主题、主操作与词库导航 (2.2s)
+(node:124516) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   7 [chromium] › e2e\home-library.spec.ts:13:3 › 1280x720 Satz：双主题、主操作与词库导航 (2.1s)
+  x   8 [chromium] › e2e\home-library.spec.ts:13:3 › 1366x768 Satz：双主题、主操作与词库导航 (2.3s)
+(node:119348) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:110892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   9 [chromium] › e2e\home-library.spec.ts:13:3 › 1920x1080 Satz：双主题、主操作与词库导航 (2.4s)
+(node:115736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [chromium] › e2e\satz-atlas.spec.ts:4:1 › 跨级查词不切级，键盘进入词卡，遮译逐句揭开 (3.2s)
+  ok 11 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 320 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (3.9s)
+  ok 14 [chromium] › e2e\satz-atlas.spec.ts:117:1 › 浏览词卡左右滑动换词，点按仍能翻卡 (1.7s)
+  ok 12 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 390 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (3.8s)
+  ok 13 [chromium] › e2e\satz-atlas.spec.ts:58:5 › 1366 城市与学习工具 › 四景切换、外观、日历、搜索、目录与无障碍 (4.0s)
+  ok 15 [chromium] › e2e\satz-motion.spec.ts:3:1 › 键盘重播只影响海报，切级独立，减少动态效果立即停下 (1.4s)
+  ok 16 [chromium] › e2e\satz-motion.spec.ts:43:3 › 柏林版画触控 › 横拖后回到原站，快速点按重播，纵向手势仍可滚动 (3.8s)
+  ok 17 [chromium] › e2e\satz-motion.spec.ts:106:1 › 主按钮内的箭头跟随鼠标、离开回位，键盘入口保持原位 (2.9s)
+  ok 18 [chromium] › e2e\satz-motion.spec.ts:154:3 › 触控墨圈 › 墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈 (3.2s)
+
+
+  1) [chromium] › e2e\home-library.spec.ts:13:3 › 320x844 Satz：双主题、主操作与词库导航 ────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 40
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    +     "help": "Elements must have their visible text as part of their accessible name",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    +     "id": "label-content-name-mismatch",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": null,
+    +             "id": "label-content-name-mismatch",
+    +             "impact": "serious",
+    +             "message": "Text inside the element is not included in the accessible name",
+    +             "relatedNodes": Array [],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +         "html": "<button type=\"button\" class=\"station\" title=\"切换城市插画\" aria-label=\"切换城市插画，当前柏林，下一站汉堡\">",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".station",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.semantics",
+    +       "wcag21a",
+    +       "wcag253",
+    +       "EN-301-549",
+    +       "EN-9.2.5.3",
+    +       "RGAAv4",
+    +       "RGAA-6.1.5",
+    +     ],
+    +   },
+    + ]
+
+      70 |       await expect(library).toHaveAttribute('href', '#/library')
+      71 |       expect((await library.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    > 72 |       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+         |                                                                     ^
+      73 |       await page.screenshot({
+      74 |         path: testInfo.outputPath(width + '-' + mode + '-home.png'),
+      75 |       })
+        at [PROJECT_ROOT]/e2e\home-library.spec.ts:72:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-320x844-Satz：双主题、主操作与词库导航-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-first\home-library-320x844-Satz：双主题、主操作与词库导航-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-320x844-Satz：双主题、主操作与词库导航-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-first\home-library-320x844-Satz：双主题、主操作与词库导航-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\home-library.spec.ts:13:3 › 390x844 Satz：双主题、主操作与词库导航 ────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 40
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    +     "help": "Elements must have their visible text as part of their accessible name",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    +     "id": "label-content-name-mismatch",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": null,
+    +             "id": "label-content-name-mismatch",
+    +             "impact": "serious",
+    +             "message": "Text inside the element is not included in the accessible name",
+    +             "relatedNodes": Array [],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +         "html": "<button type=\"button\" class=\"station\" title=\"切换城市插画\" aria-label=\"切换城市插画，当前柏林，下一站汉堡\">",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".station",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.semantics",
+    +       "wcag21a",
+    +       "wcag253",
+    +       "EN-301-549",
+    +       "EN-9.2.5.3",
+    +       "RGAAv4",
+    +       "RGAA-6.1.5",
+    +     ],
+    +   },
+    + ]
+
+      70 |       await expect(library).toHaveAttribute('href', '#/library')
+      71 |       expect((await library.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    > 72 |       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+         |                                                                     ^
+      73 |       await page.screenshot({
+      74 |         path: testInfo.outputPath(width + '-' + mode + '-home.png'),
+      75 |       })
+        at [PROJECT_ROOT]/e2e\home-library.spec.ts:72:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-390x844-Satz：双主题、主操作与词库导航-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-first\home-library-390x844-Satz：双主题、主操作与词库导航-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-390x844-Satz：双主题、主操作与词库导航-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-first\home-library-390x844-Satz：双主题、主操作与词库导航-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\home-library.spec.ts:13:3 › 1280x720 Satz：双主题、主操作与词库导航 ───────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 40
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    +     "help": "Elements must have their visible text as part of their accessible name",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    +     "id": "label-content-name-mismatch",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": null,
+    +             "id": "label-content-name-mismatch",
+    +             "impact": "serious",
+    +             "message": "Text inside the element is not included in the accessible name",
+    +             "relatedNodes": Array [],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +         "html": "<button type=\"button\" class=\"station\" title=\"切换城市插画\" aria-label=\"切换城市插画，当前柏林，下一站汉堡\">",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".station",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.semantics",
+    +       "wcag21a",
+    +       "wcag253",
+    +       "EN-301-549",
+    +       "EN-9.2.5.3",
+    +       "RGAAv4",
+    +       "RGAA-6.1.5",
+    +     ],
+    +   },
+    + ]
+
+      70 |       await expect(library).toHaveAttribute('href', '#/library')
+      71 |       expect((await library.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    > 72 |       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+         |                                                                     ^
+      73 |       await page.screenshot({
+      74 |         path: testInfo.outputPath(width + '-' + mode + '-home.png'),
+      75 |       })
+        at [PROJECT_ROOT]/e2e\home-library.spec.ts:72:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-1280x720-Satz：双主题、主操作与词库导航-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-first\home-library-1280x720-Satz：双主题、主操作与词库导航-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-1280x720-Satz：双主题、主操作与词库导航-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-first\home-library-1280x720-Satz：双主题、主操作与词库导航-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › e2e\home-library.spec.ts:13:3 › 1366x768 Satz：双主题、主操作与词库导航 ───────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 40
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    +     "help": "Elements must have their visible text as part of their accessible name",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    +     "id": "label-content-name-mismatch",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": null,
+    +             "id": "label-content-name-mismatch",
+    +             "impact": "serious",
+    +             "message": "Text inside the element is not included in the accessible name",
+    +             "relatedNodes": Array [],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +         "html": "<button type=\"button\" class=\"station\" title=\"切换城市插画\" aria-label=\"切换城市插画，当前柏林，下一站汉堡\">",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".station",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.semantics",
+    +       "wcag21a",
+    +       "wcag253",
+    +       "EN-301-549",
+    +       "EN-9.2.5.3",
+    +       "RGAAv4",
+    +       "RGAA-6.1.5",
+    +     ],
+    +   },
+    + ]
+
+      70 |       await expect(library).toHaveAttribute('href', '#/library')
+      71 |       expect((await library.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    > 72 |       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+         |                                                                     ^
+      73 |       await page.screenshot({
+      74 |         path: testInfo.outputPath(width + '-' + mode + '-home.png'),
+      75 |       })
+        at [PROJECT_ROOT]/e2e\home-library.spec.ts:72:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-1366x768-Satz：双主题、主操作与词库导航-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-first\home-library-1366x768-Satz：双主题、主操作与词库导航-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-1366x768-Satz：双主题、主操作与词库导航-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-first\home-library-1366x768-Satz：双主题、主操作与词库导航-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › e2e\home-library.spec.ts:13:3 › 1920x1080 Satz：双主题、主操作与词库导航 ──────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 40
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    +     "help": "Elements must have their visible text as part of their accessible name",
+    +     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    +     "id": "label-content-name-mismatch",
+    +     "impact": "serious",
+    +     "nodes": Array [
+    +       Object {
+    +         "all": Array [],
+    +         "any": Array [
+    +           Object {
+    +             "data": null,
+    +             "id": "label-content-name-mismatch",
+    +             "impact": "serious",
+    +             "message": "Text inside the element is not included in the accessible name",
+    +             "relatedNodes": Array [],
+    +           },
+    +         ],
+    +         "failureSummary": "Fix any of the following:
+    +   Text inside the element is not included in the accessible name",
+    +         "html": "<button type=\"button\" class=\"station\" title=\"切换城市插画\" aria-label=\"切换城市插画，当前柏林，下一站汉堡\">",
+    +         "impact": "serious",
+    +         "none": Array [],
+    +         "target": Array [
+    +           ".station",
+    +         ],
+    +       },
+    +     ],
+    +     "tags": Array [
+    +       "cat.semantics",
+    +       "wcag21a",
+    +       "wcag253",
+    +       "EN-301-549",
+    +       "EN-9.2.5.3",
+    +       "RGAAv4",
+    +       "RGAA-6.1.5",
+    +     ],
+    +   },
+    + ]
+
+      70 |       await expect(library).toHaveAttribute('href', '#/library')
+      71 |       expect((await library.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    > 72 |       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([])
+         |                                                                     ^
+      73 |       await page.screenshot({
+      74 |         path: testInfo.outputPath(width + '-' + mode + '-home.png'),
+      75 |       })
+        at [PROJECT_ROOT]/e2e\home-library.spec.ts:72:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-1920x1080-Satz：双主题、主操作与词库导航-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\atlas-first\home-library-1920x1080-Satz：双主题、主操作与词库导航-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\atlas-first\home-library-1920x1080-Satz：双主题、主操作与词库导航-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\atlas-first\home-library-1920x1080-Satz：双主题、主操作与词库导航-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5 failed
+    [chromium] › e2e\home-library.spec.ts:13:3 › 320x844 Satz：双主题、主操作与词库导航 ─────────────────────────
+    [chromium] › e2e\home-library.spec.ts:13:3 › 390x844 Satz：双主题、主操作与词库导航 ─────────────────────────
+    [chromium] › e2e\home-library.spec.ts:13:3 › 1280x720 Satz：双主题、主操作与词库导航 ────────────────────────
+    [chromium] › e2e\home-library.spec.ts:13:3 › 1366x768 Satz：双主题、主操作与词库导航 ────────────────────────
+    [chromium] › e2e\home-library.spec.ts:13:3 › 1920x1080 Satz：双主题、主操作与词库导航 ───────────────────────
+  13 passed (21.5s)
