@@ -1,0 +1,25 @@
+name: Wortly public clone reproducibility
+on:
+  push:
+    branches: [codex/verify-beta5-a01a2c8]
+permissions: {}
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: 从公开标签检出并验证站点哈希
+        shell: pwsh
+        run: |
+          git clone --depth 1 --branch v3.0.0-beta.5 https://github.com/zrfcdlx0930/wortly.git app
+          Set-Location app
+          node -v
+          npm ci --no-audit --no-fund
+          if ($LASTEXITCODE) {exit 1}
+          npm run build:release
+          if ($LASTEXITCODE) {exit 1}
+          npm run release:verify
+          if ($LASTEXITCODE) {exit 1}
+          $report=Get-Content .competition-local/releases/release-check.json -Raw | ConvertFrom-Json
+          $report.zipSha256
+          if ($report.zipSha256 -ne 'dd33c1f2854f6eb2d94bb37c6c542f30ba47897884232114dbf9eb196805ebb2'){exit 1}
