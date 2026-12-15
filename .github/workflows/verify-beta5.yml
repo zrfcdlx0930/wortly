@@ -25,5 +25,8 @@ jobs:
           npm run release:verify
           if ($LASTEXITCODE) {exit 1}
           $report=Get-Content .competition-local/releases/release-check.json -Raw | ConvertFrom-Json
+          Get-Content dist/release-info.json
+          $report.files | Where-Object {$_.file -notlike "*.mp3"} | ConvertTo-Json -Compress
+          Get-Content dist/sw.js
           $report.zipSha256
           if ($report.zipSha256 -ne 'dd33c1f2854f6eb2d94bb37c6c542f30ba47897884232114dbf9eb196805ebb2'){exit 1}
