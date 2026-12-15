@@ -592,7 +592,15 @@
 - [实际工作摘要](prompt-history/v3-satz-atlas/work-summary.md)
 - [原始 Prompt](prompt-history/v3-satz-atlas/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：15192a3、126bbbc。
+- 已关联提交：15192a3、126bbbc、818b7f9。
+
+## v3-beta5 · Atlas发布及语音素材复现
+
+- 阶段：Wortly-V3.0；模块：发布工程。
+- [实际工作摘要](prompt-history/v3-beta5/work-summary.md)
+- [原始 Prompt](prompt-history/v3-beta5/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1295,3 +1303,4 @@
 - 2026-12-15T10:00:04.351Z · test_recorded · v3-satz-atlas
 - 2026-12-15T10:02:01.613Z · visible_messages_captured · v3-satz-atlas
 - 2026-12-15T10:04:11.931Z · git_commit · v3-satz-atlas · 126bbbc8aa3fd33541db8cb2b0adc5fecc05cd98
+- 2026-12-15T15:27:07.498Z · stage_started · v3-beta5

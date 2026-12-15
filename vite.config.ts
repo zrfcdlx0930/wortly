@@ -7,6 +7,23 @@ import { VitePWA } from 'vite-plugin-pwa'
 const friends = process.env.WORTLY_FRIENDS_BUILD === '1'
 export default defineConfig({
   base: './',
+  preview: { proxy: {} },
+  server: {
+    proxy: {
+      '^/audio/kerstin/[a-f0-9]{64}\\.mp3$': {
+        target:
+          process.env.WORTLY_AUDIO_ORIGIN || 'https://wortly.zrfcdlx.ccwu.cc',
+        changeOrigin: true,
+        configure(proxy) {
+          // 代理只转发静态音频，避免向官网发送开发站点凭据。
+          proxy.on('proxyReq', (req) => {
+            req.removeHeader('cookie')
+            req.removeHeader('authorization')
+          })
+        },
+      },
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),
@@ -22,7 +39,7 @@ export default defineConfig({
         id: friends ? './?edition=friends' : './',
         name: friends ? 'Wortly · 朋友测试版' : 'Wortly · 德语词汇学习',
         short_name: friends ? 'Wortly 体验' : 'Wortly',
-        description: 'Wortly V3.0 Beta 4 · A1–B2 德语词汇与语法。',
+        description: 'Wortly V3.0 Beta 5 · A1–B2 德语词汇与语法。',
         lang: 'zh-CN',
         theme_color: '#F5F6F4',
         background_color: '#F5F6F4',

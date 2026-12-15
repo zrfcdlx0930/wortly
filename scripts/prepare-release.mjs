@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import { ensureInputs } from './audio/inputs.mjs'
 import { prepareKerstin } from './audio/release.mjs'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
@@ -93,7 +94,14 @@ async function prepare() {
   )
   if (bilingualExamples !== 8000)
     throw Error('Beta 1 必须包含 8,000 组德中例句')
+  await ensureInputs()
   const recordings = prepareKerstin(entries)
+  if (
+    !fs
+      .readFileSync('.competition-local/audio/production.json')
+      .equals(fs.readFileSync('src/features/speech/kerstin-index.json'))
+  )
+    throw Error('本地构建与云端的音频索引不一致')
   const sources = ['src', 'public']
     .flatMap((folder) => files(folder).map((name) => folder + '/' + name))
     .concat([
@@ -107,6 +115,7 @@ async function prepare() {
       'package-lock.json',
       'scripts/prepare-release.mjs',
       'scripts/audio/release.mjs',
+      'scripts/audio/inputs.mjs',
       '.competition-local/audio/production.json',
       'scripts/prepare-distribution.mjs',
     ])
@@ -143,17 +152,33 @@ async function prepare() {
   fs.mkdirSync('dist/audio/kerstin', { recursive: true })
   for (const [hash, file] of recordings)
     fs.copyFileSync(file, 'dist/audio/kerstin/' + hash + '.mp3')
+  // 仅文档检查点不会改变应用身份。ZIP 文件时间也固定为同一来源提交时间。
+  const [sourceCommit, epoch] = execFileSync(
+    'git',
+    [
+      'log',
+      '-1',
+      '--format=%H %ct',
+      '--',
+      'src',
+      'public',
+      ...sources.filter(
+        (file) => !/^(src|public|\.competition-local)\//.test(file),
+      ),
+    ],
+    { encoding: 'utf8', windowsHide: true },
+  )
+    .trim()
+    .split(' ')
+  const releaseTime = new Date(Number(epoch) * 1000)
   const info = {
     voice: 'de_DE-kerstin-low',
     audioFiles: recordings.size,
     edition,
     version,
     buildId,
-    builtAt: new Date().toISOString(),
-    sourceCommit: execFileSync('git', ['rev-parse', 'HEAD'], {
-      encoding: 'utf8',
-      windowsHide: true,
-    }).trim(),
+    builtAt: releaseTime.toISOString(),
+    sourceCommit,
     sourceDigest,
     published: entries.length,
     legacyWordCount: words.length,
@@ -178,7 +203,7 @@ async function prepare() {
   const directory = fs.mkdtempSync(directoryPrefix + '-')
   fs.cpSync('dist', directory, { recursive: true })
   const zip = directory + '.zip'
-  writeSiteZip(directory, zip)
+  writeSiteZip(directory, zip, releaseTime)
   const report = {
     ...inspected,
     ...info,

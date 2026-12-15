@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-satz-atlas",
+  "currentStage": "v3-beta5",
   "stages": [
     {
       "id": "foundation",
@@ -2911,6 +2911,37 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-15T09-55-02-916Z-e2e.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-beta5",
+      "phase": "Wortly-V3.0",
+      "title": "Atlas发布及语音素材复现",
+      "module": "发布工程",
+      "coreIteration": false,
+      "allowedPaths": [
+        "scripts/audio/",
+        "scripts/prepare-release.mjs",
+        "scripts/prepare-distribution.mjs",
+        "src/features/speech/",
+        "vite.config.ts",
+        "package.json",
+        "package-lock.json",
+        "index.html",
+        "public/_headers",
+        "public/test-guide.txt",
+        "README.md",
+        "TASKS.md",
+        "docs/v3-beta5/",
+        "docs/competition/",
+        "src/pages/",
+        "src/app/"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-beta5/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

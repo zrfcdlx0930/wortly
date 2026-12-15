@@ -233,3 +233,7 @@ V3-08 通过隔离入口验收样本。实际产量、退回量、人工校对�
 [图鉴验收与运行实录](docs/satz-atlas/README.md) · [定向浏览器复测](docs/satz-atlas/atlas-retest.log) · [本阶段开发记录](docs/competition/prompt-history/v3-satz-atlas/work-summary.md)。完整回归及修订结果以验收记录和阶段 JSON 实际引用为准。
 
 首笔实现 15192a3，修订内容及检查点见本地分支 Git 记录。[全量初测](docs/competition/test-results/2026-12-15T09-55-02-916Z-e2e.log) 的 3 个失败项已在 [最终专项](docs/satz-atlas/atlas-final-pw.log) 复核通过。额外的 3 项隔离样本单独通过。
+
+## V3 Beta 5 · Atlas 与语音复现
+
+以 818b7f9 为界面基点，保留 Beta 4 原始站点和原始输入。验收 GitHub 双附件、干净检出自动下载与哈希一致、开发服云端范读、静态包离线音频、Git 同步与既有 Cloudflare Worker 切换。[交付记录](docs/v3-beta5/README.md)

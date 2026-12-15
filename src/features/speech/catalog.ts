@@ -1,6 +1,6 @@
 import type { Entry } from './library'
 
-// 只有显式指定候选音色的本地构建才接入样本。默认构建没有音频依赖。
+// 开发模式默认走官网。只有显式指定候选音色才读取试听样本。
 const voice = import.meta.env.VITE_WORTLY_AUDIO_VOICE
 const files = import.meta.env.VITE_WORTLY_AUDIO_VOICE?.startsWith('de_DE-')
   ? import.meta.glob<{ default: { items: Entry[] } }>(
@@ -15,7 +15,16 @@ const production =
         { eager: true },
       )
     : {}
-const records = Object.values(production)[0]?.default
+// 开发服务器从官网按需读取原声，正式包仍优先使用随包生成的本地索引。
+const cloud =
+  import.meta.env.DEV && !voice
+    ? import.meta.glob<{ default: Record<string, [string, string, number]> }>(
+        './kerstin-index.json',
+        { eager: true },
+      )
+    : {}
+const records =
+  Object.values(production)[0]?.default ?? Object.values(cloud)[0]?.default
 const clips = new Map<string, Entry>()
 for (const file of Object.values(files)) {
   for (const item of file.default.items)

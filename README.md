@@ -1,8 +1,8 @@
-# Wortly V3.0 Beta 4
+# Wortly V3.0 Beta 5
 
 Wortly 是面向中文母语学习者的本地优先德语学习 PWA。公开测试版提供 A1–B2 正式词汇和语法学习，使用时无需注册。
 
-[GitHub 仓库](https://github.com/zrfcdlx0930/wortly) · [打开 Wortly](https://wortly.zrfcdlx.ccwu.cc/) · [原网址](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [发布与站点状态](docs/v3-beta4/release.md) · [任务与交接](TASKS.md) · [AI 协作证据](docs/competition/evidence-index.md)
+[GitHub 仓库](https://github.com/zrfcdlx0930/wortly) · [打开 Wortly](https://wortly.zrfcdlx.ccwu.cc/) · [原网址](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [发布与站点状态](docs/v3-beta5/README.md) · [任务与交接](TASKS.md) · [AI 协作证据](docs/competition/evidence-index.md)
 
 正式发布版使用 Kerstin 本地预生成范读，首次按需获取，后续优先从缓存播放。音频按非商业学习用途提供。 [来源与许可](public/licenses/kerstin.txt)
 
@@ -32,7 +32,14 @@ npm run dev
 
 打开终端显示的地址，默认是 [本地开发首页](http://127.0.0.1:5173/)。用 Ctrl+C 停止服务。
 
-生产预览和部署 ZIP 使用同一套构建流程。
+开发模式通过 Vite 代理按需读取官网 Kerstin，首次播放需要联网。可设置环境变量 WORTLY_AUDIO_ORIGIN 更换音频站点根地址，默认 https://wortly.zrfcdlx.ccwu.cc 。完整发布包使用同源静态 MP3，独立于该代理。请用 localhost 或 127.0.0.1 打开。
+
+### 完整复现与评委体验
+
+- 直接体验可在 [Beta 4 Release](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.4) 下载原始完整站点 ZIP，解压到空目录，在含 index.html 的目录运行 `python -m http.server 8080 --bind 127.0.0.1`，打开 http://127.0.0.1:8080/ 。Atlas 版本见 [Beta 5](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5)。
+- 从源码复现请克隆仓库并检出 v3.0.0-beta.5，运行 npm ci，再执行下方构建命令。首次构建会自动下载并校验 [Kerstin 原始素材](https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.4/wortly-kerstin-beta4-inputs.zip)，无需语音模型。网络受限可将素材另存为 .competition-local/kerstin.zip 或解压到仓库根目录，保留隐藏目录及分片索引。准备好依赖和素材后可断网构建。
+- 输出在 .competition-local/releases/，具体路径及 SHA-256 见 release-check.json。包内 builtAt 和 ZIP 时间使用最后一次影响发布输入的 Git 提交时间。历史 Beta 4 原包以附件为准，其旧脚本使用运行时钟。
+
 
 ```powershell
 npm run build:release
@@ -46,7 +53,7 @@ npm run preview -- --port 4173 --strictPort
 
 React 和 TypeScript 构成界面，Vite、Tailwind CSS 和 HashRouter 负责构建、样式和路由。`src/domain` 管理词库、判分、FSRS 和备份校验，`src/storage` 使用原生 IndexedDB 事务及迁移。Workbox 预缓存页面、语法与词汇分包、字体及图标，新 Service Worker 由应用提示用户确认后激活。SpeechSynthesis 使用设备的德语声音。
 
-旧版 200 个词条保留稳定 ID 和学习版本，Beta 4 沿用原站点的正式及演示数据库。换浏览器或设备时可通过备份迁移。提交公开测试反馈时，可记录设备及浏览器、页面、复现步骤和应用版本。学习备份包含个人进度，请保存在本机。
+旧版 200 个词条保留稳定 ID 和学习版本，Beta 5 沿用原站点的正式及演示数据库。换浏览器或设备时可通过备份迁移。提交公开测试反馈时，可记录设备及浏览器、页面、复现步骤和应用版本。学习备份包含个人进度，请保存在本机。
 
 ## 验证与项目记录
 

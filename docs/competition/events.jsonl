@@ -697,3 +697,4 @@
 {"recordedAt":"2026-12-15T10:00:04.351Z","type":"test_recorded","stageId":"v3-satz-atlas","profile":"e2e","exitCode":1}
 {"recordedAt":"2026-12-15T10:02:01.613Z","type":"visible_messages_captured","stageId":"v3-satz-atlas"}
 {"recordedAt":"2026-12-15T10:04:11.931Z","type":"git_commit","hash":"126bbbc8aa3fd33541db8cb2b0adc5fecc05cd98","stageId":"v3-satz-atlas"}
+{"recordedAt":"2026-12-15T15:27:07.498Z","type":"stage_started","stageId":"v3-beta5","startHead":"818b7f973082161bbfe08b6570841f37f68e1978"}

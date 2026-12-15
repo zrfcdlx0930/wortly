@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-satz-atlas。
+当前阶段：Wortly-V3.0；当前归档任务：v3-beta5。
 
-索引覆盖的内容提交：126bbbc8aa3fd33541db8cb2b0adc5fecc05cd98。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：818b7f973082161bbfe08b6570841f37f68e1978。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -91,6 +91,7 @@
 - **本地自主设计实验**： [Prompt](prompt-history/v3-satz/original-prompt.txt) · [工作摘要](prompt-history/v3-satz/work-summary.md) · [可见消息](prompt-history/v3-satz/visible-messages-2026-12-14T15-16-23-446Z.md) · 待手动导出
 - **Satz动效与交互反馈**： [Prompt](prompt-history/v3-satz-motion/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-motion/work-summary.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-48-37-847Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-57-55-426Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-15T04-40-04-784Z.md) · 待手动导出
 - **Satz城市图鉴与学习交互实验**： [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-atlas/work-summary.md) · [可见消息](prompt-history/v3-satz-atlas/visible-messages-2026-12-15T10-02-01-609Z.md) · 待手动导出
+- **Atlas发布及语音素材复现**： [Prompt](prompt-history/v3-beta5/original-prompt.txt) · [工作摘要](prompt-history/v3-beta5/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
