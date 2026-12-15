@@ -1,0 +1,4 @@
+
+> wortly@3.0.0-beta.4 lint
+> eslint . --max-warnings 0
+

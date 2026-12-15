@@ -1,0 +1,187 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/app.spec.ts:234 --reporter=list --workers=1 --repeat-each=8 --output=.competition-local/nav-more
+
+
+Running 8 tests using 1 worker
+
+(node:116136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.7s)
+(node:115360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  2 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (7.0s)
+(node:114468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 3 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.7s)
+(node:120976) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  4 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (7.3s)
+(node:112140) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  5 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (7.2s)
+(node:124096) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  6 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (7.6s)
+(node:122560) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 7 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.0s)
+(node:121452) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 8 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.2s)
+
+
+  1) [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ─────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /#\/$/
+    Received string:  "http://127.0.0.1:4381/#/records"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="zh-CN" data-theme="dark">…</html>
+           - unexpected value "http://127.0.0.1:4381/#/records"
+
+
+      278 |     })
+      279 |     await nav.getByRole('link', { name: '词汇学习' }).tap()
+    > 280 |     await expect(page).toHaveURL(/#\/$/)
+          |                        ^
+      281 |   })
+      282 | })
+      283 | test('词卡完整流程、键盘交互与减少动效', async ({ page }) => {
+        at [PROJECT_ROOT]/e2e\app.spec.ts:280:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat1\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ─────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /#\/$/
+    Received string:  "http://127.0.0.1:4381/#/records"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="zh-CN" data-theme="dark">…</html>
+           - unexpected value "http://127.0.0.1:4381/#/records"
+
+
+      278 |     })
+      279 |     await nav.getByRole('link', { name: '词汇学习' }).tap()
+    > 280 |     await expect(page).toHaveURL(/#\/$/)
+          |                        ^
+      281 |   })
+      282 | })
+      283 | test('词卡完整流程、键盘交互与减少动效', async ({ page }) => {
+        at [PROJECT_ROOT]/e2e\app.spec.ts:280:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat3\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat3\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat3\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat3\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ─────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /#\/$/
+    Received string:  "http://127.0.0.1:4381/#/records"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="zh-CN" data-theme="dark">…</html>
+           - unexpected value "http://127.0.0.1:4381/#/records"
+
+
+      278 |     })
+      279 |     await nav.getByRole('link', { name: '词汇学习' }).tap()
+    > 280 |     await expect(page).toHaveURL(/#\/$/)
+          |                        ^
+      281 |   })
+      282 | })
+      283 | test('词卡完整流程、键盘交互与减少动效', async ({ page }) => {
+        at [PROJECT_ROOT]/e2e\app.spec.ts:280:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat4\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat4\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat4\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat4\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ─────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /#\/$/
+    Received string:  "http://127.0.0.1:4381/#/records"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="zh-CN" data-theme="dark">…</html>
+           - unexpected value "http://127.0.0.1:4381/#/records"
+
+
+      278 |     })
+      279 |     await nav.getByRole('link', { name: '词汇学习' }).tap()
+    > 280 |     await expect(page).toHaveURL(/#\/$/)
+          |                        ^
+      281 |   })
+      282 | })
+      283 | test('词卡完整流程、键盘交互与减少动效', async ({ page }) => {
+        at [PROJECT_ROOT]/e2e\app.spec.ts:280:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat5\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat5\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat5\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\nav-more\app-窄屏深色底栏-手指可拖动胶囊，松手才切换页面-chromium-repeat5\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ──────────────────────────────────
+    [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ──────────────────────────────────
+    [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ──────────────────────────────────
+    [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 ──────────────────────────────────
+  4 passed (45.7s)

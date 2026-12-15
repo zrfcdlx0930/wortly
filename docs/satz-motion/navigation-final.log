@@ -1,0 +1,45 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/app.spec.ts:234 --reporter=list --repeat-each=12 --workers=2 --output=.competition-local/navigation-final
+
+
+Running 12 tests using 2 workers
+
+(node:110788) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:119064) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.7s)
+  ok  1 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.1s)
+(node:122704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:112888) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  3 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.9s)
+  ok  4 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.8s)
+(node:113736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:112868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  5 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.9s)
+  ok  6 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.9s)
+(node:119640) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:111152) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  7 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.0s)
+  ok  8 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.0s)
+(node:121208) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:121236) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  9 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.1s)
+  ok 10 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.0s)
+(node:118032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:109908) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 11 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.0s)
+  ok 12 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (2.0s)
+
+  12 passed (17.7s)

@@ -1,0 +1,20 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/satz-motion.spec.ts e2e/home-library.spec.ts --workers=2 --reporter=list --output=.competition-local/motion-after
+
+
+Running 7 tests using 2 workers
+
+(node:111776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:114084) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\home-library.spec.ts:13:3 › 320x844 Satz：双主题、主操作与词库导航 (7.4s)
+  ok 2 [chromium] › e2e\home-library.spec.ts:13:3 › 390x844 Satz：双主题、主操作与词库导航 (7.4s)
+  ok 4 [chromium] › e2e\home-library.spec.ts:13:3 › 1366x768 Satz：双主题、主操作与词库导航 (6.1s)
+  ok 3 [chromium] › e2e\home-library.spec.ts:13:3 › 1280x720 Satz：双主题、主操作与词库导航 (6.1s)
+  ok 6 [chromium] › e2e\satz-motion.spec.ts:3:1 › 键盘重播只影响海报，切级独立，减少动态效果立即停下 (1.7s)
+  ok 7 [chromium] › e2e\satz-motion.spec.ts:43:3 › 柏林版画触控 › 横拖后回到原站，快速点按重播，纵向手势仍可滚动 (4.1s)
+  ok 5 [chromium] › e2e\home-library.spec.ts:13:3 › 1920x1080 Satz：双主题、主操作与词库导航 (6.6s)
+
+  7 passed (22.6s)

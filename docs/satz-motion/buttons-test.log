@@ -1,0 +1,53 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/satz-motion.spec.ts --workers=2 --reporter=list --output=.competition-local/buttons-test
+
+
+Running 4 tests using 2 workers
+
+(node:118428) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:116008) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [chromium] › e2e\satz-motion.spec.ts:3:1 › 键盘重播只影响海报，切级独立，减少动态效果立即停下 (3.1s)
+  ok 1 [chromium] › e2e\satz-motion.spec.ts:43:3 › 柏林版画触控 › 横拖后回到原站，快速点按重播，纵向手势仍可滚动 (5.6s)
+  ok 3 [chromium] › e2e\satz-motion.spec.ts:106:1 › 主按钮内的箭头跟随鼠标、离开回位，键盘入口保持原位 (4.4s)
+  x  4 [chromium] › e2e\satz-motion.spec.ts:154:3 › 触控墨圈 › 墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈 (7.0s)
+
+
+  1) [chromium] › e2e\satz-motion.spec.ts:154:3 › 触控墨圈 › 墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈 ──────────────────
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected substring: "18px"
+    Received string:    "circle(125% at 11px 20.0781px)"
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      170 |     const ink = () =>
+      171 |       level.evaluate((el) => getComputedStyle(el, '::before').clipPath)
+    > 172 |     await expect.poll(ink).toContain('18px')
+          |                            ^
+      173 |     expect(
+      174 |       await level.evaluate((el) =>
+      175 |         parseFloat(getComputedStyle(el).getPropertyValue('--ink-x')),
+        at [PROJECT_ROOT]/e2e\satz-motion.spec.ts:172:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\buttons-test\satz-motion-触控墨圈-墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\buttons-test\satz-motion-触控墨圈-墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\buttons-test\satz-motion-触控墨圈-墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\buttons-test\satz-motion-触控墨圈-墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\satz-motion.spec.ts:154:3 › 触控墨圈 › 墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈 ───────────────────
+  3 passed (16.6s)

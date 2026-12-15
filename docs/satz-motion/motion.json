@@ -1,0 +1,32 @@
+{
+  "browser": "159.0.8154.59",
+  "started": "2026-12-15T04:42:09.528Z",
+  "runs": [
+    {
+      "key": "phone",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "audio": [
+        "朗读 Der Apfel liegt auf dem Tisch.",
+        "朗读 Ich kaufe zwei Äpfel auf dem Markt."
+      ],
+      "feedback": "回答正确，继续核对。"
+    },
+    {
+      "key": "desktop",
+      "size": {
+        "width": 1366,
+        "height": 768
+      },
+      "errors": [],
+      "audio": [
+        "朗读 Der Apfel liegt auf dem Tisch.",
+        "朗读 Ich kaufe zwei Äpfel auf dem Markt."
+      ],
+      "feedback": "回答正确，继续核对。"
+    }
+  ]
+}

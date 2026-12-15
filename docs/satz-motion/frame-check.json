@@ -1,0 +1,278 @@
+{
+  "browser": "159.0.8154.59",
+  "started": "2026-12-15T04:42:57.080Z",
+  "runs": [
+    {
+      "w": 390,
+      "t": "light",
+      "samples": 367,
+      "p50": 8.300000000000182,
+      "p95": 8.400000000000546,
+      "over33ms": 0,
+      "running": 0,
+      "positions": [
+        409,
+        331,
+        265,
+        225,
+        202,
+        188,
+        179,
+        173,
+        170,
+        168,
+        167,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169,
+        169
+      ]
+    },
+    {
+      "w": 1366,
+      "t": "dark",
+      "samples": 367,
+      "p50": 8.300000000001091,
+      "p95": 8.400000000001455,
+      "over33ms": 0,
+      "running": 0,
+      "positions": [
+        1200,
+        1061,
+        938,
+        863,
+        820,
+        794,
+        777,
+        767,
+        761,
+        757,
+        756,
+        759,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760,
+        760
+      ]
+    }
+  ],
+  "errors": [],
+  "layout": [
+    {
+      "font": 100,
+      "w": 320,
+      "screen": 320,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 100,
+      "w": 360,
+      "screen": 360,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 100,
+      "w": 375,
+      "screen": 375,
+      "overflow": 0,
+      "left": 20,
+      "right": 10
+    },
+    {
+      "font": 100,
+      "w": 390,
+      "screen": 390,
+      "overflow": 0,
+      "left": 20,
+      "right": 13
+    },
+    {
+      "font": 100,
+      "w": 414,
+      "screen": 414,
+      "overflow": 0,
+      "left": 29,
+      "right": 26
+    },
+    {
+      "font": 100,
+      "w": 640,
+      "screen": 640,
+      "overflow": 0,
+      "left": 112,
+      "right": 138
+    },
+    {
+      "font": 100,
+      "w": 768,
+      "screen": 768,
+      "overflow": 0,
+      "left": 123,
+      "right": 137
+    },
+    {
+      "font": 100,
+      "w": 901,
+      "screen": 901,
+      "overflow": 0,
+      "left": 36,
+      "right": 56
+    },
+    {
+      "font": 100,
+      "w": 1024,
+      "screen": 1024,
+      "overflow": 0,
+      "left": 60,
+      "right": 56
+    },
+    {
+      "font": 100,
+      "w": 1280,
+      "screen": 1280,
+      "overflow": 0,
+      "left": 109,
+      "right": 117
+    },
+    {
+      "font": 100,
+      "w": 1366,
+      "screen": 1366,
+      "overflow": 0,
+      "left": 108,
+      "right": 116
+    },
+    {
+      "font": 100,
+      "w": 1440,
+      "screen": 1440,
+      "overflow": 0,
+      "left": 107,
+      "right": 115
+    },
+    {
+      "font": 150,
+      "w": 320,
+      "screen": 320,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 150,
+      "w": 360,
+      "screen": 360,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 150,
+      "w": 375,
+      "screen": 375,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 150,
+      "w": 390,
+      "screen": 390,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 150,
+      "w": 414,
+      "screen": 414,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 150,
+      "w": 640,
+      "screen": 640,
+      "overflow": 0,
+      "left": 74,
+      "right": 112
+    },
+    {
+      "font": 150,
+      "w": 768,
+      "screen": 768,
+      "overflow": 0,
+      "left": 79,
+      "right": 111
+    },
+    {
+      "font": 150,
+      "w": 901,
+      "screen": 901,
+      "overflow": 0,
+      "left": null,
+      "right": null
+    },
+    {
+      "font": 150,
+      "w": 1024,
+      "screen": 1024,
+      "overflow": 0,
+      "left": 15,
+      "right": 30
+    },
+    {
+      "font": 150,
+      "w": 1280,
+      "screen": 1280,
+      "overflow": 0,
+      "left": 65,
+      "right": 91
+    },
+    {
+      "font": 150,
+      "w": 1366,
+      "screen": 1366,
+      "overflow": 0,
+      "left": 64,
+      "right": 90
+    },
+    {
+      "font": 150,
+      "w": 1440,
+      "screen": 1440,
+      "overflow": 0,
+      "left": 63,
+      "right": 89
+    }
+  ],
+  "afterReduce": {
+    "active": 0,
+    "train": "A1",
+    "offline": true
+  }
+}

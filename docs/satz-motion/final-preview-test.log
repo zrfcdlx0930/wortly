@@ -1,0 +1,30 @@
+
+> wortly@3.0.0-beta.4 test:e2e
+> playwright test e2e/app.spec.ts e2e/satz-motion.spec.ts e2e/grammar-center.spec.ts:4 --workers=2 --reporter=list --output=.competition-local/final-preview-test
+
+
+Running 17 tests using 2 workers
+
+(node:123088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:118024) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › e2e\app.spec.ts:67:3 › 站内页面转场 › 页面转场等待懒加载，覆盖导航、内页和历史，筛选保持当前页 (4.8s)
+  ok  2 [chromium] › e2e\app.spec.ts:6:1 › 三个主导航、设置与返回 (5.5s)
+  ok  3 [chromium] › e2e\app.spec.ts:149:3 › 站内页面转场 › 窄屏演示转场保留进度入口并及时响应减少动态效果 (1.5s)
+  ok  4 [chromium] › e2e\app.spec.ts:185:1 › 底栏胶囊随路由拉伸、回弹和浏览器历史定位 (2.1s)
+  ok  5 [chromium] › e2e\app.spec.ts:234:3 › 窄屏深色底栏 › 手指可拖动胶囊，松手才切换页面 (1.9s)
+  ok  6 [chromium] › e2e\app.spec.ts:283:1 › 词卡完整流程、键盘交互与减少动效 (1.9s)
+  ok  7 [chromium] › e2e\app.spec.ts:339:3 › 320x844 页面布局、可访问性与真实截图 (4.9s)
+  ok  8 [chromium] › e2e\app.spec.ts:339:3 › 390x844 页面布局、可访问性与真实截图 (4.7s)
+  ok  9 [chromium] › e2e\app.spec.ts:339:3 › 1366x768 页面布局、可访问性与真实截图 (4.4s)
+  ok 10 [chromium] › e2e\app.spec.ts:339:3 › 1440x900 页面布局、可访问性与真实截图 (4.3s)
+  ok 11 [chromium] › e2e\app.spec.ts:339:3 › 1920x1080 页面布局、可访问性与真实截图 (4.7s)
+  ok 12 [chromium] › e2e\app.spec.ts:392:1 › 生产 PWA：缓存完成后断网，重载所有页面并操作词卡 (4.3s)
+  ok 14 [chromium] › e2e\satz-motion.spec.ts:3:1 › 键盘重播只影响海报，切级独立，减少动态效果立即停下 (1.4s)
+  ok 13 [chromium] › e2e\grammar-center.spec.ts:4:1 › 语法是一级导航，键盘可筛选与访问八个正式模块 (2.4s)
+  ok 15 [chromium] › e2e\satz-motion.spec.ts:43:3 › 柏林版画触控 › 横拖后回到原站，快速点按重播，纵向手势仍可滚动 (3.7s)
+  ok 16 [chromium] › e2e\satz-motion.spec.ts:106:1 › 主按钮内的箭头跟随鼠标、离开回位，键盘入口保持原位 (3.5s)
+  ok 17 [chromium] › e2e\satz-motion.spec.ts:154:3 › 触控墨圈 › 墨圈从触点扩散，松手只切换一次，减少动效关闭墨圈 (3.7s)
+
+  17 passed (34.3s)

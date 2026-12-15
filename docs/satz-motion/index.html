@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wortly · Satz 动效实录</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(16px,4vw,68px) 54px;max-width:1700px;background:#f7f4ea;color:#182421;font:15px/1.6 system-ui,sans-serif}header,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{border-bottom:2px solid;justify-content:space-between;padding-bottom:14px}h1{font:bold clamp(34px,5vw,60px)/1 Georgia,serif;letter-spacing:-.06em;margin:0}h1 i{color:#ab371c}nav{margin:18px 0}button,a{appearance:none;background:transparent;color:inherit;min-height:44px;font:inherit;font-weight:720;border:none;cursor:pointer;text-decoration:none;border-radius:5px;padding:10px 18px}a{background:#182421;color:#fffdf6}button{background:#ffda77}button:hover{background:#efbf3e}button:focus-visible,a:focus-visible{outline:3px solid #ae3416;outline-offset:3px}main{display:grid;align-items:start;gap:2vw;grid-template-columns:minmax(0,1fr) minmax(210px,23%)}figure{margin:0}figcaption{font-size:.9rem;color:#535c53;margin-bottom:6px}video{display:block;width:100%;height:auto;border:1px solid #c9c9b9}p{margin:18px 0 0}nav span{color:#535c53;font-size:14px}@media(max-width:760px){main{display:flex;flex-direction:column-reverse;gap:18px}figure:last-child{width:min(100%,390px);margin:auto}figure:first-child{width:100%}}
+</style>
+<header><h1>Wortly <i>Satz.</i></h1><a href="http://127.0.0.1:4367/">打开本地实验 ↗</a></header>
+<nav aria-label="录像控制"><button id="play">一起播放</button><button id="reset">回到开头</button><span>Windows Chrome · 两段独立的无声录屏</span></nav>
+<main>
+<figure><figcaption>桌面 · 深色 · 1366 × 768</figcaption><video controls playsinline preload="metadata" src="desktop.webm" poster="desktop-home.png"></video></figure>
+<figure><figcaption>手机触控模拟 · 浅色 · 390 × 844</figcaption><video controls playsinline preload="metadata" src="phone.webm" poster="phone-home.png"></video></figure>
+</main>
+<p>观察列车进站与回弹、等级切换、语法筛选、翻卡、两句范读之间的切换和答题反馈。打开本地实验即可亲自拖动列车、听发音。</p>
+<script>
+const videos=[...document.querySelectorAll('video')]
+const play=document.querySelector('#play')
+const reset=document.querySelector('#reset')
+function syncLabel(){play.textContent=videos.some(v=>!v.paused)?'全部暂停':'一起播放'}
+for(const video of videos)for(const event of ['play','pause','ended'])video.addEventListener(event,syncLabel)
+play.onclick=()=>{const pause=videos.some(v=>!v.paused);for(const video of videos)pause?video.pause():video.play()}
+reset.onclick=()=>{for(const v of videos){v.pause();v.currentTime=0}}
+</script>
+</html>

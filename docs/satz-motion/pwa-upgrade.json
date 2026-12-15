@@ -1,0 +1,21 @@
+{
+  "started": "2026-12-15T04:41:54.198Z",
+  "before": {
+    "build": "./assets/index-CQiMx7jp.js",
+    "level": "B2",
+    "animation": false,
+    "online": true
+  },
+  "after": {
+    "build": "./assets/index-B-1GWLT_.js",
+    "level": "B2",
+    "animation": true,
+    "online": true
+  },
+  "offline": {
+    "build": "./assets/index-B-1GWLT_.js",
+    "level": "B2",
+    "animation": true,
+    "online": false
+  }
+}

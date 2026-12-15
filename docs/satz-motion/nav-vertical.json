@@ -1,0 +1,14 @@
+[
+  {
+    "width": 320,
+    "scroll": 708,
+    "cancelledOnGrammar": true,
+    "afterTap": "词汇学习"
+  },
+  {
+    "width": 390,
+    "scroll": 565,
+    "cancelledOnGrammar": true,
+    "afterTap": "词汇学习"
+  }
+]
