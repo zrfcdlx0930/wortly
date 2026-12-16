@@ -2,7 +2,7 @@
 
 Wortly 是面向中文母语学习者的本地优先德语学习 PWA。公开测试版提供 A1–B2 正式词汇和语法学习，使用时无需注册。
 
-[GitHub 仓库](https://github.com/zrfcdlx0930/wortly) · [打开 Wortly](https://wortly.zrfcdlx.ccwu.cc/) · [原网址](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [发布与站点状态](docs/v3-beta5/README.md) · [任务与交接](TASKS.md) · [AI 协作证据](docs/competition/evidence-index.md)
+[GitHub 仓库](https://github.com/zrfcdlx0930/wortly) · [打开 Wortly](https://wortly.zrfcdlx.ccwu.cc/) · [原网址](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [Beta 5 复现与评委体验](#beta-5-完整复现与评委体验) · [任务与交接](TASKS.md) · [AI 协作证据](docs/competition/evidence-index.md)
 
 正式发布版使用 Kerstin 本地预生成范读，首次按需获取，后续优先从缓存播放。音频按非商业学习用途提供。 [来源与许可](public/licenses/kerstin.txt)
 
@@ -34,20 +34,25 @@ npm run dev
 
 开发模式通过 Vite 代理按需读取官网 Kerstin，首次播放需要联网。可设置环境变量 WORTLY_AUDIO_ORIGIN 更换音频站点根地址，默认 https://wortly.zrfcdlx.ccwu.cc 。完整发布包使用同源静态 MP3，独立于该代理。请用 localhost 或 127.0.0.1 打开。
 
-### 完整复现与评委体验
+### Beta 5 完整复现与评委体验
 
-- 直接体验可在 [Beta 4 Release](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.4) 下载原始完整站点 ZIP，解压到空目录，在含 index.html 的目录运行 `python -m http.server 8080 --bind 127.0.0.1`，打开 http://127.0.0.1:8080/ 。Atlas 版本见 [Beta 5](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5)。
-- 从源码复现请克隆仓库并检出 v3.0.0-beta.5，运行 npm ci，再执行下方构建命令。首次构建会自动下载并校验 [Kerstin 原始素材](https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.4/wortly-kerstin-beta4-inputs.zip)，无需语音模型。网络受限可将素材另存为 .competition-local/kerstin.zip 或解压到仓库根目录，保留隐藏目录及分片索引。准备好依赖和素材后可断网构建。
-- 输出在 .competition-local/releases/，具体路径及 SHA-256 见 release-check.json。包内 builtAt 和 ZIP 时间使用最后一次影响发布输入的 Git 提交时间。历史 Beta 4 原包以附件为准，其旧脚本使用运行时钟。
-
+- **直接体验：** 打开 [Wortly 官网](https://wortly.zrfcdlx.ccwu.cc/)。需要本地体验完整成品时，从 [Beta 5 Release](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5) 下载带 Kerstin 音频的站点 ZIP（不是 GitHub 自动生成的 Source code ZIP）。解压后，在含 `index.html` 的目录运行 `python -m http.server 8080 --bind 127.0.0.1`，再打开 [本地站点](http://127.0.0.1:8080/)。
+- **从源码重建同一个 ZIP：** 准备 Git、Node.js 24+（含 npm）和 curl。以下命令锁定带校验脚本的复现提交，不需要安装语音模型或重新生成音频。
 
 ```powershell
+git clone https://github.com/zrfcdlx0930/wortly.git
+cd wortly
+git switch --detach 64d4418b1b9ec0df1cb25336d96ce41b2fc6ca42
+npm ci --no-audit --no-fund
+node scripts/verify-beta5-rebuild.mjs --inputs
 npm run build:release
 npm run release:verify
-npm run preview -- --port 4173 --strictPort
+node scripts/verify-beta5-rebuild.mjs
 ```
 
-打开 [本地生产预览](http://127.0.0.1:4173/)。看到缓存就绪提示后，可以在浏览器开发者工具切换离线并刷新。已有学习记录时，先在设置导出 JSON 备份，再使用应用内的更新提示。恢复前可检查备份内容与模式。
+首次需联网下载约 249 MB 的 Kerstin 素材，耗时取决于网络。若中断，保留 `.competition-local/kerstin.zip.part`，重跑带 `--inputs` 的命令即可续传。最后一条命令只在成品 SHA-256 与公开附件一致时，才输出 `.competition-local/releases/wortly-v3.0.0-beta.5-b0a041d297-verified.zip`。已在全新 Linux 检出上通过续传、重建和逐字节比对。见[校验说明](docs/v3-beta5-reproduction.md)。
+
+[Beta 4 Release](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.4) 保留历史成品和独立素材包；Beta 4 的旧脚本用运行时钟打包，不属于上述字节级复现范围。
 
 ## 技术架构
 
