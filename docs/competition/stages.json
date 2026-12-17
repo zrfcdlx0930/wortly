@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-beta5",
+  "currentStage": "v3-performance",
   "stages": [
     {
       "id": "foundation",
@@ -2946,6 +2946,32 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-17T09-56-34-728Z-typecheck.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-performance",
+      "phase": "Wortly-V3.0",
+      "title": "首屏性能专项",
+      "module": "performance",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/features/speech/Speech.tsx",
+        "src/features/speech/library.ts",
+        "vite.config.ts",
+        "package.json",
+        "package-lock.json",
+        "scripts/performance.mjs",
+        "docs/performance/",
+        "docs/competition/",
+        "TASKS.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-performance/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-17T11-48-21-249Z-build.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

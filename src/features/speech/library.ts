@@ -62,7 +62,7 @@ export function playSpeech(
   text: string,
   voiceURI: string | null,
   update: Status,
-  clip?: Clip,
+  clip?: Clip | Promise<Clip | undefined>,
 ) {
   stopCurrent?.()
   const abort = new AbortController()
@@ -117,7 +117,12 @@ export function playSpeech(
   else {
     update({ phase: 'preparing', message: '正在加载音频。' })
     timer = setTimeout(device, 8000)
-    void loadClip(clip, abort.signal)
+    // 索引和音频共用超时和取消机制，切换词条后不再发起旧请求。
+    void Promise.resolve(clip)
+      .then((entry) => {
+        if (!entry || abort.signal.aborted) throw Error('音频未匹配或已取消')
+        return loadClip(entry, abort.signal)
+      })
       .then(async ({ blob, source }) => {
         if (abort.signal.aborted) return
         url = URL.createObjectURL(blob)

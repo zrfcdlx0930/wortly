@@ -600,7 +600,15 @@
 - [实际工作摘要](prompt-history/v3-beta5/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta5/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：a01a2c8、387972d。
+- 已关联提交：a01a2c8、387972d、ccabfdd。
+
+## v3-performance · 首屏性能专项
+
+- 阶段：Wortly-V3.0；模块：performance。
+- [实际工作摘要](prompt-history/v3-performance/work-summary.md)
+- [原始 Prompt](prompt-history/v3-performance/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1310,3 +1318,5 @@
 - 2026-12-17T04:53:20.443Z · git_commit · v3-beta5 · 387972d735121589d59912d44bf1be11df638b52
 - 2026-12-17T09:55:43.394Z · visible_messages_captured · v3-beta5
 - 2026-12-17T09:56:44.263Z · test_recorded · v3-beta5
+- 2026-12-17T11:43:45.856Z · stage_started · v3-performance
+- 2026-12-17T11:48:37.262Z · test_recorded · v3-performance

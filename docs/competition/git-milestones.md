@@ -238,3 +238,4 @@
 | 64d4418b1b9ec0df1cb25336d96ce41b2fc6ca42 | 2026-12-16T10:23:56+09:00 | fix(release): 验证 Beta 5 发布包的字节级复现 | 待关联阶段 | 待关联 | 尚未关联；不等于已验证 |
 | 27ba214a9f9d74120982dee67731ff933d3ed4d3 | 2026-12-16T10:29:29+09:00 | docs: 把 Beta 5 评委复现步骤加入 README | 待关联阶段 | 待关联 | 尚未关联；不等于已验证 |
 | 387972d735121589d59912d44bf1be11df638b52 | 2026-12-17T13:53:18+09:00 | fix(release): 同步官网 2001 段 Kerstin 修订并按锁定顺序离线复现 | 发布工程 | [Prompt](prompt-history/v3-beta5/original-prompt.txt)、[Prompt](prompt-history/v3-beta5/follow-up-2026-12-17T04-47-45-747Z.txt) | [报告](test-results/2026-12-17T09-56-34-728Z-typecheck.json) |
+| ccabfddb2f2ba672f70a6d0faa877f2b721f3fb6 | 2026-12-17T18:59:29+09:00 | docs(release): 记录官网音频修订版、独立复现与评委下载验证 | 发布工程 | [Prompt](prompt-history/v3-beta5/original-prompt.txt)、[Prompt](prompt-history/v3-beta5/follow-up-2026-12-17T04-47-45-747Z.txt) | [报告](test-results/2026-12-17T09-56-34-728Z-typecheck.json) |

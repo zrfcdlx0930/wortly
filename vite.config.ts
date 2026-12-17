@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -25,6 +26,27 @@ export default defineConfig({
     },
   },
   plugins: [
+    {
+      name: 'wortly-startup',
+      apply: 'build',
+      transformIndexHtml(html, { bundle }) {
+        // 四级复习需要完整目录，直接并行取回带内容哈希的词库。
+        const vocabulary = Object.keys(bundle!).find((file) =>
+          /^assets\/beta-vocabulary-.*\.js$/.test(file),
+        )
+        if (!vocabulary) throw Error('缺少启动词库')
+        const theme = readFileSync('public/appearance-init.js', 'utf8')
+        return html.replace(
+          '<script src="./appearance-init.js"></script>',
+          () =>
+            '<script>' +
+            theme +
+            '</script>\n<link rel="modulepreload" crossorigin href="./' +
+            vocabulary +
+            '">',
+        )
+      },
+    },
     react(),
     tailwindcss(),
     VitePWA({

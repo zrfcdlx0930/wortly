@@ -3,7 +3,6 @@ import { LearningContext } from '../learning/context'
 import { Button } from '../../components/ui'
 import { SpeakerHigh } from '@phosphor-icons/react'
 import { playSpeech } from './library'
-import { clipFor } from './catalog'
 export function SpeechButton({
   text,
   compact = false,
@@ -57,7 +56,10 @@ function SpeechPlayer({
         active.current = status.phase !== 'idle'
         setStatus(status)
       },
-      clipFor(audioKey, text),
+      audioKey &&
+        (import.meta.env.DEV || import.meta.env.VITE_WORTLY_AUDIO_VOICE)
+        ? import('./catalog').then(({ clipFor }) => clipFor(audioKey, text))
+        : undefined,
     )
   }
   return (
