@@ -234,3 +234,6 @@
 | 15192a3988c2c8cbe7a461d7f221cc91f596a919 | 2026-12-15T18:54:02+09:00 | feat(atlas): 绘制四座城市场景和主题邮票，接入跨级查词、日历与章节目录 | 前端呈现和学习操作 | [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) | [报告](test-results/2026-12-15T09-55-02-916Z-e2e.json) |
 | 126bbbc8aa3fd33541db8cb2b0adc5fecc05cd98 | 2026-12-15T19:04:09+09:00 | fix(atlas): 稳定换词查词、触屏手势与章节退出，修正首屏布局 | 前端呈现和学习操作 | [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) | [报告](test-results/2026-12-15T09-55-02-916Z-e2e.json) |
 | 818b7f973082161bbfe08b6570841f37f68e1978 | 2026-12-16T00:14:04+09:00 | docs(atlas): 归档双端城市图鉴、交互实录与最终全量复验 | 前端呈现和学习操作 | [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) | [报告](test-results/2026-12-15T09-55-02-916Z-e2e.json) |
+| a01a2c89e48c774d2aaae23843eae500ca06fb1d | 2026-12-16T00:35:22+09:00 | feat(release): 接入开发环境云端 Kerstin、校验素材自动恢复与可复现 Beta 5 构建 | 发布工程 | [Prompt](prompt-history/v3-beta5/original-prompt.txt)、[Prompt](prompt-history/v3-beta5/follow-up-2026-12-17T04-47-45-747Z.txt) | 尚未关联；不等于已验证 |
+| 64d4418b1b9ec0df1cb25336d96ce41b2fc6ca42 | 2026-12-16T10:23:56+09:00 | fix(release): 验证 Beta 5 发布包的字节级复现 | 待关联阶段 | 待关联 | 尚未关联；不等于已验证 |
+| 27ba214a9f9d74120982dee67731ff933d3ed4d3 | 2026-12-16T10:29:29+09:00 | docs: 把 Beta 5 评委复现步骤加入 README | 待关联阶段 | 待关联 | 尚未关联；不等于已验证 |

@@ -34,25 +34,24 @@ npm run dev
 
 开发模式通过 Vite 代理按需读取官网 Kerstin，首次播放需要联网。可设置环境变量 WORTLY_AUDIO_ORIGIN 更换音频站点根地址，默认 https://wortly.zrfcdlx.ccwu.cc 。完整发布包使用同源静态 MP3，独立于该代理。请用 localhost 或 127.0.0.1 打开。
 
-### Beta 5 完整复现与评委体验
+### Beta 5 音频修订版 · 完整复现与评委体验
 
-- **直接体验：** 打开 [Wortly 官网](https://wortly.zrfcdlx.ccwu.cc/)。需要本地体验完整成品时，从 [Beta 5 Release](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5) 下载带 Kerstin 音频的站点 ZIP（不是 GitHub 自动生成的 Source code ZIP）。解压后，在含 `index.html` 的目录运行 `python -m http.server 8080 --bind 127.0.0.1`，再打开 [本地站点](http://127.0.0.1:8080/)。
-- **从源码重建同一个 ZIP：** 准备 Git、Node.js 24+（含 npm）和 curl。以下命令锁定带校验脚本的复现提交，不需要安装语音模型或重新生成音频。
+[官网](https://wortly.zrfcdlx.ccwu.cc/)和[音频修订版完整站点](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5-audio.1)使用同一份索引和读音。下载完整站点 ZIP 并解压，在含 index.html 的目录运行 `python -m http.server 8080 --bind 127.0.0.1`，打开 [本地站点](http://127.0.0.1:8080/)。
+
+用 Git 和 Node.js 24.20.0 按以下步骤复现，首次需要联网获取依赖及约 267 MB 的音频素材。普通克隆已包含校验逻辑，保留完整目录和历史。
 
 ```powershell
 git clone https://github.com/zrfcdlx0930/wortly.git
 cd wortly
-git switch --detach 64d4418b1b9ec0df1cb25336d96ce41b2fc6ca42
 npm ci --no-audit --no-fund
-node scripts/verify-beta5-rebuild.mjs --inputs
 npm run build:release
 npm run release:verify
-node scripts/verify-beta5-rebuild.mjs
+npm run preview -- --port 4173 --strictPort
 ```
 
-首次需联网下载约 249 MB 的 Kerstin 素材，耗时取决于网络。若中断，保留 `.competition-local/kerstin.zip.part`，重跑带 `--inputs` 的命令即可续传。最后一条命令只在成品 SHA-256 与公开附件一致时，才输出 `.competition-local/releases/wortly-v3.0.0-beta.5-b0a041d297-verified.zip`。已在全新 Linux 检出上通过续传、重建和逐字节比对。见[校验说明](docs/v3-beta5-reproduction.md)。
+中途断线可以重跑构建。使用 Node HTTPS 分段下载并检查 SHA-256，不依赖系统 curl。手动准备时把 [基础素材](https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.4/wortly-kerstin-beta4-inputs.zip) 保存为 `.competition-local/kerstin.zip`，把 [热修素材](https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.5-audio.1/kerstin-hotfix.zip) 保存为 `.competition-local/kerstin-hotfix.zip`。素材与依赖齐备后可断网构建，无需合成语音。
 
-[Beta 4 Release](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.4) 保留历史成品和独立素材包；Beta 4 的旧脚本用运行时钟打包，不属于上述字节级复现范围。
+[成品与验证记录](docs/v3-beta5/README.md) · [复现历史 Beta 5 与 Beta 4](docs/v3-beta5-reproduction.md)。历史版本仍使用当时的音频。
 
 ## 技术架构
 

@@ -1,0 +1,29 @@
+{
+  "voice": "de_DE-kerstin-low",
+  "audioFiles": 15860,
+  "edition": "standard",
+  "version": "3.0.0-beta.5",
+  "buildId": "wortly-v3.0.0-beta.5-audio-4702d24fbad7",
+  "builtAt": "2026-12-16T02:13:49Z",
+  "sourceCommit": "a01a2c89e48c774d2aaae23843eae500ca06fb1d",
+  "sourceDigest": "b0a041d2975601b09e564b57a438b56703ddc59f257f328ac1e343c9324ad5e8",
+  "published": 4000,
+  "legacyWordCount": 200,
+  "studyWords": 4000,
+  "wordsByLevel": {
+    "A1": 650,
+    "A2": 650,
+    "B1": 1100,
+    "B2": 1600
+  },
+  "bilingualExamples": 8000,
+  "topics": 8,
+  "deployed": false,
+  "baselineSourceDigest": "b0a041d2975601b09e564b57a438b56703ddc59f257f328ac1e343c9324ad5e8",
+  "audioIndexSHA256": "4702d24fbad77e4852b4a50422d9acd0bfcaf55aba515536a130af021526c705",
+  "audioHotfix": {
+    "clipsFromExistingExamples": 1700,
+    "articleSplices": 301,
+    "originalsRetained": 3880
+  }
+}

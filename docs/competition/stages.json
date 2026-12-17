@@ -2936,10 +2936,13 @@
         "docs/v3-beta5/",
         "docs/competition/",
         "src/pages/",
-        "src/app/"
+        "src/app/",
+        "scripts/verify-beta5-rebuild.mjs",
+        "docs/v3-beta5-reproduction.md"
       ],
       "prompts": [
-        "docs/competition/prompt-history/v3-beta5/original-prompt.txt"
+        "docs/competition/prompt-history/v3-beta5/original-prompt.txt",
+        "docs/competition/prompt-history/v3-beta5/follow-up-2026-12-17T04-47-45-747Z.txt"
       ],
       "reportRefs": [],
       "commits": [],

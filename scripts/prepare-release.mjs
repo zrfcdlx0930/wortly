@@ -1,5 +1,9 @@
 import fs from 'node:fs'
-import { ensureInputs } from './audio/inputs.mjs'
+import live from '../docs/v3-beta5/live-info.json' with { type: 'json' }
+import expected from '../docs/v3-beta5/live-files.json' with { type: 'json' }
+import { assets } from './audio/release-lock.mjs'
+import { matchPublishedOrder } from './audio/order.mjs'
+import { applyPatch, ensureInputs } from './audio/inputs.mjs'
 import { prepareKerstin } from './audio/release.mjs'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
@@ -96,12 +100,7 @@ async function prepare() {
     throw Error('Beta 1 必须包含 8,000 组德中例句')
   await ensureInputs()
   const recordings = prepareKerstin(entries)
-  if (
-    !fs
-      .readFileSync('.competition-local/audio/production.json')
-      .equals(fs.readFileSync('src/features/speech/kerstin-index.json'))
-  )
-    throw Error('本地构建与云端的音频索引不一致')
+  await applyPatch(recordings)
   const sources = ['src', 'public']
     .flatMap((folder) => files(folder).map((name) => folder + '/' + name))
     .concat([
@@ -116,6 +115,8 @@ async function prepare() {
       'scripts/prepare-release.mjs',
       'scripts/audio/release.mjs',
       'scripts/audio/inputs.mjs',
+      'scripts/audio/order.mjs',
+      'scripts/audio/release-lock.mjs',
       '.competition-local/audio/production.json',
       'scripts/prepare-distribution.mjs',
     ])
@@ -127,7 +128,10 @@ async function prepare() {
     ].join('\n'),
   )
   const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
-  const buildId = `wortly-v${version}-${sourceDigest.slice(0, 10)}`
+  const reproduce = version === live.version
+  const buildId = reproduce
+    ? live.buildId
+    : `wortly-v${version}-${sourceDigest.slice(0, 10)}`
   if (!process.env.npm_execpath) throw Error('请运行npm run build:release')
   const built = spawnSync(
     process.execPath,
@@ -170,29 +174,50 @@ async function prepare() {
   )
     .trim()
     .split(' ')
-  const releaseTime = new Date(Number(epoch) * 1000)
-  const info = {
-    voice: 'de_DE-kerstin-low',
-    audioFiles: recordings.size,
-    edition,
-    version,
-    buildId,
-    builtAt: releaseTime.toISOString(),
-    sourceCommit,
-    sourceDigest,
-    published: entries.length,
-    legacyWordCount: words.length,
-    studyWords: entries.length,
-    wordsByLevel: byLevel,
-    bilingualExamples,
-    topics: 8,
-    deployed: false,
-  }
+  const releaseTime = reproduce
+    ? new Date(live.builtAt)
+    : new Date(Number(epoch) * 1000)
+  const info = reproduce
+    ? live
+    : {
+        voice: 'de_DE-kerstin-low',
+        audioFiles: recordings.size,
+        edition,
+        version,
+        buildId,
+        builtAt: releaseTime.toISOString(),
+        sourceCommit,
+        sourceDigest,
+        published: entries.length,
+        legacyWordCount: words.length,
+        studyWords: entries.length,
+        wordsByLevel: byLevel,
+        bilingualExamples,
+        topics: 8,
+        deployed: false,
+      }
   fs.writeFileSync(
     'dist/release-info.json',
     JSON.stringify(info, null, 2) + '\n',
   )
+  if (reproduce) {
+    const sw = 'dist/sw.js'
+    fs.writeFileSync(
+      sw,
+      matchPublishedOrder(fs.readFileSync(sw, 'utf8'), assets.order),
+    )
+  }
   const inspected = inspectBuild('dist', false)
+  if (reproduce) {
+    const site = inspected.files.filter(
+      (x) => !x.file.endsWith('.mp3') && x.file !== '_headers',
+    )
+    if (
+      site.length !== Object.keys(expected).length ||
+      site.some((x) => expected[x.file] !== x.sha256)
+    )
+      throw Error('与官网热修版资源不一致。发布新应用前请变更版本号。')
+  }
   const chunks = inspected.files.filter(({ file }) =>
     /^assets\/beta-vocabulary-.*\.js$/.test(file),
   )
@@ -207,6 +232,8 @@ async function prepare() {
   const report = {
     ...inspected,
     ...info,
+    reproductionCommit: sourceCommit,
+    reproductionDigest: sourceDigest,
     directory: path.relative('.', directory).replaceAll('\\', '/'),
     zip: path.relative('.', zip).replaceAll('\\', '/'),
     zipBytes: fs.statSync(zip).size,

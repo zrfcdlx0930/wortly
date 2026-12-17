@@ -1,0 +1,20 @@
+[
+  {
+    "name": "wortly-kerstin-beta4-inputs.zip",
+    "bytes": 249340961,
+    "digest": "sha256:99cf5b8c8b290ec7c7349a6bd3751b0df94ae169d5a60406a181c54041a2d382",
+    "url": "https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.4/wortly-kerstin-beta4-inputs.zip"
+  },
+  {
+    "name": "wortly-v3.0.0-beta.4-6ab0ea06e0.zip",
+    "bytes": 244295193,
+    "digest": "sha256:b64f99d3cec4305dcb09e1fed768690dee444557c29c3e331922efd387da1a42",
+    "url": "https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.4/wortly-v3.0.0-beta.4-6ab0ea06e0.zip"
+  },
+  {
+    "name": "wortly-v3.0.0-beta.5-b0a041d297.zip",
+    "bytes": 244382743,
+    "digest": "sha256:dd33c1f2854f6eb2d94bb37c6c542f30ba47897884232114dbf9eb196805ebb2",
+    "url": "https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.5/wortly-v3.0.0-beta.5-b0a041d297.zip"
+  }
+]
