@@ -2944,7 +2944,9 @@
         "docs/competition/prompt-history/v3-beta5/original-prompt.txt",
         "docs/competition/prompt-history/v3-beta5/follow-up-2026-12-17T04-47-45-747Z.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-17T09-56-34-728Z-typecheck.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

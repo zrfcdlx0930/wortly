@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-beta5。
 
-索引覆盖的内容提交：27ba214a9f9d74120982dee67731ff933d3ed4d3。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：387972d735121589d59912d44bf1be11df638b52。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -91,7 +91,7 @@
 - **本地自主设计实验**： [Prompt](prompt-history/v3-satz/original-prompt.txt) · [工作摘要](prompt-history/v3-satz/work-summary.md) · [可见消息](prompt-history/v3-satz/visible-messages-2026-12-14T15-16-23-446Z.md) · 待手动导出
 - **Satz动效与交互反馈**： [Prompt](prompt-history/v3-satz-motion/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-motion/work-summary.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-48-37-847Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-57-55-426Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-15T04-40-04-784Z.md) · 待手动导出
 - **Satz城市图鉴与学习交互实验**： [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-atlas/work-summary.md) · [可见消息](prompt-history/v3-satz-atlas/visible-messages-2026-12-15T10-02-01-609Z.md) · 待手动导出
-- **Atlas发布及语音素材复现**： [Prompt](prompt-history/v3-beta5/original-prompt.txt) · [工作摘要](prompt-history/v3-beta5/work-summary.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-15T23-40-32-997Z.md) · 待手动导出
+- **Atlas发布及语音素材复现**： [Prompt](prompt-history/v3-beta5/original-prompt.txt) · [工作摘要](prompt-history/v3-beta5/work-summary.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-15T23-40-32-997Z.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-17T09-55-43-391Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -574,6 +574,7 @@
 - [e2e](test-results/2026-12-14T15-10-18-230Z-e2e.json)：退出码 0，2026-12-14T15:10:18.230Z，261060ms；[原始输出](test-results/2026-12-14T15-10-18-230Z-e2e.log)
 - [e2e](test-results/2026-12-14T23-41-53-106Z-e2e.json)：退出码 0，2026-12-14T23:41:53.106Z，215351ms；[原始输出](test-results/2026-12-14T23-41-53-106Z-e2e.log)
 - [e2e](test-results/2026-12-15T09-55-02-916Z-e2e.json)：退出码 1，2026-12-15T09:55:02.916Z，301428ms；[原始输出](test-results/2026-12-15T09-55-02-916Z-e2e.log)
+- [typecheck](test-results/2026-12-17T09-56-34-728Z-typecheck.json)：退出码 0，2026-12-17T09:56:34.728Z，9529ms；[原始输出](test-results/2026-12-17T09-56-34-728Z-typecheck.log)
 
 ## 快速入口
 

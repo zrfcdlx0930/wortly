@@ -1,0 +1,83 @@
+{
+  "build": "wortly-v3.0.0-beta.5-audio-4702d24fbad7",
+  "source": "387972d735121589d59912d44bf1be11df638b52",
+  "bytes": 260867881,
+  "zip": "3da5489afc6f1524ec4d15cfe7d17c5d40aa1ec8bbe9b912dd080fdc8506104e",
+  "publicMatch": true,
+  "githubRun": "https://github.com/zrfcdlx0930/wortly/actions/runs/50025574469",
+  "result": "success",
+  "staticCount": 33,
+  "files": 15894,
+  "mp3": 15860,
+  "index": "4702d24fbad77e4852b4a50422d9acd0bfcaf55aba515536a130af021526c705",
+  "slots": 13881,
+  "valid": true,
+  "onlineAudio": [
+    {
+      "offline": false,
+      "title": "朗读德语：der Apfel",
+      "label": "独立音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": false,
+      "title": "朗读德语：Der Apfel liegt auf dem Tisch.",
+      "label": "独立音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": false,
+      "title": "朗读德语：Ich kaufe zwei Äpfel auf dem Markt.",
+      "label": "独立音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": true,
+      "title": "朗读德语：der Apfel",
+      "label": "缓存音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": true,
+      "title": "朗读德语：Der Apfel liegt auf dem Tisch.",
+      "label": "缓存音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    },
+    {
+      "offline": true,
+      "title": "朗读德语：Ich kaufe zwei Äpfel auf dem Markt.",
+      "label": "缓存音频播放中。",
+      "done": "朗读完成，可以再次播放。"
+    }
+  ],
+  "audioResponses": [
+    [
+      200,
+      "d64d900d9f328a39f29e9d02d46e5393aa5203e3d5102fca73c895f73d328a5d.mp3"
+    ],
+    [
+      200,
+      "823ad2ae90aac29d4e9035cdf379917c826cc328e4c30eb2a0b2278b1fd33504.mp3"
+    ],
+    [
+      200,
+      "293dbfbbe719c6cf74a162aa3761adce6d01eac5257386aa60f53c81f2abb751.mp3"
+    ]
+  ],
+  "localDev": [
+    "mp3 200 d64d900d9f328a39f29e9d02d46e5393aa5203e3d5102fca73c895f73d328a5d.mp3",
+    "独立音频播放中。",
+    "mp3 200 823ad2ae90aac29d4e9035cdf379917c826cc328e4c30eb2a0b2278b1fd33504.mp3",
+    "独立音频播放中。",
+    "mp3 200 293dbfbbe719c6cf74a162aa3761adce6d01eac5257386aa60f53c81f2abb751.mp3",
+    "独立音频播放中。"
+  ],
+  "tests": [
+    " Test Files  41 passed (41)",
+    "      Tests  262 passed (262)"
+  ],
+  "domains": [
+    "站点首页、PWA、版本和应用资源及音频抽查通过：https://wortly.zrfcdlx.ccwu.cc/",
+    "站点首页、PWA、版本和应用资源及音频抽查通过：https://weathered-base-ac5f.lzr13129794515.workers.dev/"
+  ]
+}

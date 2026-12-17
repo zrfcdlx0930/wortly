@@ -600,7 +600,7 @@
 - [实际工作摘要](prompt-history/v3-beta5/work-summary.md)
 - [原始 Prompt](prompt-history/v3-beta5/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：a01a2c8。
+- 已关联提交：a01a2c8、387972d。
 
 ## 本地归档事件
 
@@ -1307,3 +1307,6 @@
 - 2026-12-15T15:35:24.902Z · git_commit · v3-beta5 · a01a2c89e48c774d2aaae23843eae500ca06fb1d
 - 2026-12-15T23:40:33.002Z · visible_messages_captured · v3-beta5
 - 2026-12-17T04:47:45.751Z · followup_captured · v3-beta5
+- 2026-12-17T04:53:20.443Z · git_commit · v3-beta5 · 387972d735121589d59912d44bf1be11df638b52
+- 2026-12-17T09:55:43.394Z · visible_messages_captured · v3-beta5
+- 2026-12-17T09:56:44.263Z · test_recorded · v3-beta5

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "kerstin-hotfix.zip",
+    "bytes": 18257754,
+    "digest": "sha256:47097b2ab40ca384917beef98d8b80924573727b0ab52fe4fe13cbc7ab66360b",
+    "url": "https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.5-audio.1/kerstin-hotfix.zip"
+  },
+  {
+    "name": "wortly-v3.0.0-beta.5-audio-4702d24fbad7.zip",
+    "bytes": 260867881,
+    "digest": "sha256:3da5489afc6f1524ec4d15cfe7d17c5d40aa1ec8bbe9b912dd080fdc8506104e",
+    "url": "https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.5-audio.1/wortly-v3.0.0-beta.5-audio-4702d24fbad7.zip"
+  }
+]
