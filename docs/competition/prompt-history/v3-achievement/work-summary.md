@@ -15,3 +15,7 @@
 ## 交接
 
 功能提交 91c56e2 来自 00da35f。最终生产包 c6b75c4677 含 4,000 个词和 15,860 个音频文件。三项专项在提交后的包上再次通过。局域网 HTTP 缺少原生 randomUUID，只在本地预览服务向手机 HTML 提供 getRandomValues 兼容实现。详见[双端实录与测试](../../../achievement/README.md)。原始截图为 Chromium 实测，真机体验待负责人进行。无远程操作。
+
+## 归档修订
+
+31b8f2b 在生成清单后补入了 TASKS.md，提交成功但 post-commit 拒绝冻结。已核实 documentationPath 接受 docs/，不含 TASKS.md。保留真实历史，以正常交接提交记录原因，重新生成证据清单，再用仅含 docs/ 文件的提交冻结。以最后一次钩子校验为准。
