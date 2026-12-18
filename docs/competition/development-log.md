@@ -608,7 +608,7 @@
 - [实际工作摘要](prompt-history/v3-performance/work-summary.md)
 - [原始 Prompt](prompt-history/v3-performance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b19424f。
+- 已关联提交：b19424f、91328ae。
 
 ## 本地归档事件
 
@@ -1326,3 +1326,4 @@
 - 2026-12-17T11:57:37.363Z · test_recorded · v3-performance
 - 2026-12-17T11:58:44.349Z · test_recorded · v3-performance
 - 2026-12-18T03:47:53.027Z · test_recorded · v3-performance
+- 2026-12-18T03:48:30.479Z · git_commit · v3-performance · 91328ae12bab7a658b6f6260d00f2dae9d201ccb

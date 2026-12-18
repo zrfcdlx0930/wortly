@@ -1,0 +1,5 @@
+[ '新版本已就绪。保存完成后可更新，已持久化会话会保留。更新知道了' ]
+http://127.0.0.1/assets/index-B7HuHM0R.js
+wortly-v3.0.0-beta.5-audio-4702d24fbad7 wortly-v3.0.0-beta.5-perf.1-51839bbffd 朗读中
+
+缓存音频播放中。

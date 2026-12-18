@@ -712,3 +712,4 @@
 {"recordedAt":"2026-12-17T11:57:37.363Z","type":"test_recorded","stageId":"v3-performance","profile":"lint","exitCode":0}
 {"recordedAt":"2026-12-17T11:58:44.349Z","type":"test_recorded","stageId":"v3-performance","profile":"format","exitCode":1}
 {"recordedAt":"2026-12-18T03:47:53.027Z","type":"test_recorded","stageId":"v3-performance","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-12-18T03:48:30.479Z","type":"git_commit","hash":"91328ae12bab7a658b6f6260d00f2dae9d201ccb","stageId":"v3-performance"}

@@ -1,0 +1,5 @@
+  ok 1 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B2 隔离样本进入新词组 (6.2s)
+  ok 3 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 A2 隔离样本进入新词组 (6.0s)
+  ok 2 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B1 隔离样本进入新词组 (6.1s)
+
+  3 passed (8.6s)

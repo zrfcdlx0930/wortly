@@ -2978,7 +2978,10 @@
         "docs/competition/test-results/2026-12-17T11-58-12-425Z-format.json",
         "docs/competition/test-results/2026-12-18T03-43-39-704Z-e2e.json"
       ],
-      "commits": [],
+      "commits": [
+        "b19424f69fe0542984dfcf8c61078607fc05c2b4",
+        "91328ae12bab7a658b6f6260d00f2dae9d201ccb"
+      ],
       "fullTranscript": "待手动导出"
     }
   ]

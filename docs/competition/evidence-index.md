@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-performance。
 
-索引覆盖的内容提交：b19424f69fe0542984dfcf8c61078607fc05c2b4。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：91328ae12bab7a658b6f6260d00f2dae9d201ccb。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -92,7 +92,7 @@
 - **Satz动效与交互反馈**： [Prompt](prompt-history/v3-satz-motion/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-motion/work-summary.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-48-37-847Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-14T23-57-55-426Z.md) · [可见消息](prompt-history/v3-satz-motion/visible-messages-2026-12-15T04-40-04-784Z.md) · 待手动导出
 - **Satz城市图鉴与学习交互实验**： [Prompt](prompt-history/v3-satz-atlas/original-prompt.txt) · [工作摘要](prompt-history/v3-satz-atlas/work-summary.md) · [可见消息](prompt-history/v3-satz-atlas/visible-messages-2026-12-15T10-02-01-609Z.md) · 待手动导出
 - **Atlas发布及语音素材复现**： [Prompt](prompt-history/v3-beta5/original-prompt.txt) · [工作摘要](prompt-history/v3-beta5/work-summary.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-15T23-40-32-997Z.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-17T09-55-43-391Z.md) · 待手动导出
-- **首屏性能专项**： [Prompt](prompt-history/v3-performance/original-prompt.txt) · [工作摘要](prompt-history/v3-performance/work-summary.md) · 可见消息待保存 · 待手动导出
+- **首屏性能专项**： [Prompt](prompt-history/v3-performance/original-prompt.txt) · [工作摘要](prompt-history/v3-performance/work-summary.md) · [可见消息](prompt-history/v3-performance/visible-messages.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

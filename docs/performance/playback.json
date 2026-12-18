@@ -1,0 +1,62 @@
+[
+  {
+    "name": "baseline",
+    "offline": false,
+    "played": [
+      [1.08, true],
+      [1.62, true],
+      [2.88, true]
+    ],
+    "requests": [
+      "7e35f6c35d590b0ad75dd9d34f1c031eeacfaaabe13ac71e3c525cc4c51b12f7.mp3",
+      "57ea314f18af228bd02fc92c9bc06574c0505511b05156a433fbd5c15cf6aa8d.mp3",
+      "168328be0d476a6ecfd9ec38a56ba423ba69b72a015a8dfcd5a9f6b13989002e.mp3"
+    ],
+    "screens": [true, true]
+  },
+  {
+    "name": "baseline",
+    "offline": true,
+    "played": [
+      [1.08, true],
+      [1.62, true],
+      [2.88, true]
+    ],
+    "requests": [
+      "7e35f6c35d590b0ad75dd9d34f1c031eeacfaaabe13ac71e3c525cc4c51b12f7.mp3",
+      "57ea314f18af228bd02fc92c9bc06574c0505511b05156a433fbd5c15cf6aa8d.mp3",
+      "168328be0d476a6ecfd9ec38a56ba423ba69b72a015a8dfcd5a9f6b13989002e.mp3"
+    ],
+    "screens": [true, true]
+  },
+  {
+    "name": "candidate",
+    "offline": false,
+    "played": [
+      [1.08, true],
+      [1.62, true],
+      [2.88, true]
+    ],
+    "requests": [
+      "7e35f6c35d590b0ad75dd9d34f1c031eeacfaaabe13ac71e3c525cc4c51b12f7.mp3",
+      "57ea314f18af228bd02fc92c9bc06574c0505511b05156a433fbd5c15cf6aa8d.mp3",
+      "168328be0d476a6ecfd9ec38a56ba423ba69b72a015a8dfcd5a9f6b13989002e.mp3"
+    ],
+    "screens": [true, true]
+  },
+  {
+    "name": "candidate",
+    "offline": true,
+    "played": [
+      [1.08, true],
+      [1.62, true],
+      [2.88, true]
+    ],
+    "requests": [
+      "7e35f6c35d590b0ad75dd9d34f1c031eeacfaaabe13ac71e3c525cc4c51b12f7.mp3",
+      "57ea314f18af228bd02fc92c9bc06574c0505511b05156a433fbd5c15cf6aa8d.mp3",
+      "168328be0d476a6ecfd9ec38a56ba423ba69b72a015a8dfcd5a9f6b13989002e.mp3"
+    ],
+    "screens": [true, true]
+  }
+]

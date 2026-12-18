@@ -1,0 +1,35 @@
+{
+  "4281": {
+    "version": "13.9.0",
+    "fetchTime": "2026-12-18T03:51:35.821Z",
+    "score": 0.44,
+    "first-contentful-paint": 1201.5671,
+    "largest-contentful-paint": 11612.35065,
+    "total-blocking-time": 2675.21645,
+    "cumulative-layout-shift": 0.06087879136104671,
+    "total-byte-weight": 1852478,
+    "interactive": 11612.35065
+  },
+  "4282": {
+    "version": "13.9.0",
+    "fetchTime": "2026-12-18T03:51:44.402Z",
+    "score": 0.49,
+    "first-contentful-paint": 1052.2249,
+    "largest-contentful-paint": 7050.224899999999,
+    "total-blocking-time": 1616.8875500000001,
+    "cumulative-layout-shift": 0.0494353556395784,
+    "total-byte-weight": 1018306,
+    "interactive": 7050.224899999999
+  },
+  "online": {
+    "version": "13.9.0",
+    "fetchTime": "2026-12-17T11:46:07.616Z",
+    "score": 0.35,
+    "first-contentful-paint": 2866.4865,
+    "largest-contentful-paint": 13300.2925,
+    "total-blocking-time": 1397.908,
+    "cumulative-layout-shift": 0.01144343572146831,
+    "total-byte-weight": 1804466,
+    "interactive": 13300.2925
+  }
+}
