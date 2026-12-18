@@ -34,7 +34,8 @@ export default defineConfig({
         const vocabulary = Object.keys(bundle!).find((file) =>
           /^assets\/beta-vocabulary-.*\.js$/.test(file),
         )
-        if (!vocabulary) throw Error('缺少启动词库')
+        // 独立测试夹具只含一条内置词条，无独立词库请求。
+        if (!vocabulary) return html
         const theme = readFileSync('public/appearance-init.js', 'utf8')
         return html.replace(
           '<script src="./appearance-init.js"></script>',

@@ -1,0 +1,51 @@
+
+> wortly@3.0.0-beta.5-perf.1 format:check
+> prettier --check .
+
+Checking formatting...
+[warn] docs/competition/prompt-history/v3-10-acceptance/verification/lexicon-v3.json
+[warn] docs/competition/prompt-history/v3-10-acceptance/verification/licenses.json
+[warn] docs/competition/prompt-history/v3-10-acceptance/verification/lint.json
+[warn] docs/competition/prompt-history/v3-10-acceptance/verification/unit.json
+[warn] docs/competition/prompt-history/v3-10-acceptance/verification/upgrade-result.json
+[warn] docs/competition/prompt-history/v3-10-acceptance/work-summary.md
+[warn] docs/competition/prompt-history/v3-10-vocabulary-candidate/verification/browser-result.json
+[warn] docs/competition/prompt-history/v3-beta4-stage1/work-summary.md
+[warn] docs/competition/prompt-history/v3-beta5/work-summary.md
+[warn] docs/competition/prompt-history/v3-performance/work-summary.md
+[warn] docs/competition/prompt-history/v3-satz-atlas/work-summary.md
+[warn] docs/competition/prompt-history/v3-satz-motion/work-summary.md
+[warn] docs/competition/prompt-history/v3-satz/work-summary.md
+[warn] docs/performance/network.md
+[warn] docs/satz-atlas/calendar-check.json
+[warn] docs/satz-atlas/index.html
+[warn] docs/satz-atlas/pwa-upgrade.json
+[warn] docs/satz-atlas/README.md
+[warn] docs/satz-atlas/recordings.json
+[warn] docs/satz-atlas/sound.json
+[warn] docs/satz-atlas/swipe.json
+[warn] docs/satz-motion/frame-check-first.json
+[warn] docs/satz-motion/frame-check.json
+[warn] docs/satz-motion/index.html
+[warn] docs/satz-motion/motion.json
+[warn] docs/satz-motion/nav-vertical.json
+[warn] docs/satz-motion/pwa-upgrade-first.json
+[warn] docs/satz-motion/pwa-upgrade.json
+[warn] docs/satz-motion/README.md
+[warn] docs/satz/development.json
+[warn] docs/satz/gallery.html
+[warn] docs/satz/README.md
+[warn] docs/satz/routes.json
+[warn] docs/satz/sound.json
+[warn] docs/satz/tour.json
+[warn] docs/v3-beta1/verification/legacy-v4-upgrade.json
+[warn] docs/v3-beta4/preview-beta4.json
+[warn] docs/v3-beta4/verification/beta3-upgrade.json
+[warn] docs/v3-beta4/verification/windows-browser-speech.json
+[warn] docs/v3-beta5-reproduction.md
+[warn] docs/v3-beta5/live-files.json
+[warn] docs/v3-beta5/README.md
+[warn] docs/v3-beta5/verification.json
+[warn] src/features/speech/kerstin-index.json
+[warn] TASKS.md
+[warn] Code style issues found in 45 files. Run Prettier with --write to fix.

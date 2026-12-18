@@ -2971,7 +2971,12 @@
         "docs/competition/prompt-history/v3-performance/original-prompt.txt"
       ],
       "reportRefs": [
-        "docs/competition/test-results/2026-12-17T11-48-21-249Z-build.json"
+        "docs/competition/test-results/2026-12-17T11-48-21-249Z-build.json",
+        "docs/competition/test-results/2026-12-17T11-51-45-795Z-e2e.json",
+        "docs/competition/test-results/2026-12-17T11-56-26-553Z-unit.json",
+        "docs/competition/test-results/2026-12-17T11-57-26-810Z-lint.json",
+        "docs/competition/test-results/2026-12-17T11-58-12-425Z-format.json",
+        "docs/competition/test-results/2026-12-18T03-43-39-704Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

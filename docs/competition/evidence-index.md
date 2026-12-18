@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-performance。
 
-索引覆盖的内容提交：ccabfddb2f2ba672f70a6d0faa877f2b721f3fb6。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：b19424f69fe0542984dfcf8c61078607fc05c2b4。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -577,6 +577,11 @@
 - [e2e](test-results/2026-12-15T09-55-02-916Z-e2e.json)：退出码 1，2026-12-15T09:55:02.916Z，301428ms；[原始输出](test-results/2026-12-15T09-55-02-916Z-e2e.log)
 - [typecheck](test-results/2026-12-17T09-56-34-728Z-typecheck.json)：退出码 0，2026-12-17T09:56:34.728Z，9529ms；[原始输出](test-results/2026-12-17T09-56-34-728Z-typecheck.log)
 - [build](test-results/2026-12-17T11-48-21-249Z-build.json)：退出码 0，2026-12-17T11:48:21.249Z，16006ms；[原始输出](test-results/2026-12-17T11-48-21-249Z-build.log)
+- [e2e](test-results/2026-12-17T11-51-45-795Z-e2e.json)：退出码 1，2026-12-17T11:51:45.795Z，242685ms；[原始输出](test-results/2026-12-17T11-51-45-795Z-e2e.log)
+- [unit](test-results/2026-12-17T11-56-26-553Z-unit.json)：退出码 0，2026-12-17T11:56:26.553Z，24556ms；[原始输出](test-results/2026-12-17T11-56-26-553Z-unit.log)
+- [lint](test-results/2026-12-17T11-57-26-810Z-lint.json)：退出码 0，2026-12-17T11:57:26.810Z，10549ms；[原始输出](test-results/2026-12-17T11-57-26-810Z-lint.log)
+- [format](test-results/2026-12-17T11-58-12-425Z-format.json)：退出码 1，2026-12-17T11:58:12.425Z，31920ms；[原始输出](test-results/2026-12-17T11-58-12-425Z-format.log)
+- [e2e](test-results/2026-12-18T03-43-39-704Z-e2e.json)：退出码 0，2026-12-18T03:43:39.704Z，253318ms；[原始输出](test-results/2026-12-18T03-43-39-704Z-e2e.log)
 
 ## 快速入口
 
