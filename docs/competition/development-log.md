@@ -608,7 +608,15 @@
 - [实际工作摘要](prompt-history/v3-performance/work-summary.md)
 - [原始 Prompt](prompt-history/v3-performance/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：b19424f、91328ae。
+- 已关联提交：b19424f、91328ae、00da35f。
+
+## v3-achievement · 学习成就反馈
+
+- 阶段：Wortly-V3.0；模块：学习完成体验。
+- [实际工作摘要](prompt-history/v3-achievement/work-summary.md)
+- [原始 Prompt](prompt-history/v3-achievement/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1327,3 +1335,5 @@
 - 2026-12-17T11:58:44.349Z · test_recorded · v3-performance
 - 2026-12-18T03:47:53.027Z · test_recorded · v3-performance
 - 2026-12-18T03:48:30.479Z · git_commit · v3-performance · 91328ae12bab7a658b6f6260d00f2dae9d201ccb
+- 2026-12-18T04:30:38.529Z · stage_started · v3-achievement
+- 2026-12-18T04:38:10.978Z · test_recorded · v3-achievement

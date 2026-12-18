@@ -1,5 +1,6 @@
 import type { RefObject } from 'react'
-import { ArrowRight, CheckCircle } from '@phosphor-icons/react'
+import { Arrival } from '../achievement/Arrival'
+import { ArrowRight } from '@phosphor-icons/react'
 import { Link } from 'react-router-dom'
 import { BackLink, Button, PageHeading, Progress } from '../../components/ui'
 import { dimensionTotals } from '../../domain/learning/engine'
@@ -19,16 +20,26 @@ export function LearningCompletion({
   today,
   remaining,
   headingRef,
+  fresh,
 }: {
   session: NonNullable<LearningState['session']>
   completed: number
   today: number
   remaining: number
+  fresh: boolean
   headingRef: RefObject<HTMLHeadingElement | null>
 }) {
   const { data, pool, day, now, scope, busy, send } = useLearning()
   const due = reviewSummary(data, pool, now, day).due
   const demo = scope === 'demo'
+  const groupToday = session.wordIds.filter(
+    (id) => data.progress[id]?.firstCompletedDay === day,
+  ).length
+  const milestone =
+    fresh && today >= data.goal && today - groupToday < data.goal
+  const greeting = milestone
+    ? 'Ziel erreicht'
+    : ['Geschafft', 'Gut gemacht', 'Weiter so'][(data.groups.length - 1) % 3]!
   const scores = dimensionTotals(data)
   const attempts = Object.values(scores).reduce(
     (sum, score) => sum + score.attempts,
@@ -50,51 +61,48 @@ export function LearningCompletion({
         </p>
       )}
       <section className="learning-completion-panel">
-        <div className="completion-heading">
-          <span className="completion-symbol">
-            <CheckCircle size={44} weight="duotone" aria-hidden="true" />
-          </span>
-          <div>
-            <h2 ref={headingRef} tabIndex={-1}>
-              这组{session.wordIds.length}个新词，走完第一遍了。
-            </h2>
-            <p>首次完成不代表长期掌握，接下来通过FSRS间隔复习继续巩固。</p>
-          </div>
-        </div>
-        <div className="learning-progress">
-          <span>
-            本组 {completed} / {session.wordIds.length} 词
-          </span>
-          <Progress
-            value={completed}
-            max={session.wordIds.length}
-            label="本组首次学习进度"
-          />
-        </div>
+        <Arrival fresh={fresh} milestone={milestone} greeting={greeting}>
+          <h2 ref={headingRef} tabIndex={-1}>
+            {milestone
+              ? `今天学了 ${today} 个新词，目标达成。`
+              : `这组 ${completed} 个新词，学完第一遍了。`}
+          </h2>
+        </Arrival>
         <div className="completion-overview">
-          <dl className="completion-facts">
-            <div>
-              <dt>本组首次完成</dt>
-              <dd>
-                {completed}
-                <span>词</span>
-              </dd>
+          <div>
+            <ul className="arrival-words" lang="de" aria-label="本组新词">
+              {session.wordIds.map((id) => {
+                // 旧组可保留已下架的词条，回看只列出版本一致的原词。
+                const word = pool.find(
+                  (entry) =>
+                    entry.id === id &&
+                    entry.contentVersion === session.versions[id],
+                )
+                if (!word) return null
+                const article =
+                  word.partOfSpeech === 'noun' ? word.grammar.article : null
+                return (
+                  <li key={id}>
+                    {article?.state === 'provided' && (
+                      <small>{article.value} </small>
+                    )}
+                    {word.lemma}
+                  </li>
+                )
+              })}
+            </ul>
+            <div className="learning-progress">
+              <span>
+                本组 {completed} / {session.wordIds.length} 词 · 额外练习{' '}
+                {session.extraUsed} 张
+              </span>
+              <Progress
+                value={completed}
+                max={session.wordIds.length}
+                label="本组首次学习进度"
+              />
             </div>
-            <div>
-              <dt>今日首次完成</dt>
-              <dd>
-                {today}
-                <span>词</span>
-              </dd>
-            </div>
-            <div>
-              <dt>额外练习</dt>
-              <dd>
-                {session.extraUsed}
-                <span>张</span>
-              </dd>
-            </div>
-          </dl>
+          </div>
           <div className="completion-next">
             {due > 0 && (
               <Link
@@ -106,9 +114,9 @@ export function LearningCompletion({
             )}
             <h3>
               {remaining
-                ? '按自己的节奏，再来一组。'
+                ? '想再学一组吗？'
                 : today >= data.goal
-                  ? '今日目标已完成。'
+                  ? '今天的新词学完了，歇一会儿吧。'
                   : '当前等级没有待学的新词。'}
             </h3>
             {remaining ? (
@@ -149,6 +157,9 @@ export function LearningCompletion({
             <DimensionStats scores={scores} />
           </div>
         </details>
+        <p className="arrival-note">
+          首次完成不代表长期掌握。下次复习时，试着先回想词义。
+        </p>
       </section>
       <LearningOptions />
     </div>

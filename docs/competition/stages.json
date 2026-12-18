@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-performance",
+  "currentStage": "v3-achievement",
   "stages": [
     {
       "id": "foundation",
@@ -2982,6 +2982,35 @@
         "b19424f69fe0542984dfcf8c61078607fc05c2b4",
         "91328ae12bab7a658b6f6260d00f2dae9d201ccb"
       ],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-achievement",
+      "phase": "Wortly-V3.0",
+      "title": "学习成就反馈",
+      "module": "学习完成体验",
+      "coreIteration": false,
+      "allowedPaths": [
+        "TASKS.md",
+        "src/features/achievement/",
+        "src/features/learning/LearningPage.tsx",
+        "src/features/learning/LearningCompletion.tsx",
+        "src/features/grammar/GrammarPage.tsx",
+        "src/features/gender/GenderPage.tsx",
+        "src/features/review/ReviewPage.tsx",
+        "e2e/achievement.spec.ts",
+        "docs/achievement/",
+        "docs/competition/",
+        "src/features/learning/context.ts",
+        "src/features/learning/LearningProvider.tsx"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-achievement/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-18T04-37-47-217Z-unit.json"
+      ],
+      "commits": [],
       "fullTranscript": "待手动导出"
     }
   ]

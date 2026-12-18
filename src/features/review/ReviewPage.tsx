@@ -1,4 +1,5 @@
-import { useEffect, useRef } from 'react'
+import { Arrival } from '../achievement/Arrival'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { CheckCircle, XCircle } from '@phosphor-icons/react'
 import { BackLink, Button, PageHeading, Progress } from '../../components/ui'
@@ -20,6 +21,11 @@ export default function ReviewPage({
 }: {
   mode?: 'review' | 'reinforce'
 }) {
+  const [arrival, setArrival] = useState<{
+    mode: typeof mode
+    revision: number
+  }>()
+  if (arrival && arrival.mode !== mode) setArrival(undefined)
   const {
     data,
     pool,
@@ -75,6 +81,7 @@ export default function ReviewPage({
       ? summary.due
       : summary.weakTargets
   const complete = session?.phase === 'complete'
+  const fresh = arrival?.revision === data.revision
   const title = mode === 'review' ? '到期复习' : '薄弱点强化'
   const review = data.reviewSession
   const reinforcement = data.reinforcementSession
@@ -115,31 +122,45 @@ export default function ReviewPage({
           tabIndex={-1}
           aria-label={complete ? `本组${title}完成` : title}
         >
-          {complete && (
-            <span className="completion-symbol">
-              <CheckCircle size={44} aria-hidden="true" />
-            </span>
-          )}
-          <h2>
-            {complete
-              ? mode === 'review'
-                ? `本组已完成${review!.ratings.length}次有效评分。`
-                : '本组强化已结束。'
-              : paused
+          {complete ? (
+            <Arrival
+              fresh={fresh}
+              milestone={fresh && mode === 'review' && summary.due === 0}
+              compact={mode === 'reinforce'}
+              greeting={
+                mode === 'reinforce'
+                  ? 'Gut geübt'
+                  : summary.due === 0
+                    ? 'Alles wiederholt'
+                    : 'Geschafft'
+              }
+            >
+              <h2>
+                {mode === 'review'
+                  ? `这组复习了 ${review!.ratings.length} 个词。${summary.due === 0 ? '当前到期词已全部复习。' : ''}`
+                  : `完成了 ${reinforcement!.index} 道强化练习。`}
+              </h2>
+            </Arrival>
+          ) : (
+            <h2>
+              {paused
                 ? '本组已暂停，进度已保存。'
                 : available
                   ? '准备好，先主动回想。'
                   : mode === 'review'
                     ? '目前没有到期复习'
                     : '目前没有可强化的薄弱目标'}
-          </h2>
+            </h2>
+          )}
           {mode === 'review' ? (
             <>
-              <p>
-                {summary.due
-                  ? `还有${summary.due}个词到期，可继续更多或按自己的节奏离开。`
-                  : '目前没有到期复习。未到期卡不会提前强制出题。'}
-              </p>
+              {(!complete || summary.due > 0) && (
+                <p>
+                  {summary.due
+                    ? `还有${summary.due}个词到期，可继续更多或按自己的节奏离开。`
+                    : '目前没有到期复习。未到期卡不会提前强制出题。'}
+                </p>
+              )}
               <p>
                 下一次复习：{formatReviewTime(summary.nextDue)}（本地时间）。
               </p>
@@ -367,7 +388,9 @@ export default function ReviewPage({
                     <Button
                       disabled={busy || !!clockWarning}
                       onClick={() => {
-                        void send({ type: 'review-next' })
+                        void send({ type: 'review-next' }, (revision) =>
+                          setArrival({ mode, revision }),
+                        )
                       }}
                     >
                       {review!.index + 1 >= review!.wordIds.length
@@ -394,7 +417,9 @@ export default function ReviewPage({
                     <Button
                       disabled={busy || !!clockWarning}
                       onClick={() => {
-                        void send({ type: 'reinforcement-next' })
+                        void send({ type: 'reinforcement-next' }, (revision) =>
+                          setArrival({ mode, revision }),
+                        )
                       }}
                     >
                       继续强化

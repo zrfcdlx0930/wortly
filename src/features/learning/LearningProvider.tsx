@@ -124,7 +124,7 @@ export function LearningProvider({
     }
   }, [reload, scope, clock])
   const send = useCallback(
-    async (intent: LearningIntent) => {
+    async (intent: LearningIntent, onApplied?: (revision: number) => void) => {
       // 同一事件循环内即刻锁定；数据库的唯一事件/版本校验仍是最终防线。
       if (busyRef.current || !ready || error) return
       busyRef.current = true
@@ -181,6 +181,8 @@ export function LearningProvider({
           if (result.status === 'conflict')
             setMessage('其他页面已更新此步骤，已载入最新进度，请继续当前步骤。')
           if (result.status === 'applied') {
+            // 仅向本页交付本次成功写入的版本，重读或重复命令不触发到站动效。
+            onApplied?.(result.state.revision)
             // 通知失败不影响已经完成的本机事务，其他页面仍可聚焦后重新读取。
             try {
               channel.current?.postMessage({ revision: result.state.revision })

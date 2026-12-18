@@ -1,0 +1,215 @@
+.arrival-ticket {
+  --stock: #dce9df;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle, #1824210b 0.8px, transparent 1px) 0 0/4px 4px,
+    var(--stock);
+  color: var(--color-ink);
+  border-radius: 4px;
+}
+.arrival-ticket[data-milestone='true'] {
+  --stock: var(--paper);
+}
+:root[data-theme='dark'] .arrival-ticket {
+  --stock: #213d48;
+  --night: #0c1922;
+  background-image: radial-gradient(circle, #fff1 0.7px, transparent 1px);
+}
+:root[data-theme='dark'] .arrival-ticket[data-milestone='true'] {
+  --stock: #473827;
+  --far: #84634c;
+}
+.arrival-copy {
+  position: relative;
+  z-index: 1;
+  padding: 22px 0 22px 28px;
+  width: 55%;
+}
+.arrival-greeting {
+  font: bold clamp(2.6rem, 5.2vw, 4.4rem)/1.06 var(--letter);
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.arrival-greeting span {
+  color: var(--vermillion);
+}
+.arrival-ticket .arrival-copy h2 {
+  margin: 10px 0 0;
+  color: inherit;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.arrival-station {
+  width: 48%;
+  margin-left: -3%;
+  align-self: end;
+}
+.arrival-stamp {
+  width: 112px;
+  margin: 0 24px;
+  color: var(--spot);
+  transform: rotate(-12deg);
+}
+.arrival-ticket[data-compact='true'] {
+  justify-content: space-between;
+  margin-block: 12px;
+  background-color: var(--color-reward-soft);
+}
+.arrival-ticket[data-compact='true'] .arrival-copy {
+  width: auto;
+  padding: 16px 0 16px 20px;
+}
+.arrival-ticket[data-compact='true'] .arrival-greeting {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+}
+.arrival-ticket .arrival-copy p {
+  margin: 6px 0 0;
+  color: inherit;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.learning-complete-page .learning-completion-panel,
+.review-page .learning-completion-panel:has(.arrival-ticket) {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.learning-complete-page .completion-overview {
+  margin: 18px 0;
+  align-items: center;
+}
+.learning-complete-page .completion-details {
+  margin-top: 8px;
+}
+.arrival-words {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.85em;
+  row-gap: 6px;
+  padding: 0;
+  margin: 0 0 16px;
+  list-style: none;
+  font: bold 1.28rem/1.45 var(--letter);
+}
+.arrival-words li {
+  max-width: 100%;
+}
+.arrival-words small {
+  font-size: 0.78em;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+.arrival-words li::before {
+  display: inline-block;
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vermillion);
+  margin: 0 8px 3px 0;
+}
+.learning-complete-page .arrival-note {
+  font-size: 0.84rem;
+  margin-top: 10px;
+}
+.arrival-ticket + .completion-overview .learning-progress {
+  margin: 0 0 8px;
+}
+.arrival-ticket + .completion-overview .learning-progress .progress {
+  max-width: 200px;
+}
+.review-page .arrival-ticket + p {
+  margin-top: 18px;
+}
+@media (max-width: 760px) {
+  .learning-page.learning-complete-page .page-heading > div:first-child {
+    flex-basis: auto;
+  }
+  .learning-complete-page .page-heading {
+    gap: 8px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .learning-complete-page .page-heading h1 {
+    font-size: 1.38rem;
+  }
+  .learning-complete-page .page-heading .study-level-control {
+    display: grid;
+    gap: 2px;
+    justify-items: center;
+    width: auto;
+  }
+  .learning-complete-page .page-heading .field-label {
+    font-size: 0.78rem;
+  }
+  .arrival-ticket:not([data-compact='true']) {
+    display: block;
+  }
+  .arrival-copy {
+    padding: 18px 18px 0;
+    width: 100%;
+  }
+  .arrival-station {
+    display: block;
+    margin: -4px 0 0 auto;
+    width: min(85%, 320px);
+  }
+  .arrival-stamp {
+    flex-shrink: 0;
+    width: 21%;
+    margin: 0 12px;
+  }
+  .arrival-ticket .arrival-copy h2 {
+    margin-top: 6px;
+  }
+  .arrival-words {
+    font-size: 1.125rem;
+    margin: 0 0 10px;
+    column-gap: 0.7em;
+    row-gap: 3px;
+  }
+  .learning-complete-page .completion-overview {
+    gap: 12px;
+    grid-template-columns: 1fr;
+    margin: 14px 0;
+  }
+  .learning-complete-page .completion-next {
+    border: 0;
+    padding: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .arrival-ticket[data-fresh='true'] .arrival-train {
+    animation: arrive 860ms cubic-bezier(0.17, 0.72, 0.26, 1) backwards;
+  }
+  .arrival-ticket[data-fresh='true'] .arrival-stamp {
+    animation: postmark 360ms ease-out backwards;
+  }
+  .arrival-ticket[data-fresh='true'][data-milestone='true'] .arrival-sun {
+    animation: dawn 780ms ease-out backwards;
+  }
+}
+@keyframes arrive {
+  from {
+    transform: translateX(-300px);
+  }
+}
+@keyframes dawn {
+  from {
+    transform: translateY(80px);
+  }
+}
+@keyframes postmark {
+  from {
+    opacity: 0;
+    transform: rotate(-20deg) scale(1.6);
+  }
+  70% {
+    transform: rotate(-10deg) scale(0.94);
+  }
+}

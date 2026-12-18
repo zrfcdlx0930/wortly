@@ -1,3 +1,4 @@
+import { Arrival } from '../achievement/Arrival'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { RefObject } from 'react'
 import {
@@ -203,11 +204,15 @@ export default function GrammarPage({
 }: {
   practice?: boolean
 }) {
+  const [arrivalRevision, setArrivalRevision] = useState<number>()
   const { scope, snapshot, ready, error, busy, runStorage } = useLearning()
   const { pointId, moduleId } = useParams()
   const { pathname } = useLocation()
   const [searchParams] = useSearchParams()
   const setup = searchParams.has('setup')
+  // 讲解与选题沿用同一个页面实例，返回结算时只显示回顾。
+  if ((!practice || setup) && arrivalRevision !== undefined)
+    setArrivalRevision(undefined)
   const level = searchParams.get('level')
   const search = level ? '?' + new URLSearchParams({ level }) : ''
   const navigate = useNavigate()
@@ -265,6 +270,11 @@ export default function GrammarPage({
           text: '练习已在另一页面更新，请从当前题继续。',
         })
       }
+      if (
+        result.status === 'applied' &&
+        result.progress.session?.phase === 'complete'
+      )
+        setArrivalRevision(result.progress.revision)
       return result.status === 'applied'
     } catch (cause) {
       setNotice({
@@ -341,6 +351,15 @@ export default function GrammarPage({
       const results = current.attempts.filter(
         (attempt) => attempt.sessionId === session.id,
       )
+      const correct = results.filter(
+        ({ outcome }) => outcome === 'correct',
+      ).length
+      const full = results.length === session.items.length
+      const summary = (
+        <p>
+          首答正确 {correct} 题，已作答 {results.length} 题。
+        </p>
+      )
       return (
         <div className="learning-page grammar-page">
           <BackLink to={base + search}>返回语法中心</BackLink>
@@ -349,11 +368,23 @@ export default function GrammarPage({
             <h2 ref={title} tabIndex={-1}>
               练习结果
             </h2>
-            <p>
-              首答正确{' '}
-              {results.filter(({ outcome }) => outcome === 'correct').length}{' '}
-              题，已作答 {results.length} 题。
-            </p>
+            {full ? (
+              <Arrival
+                compact
+                fresh={arrivalRevision === current.revision}
+                greeting={
+                  correct === results.length
+                    ? 'Sehr gut'
+                    : session.mode === 'reinforce'
+                      ? 'Gut geübt'
+                      : 'Geschafft'
+                }
+              >
+                {summary}
+              </Arrival>
+            ) : (
+              summary
+            )}
             <div className="study-links">
               <Link className="button button-primary" to={setupPath}>
                 再练一组

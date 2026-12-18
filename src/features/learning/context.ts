@@ -21,7 +21,10 @@ export interface LearningContextValue {
   busy: boolean
   error: string | null
   message: string | null
-  send(intent: LearningIntent): Promise<void>
+  send(
+    intent: LearningIntent,
+    onApplied?: (revision: number) => void,
+  ): Promise<void>
   reload(): Promise<void>
   snapshot?: LearningSnapshot
   preferences?: Preferences

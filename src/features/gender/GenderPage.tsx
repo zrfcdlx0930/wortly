@@ -1,3 +1,4 @@
+import { Arrival } from '../achievement/Arrival'
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { CheckCircle, XCircle } from '@phosphor-icons/react'
@@ -18,6 +19,7 @@ type Intent =
   | { type: 'answer'; selected: Article }
   | { type: 'next' }
 export default function GenderPage() {
+  const [arrivalRevision, setArrivalRevision] = useState<number>()
   const { scope, snapshot, pool, ready, error, busy, runStorage } =
     useLearning()
   const { search } = useLocation()
@@ -66,6 +68,11 @@ export default function GenderPage() {
           throw Error('当前存储不支持词性训练，请更新应用')
         return repo.executeGender(command, pool)
       })
+      if (
+        result.status === 'applied' &&
+        result.state.session?.phase === 'complete'
+      )
+        setArrivalRevision(result.state.revision)
       if (result.status === 'conflict')
         setMessage('另一页面已更新训练，已载入最新题目。')
     } catch (cause) {
@@ -232,10 +239,16 @@ export default function GenderPage() {
               </h2>
               {complete ? (
                 <>
-                  <p role="status">
-                    共{answers.length}题 · 首次答对{correct}题 · 正确率
-                    {Math.round((correct / answers.length) * 100)}%
-                  </p>
+                  <Arrival
+                    compact
+                    fresh={arrivalRevision === state.revision}
+                    greeting={errors.length ? 'Gut geübt' : 'Alles richtig'}
+                  >
+                    <p role="status">
+                      共{answers.length}题 · 首次答对{correct}题 · 正确率
+                      {Math.round((correct / answers.length) * 100)}%
+                    </p>
+                  </Arrival>
                   {errors.length ? (
                     <>
                       <h3>本轮错题</h3>

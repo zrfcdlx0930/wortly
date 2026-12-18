@@ -19,6 +19,7 @@ import { defaultStudyLevel } from '../../domain/lexicon/study-levels'
 import { previewStudyLevels } from './catalog'
 
 export default function LearningPage() {
+  const [arrivalRevision, setArrivalRevision] = useState<number>()
   const {
     data,
     scope,
@@ -110,6 +111,7 @@ export default function LearningPage() {
         today={stats.newWords}
         remaining={remaining.length}
         headingRef={stepHeading}
+        fresh={arrivalRevision === data.revision}
       />
     )
   return (
@@ -308,7 +310,7 @@ export default function LearningPage() {
             <Button
               disabled={busy}
               onClick={() => {
-                void send({ type: 'next' })
+                void send({ type: 'next' }, setArrivalRevision)
               }}
             >
               继续
