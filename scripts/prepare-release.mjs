@@ -1,4 +1,6 @@
 import fs from 'node:fs'
+import achievement from '../docs/achievement/release/lock.json' with { type: 'json' }
+import { restoreAchievementRelease } from './achievement-release.mjs'
 import live from '../docs/v3-beta5/live-info.json' with { type: 'json' }
 import expected from '../docs/v3-beta5/live-files.json' with { type: 'json' }
 import { assets } from './audio/release-lock.mjs'
@@ -113,6 +115,8 @@ async function prepare() {
       'package.json',
       'package-lock.json',
       'scripts/prepare-release.mjs',
+      'scripts/achievement-release.mjs',
+      'docs/achievement/release/lock.json',
       'scripts/audio/release.mjs',
       'scripts/audio/inputs.mjs',
       'scripts/audio/order.mjs',
@@ -129,9 +133,10 @@ async function prepare() {
   )
   const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
   const reproduce = version === live.version
-  const buildId = reproduce
-    ? live.buildId
-    : `wortly-v${version}-${sourceDigest.slice(0, 10)}`
+  const isAchievement = version === achievement.info.version
+  const published = isAchievement ? achievement.info : reproduce ? live : null
+  const buildId =
+    published?.buildId ?? `wortly-v${version}-${sourceDigest.slice(0, 10)}`
   if (!process.env.npm_execpath) throw Error('请运行npm run build:release')
   const built = spawnSync(
     process.execPath,
@@ -174,28 +179,26 @@ async function prepare() {
   )
     .trim()
     .split(' ')
-  const releaseTime = reproduce
-    ? new Date(live.builtAt)
+  const releaseTime = published
+    ? new Date(published.builtAt)
     : new Date(Number(epoch) * 1000)
-  const info = reproduce
-    ? live
-    : {
-        voice: 'de_DE-kerstin-low',
-        audioFiles: recordings.size,
-        edition,
-        version,
-        buildId,
-        builtAt: releaseTime.toISOString(),
-        sourceCommit,
-        sourceDigest,
-        published: entries.length,
-        legacyWordCount: words.length,
-        studyWords: entries.length,
-        wordsByLevel: byLevel,
-        bilingualExamples,
-        topics: 8,
-        deployed: false,
-      }
+  const info = published ?? {
+    voice: 'de_DE-kerstin-low',
+    audioFiles: recordings.size,
+    edition,
+    version,
+    buildId,
+    builtAt: releaseTime.toISOString(),
+    sourceCommit,
+    sourceDigest,
+    published: entries.length,
+    legacyWordCount: words.length,
+    studyWords: entries.length,
+    wordsByLevel: byLevel,
+    bilingualExamples,
+    topics: 8,
+    deployed: false,
+  }
   fs.writeFileSync(
     'dist/release-info.json',
     JSON.stringify(info, null, 2) + '\n',
@@ -207,6 +210,7 @@ async function prepare() {
       matchPublishedOrder(fs.readFileSync(sw, 'utf8'), assets.order),
     )
   }
+  if (isAchievement) restoreAchievementRelease('dist')
   const inspected = inspectBuild('dist', false)
   if (reproduce) {
     const site = inspected.files.filter(
@@ -223,12 +227,26 @@ async function prepare() {
   )
   const worker = fs.readFileSync('dist/sw.js', 'utf8')
   if (worker.includes('.mp3')) throw Error('不允许预缓存全库音频')
-  if (!chunks.length || chunks.some(({ file }) => !worker.includes(file)))
+  const activeChunks = chunks.filter(
+    ({ file }) => !(isAchievement && file in achievement.previous.assets),
+  )
+  if (
+    !activeChunks.length ||
+    activeChunks.some(({ file }) => !worker.includes(file))
+  )
     throw Error('Beta 1 词库资源未进入离线预缓存')
   const directory = fs.mkdtempSync(directoryPrefix + '-')
   fs.cpSync('dist', directory, { recursive: true })
   const zip = directory + '.zip'
-  writeSiteZip(directory, zip, releaseTime)
+  // 成就版兼容包在应用构建后单独发布，ZIP 和应用元数据的时间各自沿用原记录。
+  writeSiteZip(
+    directory,
+    zip,
+    isAchievement ? new Date(achievement.zipTime) : releaseTime,
+  )
+  const zipSha256 = sha(fs.readFileSync(zip))
+  if (isAchievement && zipSha256 !== achievement.zipSha256)
+    throw Error('成就版 ZIP 与官网发布记录不一致，拒绝作为同版交付。')
   const report = {
     ...inspected,
     ...info,
@@ -237,7 +255,7 @@ async function prepare() {
     directory: path.relative('.', directory).replaceAll('\\', '/'),
     zip: path.relative('.', zip).replaceAll('\\', '/'),
     zipBytes: fs.statSync(zip).size,
-    zipSha256: sha(fs.readFileSync(zip)),
+    zipSha256,
   }
   fs.writeFileSync(
     path.join(root, 'release-check.json'),

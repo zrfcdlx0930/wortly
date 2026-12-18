@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-achievement。
+当前阶段：Wortly-V3.0；当前归档任务：v3-achievement-release。
 
-索引覆盖的内容提交：7ddafcf2dd5cfec2f1f53fc3ef43bcb3d1862bf8。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：44e7d8d7373b4a1517f6d887896ea7c92c55c62d。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -94,6 +94,7 @@
 - **Atlas发布及语音素材复现**： [Prompt](prompt-history/v3-beta5/original-prompt.txt) · [工作摘要](prompt-history/v3-beta5/work-summary.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-15T23-40-32-997Z.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-17T09-55-43-391Z.md) · 待手动导出
 - **首屏性能专项**： [Prompt](prompt-history/v3-performance/original-prompt.txt) · [工作摘要](prompt-history/v3-performance/work-summary.md) · [可见消息](prompt-history/v3-performance/visible-messages.md) · 待手动导出
 - **学习成就反馈**： [Prompt](prompt-history/v3-achievement/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement/work-summary.md) · [可见消息](prompt-history/v3-achievement/visible-messages.md) · 待手动导出
+- **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -584,6 +585,7 @@
 - [format](test-results/2026-12-17T11-58-12-425Z-format.json)：退出码 1，2026-12-17T11:58:12.425Z，31920ms；[原始输出](test-results/2026-12-17T11-58-12-425Z-format.log)
 - [e2e](test-results/2026-12-18T03-43-39-704Z-e2e.json)：退出码 0，2026-12-18T03:43:39.704Z，253318ms；[原始输出](test-results/2026-12-18T03-43-39-704Z-e2e.log)
 - [unit](test-results/2026-12-18T04-37-47-217Z-unit.json)：退出码 0，2026-12-18T04:37:47.217Z，23753ms；[原始输出](test-results/2026-12-18T04-37-47-217Z-unit.log)
+- [unit](test-results/2026-12-18T23-40-48-274Z-unit.json)：退出码 0，2026-12-18T23:40:48.274Z，18816ms；[原始输出](test-results/2026-12-18T23-40-48-274Z-unit.log)
 
 ## 快速入口
 

@@ -251,3 +251,9 @@ codex/v3-achievement 从首屏性能检查点 00da35f 建立。验收新词与�
 完成实现 `91c56e2`，分支 `codex/v3-achievement`。见[双端截图、验证与性能对照](docs/achievement/README.md)、[单元测试](docs/competition/test-results/2026-12-18T04-37-47-217Z-unit.log)、[专项浏览器报告](docs/achievement/achievement.log)和[实现记录](docs/competition/prompt-history/v3-achievement/work-summary.md)。工作停在局域网预览，实体手机与负责人体验待验收。单 Agent，子 Agent 0，模型名、调用次数及 Token 未知。原始对话待导出。
 
 归档修订。31b8f2b 保存了上面的验收链接与实测报告，但该提交含 TASKS.md，超出冻结钩子的文档清单。保留该历史，另以本次交接为基线，通过阶段检查点单独冻结 docs/ 下的证据。应用仍为 91c56e2。
+
+## V3 学习成就发布同步
+
+从 codex/v3-achievement 的 44e7d8d 建立 codex/v3-achievement-release。正式构建须重建上一版 9 个脚本、生成 12 项完整性校验，在干净检出中与已发布 ZIP 和文件清单逐字节匹配。验收跨版本、旧缓存、离线及远端内容后，按授权快进合并并普通推送 master，保留原发布历史。
+
+实现与复验见[官网发布记录](docs/achievement/release/README.md)、[本轮单元测试](docs/competition/test-results/2026-12-18T23-40-48-274Z-unit.log)和[归档摘要](docs/competition/prompt-history/v3-achievement-release/work-summary.md)。单 Agent，子 Agent 0，模型名、调用次数及 Token 用量未知。

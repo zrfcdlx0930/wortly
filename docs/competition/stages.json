@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-achievement",
+  "currentStage": "v3-achievement-release",
   "stages": [
     {
       "id": "foundation",
@@ -3009,6 +3009,30 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-18T04-37-47-217Z-unit.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-achievement-release",
+      "phase": "Wortly-V3.0",
+      "title": "学习成就官网缓存兼容复现与主分支同步",
+      "module": "正式发布",
+      "coreIteration": false,
+      "allowedPaths": [
+        "scripts/prepare-release.mjs",
+        "scripts/achievement-release.mjs",
+        "scripts/achievement-release.test.mjs",
+        "docs/achievement/release/",
+        "docs/competition/",
+        "README.md",
+        "TASKS.md"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-achievement-release/original-prompt.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-18T23-40-48-274Z-unit.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
