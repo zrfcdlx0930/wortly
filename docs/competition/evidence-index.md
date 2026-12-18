@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-achievement-release。
 
-索引覆盖的内容提交：44e7d8d7373b4a1517f6d887896ea7c92c55c62d。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：04681950d0cfe9d4a783729db2891c5ab1ec2b6b。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -94,7 +94,7 @@
 - **Atlas发布及语音素材复现**： [Prompt](prompt-history/v3-beta5/original-prompt.txt) · [工作摘要](prompt-history/v3-beta5/work-summary.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-15T23-40-32-997Z.md) · [可见消息](prompt-history/v3-beta5/visible-messages-2026-12-17T09-55-43-391Z.md) · 待手动导出
 - **首屏性能专项**： [Prompt](prompt-history/v3-performance/original-prompt.txt) · [工作摘要](prompt-history/v3-performance/work-summary.md) · [可见消息](prompt-history/v3-performance/visible-messages.md) · 待手动导出
 - **学习成就反馈**： [Prompt](prompt-history/v3-achievement/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement/work-summary.md) · [可见消息](prompt-history/v3-achievement/visible-messages.md) · 待手动导出
-- **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · 可见消息待保存 · 待手动导出
+- **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · [可见消息](prompt-history/v3-achievement-release/visible-messages.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

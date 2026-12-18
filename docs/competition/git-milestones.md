@@ -246,3 +246,4 @@
 | 31b8f2b7711b598feee7b6e4262be1e15eac4ed4 | 2026-12-18T13:50:01+09:00 | docs(learning): 归档到站体验、浏览器回归与七轮首屏对照 | 学习完成体验 | [Prompt](prompt-history/v3-achievement/original-prompt.txt) | [报告](test-results/2026-12-18T04-37-47-217Z-unit.json) |
 | 7ddafcf2dd5cfec2f1f53fc3ef43bcb3d1862bf8 | 2026-12-18T13:50:37+09:00 | docs(learning): 补记任务交接与首次冻结的范围错误 | 学习完成体验 | [Prompt](prompt-history/v3-achievement/original-prompt.txt) | [报告](test-results/2026-12-18T04-37-47-217Z-unit.json) |
 | 44e7d8d7373b4a1517f6d887896ea7c92c55c62d | 2026-12-18T13:52:37+09:00 | docs(learning): 冻结学习成就体验证据与实测索引 | 学习完成体验 | [Prompt](prompt-history/v3-achievement/original-prompt.txt) | [报告](test-results/2026-12-18T04-37-47-217Z-unit.json) |
+| 04681950d0cfe9d4a783729db2891c5ab1ec2b6b | 2026-12-19T08:43:09+09:00 | fix(release): 从历史源码复现成就版兼容脚本和离线缓存完整性校验 | 正式发布 | [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) | [报告](test-results/2026-12-18T23-40-48-274Z-unit.json) |

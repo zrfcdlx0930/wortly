@@ -624,7 +624,7 @@
 - [实际工作摘要](prompt-history/v3-achievement-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-achievement-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：0468195。
 
 ## 本地归档事件
 
@@ -1349,3 +1349,4 @@
 - 2026-12-18T04:50:38.448Z · git_commit · v3-achievement · 7ddafcf2dd5cfec2f1f53fc3ef43bcb3d1862bf8
 - 2026-12-18T23:38:30.994Z · stage_started · v3-achievement-release
 - 2026-12-18T23:41:07.095Z · test_recorded · v3-achievement-release
+- 2026-12-18T23:43:10.829Z · git_commit · v3-achievement-release · 04681950d0cfe9d4a783729db2891c5ab1ec2b6b

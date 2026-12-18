@@ -1,0 +1,19 @@
+{
+  "verifiedAt": "2026-12-18T23:44:37.210Z",
+  "head": "04681950d0cfe9d4a783729db2891c5ab1ec2b6b",
+  "buildId": "wortly-v3.0.0-beta.5-perf.1-c6b75c4677",
+  "originalSourceCommit": "91c56e25bcfd1feb19b41ba3d7918e8625009e0a",
+  "worker": "f5c08c2d-3441-4be3-83be-f885ea1fb965",
+  "zipSha256": "74425cf051200d96674b8f6488a3b269f391964f310434cdfbdb6060397cde92",
+  "reproducedZipSha256": "74425cf051200d96674b8f6488a3b269f391964f310434cdfbdb6060397cde92",
+  "zipBytes": 264360588,
+  "matchedFiles": 15907,
+  "mp3": 15860,
+  "studyWords": 4000,
+  "examplePairs": 8000,
+  "sw": "adef329095e3cbb9a68212b90be5f18a81e6917f832216d72f4b8d5c7eadc207",
+  "online": [
+    "wortly.zrfcdlx.ccwu.cc 49 checks 0 mismatches []",
+    "weathered-base-ac5f.lzr13129794515.workers.dev 49 checks 0 mismatches []"
+  ]
+}

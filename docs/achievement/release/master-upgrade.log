@@ -1,0 +1,19 @@
+served 0 /
+http://127.0.0.1:14928/#/learn
+http://127.0.0.1:14928/#/learn
+served 0 /sw.js
+served 0 /index.html
+old UI ./assets/index-B7HuHM0R.js
+served 1 /sw.js
+served 1 /index.html
+postclick ./assets/index-B7HuHM0R.js [
+  [
+    'http://127.0.0.1:14928/index.html?__WB_REVISION__=bd13b12e85662a852a257bac29307c5178324b149d540b61b77817d9077fc3e8',
+    'index-Cr7PycoA.js'
+  ]
+]
+http://127.0.0.1:14928/#/learn
+postreload ./assets/index-Cr7PycoA.js
+new UI ./assets/index-Cr7PycoA.js
+http://127.0.0.1:14928/#/learn
+offline session preserved, identical indexedDB state
