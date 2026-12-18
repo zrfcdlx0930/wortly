@@ -1,0 +1,16 @@
+91c56e25bcfd1feb19b41ba3d7918e8625009e0a
+2026-12-18T13:48:21.0836297+09:00
+
+> wortly@3.0.0-beta.5-perf.1 lint
+> eslint . --max-warnings 0
+
+lint exit=0
+
+> wortly@3.0.0-beta.5-perf.1 typecheck
+> tsc -b
+
+typecheck exit=0
+Checking formatting...
+All matched files use Prettier code style!
+prettier exit=0
+2026-12-18T13:48:41.5012189+09:00

@@ -1,0 +1,42 @@
+
+Running 31 tests using 3 workers
+
+(node:54436) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:60996) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:59832) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [chromium] › ..\..\e2e\experience.spec.ts:82:3 › 1366x768 全站核心操作、折叠统计与改版后截图 (11.5s)
+  ok  3 [chromium] › ..\..\e2e\experience.spec.ts:82:3 › 1280x720 全站核心操作、折叠统计与改版后截图 (11.6s)
+  ok  1 [chromium] › ..\..\e2e\experience.spec.ts:82:3 › 1920x1080 全站核心操作、折叠统计与改版后截图 (11.9s)
+  ok  6 [chromium] › ..\..\e2e\experience.spec.ts:217:1 › 短时反馈、按下状态、键盘焦点及减少动效 (1.3s)
+  ok  4 [chromium] › ..\..\e2e\experience.spec.ts:82:3 › 320x844 全站核心操作、折叠统计与改版后截图 (10.9s)
+  ok  5 [chromium] › ..\..\e2e\experience.spec.ts:82:3 › 390x844 全站核心操作、折叠统计与改版后截图 (10.9s)
+  ok  7 [chromium] › ..\..\e2e\experience.spec.ts:261:1 › 小高度、放大字体与等效缩放下展开内容仍可到达 (10.2s)
+  ok  8 [chromium] › ..\..\e2e\learning.spec.ts:86:3 › real 1366px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (2.0s)
+  ok 10 [chromium] › ..\..\e2e\learning.spec.ts:86:3 › demo 320px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (4.2s)
+  ok 11 [chromium] › ..\..\e2e\learning.spec.ts:86:3 › demo 390px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (3.9s)
+  ok 12 [chromium] › ..\..\e2e\learning.spec.ts:86:3 › demo 1366px 即时纠正不改首次错误、事件或FSRS，刷新仍可恢复 (4.0s)
+  ok 13 [chromium] › ..\..\e2e\learning.spec.ts:168:1 › 正式入口为空，目标切换真实持久化，演示目标不影响正式设置 (3.7s)
+  ok 15 [chromium] › ..\..\e2e\learning.spec.ts:251:1 › 原生双击和另一页面同时作答，唯一事件和分数均只有一份 (1.7s)
+  ok  9 [chromium] › ..\..\e2e\integration.spec.ts:128:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (7.4s)
+  ok 16 [chromium] › ..\..\e2e\learning.spec.ts:296:3 › 1366x768 学习状态截图、核心操作与可访问性 (5.6s)
+  ok 17 [chromium] › ..\..\e2e\integration.spec.ts:258:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (2.8s)
+  ok 19 [chromium] › ..\..\e2e\integration.spec.ts:326:3 › 320px 恢复预览、长错误文本与键盘确认 (1.7s)
+  ok 14 [chromium] › ..\..\e2e\learning.spec.ts:199:1 › 词义对但性别错、刷新恢复、间隔重练与两组首次学习闭环 (10.2s)
+  ok 20 [chromium] › ..\..\e2e\integration.spec.ts:326:3 › 390px 恢复预览、长错误文本与键盘确认 (1.6s)
+  ok 18 [chromium] › ..\..\e2e\learning.spec.ts:296:3 › 320x844 学习状态截图、核心操作与可访问性 (5.7s)
+  ok 21 [chromium] › ..\..\e2e\learning.spec.ts:296:3 › 390x844 学习状态截图、核心操作与可访问性 (5.7s)
+  ok 22 [chromium] › ..\..\e2e\learning.spec.ts:365:1 › 持久配置关闭Chromium再打开，断网仍恢复原反馈和两个独立数据库 (5.4s)
+  ok 24 [chromium] › ..\..\e2e\review.spec.ts:267:1 › 浏览器v1迁移、双击和多页同事件去重、跨天刷新、暂停跳过积压 (3.5s)
+  ok 25 [chromium] › ..\..\e2e\review.spec.ts:343:1 › 演示推进时间只改变演示时钟，系统倒退阻止评分且可恢复 (5.4s)
+  ok 23 [chromium] › ..\..\e2e\review.spec.ts:192:1 › 正式空状态、真实首次学习建卡、FSRS评分与两次独立强化闭环 (9.5s)
+  ok 26 [chromium] › ..\..\e2e\review.spec.ts:381:3 › 1280x720 复习与强化核心操作、键盘、减少动效和截图 (7.6s)
+  ok 28 [chromium] › ..\..\e2e\review.spec.ts:381:3 › 1920x1080 复习与强化核心操作、键盘、减少动效和截图 (7.3s)
+  ok 27 [chromium] › ..\..\e2e\review.spec.ts:381:3 › 1366x768 复习与强化核心操作、键盘、减少动效和截图 (8.0s)
+  ok 29 [chromium] › ..\..\e2e\review.spec.ts:381:3 › 320x844 复习与强化核心操作、键盘、减少动效和截图 (8.2s)
+  ok 30 [chromium] › ..\..\e2e\review.spec.ts:381:3 › 390x844 复习与强化核心操作、键盘、减少动效和截图 (7.6s)
+  ok 31 [chromium] › ..\..\e2e\review.spec.ts:459:1 › 关闭Chromium后断网重开恢复已评分复习，不追加评分 (9.0s)
+
+  31 passed (1.2m)

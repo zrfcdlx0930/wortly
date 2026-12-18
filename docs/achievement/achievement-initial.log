@@ -1,0 +1,54 @@
+
+Running 3 tests using 2 workers
+
+(node:66152) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53552) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › e2e\achievement.spec.ts:156:3 › 手机触控和减少动效 › 语法提前结束只展示结果，完整五题后盖章，选题返回不重播 (3.9s)
+  x  3 [chromium] › e2e\achievement.spec.ts:197:3 › 手机触控和减少动效 › 词性训练按首答反馈，刷新不再触发 (11.4s)
+  ok 2 [chromium] › e2e\achievement.spec.ts:72:1 › 两组新词、目标和到期复习：双击、跨页同步、断网与回看 (25.1s)
+
+
+  1) [chromium] › e2e\achievement.spec.ts:197:3 › 手机触控和减少动效 › 词性训练按首答反馈，刷新不再触发 ─────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.arrival-ticket')
+    Expected substring: "共10题 · 首次答对-6题"
+    Received string:    "Gut geübt.共10题 · 首次答对4题 · 正确率40%"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('.arrival-ticket') with timeout 5000ms
+      - waiting for locator('.arrival-ticket')
+        14 × locator resolved to <div data-fresh="true" data-compact="true" class="arrival-ticket" data-milestone="false">…</div>
+           - unexpected value "Gut geübt.共10题 · 首次答对4题 · 正确率40%"
+
+
+      204 |     await expect(ticket(page)).toHaveAttribute('data-fresh', 'true')
+      205 |     const wrong = await page.locator('.gender-errors li').count()
+    > 206 |     await expect(ticket(page)).toContainText(
+          |                                ^
+      207 |       '共10题 · 首次答对' + (10 - wrong) + '题',
+      208 |     )
+      209 |     await checkLayout(page)
+        at [workspace]\e2e\achievement.spec.ts:206:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .competition-local\arrival-tests\achievement-手机触控和减少动效-词性训练按首答反馈，刷新不再触发-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .competition-local\arrival-tests\achievement-手机触控和减少动效-词性训练按首答反馈，刷新不再触发-chromium\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\arrival-tests\achievement-手机触控和减少动效-词性训练按首答反馈，刷新不再触发-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\arrival-tests\achievement-手机触控和减少动效-词性训练按首答反馈，刷新不再触发-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e\achievement.spec.ts:197:3 › 手机触控和减少动效 › 词性训练按首答反馈，刷新不再触发 ──────────────────────
+  2 passed (27.0s)

@@ -1,0 +1,446 @@
+[
+  {
+    "mode": "cold",
+    "cls": 0.059490076420289126,
+    "opens": [
+      [
+        342,
+        3
+      ]
+    ],
+    "long": [
+      [
+        87,
+        85
+      ],
+      [
+        174,
+        123
+      ]
+    ],
+    "splash": 73,
+    "lcp": 452,
+    "reg": 344,
+    "main": 361,
+    "interactive": 409,
+    "registered": 411,
+    "cached": 551,
+    "gone": 618,
+    "dns": 1.9000000059604645,
+    "tcp": 0.800000011920929,
+    "tls": 0,
+    "ttfb": 4.9000000059604645,
+    "fcp": 104,
+    "requests": 11,
+    "bytes": 1012542,
+    "files": [
+      [
+        "/assets/beta-vocabulary-CAkwjcqk.js",
+        9,
+        36,
+        551831,
+        551531
+      ],
+      [
+        "/assets/rolldown-runtime-XKyaHtl9.js",
+        9,
+        33,
+        729,
+        429
+      ],
+      [
+        "/assets/schema-Bhj4Ww1v.js",
+        9,
+        35,
+        30316,
+        30016
+      ],
+      [
+        "/assets/index-B7HuHM0R.js",
+        9,
+        53,
+        276360,
+        276060
+      ],
+      [
+        "/assets/LearningStatus-DtWxlCzt.css",
+        9,
+        33,
+        1324,
+        1024
+      ],
+      [
+        "/assets/LearningStatus-BvXiyN9o.js",
+        9,
+        58,
+        90312,
+        90012
+      ],
+      [
+        "/assets/index-DmbzR-hR.css",
+        9,
+        59,
+        25370,
+        25070
+      ],
+      [
+        "/icons/satz.svg",
+        9,
+        59,
+        556,
+        256
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        75,
+        12,
+        31376,
+        31076
+      ],
+      [
+        "/assets/workbox-window.prod.es5-Bd17z0YL.js",
+        314,
+        2,
+        2499,
+        2199
+      ]
+    ],
+    "scriptMs": 124.706,
+    "compileMs": 0.176
+  },
+  {
+    "mode": "warm",
+    "cls": 0.011187028420468818,
+    "opens": [
+      [
+        267,
+        1
+      ]
+    ],
+    "long": [
+      [
+        32,
+        67
+      ],
+      [
+        115,
+        105
+      ]
+    ],
+    "splash": 14,
+    "lcp": 344,
+    "reg": 269,
+    "registered": 270,
+    "cached": 270,
+    "main": 284,
+    "interactive": 331,
+    "gone": 523,
+    "dns": 0,
+    "tcp": 0,
+    "tls": 0,
+    "ttfb": 1.300000011920929,
+    "fcp": 32,
+    "requests": 11,
+    "bytes": 0,
+    "files": [
+      [
+        "/assets/beta-vocabulary-CAkwjcqk.js",
+        4,
+        2,
+        0,
+        1421773
+      ],
+      [
+        "/assets/index-B7HuHM0R.js",
+        4,
+        3,
+        0,
+        811708
+      ],
+      [
+        "/assets/rolldown-runtime-XKyaHtl9.js",
+        4,
+        4,
+        0,
+        726
+      ],
+      [
+        "/assets/schema-Bhj4Ww1v.js",
+        4,
+        5,
+        0,
+        102645
+      ],
+      [
+        "/assets/LearningStatus-DtWxlCzt.css",
+        4,
+        5,
+        0,
+        3066
+      ],
+      [
+        "/assets/LearningStatus-BvXiyN9o.js",
+        4,
+        5,
+        0,
+        1186974
+      ],
+      [
+        "/assets/index-DmbzR-hR.css",
+        4,
+        5,
+        0,
+        119773
+      ],
+      [
+        "/icons/satz.svg",
+        4,
+        5,
+        0,
+        363
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        15,
+        2,
+        0,
+        31076
+      ],
+      [
+        "/assets/workbox-window.prod.es5-Bd17z0YL.js",
+        237,
+        1,
+        0,
+        5653
+      ]
+    ],
+    "scriptMs": 101.777,
+    "compileMs": 0.189
+  },
+  {
+    "mode": "offline",
+    "cls": 0.011187028420468818,
+    "opens": [
+      [
+        285,
+        2
+      ]
+    ],
+    "long": [
+      [
+        30,
+        73
+      ],
+      [
+        105,
+        132
+      ],
+      [
+        302,
+        56
+      ]
+    ],
+    "splash": 13,
+    "lcp": 412,
+    "reg": 287,
+    "registered": 288,
+    "cached": 289,
+    "main": 302,
+    "interactive": 356,
+    "gone": 592,
+    "dns": 0,
+    "tcp": 0,
+    "tls": 0,
+    "ttfb": 1,
+    "fcp": 28,
+    "requests": 11,
+    "bytes": 0,
+    "files": [
+      [
+        "/assets/beta-vocabulary-CAkwjcqk.js",
+        4,
+        3,
+        0,
+        1421773
+      ],
+      [
+        "/assets/rolldown-runtime-XKyaHtl9.js",
+        4,
+        3,
+        0,
+        726
+      ],
+      [
+        "/assets/index-B7HuHM0R.js",
+        4,
+        5,
+        0,
+        811708
+      ],
+      [
+        "/assets/schema-Bhj4Ww1v.js",
+        4,
+        5,
+        0,
+        102645
+      ],
+      [
+        "/assets/LearningStatus-BvXiyN9o.js",
+        4,
+        5,
+        0,
+        1186974
+      ],
+      [
+        "/assets/LearningStatus-DtWxlCzt.css",
+        4,
+        4,
+        0,
+        3066
+      ],
+      [
+        "/assets/index-DmbzR-hR.css",
+        4,
+        4,
+        0,
+        119773
+      ],
+      [
+        "/icons/satz.svg",
+        4,
+        5,
+        0,
+        363
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        14,
+        1,
+        0,
+        31076
+      ],
+      [
+        "/assets/workbox-window.prod.es5-Bd17z0YL.js",
+        256,
+        2,
+        0,
+        5653
+      ]
+    ],
+    "scriptMs": 111.723,
+    "compileMs": 0.215
+  },
+  {
+    "mode": "slow",
+    "cls": 0.059490076420289126,
+    "opens": [
+      [
+        5599,
+        4
+      ]
+    ],
+    "long": [
+      [
+        4063,
+        86
+      ],
+      [
+        5447,
+        115
+      ],
+      [
+        5621,
+        50
+      ]
+    ],
+    "splash": 1151,
+    "lcp": 5680,
+    "gone": 2402,
+    "main": 5621,
+    "interactive": 5670,
+    "reg": 5749,
+    "registered": 5761,
+    "cached": 5939,
+    "dns": 0.4000000059604645,
+    "tcp": 0.4000000059604645,
+    "tls": 0,
+    "ttfb": 2.300000011920929,
+    "fcp": 1172,
+    "requests": 11,
+    "bytes": 1012542,
+    "files": [
+      [
+        "/assets/beta-vocabulary-CAkwjcqk.js",
+        180,
+        5257,
+        551831,
+        551531
+      ],
+      [
+        "/assets/index-B7HuHM0R.js",
+        181,
+        3870,
+        276360,
+        276060
+      ],
+      [
+        "/assets/rolldown-runtime-XKyaHtl9.js",
+        181,
+        184,
+        729,
+        429
+      ],
+      [
+        "/assets/LearningStatus-DtWxlCzt.css",
+        181,
+        187,
+        1324,
+        1024
+      ],
+      [
+        "/assets/schema-Bhj4Ww1v.js",
+        181,
+        901,
+        30316,
+        30016
+      ],
+      [
+        "/assets/LearningStatus-BvXiyN9o.js",
+        181,
+        2005,
+        90312,
+        90012
+      ],
+      [
+        "/icons/satz.svg",
+        181,
+        376,
+        556,
+        256
+      ],
+      [
+        "/assets/index-DmbzR-hR.css",
+        181,
+        967,
+        25370,
+        25070
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        1153,
+        785,
+        31376,
+        31076
+      ],
+      [
+        "/assets/workbox-window.prod.es5-Bd17z0YL.js",
+        5571,
+        176,
+        2499,
+        2199
+      ]
+    ],
+    "scriptMs": 132.084,
+    "compileMs": 0.33799999999999997
+  }
+]

@@ -247,3 +247,5 @@ codex/v3-performance 从 master 的 ccabfdd 建立，复现 Beta 5 音频修订�
 ## V3 学习成就反馈
 
 codex/v3-achievement 从首屏性能检查点 00da35f 建立。验收新词与测验同组结算、当日目标、到期复习、强化、语法和词性。仅本页提交成功后播放一次到站反馈，刷新与跨标签恢复仅回看，提前结束不庆祝。只用现有结果和 UI 状态，不改学习规则与存储。检查双端、深浅色、键盘、减少动态、首屏、离线和正式演示隔离。交付本地预览，止于人工体验。
+
+完成实现 `91c56e2`，分支 `codex/v3-achievement`。见[双端截图、验证与性能对照](docs/achievement/README.md)、[单元测试](docs/competition/test-results/2026-12-18T04-37-47-217Z-unit.log)、[专项浏览器报告](docs/achievement/achievement.log)和[实现记录](docs/competition/prompt-history/v3-achievement/work-summary.md)。工作停在局域网预览，实体手机与负责人体验待验收。单 Agent，子 Agent 0，模型名、调用次数及 Token 未知。原始对话待导出。

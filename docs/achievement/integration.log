@@ -1,0 +1,11 @@
+
+Running 4 tests using 1 worker
+
+(node:54684) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › ..\..\e2e\integration.spec.ts:128:1 › 独立生产构建：离线已发布结构夹具学习/复习→完整备份恢复→真实SW双版本更新 (7.8s)
+  ok 2 [chromium] › ..\..\e2e\integration.spec.ts:258:1 › 正常生产构建：演示备份恢复与正式文件/统计隔离，异常JSON拒绝 (2.8s)
+  ok 3 [chromium] › ..\..\e2e\integration.spec.ts:326:3 › 320px 恢复预览、长错误文本与键盘确认 (1.7s)
+  ok 4 [chromium] › ..\..\e2e\integration.spec.ts:326:3 › 390px 恢复预览、长错误文本与键盘确认 (1.6s)
+
+  4 passed (25.6s)
