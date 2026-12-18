@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "stageId": "v3-achievement",
-  "capturedAt": "2026-12-18T04:47:38.725Z",
-  "contentHead": "91c56e25bcfd1feb19b41ba3d7918e8625009e0a",
+  "capturedAt": "2026-12-18T04:52:36.551Z",
+  "contentHead": "7ddafcf2dd5cfec2f1f53fc3ef43bcb3d1862bf8",
   "evidenceFiles": [
     {
       "file": "docs/competition/acceptance.md",
@@ -21,23 +21,23 @@
     },
     {
       "file": "docs/competition/development-log.md",
-      "sha256": "9beab69f20a73aff421dc88a7ba1131e98466cb6fbe03abc113a9dbdcd650d93",
-      "gitBlobOid": "a1e5e24b0022dca8a54e0c4f8e435c988446d112"
+      "sha256": "5d7468a8a613bed02de6fac2cf37e8af1da6969f0de134f1e8f9dc2cad6c1a78",
+      "gitBlobOid": "7fd0367f58dd53393e7cd603e4c8201a6b4be473"
     },
     {
       "file": "docs/competition/events.jsonl",
-      "sha256": "3a05cefb66cdba0699ddcbdc4c894776122b736da32e99e94fa7ce3865dc0285",
-      "gitBlobOid": "52a6d56779cd6fcf22fb3e11b2bf10fd31e1bb63"
+      "sha256": "cd2a779cf12f64c15f43f435d02e0e62a1af4eef6ea38afa79346188e1f29938",
+      "gitBlobOid": "37aaca6c3b932b5e0d68d5bb9278a89b3cec50cf"
     },
     {
       "file": "docs/competition/evidence-index.md",
-      "sha256": "3c5cf5884d97dc23577864daaf0d0ba5a749b597c1babfc1941e45f1c078e39c",
-      "gitBlobOid": "e20f4b723d6027723e95f29f2542bbb1e9ea3dfc"
+      "sha256": "85ea797f2468af6d1390a783a3ade4870adfb81d3b03c5cc0214e2a5ce0924a3",
+      "gitBlobOid": "3122b56c22b167bd3753bebf89d9b9eb3a20ff43"
     },
     {
       "file": "docs/competition/git-milestones.md",
-      "sha256": "ee94406910bd7357b5525bb73015ab1927e05827bccc3974eebbfd43a6f73d2c",
-      "gitBlobOid": "53791299842d6942ba0f6af834078103402d0187"
+      "sha256": "367b1a3f5934fd29a9d733d1174dddafb5990f04abfffa7cce07b2aaa11ae3b7",
+      "gitBlobOid": "c4e965a9030d60acd81124046e3e54bd56a5134d"
     },
     {
       "file": "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.integrity.json",
@@ -1986,8 +1986,8 @@
     },
     {
       "file": "docs/competition/prompt-history/v3-achievement/work-summary.md",
-      "sha256": "5dd812b0957d20544fbe05d3a7f16f3b62b66a6a98ef96ee912aa04879ff6588",
-      "gitBlobOid": "e665a757240da47038fbc2c4b2d5bf73342ada2b"
+      "sha256": "f472056abe90b47575dd21c1048fed9b1f3953ca93fcb724a0cde01ce94226a1",
+      "gitBlobOid": "d8e7fe4e8c6989e3ce42bfb2fae2e476cd080312"
     },
     {
       "file": "docs/competition/prompt-history/v3-back-buttons/integrity.json",

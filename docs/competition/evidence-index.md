@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-achievement。
 
-索引覆盖的内容提交：91c56e25bcfd1feb19b41ba3d7918e8625009e0a。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：7ddafcf2dd5cfec2f1f53fc3ef43bcb3d1862bf8。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 

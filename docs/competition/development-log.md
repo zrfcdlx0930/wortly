@@ -616,7 +616,7 @@
 - [实际工作摘要](prompt-history/v3-achievement/work-summary.md)
 - [原始 Prompt](prompt-history/v3-achievement/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：91c56e2。
+- 已关联提交：91c56e2、31b8f2b、7ddafcf。
 
 ## 本地归档事件
 
@@ -1338,3 +1338,4 @@
 - 2026-12-18T04:30:38.529Z · stage_started · v3-achievement
 - 2026-12-18T04:38:10.978Z · test_recorded · v3-achievement
 - 2026-12-18T04:43:16.004Z · git_commit · v3-achievement · 91c56e25bcfd1feb19b41ba3d7918e8625009e0a
+- 2026-12-18T04:50:38.448Z · git_commit · v3-achievement · 7ddafcf2dd5cfec2f1f53fc3ef43bcb3d1862bf8
