@@ -257,3 +257,7 @@ codex/v3-achievement 从首屏性能检查点 00da35f 建立。验收新词与�
 从 codex/v3-achievement 的 44e7d8d 建立 codex/v3-achievement-release。正式构建须重建上一版 9 个脚本、生成 12 项完整性校验，在干净检出中与已发布 ZIP 和文件清单逐字节匹配。验收跨版本、旧缓存、离线及远端内容后，按授权快进合并并普通推送 master，保留原发布历史。
 
 实现与复验见[官网发布记录](docs/achievement/release/README.md)、[本轮单元测试](docs/competition/test-results/2026-12-18T23-40-48-274Z-unit.log)和[归档摘要](docs/competition/prompt-history/v3-achievement-release/work-summary.md)。单 Agent，子 Agent 0，模型名、调用次数及 Token 用量未知。
+
+## V3 每日一语 · Zitat des Tages
+
+从学习成就发布检查点 master@6502e9d 开出 codex/v3-zitat。仅在首页接入本地日期阅读，使用独立文本、样式和构建资源，保留词库和音频、学习与演示、FSRS 和备份契约。验收至少 30 条可追溯德文、独立中文译注、跨日及离线轮换、触控和键盘阅读、原入口与成就回归。以相同生产包条件各测五轮冷、热、离线、限速，比较首屏、脚本、内存与缓存，观察 30 次进出和五分钟驻留。性能不通过不得交付完成。仅本地预览，停在负责人验收。

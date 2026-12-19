@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-achievement-release。
+当前阶段：Wortly-V3.0；当前归档任务：v3-zitat。
 
-索引覆盖的内容提交：04681950d0cfe9d4a783729db2891c5ab1ec2b6b。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：6502e9d2e814b99fd503163b83234896ea1e33f1。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -95,6 +95,7 @@
 - **首屏性能专项**： [Prompt](prompt-history/v3-performance/original-prompt.txt) · [工作摘要](prompt-history/v3-performance/work-summary.md) · [可见消息](prompt-history/v3-performance/visible-messages.md) · 待手动导出
 - **学习成就反馈**： [Prompt](prompt-history/v3-achievement/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement/work-summary.md) · [可见消息](prompt-history/v3-achievement/visible-messages.md) · 待手动导出
 - **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · [可见消息](prompt-history/v3-achievement-release/visible-messages.md) · 待手动导出
+- **Zitat des Tages · 每日一语**： [Prompt](prompt-history/v3-zitat/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat/work-summary.md) · 可见消息待保存 · 待手动导出
 
 ## 本机制实际捕获的测试
 

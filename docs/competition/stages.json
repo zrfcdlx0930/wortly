@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-achievement-release",
+  "currentStage": "v3-zitat",
   "stages": [
     {
       "id": "foundation",
@@ -3034,6 +3034,35 @@
       "reportRefs": [
         "docs/competition/test-results/2026-12-18T23-40-48-274Z-unit.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-zitat",
+      "phase": "Wortly-V3.0",
+      "title": "Zitat des Tages · 每日一语",
+      "module": "首页阅读",
+      "coreIteration": false,
+      "allowedPaths": [
+        "src/pages/HomePage.tsx",
+        "src/features/zitat/",
+        "src/content/zitat/",
+        "docs/competition/",
+        "vite.config.ts",
+        "scripts/zitat/",
+        "e2e/zitat.spec.ts",
+        "tests/zitat.test.mjs",
+        "docs/zitat/",
+        "PRODUCT.md",
+        "TASKS.md",
+        "DESIGN.md",
+        "package.json",
+        "package-lock.json"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-zitat/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }
