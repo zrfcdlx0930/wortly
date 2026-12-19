@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { AtlasSheet } from '../../components/AtlasSheet'
 import source from '../../content/zitat/zitat-lines.txt?url&no-inline'
 import { dailyIndex, readLine, type Quote } from './edition'
-import type { ReactNode } from 'react'
+import { Reading } from './Reading'
+import type { reading } from './notes'
 import './line.css'
 
 let last: { index: number; quote: Quote } | undefined
@@ -13,7 +14,9 @@ export function DailyQuote({ day }: { day: string }) {
     last?.index === index ? last.quote : null,
   )
   const [open, setOpen] = useState(false)
-  const [page, setPage] = useState<ReactNode>(null)
+  const [page, setPage] = useState<
+    Awaited<ReturnType<typeof reading>> | 'failed' | null
+  >(null)
   useEffect(() => {
     if (quote) return
     const request = new AbortController()
@@ -45,14 +48,13 @@ export function DailyQuote({ day }: { day: string }) {
   useEffect(() => {
     if (!open || !quote || page) return
     const request = new AbortController()
-    import('./Reading')
+    import('./notes')
       .then(({ reading }) => reading(quote, index, request.signal))
       .then((content) => {
         if (!request.signal.aborted) setPage(content)
       })
       .catch(() => {
-        if (!request.signal.aborted)
-          setPage(<p role="status">暂时无法打开译注，请稍后重试。</p>)
+        if (!request.signal.aborted) setPage('failed')
       })
     return () => request.abort()
   }, [open, quote, page, index])
@@ -97,7 +99,13 @@ export function DailyQuote({ day }: { day: string }) {
             setPage(null)
           }}
         >
-          {page ?? <p role="status">正在翻开译注…</p>}
+          {page === 'failed' ? (
+            <p role="status">暂时无法打开译注，请稍后重试。</p>
+          ) : page && quote ? (
+            <Reading quote={quote} details={page} />
+          ) : (
+            <p role="status">正在翻开译注…</p>
+          )}
         </AtlasSheet>
       )}
     </div>

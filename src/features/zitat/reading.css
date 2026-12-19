@@ -76,10 +76,10 @@
   outline-offset: -2px;
 }
 .zitat-sheet a:hover,
-.zitat-sheet a span[aria-hidden] {
+.zitat-sheet a svg {
   color: var(--spot);
 }
-.zitat-sheet a span[aria-hidden] {
+.zitat-sheet a svg {
   font-size: 1.4rem;
 }
 .zitat-sheet cite {

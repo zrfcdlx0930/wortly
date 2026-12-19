@@ -1,28 +1,15 @@
-import books from '../../content/zitat/books.json'
-import notes from '../../content/zitat/zitat-notes.txt?url&no-inline'
-import { readLine, type Quote } from './edition'
-import './reading.css'
-
-interface Note {
-  id: string
-  zh: string
-  book: keyof typeof books
-  line: number
-  where: string
-  theme: string
-  level: string
-  term: string
-  tip: string
-}
-
-export async function reading(
-  quote: Quote,
-  index: number,
-  signal: AbortSignal,
-) {
-  const note = await readLine<Note>(notes, index, signal)
-  if (note.id !== quote.id) throw Error('译注版本不一致')
-  const { author, cn, title, work } = books[note.book]
+import { ArrowUpRight } from '@phosphor-icons/react'
+import type { reading } from './notes'
+import type { Quote } from './edition'
+export function Reading({
+  quote,
+  details,
+}: {
+  quote: Quote
+  details: Awaited<ReturnType<typeof reading>>
+}) {
+  const { note, book } = details
+  const { author, cn, title, work } = book
   return (
     <article className="zitat-sheet">
       <div className="zitat-heading" lang="de">
@@ -57,7 +44,7 @@ export async function reading(
       </div>
       <p>{note.tip}</p>
       <a
-        href={`https://www.gutenberg.org/cache/epub/${note.book}/pg${note.book}.txt#:~:text=${encodeURIComponent(quote.de.split('\n')[0]!.slice(0, 40).trim())}`}
+        href={`https://www.gutenberg.org/cache/epub/${note.book}/pg${note.book}.txt#:~:text=${encodeURIComponent(quote.de.split(/\s+/).slice(0, 6).join(' '))}`}
         target="_blank"
         rel="noreferrer"
       >
@@ -65,7 +52,7 @@ export async function reading(
           <cite lang="de">{title}</cite>
           <br />《{work}》 · {note.where} · 第 {note.line} 行
         </span>
-        <span aria-hidden="true">↗</span>
+        <ArrowUpRight aria-hidden="true" size={22} />
         <span className="sr-only">在新窗口查看原文</span>
       </a>
     </article>

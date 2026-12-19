@@ -250,3 +250,4 @@
 | 6502e9d2e814b99fd503163b83234896ea1e33f1 | 2026-12-19T08:46:54+09:00 | docs(release): 冻结学习成就官网实包复现、升级与双域名核验记录 | 正式发布 | [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) | [报告](test-results/2026-12-18T23-40-48-274Z-unit.json) |
 | e5c6750e24f9cd3e7a706b6c4a6de560e4b5ad85 | 2026-12-19T23:04:21+09:00 | test(zitat): 登记首页阅读范围并建立完整生产包启动与内存对照 | 首页阅读 | [Prompt](prompt-history/v3-zitat/original-prompt.txt) | 尚未关联；不等于已验证 |
 | cad67e0174f5371fffebe7c82f6899f5802e45ae | 2026-12-19T23:07:28+09:00 | feat(zitat): 收录九位作者的四十则德语原文、中文译注与逐行核验凭据 | 首页阅读 | [Prompt](prompt-history/v3-zitat/original-prompt.txt) | 尚未关联；不等于已验证 |
+| b13a7a534cfbf793d1b3b6187aed09662508d3a7 | 2026-12-19T23:11:08+09:00 | feat(home): 在城市插画下接入每日书签和按需双语阅读，离线沿用本地日期 | 首页阅读 | [Prompt](prompt-history/v3-zitat/original-prompt.txt) | 尚未关联；不等于已验证 |
