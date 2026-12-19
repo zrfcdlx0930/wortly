@@ -1,0 +1,104 @@
+23:21:07 [vite] (client) [optimizer] scanning dependencies...
+
+Running 3 tests using 1 worker
+
+(node:70092) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  1 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 A2 隔离样本进入新词组 (40.1s)
+(node:70060) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+23:22:26 [vite] (client) [optimizer] bundling dependencies...
+  x  2 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B1 隔离样本进入新词组 (40.2s)
+(node:62900) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  3 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B2 隔离样本进入新词组 (40.1s)
+
+
+  1) [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 A2 隔离样本进入新词组 ──────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.goto: net::ERR_ABORTED; maybe frame was detached?
+    Call log:
+      - navigating to "http://127.0.0.1:4378/#/learn/demo", waiting until "load"
+
+
+      79 |       '需要本机分级样本预览',
+      80 |     )
+    > 81 |     await page.goto('/#/learn/demo')
+         |                ^
+      82 |     await selectLevel(page, level)
+      83 |     await expect(
+      84 |       page.getByText('A2–B2 使用待审核测试样本，只写入独立演示库。'),
+        at [workspace]\e2e\study-levels.spec.ts:81:16
+
+    Error Context: .competition-local\levels\study-levels-本机-A2-隔离样本进入新词组-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\levels\study-levels-本机-A2-隔离样本进入新词组-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\levels\study-levels-本机-A2-隔离样本进入新词组-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B1 隔离样本进入新词组 ──────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.goto: Test timeout of 30000ms exceeded.
+    Call log:
+      - navigating to "http://127.0.0.1:4378/#/learn/demo", waiting until "load"
+
+
+      79 |       '需要本机分级样本预览',
+      80 |     )
+    > 81 |     await page.goto('/#/learn/demo')
+         |                ^
+      82 |     await selectLevel(page, level)
+      83 |     await expect(
+      84 |       page.getByText('A2–B2 使用待审核测试样本，只写入独立演示库。'),
+        at [workspace]\e2e\study-levels.spec.ts:81:16
+
+    Error Context: .competition-local\levels\study-levels-本机-B1-隔离样本进入新词组-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\levels\study-levels-本机-B1-隔离样本进入新词组-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\levels\study-levels-本机-B1-隔离样本进入新词组-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B2 隔离样本进入新词组 ──────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.goto: net::ERR_ABORTED; maybe frame was detached?
+    Call log:
+      - navigating to "http://127.0.0.1:4378/#/learn/demo", waiting until "load"
+
+
+      79 |       '需要本机分级样本预览',
+      80 |     )
+    > 81 |     await page.goto('/#/learn/demo')
+         |                ^
+      82 |     await selectLevel(page, level)
+      83 |     await expect(
+      84 |       page.getByText('A2–B2 使用待审核测试样本，只写入独立演示库。'),
+        at [workspace]\e2e\study-levels.spec.ts:81:16
+
+    Error Context: .competition-local\levels\study-levels-本机-B2-隔离样本进入新词组-chromium\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    .competition-local\levels\study-levels-本机-B2-隔离样本进入新词组-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace .competition-local\levels\study-levels-本机-B2-隔离样本进入新词组-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 A2 隔离样本进入新词组 ───────────────────────────────────
+    [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B1 隔离样本进入新词组 ───────────────────────────────────
+    [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B2 隔离样本进入新词组 ───────────────────────────────────

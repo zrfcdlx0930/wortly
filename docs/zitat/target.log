@@ -1,0 +1,17 @@
+
+Running 10 tests using 1 worker
+
+(node:60196) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › e2e\achievement.spec.ts:72:1 › 两组新词、目标和到期复习：双击、跨页同步、断网与回看 (22.3s)
+  ok  2 [chromium] › e2e\achievement.spec.ts:157:3 › 手机触控和减少动效 › 语法提前结束只展示结果，完整五题后盖章，选题返回不重播 (3.3s)
+  ok  3 [chromium] › e2e\achievement.spec.ts:198:3 › 手机触控和减少动效 › 词性训练按首答反馈，刷新不再触发 (4.1s)
+  ok  4 [chromium] › e2e\zitat.spec.ts:9:1 › 本地午夜轮换、同日刷新、断网首次读译注、键盘与焦点 (2.4s)
+  ok  5 [chromium] › e2e\zitat.spec.ts:42:1 › 原句资源失效仍能启动学习 (957ms)
+  ok  6 [chromium] › e2e\zitat.spec.ts:55:3 › 320 × 700 书签与译注 33 (2.7s)
+  ok  7 [chromium] › e2e\zitat.spec.ts:55:3 › 390 × 844 书签与译注 0 (4.2s)
+  ok  8 [chromium] › e2e\zitat.spec.ts:55:3 › 390 × 844 书签与译注 4 (3.0s)
+  ok  9 [chromium] › e2e\zitat.spec.ts:55:3 › 1366 × 768 书签与译注 0 (3.0s)
+  ok 10 [chromium] › e2e\zitat.spec.ts:55:3 › 1440 × 900 书签与译注 33 (3.2s)
+
+  10 passed (54.7s)

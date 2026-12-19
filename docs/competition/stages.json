@@ -3042,7 +3042,7 @@
       "phase": "Wortly-V3.0",
       "title": "Zitat des Tages · 每日一语",
       "module": "首页阅读",
-      "coreIteration": false,
+      "coreIteration": true,
       "allowedPaths": [
         "src/pages/HomePage.tsx",
         "src/features/zitat/",

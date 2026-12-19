@@ -632,7 +632,7 @@
 - [实际工作摘要](prompt-history/v3-zitat/work-summary.md)
 - [原始 Prompt](prompt-history/v3-zitat/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：e5c6750、cad67e0、b13a7a5、0f1e263。
+- 已关联提交：e5c6750、cad67e0、b13a7a5、0f1e263、e187c5a。
 
 ## 本地归档事件
 
@@ -1366,3 +1366,4 @@
 - 2026-12-19T14:17:08.720Z · test_recorded · v3-zitat
 - 2026-12-19T14:23:30.006Z · test_recorded · v3-zitat
 - 2026-12-19T14:27:12.780Z · visible_messages_captured · v3-zitat
+- 2026-12-19T14:28:53.733Z · git_commit · v3-zitat · e187c5a945c3c0a3a59155c37267f8b4cfd2f817

@@ -1,0 +1,17 @@
+23:25:59 [vite] (client) [optimizer] bundling dependencies...
+23:26:36 [vite] (client) page reload .competition-local/v4/dist/index.html
+23:28:36 [vite] changed tsconfig file detected: [workspace]/.competition-local/dev-isolated/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+23:28:36 [vite] (client) page reload .competition-local/dev-isolated/index.html
+入口预热完成
+
+Running 3 tests using 1 worker
+
+(node:61936) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+23:28:40 [vite] (client) page reload .competition-local/levels-confirm/.playwright-artifacts-0/traces/resources/0c622f905502950798d20a584589b3e5db3dd8c0.html
+  ok 1 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 A2 隔离样本进入新词组 (2.9s)
+  ok 2 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B1 隔离样本进入新词组 (2.8s)
+  ok 3 [chromium] › e2e\study-levels.spec.ts:76:3 › 本机 B2 隔离样本进入新词组 (3.0s)
+
+  3 passed (9.4s)
+23:28:49 [vite] (client) page reload .competition-local/levels-confirm/.playwright-artifacts-0/traces/resources/0c622f905502950798d20a584589b3e5db3dd8c0.html
