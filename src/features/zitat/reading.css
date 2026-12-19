@@ -1,0 +1,88 @@
+.zitat-sheet {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 6px 0;
+  overflow-wrap: anywhere;
+}
+.zitat-heading {
+  font-size: 0.71rem;
+  font-weight: 850;
+  color: var(--spot);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.zitat-sheet blockquote {
+  font: normal clamp(1.48rem, 5.5vw, 2.1rem)/1.2 var(--letter);
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-wrap: balance;
+  white-space: pre-line;
+  hyphens: auto;
+  margin: 1.15rem auto;
+}
+.zitat-zh {
+  text-align: center;
+  line-height: 1.8;
+  text-wrap: balance;
+}
+.zitat-credit {
+  display: grid;
+  justify-items: center;
+  font-size: 0.8rem;
+  gap: 3px;
+  color: var(--color-muted);
+  margin: 1.3rem 0 0.45rem;
+}
+.zitat-credit [lang] {
+  font: italic 1.16rem var(--letter);
+  color: var(--color-ink);
+}
+.zitat-sky {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid currentColor;
+}
+.zitat-gloss,
+.zitat-sheet a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.zitat-gloss {
+  margin: 1.25rem 0 0.4rem;
+}
+.zitat-gloss b {
+  font: bold 1.17rem var(--letter);
+}
+.zitat-gloss small {
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+.zitat-gloss + p {
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+.zitat-sheet a {
+  border-top: 1px dashed var(--border);
+  margin-top: 1.1rem;
+  padding: 12px 4px 6px;
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: var(--color-muted);
+}
+.zitat-sheet a:focus-visible {
+  outline-offset: -2px;
+}
+.zitat-sheet a:hover,
+.zitat-sheet a span[aria-hidden] {
+  color: var(--spot);
+}
+.zitat-sheet a span[aria-hidden] {
+  font-size: 1.4rem;
+}
+.zitat-sheet cite {
+  font: italic 1.04rem var(--letter);
+  color: var(--color-ink);
+}

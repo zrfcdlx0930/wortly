@@ -249,3 +249,4 @@
 | 04681950d0cfe9d4a783729db2891c5ab1ec2b6b | 2026-12-19T08:43:09+09:00 | fix(release): 从历史源码复现成就版兼容脚本和离线缓存完整性校验 | 正式发布 | [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) | [报告](test-results/2026-12-18T23-40-48-274Z-unit.json) |
 | 6502e9d2e814b99fd503163b83234896ea1e33f1 | 2026-12-19T08:46:54+09:00 | docs(release): 冻结学习成就官网实包复现、升级与双域名核验记录 | 正式发布 | [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) | [报告](test-results/2026-12-18T23-40-48-274Z-unit.json) |
 | e5c6750e24f9cd3e7a706b6c4a6de560e4b5ad85 | 2026-12-19T23:04:21+09:00 | test(zitat): 登记首页阅读范围并建立完整生产包启动与内存对照 | 首页阅读 | [Prompt](prompt-history/v3-zitat/original-prompt.txt) | 尚未关联；不等于已验证 |
+| cad67e0174f5371fffebe7c82f6899f5802e45ae | 2026-12-19T23:07:28+09:00 | feat(zitat): 收录九位作者的四十则德语原文、中文译注与逐行核验凭据 | 首页阅读 | [Prompt](prompt-history/v3-zitat/original-prompt.txt) | 尚未关联；不等于已验证 |

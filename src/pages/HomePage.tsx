@@ -1,4 +1,5 @@
 import { StudyCalendar } from '../components/StudyCalendar'
+import { DailyQuote } from '../features/zitat/DailyQuote'
 import { useState } from 'react'
 import {
   ArrowUpRight,
@@ -107,6 +108,7 @@ export function HomePage() {
         </div>
         <Berlin key={name} level={level} city={city} cityName={zh} />
       </div>
+      <DailyQuote key={day} day={day} />
       <div className="home-grid">
         <section className="daily-card" aria-labelledby="daily-title">
           <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
