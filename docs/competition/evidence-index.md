@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-zitat。
 
-索引覆盖的内容提交：b13a7a534cfbf793d1b3b6187aed09662508d3a7。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：0f1e263b7b04d3b5ff72bcb6b1b4250b15992546。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -95,7 +95,7 @@
 - **首屏性能专项**： [Prompt](prompt-history/v3-performance/original-prompt.txt) · [工作摘要](prompt-history/v3-performance/work-summary.md) · [可见消息](prompt-history/v3-performance/visible-messages.md) · 待手动导出
 - **学习成就反馈**： [Prompt](prompt-history/v3-achievement/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement/work-summary.md) · [可见消息](prompt-history/v3-achievement/visible-messages.md) · 待手动导出
 - **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · [可见消息](prompt-history/v3-achievement-release/visible-messages.md) · 待手动导出
-- **Zitat des Tages · 每日一语**： [Prompt](prompt-history/v3-zitat/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat/work-summary.md) · 可见消息待保存 · 待手动导出
+- **Zitat des Tages · 每日一语**： [Prompt](prompt-history/v3-zitat/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat/work-summary.md) · [可见消息](prompt-history/v3-zitat/visible-messages-2026-12-19T14-27-12-775Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 
@@ -587,6 +587,8 @@
 - [e2e](test-results/2026-12-18T03-43-39-704Z-e2e.json)：退出码 0，2026-12-18T03:43:39.704Z，253318ms；[原始输出](test-results/2026-12-18T03-43-39-704Z-e2e.log)
 - [unit](test-results/2026-12-18T04-37-47-217Z-unit.json)：退出码 0，2026-12-18T04:37:47.217Z，23753ms；[原始输出](test-results/2026-12-18T04-37-47-217Z-unit.log)
 - [unit](test-results/2026-12-18T23-40-48-274Z-unit.json)：退出码 0，2026-12-18T23:40:48.274Z，18816ms；[原始输出](test-results/2026-12-18T23-40-48-274Z-unit.log)
+- [unit](test-results/2026-12-19T14-16-44-768Z-unit.json)：退出码 0，2026-12-19T14:16:44.768Z，23945ms；[原始输出](test-results/2026-12-19T14-16-44-768Z-unit.log)
+- [e2e](test-results/2026-12-19T14-19-04-531Z-e2e.json)：退出码 0，2026-12-19T14:19:04.531Z，265464ms；[原始输出](test-results/2026-12-19T14-19-04-531Z-e2e.log)
 
 ## 快速入口
 

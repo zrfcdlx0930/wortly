@@ -3062,7 +3062,10 @@
       "prompts": [
         "docs/competition/prompt-history/v3-zitat/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-19T14-16-44-768Z-unit.json",
+        "docs/competition/test-results/2026-12-19T14-19-04-531Z-e2e.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }
