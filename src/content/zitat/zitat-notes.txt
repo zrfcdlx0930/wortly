@@ -1,0 +1,40 @@
+{"id":"z77889-424","zh":"年轻时学习，年老时才懂得。","book":77889,"line":424,"where":"第一组 · 第 64 则","level":"A2","theme":"成长","term":"in der Jugend","tip":"在青年时代。前半句省去的主语 man，到后半句才出现。"}
+{"id":"z33863-105","zh":"我要怎样安放我的灵魂，才能不触碰你的灵魂？","book":33863,"line":105,"where":"Liebeslied","level":"B1","theme":"情感","term":"an etwas rühren","tip":"触碰某物。deine 后面省去了前文的 Seele。"}
+{"id":"z77182-1188","zh":"团结起来，弱者也会变得强大。","book":77182,"line":1188,"where":"第一幕 · 施陶法赫","level":"A2","theme":"团结","term":"die Schwachen","tip":"弱者们。形容词 schwach 大写后在这里指人。"}
+{"id":"z2229-1275","zh":"在这里我是人，在这里我可以做个人！","book":2229,"line":1275,"where":"Vor dem Tor · 浮士德","level":"A2","theme":"自由","term":"ich’s","tip":"即 ich es。后半句的 es 指前面的 Mensch。"}
+{"id":"z7205-478","zh":"我告诉你们，人心中还得有混沌，才能孕育出一颗起舞的星。","book":7205,"line":478,"where":"序言 §5","level":"B2","theme":"创造","term":"um … zu können","tip":"为了能够……。这里说的是创造一颗星所需的条件。"}
+{"id":"z3498-2734","zh":"北方光秃秃的山巅，一棵云杉孤独地立着。","book":3498,"line":2734,"where":"Lyrisches Intermezzo XXXIII","level":"B1","theme":"自然","term":"auf kahler Höh","tip":"在光秃的高处。Höh 是 Höhe 的诗体省略。"}
+{"id":"z9186-1462","zh":"人并不总是表里如一。","book":9186,"line":1462,"where":"达雅的台词","level":"B1","theme":"识人","term":"scheinen","tip":"在这里是“看起来”，与表示实际情况的 sein 对照。"}
+{"id":"z22367-117","zh":"人总得睡够觉。","book":22367,"line":117,"where":"第一节 · 格里高尔的心声","level":"A2","theme":"日常","term":"seinen Schlaf haben","tip":"睡足自己需要的觉。muß 是 muss 的旧拼写。"}
+{"id":"z77889-62","zh":"一句箴言，是一长串思绪的最后一环。","book":77889,"line":62,"where":"箴言卷首","level":"B1","theme":"写作","term":"die Gedankenkette","tip":"Gedanken 是思绪，Kette 是链条。Ring 让抽象的思绪有了形状。"}
+{"id":"z47406-3989","zh":"距离让眼里的事物变小，却让它们在心中变大。","book":47406,"line":3989,"where":"第五章","level":"B2","theme":"距离","term":"verkleinern · vergrößern","tip":"缩小与放大。dem Auge 和 dem Gedanken 点出两种不同的观看方式。"}
+{"id":"z33863-1330","zh":"世界依旧充满着我们扮演的角色。","book":33863,"line":1330,"where":"Todeserfahrung","level":"B1","theme":"人生","term":"eine Rolle spielen","tip":"扮演一个角色。这里的 die 回指复数 Rollen。"}
+{"id":"z2229-466","zh":"人只要还在追求，就会犯错。","book":2229,"line":466,"where":"Prolog im Himmel · 上帝","level":"B1","theme":"探索","term":"irren","tip":"犯错、迷途。开头的 es 占位，主语是 der Mensch。"}
+{"id":"z77182-3822","zh":"爸爸，也有一座山都没有的国家吗？","book":77182,"line":3822,"where":"第三幕 · 瓦尔特","level":"A2","theme":"故乡","term":"Gibt’s","tip":"口语里把 Gibt es 连读。孩子从群山之间想象外面的世界。"}
+{"id":"z77889-435","zh":"一本好书里藏着的真理，比作者以为自己写进去的还多。","book":77889,"line":435,"where":"第一组 · 第 66 则","level":"B2","theme":"阅读","term":"in einem guten Buche","tip":"在一本好书里。Buche 保留了旧式第三格词尾，今天常写 Buch。"}
+{"id":"z7205-1463","zh":"爱里总有几分疯狂，可疯狂里也总有几分理智。","book":7205,"line":1463,"where":"Vom Lesen und Schreiben","level":"B1","theme":"情感","term":"etwas Vernunft","tip":"几分理智。etwas 放在不可数名词前表示少许。"}
+{"id":"z2407-46","zh":"离开了，我真快活！","book":2407,"line":46,"where":"1771 年 5 月 4 日的信","level":"A2","theme":"离别","term":"weg sein","tip":"已经离开。Wie 放在句首，加强了感叹的语气。"}
+{"id":"z3498-2229","zh":"在美好的五月，所有花苞绽开时，爱情也在我心里盛放了。","book":3498,"line":2229,"where":"Lyrisches Intermezzo I","level":"B1","theme":"春天","term":"aufgehen","tip":"绽开。诗里用同一个春天，把枝头的花与心里的爱连在一起。"}
+{"id":"z77889-214","zh":"我们往往要到无可期待时，才学会等待。","book":77889,"line":214,"where":"第一组 · 第 26 则","level":"B1","theme":"时间","term":"warten · erwarten","tip":"前者是等待，后者是期待。相似的声音里藏着意思的转折。"}
+{"id":"z33863-876","zh":"它觉得仿佛有上千根铁栏，千重铁栏后再没有世界。","book":33863,"line":876,"where":"Der Panther","level":"B2","theme":"自由","term":"als ob … gäbe","tip":"仿佛有……。gäbe 是 geben 的第二虚拟式，写出豹眼中的世界。"}
+{"id":"z2229-2707","zh":"亲爱的朋友，一切理论都是灰色的，生命的金树却绿意盎然。","book":2229,"line":2707,"where":"Studierzimmer · 梅菲斯特","level":"B2","theme":"生活","term":"des Lebens","tip":"生命的。属格放在 Baum 前面，后半句还省去了 ist。"}
+{"id":"z9186-2406","zh":"我知道善良的人怎样想，也知道每片土地都孕育着善良的人。","book":9186,"line":2406,"where":"纳坦对圣殿骑士","level":"B1","theme":"包容","term":"tragen","tip":"本义是承载。把国家想成养育人的土地，就能读懂这里的用法。"}
+{"id":"z77889-1171","zh":"一个真朋友带给我们的幸福，比一千个敌人带给我们的不幸还多。","book":77889,"line":1171,"where":"第二组 · 第 89 则","level":"B2","theme":"友谊","term":"zu etwas beitragen","tip":"对某事起作用。trägt 和句末的 bei 属于同一个可分动词。"}
+{"id":"z7207-9815","zh":"对真理而言，坚信不疑的观念比谎言更危险。","book":7207,"line":9815,"where":"§483 · Feinde der Wahrheit","level":"B2","theme":"思辨","term":"die Überzeugung","tip":"深信的看法。原版把大写的 Ü 写作 Ue。"}
+{"id":"z22367-1625","zh":"音乐如此打动他，他难道是一只动物吗？","book":22367,"line":1625,"where":"第三节 · 妹妹拉琴时","level":"B1","theme":"音乐","term":"jemanden ergreifen","tip":"深深打动某人。ergriff 是过去式，主语是 Musik。"}
+{"id":"z77182-1136","zh":"沉重的心，单凭言语轻快不起来。","book":77182,"line":1136,"where":"第一幕 · 退尔","level":"A2","theme":"心情","term":"schwer · leicht","tip":"重与轻。形容重量的词也可以写心情。"}
+{"id":"z33863-1088","zh":"你正离我远去，时光啊。","book":33863,"line":1088,"where":"Der Dichter","level":"B1","theme":"时间","term":"sich entfernen von","tip":"离……远去。诗人把这一小时当成可以对话的“你”。"}
+{"id":"z77889-457","zh":"自然是真，艺术是最高的真。","book":77889,"line":457,"where":"第一组 · 第 70 则","level":"A2","theme":"艺术","term":"die höchste","tip":"最高的。hoch 的最高级作定语时，词干变成 höchst-。"}
+{"id":"z2230-9386","zh":"唯有每天都为自由和生命奋斗的人，才配享有它们。","book":2230,"line":9386,"where":"第五幕 · 浮士德","level":"B2","theme":"自由","term":"sich etwas verdienen","tip":"凭自己的付出赢得某物。wie 在这里把自由和生命并列。"}
+{"id":"z7205-1473","zh":"我只会信奉一位懂得跳舞的神。","book":7205,"line":1473,"where":"Vom Lesen und Schreiben","level":"B2","theme":"想象","term":"etwas zu tun verstehen","tip":"懂得怎样做某事。verstünde 和 würde 一起表达设想。"}
+{"id":"z3498-2863","zh":"这是个老故事，却总是新鲜的。轮到谁身上，谁就心碎成两半。","book":3498,"line":2863,"where":"Lyrisches Intermezzo XXXIX","level":"B2","theme":"爱情","term":"entzwei","tip":"分成两半。wem 和 dem 前后呼应，说的都是遭遇这件事的人。"}
+{"id":"z77889-845","zh":"即便是新来的幸福，人也得学着去适应。","book":77889,"line":845,"where":"第二组 · 第 36 则","level":"B1","theme":"改变","term":"sich in etwas schicken","tip":"接受并适应某种境遇。这里意外地用在了幸福上。"}
+{"id":"z2229-936","zh":"从先辈那里继承的东西，要亲自去赢得，才真正属于你。","book":2229,"line":936,"where":"Nacht · 浮士德","level":"B2","theme":"传承","term":"erben · erwerben","tip":"继承与获得。Erwirb 是 erwerben 对 du 的命令式。"}
+{"id":"z77182-3223","zh":"家中有把斧，省得请木匠。","book":77182,"line":3223,"where":"第三幕 · 退尔","level":"A2","theme":"手艺","term":"ersparen","tip":"省下，免去。剧中的退尔刚亲手修好了门扉。"}
+{"id":"z47406-3990","zh":"唯有当下才是真实的。它是实实在在充盈着的时间，我们的存在也只在其中。","book":47406,"line":3990,"where":"第五章","level":"B2","theme":"时间","term":"die Gegenwart","tip":"当下。后半句的 ihr 回指 die Gegenwart，意为“在当下”。"}
+{"id":"z33863-1749","zh":"它向前奔去，急着要结束，却只是一圈圈地转，没有终点。","book":33863,"line":1749,"where":"Das Karussell","level":"B2","theme":"童年","term":"sich drehen","tip":"旋转。反复出现的 und 让诗句也像木马一样转个不停。"}
+{"id":"z77889-1154","zh":"不少真理都从一个错误出发。","book":77889,"line":1154,"where":"第二组 · 第 86 则","level":"B1","theme":"发现","term":"von etwas ausgehen","tip":"从某处出发。Irrthum 是 Irrtum 的旧拼写。"}
+{"id":"z77182-3167","zh":"想成为高手，就得趁早练起。","book":77182,"line":3167,"where":"第三幕 · 退尔","level":"A2","theme":"学习","term":"sich üben","tip":"练习。把 früh 放在最前面，强调的是“早”。"}
+{"id":"z2407-1208","zh":"威廉，没有爱，这世界对我们的心还有什么意义！","book":2407,"line":1208,"where":"7 月 18 日的信","level":"B1","theme":"情感","term":"unserem Herzen","tip":"对我们的心而言。Herz 在单数第三格里变成 Herzen。"}
+{"id":"z7207-10320","zh":"外语说得不多的人，从中得到的乐趣倒比说得好的人更多。","book":7207,"line":10320,"where":"§554 · Halbwissen","level":"B2","theme":"语言","term":"Freude an etwas haben","tip":"从某事中得到乐趣。daran 指说这门外语。"}
+{"id":"z2229-164","zh":"闪耀的东西为一瞬而生，真正的东西却会流传后世。","book":2229,"line":164,"where":"Vorspiel auf dem Theater · 诗人","level":"B2","theme":"艺术","term":"die Nachwelt","tip":"后世。unverloren 是“不曾失落”，与短暂的 Augenblick 遥相呼应。"}

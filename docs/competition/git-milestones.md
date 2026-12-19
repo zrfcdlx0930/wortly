@@ -248,3 +248,4 @@
 | 44e7d8d7373b4a1517f6d887896ea7c92c55c62d | 2026-12-18T13:52:37+09:00 | docs(learning): 冻结学习成就体验证据与实测索引 | 学习完成体验 | [Prompt](prompt-history/v3-achievement/original-prompt.txt) | [报告](test-results/2026-12-18T04-37-47-217Z-unit.json) |
 | 04681950d0cfe9d4a783729db2891c5ab1ec2b6b | 2026-12-19T08:43:09+09:00 | fix(release): 从历史源码复现成就版兼容脚本和离线缓存完整性校验 | 正式发布 | [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) | [报告](test-results/2026-12-18T23-40-48-274Z-unit.json) |
 | 6502e9d2e814b99fd503163b83234896ea1e33f1 | 2026-12-19T08:46:54+09:00 | docs(release): 冻结学习成就官网实包复现、升级与双域名核验记录 | 正式发布 | [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) | [报告](test-results/2026-12-18T23-40-48-274Z-unit.json) |
+| e5c6750e24f9cd3e7a706b6c4a6de560e4b5ad85 | 2026-12-19T23:04:21+09:00 | test(zitat): 登记首页阅读范围并建立完整生产包启动与内存对照 | 首页阅读 | [Prompt](prompt-history/v3-zitat/original-prompt.txt) | 尚未关联；不等于已验证 |

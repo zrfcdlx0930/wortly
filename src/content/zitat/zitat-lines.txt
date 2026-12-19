@@ -1,0 +1,40 @@
+{"id":"z77889-424","de":"In der Jugend lernt, im Alter versteht man.","by":"Ebner-Eschenbach"}
+{"id":"z33863-105","de":"Wie soll ich meine Seele halten, daß\nsie nicht an deine rührt?","by":"Rilke"}
+{"id":"z77182-1188","de":"Verbunden werden auch die Schwachen mächtig.","by":"Schiller"}
+{"id":"z2229-1275","de":"Hier bin ich Mensch, hier darf ich’s sein!","by":"Goethe"}
+{"id":"z7205-478","de":"Ich sage euch: man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.","by":"Nietzsche"}
+{"id":"z3498-2734","de":"Ein Fichtenbaum steht einsam\nIm Norden auf kahler Höh.","by":"Heine"}
+{"id":"z9186-1462","de":"Die Menschen sind nicht immer, was sie scheinen.","by":"Lessing"}
+{"id":"z22367-117","de":"Der Mensch muß seinen Schlaf haben.","by":"Kafka"}
+{"id":"z77889-62","de":"Ein Aphorismus ist der letzte Ring einer langen Gedankenkette.","by":"Ebner-Eschenbach"}
+{"id":"z47406-3989","de":"Denn die Ferne, welche dem Auge die Gegenstände verkleinert, vergrößert sie dem Gedanken.","by":"Schopenhauer"}
+{"id":"z33863-1330","de":"Noch ist die Welt voll Rollen, die wir spielen.","by":"Rilke"}
+{"id":"z2229-466","de":"Es irrt der Mensch so lang er strebt.","by":"Goethe"}
+{"id":"z77182-3822","de":"Gibt’s Länder, Vater, wo nicht Berge sind?","by":"Schiller"}
+{"id":"z77889-435","de":"In einem guten Buche stehen mehr Wahrheiten, als sein Verfasser hinein zu schreiben meinte.","by":"Ebner-Eschenbach"}
+{"id":"z7205-1463","de":"Es ist immer etwas Wahnsinn in der Liebe. Es ist aber immer auch etwas Vernunft im Wahnsinn.","by":"Nietzsche"}
+{"id":"z2407-46","de":"Wie froh bin ich, daß ich weg bin!","by":"Goethe"}
+{"id":"z3498-2229","de":"Im wunderschönen Monat Mai,\nAls alle Knospen sprangen,\nDa ist in meinem Herzen\nDie Liebe aufgegangen.","by":"Heine"}
+{"id":"z77889-214","de":"Warten lernen wir gewöhnlich erst, wenn wir nichts mehr zu erwarten haben.","by":"Ebner-Eschenbach"}
+{"id":"z33863-876","de":"Ihm ist, als ob es tausend Stäbe gäbe\nund hinter tausend Stäben keine Welt.","by":"Rilke"}
+{"id":"z2229-2707","de":"Grau, teurer Freund, ist alle Theorie,\nUnd grün des Lebens goldner Baum.","by":"Goethe"}
+{"id":"z9186-2406","de":"Ich weiß, wie gute Menschen denken; weiß,\nDaß alle Länder gute Menschen tragen.","by":"Lessing"}
+{"id":"z77889-1171","de":"Ein wahrer Freund trägt mehr zu unserem Glück bei, als tausend Feinde zu unserem Unglück.","by":"Ebner-Eschenbach"}
+{"id":"z7207-9815","de":"Ueberzeugungen sind gefährlichere Feinde der Wahrheit, als Lügen.","by":"Nietzsche"}
+{"id":"z22367-1625","de":"War er ein Tier, da ihn Musik so ergriff?","by":"Kafka"}
+{"id":"z77182-1136","de":"Das schwere Herz wird nicht durch Worte leicht.","by":"Schiller"}
+{"id":"z33863-1088","de":"Du entfernst dich von mir, du Stunde.","by":"Rilke"}
+{"id":"z77889-457","de":"Natur ist Wahrheit; Kunst ist die höchste Wahrheit.","by":"Ebner-Eschenbach"}
+{"id":"z2230-9386","de":"Nur der verdient sich Freiheit wie das Leben,\nDer täglich sie erobern muß.","by":"Goethe"}
+{"id":"z7205-1473","de":"Ich würde nur an einen Gott glauben, der zu tanzen verstünde.","by":"Nietzsche"}
+{"id":"z3498-2863","de":"Es ist eine alte Geschichte,\nDoch bleibt sie immer neu;\nUnd wem sie just passieret,\nDem bricht das Herz entzwei.","by":"Heine"}
+{"id":"z77889-845","de":"Auch in ein neues Glück muß man sich schicken lernen.","by":"Ebner-Eschenbach"}
+{"id":"z2229-936","de":"Was du ererbt von deinen Vätern hast,\nErwirb es, um es zu besitzen.","by":"Goethe"}
+{"id":"z77182-3223","de":"Die Axt im Haus erspart den Zimmermann.","by":"Schiller"}
+{"id":"z47406-3990","de":"Die Gegenwart allein ist wahr und wirklich: sie ist die real erfüllte Zeit, und ausschließlich in ihr liegt unser Dasein.","by":"Schopenhauer"}
+{"id":"z33863-1749","de":"Und das geht hin und eilt sich, daß es endet,\nund kreist und dreht sich nur und hat kein Ziel.","by":"Rilke"}
+{"id":"z77889-1154","de":"So manche Wahrheit ging von einem Irrthum aus.","by":"Ebner-Eschenbach"}
+{"id":"z77182-3167","de":"Früh übt sich, was ein Meister werden will.","by":"Schiller"}
+{"id":"z2407-1208","de":"Wilhelm, was ist unserem Herzen die Welt ohne Liebe!","by":"Goethe"}
+{"id":"z7207-10320","de":"Der, welcher eine fremde Sprache wenig spricht, hat mehr Freude daran, als Der, welcher sie gut spricht.","by":"Nietzsche"}
+{"id":"z2229-164","de":"Was glänzt, ist für den Augenblick geboren,\nDas Echte bleibt der Nachwelt unverloren.","by":"Goethe"}

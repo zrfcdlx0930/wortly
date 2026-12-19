@@ -1,0 +1,455 @@
+{
+  "checkedAt": "2026-12-19T14:07:20.957Z",
+  "books": {
+    "2229": {
+      "author": "Johann Wolfgang von Goethe",
+      "cn": "约翰·沃尔夫冈·冯·歌德",
+      "died": 1832,
+      "title": "Faust I",
+      "work": "浮士德·第一部",
+      "creator": "Goethe, Johann Wolfgang von, 1749-1832",
+      "source": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/2229",
+      "sha256": "fed2a58edd6910ee96d27ada614d34bcc41f03750d86541c41246bb74c564ff7",
+      "rights": "Public domain in the USA.",
+      "DE": 1903,
+      "CN": 1883
+    },
+    "2230": {
+      "author": "Johann Wolfgang von Goethe",
+      "cn": "约翰·沃尔夫冈·冯·歌德",
+      "died": 1832,
+      "title": "Faust II",
+      "work": "浮士德·第二部",
+      "creator": "Goethe, Johann Wolfgang von, 1749-1832",
+      "source": "https://www.gutenberg.org/cache/epub/2230/pg2230.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/2230",
+      "sha256": "97299c5ee0548d6adf4b092e1645e2e62fa150c09edbd00ecec7c5e8bea313b3",
+      "rights": "Public domain in the USA.",
+      "DE": 1903,
+      "CN": 1883
+    },
+    "2407": {
+      "author": "Johann Wolfgang von Goethe",
+      "cn": "约翰·沃尔夫冈·冯·歌德",
+      "died": 1832,
+      "title": "Die Leiden des jungen Werther I",
+      "work": "少年维特的烦恼·第一卷",
+      "creator": "Goethe, Johann Wolfgang von, 1749-1832",
+      "source": "https://www.gutenberg.org/cache/epub/2407/pg2407.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/2407",
+      "sha256": "3642f9c98c1bbca55adf25296f4f623bda69c6d47cff46ed5f423053816a19c4",
+      "rights": "Public domain in the USA.",
+      "DE": 1903,
+      "CN": 1883
+    },
+    "3498": {
+      "author": "Heinrich Heine",
+      "cn": "海因里希·海涅",
+      "died": 1856,
+      "title": "Buch der Lieder",
+      "work": "歌集",
+      "creator": "Heine, Heinrich, 1797-1856",
+      "source": "https://www.gutenberg.org/cache/epub/3498/pg3498.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/3498",
+      "sha256": "c66c9b1fbee881fc79471024ce96faa5b67731d6170a712fdf8a11cb7aa4ce22",
+      "rights": "Public domain in the USA.",
+      "DE": 1927,
+      "CN": 1907
+    },
+    "7205": {
+      "author": "Friedrich Nietzsche",
+      "cn": "弗里德里希·尼采",
+      "died": 1900,
+      "title": "Also sprach Zarathustra",
+      "work": "查拉图斯特拉如是说",
+      "creator": "Nietzsche, Friedrich Wilhelm, 1844-1900",
+      "source": "https://www.gutenberg.org/cache/epub/7205/pg7205.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/7205",
+      "sha256": "4f71adfeeb39e64055acc2fc3f58964cf39f03d27bf2264d25313bc45d8658ec",
+      "rights": "Public domain in the USA.",
+      "DE": 1971,
+      "CN": 1951
+    },
+    "7207": {
+      "author": "Friedrich Nietzsche",
+      "cn": "弗里德里希·尼采",
+      "died": 1900,
+      "title": "Menschliches, Allzumenschliches",
+      "work": "人性的，太人性的",
+      "creator": "Nietzsche, Friedrich Wilhelm, 1844-1900",
+      "source": "https://www.gutenberg.org/cache/epub/7207/pg7207.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/7207",
+      "sha256": "769b6a856d768bc020cf47a49635620b52287f853ed8225128ee6e221932a4cf",
+      "rights": "Public domain in the USA.",
+      "DE": 1971,
+      "CN": 1951
+    },
+    "9186": {
+      "author": "Gotthold Ephraim Lessing",
+      "cn": "戈特霍尔德·埃弗拉伊姆·莱辛",
+      "died": 1781,
+      "title": "Nathan der Weise",
+      "work": "智者纳坦",
+      "creator": "Lessing, Gotthold Ephraim, 1729-1781",
+      "source": "https://www.gutenberg.org/cache/epub/9186/pg9186.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/9186",
+      "sha256": "9dfae79abf38a981755539d41c03fcea4ce11efb2e1ba597d771b6f7893a516b",
+      "rights": "Public domain in the USA.",
+      "DE": 1852,
+      "CN": 1832
+    },
+    "22367": {
+      "author": "Franz Kafka",
+      "cn": "弗兰茨·卡夫卡",
+      "died": 1924,
+      "title": "Die Verwandlung",
+      "work": "变形记",
+      "creator": "Kafka, Franz, 1883-1924",
+      "source": "https://www.gutenberg.org/cache/epub/22367/pg22367.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/22367",
+      "sha256": "359d3f5983c812393f4bd7ee49a350ffffc7d476015e58d6b84b6c848dd2b0e9",
+      "rights": "Public domain in the USA.",
+      "DE": 1995,
+      "CN": 1975
+    },
+    "33863": {
+      "author": "Rainer Maria Rilke",
+      "cn": "赖纳·马里亚·里尔克",
+      "died": 1926,
+      "title": "Neue Gedichte",
+      "work": "新诗集",
+      "creator": "Rilke, Rainer Maria, 1875-1926",
+      "source": "https://www.gutenberg.org/cache/epub/33863/pg33863.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/33863",
+      "sha256": "3ad9acb1994d08160ebb7fbba5f5115c041fa25e05006e1e24cf944ccf46bce5",
+      "rights": "Public domain in the USA.",
+      "DE": 1997,
+      "CN": 1977
+    },
+    "47406": {
+      "author": "Arthur Schopenhauer",
+      "cn": "阿图尔·叔本华",
+      "died": 1860,
+      "title": "Aphorismen zur Lebensweisheit",
+      "work": "人生的智慧",
+      "creator": "Schopenhauer, Arthur, 1788-1860",
+      "source": "https://www.gutenberg.org/cache/epub/47406/pg47406.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/47406",
+      "sha256": "8238fd5bf29b709d44be92384209db2bb09f207aa9e96f7d95e5a306d3c78c5e",
+      "rights": "Public domain in the USA.",
+      "DE": 1931,
+      "CN": 1911
+    },
+    "77182": {
+      "author": "Friedrich Schiller",
+      "cn": "弗里德里希·席勒",
+      "died": 1805,
+      "title": "Wilhelm Tell",
+      "work": "威廉·退尔",
+      "creator": "Schiller, Friedrich, 1759-1805",
+      "source": "https://www.gutenberg.org/cache/epub/77182/pg77182.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/77182",
+      "sha256": "a4d14e25860072212d0c0691f93c92ddf36e0884d20b5bbd0518ae1f653120fb",
+      "rights": "Public domain in the USA.",
+      "DE": 1876,
+      "CN": 1856
+    },
+    "77889": {
+      "author": "Marie von Ebner-Eschenbach",
+      "cn": "玛丽·冯·埃布纳-埃申巴赫",
+      "died": 1916,
+      "title": "Gesammelte Schriften I · Aphorismen",
+      "work": "文集·第一卷·箴言",
+      "creator": "Ebner-Eschenbach, Marie von, 1830-1916",
+      "source": "https://www.gutenberg.org/cache/epub/77889/pg77889.txt",
+      "catalog": "https://www.gutenberg.org/ebooks/77889",
+      "sha256": "56ebdbc2e6175867ff507d2c6d48fba0a2856947d1e599a4a4cef29a970b2f31",
+      "rights": "Public domain in the USA.",
+      "DE": 1987,
+      "CN": 1967
+    }
+  },
+  "matches": [
+    {
+      "id": "z2229-1275",
+      "book": "2229",
+      "where": "Vor dem Tor · 浮士德",
+      "from": 1275,
+      "to": 1275
+    },
+    {
+      "id": "z2229-466",
+      "book": "2229",
+      "where": "Prolog im Himmel · 上帝",
+      "from": 466,
+      "to": 466
+    },
+    {
+      "id": "z2229-2707",
+      "book": "2229",
+      "where": "Studierzimmer · 梅菲斯特",
+      "from": 2707,
+      "to": 2708
+    },
+    {
+      "id": "z2229-936",
+      "book": "2229",
+      "where": "Nacht · 浮士德",
+      "from": 936,
+      "to": 937
+    },
+    {
+      "id": "z2229-164",
+      "book": "2229",
+      "where": "Vorspiel auf dem Theater · 诗人",
+      "from": 164,
+      "to": 165
+    },
+    {
+      "id": "z2230-9386",
+      "book": "2230",
+      "where": "第五幕 · 浮士德",
+      "from": 9386,
+      "to": 9387
+    },
+    {
+      "id": "z2407-46",
+      "book": "2407",
+      "where": "1771 年 5 月 4 日的信",
+      "from": 46,
+      "to": 46
+    },
+    {
+      "id": "z2407-1208",
+      "book": "2407",
+      "where": "7 月 18 日的信",
+      "from": 1208,
+      "to": 1208
+    },
+    {
+      "id": "z3498-2734",
+      "book": "3498",
+      "where": "Lyrisches Intermezzo XXXIII",
+      "from": 2734,
+      "to": 2735
+    },
+    {
+      "id": "z3498-2229",
+      "book": "3498",
+      "where": "Lyrisches Intermezzo I",
+      "from": 2229,
+      "to": 2232
+    },
+    {
+      "id": "z3498-2863",
+      "book": "3498",
+      "where": "Lyrisches Intermezzo XXXIX",
+      "from": 2863,
+      "to": 2866
+    },
+    {
+      "id": "z7205-478",
+      "book": "7205",
+      "where": "序言 §5",
+      "from": 478,
+      "to": 479
+    },
+    {
+      "id": "z7205-1463",
+      "book": "7205",
+      "where": "Vom Lesen und Schreiben",
+      "from": 1463,
+      "to": 1464
+    },
+    {
+      "id": "z7205-1473",
+      "book": "7205",
+      "where": "Vom Lesen und Schreiben",
+      "from": 1473,
+      "to": 1473
+    },
+    {
+      "id": "z7207-9815",
+      "book": "7207",
+      "where": "§483 · Feinde der Wahrheit",
+      "from": 9815,
+      "to": 9816
+    },
+    {
+      "id": "z7207-10320",
+      "book": "7207",
+      "where": "§554 · Halbwissen",
+      "from": 10320,
+      "to": 10321
+    },
+    {
+      "id": "z9186-1462",
+      "book": "9186",
+      "where": "达雅的台词",
+      "from": 1462,
+      "to": 1462
+    },
+    {
+      "id": "z9186-2406",
+      "book": "9186",
+      "where": "纳坦对圣殿骑士",
+      "from": 2406,
+      "to": 2407
+    },
+    {
+      "id": "z22367-117",
+      "book": "22367",
+      "where": "第一节 · 格里高尔的心声",
+      "from": 117,
+      "to": 118
+    },
+    {
+      "id": "z22367-1625",
+      "book": "22367",
+      "where": "第三节 · 妹妹拉琴时",
+      "from": 1625,
+      "to": 1626
+    },
+    {
+      "id": "z33863-105",
+      "book": "33863",
+      "where": "Liebeslied",
+      "from": 105,
+      "to": 106
+    },
+    {
+      "id": "z33863-1330",
+      "book": "33863",
+      "where": "Todeserfahrung",
+      "from": 1330,
+      "to": 1330
+    },
+    {
+      "id": "z33863-876",
+      "book": "33863",
+      "where": "Der Panther",
+      "from": 876,
+      "to": 877
+    },
+    {
+      "id": "z33863-1088",
+      "book": "33863",
+      "where": "Der Dichter",
+      "from": 1088,
+      "to": 1088
+    },
+    {
+      "id": "z33863-1749",
+      "book": "33863",
+      "where": "Das Karussell",
+      "from": 1749,
+      "to": 1750
+    },
+    {
+      "id": "z47406-3989",
+      "book": "47406",
+      "where": "第五章",
+      "from": 3989,
+      "to": 3990
+    },
+    {
+      "id": "z47406-3990",
+      "book": "47406",
+      "where": "第五章",
+      "from": 3990,
+      "to": 3992
+    },
+    {
+      "id": "z77182-1188",
+      "book": "77182",
+      "where": "第一幕 · 施陶法赫",
+      "from": 1188,
+      "to": 1188
+    },
+    {
+      "id": "z77182-3822",
+      "book": "77182",
+      "where": "第三幕 · 瓦尔特",
+      "from": 3822,
+      "to": 3822
+    },
+    {
+      "id": "z77182-1136",
+      "book": "77182",
+      "where": "第一幕 · 退尔",
+      "from": 1136,
+      "to": 1136
+    },
+    {
+      "id": "z77182-3223",
+      "book": "77182",
+      "where": "第三幕 · 退尔",
+      "from": 3223,
+      "to": 3223
+    },
+    {
+      "id": "z77182-3167",
+      "book": "77182",
+      "where": "第三幕 · 退尔",
+      "from": 3167,
+      "to": 3167
+    },
+    {
+      "id": "z77889-424",
+      "book": "77889",
+      "where": "第一组 · 第 64 则",
+      "from": 424,
+      "to": 424
+    },
+    {
+      "id": "z77889-62",
+      "book": "77889",
+      "where": "箴言卷首",
+      "from": 62,
+      "to": 63
+    },
+    {
+      "id": "z77889-435",
+      "book": "77889",
+      "where": "第一组 · 第 66 则",
+      "from": 435,
+      "to": 436
+    },
+    {
+      "id": "z77889-214",
+      "book": "77889",
+      "where": "第一组 · 第 26 则",
+      "from": 214,
+      "to": 215
+    },
+    {
+      "id": "z77889-1171",
+      "book": "77889",
+      "where": "第二组 · 第 89 则",
+      "from": 1171,
+      "to": 1172
+    },
+    {
+      "id": "z77889-457",
+      "book": "77889",
+      "where": "第一组 · 第 70 则",
+      "from": 457,
+      "to": 457
+    },
+    {
+      "id": "z77889-845",
+      "book": "77889",
+      "where": "第二组 · 第 36 则",
+      "from": 845,
+      "to": 845
+    },
+    {
+      "id": "z77889-1154",
+      "book": "77889",
+      "where": "第二组 · 第 86 则",
+      "from": 1154,
+      "to": 1154
+    }
+  ]
+}
