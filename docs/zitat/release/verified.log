@@ -1,0 +1,5 @@
+
+> wortly@3.0.0-beta.5-zitat.1 release:verify
+> node scripts/verify-release.mjs
+
+德语生产 ZIP 校验通过：.competition-local/releases/wortly-v3.0.0-beta.5-zitat.1-dc2675fb6c-Vtegtm.zip（wortly-v3.0.0-beta.5-zitat.1-dc2675fb6c）

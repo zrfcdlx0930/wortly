@@ -17,6 +17,7 @@ Wortly 是面向中文母语学习者的本地优先德语学习 PWA。公开测
 | 合计 | 4,000 |    8,000 |         70 |    996 |
 
 - **词汇学习**支持等级切换、八主题词库、基础与进阶双例句、即时纠正和德语朗读。新词按所选等级安排。每日目标可选 5、10、15、20、25、30、40、50、60、80 或 100 词，默认 10 词，每组最多 5 词。FSRS 复习跨等级，每个词条共用一张记忆卡。
+- **每日一语**在首页城市插画下展示当天的德文。点书签或用键盘按回车，可读中文译文、词语提示和出处。40 则原文按本地日期轮换，离线缓存完成后可跨日阅读。查看外部底本需联网。[译注与来源](docs/zitat/catalog.md)
 - **学习成就**在学完一组后展示实际学习的新词，达到每日目标或完成当前到期复习时显示金色到站场景。重新打开只显示回顾。
 - **语法学习**覆盖八大模块，包含讲解、变化表、双语示例、选择题、填空题、语序练习及弱项强化。「名词与冠词」保留 Der / Die / Das 专项。
 - **学习记录**保留正式学习进度、FSRS 评分和词汇弱项。正式与演示各用独立的 IndexedDB 和备份，词库浏览不会写入学习记录。
@@ -37,7 +38,7 @@ npm run dev
 
 ### 官网复现与评委体验
 
-[官网学习成就版](docs/achievement/release/README.md)包含首屏优化、学习反馈和缓存升级修复。复现时使用完整 Git 克隆，构建会从历史提交重建 9 个兼容脚本。Windows 需要系统自带的 tar。
+[每日一语发布记录](docs/zitat/release/README.md)保留[学习成就版](docs/achievement/release/README.md)的首屏优化和学习反馈。构建使用完整 Git 历史，从 6502e9d 重建旧标签页所需的 10 个脚本和 1 份样式。它们随站点分发，不进入新版预缓存。Windows 需要系统自带的 tar。
 
 用 Git 和 Node.js 24.20.0 按以下步骤复现，首次需要联网获取依赖及约 267 MB 的音频素材。普通克隆已包含校验逻辑，保留完整目录和历史。
 
@@ -54,7 +55,7 @@ npm run preview -- --port 4173 --strictPort
 
 中途断线可以重跑构建。使用 Node HTTPS 分段下载并检查 SHA-256，不依赖系统 curl。手动准备时把 [基础素材](https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.4/wortly-kerstin-beta4-inputs.zip) 保存为 `.competition-local/kerstin.zip`，把 [热修素材](https://github.com/zrfcdlx0930/wortly/releases/download/v3.0.0-beta.5-audio.1/kerstin-hotfix.zip) 保存为 `.competition-local/kerstin-hotfix.zip`。素材与依赖齐备后可断网构建，无需合成语音。
 
-[官网发布与验证记录](docs/achievement/release/README.md) · [历史音频修订版完整站点](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5-audio.1) · [音频修订记录](docs/v3-beta5/README.md) · [复现历史 Beta 5 与 Beta 4](docs/v3-beta5-reproduction.md)。历史版本仍使用当时的音频。
+[官网发布与验证记录](docs/zitat/release/README.md) · [历史音频修订版完整站点](https://github.com/zrfcdlx0930/wortly/releases/tag/v3.0.0-beta.5-audio.1) · [音频修订记录](docs/v3-beta5/README.md) · [复现历史 Beta 5 与 Beta 4](docs/v3-beta5-reproduction.md)。历史版本仍使用当时的音频。
 
 ## 技术架构
 
@@ -71,10 +72,12 @@ npm test
 npm run lexicon:validate-v3
 npm run licenses:check
 npm run build:friends
-npm run build:release
+npm run build
 npm run test:e2e
+npm run build:release
+npm run release:verify
 ```
 
-浏览器回归需安装 Playwright Chromium。复现旧版升级前，按[历史夹具说明](docs/v2-release-audit/fixtures/README.md)准备资源。本次构建和现网比对见[发布记录](docs/achievement/release/README.md)。
+浏览器回归需安装 Playwright Chromium。复现旧版升级前，按[历史夹具说明](docs/v2-release-audit/fixtures/README.md)准备资源。本次构建和现网比对见[发布记录](docs/zitat/release/README.md)。
 
 [既有作品介绍](submission/Wortly-作品介绍.pdf) · [既有技术文档](submission/Wortly-技术文档.pdf) · [开发规范](AGENTS.md) · [产品说明](PRODUCT.md)

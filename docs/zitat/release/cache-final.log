@@ -1,0 +1,10 @@
+✔ 旧资源可按原地址读取，新离线包仅包含当前资源 (17.0752ms)
+✔ 词库误返回首页时拒绝安装，恢复正常后可断网学习 (1001.1256ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1374.3798

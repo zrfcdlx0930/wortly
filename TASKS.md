@@ -263,3 +263,9 @@ codex/v3-achievement 从首屏性能检查点 00da35f 建立。验收新词与�
 从学习成就发布检查点 master@6502e9d 开出 codex/v3-zitat。仅在首页接入本地日期阅读，使用独立文本、样式和构建资源，保留词库和音频、学习与演示、FSRS 和备份契约。验收至少 30 条可追溯德文、独立中文译注、跨日及离线轮换、触控和键盘阅读、原入口与成就回归。以相同生产包条件各测五轮冷、热、离线、限速，比较首屏、脚本、内存与缓存，观察 30 次进出和五分钟驻留。性能不通过不得交付完成。仅本地预览，停在负责人验收。
 
 应用提交 cad67e0、b13a7a5、0f1e263，基线与测量登记 e5c6750。[体验、构建和验证](docs/zitat/README.md) · [原句与译注](docs/zitat/catalog.md) · [来源核验](docs/zitat/audit.json) · [性能](docs/zitat/performance.md) · [单测](docs/competition/test-results/2026-12-19T14-16-44-768Z-unit.log) · [浏览器](docs/competition/test-results/2026-12-19T14-19-04-531Z-e2e.log)。265 项单测通过。标准浏览器 166 项通过，5 个条件用例分别在历史构建和开发环境补跑通过。首次分级样本启动超时，使用同一提交的独立检出预热开发入口后复测。40 条德文均已匹配，译注待人工审读，未新增音频。未合并、推送或部署。单 Agent，子 Agent 0，Token、模型调用次数和实际模型名未知。
+
+## V3 每日一语最终验收与发布
+
+从 codex/v3-zitat 的 387c5a7 开出 codex/v3-zitat-release，正式分支起点 6502e9d。d6b7b53 复核原著并校订两处中文译文，641f081 沿用上一版构建流程补齐 11 个旧标签专用资源。核验 40 条、功能回归、性能与内存、升级及离线后才快进 master 并普通推送，使用现有 Worker 发布并在两个域名核对。详见[发布与核验](docs/zitat/release/README.md)。单 Agent，子 Agent 0，实际模型名、Token 和调用次数未知。
+
+最终应用提交 afe6cd1，解决跨日长句的延后绘制并验证原句挂起不阻塞学习。265 项单测、标准浏览器 168 项与 3 项开发条件用例、Windows 桌面 16 项、归档 18 项和缓存完整性 2 项均已通过。[最终标准回归](docs/competition/test-results/2026-12-20T03-19-09-414Z-e2e.log) · [性能](docs/zitat/release/performance.md) · [Windows](docs/zitat/release/windows.log)。未改变 FSRS、数据库或备份协议。

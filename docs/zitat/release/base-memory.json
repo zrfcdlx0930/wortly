@@ -1,0 +1,191 @@
+{
+  "version": "156.0.8078.4",
+  "time": "2026-12-20T03:18:31.164Z",
+  "build": "wortly-v3.0.0-beta.5-perf.1-c6b75c4677",
+  "total": 260548112,
+  "noAudio": 9148304,
+  "runs": [
+    {
+      "round": 4,
+      "mode": "cold",
+      "cls": 0.059490076420289126,
+      "lcp": 748,
+      "ready": 707.6000000238419,
+      "fcp": 80,
+      "requests": 11,
+      "bytes": 1012982,
+      "totalRequests": 11,
+      "transfer": 1012982,
+      "files": [
+        ["/", 0, 1868],
+        ["/assets/beta-vocabulary-vft4d3Z5.js", 16, 551831],
+        ["/assets/index-Cr7PycoA.js", 16, 276400],
+        ["/assets/rolldown-runtime-XKyaHtl9.js", 16, 1026],
+        ["/assets/schema-Bhj4Ww1v.js", 16, 30316],
+        ["/assets/LearningStatus-DtWxlCzt.css", 17, 1324],
+        ["/assets/LearningStatus-CrsCHBhm.js", 17, 90309],
+        ["/assets/index-DmbzR-hR.css", 17, 25370],
+        ["/icons/satz.svg", 17, 663],
+        ["/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2", 55, 31376],
+        ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 547, 2499]
+      ],
+      "js": 206.871,
+      "heap": 13500292,
+      "cache": 5666873,
+      "usedSize": 13185108,
+      "nodes": 540,
+      "jsEventListeners": 347,
+      "renderers": 1,
+      "workingSet": 185946112
+    },
+    {
+      "round": 4,
+      "mode": "warm",
+      "cls": 0.011187028420468818,
+      "lcp": 464,
+      "ready": 416.30000001192093,
+      "fcp": 32,
+      "requests": 11,
+      "bytes": 0,
+      "totalRequests": 11,
+      "transfer": 0,
+      "files": [
+        ["/", 0, 0],
+        ["/assets/beta-vocabulary-vft4d3Z5.js", 6, 0],
+        ["/assets/rolldown-runtime-XKyaHtl9.js", 6, 0],
+        ["/assets/schema-Bhj4Ww1v.js", 6, 0],
+        ["/assets/index-Cr7PycoA.js", 6, 0],
+        ["/assets/LearningStatus-CrsCHBhm.js", 6, 0],
+        ["/assets/LearningStatus-DtWxlCzt.css", 7, 0],
+        ["/assets/index-DmbzR-hR.css", 7, 0],
+        ["/icons/satz.svg", 7, 0],
+        ["/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2", 20, 0],
+        ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 307, 0]
+      ],
+      "js": 132.1,
+      "heap": 13453404,
+      "cache": 5845929,
+      "usedSize": 13149196,
+      "nodes": 533,
+      "jsEventListeners": 346,
+      "renderers": 2,
+      "workingSet": 333545472
+    },
+    {
+      "round": 4,
+      "mode": "offline",
+      "cls": 0.011187028420468818,
+      "lcp": 516,
+      "ready": 470.69999998807907,
+      "fcp": 40,
+      "requests": 11,
+      "bytes": 0,
+      "totalRequests": 11,
+      "transfer": 0,
+      "files": [
+        ["/", 0, 0],
+        ["/assets/beta-vocabulary-vft4d3Z5.js", 6, 0],
+        ["/assets/index-Cr7PycoA.js", 6, 0],
+        ["/assets/rolldown-runtime-XKyaHtl9.js", 6, 0],
+        ["/assets/schema-Bhj4Ww1v.js", 6, 0],
+        ["/assets/LearningStatus-DtWxlCzt.css", 6, 0],
+        ["/assets/index-DmbzR-hR.css", 6, 0],
+        ["/assets/LearningStatus-CrsCHBhm.js", 6, 0],
+        ["/icons/satz.svg", 6, 0],
+        ["/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2", 18, 0],
+        ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 365, 0]
+      ],
+      "js": 135.963,
+      "heap": 13454948,
+      "cache": 5845929,
+      "usedSize": 13150812,
+      "nodes": 533,
+      "jsEventListeners": 346,
+      "renderers": 2,
+      "workingSet": 336023552
+    }
+  ],
+  "samples": [
+    {
+      "trips": 0,
+      "elapsed": 0,
+      "usedSize": 13151364,
+      "nodes": 533,
+      "jsEventListeners": 346,
+      "renderers": 2,
+      "workingSet": 335060992
+    },
+    {
+      "trips": 10,
+      "elapsed": 5014,
+      "usedSize": 14833668,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 358977536
+    },
+    {
+      "trips": 20,
+      "elapsed": 9906,
+      "usedSize": 14954036,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 366903296
+    },
+    {
+      "trips": 30,
+      "elapsed": 14891,
+      "usedSize": 15014232,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 369635328
+    },
+    {
+      "trips": 30,
+      "elapsed": 75273,
+      "usedSize": 15088780,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 342945792
+    },
+    {
+      "trips": 30,
+      "elapsed": 135743,
+      "usedSize": 15096620,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 340373504
+    },
+    {
+      "trips": 30,
+      "elapsed": 196685,
+      "usedSize": 15097560,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 340471808
+    },
+    {
+      "trips": 30,
+      "elapsed": 257302,
+      "usedSize": 15098184,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 340713472
+    },
+    {
+      "trips": 30,
+      "elapsed": 317785,
+      "usedSize": 15098172,
+      "nodes": 535,
+      "jsEventListeners": 360,
+      "renderers": 2,
+      "workingSet": 341082112
+    }
+  ]
+}

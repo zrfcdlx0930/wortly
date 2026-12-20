@@ -1,0 +1,13 @@
+{
+  "audio": 15860,
+  "unchangedActiveAssets": 20,
+  "total": 15913,
+  "bytes": 260700444,
+  "archive": "53dd845bbec0cecfca1364588ab2627920a6dbb4074914104719ce57d2696cd8",
+  "zipBytes": 264513700,
+  "commit": "afe6cd1106c1df93cf416df48bde88fbbd77d393",
+  "buildId": "wortly-v3.0.0-beta.5-zitat.1-dc2675fb6c",
+  "previous": "wortly-v3.0.0-beta.5-perf.1-c6b75c4677",
+  "previousBytes": 260548112,
+  "previousZipBytes": 264360588
+}

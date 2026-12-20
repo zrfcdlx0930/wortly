@@ -1,0 +1,15 @@
+[WebServer] (node:77852) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:74172) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:63624) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chrome] › e2e\distribution.spec.ts:68:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (10.7s)
+(node:74236) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [msedge] › e2e\distribution.spec.ts:68:1 › 朋友测试包：根目录与子路径直接访问、刷新、离线导航、清单与安装条件 (12.7s)
+
+  2 passed (30.6s)

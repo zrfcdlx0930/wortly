@@ -3096,7 +3096,9 @@
       ],
       "reportRefs": [
         "docs/competition/test-results/2026-12-20T03-06-02-696Z-unit.json",
-        "docs/competition/test-results/2026-12-20T03-10-09-510Z-e2e.json"
+        "docs/competition/test-results/2026-12-20T03-10-09-510Z-e2e.json",
+        "docs/competition/test-results/2026-12-20T03-17-36-887Z-e2e.json",
+        "docs/competition/test-results/2026-12-20T03-19-09-414Z-e2e.json"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"

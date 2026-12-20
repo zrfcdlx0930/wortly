@@ -734,3 +734,7 @@
 {"recordedAt":"2026-12-20T03:05:14.772Z","type":"git_commit","hash":"641f081b83a458af4e3f72892a3acf0fd70a88ac","stageId":"v3-zitat-release"}
 {"recordedAt":"2026-12-20T03:06:31.187Z","type":"test_recorded","stageId":"v3-zitat-release","profile":"unit","exitCode":0}
 {"recordedAt":"2026-12-20T03:14:50.395Z","type":"test_recorded","stageId":"v3-zitat-release","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-12-20T03:15:43.843Z","type":"git_commit","hash":"afe6cd1106c1df93cf416df48bde88fbbd77d393","stageId":"v3-zitat-release"}
+{"recordedAt":"2026-12-20T03:17:39.187Z","type":"test_recorded","stageId":"v3-zitat-release","profile":"e2e","exitCode":1}
+{"recordedAt":"2026-12-20T03:23:58.858Z","type":"test_recorded","stageId":"v3-zitat-release","profile":"e2e","exitCode":0}
+{"recordedAt":"2026-12-20T11:31:54.653Z","type":"visible_messages_captured","stageId":"v3-zitat-release"}
