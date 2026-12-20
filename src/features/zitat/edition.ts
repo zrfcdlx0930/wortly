@@ -10,8 +10,9 @@ export async function readLine<T>(
   url: string,
   index: number,
   signal: AbortSignal,
+  priority: RequestPriority = 'auto',
 ): Promise<T> {
-  const response = await fetch(url, { signal })
+  const response = await fetch(url, { signal, priority })
   if (!response.ok) throw Error('未取得每日一语')
   const bytes = new Uint8Array(await response.arrayBuffer())
   let start = 0

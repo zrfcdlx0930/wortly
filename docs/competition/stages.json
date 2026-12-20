@@ -3086,6 +3086,7 @@
         "scripts/prepare-release.mjs",
         "scripts/achievement-release.mjs",
         "scripts/achievement-release.test.mjs",
+        "docs/phase05/dependency-licenses.json",
         "tests/zitat.test.mjs",
         "src/features/zitat/",
         "vite.config.ts"
@@ -3093,7 +3094,10 @@
       "prompts": [
         "docs/competition/prompt-history/v3-zitat-release/original-prompt.txt"
       ],
-      "reportRefs": [],
+      "reportRefs": [
+        "docs/competition/test-results/2026-12-20T03-06-02-696Z-unit.json",
+        "docs/competition/test-results/2026-12-20T03-10-09-510Z-e2e.json"
+      ],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

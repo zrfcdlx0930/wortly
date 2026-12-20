@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lockSha256": "d6b152867bee6b1d138852895a052c5c2a939987427fa08767b240594bc8f7e1",
+  "lockSha256": "c9a16f6d9ca920237a329656928c35903f05fbd0217dc3849825350894b5f31c",
   "method": "读取锁文件、已安装包元数据与实际根目录LICENSE/COPYING/NOTICE；不读取作者账号资料",
   "notes": [
     "运行依赖和SW构建包保守保留完整许可原文，未删除原权利人的署名。",

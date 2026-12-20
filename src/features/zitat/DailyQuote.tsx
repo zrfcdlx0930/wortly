@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { localDay } from '../../domain/learning/model'
 import { AtlasSheet } from '../../components/AtlasSheet'
 import source from '../../content/zitat/zitat-lines.txt?url&no-inline'
 import { dailyIndex, readLine, type Quote } from './edition'
@@ -6,12 +7,40 @@ import { Reading } from './Reading'
 import type { reading } from './notes'
 import './line.css'
 
-let last: { index: number; quote: Quote } | undefined
+// 只保留一天的请求和结果，入口脚本就绪后与词库初始化并行。学习界面从不等待它。
+function loadQuote(index: number) {
+  const request = new AbortController()
+  let quote: Quote | undefined
+  const done = readLine<Quote>(source, index, request.signal, 'low')
+    .then((value) => {
+      if (
+        typeof value?.de === 'string' &&
+        value.de &&
+        typeof value.by === 'string'
+      )
+        quote = value
+    })
+    .catch(() => {
+      // 离线包未就绪或用户已离开，保留学习入口。
+    })
+  return {
+    index,
+    request,
+    done,
+    get value() {
+      return quote
+    },
+  }
+}
+let last =
+  import.meta.env.PROD && !import.meta.env.SSR && /^#?\/?$/.test(location.hash)
+    ? loadQuote(dailyIndex(localDay()))
+    : undefined
 
 export function DailyQuote({ day }: { day: string }) {
   const index = dailyIndex(day)
   const [quote, setQuote] = useState(() =>
-    last?.index === index ? last.quote : null,
+    last?.index === index ? last.value : undefined,
   )
   const [open, setOpen] = useState(false)
   const [page, setPage] = useState<
@@ -19,30 +48,14 @@ export function DailyQuote({ day }: { day: string }) {
   >(null)
   useEffect(() => {
     if (quote) return
-    const request = new AbortController()
-    // 核心界面先绘制。文本不可用时，保留学习入口的原位置。
-    let frame = requestAnimationFrame(() => {
-      frame = requestAnimationFrame(() => {
-        readLine<Quote>(source, index, request.signal)
-          .then((value) => {
-            if (
-              request.signal.aborted ||
-              !value?.de ||
-              typeof value.de !== 'string' ||
-              typeof value.by !== 'string'
-            )
-              return
-            last = { index, quote: value }
-            setQuote(value)
-          })
-          .catch(() => {
-            // 离线包尚未可用时跳过当天的展示，不干预主流程。
-          })
-      })
+    if (!last || last.index !== index || last.request.signal.aborted)
+      last = loadQuote(index)
+    const item = last
+    item.done.then(() => {
+      if (!item.request.signal.aborted) setQuote(item.value)
     })
     return () => {
-      cancelAnimationFrame(frame)
-      request.abort()
+      if (!item.value) item.request.abort()
     }
   }, [index, quote])
   useEffect(() => {

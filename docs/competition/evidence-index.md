@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-zitat-release。
 
-索引覆盖的内容提交：d6b7b53ececa43fd09da159e4c86a361e97bcdfd。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：641f081b83a458af4e3f72892a3acf0fd70a88ac。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -590,6 +590,8 @@
 - [unit](test-results/2026-12-18T23-40-48-274Z-unit.json)：退出码 0，2026-12-18T23:40:48.274Z，18816ms；[原始输出](test-results/2026-12-18T23-40-48-274Z-unit.log)
 - [unit](test-results/2026-12-19T14-16-44-768Z-unit.json)：退出码 0，2026-12-19T14:16:44.768Z，23945ms；[原始输出](test-results/2026-12-19T14-16-44-768Z-unit.log)
 - [e2e](test-results/2026-12-19T14-19-04-531Z-e2e.json)：退出码 0，2026-12-19T14:19:04.531Z，265464ms；[原始输出](test-results/2026-12-19T14-19-04-531Z-e2e.log)
+- [unit](test-results/2026-12-20T03-06-02-696Z-unit.json)：退出码 0，2026-12-20T03:06:02.696Z，28482ms；[原始输出](test-results/2026-12-20T03-06-02-696Z-unit.log)
+- [e2e](test-results/2026-12-20T03-10-09-510Z-e2e.json)：退出码 0，2026-12-20T03:10:09.510Z，280880ms；[原始输出](test-results/2026-12-20T03-10-09-510Z-e2e.log)
 
 ## 快速入口
 
