@@ -1,0 +1,17 @@
+{
+  "commit": "6502e9d2e814b99fd503163b83234896ea1e33f1",
+  "buildId": "wortly-v3.0.0-beta.5-perf.1-c6b75c4677",
+  "assets": {
+    "assets/Arrival-Bpf1skJA.js": "34901fb54807d6618385b8f67051767790685b75b4907073fcd9a210b2281818",
+    "assets/GenderPage-BzB0R0Tg.js": "21b5bc49e61b35dc9c0d34a2944463c1d23ea06bd2de3c54a2ced61a2c93e676",
+    "assets/GrammarPage-CoN0p0Kd.js": "388d3a3f7d1a525384281942bc49da33a618879c7059f0bd8c5eb55b4f526c91",
+    "assets/LearningPage-CT6JZR4g.js": "79348cbdbe7bd9a269fb0344e9960f63ed507de025ce2e828274ec78a0ec0a91",
+    "assets/LearningStatus-CrsCHBhm.js": "0a12d493d93e0b4df2e792533f273469a19ce22c66425db949b51f9567969bd8",
+    "assets/ReviewPage-e99TW90J.js": "5fab34d27ddafc0987f4ae864a7eb9a606402ef3c4001552f45107d25f58d7a3",
+    "assets/StudyPage-CilD7maQ.js": "cdffb6b419468d0b6668c83f540fc49a66e3a914860ab20d123c800ce36766fa",
+    "assets/XCircle.es-C5eUSXrH.js": "a09f393bd4eee64bf967ccc8206cdd0bf846ef6c9c9749f64ded97becf981071",
+    "assets/beta-vocabulary-vft4d3Z5.js": "4d677f87a5c6aaa260bf75c1848887b2d918e0cc35be21d68187b199367e2e1b",
+    "assets/index-Cr7PycoA.js": "d6eed1deff2c48138457929cbfca32c318a3861ed9248fa7c08e5d15cd5186b4",
+    "assets/index-DmbzR-hR.css": "f03dce4dc44cf8085e7468c6326bb8316c727d30466814b1e4ea7bad4404c37d"
+  }
+}

@@ -1,6 +1,10 @@
 import fs from 'node:fs'
 import achievement from '../docs/achievement/release/lock.json' with { type: 'json' }
-import { restoreAchievementRelease } from './achievement-release.mjs'
+import {
+  restoreAchievementRelease,
+  restorePreviousAssets,
+} from './achievement-release.mjs'
+import previous from '../docs/zitat/release/previous.json' with { type: 'json' }
 import live from '../docs/v3-beta5/live-info.json' with { type: 'json' }
 import expected from '../docs/v3-beta5/live-files.json' with { type: 'json' }
 import { assets } from './audio/release-lock.mjs'
@@ -117,6 +121,7 @@ async function prepare() {
       'scripts/prepare-release.mjs',
       'scripts/achievement-release.mjs',
       'docs/achievement/release/lock.json',
+      'docs/zitat/release/previous.json',
       'scripts/audio/release.mjs',
       'scripts/audio/inputs.mjs',
       'scripts/audio/order.mjs',
@@ -134,6 +139,7 @@ async function prepare() {
   const version = JSON.parse(fs.readFileSync('package.json', 'utf8')).version
   const reproduce = version === live.version
   const isAchievement = version === achievement.info.version
+  const isZitat = version === '3.0.0-beta.5-zitat.1'
   const published = isAchievement ? achievement.info : reproduce ? live : null
   const buildId =
     published?.buildId ?? `wortly-v${version}-${sourceDigest.slice(0, 10)}`
@@ -211,6 +217,7 @@ async function prepare() {
     )
   }
   if (isAchievement) restoreAchievementRelease('dist')
+  if (isZitat) restorePreviousAssets('dist', previous)
   const inspected = inspectBuild('dist', false)
   if (reproduce) {
     const site = inspected.files.filter(
@@ -228,7 +235,9 @@ async function prepare() {
   const worker = fs.readFileSync('dist/sw.js', 'utf8')
   if (worker.includes('.mp3')) throw Error('不允许预缓存全库音频')
   const activeChunks = chunks.filter(
-    ({ file }) => !(isAchievement && file in achievement.previous.assets),
+    ({ file }) =>
+      !(isAchievement && file in achievement.previous.assets) &&
+      !(isZitat && file in previous.assets),
   )
   if (
     !activeChunks.length ||

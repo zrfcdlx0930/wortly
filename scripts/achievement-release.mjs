@@ -33,8 +33,12 @@ export function renewPrecache(worker, directory) {
 export function restoreAchievementRelease(directory) {
   const sw = path.join(directory, 'sw.js')
   const worker = renewPrecache(fs.readFileSync(sw, 'utf8'), directory)
-  const previous = lock.previous
-  // 只从锁定的上一版源码重建旧标签页仍会请求的脚本，不把它们加入新预缓存。
+  restorePreviousAssets(directory, lock.previous)
+  fs.writeFileSync(sw, worker)
+}
+
+// 旧标签页在切换版本后仍可能请求原来的分块。重建后单独补入，不进新预缓存。
+export function restorePreviousAssets(directory, previous) {
   const temp = fs.mkdtempSync(path.resolve('.competition-local/previous-'))
   const options = { cwd: temp, windowsHide: true, stdio: 'inherit' }
   try {
@@ -79,10 +83,9 @@ export function restoreAchievementRelease(directory) {
     for (const [file, expected] of Object.entries(previous.assets)) {
       const bytes = fs.readFileSync(path.join(temp, 'dist', file))
       if (digest(bytes) !== expected)
-        throw Error('旧版兼容脚本校验失败：' + file)
+        throw Error('旧版兼容资源校验失败：' + file)
       fs.writeFileSync(path.join(directory, file), bytes, { flag: 'wx' })
     }
-    fs.writeFileSync(sw, worker)
   } finally {
     fs.rmSync(temp, { recursive: true, force: true })
   }

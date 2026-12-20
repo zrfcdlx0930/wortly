@@ -6,16 +6,46 @@ import path from 'node:path'
 import test from 'node:test'
 import { chromium } from 'playwright'
 import lock from '../docs/achievement/release/lock.json' with { type: 'json' }
+import previous from '../docs/zitat/release/previous.json' with { type: 'json' }
 
 // 在正式构建完成后运行，直接检查待交付的文件。
 const root = path.resolve('dist')
 const worker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8')
-test('旧脚本可按原地址读取，新离线包仅包含当前资源', () => {
-  assert.equal(Object.keys(lock.previous.assets).length, 9)
-  for (const [file, hash] of Object.entries(lock.previous.assets)) {
+const zitat =
+  JSON.parse(fs.readFileSync(path.join(root, 'release-info.json'), 'utf8'))
+    .version === '3.0.0-beta.5-zitat.1'
+const legacy = zitat ? previous.assets : lock.previous.assets
+const active = fs
+  .readdirSync(path.join(root, 'assets'))
+  .map((f) => 'assets/' + f)
+  .filter((file) => !(file in legacy))
+test('旧资源可按原地址读取，新离线包仅包含当前资源', () => {
+  assert.equal(Object.keys(legacy).length, zitat ? 11 : 9)
+  for (const [file, hash] of Object.entries(legacy)) {
     const bytes = fs.readFileSync(path.join(root, file))
     assert.equal(createHash('sha256').update(bytes).digest('hex'), hash)
     assert.equal(worker.includes(file), false)
+  }
+  if (zitat) {
+    assert.equal(
+      active.filter((f) => /^assets\/zitat-.*\.txt$/.test(f)).length,
+      2,
+    )
+    for (const file of [
+      'index.html',
+      ...active.filter((f) => /\.(js|css|txt)$/.test(f)),
+    ]) {
+      const hash = createHash('sha256')
+        .update(fs.readFileSync(path.join(root, file)))
+        .digest()
+      assert.ok(
+        worker.includes(
+          `url:"${file}",revision:"${hash.toString('hex')}",integrity:"sha256-${hash.toString('base64')}"`,
+        ),
+        file,
+      )
+    }
+    return
   }
   assert.equal(Object.keys(lock.renewed).length, 12)
   for (const [url, revision] of Object.entries(lock.renewed)) {
@@ -41,7 +71,7 @@ test(
   { timeout: 60000 },
   async (t) => {
     let broken = true
-    const vocabulary = lock.order.find((file) =>
+    const vocabulary = active.find((file) =>
       file.startsWith('assets/beta-vocabulary-'),
     )
     const server = http.createServer((req, res) => {
