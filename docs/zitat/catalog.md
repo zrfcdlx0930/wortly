@@ -319,7 +319,7 @@ Friedrich Nietzsche（弗里德里希·尼采）《查拉图斯特拉如是说�
 
 > Es ist eine alte Geschichte,<br> Doch bleibt sie immer neu;<br> Und wem sie just passieret,<br> Dem bricht das Herz entzwei.
 
-这是个老故事，却总是新鲜的。轮到谁身上，谁就心碎成两半。
+这是个老故事，可每次发生都像头一回。落到谁身上，谁就心碎成两半。
 
 **entzwei**　分成两半。wem 和 dem 前后呼应，说的都是遭遇这件事的人。
 
@@ -359,7 +359,7 @@ Friedrich Schiller（弗里德里希·席勒）《威廉·退尔》 · 第三幕
 
 > Die Gegenwart allein ist wahr und wirklich: sie ist die real erfüllte Zeit, und ausschließlich in ihr liegt unser Dasein.
 
-唯有当下才是真实的。它是实实在在充盈着的时间，我们的存在也只在其中。
+唯有当下是真实的，唯有此刻的时间是充实的，我们也只存在于这一刻。
 
 **die Gegenwart**　当下。后半句的 ihr 回指 die Gegenwart，意为“在当下”。
 

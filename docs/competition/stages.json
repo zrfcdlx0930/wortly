@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "project": "Wortly",
   "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-zitat",
+  "currentStage": "v3-zitat-release",
   "stages": [
     {
       "id": "foundation",
@@ -3066,6 +3066,34 @@
         "docs/competition/test-results/2026-12-19T14-16-44-768Z-unit.json",
         "docs/competition/test-results/2026-12-19T14-19-04-531Z-e2e.json"
       ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "v3-zitat-release",
+      "phase": "Wortly-V3.0",
+      "title": "每日一语最终验收、合并与正式上线",
+      "module": "每日一语发布",
+      "coreIteration": false,
+      "allowedPaths": [
+        "docs/competition/",
+        "docs/zitat/",
+        "README.md",
+        "TASKS.md",
+        "PRODUCT.md",
+        "src/content/zitat/",
+        "scripts/zitat/",
+        "scripts/prepare-release.mjs",
+        "scripts/achievement-release.mjs",
+        "scripts/achievement-release.test.mjs",
+        "tests/zitat.test.mjs",
+        "src/features/zitat/",
+        "vite.config.ts"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/v3-zitat-release/original-prompt.txt"
+      ],
+      "reportRefs": [],
       "commits": [],
       "fullTranscript": "待手动导出"
     }

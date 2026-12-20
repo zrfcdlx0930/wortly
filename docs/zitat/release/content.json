@@ -1,0 +1,247 @@
+{
+  "verifiedAt": "2026-12-20T03:03:54.045Z",
+  "matchingVolumes": 12,
+  "review": "德文底本、作者与公版书目重新联网核验，译注由模型逐条复核。两处译文修订，未经独立人工审阅。",
+  "matches": [
+    {
+      "id": "z77889-424",
+      "original": "8914279c345dff9312b22e2c8d783a7579e233840d5a69bed5ff0752457ad32d",
+      "note": "411bf03f35ab71ede3df84eaa598812358e0cc4478518ecf8da2ce5fe6ca3297",
+      "revised": false
+    },
+    {
+      "id": "z33863-105",
+      "original": "448e13f96d5906c9d07892029a2c212c74a8ea1a4b392a2117147651303bb667",
+      "note": "fa8d0dc4f5f2aae832b2f173cd8b8e0eb6a2c5c12450280a48d46ee60e258652",
+      "revised": false
+    },
+    {
+      "id": "z77182-1188",
+      "original": "5d764cc85b086460dd62c713311eceb097f1392005ed80fccdbff50f57cb3002",
+      "note": "9ff5667b7060f88da6cd4e18fd2c8130a74628179540950bbf169854c0b37d82",
+      "revised": false
+    },
+    {
+      "id": "z2229-1275",
+      "original": "39b53aeacbc193f5564462f7a57bf0a706e78fa9e4ab1262e5fee580bd630936",
+      "note": "df460cf0fe58c09cf745c46d6831324b1f74e120ca0d9f14aa3ba3ee172bfdcc",
+      "revised": false
+    },
+    {
+      "id": "z7205-478",
+      "original": "771b543bf03f466398cb47d24b8f2ace74eaff7e0a15d04b7d8703bd9ddb5522",
+      "note": "e489ba4e56d5729fec3b36f5f4bcc0a50aaf077e496b59220582916332d95673",
+      "revised": false
+    },
+    {
+      "id": "z3498-2734",
+      "original": "1b5839297caab843cff2375ca0ca922ebfc58cbbd783de048535ccf7c0ea9b4d",
+      "note": "d20a9f70011da8915fdb8a37fe2878d90c80154b6d25e98fb0dc0ecd8609707d",
+      "revised": false
+    },
+    {
+      "id": "z9186-1462",
+      "original": "e8791db0c5a23e8d7ae3ef9bc28716da5133af0c707ab714655947eace85afbf",
+      "note": "4e4ddb4d063ce9229613c6731a469c46011ad8a60a79f6b2b58503d191f3afba",
+      "revised": false
+    },
+    {
+      "id": "z22367-117",
+      "original": "2572a8c33e42d94db41de11d02198b4e184b08e04f4368e5f969b8f747622bec",
+      "note": "678e35b49796ece0a58e52bbd6b11fc922e954235179ef4371da3704ad69a0e3",
+      "revised": false
+    },
+    {
+      "id": "z77889-62",
+      "original": "0351043d07e0e05df56ce6befd8b3fe2621e35b533b81141bc10764995fe4bca",
+      "note": "c3d5755aa818a6515336cb8958eebcfee631386218cae66793c8a032cc12ddc8",
+      "revised": false
+    },
+    {
+      "id": "z47406-3989",
+      "original": "d9810df7e97af7af76b7584e95f541993c4f91e359846c311aafd2ecf42bcc2c",
+      "note": "0de20c2cbe27d453641841f322944e3702059c8d977b0372d330c7f0bd515da2",
+      "revised": false
+    },
+    {
+      "id": "z33863-1330",
+      "original": "b3cc103bc95a9244e041cc30e52d7eb98e2597f75a5e0d32819703839ec582d4",
+      "note": "00bdbfea369ac2de76a0fded7793b9079ccf37d40c98076b3faf02d7e4074afb",
+      "revised": false
+    },
+    {
+      "id": "z2229-466",
+      "original": "a68077ddef4bd732f74e1c15e7c97b9bb1dd51cc45ada18d241f146b5b379a63",
+      "note": "5b7fc4241f27d8d6a70af381de992ce4a06b98d2056a0b5c5f1a7ff198451eb7",
+      "revised": false
+    },
+    {
+      "id": "z77182-3822",
+      "original": "b83974b7f5552ef5299938e79e1c7100c2f95acb4b67afcdda5f2bbb61a5715b",
+      "note": "c383d2164f1dbcddd41fdd3bef7b4e7797dd47aa9b65654daf3bf473ba7bd01c",
+      "revised": false
+    },
+    {
+      "id": "z77889-435",
+      "original": "28f3211dca262b66e77d69136d01136143e6c72aab73332043aa285567064f9f",
+      "note": "c6834b050d7e46f207559afc973c490c9d62a742d007df686a309a89cb74c770",
+      "revised": false
+    },
+    {
+      "id": "z7205-1463",
+      "original": "097c6b0c8846daa0c1d347f583678e9a4f37f0468947bb7d3966eacab2ccafb1",
+      "note": "756a3a97d9b9a36f2f46e063bb9a5e2fd82332be1db735425389185059e06cd4",
+      "revised": false
+    },
+    {
+      "id": "z2407-46",
+      "original": "e337bdf1e06afe3ebd031fd28c438bbbac44f9f4fe4dc03fbc38e63449ccdad6",
+      "note": "d3b49dd1654b803cbc7f4abc6d043d7e9efd61349256a044724f11b9cbcaf877",
+      "revised": false
+    },
+    {
+      "id": "z3498-2229",
+      "original": "75fc19537dc6988f67039579c9afc2b19b4ac3e7c379996a935b86cb14facabb",
+      "note": "91da5e3962a2db94954d31a4807a133905099ae71a6fb1ab0e6833077e4072c1",
+      "revised": false
+    },
+    {
+      "id": "z77889-214",
+      "original": "2e017edbce6a8a4f500a6e465f40d4290b3cecffc629205081a3dc5185a65daa",
+      "note": "e77a510b219acfe13e60dc62d17e3bf4be5bd4d7d4186269f21454f5220e9ac7",
+      "revised": false
+    },
+    {
+      "id": "z33863-876",
+      "original": "859f4b91a7996ecd4174d69c3d952fb6fb226a8ea9e1efc55aa083de0fcd4fd0",
+      "note": "0f0a72febbbb3fd82bff958f9055f836d57ec31c7d27f067b9337c85ab10d087",
+      "revised": false
+    },
+    {
+      "id": "z2229-2707",
+      "original": "eafba983cb7ee33bf2c64a3e34c5a53f612450f43cee7f2912e6ed293c670749",
+      "note": "b2d4992bf2c9f544825579f1d36467e58b90d525b3540c84b27da6c45e694e83",
+      "revised": false
+    },
+    {
+      "id": "z9186-2406",
+      "original": "9f3a615fad4057a026e97bcb4cd280bdf5b04318a7a68982818e208d8a46fe6c",
+      "note": "c5a48b18edd6aa9376d88b2d00e59e2a7f0083024544fd5dfabe7c70d40e4af5",
+      "revised": false
+    },
+    {
+      "id": "z77889-1171",
+      "original": "ab44f1f4d7c04d56fa4f36210653a27f5b821543d7ac5941dc012343c526b062",
+      "note": "5ab12287027f649d6f0e9cb2db1b391d5002f566ada078bb6a9948fdc674e4b8",
+      "revised": false
+    },
+    {
+      "id": "z7207-9815",
+      "original": "4253e982bdc3fb0497f95f5a3d396685a42567100d642166b1cfb70ec2cd68c3",
+      "note": "8aeb488055e2a7bd5648c247fcd2eb4ff5f1307410a378ddd8157a1e3a37698c",
+      "revised": false
+    },
+    {
+      "id": "z22367-1625",
+      "original": "2e37161898c9691357174e9027412da1e8b2c328e4d8eeed919e3bffa149f294",
+      "note": "36bfe40d96434666da27180710f74dd4a6e4b92f26a0e6e1887fe7ed2f98ebf4",
+      "revised": false
+    },
+    {
+      "id": "z77182-1136",
+      "original": "2cb15737317e6a7102fde41e713fe375516745cca3563efa02019c3a22b4454f",
+      "note": "451e6b3502f9e63046f685a77a25f2553720dd8e2487422c0758804f08a22028",
+      "revised": false
+    },
+    {
+      "id": "z33863-1088",
+      "original": "4e9f3871ea9625b7d4d8a7bd7da74062ca7ddb56d26f92b18f78c8254d40b882",
+      "note": "27987c8c22985f28c2cad86af13c67094a7388d14f75fe309b5d8d139f6beb08",
+      "revised": false
+    },
+    {
+      "id": "z77889-457",
+      "original": "9df29bfb85b7e705343e53d84c111dc4ee61ca60422367a7fdc375d6cdd98c44",
+      "note": "c6962b7cb4308b44a21c0405b8f261bef6de04c8cbd4a485d7aa380b17cd400c",
+      "revised": false
+    },
+    {
+      "id": "z2230-9386",
+      "original": "8a060afa269c4618f001d0d96a7a553d5f9a5e432f85f16d1fa523af3016e511",
+      "note": "1c8308dabdaec7fcd4e07b94a1d949c51604e3637cec911b80027efdf6aa975b",
+      "revised": false
+    },
+    {
+      "id": "z7205-1473",
+      "original": "74a563a3a6e424a3e54be3917773e464a8d02f4ba2d48d6b56e3e4294b8922f3",
+      "note": "4ee1f4c00328900102e962788e20a92b5c551678d324ef0b9c5c1885d33ef5cf",
+      "revised": false
+    },
+    {
+      "id": "z3498-2863",
+      "original": "c93fd35837f71947bc3da7e4860dd51bd76f7d8375bbf00e1537ba15951b81fb",
+      "note": "5ea6d0e3a52a28e312557d1d5bd2715866e989d79e3722edc431e5a7d987fbc6",
+      "revised": true
+    },
+    {
+      "id": "z77889-845",
+      "original": "be184f34549a999a6817bb82b20f49993e039adf1816fb89707e9a8edbd5a5bf",
+      "note": "8e02e6b2df763595a7d1d9d95fa6c7e31e2d49fef6ecb6270b25f78428ea0402",
+      "revised": false
+    },
+    {
+      "id": "z2229-936",
+      "original": "ac4b713fd32df710b36cfaf8063aa8a1dc2d7faec1db3001ba0277f5b9b5367c",
+      "note": "cfde8b6bdb6ef898660a826ea12e698ff3d46c3817f2580e7ceda3ed3b0d5923",
+      "revised": false
+    },
+    {
+      "id": "z77182-3223",
+      "original": "5c46f90404fd510eda7f28f3ea60b28122c39428dd21d91c4c1fed34ad2f29e3",
+      "note": "360511d73d3c97f050d053c28e8e0b48fc7d172409019618dac7aa8214c05158",
+      "revised": false
+    },
+    {
+      "id": "z47406-3990",
+      "original": "00c402621d19ea9cf75563694393cce4caa1e2328c9ff38b97052d9dc093c5ad",
+      "note": "a40bff7e5f009f5f3fd30c8030d65682c814d8365e55524eb9c896d523bf6a41",
+      "revised": true
+    },
+    {
+      "id": "z33863-1749",
+      "original": "0e378da2c99c4adb9b2431e2daa154a2ac3092750310710de8bef74f5ab60b20",
+      "note": "1eb379dfa80e7adb80c6f9b9e1b26986e580faccf3c909be1a87e8589790d494",
+      "revised": false
+    },
+    {
+      "id": "z77889-1154",
+      "original": "184dfff12540e7fa9d260de37f984ce66157ac24b03798bf84c573c18684c37b",
+      "note": "248e1f482598e076f77ed1ff8114b37e819fe412c55c1fc270ede8065985ca92",
+      "revised": false
+    },
+    {
+      "id": "z77182-3167",
+      "original": "3c8cfb975e12b988fb4fcf9be6f9f031bcbffa92e273486aa2528c4b66f3f23c",
+      "note": "c3f91e2a5a4b817d3d2ecf4b0d844dc7f8c8afa164aefb3d6def6a24db5ba35d",
+      "revised": false
+    },
+    {
+      "id": "z2407-1208",
+      "original": "41bfe7098f7d3deff17f6ef4e183f78130b774ae506cb2411373fc85e79912a5",
+      "note": "e77a09e61df789d3394057b989ca4dd1a2fd998f54dcf990882a099400ac9fec",
+      "revised": false
+    },
+    {
+      "id": "z7207-10320",
+      "original": "a4d5d295d7f56e18c830af607dd0bcb38f69d0047d8396d194f35e46fcd61181",
+      "note": "b96649778fc1ee87d4a72c7b680fc75abc05301692ce9a247f99c7547560018b",
+      "revised": false
+    },
+    {
+      "id": "z2229-164",
+      "original": "d6dcd6032401ad4b51c1fa21ee3cc0b4871ff72e81a1eb455a38837a5acf1fa4",
+      "note": "0f471bb2eae181abe6fa2927d7db16bda20afa3abec6988256fde0009e801692",
+      "revised": false
+    }
+  ]
+}

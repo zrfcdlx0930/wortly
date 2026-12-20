@@ -27,11 +27,11 @@
 {"id":"z77889-457","zh":"自然是真，艺术是最高的真。","book":77889,"line":457,"where":"第一组 · 第 70 则","level":"A2","theme":"艺术","term":"die höchste","tip":"最高的。hoch 的最高级作定语时，词干变成 höchst-。"}
 {"id":"z2230-9386","zh":"唯有每天都为自由和生命奋斗的人，才配享有它们。","book":2230,"line":9386,"where":"第五幕 · 浮士德","level":"B2","theme":"自由","term":"sich etwas verdienen","tip":"凭自己的付出赢得某物。wie 在这里把自由和生命并列。"}
 {"id":"z7205-1473","zh":"我只会信奉一位懂得跳舞的神。","book":7205,"line":1473,"where":"Vom Lesen und Schreiben","level":"B2","theme":"想象","term":"etwas zu tun verstehen","tip":"懂得怎样做某事。verstünde 和 würde 一起表达设想。"}
-{"id":"z3498-2863","zh":"这是个老故事，却总是新鲜的。轮到谁身上，谁就心碎成两半。","book":3498,"line":2863,"where":"Lyrisches Intermezzo XXXIX","level":"B2","theme":"爱情","term":"entzwei","tip":"分成两半。wem 和 dem 前后呼应，说的都是遭遇这件事的人。"}
+{"id":"z3498-2863","zh":"这是个老故事，可每次发生都像头一回。落到谁身上，谁就心碎成两半。","book":3498,"line":2863,"where":"Lyrisches Intermezzo XXXIX","level":"B2","theme":"爱情","term":"entzwei","tip":"分成两半。wem 和 dem 前后呼应，说的都是遭遇这件事的人。"}
 {"id":"z77889-845","zh":"即便是新来的幸福，人也得学着去适应。","book":77889,"line":845,"where":"第二组 · 第 36 则","level":"B1","theme":"改变","term":"sich in etwas schicken","tip":"接受并适应某种境遇。这里意外地用在了幸福上。"}
 {"id":"z2229-936","zh":"从先辈那里继承的东西，要亲自去赢得，才真正属于你。","book":2229,"line":936,"where":"Nacht · 浮士德","level":"B2","theme":"传承","term":"erben · erwerben","tip":"继承与获得。Erwirb 是 erwerben 对 du 的命令式。"}
 {"id":"z77182-3223","zh":"家中有把斧，省得请木匠。","book":77182,"line":3223,"where":"第三幕 · 退尔","level":"A2","theme":"手艺","term":"ersparen","tip":"省下，免去。剧中的退尔刚亲手修好了门扉。"}
-{"id":"z47406-3990","zh":"唯有当下才是真实的。它是实实在在充盈着的时间，我们的存在也只在其中。","book":47406,"line":3990,"where":"第五章","level":"B2","theme":"时间","term":"die Gegenwart","tip":"当下。后半句的 ihr 回指 die Gegenwart，意为“在当下”。"}
+{"id":"z47406-3990","zh":"唯有当下是真实的，唯有此刻的时间是充实的，我们也只存在于这一刻。","book":47406,"line":3990,"where":"第五章","level":"B2","theme":"时间","term":"die Gegenwart","tip":"当下。后半句的 ihr 回指 die Gegenwart，意为“在当下”。"}
 {"id":"z33863-1749","zh":"它向前奔去，急着要结束，却只是一圈圈地转，没有终点。","book":33863,"line":1749,"where":"Das Karussell","level":"B2","theme":"童年","term":"sich drehen","tip":"旋转。反复出现的 und 让诗句也像木马一样转个不停。"}
 {"id":"z77889-1154","zh":"不少真理都从一个错误出发。","book":77889,"line":1154,"where":"第二组 · 第 86 则","level":"B1","theme":"发现","term":"von etwas ausgehen","tip":"从某处出发。Irrthum 是 Irrtum 的旧拼写。"}
 {"id":"z77182-3167","zh":"想成为高手，就得趁早练起。","book":77182,"line":3167,"where":"第三幕 · 退尔","level":"A2","theme":"学习","term":"sich üben","tip":"练习。把 früh 放在最前面，强调的是“早”。"}
