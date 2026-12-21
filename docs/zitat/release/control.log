@@ -1,0 +1,21 @@
+0 previous 6000 ./assets/index-Cr7PycoA.js
+0 current 6491 ./assets/index--AG-XbAh.js
+1 current 5643 ./assets/index--AG-XbAh.js
+1 previous 5337 ./assets/index-Cr7PycoA.js
+2 previous 5475 ./assets/index-Cr7PycoA.js
+2 current 4947 ./assets/index--AG-XbAh.js
+failed /assets/index-Cj4vClfD.css net::ERR_CONNECTION_CLOSED
+failed /assets/LearningStatus-CJfWMf3u.js net::ERR_CONNECTION_CLOSED
+failed /assets/index--AG-XbAh.js net::ERR_CONNECTION_CLOSED
+failed /assets/beta-vocabulary-wbBHxolj.js net::ERR_CONNECTION_CLOSED
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 60000ms exceeded.
+    at [workspace]\.competition-local\shipping\control.mjs:24:10 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.20.0

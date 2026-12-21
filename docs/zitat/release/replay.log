@@ -1,0 +1,19 @@
+0 previous 6102 ./assets/index-Cr7PycoA.js
+0 current 5783 ./assets/index--AG-XbAh.js
+failed /assets/LearningStatus-DtWxlCzt.css net::ERR_CONNECTION_CLOSED
+failed /assets/index-Cj4vClfD.css net::ERR_CONNECTION_CLOSED
+failed /assets/LearningStatus-CJfWMf3u.js net::ERR_CONNECTION_CLOSED
+failed /assets/schema-Bhj4Ww1v.js net::ERR_CONNECTION_CLOSED
+failed /assets/rolldown-runtime-XKyaHtl9.js net::ERR_CONNECTION_CLOSED
+failed /assets/beta-vocabulary-wbBHxolj.js net::ERR_CONNECTION_CLOSED
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 60000ms exceeded.
+    at [workspace]\.competition-local\shipping\replay.mjs:24:10 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.20.0

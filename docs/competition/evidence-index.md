@@ -4,7 +4,7 @@
 
 当前阶段：Wortly-V3.0；当前归档任务：v3-zitat-release。
 
-索引覆盖的内容提交：afe6cd1106c1df93cf416df48bde88fbbd77d393。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：43322c82e1fa44b9ac1e2db8e4c710d0dd499d9c。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -96,7 +96,7 @@
 - **学习成就反馈**： [Prompt](prompt-history/v3-achievement/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement/work-summary.md) · [可见消息](prompt-history/v3-achievement/visible-messages.md) · 待手动导出
 - **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · [可见消息](prompt-history/v3-achievement-release/visible-messages.md) · 待手动导出
 - **Zitat des Tages · 每日一语**： [Prompt](prompt-history/v3-zitat/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat/work-summary.md) · [可见消息](prompt-history/v3-zitat/visible-messages-2026-12-19T14-27-12-775Z.md) · 待手动导出
-- **每日一语最终验收、合并与正式上线**： [Prompt](prompt-history/v3-zitat-release/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat-release/work-summary.md) · [可见消息](prompt-history/v3-zitat-release/visible-messages-2026-12-20T11-31-54-649Z.md) · 待手动导出
+- **每日一语最终验收、合并与正式上线**： [Prompt](prompt-history/v3-zitat-release/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat-release/work-summary.md) · [可见消息](prompt-history/v3-zitat-release/visible-messages-2026-12-20T11-31-54-649Z.md) · [可见消息](prompt-history/v3-zitat-release/visible-messages-2026-12-21T00-09-49-127Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

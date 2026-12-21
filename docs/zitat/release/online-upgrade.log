@@ -1,0 +1,124 @@
+200 / true
+navigated https://wortly.zrfcdlx.ccwu.cc/#/learn
+200 /assets/index-DmbzR-hR.css true
+200 /assets/LearningStatus-DtWxlCzt.css true
+200 /icons/satz.svg true
+200 /assets/rolldown-runtime-XKyaHtl9.js true
+200 /assets/schema-Bhj4Ww1v.js true
+200 /assets/beta-vocabulary-vft4d3Z5.js true
+200 /assets/LearningStatus-CrsCHBhm.js true
+200 /assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2 true
+200 /assets/index-Cr7PycoA.js true
+navigated https://wortly.zrfcdlx.ccwu.cc/#/learn
+200 /assets/Arrival-BMu02jn6.css true
+200 /assets/XCircle.es-C5eUSXrH.js true
+200 /assets/Arrival-Bpf1skJA.js true
+200 /assets/LearningPage-CT6JZR4g.js true
+200 /assets/workbox-window.prod.es5-Bd17z0YL.js true
+main visible
+entry ./assets/index-Cr7PycoA.js
+controller [
+  'activated',
+  undefined,
+  undefined,
+  undefined,
+  './assets/index-Cr7PycoA.js'
+]
+after check [
+  'activated',
+  undefined,
+  'installing',
+  undefined,
+  './assets/index-Cr7PycoA.js'
+]
+check [
+  '新词学习 · Wortly',
+  '跳到主要内容\n' +
+    'Wortly.\n' +
+    '德语 A1\n' +
+    '返回首页，保留进度\n' +
+    '今天，认识几个新词。\n' +
+    '\n' +
+    '今日首次学习 0 / 10 词 · 每组最多5个新词\n' +
+    '\n' +
+    '学习等级\n' +
+    'A1\n' +
+    '本组 0 / 5 词\n' +
+    '名词 · A1\n' +
+    'Apfel\n' +
+    '朗',
+  'activated',
+  undefined,
+  'installing',
+  'https://wortly.zrfcdlx.ccwu.cc/assets/index-Cr7PycoA.js'
+]
+200 / true
+navigated https://wortly.zrfcdlx.ccwu.cc/#/learn
+200 /assets/rolldown-runtime-XKyaHtl9.js true
+200 /assets/LearningStatus-DtWxlCzt.css true
+200 /assets/index-Cj4vClfD.css true
+200 /icons/satz.svg true
+200 /assets/schema-Bhj4Ww1v.js true
+200 /assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2 true
+200 /assets/beta-vocabulary-wbBHxolj.js true
+200 /assets/index--AG-XbAh.js true
+200 /assets/LearningStatus-CJfWMf3u.js true
+200 /assets/Arrival-BMu02jn6.css true
+check [
+  'Wortly · 德语词汇学习',
+  '跳到主要内容\nWortly.\n德语\n正在打开学习页面\n\n请稍候。\n\nWortly.',
+  'activated',
+  undefined,
+  undefined,
+  'https://wortly.zrfcdlx.ccwu.cc/assets/index--AG-XbAh.js'
+]
+200 /assets/LearningPage-BFE5Tie1.js true
+200 /assets/XCircle.es-DpHe9Qo1.js true
+200 /assets/Arrival-BU6xiYcT.js true
+200 /assets/workbox-window.prod.es5-Bd17z0YL.js true
+after click [
+  'activated',
+  undefined,
+  undefined,
+  undefined,
+  './assets/index--AG-XbAh.js'
+]
+upgraded, identical snapshot ./assets/index--AG-XbAh.js
+online Geschafft.
+这组 5 个新词，学完第一遍了。
+200 / true
+navigated https://wortly.zrfcdlx.ccwu.cc/#/learn
+200 /assets/LearningStatus-DtWxlCzt.css true
+200 /assets/index-Cj4vClfD.css true
+200 /assets/rolldown-runtime-XKyaHtl9.js true
+200 /icons/satz.svg true
+200 /assets/schema-Bhj4Ww1v.js true
+200 /assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2 true
+200 /assets/beta-vocabulary-wbBHxolj.js true
+200 /assets/index--AG-XbAh.js true
+200 /assets/LearningStatus-CJfWMf3u.js true
+200 /assets/Arrival-BMu02jn6.css true
+200 /assets/LearningPage-BFE5Tie1.js true
+200 /assets/XCircle.es-DpHe9Qo1.js true
+200 /assets/Arrival-BU6xiYcT.js true
+200 /assets/workbox-window.prod.es5-Bd17z0YL.js true
+check [
+  '新词学习 · Wortly',
+  '跳到主要内容\n' +
+    'Wortly.\n' +
+    '德语\n' +
+    '\n' +
+    '离线模式：可使用已缓存内容；外部链接与设备网络语音可能不可用。\n' +
+    '\n' +
+    '正在打开学习页面\n' +
+    '\n' +
+    '请稍候。\n' +
+    '\n' +
+    'Wortly.',
+  'activated',
+  undefined,
+  undefined,
+  'https://wortly.zrfcdlx.ccwu.cc/assets/index--AG-XbAh.js'
+]
+offline unchanged Rückblick.
+这组 5 个新词，学完第一遍了。

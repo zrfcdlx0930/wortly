@@ -1,6 +1,6 @@
 # 每日一语 · 发布验收
 
-[Wortly 官网](https://wortly.zrfcdlx.ccwu.cc/) · [备用域名](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [40 则引文和中文译注](../catalog.md) · [应用与截图](../README.md)
+[Wortly 官网](https://wortly.zrfcdlx.ccwu.cc/) · [正式发布与次日复测](live.md) · [备用域名](https://weathered-base-ac5f.lzr13129794515.workers.dev/) · [40 则引文和中文译注](../catalog.md) · [应用与截图](../README.md)
 
 ## 发布对象
 

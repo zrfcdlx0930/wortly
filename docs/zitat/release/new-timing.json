@@ -1,0 +1,100 @@
+[
+  {
+    "lcp": 9244,
+    "ready": 9046,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Wie soll ich meine Seele halten, daß\nsie nicht an deine rührt?",
+    "ttfb": 2683,
+    "fcp": 8208,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2691, 4256, 520505],
+      ["/assets/index--AG-XbAh.js", 2691, 5467, 281099],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2691, 4898, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2691, 4897, 32007],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2691, 5470, 1406],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2691, 5649, 73630],
+      ["/assets/index-Cj4vClfD.css", 2691, 5470, 29114],
+      ["/icons/satz.svg", 2692, 4899, 558],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2692,
+        3360,
+        0
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        8185,
+        974,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 8507, 653, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 8867, 531, 2614]
+    ]
+  },
+  {
+    "lcp": 6528,
+    "ready": 6462,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Wie soll ich meine Seele halten, daß\nsie nicht an deine rührt?",
+    "ttfb": 2492,
+    "fcp": 5792,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2498, 2737, 520505],
+      ["/assets/index--AG-XbAh.js", 2498, 3268, 281099],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2498, 2735, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2498, 2737, 32064],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2498, 2734, 1406],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2498, 2739, 73699],
+      ["/assets/index-Cj4vClfD.css", 2498, 2736, 29146],
+      ["/icons/satz.svg", 2499, 3269, 558],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2499,
+        2782,
+        0
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        5256,
+        700,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 5908, 521, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 6258, 520, 2614],
+      ["/cdn-cgi/rum", 6324, 603, 300]
+    ]
+  },
+  {
+    "lcp": 7436,
+    "ready": 7170,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Wie soll ich meine Seele halten, daß\nsie nicht an deine rührt?",
+    "ttfb": 2348,
+    "fcp": 7032,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2356, 4318, 520505],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2356, 960, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2356, 1322, 32007],
+      ["/assets/index--AG-XbAh.js", 2356, 3938, 281151],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2356, 1586, 1406],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2356, 1586, 73630],
+      ["/assets/index-Cj4vClfD.css", 2356, 1906, 29114],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2356,
+        3461,
+        0
+      ],
+      ["/icons/satz.svg", 2356, 4316, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        4270,
+        2625,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 6433, 948, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 6985, 519, 2614],
+      ["/cdn-cgi/rum", 7034, 691, 300]
+    ]
+  }
+]

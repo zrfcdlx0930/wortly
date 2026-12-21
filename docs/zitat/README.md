@@ -1,5 +1,7 @@
 # Zitat des Tages · 每日一语
 
+以下为首版本地验收记录。正式上线结果见[发布记录](release/live.md)和[最终性能对照](release/performance.md)。
+
 本地候选 `wortly-v3.0.0-beta.5-zitat.1-8327e9726f`，应用提交 `0f1e263`。从 `master@6502e9d` 建立 `codex/v3-zitat`。仅限本地与同一局域网预览，停在负责人验收。
 
 [德中对照与来源](catalog.md) · [逐条核验数据](audit.json) · [性能报告](performance.md) · [开发记录](../competition/prompt-history/v3-zitat/work-summary.md)

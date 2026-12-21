@@ -1,0 +1,167 @@
+[
+  {
+    "lcp": 4160,
+    "ready": 4099,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Verbunden werden auch die Schwachen mächtig.",
+    "ttfb": 2195,
+    "fcp": 3884,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2202, 1377, 520505],
+      ["/assets/index--AG-XbAh.js", 2202, 1587, 281102],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2202, 1411, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2202, 1594, 32064],
+      ["/assets/index-Cj4vClfD.css", 2202, 1410, 29114],
+      ["/icons/satz.svg", 2202, 1411, 558],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2202, 1483, 73630],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2202, 1594, 1406],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2203,
+        2486,
+        0
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3853, 505, 2285],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        3872,
+        653,
+        31376
+      ],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 4009, 544, 2614],
+      ["/cdn-cgi/rum", 4695, 626, 300]
+    ]
+  },
+  {
+    "lcp": 4200,
+    "ready": 4190,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Verbunden werden auch die Schwachen mächtig.",
+    "ttfb": 2248,
+    "fcp": 3744,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2254, 1399, 520505],
+      ["/assets/index--AG-XbAh.js", 2254, 1603, 281099],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2254, 1399, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2254, 1463, 32007],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2254, 1627, 73633],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2254, 1463, 1406],
+      ["/icons/satz.svg", 2254, 1431, 558],
+      ["/assets/index-Cj4vClfD.css", 2254, 1432, 29124],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2254,
+        2223,
+        0
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        3730,
+        525,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3952, 513, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 4097, 544, 2614],
+      ["/cdn-cgi/rum", 4491, 663, 300]
+    ]
+  },
+  {
+    "lcp": 4184,
+    "ready": 4175,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Verbunden werden auch die Schwachen mächtig.",
+    "ttfb": 2255,
+    "fcp": 3788,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2261, 1391, 520505],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2262, 1496, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2262, 1512, 32007],
+      ["/assets/index--AG-XbAh.js", 2262, 1607, 281099],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2262, 1453, 1406],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2262, 1453, 73666],
+      ["/icons/satz.svg", 2262, 1452, 558],
+      ["/assets/index-Cj4vClfD.css", 2262, 1495, 29114],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2262,
+        2663,
+        0
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        3776,
+        533,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3933, 549, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 4084, 546, 2614],
+      ["/cdn-cgi/rum", 4930, 669, 300]
+    ]
+  },
+  {
+    "lcp": 4376,
+    "ready": 4360,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Verbunden werden auch die Schwachen mächtig.",
+    "ttfb": 2606,
+    "fcp": 4060,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2611, 1250, 520505],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2611, 1249, 741],
+      ["/assets/index--AG-XbAh.js", 2611, 1428, 281099],
+      ["/assets/schema-Bhj4Ww1v.js", 2612, 1280, 32007],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2612, 1447, 73630],
+      ["/assets/index-Cj4vClfD.css", 2612, 1306, 29114],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2612, 1307, 1406],
+      ["/icons/satz.svg", 2612, 1428, 558],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2612,
+        2463,
+        0
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        3923,
+        529,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 4130, 482, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 4273, 495, 2614],
+      ["/cdn-cgi/rum", 5082, 632, 300]
+    ]
+  },
+  {
+    "lcp": 4292,
+    "ready": 4262,
+    "entry": "./assets/index--AG-XbAh.js",
+    "quote": "Verbunden werden auch die Schwachen mächtig.",
+    "ttfb": 2303,
+    "fcp": 3840,
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 2310, 1418, 520505],
+      ["/assets/index--AG-XbAh.js", 2310, 1634, 281099],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 2310, 1640, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 2310, 1640, 32019],
+      ["/assets/LearningStatus-CJfWMf3u.js", 2310, 1483, 73586],
+      ["/assets/LearningStatus-DtWxlCzt.css", 2310, 1497, 1406],
+      ["/icons/satz.svg", 2310, 1417, 558],
+      ["/assets/index-Cj4vClfD.css", 2310, 1513, 29114],
+      [
+        "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        2310,
+        2454,
+        0
+      ],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        3827,
+        560,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 4013, 524, 2285],
+      ["/assets/workbox-window.prod.es5-Bd17z0YL.js", 4160, 545, 2614],
+      ["/cdn-cgi/rum", 4772, 640, 300]
+    ]
+  }
+]

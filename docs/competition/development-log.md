@@ -640,7 +640,7 @@
 - [实际工作摘要](prompt-history/v3-zitat-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-zitat-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：d6b7b53、641f081、afe6cd1。
+- 已关联提交：d6b7b53、641f081、afe6cd1、43322c8。
 
 ## 本地归档事件
 
@@ -1384,3 +1384,5 @@
 - 2026-12-20T03:17:39.187Z · test_recorded · v3-zitat-release
 - 2026-12-20T03:23:58.858Z · test_recorded · v3-zitat-release
 - 2026-12-20T11:31:54.653Z · visible_messages_captured · v3-zitat-release
+- 2026-12-20T11:36:25.356Z · git_commit · v3-zitat-release · 43322c82e1fa44b9ac1e2db8e4c710d0dd499d9c
+- 2026-12-21T00:09:49.131Z · visible_messages_captured · v3-zitat-release

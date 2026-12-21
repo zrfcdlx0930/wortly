@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "project": "Wortly",
+  "stageId": "v3-zitat-release",
+  "capturedAt": "2026-12-21T00:09:49.127Z",
+  "completeRawConversation": false,
+  "sourceKind": "本项目 Codex 官方可见消息接口。补充正式上线和次日复测，截止补齐发布记录前。不含工具、图像及后续收尾。",
+  "sourceThreadId": "01a28e95-ce09-7352-904f-0cc53558a68e",
+  "sourceInputSha256": "03388baff80bced1577759828a2d9d339219d3901a880d1e949432ea92d77f17",
+  "messages": [
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27bce45c8887d0964627d6a4a97710",
+      "sourceTurnStartedAt": null,
+      "text": "Windows 的 Chrome、Edge 共 16 项桌面复测已全部通过，包括实际安装、离线重开和卸载。Cloudflare 连接已恢复，正式包的 15,913 个文件也已逐个核对哈希。我正补跑一组新旧版交替测量，确认启动差异是否稳定。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27bd860a4087d0b9ffe259d09eb1a3",
+      "sourceTurnStartedAt": null,
+      "text": "两轮交替测量都已完成。第一轮冷启动中位数增加 9.2 毫秒，第二轮反而更快。限速启动两轮分别增加约 24 和 148 毫秒，均在各轮测量波动内。首屏多传 4,031 字节，新增的请求不阻塞学习；驻留 5 分钟后，JS 堆比原版多约 197 KiB。未发现明显的持续性回退，我会按授权快进合并并普通推送。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27bde3762887d097fb84e3309eadb3",
+      "sourceTurnStartedAt": null,
+      "text": "`master` 已从 `6502e9d` 快进到 `43322c8`，10 笔提交完整保留，GitHub 远端哈希也已核对。现在我会把已验证的实包上传到现有 Cloudflare Worker，先检查候选版本，再切换正式流量。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27be4f923087d0b62a1452f8c3e751",
+      "sourceTurnStartedAt": null,
+      "text": "Cloudflare 候选版已上传，52 个非音频资源和 3 个音频样本的哈希全部匹配。首次浏览器检查拿到的是空地址参数，我已改用 Cloudflare 返回的完整候选地址重跑。正式流量还在旧版。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27be9f3f9487d0b6eafc642f5cc8a6",
+      "sourceTurnStartedAt": null,
+      "text": "候选站桌面端已验证能读译注、开始学习并断网重开。手机视口也已显示今天的里尔克原句。网络加载波动较大，我在同一连接下测了当前官网，旧版三次冷启动为 5.2 到 8.4 秒，首字节等待就占了 2.1 到 3.6 秒。切换后我会用相同方法复测官网。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27bf26ef1487d09bc58bf4088d065d",
+      "sourceTurnStartedAt": null,
+      "text": "候选站的桌面、手机视口和断网续学都已通过。一次额外计时超时后，我记录了每个请求并重测三次，入口、词库和原句均返回 200。候选域名的首字节等待最高达到 7.4 秒。我已确认旧版本仍接收全部流量并保留了回退版本号，现在切换正式站并做同域名复测。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27bf88d42887d0a0be2538c1dff8c4",
+      "sourceTurnStartedAt": null,
+      "text": "正式站已切换到每日一语版，Cloudflare 显示新版承接 100% 流量。两个域名各核对 55 个资源，全部匹配。我还用上线前保存的旧站会话更新到新版，进度逐字段一致，完成一组 5 个新词后出现了成就反馈，断网重开也保留了结果。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_08fa8ba0350c60e0016b27bfd0edb087d09a1cac3bf3c8021b",
+      "sourceTurnStartedAt": null,
+      "text": "正式站已实测播放 Apfel，断网刷新后从缓存重播，两次合计只请求了一次 MP3。官网三次冷启动的中位数从 5.24 秒升到 7.17 秒，我正在进一步排查。记录显示，新增原句请求发出前，入口脚本和词库下载已经耗去了大部分时间。",
+      "textRedacted": false
+    },
+    {
+      "role": "user",
+      "sourceMessageId": "01a295ed-2636-7413-8447-151bcd681975",
+      "sourceTurnStartedAt": null,
+      "text": "继续\n",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_061d101ac0473eae016b286de5bebc87d089353f60eda00e30",
+      "sourceTurnStartedAt": null,
+      "text": "我会继续用 Windows 和项目现有工具，先确认线上版本和 Git 状态，再核对昨晚的网络对照结果。今天已经跨日，正好可以在正式站验证每日一语是否按本地日期更新。",
+      "textRedacted": false
+    },
+    {
+      "role": "assistant",
+      "sourceMessageId": "msg_061d101ac0473eae016b286e2f3ff087d0812fd60db43c863d",
+      "sourceTurnStartedAt": null,
+      "text": "正式站今天已从里尔克切换到席勒，断网刷新后原句、译注和学习进度都正常。昨晚两次附加对照遇到连接关闭，我改用独立浏览器进程交替复测了 5 轮。排除首页文档等待后，新旧资源的可操作时间中位数分别为 3.393 秒和 3.351 秒，差 42 毫秒。接下来只补齐发布记录和 Git 检查点。",
+      "textRedacted": false
+    }
+  ]
+}

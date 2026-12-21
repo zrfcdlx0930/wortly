@@ -1,0 +1,48 @@
+{
+  "worker": "weathered-base-ac5f",
+  "previous": {
+    "id": "edb8d566-50a2-41a6-a44c-cbd23ff68ab3",
+    "created_on": "2026-12-18T15:38:55.920954Z",
+    "versions": [
+      {
+        "version_id": "f5c08c2d-3441-4be3-83be-f885ea1fb965",
+        "percentage": 100
+      }
+    ]
+  },
+  "production": {
+    "id": "6a40476f-25a0-4ef8-ae91-a5e726ecb3c4",
+    "created_on": "2026-12-20T11:42:46.189827Z",
+    "versions": [
+      {
+        "version_id": "f1de80c0-ff3d-4399-80bf-77566010a414",
+        "percentage": 100
+      }
+    ]
+  },
+  "checkedAgain": "2026-12-21T00:09:01.339Z",
+  "application": {
+    "audio": 15860,
+    "unchangedActiveAssets": 20,
+    "total": 15913,
+    "bytes": 260700444,
+    "archive": "53dd845bbec0cecfca1364588ab2627920a6dbb4074914104719ce57d2696cd8",
+    "zipBytes": 264513700,
+    "commit": "afe6cd1106c1df93cf416df48bde88fbbd77d393",
+    "buildId": "wortly-v3.0.0-beta.5-zitat.1-dc2675fb6c",
+    "previous": "wortly-v3.0.0-beta.5-perf.1-c6b75c4677",
+    "previousBytes": 260548112,
+    "previousZipBytes": 264360588
+  },
+  "releaseCommit": "43322c82e1fa44b9ac1e2db8e4c710d0dd499d9c",
+  "upload": [
+    "✨ Success! Uploaded 18 files (15894 already uploaded) (15.76 sec)",
+    "Worker Version ID: f1de80c0-ff3d-4399-80bf-77566010a414",
+    "Version Preview URL: https://f1de80c0-weathered-base-ac5f.lzr13129794515.workers.dev"
+  ],
+  "deployment": "╰  SUCCESS  Deployed weathered-base-ac5f version f1de80c0-ff3d-4399-80bf-77566010a414 at 100% (0.96 sec)",
+  "sites": [
+    "weathered-base-ac5f.lzr13129794515.workers.dev 55 checks 0 mismatches []",
+    "wortly.zrfcdlx.ccwu.cc 55 checks 0 mismatches []"
+  ]
+}

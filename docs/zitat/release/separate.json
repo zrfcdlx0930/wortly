@@ -1,0 +1,230 @@
+[
+  {
+    "version": "previous",
+    "n": 0,
+    "ready": 3527,
+    "entry": "./assets/index-Cr7PycoA.js",
+    "files": [
+      ["/assets/beta-vocabulary-vft4d3Z5.js", 8, 2972, 3290, 520503],
+      ["/assets/schema-Bhj4Ww1v.js", 8, 2250, 2281, 32007],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 8, 2523, 2534, 741],
+      ["/assets/LearningStatus-CrsCHBhm.js", 8, 2281, 2535, 73642],
+      ["/assets/index-Cr7PycoA.js", 8, 2534, 2972, 279594],
+      ["/assets/LearningStatus-DtWxlCzt.css", 9, 2213, 2215, 1406],
+      ["/assets/index-DmbzR-hR.css", 9, 2214, 2241, 28513],
+      ["/icons/satz.svg", 9, 3290, 3291, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2245,
+        3290,
+        3295,
+        31376
+      ]
+    ]
+  },
+  {
+    "version": "current",
+    "n": 0,
+    "ready": 3674,
+    "entry": "./assets/index--AG-XbAh.js",
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 11, 3092, 3407, 520505],
+      ["/assets/index--AG-XbAh.js", 11, 2367, 3011, 281099],
+      ["/assets/LearningStatus-DtWxlCzt.css", 11, 2318, 2320, 1406],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 11, 2319, 2320, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 11, 2334, 2367, 32007],
+      ["/assets/LearningStatus-CJfWMf3u.js", 11, 3010, 3092, 73630],
+      ["/assets/index-Cj4vClfD.css", 11, 2814, 2994, 29114],
+      ["/icons/satz.svg", 11, 3406, 3408, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2999,
+        3560,
+        3566,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3161, 3715, 3715, 2285]
+    ]
+  },
+  {
+    "version": "current",
+    "n": 1,
+    "ready": 3309,
+    "entry": "./assets/index--AG-XbAh.js",
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 5, 2798, 3079, 520583],
+      ["/assets/index--AG-XbAh.js", 5, 2350, 2735, 281102],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 5, 2174, 2175, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 5, 2139, 2173, 32007],
+      ["/assets/LearningStatus-CJfWMf3u.js", 5, 2735, 2799, 73630],
+      ["/assets/LearningStatus-DtWxlCzt.css", 6, 2174, 2175, 1406],
+      ["/assets/index-Cj4vClfD.css", 6, 2174, 2350, 29146],
+      ["/icons/satz.svg", 6, 3078, 3080, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2354,
+        3079,
+        3084,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 2866, 3544, 3544, 2285]
+    ]
+  },
+  {
+    "version": "previous",
+    "n": 1,
+    "ready": 3351,
+    "entry": "./assets/index-Cr7PycoA.js",
+    "files": [
+      ["/assets/beta-vocabulary-vft4d3Z5.js", 5, 2824, 3119, 520578],
+      ["/assets/index-Cr7PycoA.js", 5, 2160, 2747, 279594],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 5, 2124, 2126, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 5, 2124, 2160, 32019],
+      ["/assets/LearningStatus-CrsCHBhm.js", 5, 2747, 2824, 73630],
+      ["/assets/LearningStatus-DtWxlCzt.css", 5, 2124, 2125, 1406],
+      ["/assets/index-DmbzR-hR.css", 5, 2572, 2747, 28513],
+      ["/icons/satz.svg", 6, 3118, 3119, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2753,
+        3251,
+        3256,
+        31376
+      ]
+    ]
+  },
+  {
+    "version": "previous",
+    "n": 2,
+    "ready": 3205,
+    "entry": "./assets/index-Cr7PycoA.js",
+    "files": [
+      ["/assets/index-Cr7PycoA.js", 6, 2081, 2617, 279594],
+      ["/assets/beta-vocabulary-vft4d3Z5.js", 6, 2701, 2969, 520507],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 6, 2618, 2619, 741],
+      ["/assets/schema-Bhj4Ww1v.js", 6, 2562, 2618, 32007],
+      ["/assets/LearningStatus-CrsCHBhm.js", 6, 2618, 2671, 73630],
+      ["/assets/LearningStatus-DtWxlCzt.css", 6, 2562, 2618, 1406],
+      ["/assets/index-DmbzR-hR.css", 6, 2671, 2701, 28545],
+      ["/icons/satz.svg", 6, 3094, 3095, 558]
+    ]
+  },
+  {
+    "version": "current",
+    "n": 2,
+    "ready": 3292,
+    "entry": "./assets/index--AG-XbAh.js",
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 5, 2293, 2842, 520505],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 5, 2971, 2972, 741],
+      ["/assets/index--AG-XbAh.js", 5, 2886, 2972, 281151],
+      ["/assets/index-Cj4vClfD.css", 5, 2095, 2118, 29124],
+      ["/assets/LearningStatus-DtWxlCzt.css", 5, 2118, 2123, 1406],
+      ["/assets/schema-Bhj4Ww1v.js", 5, 2123, 2293, 32007],
+      ["/assets/LearningStatus-CJfWMf3u.js", 5, 2842, 2886, 73685],
+      ["/icons/satz.svg", 5, 2971, 2973, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2127,
+        2971,
+        2976,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3042, 3545, 3546, 2285]
+    ]
+  },
+  {
+    "version": "current",
+    "n": 3,
+    "ready": 3571,
+    "entry": "./assets/index--AG-XbAh.js",
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 5, 2659, 3251, 520505],
+      ["/assets/index--AG-XbAh.js", 5, 2461, 3259, 281099],
+      ["/assets/schema-Bhj4Ww1v.js", 5, 2176, 2203, 32007],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 5, 2203, 2213, 741],
+      ["/assets/LearningStatus-DtWxlCzt.css", 5, 2213, 2214, 1406],
+      ["/assets/LearningStatus-CJfWMf3u.js", 5, 2213, 2462, 73644],
+      ["/assets/index-Cj4vClfD.css", 5, 2659, 2793, 29114],
+      ["/icons/satz.svg", 5, 3258, 3259, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2798,
+        3305,
+        3310,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3319, 3846, 3847, 2285]
+    ]
+  },
+  {
+    "version": "previous",
+    "n": 3,
+    "ready": 3617,
+    "entry": "./assets/index-Cr7PycoA.js",
+    "files": [
+      ["/assets/beta-vocabulary-vft4d3Z5.js", 5, 2465, 3262, 520507],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 6, 2214, 2215, 741],
+      ["/assets/index-Cr7PycoA.js", 6, 2214, 3284, 279642],
+      ["/assets/schema-Bhj4Ww1v.js", 6, 2918, 3284, 32064],
+      ["/assets/index-DmbzR-hR.css", 6, 2186, 2214, 28513],
+      ["/assets/LearningStatus-DtWxlCzt.css", 6, 2214, 2215, 1406],
+      ["/assets/LearningStatus-CrsCHBhm.js", 6, 2667, 3278, 73630],
+      ["/icons/satz.svg", 6, 3285, 3286, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2229,
+        3285,
+        3290,
+        31376
+      ]
+    ]
+  },
+  {
+    "version": "previous",
+    "n": 4,
+    "ready": 3029,
+    "entry": "./assets/index-Cr7PycoA.js",
+    "files": [
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 5, 1994, 1995, 741],
+      ["/assets/index-Cr7PycoA.js", 5, 2180, 2506, 279594],
+      ["/assets/beta-vocabulary-vft4d3Z5.js", 5, 2555, 2809, 520583],
+      ["/assets/schema-Bhj4Ww1v.js", 5, 1994, 2026, 32019],
+      ["/assets/index-DmbzR-hR.css", 5, 2026, 2180, 28519],
+      ["/assets/LearningStatus-DtWxlCzt.css", 5, 2180, 2181, 1406],
+      ["/assets/LearningStatus-CrsCHBhm.js", 5, 2506, 2556, 73630],
+      ["/icons/satz.svg", 5, 2809, 2811, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2184,
+        2809,
+        2816,
+        31376
+      ]
+    ]
+  },
+  {
+    "version": "current",
+    "n": 4,
+    "ready": 3393,
+    "entry": "./assets/index--AG-XbAh.js",
+    "files": [
+      ["/assets/beta-vocabulary-wbBHxolj.js", 5, 2707, 3058, 520505],
+      ["/assets/LearningStatus-DtWxlCzt.css", 5, 2094, 2096, 1406],
+      ["/assets/schema-Bhj4Ww1v.js", 5, 2094, 2128, 32007],
+      ["/assets/rolldown-runtime-XKyaHtl9.js", 5, 2539, 2637, 741],
+      ["/assets/index--AG-XbAh.js", 5, 2129, 2684, 281099],
+      ["/assets/LearningStatus-CJfWMf3u.js", 5, 3058, 3077, 73630],
+      ["/assets/index-Cj4vClfD.css", 5, 2684, 2707, 29124],
+      ["/icons/satz.svg", 6, 3076, 3077, 558],
+      [
+        "/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2",
+        2711,
+        3251,
+        3255,
+        31376
+      ],
+      ["/assets/zitat-lines-f2_geHa7.txt", 3146, 3661, 3662, 2285]
+    ]
+  }
+]
