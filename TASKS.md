@@ -269,3 +269,7 @@ codex/v3-achievement 从首屏性能检查点 00da35f 建立。验收新词与�
 从 codex/v3-zitat 的 387c5a7 开出 codex/v3-zitat-release，正式分支起点 6502e9d。d6b7b53 复核原著并校订两处中文译文，641f081 沿用上一版构建流程补齐 11 个旧标签专用资源。核验 40 条、功能回归、性能与内存、升级及离线后才快进 master 并普通推送，使用现有 Worker 发布并在两个域名核对。详见[发布与核验](docs/zitat/release/README.md)。单 Agent，子 Agent 0，实际模型名、Token 和调用次数未知。
 
 最终应用提交 afe6cd1，解决跨日长句的延后绘制并验证原句挂起不阻塞学习。265 项单测、标准浏览器 168 项与 3 项开发条件用例、Windows 桌面 16 项、归档 18 项和缓存完整性 2 项均已通过。[最终标准回归](docs/competition/test-results/2026-12-20T03-19-09-414Z-e2e.log) · [性能](docs/zitat/release/performance.md) · [Windows](docs/zitat/release/windows.log)。未改变 FSRS、数据库或备份协议。
+
+## M05 国赛 README 与评委快速复现
+
+从国赛检查点 `4d754ee` 建立 `codex/m05-readme`。本轮只交付 [README](README.md)、本条交接及 [复现证据](docs/competition/prompt-history/m05-readme/reproduction.md)。评委路径在新目录按固定提交稀疏检出，空 npm 缓存安装后标准构建，Windows PowerShell 整段实测 105.162 秒翻卡，109.385 秒完成四级词量复核。完整官网包和历史升级仍需完整克隆及两份音频输入。未修改应用、推送、合并或部署。视频由负责人制作，完整原始对话仍待导出。

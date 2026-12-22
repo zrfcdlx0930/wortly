@@ -2,9 +2,9 @@
 
 **完整对话原始记录：待手动导出。** 当前可见消息摘录不等于完整客户端原始记录。
 
-当前阶段：Wortly-V3.0；当前归档任务：v3-zitat-release。
+当前阶段：M05；当前归档任务：m05-readme。
 
-索引覆盖的内容提交：43322c82e1fa44b9ac1e2db8e4c710d0dd499d9c。阶段文档检查点自身由Git历史识别，不自引用。
+索引覆盖的内容提交：4d754eee64fcfea5a898f8dfeedddd5d2bd0ad80。阶段文档检查点自身由Git历史识别，不自引用。
 
 ## 比赛材料状态
 
@@ -97,6 +97,7 @@
 - **学习成就官网缓存兼容复现与主分支同步**： [Prompt](prompt-history/v3-achievement-release/original-prompt.txt) · [工作摘要](prompt-history/v3-achievement-release/work-summary.md) · [可见消息](prompt-history/v3-achievement-release/visible-messages.md) · 待手动导出
 - **Zitat des Tages · 每日一语**： [Prompt](prompt-history/v3-zitat/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat/work-summary.md) · [可见消息](prompt-history/v3-zitat/visible-messages-2026-12-19T14-27-12-775Z.md) · 待手动导出
 - **每日一语最终验收、合并与正式上线**： [Prompt](prompt-history/v3-zitat-release/original-prompt.txt) · [工作摘要](prompt-history/v3-zitat-release/work-summary.md) · [可见消息](prompt-history/v3-zitat-release/visible-messages-2026-12-20T11-31-54-649Z.md) · [可见消息](prompt-history/v3-zitat-release/visible-messages-2026-12-21T00-09-49-127Z.md) · 待手动导出
+- **国赛正式README与评委十分钟复现**： [Prompt](prompt-history/m05-readme/original-prompt.txt) · [工作摘要](prompt-history/m05-readme/work-summary.md) · [可见消息](prompt-history/m05-readme/visible-messages-2026-12-22T00-05-42-886Z.md) · 待手动导出
 
 ## 本机制实际捕获的测试
 

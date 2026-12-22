@@ -640,7 +640,15 @@
 - [实际工作摘要](prompt-history/v3-zitat-release/work-summary.md)
 - [原始 Prompt](prompt-history/v3-zitat-release/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：d6b7b53、641f081、afe6cd1、43322c8。
+- 已关联提交：d6b7b53、641f081、afe6cd1、43322c8、4d754ee。
+
+## m05-readme · 国赛正式README与评委十分钟复现
+
+- 阶段：M05；模块：参赛文档。
+- [实际工作摘要](prompt-history/m05-readme/work-summary.md)
+- [原始 Prompt](prompt-history/m05-readme/original-prompt.txt)
+- 对话原始记录：待手动导出。
+- 已关联提交：尚无。
 
 ## 本地归档事件
 
@@ -1386,3 +1394,6 @@
 - 2026-12-20T11:31:54.653Z · visible_messages_captured · v3-zitat-release
 - 2026-12-20T11:36:25.356Z · git_commit · v3-zitat-release · 43322c82e1fa44b9ac1e2db8e4c710d0dd499d9c
 - 2026-12-21T00:09:49.131Z · visible_messages_captured · v3-zitat-release
+- 2026-12-21T23:55:46.140Z · stage_started · m05-readme
+- 2026-12-22T00:05:42.889Z · visible_messages_captured · m05-readme
+- 2026-12-22T05:05:47.161Z · followup_captured · m05-readme

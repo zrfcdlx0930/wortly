@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "project": "Wortly",
-  "currentPhase": "Wortly-V3.0",
-  "currentStage": "v3-zitat-release",
+  "currentPhase": "M05",
+  "currentStage": "m05-readme",
   "stages": [
     {
       "id": "foundation",
@@ -3099,6 +3099,33 @@
         "docs/competition/test-results/2026-12-20T03-10-09-510Z-e2e.json",
         "docs/competition/test-results/2026-12-20T03-17-36-887Z-e2e.json",
         "docs/competition/test-results/2026-12-20T03-19-09-414Z-e2e.json"
+      ],
+      "commits": [],
+      "fullTranscript": "待手动导出"
+    },
+    {
+      "id": "m05-readme",
+      "phase": "M05",
+      "title": "国赛正式README与评委十分钟复现",
+      "module": "参赛文档",
+      "coreIteration": false,
+      "allowedPaths": [
+        "README.md",
+        "TASKS.md",
+        "docs/competition/prompt-history/m05-readme/",
+        "docs/competition/stages.json",
+        "docs/competition/checkpoints/m05-readme.json",
+        "docs/competition/evidence-index.md",
+        "docs/competition/development-log.md",
+        "docs/competition/git-milestones.md",
+        "docs/competition/events.jsonl"
+      ],
+      "prompts": [
+        "docs/competition/prompt-history/m05-readme/original-prompt.txt",
+        "docs/competition/prompt-history/m05-readme/follow-up-2026-12-22T05-05-47-154Z.txt"
+      ],
+      "reportRefs": [
+        "docs/competition/prompt-history/m05-readme/reproduction.md"
       ],
       "commits": [],
       "fullTranscript": "待手动导出"
