@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "stageId": "m05-readme",
-  "capturedAt": "2026-12-22T05:12:12.726Z",
-  "contentHead": "9419665ef935bc05d8d896de1192fa84911cf3a2",
+  "capturedAt": "2026-12-22T05:59:41.045Z",
+  "contentHead": "0f925fec63cbf2907047d1fe95f327ac8e48ca79",
   "evidenceFiles": [
     {
       "file": "docs/competition/acceptance.md",
@@ -21,23 +21,23 @@
     },
     {
       "file": "docs/competition/development-log.md",
-      "sha256": "0c45a6445a8f2b7a8639e74e0bec463f66d5dd75a1e98a6801739fab985e1ab9",
-      "gitBlobOid": "47dc81c16553e587569d33a4173caab030899c09"
+      "sha256": "6c37f5ec41422c14beb15730c713a86f5f505d35dbaca9593017f7ba4f69482f",
+      "gitBlobOid": "c40b87ffeab53bf63b5818e1963600b49a9cef05"
     },
     {
       "file": "docs/competition/events.jsonl",
-      "sha256": "0bf65c186b8fa1e258e76d911fa8b22cb555647058ca0ce36d53af2fa77e8012",
-      "gitBlobOid": "6fb31ea4ecc5f6712ab228b0687ab31c90708202"
+      "sha256": "46c96541ff9c891a60e849eeee93c42f9ddddaa1b723cfe7e8b1b24c31fd8cf7",
+      "gitBlobOid": "28c62100edf7b46338453d88a3afa0f215e8487c"
     },
     {
       "file": "docs/competition/evidence-index.md",
-      "sha256": "f74622c109359a272e9d91f4fd80bcf76b9b7547c6400244b237d145291d71dd",
-      "gitBlobOid": "1bb4f2106a1dab1c563c5dde2fddae57fd6e10aa"
+      "sha256": "441d6c02167c6aa22ed8779afa196417a9cda24a3bcca3c58471e0db28ca00ea",
+      "gitBlobOid": "bf4fd38cf04446cfc5b34490165bde983eecd83e"
     },
     {
       "file": "docs/competition/git-milestones.md",
-      "sha256": "a43003a915036317056d948b79243475b91dcaeef4f3e5bac5ce544d31797b72",
-      "gitBlobOid": "f333cd079d26fcfda75d6ef30c588ebe8fe512a9"
+      "sha256": "9176d597bf6c783e4be8f7f0b65dbd4852eab23cdd1f964a8c0e758c5df623f3",
+      "gitBlobOid": "a92ceb8ed73728bc861676bcf25d37d0b743ee3c"
     },
     {
       "file": "docs/competition/prompt-history/evidence-workflow/follow-up-2026-10-18T13-20-36-064Z.integrity.json",
@@ -180,6 +180,11 @@
       "gitBlobOid": "2ff2fe3610ae83844e61f4724b7297450588ece5"
     },
     {
+      "file": "docs/competition/prompt-history/m05-readme/final-review.md",
+      "sha256": "f4df21c4fe035aad0a36e739be5b0901a1af4ff2a4a2c8487134db3eb3f05122",
+      "gitBlobOid": "b461548d8f6d28c9e69f3d4a56c0189a96a3486d"
+    },
+    {
       "file": "docs/competition/prompt-history/m05-readme/follow-up-2026-12-22T05-05-47-154Z.integrity.json",
       "sha256": "995473746cc9757f34da31df97d2c50387f3f795b13d3e653758a6c958b9ea2a",
       "gitBlobOid": "3b3d2931777297800d96095fe4536c90fa575f07"
@@ -188,6 +193,16 @@
       "file": "docs/competition/prompt-history/m05-readme/follow-up-2026-12-22T05-05-47-154Z.txt",
       "sha256": "7c9691192f1b73408bbe4c0cb6d00db94375ca9d8fce0a0d5985e7a5178f083f",
       "gitBlobOid": "6d6a5fefe0370ed88aa362534bba62066c854027"
+    },
+    {
+      "file": "docs/competition/prompt-history/m05-readme/follow-up-2026-12-22T05-54-21-354Z.integrity.json",
+      "sha256": "ca74f3857ecfca956f938107faa9f69aee989abab9785c402eb616710c1abfce",
+      "gitBlobOid": "2f184595bf359d7ef412646ba915f0d12e77a300"
+    },
+    {
+      "file": "docs/competition/prompt-history/m05-readme/follow-up-2026-12-22T05-54-21-354Z.txt",
+      "sha256": "811ec764e136e64ac000dc48522a107ae5537034fa9957fc8eb335156e87c5b8",
+      "gitBlobOid": "8264753b8259de5cec5c8a7a72ae3f35ddccaf1b"
     },
     {
       "file": "docs/competition/prompt-history/m05-readme/integrity.json",
@@ -2831,8 +2846,8 @@
     },
     {
       "file": "docs/competition/stages.json",
-      "sha256": "025ce70c3c5c692c38fc226743f3fd3d07cd4d389c609a989f25c2a607664f73",
-      "gitBlobOid": "2397f72da723510d5f694e29c1b6d093e513277a"
+      "sha256": "a8b8c7655e761a08d3573ae27256a7d443810708747c39e94ea722b1ffab0805",
+      "gitBlobOid": "9d377681b26ae90a5aa12750a061071c0c59e229"
     },
     {
       "file": "docs/competition/submission-package-candidate.json",
