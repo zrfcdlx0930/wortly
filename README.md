@@ -43,6 +43,14 @@
 
 命令固定到[国赛版本 4d754ee](https://github.com/zrfcdlx0930/wortly/tree/4d754eee64fcfea5a898f8dfeedddd5d2bd0ad80)，只检出运行、构建和校验需要的文件。该提交里的旧版 README 仍会随源码下载，请继续按本页操作。标准包包含四级词库、语法、每日一语和离线能力，朗读使用设备语音。要听 Kerstin 范读，可直接打开[官网](https://wortly.zrfcdlx.ccwu.cc/)。
 
+如果官方 npm 源多次下载超时，可在已经检出的 `wortly-review` 目录临时改用镜像（仅本次命令，不更改全局 npm 配置），成功后继续 build 和 preview：
+
+```powershell
+npm.cmd ci --registry=https://registry.npmmirror.com --no-audit --no-fund --fetch-timeout=45000 --fetch-retry-mintimeout=2000
+```
+
+备用源码包在独立空缓存下用上述镜像完成构建和翻卡实测（约 113 秒），静态文件逐项哈希一致。官方源也曾超时；[补充验收记录](docs/competition/prompt-history/m05-readme/final-review.md)保留成功动作与退出码。若收到 `Wortly-M05-评委复现包.zip`，还可直接运行随附 `offline/preview.mjs`（Node.js 24，无需安装依赖）；它属于预构建体验，不计入源码复现时间，不含内置 MP3。
+
 ### 用三个动作验收
 
 | 从哪里开始 | 怎么做 | 看到什么 |
