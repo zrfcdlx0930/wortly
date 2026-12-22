@@ -648,7 +648,7 @@
 - [实际工作摘要](prompt-history/m05-readme/work-summary.md)
 - [原始 Prompt](prompt-history/m05-readme/original-prompt.txt)
 - 对话原始记录：待手动导出。
-- 已关联提交：尚无。
+- 已关联提交：9419665。
 
 ## 本地归档事件
 
@@ -1397,3 +1397,4 @@
 - 2026-12-21T23:55:46.140Z · stage_started · m05-readme
 - 2026-12-22T00:05:42.889Z · visible_messages_captured · m05-readme
 - 2026-12-22T05:05:47.161Z · followup_captured · m05-readme
+- 2026-12-22T05:09:02.178Z · git_commit · m05-readme · 9419665ef935bc05d8d896de1192fa84911cf3a2
